@@ -73,7 +73,10 @@ def test_macro_releve():
 def test_emploi_releve():
     s = fp.lire_series(RACINE / fp.CSV_EMPLOI)
     d = s["ephc.tasa_desocupacion"]
-    assert len(d) == 38 and min(d) == (2017, 1) and max(d) == (2026, 2)  # 2017-T1 à 2026-T2
+    assert len(d) == 39 and min(d) == (2017, 1) and max(d) == (2026, 3)  # 2017-T1 à 2026-T3
+    # 2026-T3 (Anexo, conversion texte) recoupé par le boletín T3 2026 : 73,0 / 70,0 / 4,1 ; femmes 4,7 ; formels 43,1
+    assert (d[(2026, 3)], s["ephc.tasa_fuerza_trabajo"][(2026, 3)], s["ephc.tasa_ocupacion"][(2026, 3)]) == (4.1, 73.0, 70.0)
+    assert s["ephc.tasa_desocupacion_mujeres"][(2026, 3)] == 4.7 and s["ephc.formalidad_no_agro"][(2026, 3)] == 43.1
     # concordance avec les notices INE (T4 2024 : 4,5 % ; T4 2025 : 3,6 %, activité 73,4, occupation 70,8)
     assert round(d[(2024, 4)], 1) == 4.5 and round(d[(2025, 4)], 1) == 3.6
     assert round(s["ephc.tasa_fuerza_trabajo"][(2025, 4)], 1) == 73.4
@@ -91,11 +94,11 @@ def test_emploi_releve():
     n3, n2 = s["ephc.tasa_subocupacion_nota3"], s["ephc.tasa_subocupacion_nota2"]
     assert round(n3[(2025, 4)], 1) == 3.5
     assert round(n2[(2025, 4)], 1) == 3.7
-    assert min(n3) == (2017, 1) and max(n3) == (2026, 2) and (2020, 2) not in n3  # nota 3/ : lacune
-    assert min(n2) == (2019, 1) and max(n2) == (2026, 2)  # nota 2/ : recalculée à partir de 2019
+    assert min(n3) == (2017, 1) and max(n3) == (2026, 3) and (2020, 2) not in n3  # nota 3/ : lacune
+    assert min(n2) == (2019, 1) and max(n2) == (2026, 3)  # nota 2/ : recalculée à partir de 2019
     # formalité trimestrielle (Cuadro 14, % de formels publié ; l'informel n'est pas calculé)
     f = s["ephc.formalidad_no_agro"]
-    assert len(f) == 38 and min(f) == (2017, 1) and max(f) == (2026, 2)
+    assert len(f) == 39 and min(f) == (2017, 1) and max(f) == (2026, 3)
     assert round(f[(2025, 3)], 1) == 41.5 and round(f[(2017, 1)], 1) == 36.2
     assert "ephc.informalidad_no_agro_trimestral" not in s
 

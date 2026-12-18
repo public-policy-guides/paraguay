@@ -61,6 +61,9 @@ ENTETE = """\
 #   ephc.informalidad_asalariados_*) et 6 (catégorie professionnelle), colonne « % » (annuel 2022-2025).
 # ine-ocupacion-informal-2022-2025-cuadros-3-8 : informal-{estudio,tamano,rama}.xls, Cuadros N° 3 (années
 #   d'études), 7 (taille de l'entreprise) et 8 (branche ; « Electricidad, gas y agua » écartée : moins de 30 cas).
+# ine-ephc-anexo-2017-2026-t3 : corpus/ine/empleo/anexo-ephc-2017-2026-t3.jina.md, CONVERSION TEXTE (r.jina.ai)
+#   de l'Anexo EPHC 2017-2026 (INE, T3 2026), Cuadros 1 et 14 ; seulement les trimestres absents des xlsx
+#   (2026-T3), à 1 décimale ; trimestres communs contrôlés à 0,05 près.
 serie,annee,valeur,unite,source,localisation
 """
 
@@ -196,10 +199,83 @@ def _formalite(out: list[str]) -> None:
                                   "ine-ephc-ocupados-formales-2017-2026", f"Cuadro 14, {lib}, Ocupados formales, %"))
 
 
+# Anexo EPHC 2017-2026 (publication INE codec=344, T3 2026) : le fichier xlsx n'a pu être obtenu que sous la
+# forme d'une CONVERSION TEXTE (r.jina.ai, voir PROVENANCE.md) ; valeurs à 1 décimale telles qu'affichées,
+# cellules en gras collées par « **** ». On n'en prend que les trimestres ABSENTS des xlsx ci-dessus, après avoir
+# contrôlé que tous les trimestres communs concordent à l'arrondi de la publication (0,05).
+ANEXO_JINA = "ine/empleo/anexo-ephc-2017-2026-t3.jina.md"
+SOURCE_ANEXO = "ine-ephc-anexo-2017-2026-t3"
+TAUX_ANEXO = {
+    "Tasa de la Fuerza de Trabajo": "ephc.tasa_fuerza_trabajo",
+    "Tasa de Ocupados": "ephc.tasa_ocupacion",
+    "Tasa de Desocupados": "ephc.tasa_desocupacion",
+    "Tasa de Subocupación por Insuficiencia de tiempo de trabajo2/": "ephc.tasa_subocupacion_nota2",
+    "Tasa de Subocupación por Insuficiencia de tiempo de trabajo3/": "ephc.tasa_subocupacion_nota3",
+}
+PERIODES_ANEXO = [f"{a}-T{t}" for a in range(2017, 2027) for t in range(1, 5)][:39]  # 2017-T1 … 2026-T3
+
+
+def _anexo_jina() -> dict[str, list[tuple[str, float, str]]]:
+    """Série → [(période, valeur, localisation)] lus dans la conversion texte de l'Anexo (Cuadros 1 et 14)."""
+    lignes = (CORPUS / ANEXO_JINA).read_text(encoding="utf-8").split("\n")
+    res: dict[str, list[tuple[str, float, str]]] = {}
+
+    def poser(serie, vals, loc, pas=1, rang=0):
+        vals = vals[rang::pas]
+        if len(vals) != len(PERIODES_ANEXO):
+            raise ValueError(f"{ANEXO_JINA} : {serie} a {len(vals)} valeurs, {len(PERIODES_ANEXO)} attendues")
+        res[serie] = [(p, float(v.replace(",", "")), loc) for p, v in zip(PERIODES_ANEXO, vals) if v != "-"]
+
+    # Cuadro 1, bloc « Total país » (jusqu'à « Urbana »).
+    i = next(k for k, l in enumerate(lignes) if l.startswith("**Total país"))
+    courant = None
+    for l in lignes[i + 1:]:
+        if l.startswith("**Urbana"):
+            break
+        if l.startswith("**"):
+            toks = [t for t in re.split(r"\*+", l) if t]
+            courant = TAUX_ANEXO.get(toks[0]) if toks else None
+            if courant:
+                poser(courant, toks[1:], f"Anexo, Cuadro 1, Total país, {toks[0]}")
+            continue
+        m = re.match(r"(Hombres|Mujeres)(.*)", l)
+        if m and courant:
+            poser(courant + SEXES[m.group(1)], re.findall(r"\d+\.\d+|-", m.group(2)),
+                  f"Anexo, Cuadro 1, Total país, {m.group(1)}")
+    # Cuadro 14 (feuille FORMALIDAD) : triplets (total occupés, formels, %) par trimestre.
+    i = next(k for k, l in enumerate(lignes) if "Sheet 14" in l)
+    for l in lignes[i:]:
+        if l.startswith("Fuente"):
+            break
+        lib = next((c for c in CATEGORIES if l.startswith(c) or l.startswith(f"**{c}")), None)
+        if lib is None:
+            continue
+        reste = l[l.index(lib) + len(lib):]
+        poser("ephc.formalidad_no_agro" + CATEGORIES[lib], re.findall(r"[\d,]+\.\d+|[\d,]+|-", reste),
+              f"Anexo, Cuadro 14, {lib}, Ocupados formales, %", pas=3, rang=2)
+    return res
+
+
+def _complement_anexo(out: list[str]) -> None:
+    """Ajoute les trimestres absents des xlsx, après contrôle de concordance des trimestres communs."""
+    deja = {}
+    for l in out[1:]:
+        s, p, v = l.split(",")[:3]
+        deja[(s, p)] = float(v)
+    for serie, vals in _anexo_jina().items():
+        for p, v, loc in vals:
+            if (serie, p) in deja:
+                if abs(deja[(serie, p)] - v) > 0.0501:
+                    raise ValueError(f"Anexo ≠ xlsx : {serie} {p} {v} vs {deja[(serie, p)]}")
+            else:
+                out.append(_ligne(serie, p, v, "%", SOURCE_ANEXO, loc))
+
+
 def releve() -> str:
     out = [ENTETE]
     _taux(out)
     _formalite(out)
+    _complement_anexo(out)
     _informalite(out)
     return "".join(out)
 

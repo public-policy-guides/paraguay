@@ -4,7 +4,7 @@
 
 ## Gráfico
 
-![Tasa de desocupación por sexo, Paraguay, por trimestre, 2017 T1-2026 T2 (% de la fuerza de trabajo, INE, EPHC)](_gen/emploi-chomage.png){#fig-emploi-chomage}
+![Tasa de desocupación por sexo, Paraguay, por trimestre, 2017 T1-2026 T3 (% de la fuerza de trabajo, INE, EPHC)](_gen/emploi-chomage.png){#fig-emploi-chomage}
 
 ## Datos
 
@@ -48,9 +48,10 @@
 | 2025 T4 | 3,6 | 3,6 | 3,6 |
 | 2026 T1 | 5,3 | 4,6 | 6,2 |
 | 2026 T2 | 4,1 | 3,5 | 4,8 |
+| 2026 T3 | 4,1 | 3,7 | 4,7 |
 
 :::
 
-Fuente: Instituto Nacional de Estadística, EPHC, Cuadro N° 1 «Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026», bloque «Total país» [@ine-ephc-tasas-2017-2026].
+Fuente: Instituto Nacional de Estadística, EPHC, Cuadro N° 1 «Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026», bloque «Total país» [@ine-ephc-tasas-2017-2026]. Tercer trimestre de 2026: mismo Cuadro en el «Anexo EPHC 2017-2026» del INE [@ine-ephc-anexo-2017-2026-t3].
 
 Nota: familia de las encuestas (INE, encuesta continua de hogares, trimestral); tasas tal como se publican, redondeadas aquí a un decimal; factores de ponderación ajustados a la revisión 2025 de las estimaciones y proyecciones de población. La encuesta excluye los departamentos de Boquerón y Alto Paraguay, las comunidades indígenas y las viviendas colectivas. En los trimestres marcados (*) por el INE (2018 T1 y T3, 2020 T2, 2025 T3, 2026 T1), los no respondentes no se incluyen en la población en edad de trabajar.

@@ -4,7 +4,7 @@
 
 ## Gráfico
 
-![Tasa de la fuerza de trabajo y tasa de ocupación, Paraguay, por trimestre, 2017 T1-2026 T2 (% de la población de 15 años y más, INE, EPHC)](_gen/emploi-activite.png){#fig-emploi-activite}
+![Tasa de la fuerza de trabajo y tasa de ocupación, Paraguay, por trimestre, 2017 T1-2026 T3 (% de la población de 15 años y más, INE, EPHC)](_gen/emploi-activite.png){#fig-emploi-activite}
 
 ## Datos
 
@@ -48,9 +48,10 @@
 | 2025 T4 | 73,4 | 70,8 |
 | 2026 T1 | 72,4 | 68,6 |
 | 2026 T2 | 72,7 | 69,7 |
+| 2026 T3 | 73,0 | 70,0 |
 
 :::
 
-Fuente: Instituto Nacional de Estadística, EPHC, Cuadro N° 1 «Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026», bloque «Total país» [@ine-ephc-tasas-2017-2026].
+Fuente: Instituto Nacional de Estadística, EPHC, Cuadro N° 1 «Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026», bloque «Total país» [@ine-ephc-tasas-2017-2026]. Tercer trimestre de 2026: mismo Cuadro en el «Anexo EPHC 2017-2026» del INE [@ine-ephc-anexo-2017-2026-t3].
 
 Nota: familia de las encuestas (INE, encuesta continua de hogares, trimestral); tasas tal como se publican, redondeadas aquí a un decimal; ambas tasas se refieren a la población de 15 años y más; factores de ponderación ajustados a la revisión 2025 de las estimaciones y proyecciones de población. La encuesta excluye los departamentos de Boquerón y Alto Paraguay, las comunidades indígenas y las viviendas colectivas. En los trimestres marcados (*) por el INE (2018 T1 y T3, 2020 T2, 2025 T3, 2026 T1), los no respondentes no se incluyen en la población en edad de trabajar.

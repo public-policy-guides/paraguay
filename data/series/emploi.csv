@@ -19,6 +19,9 @@
 #   ephc.informalidad_asalariados_*) et 6 (catégorie professionnelle), colonne « % » (annuel 2022-2025).
 # ine-ocupacion-informal-2022-2025-cuadros-3-8 : informal-{estudio,tamano,rama}.xls, Cuadros N° 3 (années
 #   d'études), 7 (taille de l'entreprise) et 8 (branche ; « Electricidad, gas y agua » écartée : moins de 30 cas).
+# ine-ephc-anexo-2017-2026-t3 : corpus/ine/empleo/anexo-ephc-2017-2026-t3.jina.md, CONVERSION TEXTE (r.jina.ai)
+#   de l'Anexo EPHC 2017-2026 (INE, T3 2026), Cuadros 1 et 14 ; seulement les trimestres absents des xlsx
+#   (2026-T3), à 1 décimale ; trimestres communs contrôlés à 0,05 près.
 serie,annee,valeur,unite,source,localisation
 ephc.tasa_fuerza_trabajo,2017-T1,69.592,%,ine-ephc-tasas-2017-2026,"Cuadro 1, Total país, Tasa de la Fuerza de Trabajo"
 ephc.tasa_fuerza_trabajo,2017-T2,70.722,%,ine-ephc-tasas-2017-2026,"Cuadro 1, Total país, Tasa de la Fuerza de Trabajo"
@@ -791,6 +794,27 @@ ephc.formalidad_no_agro_domestico,2025-T3,5.589,%,ine-ephc-ocupados-formales-201
 ephc.formalidad_no_agro_domestico,2025-T4,6.415,%,ine-ephc-ocupados-formales-2017-2026,"Cuadro 14, Trabajador/a doméstico/a, Ocupados formales, %"
 ephc.formalidad_no_agro_domestico,2026-T1,5.21,%,ine-ephc-ocupados-formales-2017-2026,"Cuadro 14, Trabajador/a doméstico/a, Ocupados formales, %"
 ephc.formalidad_no_agro_domestico,2026-T2,4.36,%,ine-ephc-ocupados-formales-2017-2026,"Cuadro 14, Trabajador/a doméstico/a, Ocupados formales, %"
+ephc.tasa_fuerza_trabajo,2026-T3,73,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 1, Total país, Tasa de la Fuerza de Trabajo"
+ephc.tasa_fuerza_trabajo_hombres,2026-T3,83.2,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 1, Total país, Hombres"
+ephc.tasa_fuerza_trabajo_mujeres,2026-T3,62.9,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 1, Total país, Mujeres"
+ephc.tasa_ocupacion,2026-T3,70,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 1, Total país, Tasa de Ocupados"
+ephc.tasa_ocupacion_hombres,2026-T3,80.2,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 1, Total país, Hombres"
+ephc.tasa_ocupacion_mujeres,2026-T3,59.9,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 1, Total país, Mujeres"
+ephc.tasa_desocupacion,2026-T3,4.1,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 1, Total país, Tasa de Desocupados"
+ephc.tasa_desocupacion_hombres,2026-T3,3.7,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 1, Total país, Hombres"
+ephc.tasa_desocupacion_mujeres,2026-T3,4.7,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 1, Total país, Mujeres"
+ephc.tasa_subocupacion_nota2,2026-T3,4.4,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 1, Total país, Tasa de Subocupación por Insuficiencia de tiempo de trabajo2/"
+ephc.tasa_subocupacion_nota2_hombres,2026-T3,3,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 1, Total país, Hombres"
+ephc.tasa_subocupacion_nota2_mujeres,2026-T3,6.3,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 1, Total país, Mujeres"
+ephc.tasa_subocupacion_nota3,2026-T3,4.2,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 1, Total país, Tasa de Subocupación por Insuficiencia de tiempo de trabajo3/"
+ephc.tasa_subocupacion_nota3_hombres,2026-T3,2.7,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 1, Total país, Hombres"
+ephc.tasa_subocupacion_nota3_mujeres,2026-T3,6.1,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 1, Total país, Mujeres"
+ephc.formalidad_no_agro,2026-T3,43.1,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 14, Total2/, Ocupados formales, %"
+ephc.formalidad_no_agro_publico,2026-T3,92.1,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 14, Empleado /obrero público, Ocupados formales, %"
+ephc.formalidad_no_agro_privado,2026-T3,46,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 14, Empleado /obrero privado, Ocupados formales, %"
+ephc.formalidad_no_agro_empleador,2026-T3,74.7,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 14, Empleador o patrón, Ocupados formales, %"
+ephc.formalidad_no_agro_cuenta_propia,2026-T3,23.8,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 14, Trabajador por cuenta propia, Ocupados formales, %"
+ephc.formalidad_no_agro_domestico,2026-T3,6.1,%,ine-ephc-anexo-2017-2026-t3,"Anexo, Cuadro 14, Trabajador/a doméstico/a, Ocupados formales, %"
 ephc.informalidad_no_agro,2022,62.532,%,ine-ocupacion-informal-2022-2025-cuadros,"Cuadro 1, Total 1/, %"
 ephc.informalidad_no_agro,2023,61.075,%,ine-ocupacion-informal-2022-2025-cuadros,"Cuadro 1, Total 1/, %"
 ephc.informalidad_no_agro,2024,61.365,%,ine-ocupacion-informal-2022-2025-cuadros,"Cuadro 1, Total 1/, %"

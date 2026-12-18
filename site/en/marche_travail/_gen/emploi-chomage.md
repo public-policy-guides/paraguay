@@ -4,7 +4,7 @@
 
 ## Chart
 
-![Unemployment rate by sex, Paraguay, by quarter, 2017 Q1-2026 Q2 (% of the labour force, INE, EPHC)](_gen/emploi-chomage.png){#fig-emploi-chomage}
+![Unemployment rate by sex, Paraguay, by quarter, 2017 Q1-2026 Q3 (% of the labour force, INE, EPHC)](_gen/emploi-chomage.png){#fig-emploi-chomage}
 
 ## Data
 
@@ -48,9 +48,10 @@
 | 2025 Q4 | 3.6 | 3.6 | 3.6 |
 | 2026 Q1 | 5.3 | 4.6 | 6.2 |
 | 2026 Q2 | 4.1 | 3.5 | 4.8 |
+| 2026 Q3 | 4.1 | 3.7 | 4.7 |
 
 :::
 
-Source: Instituto Nacional de Estadística, EPHC, Cuadro N° 1 “Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026”, block “Total país” [@ine-ephc-tasas-2017-2026].
+Source: Instituto Nacional de Estadística, EPHC, Cuadro N° 1 “Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026”, block “Total país” [@ine-ephc-tasas-2017-2026]. Third quarter of 2026: same Cuadro in the INE's “Anexo EPHC 2017-2026” [@ine-ephc-anexo-2017-2026-t3].
 
 Note: survey family (INE, continuous household survey, quarterly); rates as published, rounded here to one decimal; weights adjusted to the 2025 revision of the population estimates and projections. The survey excludes the departments of Boquerón and Alto Paraguay, indigenous communities and collective dwellings. For the quarters marked (*) by the INE (2018 Q1 and Q3, 2020 Q2, 2025 Q3, 2026 Q1), non-respondents are not included in the working-age population.

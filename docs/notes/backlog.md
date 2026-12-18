@@ -451,12 +451,14 @@
       `test_tableau_informalite_qui`. [x] Cuadros 3 (années d'études), 7 (taille d'entreprise), 8 (branche ; « Electricidad,
       gas y agua » écartée, < 30 cas, signalée par le format « ( ) » du classeur) relevés, tableau `tbl-emploi-qui-travail`
       (en + es), clé `ine-ocupacion-informal-2022-2025-cuadros-3-8`. Reste [ ] : Cuadros 5, 9, 10, 11 non téléchargés ;
-      [ ] série T3 2026 : PUBLIÉE par l'INE (accueil, capture Wayback 20261217091735 : « Principales resultados EPHC
-      tercer trimestre 2026 », publication-single.php?codec=344) ; fichiers `Publicaciones/Biblioteca/documento/344/`
-      `Anexo_EPHC_2017-2026.xlsx`, `Boletin trimestral_EPHC_3er Trimestre 2026.pdf`, `Presentación_EPHC_3er Trim 2026.pdf`,
-      `ANEXO I - Aspecto Metologico_EPHC_3er Trim 2026.pdf`, `ANEXO ll_Indicadores de Precisión_EPHC_3er Trim 2026.pdf` ;
-      NON archivés (CDX vide le 2026-12-20), Save Page Now en 520, ine.gov.py hors délai d'ici → VPN ES/US. La page
-      Empleo (publicacion/3/empleo) n'a pas de capture après 20261024 ; l'Anexo 2017-2026 remplacerait sans doute les Cuadros 1/14 ;
+      [x] (2026-12-20) série T3 2026 INTÉGRÉE : Anexo EPHC 2017-2026 et boletín T3 2026 (INE codec=344) lus via
+      r.jina.ai (CONVERSION TEXTE, le fichier n'étant ni archivé ni joignable ; VPN de la machine = France, inutile ;
+      VPN Firefox en échec) → corpus/ine/empleo/*.jina.md (PROVENANCE) ; `releve_emploi._complement_anexo` n'ajoute que
+      2026-T3 après contrôle des 483 valeurs communes (0,05) ; clés `ine-ephc-anexo-2017-2026-t3`, `ine-ephc-boletin-t3-2026`
+      (×3) ; figures et prose en + es (chômage, activité, sous-emploi, formalité 43,1 % = max) ; TODO T3 2026 retiré.
+      [ ] remplacer la conversion par le xlsx d'origine dès qu'il est obtenu (VPN ES/US, Wayback, Ernesto) ; le boletín
+      donne aussi les effectifs formels/informels non agropecuaires par trimestre (2025-T3 à 2026-T3) : piste pour le
+      TODO « taux trimestriel d'informalité » (non calculé tant que l'INE ne publie pas le %) ;
       [ ] les valeurs 2026-T1/T2 ne sont pas commentées dans la notice : relire à la parution du T3 2026.
 - [ ] Socle (à reporter en session socle) : après ajout de chapitres au manifeste, `socle-verifier-tout` /
       `socle-assembler` ne relancent pas `socle-structurer` (« aucune entrée changée ») : les `_quarto.yml` restent
@@ -487,7 +489,7 @@
         Estadístico xlsx (CDX `bcp.gov.py/documents/20117/213069/*` quand Wayback revient, ou VPN) et le rapport CNA 2025 ;
         DÉCIDÉ (utilisateur, 2026-12-20) : garder SITUFIN 2025-12 comme dénominateur tant que le rapport CNA 2025 n'est pas
         ouvert sur pièce, puis basculer. Wayback rejoué le 2026-12-20 : aucun fichier archivé sous
-        `bcp.gov.py/documents/20117/213069/` ; bcp.gov.py 403 en direct → VPN nécessaire. SITUFIN 2026 xlsx, nota metodológica MEF : non suivis.
+        `bcp.gov.py/documents/20117/213069/` ; bcp.gov.py 403 en direct = défi Cloudflare anti-robots (r.jina.ai bloqué aussi, 2026-12-20) → navigateur réel, VPN sans doute inutile. SITUFIN 2026 xlsx, nota metodológica MEF : non suivis.
   - [ ] (historique) **Écart de dénominateur 2025** (trouvé par le test) : dans le classeur MEFP 2001 (mai 2026), les % PIB de 2025
         impliquent un PIB d'environ 371 830 Mds de PYG, non les 371 033 de SITUFIN 2025-12 (Aux) ; 2003-2024 concordent
         à 0,01 point. Millésime du PIB à établir sur pièce (BCP / note du MEF) avant d'écrire que tous les ratios ont

@@ -4,7 +4,7 @@
 
 ## Gráfico
 
-![Ocupación formal no agropecuaria, total y dos categorías ocupacionales, Paraguay, por trimestre, 2017 T1-2026 T2 (% de los ocupados no agropecuarios de cada categoría, definición del INE)](_gen/emploi-formalite.png){#fig-emploi-formalite}
+![Ocupación formal no agropecuaria, total y dos categorías ocupacionales, Paraguay, por trimestre, 2017 T1-2026 T3 (% de los ocupados no agropecuarios de cada categoría, definición del INE)](_gen/emploi-formalite.png){#fig-emploi-formalite}
 
 ## Datos
 
@@ -48,9 +48,10 @@
 | 2025 T4 | 40,4 | 43,8 | 21,5 |
 | 2026 T1 | 40,1 | 43,4 | 22,5 |
 | 2026 T2 | 38,3 | 43,1 | 20,3 |
+| 2026 T3 | 43,1 | 46,0 | 23,8 |
 
 :::
 
-Fuente: Instituto Nacional de Estadística, EPHC, Cuadro N° 14 «Población ocupada por año y ocupación formal no agropecuaria, según categoría ocupacional en la ocupación principal. Año 2017-2026», columna «%» de los ocupados formales [@ine-ephc-ocupados-formales-2017-2026].
+Fuente: Instituto Nacional de Estadística, EPHC, Cuadro N° 14 «Población ocupada por año y ocupación formal no agropecuaria, según categoría ocupacional en la ocupación principal. Año 2017-2026», columna «%» de los ocupados formales [@ine-ephc-ocupados-formales-2017-2026]. Tercer trimestre de 2026: mismo Cuadro en el «Anexo EPHC 2017-2026» del INE [@ine-ephc-anexo-2017-2026-t3].
 
 Nota: familia de las encuestas (INE, encuesta continua de hogares, trimestral); definición del INE: «Son ocupados formales los asalariados que cotizan al sistema de jubilación y pensión y los trabajadores independientes que están inscriptos en el Registro Único de Contribuyentes» (@sec-emploi-informalite-definition); ocupación no agropecuaria, ocupación principal; el cuadro no indica límite de edad ni desagrega por sexo. Porcentajes tal como se publican, redondeados aquí a un decimal; el INE no publica la proporción de informales en este cuadro y no se calcula aquí. Excluye los departamentos de Boquerón y Alto Paraguay, las comunidades indígenas, las viviendas colectivas y los ocupados en unidades económicas fuera del país; factores de ponderación ajustados a la revisión 2025 de las estimaciones y proyecciones de población.

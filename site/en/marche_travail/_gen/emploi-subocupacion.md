@@ -4,7 +4,7 @@
 
 ## Chart
 
-![Time-related underemployment (visible underemployment), Paraguay, by quarter, 2017 Q1-2026 Q2 (% of the labour force, INE, EPHC, two definitions)](_gen/emploi-subocupacion.png){#fig-emploi-subocupacion}
+![Time-related underemployment (visible underemployment), Paraguay, by quarter, 2017 Q1-2026 Q3 (% of the labour force, INE, EPHC, two definitions)](_gen/emploi-subocupacion.png){#fig-emploi-subocupacion}
 
 ## Data
 
@@ -48,9 +48,10 @@
 | 2025 Q4 | 3.5 | 3.7 |
 | 2026 Q1 | 3.9 | 3.9 |
 | 2026 Q2 | 4.8 | 4.9 |
+| 2026 Q3 | 4.2 | 4.4 |
 
 :::
 
-Source: Instituto Nacional de Estadística, EPHC, Cuadro N° 1 “Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026”, block “Total país” [@ine-ephc-tasas-2017-2026].
+Source: Instituto Nacional de Estadística, EPHC, Cuadro N° 1 “Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026”, block “Total país” [@ine-ephc-tasas-2017-2026]. Third quarter of 2026: same Cuadro in the INE's “Anexo EPHC 2017-2026” [@ine-ephc-anexo-2017-2026-t3].
 
-Note: survey family (INE, continuous household survey, quarterly); the Cuadro carries two versions of this rate, shown here as two series never joined to one another. Note 3/ of the Cuadro: “Las cifras son comparables con los demás trimestres menos con el 2do trim 2020” (2017 Q1-2026 Q2, missing the second quarter of 2020). Note 2/: “Las cifras fueron recalculadas en función a la ocupación principal, dados los ajustes en el cuestionario y no se investigaron horas en otras ocupaciones”, a recalculation the INE applies “a partir del año 2019” (2019 Q1-2026 Q2 only). The two series overlap from 2019 Q1 but are not merged. Rates as published, rounded here to one decimal; missing quarters are left blank, not interpolated. Weights adjusted to the 2025 revision of the population estimates and projections. The survey excludes the departments of Boquerón and Alto Paraguay, indigenous communities and collective dwellings.
+Note: survey family (INE, continuous household survey, quarterly); the Cuadro carries two versions of this rate, shown here as two series never joined to one another. Note 3/ of the Cuadro: “Las cifras son comparables con los demás trimestres menos con el 2do trim 2020” (2017 Q1-2026 Q3, missing the second quarter of 2020). Note 2/: “Las cifras fueron recalculadas en función a la ocupación principal, dados los ajustes en el cuestionario y no se investigaron horas en otras ocupaciones”, a recalculation the INE applies “a partir del año 2019” (2019 Q1-2026 Q3 only). The two series overlap from 2019 Q1 but are not merged. Rates as published, rounded here to one decimal; missing quarters are left blank, not interpolated. Weights adjusted to the 2025 revision of the population estimates and projections. The survey excludes the departments of Boquerón and Alto Paraguay, indigenous communities and collective dwellings.

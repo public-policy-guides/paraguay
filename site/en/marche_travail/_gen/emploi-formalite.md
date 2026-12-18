@@ -4,7 +4,7 @@
 
 ## Chart
 
-![Formal employment outside agriculture, total and two occupational categories, Paraguay, by quarter, 2017 Q1-2026 Q2 (% of employed persons outside agriculture in each category, INE definition)](_gen/emploi-formalite.png){#fig-emploi-formalite}
+![Formal employment outside agriculture, total and two occupational categories, Paraguay, by quarter, 2017 Q1-2026 Q3 (% of employed persons outside agriculture in each category, INE definition)](_gen/emploi-formalite.png){#fig-emploi-formalite}
 
 ## Data
 
@@ -48,9 +48,10 @@
 | 2025 Q4 | 40.4 | 43.8 | 21.5 |
 | 2026 Q1 | 40.1 | 43.4 | 22.5 |
 | 2026 Q2 | 38.3 | 43.1 | 20.3 |
+| 2026 Q3 | 43.1 | 46.0 | 23.8 |
 
 :::
 
-Source: Instituto Nacional de Estadística, EPHC, Cuadro N° 14 “Población ocupada por año y ocupación formal no agropecuaria, según categoría ocupacional en la ocupación principal. Año 2017-2026”, column “%” of formal employed persons [@ine-ephc-ocupados-formales-2017-2026].
+Source: Instituto Nacional de Estadística, EPHC, Cuadro N° 14 “Población ocupada por año y ocupación formal no agropecuaria, según categoría ocupacional en la ocupación principal. Año 2017-2026”, column “%” of formal employed persons [@ine-ephc-ocupados-formales-2017-2026]. Third quarter of 2026: same Cuadro in the INE's “Anexo EPHC 2017-2026” [@ine-ephc-anexo-2017-2026-t3].
 
 Note: survey family (INE, continuous household survey, quarterly); INE definition: “Son ocupados formales los asalariados que cotizan al sistema de jubilación y pensión y los trabajadores independientes que están inscriptos en el Registro Único de Contribuyentes” (@sec-emploi-informalite-definition); employment outside agriculture, main occupation; the table gives no age limit and no breakdown by sex. Percentages as published, rounded here to one decimal; the INE does not publish the informal share in this table and it is not computed here. Excludes the departments of Boquerón and Alto Paraguay, indigenous communities, collective dwellings and persons employed in economic units abroad; weights adjusted to the 2025 revision of the population estimates and projections.

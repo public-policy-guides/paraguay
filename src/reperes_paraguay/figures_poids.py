@@ -321,15 +321,15 @@ FIGURES = [
     ),
     Figure(
         slug="emploi-chomage", volume="marche_travail", csv=CSV_EMPLOI, prefixe="",
-        titre={"en": "Unemployment rate by sex, Paraguay, by quarter, 2017 Q1-2026 Q2 (% of the labour force, INE, EPHC)",
-               "es": "Tasa de desocupación por sexo, Paraguay, por trimestre, 2017 T1-2026 T2 (% de la fuerza de trabajo, INE, EPHC)"},
+        titre={"en": "Unemployment rate by sex, Paraguay, by quarter, 2017 Q1-2026 Q3 (% of the labour force, INE, EPHC)",
+               "es": "Tasa de desocupación por sexo, Paraguay, por trimestre, 2017 T1-2026 T3 (% de la fuerza de trabajo, INE, EPHC)"},
         colonnes=[
             Colonne("ephc.tasa_desocupacion", {"en": "Total (%)", "es": "Total (%)"}, 1),
             Colonne("ephc.tasa_desocupacion_hombres", {"en": "Men (%)", "es": "Hombres (%)"}, 1),
             Colonne("ephc.tasa_desocupacion_mujeres", {"en": "Women (%)", "es": "Mujeres (%)"}, 1),
         ],
-        source={"en": "Instituto Nacional de Estadística, EPHC, Cuadro N° 1 “Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026”, block “Total país” [@ine-ephc-tasas-2017-2026].",
-                "es": "Instituto Nacional de Estadística, EPHC, Cuadro N° 1 «Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026», bloque «Total país» [@ine-ephc-tasas-2017-2026]."},
+        source={"en": "Instituto Nacional de Estadística, EPHC, Cuadro N° 1 “Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026”, block “Total país” [@ine-ephc-tasas-2017-2026]. Third quarter of 2026: same Cuadro in the INE's “Anexo EPHC 2017-2026” [@ine-ephc-anexo-2017-2026-t3].",
+                "es": "Instituto Nacional de Estadística, EPHC, Cuadro N° 1 «Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026», bloque «Total país» [@ine-ephc-tasas-2017-2026]. Tercer trimestre de 2026: mismo Cuadro en el «Anexo EPHC 2017-2026» del INE [@ine-ephc-anexo-2017-2026-t3]."},
         note={"en": "survey family (INE, continuous household survey, quarterly); rates as published, rounded here to one decimal; weights adjusted to the 2025 revision of the population estimates and projections. The survey excludes the departments of Boquerón and Alto Paraguay, indigenous communities and collective dwellings. For the quarters marked (*) by the INE (2018 Q1 and Q3, 2020 Q2, 2025 Q3, 2026 Q1), non-respondents are not included in the working-age population.",
               "es": "familia de las encuestas (INE, encuesta continua de hogares, trimestral); tasas tal como se publican, redondeadas aquí a un decimal; factores de ponderación ajustados a la revisión 2025 de las estimaciones y proyecciones de población. La encuesta excluye los departamentos de Boquerón y Alto Paraguay, las comunidades indígenas y las viviendas colectivas. En los trimestres marcados (*) por el INE (2018 T1 y T3, 2020 T2, 2025 T3, 2026 T1), los no respondentes no se incluyen en la población en edad de trabajar."},
         trace="trimestres",
@@ -340,14 +340,14 @@ FIGURES = [
     ),
     Figure(
         slug="emploi-activite", volume="marche_travail", csv=CSV_EMPLOI, prefixe="",
-        titre={"en": "Labour force participation rate and employment rate, Paraguay, by quarter, 2017 Q1-2026 Q2 (% of the population aged 15 and over, INE, EPHC)",
-               "es": "Tasa de la fuerza de trabajo y tasa de ocupación, Paraguay, por trimestre, 2017 T1-2026 T2 (% de la población de 15 años y más, INE, EPHC)"},
+        titre={"en": "Labour force participation rate and employment rate, Paraguay, by quarter, 2017 Q1-2026 Q3 (% of the population aged 15 and over, INE, EPHC)",
+               "es": "Tasa de la fuerza de trabajo y tasa de ocupación, Paraguay, por trimestre, 2017 T1-2026 T3 (% de la población de 15 años y más, INE, EPHC)"},
         colonnes=[
             Colonne("ephc.tasa_fuerza_trabajo", {"en": "Labour force participation rate (%)", "es": "Tasa de la fuerza de trabajo (%)"}, 1),
             Colonne("ephc.tasa_ocupacion", {"en": "Employment rate (%)", "es": "Tasa de ocupación (%)"}, 1),
         ],
-        source={"en": "Instituto Nacional de Estadística, EPHC, Cuadro N° 1 “Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026”, block “Total país” [@ine-ephc-tasas-2017-2026].",
-                "es": "Instituto Nacional de Estadística, EPHC, Cuadro N° 1 «Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026», bloque «Total país» [@ine-ephc-tasas-2017-2026]."},
+        source={"en": "Instituto Nacional de Estadística, EPHC, Cuadro N° 1 “Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026”, block “Total país” [@ine-ephc-tasas-2017-2026]. Third quarter of 2026: same Cuadro in the INE's “Anexo EPHC 2017-2026” [@ine-ephc-anexo-2017-2026-t3].",
+                "es": "Instituto Nacional de Estadística, EPHC, Cuadro N° 1 «Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026», bloque «Total país» [@ine-ephc-tasas-2017-2026]. Tercer trimestre de 2026: mismo Cuadro en el «Anexo EPHC 2017-2026» del INE [@ine-ephc-anexo-2017-2026-t3]."},
         note={"en": "survey family (INE, continuous household survey, quarterly); rates as published, rounded here to one decimal; both rates relate to the population aged 15 and over; weights adjusted to the 2025 revision of the population estimates and projections. The survey excludes the departments of Boquerón and Alto Paraguay, indigenous communities and collective dwellings. For the quarters marked (*) by the INE (2018 Q1 and Q3, 2020 Q2, 2025 Q3, 2026 Q1), non-respondents are not included in the working-age population.",
               "es": "familia de las encuestas (INE, encuesta continua de hogares, trimestral); tasas tal como se publican, redondeadas aquí a un decimal; ambas tasas se refieren a la población de 15 años y más; factores de ponderación ajustados a la revisión 2025 de las estimaciones y proyecciones de población. La encuesta excluye los departamentos de Boquerón y Alto Paraguay, las comunidades indígenas y las viviendas colectivas. En los trimestres marcados (*) por el INE (2018 T1 y T3, 2020 T2, 2025 T3, 2026 T1), los no respondentes no se incluyen en la población en edad de trabajar."},
         trace="trimestres",
@@ -359,9 +359,9 @@ FIGURES = [
     Figure(
         slug="emploi-subocupacion", volume="marche_travail", csv=CSV_EMPLOI, prefixe="",
         titre={"en": "Time-related underemployment (visible underemployment), Paraguay, by quarter, "
-                     "2017 Q1-2026 Q2 (% of the labour force, INE, EPHC, two definitions)",
+                     "2017 Q1-2026 Q3 (% of the labour force, INE, EPHC, two definitions)",
                "es": "Subocupación por insuficiencia de tiempo de trabajo (subocupación visible), "
-                     "Paraguay, por trimestre, 2017 T1-2026 T2 (% de la fuerza de trabajo, INE, EPHC, "
+                     "Paraguay, por trimestre, 2017 T1-2026 T3 (% de la fuerza de trabajo, INE, EPHC, "
                      "dos definiciones)"},
         colonnes=[
             Colonne("ephc.tasa_subocupacion_nota3", {"en": "Series of note 3/ (%)", "es": "Serie de la nota 3/ (%)"}, 1),
@@ -369,17 +369,17 @@ FIGURES = [
         ],
         source={"en": "Instituto Nacional de Estadística, EPHC, Cuadro N° 1 “Tasa de la Fuerza de "
                       "Trabajo, Ocupación, Desocupación…, Año 2017-2026”, block “Total país” "
-                      "[@ine-ephc-tasas-2017-2026].",
+                      "[@ine-ephc-tasas-2017-2026]. Third quarter of 2026: same Cuadro in the INE's “Anexo EPHC 2017-2026” [@ine-ephc-anexo-2017-2026-t3].",
                 "es": "Instituto Nacional de Estadística, EPHC, Cuadro N° 1 «Tasa de la Fuerza de "
                       "Trabajo, Ocupación, Desocupación…, Año 2017-2026», bloque «Total país» "
-                      "[@ine-ephc-tasas-2017-2026]."},
+                      "[@ine-ephc-tasas-2017-2026]. Tercer trimestre de 2026: mismo Cuadro en el «Anexo EPHC 2017-2026» del INE [@ine-ephc-anexo-2017-2026-t3]."},
         note={"en": "survey family (INE, continuous household survey, quarterly); the Cuadro carries two "
                     "versions of this rate, shown here as two series never joined to one "
                     "another. Note 3/ of the Cuadro: “Las cifras son comparables con los demás trimestres "
-                    "menos con el 2do trim 2020” (2017 Q1-2026 Q2, missing the second quarter of 2020). "
+                    "menos con el 2do trim 2020” (2017 Q1-2026 Q3, missing the second quarter of 2020). "
                     "Note 2/: “Las cifras fueron recalculadas en función a la ocupación principal, dados "
                     "los ajustes en el cuestionario y no se investigaron horas en otras ocupaciones”, a "
-                    "recalculation the INE applies “a partir del año 2019” (2019 Q1-2026 Q2 only). The "
+                    "recalculation the INE applies “a partir del año 2019” (2019 Q1-2026 Q3 only). The "
                     "two series overlap from 2019 Q1 but are not merged. Rates as published, rounded here "
                     "to one decimal; missing quarters are left blank, not interpolated. Weights adjusted "
                     "to the 2025 revision of the population estimates and projections. The survey "
@@ -388,11 +388,11 @@ FIGURES = [
               "es": "familia de las encuestas (INE, encuesta continua de hogares, trimestral); el Cuadro "
                     "trae dos versiones de esta tasa, mostradas aquí como dos series que "
                     "nunca se empalman entre sí. Nota 3/ del Cuadro: «Las cifras son comparables con los "
-                    "demás trimestres menos con el 2do trim 2020» (2017 T1-2026 T2, sin el segundo "
+                    "demás trimestres menos con el 2do trim 2020» (2017 T1-2026 T3, sin el segundo "
                     "trimestre de 2020). Nota 2/: «Las cifras fueron recalculadas en función a la "
                     "ocupación principal, dados los ajustes en el cuestionario y no se investigaron horas "
                     "en otras ocupaciones», recalculación que el INE aplica «a partir del año 2019» (2019 "
-                    "T1-2026 T2 únicamente). Las dos series se superponen desde 2019 T1 pero no se "
+                    "T1-2026 T3 únicamente). Las dos series se superponen desde 2019 T1 pero no se "
                     "combinan. Tasas tal como se publican, redondeadas aquí a un decimal; los trimestres "
                     "faltantes se dejan en blanco, sin interpolar. Factores de ponderación ajustados a la "
                     "revisión 2025 de las estimaciones y proyecciones de población. La encuesta excluye "
@@ -408,15 +408,15 @@ FIGURES = [
     ),
     Figure(
         slug="emploi-formalite", volume="marche_travail", csv=CSV_EMPLOI, prefixe="",
-        titre={"en": "Formal employment outside agriculture, total and two occupational categories, Paraguay, by quarter, 2017 Q1-2026 Q2 (% of employed persons outside agriculture in each category, INE definition)",
-               "es": "Ocupación formal no agropecuaria, total y dos categorías ocupacionales, Paraguay, por trimestre, 2017 T1-2026 T2 (% de los ocupados no agropecuarios de cada categoría, definición del INE)"},
+        titre={"en": "Formal employment outside agriculture, total and two occupational categories, Paraguay, by quarter, 2017 Q1-2026 Q3 (% of employed persons outside agriculture in each category, INE definition)",
+               "es": "Ocupación formal no agropecuaria, total y dos categorías ocupacionales, Paraguay, por trimestre, 2017 T1-2026 T3 (% de los ocupados no agropecuarios de cada categoría, definición del INE)"},
         colonnes=[
             Colonne("ephc.formalidad_no_agro", {"en": "Total (%)", "es": "Total (%)"}, 1),
             Colonne("ephc.formalidad_no_agro_privado", {"en": "Private-sector employees (%)", "es": "Empleados/obreros privados (%)"}, 1),
             Colonne("ephc.formalidad_no_agro_cuenta_propia", {"en": "Own-account workers (%)", "es": "Trabajadores por cuenta propia (%)"}, 1),
         ],
-        source={"en": "Instituto Nacional de Estadística, EPHC, Cuadro N° 14 “Población ocupada por año y ocupación formal no agropecuaria, según categoría ocupacional en la ocupación principal. Año 2017-2026”, column “%” of formal employed persons [@ine-ephc-ocupados-formales-2017-2026].",
-                "es": "Instituto Nacional de Estadística, EPHC, Cuadro N° 14 «Población ocupada por año y ocupación formal no agropecuaria, según categoría ocupacional en la ocupación principal. Año 2017-2026», columna «%» de los ocupados formales [@ine-ephc-ocupados-formales-2017-2026]."},
+        source={"en": "Instituto Nacional de Estadística, EPHC, Cuadro N° 14 “Población ocupada por año y ocupación formal no agropecuaria, según categoría ocupacional en la ocupación principal. Año 2017-2026”, column “%” of formal employed persons [@ine-ephc-ocupados-formales-2017-2026]. Third quarter of 2026: same Cuadro in the INE's “Anexo EPHC 2017-2026” [@ine-ephc-anexo-2017-2026-t3].",
+                "es": "Instituto Nacional de Estadística, EPHC, Cuadro N° 14 «Población ocupada por año y ocupación formal no agropecuaria, según categoría ocupacional en la ocupación principal. Año 2017-2026», columna «%» de los ocupados formales [@ine-ephc-ocupados-formales-2017-2026]. Tercer trimestre de 2026: mismo Cuadro en el «Anexo EPHC 2017-2026» del INE [@ine-ephc-anexo-2017-2026-t3]."},
         note={"en": "survey family (INE, continuous household survey, quarterly); INE definition: “Son ocupados formales los asalariados que cotizan al sistema de jubilación y pensión y los trabajadores independientes que están inscriptos en el Registro Único de Contribuyentes” (@sec-emploi-informalite-definition); employment outside agriculture, main occupation; the table gives no age limit and no breakdown by sex. Percentages as published, rounded here to one decimal; the INE does not publish the informal share in this table and it is not computed here. Excludes the departments of Boquerón and Alto Paraguay, indigenous communities, collective dwellings and persons employed in economic units abroad; weights adjusted to the 2025 revision of the population estimates and projections.",
               "es": "familia de las encuestas (INE, encuesta continua de hogares, trimestral); definición del INE: «Son ocupados formales los asalariados que cotizan al sistema de jubilación y pensión y los trabajadores independientes que están inscriptos en el Registro Único de Contribuyentes» (@sec-emploi-informalite-definition); ocupación no agropecuaria, ocupación principal; el cuadro no indica límite de edad ni desagrega por sexo. Porcentajes tal como se publican, redondeados aquí a un decimal; el INE no publica la proporción de informales en este cuadro y no se calcula aquí. Excluye los departamentos de Boquerón y Alto Paraguay, las comunidades indígenas, las viviendas colectivas y los ocupados en unidades económicas fuera del país; factores de ponderación ajustados a la revisión 2025 de las estimaciones y proyecciones de población."},
         trace="trimestres",

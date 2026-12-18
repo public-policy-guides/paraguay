@@ -1988,5 +1988,54 @@
    ]
   },
   "note": "Fichiers .xls du dossier assets/documento/318 (3_…años de estudio, 7_…tamaño de la empresa, 8_…rama de actividad), copies Wayback 20260717221440-41 ; sha256 5d18499a… (Cuadro 3), 05f26ccd… (Cuadro 7), 37c25bf2… (Cuadro 8)."
+ },
+ {
+  "id": "ine-ephc-anexo-2017-2026-t3",
+  "type": "dataset",
+  "title": "Anexo EPHC 2017-2026 (Cuadros N° 1 a 15), Encuesta Permanente de Hogares Continua, tercer trimestre 2026",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Principales resultados EPHC tercer trimestre 2026",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/Publicaciones/Biblioteca/documento/344/Anexo_EPHC_2017-2026.xlsx",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     20
+    ]
+   ]
+  },
+  "note": "Classeur de la publication INE codec=344 ; lu sous forme de conversion texte (r.jina.ai), le fichier n'étant ni archivé ni joignable d'ici ; Cuadros 1 et 14, trimestre 2026-T3 ; trimestres communs identiques à 1. Tasas.xlsx et 14. Ocupados Formales.xlsx à l'arrondi"
+ },
+ {
+  "id": "ine-ephc-boletin-t3-2026",
+  "type": "report",
+  "title": "Boletín trimestral. Encuesta Permanente de Hogares Continua (EPHC), 3er trimestre 2026",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/Publicaciones/Biblioteca/documento/344/Boletin%20trimestral_EPHC_3er%20Trimestre%202026.pdf",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     20
+    ]
+   ]
+  },
+  "note": "Publication INE codec=344 ; lu sous forme de conversion texte (r.jina.ai)"
  }
 ]
