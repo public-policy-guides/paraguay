@@ -2,7 +2,7 @@
 
 <!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte (docs/notes/marche_travail-emploi-plan.yml). Le rédacteur ne remplit que les marqueurs PROSE. -->
 
-<!-- Figures : fig-emploi-chomage et fig-emploi-informalite sont engendrées par reperes_paraguay.figures_poids depuis data/series/emploi.csv (relevé : reperes_paraguay.releve_emploi, tableaux INE). -->
+<!-- Figures : fig-emploi-chomage, fig-emploi-activite et fig-emploi-informalite sont engendrées par reperes_paraguay.figures_poids depuis data/series/emploi.csv (relevé : reperes_paraguay.releve_emploi, tableaux INE). -->
 
 ```{python}
 #| echo: false
@@ -72,7 +72,11 @@ La desocupación es más alta entre las mujeres que entre los hombres en todos l
 
 {{< include _gen/emploi-chomage.md >}}
 
-<!-- TODO (données) taux d'occupation et d'activité trimestriels relevés dans data/series/emploi.csv (ephc.tasa_ocupacion, ephc.tasa_fuerza_trabajo) : figure à décider ; sous-emploi (deux définitions, notes 2/ et 3/ du Cuadro 1) non relevé -->
+El mismo cuadro da la tasa de la fuerza de trabajo y la tasa de ocupación, ambas en proporción de la población de 15 años y más (@fig-emploi-activite) [@ine-ephc-tasas-2017-2026]. Entre 2017 y 2019, la tasa de la fuerza de trabajo osciló entre el 69,6 y el 73,1 %, y la tasa de ocupación entre el 65,3 y el 68,7 %. El segundo trimestre de 2020 se aparta del resto: la fuerza de trabajo bajó al 66,4 % y la ocupación al 61,4 %, los valores más bajos de la serie, antes de volver a su nivel anterior a partir del cuarto trimestre de 2020. Ambas tasas alcanzaron sus valores más altos en el cuarto trimestre de 2025, el 73,4 y el 70,8 %, y se situaron en el 72,7 y el 69,7 % en el segundo trimestre de 2026. La diferencia entre hombres y mujeres es amplia: en el cuarto trimestre de 2025, el 83,7 % de los hombres y el 63,1 % de las mujeres de 15 años y más formaban parte de la fuerza de trabajo, frente al 82,2 y el 56,9 % en el primer trimestre de 2017.
+
+{{< include _gen/emploi-activite.md >}}
+
+<!-- TODO (données) sous-emploi (deux définitions, notes 2/ et 3/ du Cuadro 1, rupture 2019) non relevé -->
 
 <!-- TODO (documentaliste) notice INE 3102 (T3 2026) et résumé EPHC 3er trimestre 2026 : taux d'activité, d'occupation, chômage, sous-emploi (Wayback en échec ; rejouer sous VPN) ; valeurs T3 2025 (notice 2668, extrait seulement) et T3 2026 (presse) à ne publier qu'après lecture de la page INE -->
 
@@ -160,6 +164,6 @@ La encuesta da así la proporción de asalariados que aportan solo de manera ind
 
 ## En el largo plazo {#sec-emploi-longue-periode}
 
-Las cifras del mercado de trabajo de este capítulo abarcan solo de 2023 a 2025 (@sec-emploi-emploi-chomage, @sec-emploi-informalite). No se presenta ninguna serie más larga: ni la EPHC anterior a 2022, ni las series que los organismos internacionales compilan con sus propios métodos. Cada una tendrá su propia subsección, por familia y por fuente —la encuesta del INE por un lado, los informes externos como los de la OIT por el otro—, una vez reunidas las series y documentadas sus rupturas de método.
+Las cifras del mercado de trabajo de este capítulo comienzan en 2017 para las tasas trimestrales y en 2022 para la informalidad (@sec-emploi-emploi-chomage, @sec-emploi-informalite). No se presenta ninguna serie más larga: ni la EPHC anterior a 2017, ni las series que los organismos internacionales compilan con sus propios métodos. Cada una tendrá su propia subsección, por familia y por fuente —la encuesta del INE por un lado, los informes externos como los de la OIT por el otro—, una vez reunidas las series y documentadas sus rupturas de método.
 
 <!-- TODO (documentaliste) ILOSTAT (profil PRY), CEPALSTAT, BCP : séries d'emploi et de chômage, ruptures de méthode de l'EPHC (passage à l'enquête continue) -->

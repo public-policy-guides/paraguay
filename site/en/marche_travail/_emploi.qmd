@@ -2,7 +2,7 @@
 
 <!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte (docs/notes/marche_travail-emploi-plan.yml). Le rédacteur ne remplit que les marqueurs PROSE. -->
 
-<!-- Figures : fig-emploi-chomage et fig-emploi-informalite sont engendrées par reperes_paraguay.figures_poids depuis data/series/emploi.csv (relevé : reperes_paraguay.releve_emploi, tableaux INE). -->
+<!-- Figures : fig-emploi-chomage, fig-emploi-activite et fig-emploi-informalite sont engendrées par reperes_paraguay.figures_poids depuis data/series/emploi.csv (relevé : reperes_paraguay.releve_emploi, tableaux INE). -->
 
 ```{python}
 #| echo: false
@@ -72,7 +72,11 @@ Unemployment is higher among women than among men in every quarter but one (the 
 
 {{< include _gen/emploi-chomage.md >}}
 
-<!-- TODO (données) taux d'occupation et d'activité trimestriels relevés dans data/series/emploi.csv (ephc.tasa_ocupacion, ephc.tasa_fuerza_trabajo) : figure à décider ; sous-emploi (deux définitions, notes 2/ et 3/ du Cuadro 1) non relevé -->
+The same table gives the labour force participation rate and the employment rate, both as a share of the population aged 15 and over (@fig-emploi-activite) [@ine-ephc-tasas-2017-2026]. Between 2017 and 2019 the participation rate ranged from 69.6 to 73.1 % and the employment rate from 65.3 to 68.7 %. The second quarter of 2020 stands apart: participation fell to 66.4 % and employment to 61.4 %, the lowest values of the series, before returning to their earlier level from the fourth quarter of 2020. Both rates reached their highest values in the fourth quarter of 2025, 73.4 and 70.8 %, and stood at 72.7 and 69.7 % in the second quarter of 2026. The difference between men and women is wide: in the fourth quarter of 2025, 83.7 % of men and 63.1 % of women aged 15 and over were in the labour force, against 82.2 and 56.9 % in the first quarter of 2017.
+
+{{< include _gen/emploi-activite.md >}}
+
+<!-- TODO (données) sous-emploi (deux définitions, notes 2/ et 3/ du Cuadro 1, rupture 2019) non relevé -->
 
 <!-- TODO (documentaliste) notice INE 3102 (T3 2026) et résumé EPHC 3er trimestre 2026 : taux d'activité, d'occupation, chômage, sous-emploi (Wayback en échec ; rejouer sous VPN) ; valeurs T3 2025 (notice 2668, extrait seulement) et T3 2026 (presse) à ne publier qu'après lecture de la page INE -->
 
@@ -160,6 +164,6 @@ The survey thus gives the share of wage earners who contribute only indirectly, 
 
 ## Over the long period {#sec-emploi-longue-periode}
 
-The labour-market figures of this chapter cover 2023 to 2025 only (@sec-emploi-emploi-chomage, @sec-emploi-informalite). No longer series is presented: neither the EPHC before 2022, nor the series that international organisations compile with their own methods. Each will be given its own subsection, by family and by source — the INE's survey on the one hand, external reports such as those of the ILO on the other — once the series are collected and their breaks of method documented.
+The labour-market figures of this chapter start in 2017 for the quarterly rates and in 2022 for informality (@sec-emploi-emploi-chomage, @sec-emploi-informalite). No longer series is presented: neither the EPHC before 2017, nor the series that international organisations compile with their own methods. Each will be given its own subsection, by family and by source — the INE's survey on the one hand, external reports such as those of the ILO on the other — once the series are collected and their breaks of method documented.
 
 <!-- TODO (documentaliste) ILOSTAT (profil PRY), CEPALSTAT, BCP : séries d'emploi et de chômage, ruptures de méthode de l'EPHC (passage à l'enquête continue) -->

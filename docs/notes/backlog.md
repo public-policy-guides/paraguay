@@ -437,7 +437,7 @@
       `fig-emploi-informalite` (2022-2025) ; `figures_poids` gère les périodes « AAAA-Tn » (tracé « trimestres ») ;
       prose en + es (deux paragraphes + une phrase) ; 2 clés de références ; `test_emploi_releve` (concordance avec
       les notices INE, identité occupation = activité × (1 − chômage)). BILAN OK ; site re-rendu.
-      Suites : [ ] figure ou tableau occupation/activité trimestriels (déjà relevés) ; [ ] sous-emploi (deux
+      Suites : [x] figure `fig-emploi-activite` (taux d'activité et d'occupation trimestriels, 18e session, en + es, prose + correction de la phrase « 2023 à 2025 » de @sec-emploi-longue-periode) ; [ ] sous-emploi (deux
       définitions, notes 2/ et 3/ du Cuadro 1, rupture 2019) ; [ ] mesure trimestrielle de la formalité (Cuadro 14,
       % formels publiés ; l'informel = complément, calcul à décider) → ligne « quarterly » de tbl-emploi-mesures ;
       [ ] autres tableaux de la page Empleo (informalité par âge, catégorie, revenu 2022-2025 : `tbl-emploi-qui`
