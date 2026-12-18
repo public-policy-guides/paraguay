@@ -253,7 +253,12 @@
         Tekoporã ; bénéficiaires et dépenses (MDS, MEF, IPS) ; fiches PREST-MEF-1, PREST-PAM-MONTANT, PREST-TEK-MANUAL.
       - [ ] Futurs : autres caisses de retraite ; Hambre Cero ; tarif social ANDE ; chapitre pauvreté.
 - [ ] Courriel à Ernesto : brouillon `~/[privé]/brouillons/2026-12-18-1-ernesto-rodriguez-micropar.txt`
-      ([retiré] créée) ; [À COMPLÉTER] liens guide, modèle, app, données ; envoi = humain.
+      ([retiré] créée) ; [À COMPLÉTER] liens guide, modèle, app, données ; envoi = humain. **Version de
+      référence** (décision du 2026-12-18) : celle de [privé] ; puce « Legal references » (erreurs du
+      rapport du 27-03) ajoutée ; `docs/notes/micropar-reponse-brouillon.md` marqué REMPLACÉ, plus tenu. **Déposé dans [messagerie]** le 2026-12-18 (API,
+      brouillon [retiré], fil [retiré], À Ernesto, Cc [retiré]), NON envoyé : avant envoi, remplir les
+      [À COMPLÉTER] et revoir « apologies for the slow reply » ([retiré] a déjà répondu brièvement le 16-12 ; [retiré] a
+      demandé le 12-12 où trouver le code de MICROPAR). En cas de nouvelle version : `--remplacer`.
 - [ ] (8e session) Microdonnées annuelles EPHC 2024-2025 : ine.gov.py (168.90.177.189) **filtre https par pays** :
       443 joignable d'Espagne et des États-Unis (check-host.net), hors délai de TN, FR ([serveur]), NL, SE, SI, RU, IR ;
       port 80 → 302 vers https. Voies : VPN sortant ES/US ; GitHub Actions (runners US, décision) ; Ernesto. Dans le .eml MICROPAR (fil depuis déc. 2025), les
