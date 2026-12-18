@@ -196,6 +196,6 @@ A longer series, in guaraníes and at constant prices, would allow these figures
 
 <!-- TODO (documentaliste) série longue DGJP (rapports annuels) et étude actuarielle MEF 2024 -->
 
-## Base législative {.unnumbered}
+## Legal basis {.unnumbered}
 
 {{< include _gen/cf-base-legislative.md >}}

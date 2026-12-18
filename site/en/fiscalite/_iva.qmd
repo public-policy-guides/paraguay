@@ -9,7 +9,7 @@ The value added tax, the *[Impuesto al Valor Agregado](#g-iva)* (IVA), is Paragu
 The IVA is the largest of the taxes collected by the tax administration: it yielded between 50.6 % (2022) and 53.8 % (2023) of the taxes collected by the tax administration over 2022-2025 [@mef_ifp_2024, p. 22; @mef_ifp_2025, p. 26]. Its history is marked by three breaks: its creation by the 1991 tax reform, applied from [1992](#r-iva-1992); the introduction of the reduced rate of 5 % in [2004](#r-iva-2004); and its re-enactment, with the same two-rate architecture, in the tax-modernisation law in force since [1 January 2020](#r-iva-2020).
 
 ::: {.callout-note title="How dates are read in this chapter"}
-Each break is dated by the moment its text takes effect, when that moment is known. For [1992](#r-iva-1992), the date is that of the general entry into force of the 1991 tax reform (11 January 1992), not that of the first actual collection of the IVA, which is not established. For [2004](#r-iva-2004), the year is that of Ley 2421/2004; its exact date of promulgation remains to be confirmed. For [2020](#r-iva-2020), the date is 1 January 2020, set by the implementing decree [@decreto3107_2019, art. 4].
+Each break is dated by the moment its text takes effect, when that moment is known. For [1992](#r-iva-1992), the date is that of the general entry into force of the 1991 tax reform (11 January 1992), not that of the first actual collection of the IVA, which is not established. For [2004](#r-iva-2004), the year is that of Ley 2421/2004, promulgated on [5 July 2004]{.insecable} and published on [7 July 2004]{.insecable} [@ley2421_2004]. For [2020](#r-iva-2020), the date is 1 January 2020, set by the implementing decree [@decreto3107_2019, art. 4].
 :::
 
 {{< include _gen/iva-vue-ensemble-reformes.md >}}
@@ -33,11 +33,11 @@ The IVA was born of the general tax reform of 1991, Ley 125 *Que establece el nu
 
 <!-- RECHERCHE iva-decreto-ley-5-1952 : objet et taux des impôts du Decreto-Ley 5/1952 remplacés par la Ley 125 (voir docs/notes/fiscalite-iva-note.md §1.5 et §4 ; fiche à créer au §5) -->
 
-Article 77 of Ley 125 creates “un impuesto que se denominará Impuesto al Valor Agregado” [@ley125_1991, art. 77]. Its original article 91 set the rate in two stages: “La tasa del impuesto será del 8 % (ocho por ciento). A partir de la derogación legal del impuesto a los Actos y Documentos prevista en el último párrafo del Art. 128 de la presente Ley, la tasa quedará establecida en el 10 %” [@ley125_1991, art. 91]. The rate of 8 % was thus a transitional rate, tied to the survival of a tax on acts and documents; the law already designated 10 % as the rate of the tax once that other tax was repealed. The tax provisions of the reform took effect on [11 January 1992]{.insecable}, and the law allowed the executive branch to suspend them during 1992 [@ley125_1991, art. 253]. The date from which the IVA was actually collected, and the date on which the rate moved from 8 % to 10 %, are not established in the texts identified. The rate of 10 % is therefore dated here only from 2004, when Ley 2421 confirms it as the general rate (@sec-iva-reforme-2004). That law replaces article 91 in full, so that the rate of 8 % disappears from the text; it also rewrites article 128 and provides that numerals 26 and 27 of the tax on acts and documents are “automáticamente derogados” three years after it takes effect [@ley2421_2004, arts. 6, 43; @mef_comparacion_ley125_ley2421, pp. 32, 34, 60].
+Article 77 of Ley 125 creates “un impuesto que se denominará Impuesto al Valor Agregado” [@ley125_1991, art. 77]. Its original article 91 set the rate in two stages: “La tasa del impuesto será del 8 % (ocho por ciento). A partir de la derogación legal del impuesto a los Actos y Documentos prevista en el último párrafo del Art. 128 de la presente Ley, la tasa quedará establecida en el 10 %” [@ley125_1991, art. 91]. The rate of 8 % was thus a transitional rate, tied to the survival of a tax on acts and documents. The same law set the end of that tax: apart from items 25 to 27 and 34, the taxes on acts and documents “quedarán derogados a los dos años contados a partir de la vigencia del Impuesto al Valor Agregado” [@ley125_1991, art. 128]. The move to 10 % therefore called for no further law: the rate became 10 % automatically, two years after the IVA took effect. The tax provisions of the reform took effect on [11 January 1992]{.insecable}, but the law allowed the executive branch to “dejar en suspenso la vigencia de todos, alguno o algunos de los tributos” during 1992 [@ley125_1991, art. 253]. The date on which the IVA actually took effect, and with it the date of the move to 10 %, thus depend on an act of the executive branch that is not identified here. The rate of 10 % is established by text at the latest in 2004, when Ley 2421 confirms it as the general rate (@sec-iva-reforme-2004). That law replaces article 91 in full, so that the rate of 8 % disappears from the text; it also rewrites article 128 and provides that numerals 26 and 27 of the tax on acts and documents are “automáticamente derogados” three years after it takes effect [@ley2421_2004, arts. 6, 43; @mef_comparacion_ley125_ley2421, pp. 32, 34, 60].
 
-<!-- RECHERCHE iva-ley125-vigencia-taux : date effective d'application de l'IVA en 1992 et du passage 8 % → 10 % (voir docs/notes/fiscalite-iva-note.md §5) -->
+<!-- RECHERCHE iva-ley125-vigencia-taux : date effective d'application de l'IVA en 1992 et du passage 8 % → 10 % (voir docs/notes/fiscalite-iva-note.md §5 et docs/notes/recherches-lot-e.md Q1) -->
 
-<!-- TODO (documentaliste) date effective d'application de l'IVA (1992 ?) et du passage 8 % → 10 % (abrogation de l'impuesto a los actos y documentos, art. 128 de la Ley 125) -->
+<!-- TODO (documentaliste) décret de mise en vigueur ou de suspension de l'IVA (art. 253, 1992) et Gaceta 1992-1995 : date effective de l'IVA, donc du 10 % (vigencia + 2 ans, art. 128). NV : BBC Mundo (21-09-2023) écrit que le 10 % s'applique « dos años más tarde » ; doctrine « El IVA en el Paraguay » (Seqüência 32) non lue. Ne pas écrire d'année avant pièce. -->
 
 <!-- TODO (documentaliste) Ley 125 : contribuables et exonérations d'origine ; contexte (exposé des motifs, presse 1991) -->
 
@@ -78,7 +78,7 @@ Because each firm deducts the tax it has paid on its inputs, the IVA is neutral 
 
 Since its creation, the IVA has undergone two major reforms. In [2004](#r-iva-2004), Ley 2421 rewrote the IVA articles of the 1991 law and created the reduced rate of 5 % [@ley2421_2004, art. 6]. In [2020](#r-iva-2020), Ley 6380/2019 repealed Book III of the 1991 law and re-enacted the tax in full [@ley6380_2019, art. 153]. Each reform is set out below with what it changes, before and after.
 
-**Between 1992 and 2004**, no text amending the IVA is identified here: the structure of the 1991 law, with its single rate, is the one that the 2004 reform rewrites. **Between 2004 and 2020**, the IVA kept the structure of 2004; the implementing decree of 2019 repealed the earlier Decreto 1030/2013 [@decreto3107_2019, art. 2]. No text identified here shows the executive branch using the power, granted in 2004, to raise some 5 % rates (@sec-iva-reforme-2004).
+**Between 1992 and 2004**, no text amending the IVA is identified here: the structure of the 1991 law, with its single general rate (8 %, then 10 %), is the one that the 2004 reform rewrites. **Between 2004 and 2020**, the IVA kept the structure of 2004; the implementing decree of 2019 repealed the earlier Decreto 1030/2013 [@decreto3107_2019, art. 2]. No text identified here shows the executive branch using the power, granted in 2004, to raise some 5 % rates (@sec-iva-reforme-2004).
 
 <!-- TODO (documentaliste) textes modifiant l'IVA entre 1992 et 2004 ; décrets d'application de la Ley 2421 (2004-2019) -->
 
@@ -88,7 +88,7 @@ Since its creation, the IVA has undergone two major reforms. In [2004](#r-iva-20
 
 ### 2004: a reduced rate of 5 % {#sec-iva-reforme-2004}
 
-In [2004](#r-iva-2004), Congress passed Ley 2421 *De reordenamiento administrativo y de adecuación fiscal*, whose title is the only statement of its purpose cited here [@ley2421_2004]. Its article 6 gives a new wording to articles 78 to 91 of Ley 125/1991, that is, to most of the IVA provisions [@ley2421_2004, art. 6; @mef_comparacion_ley125_ley2421].
+In [2004](#r-iva-2004), Congress passed Ley 2421 *De reordenamiento administrativo y de adecuación fiscal*, whose title is the only statement of its purpose cited here [@ley2421_2004]. Its article 6 gives a new wording to articles 78 to 83, 85 to 88 and 91 of Ley 125/1991, that is, to most of the IVA provisions [@ley2421_2004, art. 6; @mef_comparacion_ley125_ley2421].
 
 <!-- TODO (documentaliste) contexte de la Ley 2421/2004 (exposé des motifs, programme économique, presse de l'époque) -->
 
@@ -104,9 +104,9 @@ The new article 91 replaces the single rate by two rates. The rate of 10 % remai
 
 Source: [@ley125_1991, art. 91; @ley2421_2004, art. 6].
 
-<!-- TODO (documentaliste) : arts. 78-88 et 90 réécrits par l'art. 6 de la Ley 2421/2004 — contenu non analysé dans la note -->
+<!-- TODO (documentaliste) : arts. 78-83 et 85-88 réécrits par l'art. 6 de la Ley 2421/2004 (l'art. 6 ne cite ni l'art. 84 ni l'art. 90) — contenu non analysé dans la note -->
 
-<!-- TODO (documentaliste) Ley 2421/2004 sur BACN (édition officielle) : date de promulgation, arts. 78-90 nouveaux ; exposé des motifs -->
+<!-- TODO (documentaliste) Ley 2421/2004 (BACN, promulgation 05-07-2004 lue, lot E) : arts. 78-88 nouveaux ; exposé des motifs (Pp068-04, Ministerio de Hacienda) -->
 
 <!-- TODO (documentaliste) décrets de l'Exécutif ayant relevé ou différencié les taux de 5 % entre 2006 et 2019 -->
 
@@ -130,7 +130,7 @@ The 2020 law keeps the architecture of 2004 — a general rate of 10 % and a red
 
 Source: [@ley2421_2004, art. 6; @ley6380_2019, arts. 81, 84, 85, 90, 97].
 
-<!-- TODO (documentaliste) : base imposable de la vente d'immeubles sous la Ley 2421/2004 (arts. 78-90 nouveaux) -->
+<!-- TODO (documentaliste) : base imposable de la vente d'immeubles sous la Ley 2421/2004 (arts. 78-83 et 85-88 nouveaux) -->
 
 Two rules were born with the 2020 law and are set out in their own sections: the taxation of digital services supplied from abroad (@sec-iva-digitales), and the limit of 30 % on the credit that independent professionals may deduct on the purchase of motor vehicles (@sec-iva-servicios-personales) [@ley6380_2019, art. 88].
 
@@ -285,6 +285,6 @@ Note: budgetary family; cash basis, central administration. Each year is taken f
 
 <!-- TODO (documentaliste) IFP antérieurs (2015-2021) pour la série longue ; base du PIB des ratios MEF ; IVA intérieur / douane -->
 
-## Base législative {.unnumbered}
+## Legal basis {.unnumbered}
 
 {{< include _gen/iva-base-legislative.md >}}

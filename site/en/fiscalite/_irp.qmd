@@ -10,7 +10,7 @@ Its history, as far as the texts identified here establish it, comes down to two
 
 {{< include _gen/irp-vue-ensemble-reformes.md >}}
 
-The table sets out these two breaks. The creation of the tax in 2004, by Chapter III of Ley 2421/2004, precedes them, but it is not entered as a break: the text of 2004 is not identified here, and the tax is known only through the title that Ley 4673/2012 gives it and through its repeal in 2020 [@ley4673_2012; @ley6380_2019, art. 153]. It appears, flagged as such, in the register of texts in @sec-irp-reformes. For both breaks, the column "what the law seeks" can only quote the title of the law; the explanatory memoranda are not identified here.
+The table sets out these two breaks. The creation of the tax in 2004, by Chapter III of Ley 2421/2004, precedes them, but it is not entered as a break: the 2004 law set the entry into force of the tax on 1 January 2006 [@ley2421_2004, art. 38], but the date from which that tax was actually levied is not established, and its content is known here mainly through the form that Ley 4673/2012 gave it and through its repeal in 2020 [@ley4673_2012; @ley6380_2019, art. 153]. It appears, flagged as such, in the register of texts in @sec-irp-reformes. For both breaks, the column "what the law seeks" can only quote the title of the law; the explanatory memoranda are not identified here.
 
 Four points summarise the tax on 1 January 2026.
 
@@ -29,7 +29,7 @@ Before 2020, Paraguay's tax system rested on Ley 125/1991, the "Nuevo Régimen T
 
 <!-- TODO (documentaliste) : Ley 125/1991, livre I — confirmer l'absence d'impôt personnel sur le salaire avant 2004 ; fiche de recherche à ouvrir (aucune fiche FR-IRP ne couvre cet objet). -->
 
-A tax on personal income first appears in Ley 2421/2004, whose Chapter III bears the heading "De la creación del Impuesto a la Renta del Servicio de Carácter Personal" — the [*Impuesto a la Renta del Servicio de Carácter Personal*](#g-renta-servicio-personal), a tax on income from personal services [@ley2421_2004; @ley4673_2012]. The chapter was repealed with effect from 2020 [@ley6380_2019, art. 153]. Its original content, and the date from which the tax of 2004 was actually levied, are not identified here; the chapter therefore describes the tax only in the form that Ley 4673/2012 gave it. An intermediate amendment, Ley 4064/2010, was itself repealed by the 2012 law [@ley4673_2012, art. 4].
+A tax on personal income first appears in Ley 2421/2004, whose Chapter III bears the heading "De la creación del Impuesto a la Renta del Servicio de Carácter Personal" — the [*Impuesto a la Renta del Servicio de Carácter Personal*](#g-renta-servicio-personal), a tax on income from personal services [@ley2421_2004; @ley4673_2012]. The chapter was repealed with effect from 2020 [@ley6380_2019, art. 153]. In its original wording, the chapter comprised articles 10 to 19: article 10 defined the taxable event and the taxpayers, and article 19 made Book V of Ley 125/1991 applicable to the tax [@ley2421_2004, arts. 10, 19]. Article 38 of the same law left the entry into force of the law to the Executive, within the year, but fixed that of the new tax itself: “el Impuesto a la Renta del Servicio del Carácter Personal entrará en vigencia el 1 de enero del año 2006” [@ley2421_2004, art. 38]. The postponement to 2012 is therefore not in the original text. The date from which the tax of 2004 was actually levied is not established, and the chapter describes the tax in the form that Ley 4673/2012 gave it. An intermediate amendment, Ley 4064/2010, was itself repealed by the 2012 law [@ley4673_2012, art. 4].
 
 <!-- TODO (documentaliste) : texte original du chapitre III de la Ley 2421/2004, date d'application, contenu de la Ley 4064/2010 ; fiche de recherche à ouvrir (aucune fiche FR-IRP ne couvre cet objet). -->
 
@@ -39,13 +39,13 @@ The tax of [2012](#r-irp-2012) was already a broad personal income tax. It reach
 
 The threshold took the form of a [*rango no incidido*](#g-rango-no-incidido), an untaxed range expressed by the law itself in minimum monthly wages: ten minimum wages a month (120 a year) in the first year, falling by one minimum wage each year down to three (36 a year), with indexation on consumer prices should wages be liberalised [@ley4673_2012, art. 1 (new art. 15.2)]. The rate was 10 % for a person whose income exceeded ten minimum monthly wages and 8 % otherwise [@ley4673_2012, art. 1 (new art. 16.3)]. Persons not domiciled in Paraguay paid 20 % on 50 % of their income [@ley4673_2012, art. 1 (new art. 17)].
 
-The law left the date of entry into force to the Executive, which was to set it within 90 days, under article 38 of Ley 2421/2004 in its 2012 wording [@ley4673_2012]. The implementing decree and the date from which the tax of 2012 was actually levied are not identified here; the register in @sec-irp-reformes lists the texts of 2012-2019 with that reservation.
+Ley 4673/2012 also rewrote article 38 of Ley 2421/2004. The date of 1 January 2006 gave way to a period: the tax and the provisions of the law “entrarán en vigencia en la fecha que lo determine el Poder Ejecutivo, dentro de los noventa días contados a partir de su promulgación” [@ley4673_2012, art. 1]. The law thus set a deadline of 90 days from [23 July 2012]{.insecable}, not a date. Secondary sources give [1 August 2012]{.insecable} as the date set by the implementing decree, Decreto 9371/2012, in its article 63 [@decreto9371_2012, art. 63]; no official edition of the decree is identified here. The register in @sec-irp-reformes lists the texts of 2012-2019 with that reservation.
 
 <!-- TODO (rédacteur) rien de replié ici : les textes 2004-2019 sont au registre de la section des réformes (renvoi), un fait raconté une fois -->
 
-<!-- TODO (documentaliste) texte original du chapitre III de la Ley 2421/2004 et sa date de promulgation (bacn) -->
+<!-- TODO (documentaliste) Ley 2421/2004 : contenu détaillé des arts. 10-19 d'origine (BACN lu pour la structure et l'art. 38, lot E) ; Ley 3307 (BACN 2936, « modifica el artículo 38 de la Ley 2421/04 ») : date et contenu non lus — report probable entre 2006 et 2012 ; clé ley3307_2008 à créer seulement après lecture -->
 
-<!-- TODO (documentaliste) Decreto 9371/2012 et le texte fixant l'entrée en vigueur (1-08-2012 selon une source secondaire) -->
+<!-- TODO (documentaliste) Decreto 9371/2012, art. 63 (1-08-2012) : lire sur pièce officielle (aujourd'hui portalguarani et extraits set.gov.py ; voir docs/notes/recherches-lot-e.md Q2, fiche proposée irp-decreto9371-art63) -->
 
 <!-- TODO (documentaliste) Ley 4064/2010 (contenu) et Decreto 6560/2016 ; seuils annuels 2012-2017 en guaraníes (SET, primaire) -->
 
@@ -190,6 +190,6 @@ Note: budgetary family. Scope: as for the IVA (@tbl-iva-recaudacion-ifp). The ta
 
 <!-- TODO (données) séries py-dnit-irp et py-dnit-impuestos-total au cache ; série longue (IFP antérieurs) ; guaraníes constants (déflateur IPC, module unique du dépôt) -->
 
-## Base législative {.unnumbered}
+## Legal basis {.unnumbered}
 
 {{< include _gen/irp-base-legislative.md >}}

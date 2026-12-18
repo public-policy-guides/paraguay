@@ -26,9 +26,11 @@ actual IRP de dos categorías [@ley6380_2019, arts. 47-70; @decreto2787_2019, ar
 {{< include _gen/irp-vue-ensemble-reformes.md >}}
 
 El cuadro expone estas dos rupturas. La creación del impuesto en 2004, por el Capítulo III de la
-Ley 2421/2004, las precede, pero no se la incluye como ruptura: el texto de 2004 no está identificado
-aquí, y el impuesto solo se conoce a través del título que le da la Ley 4673/2012 y de su derogación
-en 2020 [@ley4673_2012; @ley6380_2019, art. 153]. Figura, señalada como tal, en el registro de textos
+Ley 2421/2004, las precede, pero no se la incluye como ruptura: la ley de 2004 fijaba la entrada en
+vigencia del impuesto el 1 de enero de 2006 [@ley2421_2004, art. 38], pero la fecha a partir de la
+cual ese impuesto se cobró efectivamente no está establecida, y su contenido se conoce aquí sobre
+todo a través de la forma que le dio la Ley 4673/2012 y de su derogación en 2020 [@ley4673_2012;
+@ley6380_2019, art. 153]. Figura, señalada como tal, en el registro de textos
 de @sec-irp-reformes. Para ambas rupturas, la columna «qué busca la ley» solo puede citar el título
 de la ley; las exposiciones de motivos no están identificadas aquí.
 
@@ -72,9 +74,15 @@ Un impuesto a la renta personal aparece por primera vez en la Ley 2421/2004, cuy
 el título «De la creación del Impuesto a la Renta del Servicio de Carácter Personal» — el
 [*Impuesto a la Renta del Servicio de Carácter Personal*](#g-renta-servicio-personal), un impuesto
 sobre las rentas de servicios personales [@ley2421_2004; @ley4673_2012]. El capítulo fue derogado con
-efecto desde 2020 [@ley6380_2019, art. 153]. Su contenido original, y la fecha a partir de la cual el
-impuesto de 2004 se cobró efectivamente, no están identificados aquí; el capítulo describe por tanto
-el impuesto solo en la forma que le dio la Ley 4673/2012. Una modificación intermedia, la Ley
+efecto desde 2020 [@ley6380_2019, art. 153]. En su redacción original, el capítulo comprendía los
+artículos 10 a 19: el artículo 10 definía el hecho generador y los contribuyentes, y el artículo 19
+hacía aplicable al impuesto el Libro V de la Ley 125/1991 [@ley2421_2004, arts. 10, 19]. El
+artículo 38 de la misma ley dejaba la entrada en vigencia de la ley al Poder Ejecutivo, dentro del
+año, pero fijaba la del nuevo impuesto: «el Impuesto a la Renta del Servicio del Carácter Personal
+entrará en vigencia el 1 de enero del año 2006» [@ley2421_2004, art. 38]. El aplazamiento a 2012 no
+figura, por tanto, en el texto original. La fecha a partir de la cual el impuesto de 2004 se cobró
+efectivamente no está establecida, y el capítulo describe el impuesto en la forma que le dio la
+Ley 4673/2012. Una modificación intermedia, la Ley
 4064/2010, fue a su vez derogada por la ley de 2012 [@ley4673_2012, art. 4].
 
 <!-- TODO (documentaliste) : texte original du chapitre III de la Ley 2421/2004, date d'application, contenu de la Ley 4064/2010 ; fiche de recherche à ouvrir (aucune fiche FR-IRP ne couvre cet objet). -->
@@ -108,16 +116,19 @@ mensuales y del 8 % en caso contrario [@ley4673_2012, art. 1 (nuevo art. 16.3)].
 domiciliadas en el Paraguay pagaban el 20 % sobre el 50 % de sus ingresos [@ley4673_2012, art. 1
 (nuevo art. 17)].
 
-La ley dejó la fecha de entrada en vigencia al Poder Ejecutivo, que debía fijarla dentro de los 90
-días, conforme al artículo 38 de la Ley 2421/2004 en su redacción de 2012 [@ley4673_2012]. El decreto
-reglamentario y la fecha a partir de la cual el impuesto de 2012 se cobró efectivamente no están
-identificados aquí; el registro de @sec-irp-reformes enumera los textos de 2012-2019 con esa reserva.
+La Ley 4673/2012 reescribió también el artículo 38 de la Ley 2421/2004. La fecha del 1 de enero de
+2006 dio paso a un plazo: el impuesto y las disposiciones de la ley «entrarán en vigencia en la fecha
+que lo determine el Poder Ejecutivo, dentro de los noventa días contados a partir de su
+promulgación» [@ley4673_2012, art. 1]. La ley fijaba así un plazo de 90 días a partir del [23 de
+julio de 2012]{.insecable}, no una fecha. Fuentes secundarias dan el [1 de agosto de 2012]{.insecable}
+como la fecha fijada por el decreto reglamentario, el Decreto 9371/2012, en su artículo 63
+[@decreto9371_2012, art. 63]; no se identifica aquí ninguna edición oficial del decreto. El registro de @sec-irp-reformes enumera los textos de 2012-2019 con esa reserva.
 
 <!-- TODO (rédacteur) rien de replié ici : les textes 2004-2019 sont au registre de la section des réformes (renvoi), un fait raconté une fois -->
 
-<!-- TODO (documentaliste) texte original du chapitre III de la Ley 2421/2004 et sa date de promulgation (bacn) -->
+<!-- TODO (documentaliste) Ley 2421/2004 : contenu détaillé des arts. 10-19 d'origine (BACN lu pour la structure et l'art. 38, lot E) ; Ley 3307 (BACN 2936, « modifica el artículo 38 de la Ley 2421/04 ») : date et contenu non lus — report probable entre 2006 et 2012 ; clé ley3307_2008 à créer seulement après lecture -->
 
-<!-- TODO (documentaliste) Decreto 9371/2012 et le texte fixant l'entrée en vigueur (1-08-2012 selon une source secondaire) -->
+<!-- TODO (documentaliste) Decreto 9371/2012, art. 63 (1-08-2012) : lire sur pièce officielle (aujourd'hui portalguarani et extraits set.gov.py ; voir docs/notes/recherches-lot-e.md Q2, fiche proposée irp-decreto9371-art63) -->
 
 <!-- TODO (documentaliste) Ley 4064/2010 (contenu) et Decreto 6560/2016 ; seuils annuels 2012-2017 en guaraníes (SET, primaire) -->
 

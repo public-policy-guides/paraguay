@@ -28,8 +28,8 @@ tasas, en la ley de modernización tributaria vigente desde el [1 de enero de 20
 Cada ruptura se data en el momento en que su texto entra en vigencia, cuando ese momento es
 conocido. Para [1992](#r-iva-1992), la fecha es la de la entrada en vigencia general de la reforma
 tributaria de 1991 (11 de enero de 1992), no la del primer cobro efectivo del IVA, que no está
-establecida. Para [2004](#r-iva-2004), el año es el de la Ley 2421/2004; su fecha exacta de
-promulgación queda por confirmar. Para [2020](#r-iva-2020), la fecha es el 1 de enero de 2020,
+establecida. Para [2004](#r-iva-2004), el año es el de la Ley 2421/2004, promulgada el [5 de julio
+de 2004]{.insecable} y publicada el [7 de julio de 2004]{.insecable} [@ley2421_2004]. Para [2020](#r-iva-2020), la fecha es el 1 de enero de 2020,
 fijada por el decreto reglamentario [@decreto3107_2019, art. 4].
 :::
 
@@ -106,20 +106,24 @@ El artículo 77 de la Ley 125 crea «un impuesto que se denominará Impuesto al 
 será del 8 % (ocho por ciento). A partir de la derogación legal del impuesto a los Actos y Documentos
 prevista en el último párrafo del Art. 128 de la presente Ley, la tasa quedará establecida en el
 10 %» [@ley125_1991, art. 91]. La tasa del 8 % era así una tasa transitoria, vinculada a la vigencia
-de un impuesto a los actos y documentos; la ley ya designaba el 10 % como la tasa del impuesto una
-vez derogado ese otro impuesto. Las disposiciones tributarias de la reforma entraron en vigencia el
-[11 de enero de 1992]{.insecable}, y la ley facultaba al Poder Ejecutivo a suspenderlas durante 1992
-[@ley125_1991, art. 253]. La fecha a partir de la cual el IVA se cobró efectivamente, y la fecha en
-que la tasa pasó del 8 % al 10 %, no están establecidas en los textos identificados. La tasa del 10 %
-se data aquí, por tanto, solo desde 2004, cuando la Ley 2421 la confirma como tasa general
+de un impuesto a los actos y documentos. La misma ley fijaba el fin de ese impuesto: salvo los
+numerales 25 a 27 y 34, los impuestos a los actos y documentos «quedarán derogados a los dos años
+contados a partir de la vigencia del Impuesto al Valor Agregado» [@ley125_1991, art. 128]. El paso
+al 10 % no requería, por tanto, ninguna otra ley: la tasa pasaba automáticamente al 10 % dos años
+después de la entrada en vigencia del IVA. Las disposiciones tributarias de la reforma entraron en
+vigencia el [11 de enero de 1992]{.insecable}, pero la ley facultaba al Poder Ejecutivo a «dejar en
+suspenso la vigencia de todos, alguno o algunos de los tributos» durante 1992 [@ley125_1991,
+art. 253]. La fecha en que el IVA entró efectivamente en vigencia, y con ella la del paso al 10 %,
+dependen así de un acto del Poder Ejecutivo que no está identificado aquí. La tasa del 10 % consta
+en un texto, a más tardar, en 2004, cuando la Ley 2421 la confirma como tasa general
 (@sec-iva-reforme-2004). Esa ley sustituye íntegramente el artículo 91, de modo que la tasa del 8 %
 desaparece del texto; reescribe además el artículo 128 y dispone que, transcurridos tres años de su
 vigencia, los numerales 26 y 27 del impuesto a los actos y documentos «quedarán automáticamente
 derogados» [@ley2421_2004, arts. 6, 43; @mef_comparacion_ley125_ley2421, pp. 32, 34, 60].
 
-<!-- RECHERCHE iva-ley125-vigencia-taux : date effective d'application de l'IVA en 1992 et du passage 8 % → 10 % (voir docs/notes/fiscalite-iva-note.md §5) -->
+<!-- RECHERCHE iva-ley125-vigencia-taux : date effective d'application de l'IVA en 1992 et du passage 8 % → 10 % (voir docs/notes/fiscalite-iva-note.md §5 et docs/notes/recherches-lot-e.md Q1) -->
 
-<!-- TODO (documentaliste) date effective d'application de l'IVA (1992 ?) et du passage 8 % → 10 % (abrogation de l'impuesto a los actos y documentos, art. 128 de la Ley 125) -->
+<!-- TODO (documentaliste) décret de mise en vigueur ou de suspension de l'IVA (art. 253, 1992) et Gaceta 1992-1995 : date effective de l'IVA, donc du 10 % (vigencia + 2 ans, art. 128). NV : BBC Mundo (21-09-2023) écrit que le 10 % s'applique « dos años más tarde » ; doctrine « El IVA en el Paraguay » (Seqüência 32) non lue. Ne pas écrire d'année avant pièce. -->
 
 <!-- TODO (documentaliste) Ley 125 : contribuables et exonérations d'origine ; contexte (exposé des motifs, presse 1991) -->
 
@@ -204,7 +208,7 @@ el impuesto en su totalidad [@ley6380_2019, art. 153]. Cada reforma se expone a 
 que cambia, antes y después.
 
 **Entre 1992 y 2004**, no se identifica aquí ningún texto que modifique el IVA: la estructura de la
-ley de 1991, con su tasa única, es la que reescribe la reforma de 2004. **Entre 2004 y 2020**, el IVA
+ley de 1991, con su tasa general única (8 %, luego 10 %), es la que reescribe la reforma de 2004. **Entre 2004 y 2020**, el IVA
 mantuvo la estructura de 2004; el decreto reglamentario de 2019 derogó el anterior Decreto 1030/2013
 [@decreto3107_2019, art. 2]. Ningún texto aquí identificado muestra al Poder Ejecutivo haciendo uso de
 la facultad, otorgada en 2004, de elevar algunas tasas del 5 % (@sec-iva-reforme-2004).
@@ -225,7 +229,7 @@ vigente al 1 de enero de 2026 es por tanto la Ley 6380/2019 modificada por la Le
 
 En [2004](#r-iva-2004), el Congreso sancionó la Ley 2421 *De reordenamiento administrativo y de
 adecuación fiscal*, cuyo título es la única enunciación de su propósito aquí citada [@ley2421_2004].
-Su artículo 6 da una nueva redacción a los artículos 78 a 91 de la Ley 125/1991, es decir, a la mayor
+Su artículo 6 da una nueva redacción a los artículos 78 a 83, 85 a 88 y 91 de la Ley 125/1991, es decir, a la mayor
 parte de las disposiciones del IVA [@ley2421_2004, art. 6; @mef_comparacion_ley125_ley2421].
 
 <!-- TODO (documentaliste) contexte de la Ley 2421/2004 (exposé des motifs, programme économique, presse de l'époque) -->
@@ -248,9 +252,9 @@ farmacéuticos en un punto porcentual por año, hasta el 10 % [@ley2421_2004, ar
 
 Fuente: [@ley125_1991, art. 91; @ley2421_2004, art. 6].
 
-<!-- TODO (documentaliste) : arts. 78-88 et 90 réécrits par l'art. 6 de la Ley 2421/2004 — contenu non analysé dans la note -->
+<!-- TODO (documentaliste) : arts. 78-83 et 85-88 réécrits par l'art. 6 de la Ley 2421/2004 (l'art. 6 ne cite ni l'art. 84 ni l'art. 90) — contenu non analysé dans la note -->
 
-<!-- TODO (documentaliste) Ley 2421/2004 sur BACN (édition officielle) : date de promulgation, arts. 78-90 nouveaux ; exposé des motifs -->
+<!-- TODO (documentaliste) Ley 2421/2004 (BACN, promulgation 05-07-2004 lue, lot E) : arts. 78-88 nouveaux ; exposé des motifs (Pp068-04, Ministerio de Hacienda) -->
 
 <!-- TODO (documentaliste) décrets de l'Exécutif ayant relevé ou différencié les taux de 5 % entre 2006 et 2019 -->
 
@@ -283,7 +287,7 @@ La ley de 2020 mantiene la arquitectura de 2004 — una tasa general del 10 % y 
 
 Fuente: [@ley2421_2004, art. 6; @ley6380_2019, arts. 81, 84, 85, 90, 97].
 
-<!-- TODO (documentaliste) : base imposable de la vente d'immeubles sous la Ley 2421/2004 (arts. 78-90 nouveaux) -->
+<!-- TODO (documentaliste) : base imposable de la vente d'immeubles sous la Ley 2421/2004 (arts. 78-83 et 85-88 nouveaux) -->
 
 Dos reglas nacieron con la ley de 2020 y se exponen en sus propias secciones: la tributación de los
 servicios digitales prestados desde el exterior (@sec-iva-digitales), y el límite del 30 % sobre el

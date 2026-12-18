@@ -2,7 +2,7 @@
 Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
-- Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal, Capítulo III (texto no leído) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
+- Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal, Capítulo III (arts. 10-19) y art. 38 de origen [@ley2421_2004] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - [Ley N° 4673 Que modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio de Carácter Personal, art. 1 (nuevos arts. 10-19 de la Ley 2421/2004)](https://www.bacn.gov.py/leyes-paraguayas/1235/ley-n-4673-modifica-y-amplia-disposiciones-de-la-creacion-del-impuesto-a-la-renta-del-servicio-de-caracter-personal) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Decreto N° 9371/2012 reglamentario del Impuesto a la Renta del Servicio de Carácter Personal, texto no leído `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Decreto N° 6560/2016 modificatorio del Decreto N° 9371/2012, texto no leído `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
@@ -13,4 +13,4 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - [Decreto N° 3667/2020 modificatorio del Decreto N° 3184/2019, art. 1 (postergación de la retención sobre premios de juegos al 1-1-2021)](https://impuestospy.com/impuestos/decreto-n-3-667-2020/) [@decreto3667_2020] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - [Decreto N° 4661/2020 por el cual se reglamenta la retención del IRP sobre los premios en dinero provenientes de los juegos de azar y se modifican los artículos 16 y 50 del Anexo al Decreto N° 3184/2019, arts. 3, 9-11 (Asunción, 31-12-2020; Gaceta no consultada)](https://impuestospy.com/impuestos/decreto-n-4-661-2020/) [@decreto4661_2020] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Decreto N° 7047/2022 por el cual se modifican los artículos 9°, 31, 40 y 54 del Anexo al Decreto N° 3184/2019, art. 1 (Asunción, 10-05-2022; Gaceta no consultada) [@decreto7047_2022] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
-- Resolución General N° 69/2020 (SET) por la cual se reglamentan las disposiciones relativas al IRP y se aprueban los formularios de declaraciones juradas, encabezado y art. 1 (contenido ulterior no leído) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
+- Resolución General N° 69/2020 (SET) por la cual se reglamentan las disposiciones relativas al IRP y se aprueban los formularios de declaraciones juradas, encabezado y art. 1 (contenido ulterior no leído) [@rg69_2020] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}

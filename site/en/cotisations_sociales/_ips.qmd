@@ -187,6 +187,6 @@ What contributions bring to the IPS — in total, by fund and per contributor �
 
 <!-- TODO (documentaliste) cotisations sociales dans les comptes nationaux (BCP) : base, opération — pour une éventuelle section « In the national accounts », pas avant -->
 
-## Base législative {.unnumbered}
+## Legal basis {.unnumbered}
 
 {{< include _gen/ipsa-base-legislative.md >}}

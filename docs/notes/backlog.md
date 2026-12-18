@@ -65,7 +65,11 @@
       504, 555 Mm PYG ; 1,3-1,4 % du total) → tableau `tbl-irp-recaudacion-ifp`, point clé et index.
 - [ ] Recettes IRP 2020-2021 et série IVA avant 2022 (IFP antérieurs) ; ligne IRP non ventilée
       entre RSP et RGC (source à trouver : DNIT).
-- [ ] IVA : date effective du passage de 8 % à 10 % (Ley 125/1991) à établir.
+- [ ] IVA : date effective du passage de 8 % à 10 % (Ley 125/1991) à établir. (9e session, lot E,
+      `docs/notes/recherches-lot-e.md`) Mécanisme V (contrôlé sur BACN 2345) : art. 91 = 8 %, puis 10 % à l'abrogation
+      de l'impôt sur actes et documents, qui intervient 2 ans après la vigencia de l'IVA (art. 128) ; l'art. 253 permet
+      de suspendre en 1992 → date indécidable sans le décret de mise en vigueur ; 10 % acquis au plus tard par
+      Ley 2421/2004 art. 6. À écrire comme mécanisme, sans année.
 - [ ] Corrections du modèle `openfisca-paraguay` (modéliste) : IPS déduit à tort comme dépense de
       l'IRP-RSP (la loi l'exclut du revenu brut) ; IRP-RGC sans bases présumées (30 % ventes,
       50 % loyers), sans exonérations ni articulation avec l'IDU ; IVA : un seul taux réduit
@@ -257,8 +261,14 @@
       `corpus/[retiré]/` (rapport ES 27-03-2026 et versions intermédiaires, questionnaire docx, liste des membres
       du ménage), registre à jour. Ernesto a les fichiers annuels (il reproduit 16,0 % / 19,6 %) : les lui demander
       (ajouter à `micropar-reponse-brouillon.md`) ou télécharger depuis un autre réseau / VPN.
-- [ ] Lire le rapport ES du 27-03-2026 (`corpus/[retiré]/`) contre la version 07-01 et le documento técnico du
-      30-10 : corrections déjà faites ? (source secondaire, index de pistes seulement).
+- [x] (9e session) Rapport ES du 27-03-2026 comparé à la version 07-01 et au documento técnico du 30-10 :
+      `docs/notes/rapport-es-2026-03-27-comparaison.md`. Dans la version 27-03, « Ley 6535/2022 », « Ley 6494/2024 »,
+      les 30 % sans Decreto 8175 et l'IPS en déduction sont toujours là (vérifié par grep). Le rapport cite aussi un
+      « Decreto 3109/2019 » pour l'IVA, alors que nous avons 3107. Le documento técnico corrige tout sauf l'IPS.
+- [ ] Suites de la comparaison : pistes NV du §3 (Decreto 3109 vs 3107, Decreto 4589/2025, Ley 6800/2024 « aporte
+      solidario 1 % / tope 20 SM », Decreto 4122/2025 SML au 1-7-2025 vs Decreto 6225/2026, Ley 6150/2022) ; versions
+      02-02 et 25-02 non lues ; diff des tableaux (IPS, barèmes, Tekoporã) non fait. Ajouter au brouillon de réponse à
+      Ernesto la liste des erreurs restantes dans la version 27-03.
 - [ ] Microdonnées : le tableur EPHC trimestriel (personnes, 22-I à 25-III, 157 variables, FEX.2022,
       revenus E01 dont jubilación, Tekoporã, pensión, adulto mayor ; E01 absents en 25-III) est référencé
       par `~/.config/openfisca-survey-manager/raw_data.ini` à l'emplacement `~/data/paraguay/ephc` :
@@ -283,13 +293,28 @@
 - [x] Créer `dispositifs/irp.yml` et `dispositifs/iva.yml` d'après la fiche (§ 4 : ids `irp-2012`,
       `irp-2020`, `iva-1992`, `iva-2004`, `iva-2020` ; régimes ; paramètres `irp_rsp_bareme`,
       `irp_rsp_mna`, `irp_rgc_tasa`, `iva_tasa_general`, `iva_tasa_reducida`), puis `socle-squelette`.
-- [ ] Instantané : la clé `irp_rsp_bareme_2026` ne répond pas à la clé attendue `irp.irp_rsp_bareme`
-      (`socle.instantanes.cle_parametre`) ; saisir le barème art. 69 dans le dispositif ou renommer.
+- [x] (9e session) Instantané : clé renommée `irp.irp_rsp_bareme` dans `data/instantanes{,_demandes}.yml` (le barème
+      art. 69 était déjà saisi dans le dispositif, qui fait foi) ; socle-engendrer : 0 bloc changé ; BILAN OK.
 - [ ] Données : séries `py-dnit-iva`, `py-dnit-impuestos-total`, `py-dnit-iva-part` (IFP 2024 p. 22,
       IFP 2025 p. 26), ligne IRP de la même Tabla 2, déflateur IPC ; IFP 2015-2021 pour la série longue.
-- [ ] Documentaliste : Ley 2421/2004 (IRP Cap. III et IVA art. 6, édition BACN) ; date d'effet IRP
-      2012 ; R.G. 69/2020 ; date d'application de l'IVA 1992 et passage 8 → 10 % ; exposés des motifs
-      1991, 2004, 2019 ; loi de création de la DNIT ; actualisation art. 139.
+- [x] (9e session) Lot E (`docs/notes/recherches-lot-e.md`, non intégré aux pages) : Ley 2421 (BACN 2275,
+      promulguée 05-07-2004 ; art. 6 modifie arts. 78-83, 85-88, 91 — **pas l'art. 90**, à corriger dans la note IVA ;
+      IRP Cap. III arts. 10-19 ; art. 38 d'origine : IRP au 1-1-2006) ; Ley 4673/2012 (délai de 90 jours) ; 1-8-2012
+      via Decreto 9371/2012 art. 63 (NV, secondaire) ; RG 69/2020 datée du 5-11-2020 (V) ; DNIT = Ley 7143/2023,
+      promulguée et publiée le 04-08-2023, art. 1 (V, contrôlé sur BACN 12282) ; Mensaje 188 : URL seulement.
+- [x] (9e session) Lot E intégré (rédacteur, non commité, à relire) : `_iva` en+es (mécanisme 8 → 10 % sans année ;
+      art. 6 de la Ley 2421 = arts. 78-83, 85-88, 91) ; `_irp` en+es (art. 38 d'origine 1-1-2006, Ley 4673 : 90 jours ;
+      1-8-2012 en TODO) ; `dispositifs/irp.yml` (RG 69/2020 datée 2020-11-05, Ley 2421 Cap. III) ; notes de
+      `ley2421_2004` et `ley7143_2023` dans references.json (+ site/en, site/es). BILAN OK. Le rédacteur a aussi
+      traduit le titre « Base législative » → « Legal basis » dans 7 pages en (cotisations, retraites, prestations).
+- [x] Socle : « Base législative » en dur dans `squelette.py` : déjà corrigé sur origin/main (68c327e, « Titre de la
+      base législative dans la langue de la page ») ; la branche `gen-es` (worktree utilisé ici) ne l'a pas.
+- [ ] Socle : branche `gen-es` (9d167e5, blocs engendrés en es, `langue_origine`) **non poussée**, en avance de 1 et
+      en retard de 7 sur origin/main ; à rebaser sur main (conflit probable sur `squelette.py`) puis pousser/fusionner
+      (décision) ; ensuite repointer le guide sur le socle main et retirer le worktree.
+- [ ] Suites du lot E : décret de mise en vigueur de l'IVA en
+      1992, Ley 3307 (report 2006 → ?), Decreto 9371/2012 sur pièce officielle, transition SET → DNIT (dispositions
+      finales de la Ley 7143), actualisation art. 139.
 
 ## Emplacement des sources (2026-12-18)
 
@@ -336,8 +361,8 @@
       26-05-2026, ligne sans effet, statut annonce). socle-engendrer + socle-verifier-tout : BILAN OK.
       Provenance : 5 copies versées à `~/data/policy-guides-sources/paraguay/sources/registre.yml` (IFP 2026 dans
       l'entrée IFP ; nouvelles entrées MEF PGN/gasto social, MDS biblioteca, INE noticias) ; URL de
-      `gasto-social-2026-02.pdf` retrouvée et inscrite au registre (sha256 identique) ; reste : horodatage Wayback de
-      `ine-noticia-2806-wayback.html`.
+      `gasto-social-2026-02.pdf` retrouvée et inscrite au registre (sha256 identique) ; horodatage Wayback de
+      `ine-noticia-2806-wayback.html` relevé (9e session : SHA-1 CDX = captures 20260815171745 et 20260929163206).
 - [x] ~~Dispositifs à compléter~~ (fait, voir ci-dessus) — propositions d'origine :
       `ips-aportes.yml` (date_effet 1992 → 1992-12-31 ; période « 1987-1992 jubilados » 7 %, Ley 1286 art. 5) ;
       `ips-jubilaciones.yml` (régime complémentaire Ley 430/1973, 2 % / 3 %) ; `irp.yml` (Decretos 4661/2020,

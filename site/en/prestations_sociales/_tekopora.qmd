@@ -161,6 +161,6 @@ Note: official statistical survey (EPHC 2025), income declared by households, cu
 
 <!-- TODO (données) série des parts de Tekoporã (total, Q1) 2022-2025 si l'INE publie les années antérieures de la nouvelle série ; renvoi au chapitre « Monetary poverty » du volume cadre une fois créé (arbitrage B, fiche prestations § 7) -->
 
-## Base législative {.unnumbered}
+## Legal basis {.unnumbered}
 
 {{< include _gen/tek-base-legislative.md >}}

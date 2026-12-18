@@ -8,7 +8,7 @@
 # Une valeur du modèle n'entre dans une page que si le texte primaire la confirme
 # (notes docs/notes/fiscalite-irp-note.md et fiscalite-iva-note.md).
 
-irp_rsp_bareme_2026:
+irp.irp_rsp_bareme:
   type: bareme
   chemin: impuestos.irp.rentas_servicios.bareme
   date: "2026-01-01"
