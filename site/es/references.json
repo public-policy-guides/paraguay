@@ -1863,5 +1863,55 @@
   "language": "es",
   "URL": "https://www.ine.gov.py/noticias/2891/la-ocupacion-informal-fue-de-601-en-el-ano-2025",
   "note": "Notice lue via Wayback ; date de publication non relevée (mai 2026 d'après EFE 29-05-2026). Document présenté : « Ocupación Informal 2022 y 2025 » (PDF non ouvert)."
+ },
+ {
+  "id": "ine-ephc-tasas-2017-2026",
+  "type": "dataset",
+  "title": "Cuadro N° 1. Tasa de la Fuerza de Trabajo, Ocupación, Desocupación, Subocupación por Insuficiencia de tiempo de trabajo y Subocupación combinada de subocupación y desocupación por año y trimestre, según área de residencia y sexo. Año 2017 - 2026",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares Continua (EPHC)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/328/1.%20Tasas.xlsx",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur « 1. Tasas.xlsx », page Empleo de l'INE ; copie Wayback 20261024000959 ; trimestres 2017-T1 à 2026-T2 ; pondération révisée 2025 ; sha256 fa4c7fd3…"
+ },
+ {
+  "id": "ine-ocupacion-informal-2022-2025-cuadros",
+  "type": "dataset",
+  "title": "Cuadro N° 1. Población de 15 y más años de edad ocupada por año y ocupación informal no agropecuaria, según área de residencia y sexo. Años 2022-2025",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Ocupación Informal 2022 y 2025 (EPHC anual)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/318/1_Empleo_ocupaci%C3%B3n%20informal%20seg%C3%BAn%20%C3%A1rea%20y%20sexo_py_EPHC_2022-2025.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Copie Wayback 20261024000956 ; sha256 1d0406de…"
  }
 ]

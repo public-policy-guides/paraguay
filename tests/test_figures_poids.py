@@ -66,3 +66,21 @@ def test_macro_releve():
     for a, v in s["mefp.iva"].items():
         ecart = abs(v / s["pib.nominal"][a] * 100 - s["mefp.iva_pib"][a])
         assert (ecart < 0.01) if a < 2025 else (0.01 < ecart < 0.02), a
+
+
+def test_emploi_releve():
+    s = fp.lire_series(RACINE / fp.CSV_EMPLOI)
+    d = s["ephc.tasa_desocupacion"]
+    assert len(d) == 38 and min(d) == (2017, 1) and max(d) == (2026, 2)  # 2017-T1 à 2026-T2
+    # concordance avec les notices INE (T4 2024 : 4,5 % ; T4 2025 : 3,6 %, activité 73,4, occupation 70,8)
+    assert round(d[(2024, 4)], 1) == 4.5 and round(d[(2025, 4)], 1) == 3.6
+    assert round(s["ephc.tasa_fuerza_trabajo"][(2025, 4)], 1) == 73.4
+    assert round(s["ephc.tasa_ocupacion"][(2025, 4)], 1) == 70.8
+    # informalité annuelle : 60,1 % en 2025 (notice INE 2891), femmes 62,5, hommes 58,2
+    i = s["ephc.informalidad_no_agro"]
+    assert sorted(i) == [2022, 2023, 2024, 2025] and round(i[2025], 1) == 60.1
+    assert round(s["ephc.informalidad_no_agro_mujeres"][2025], 1) == 62.5
+    assert round(s["ephc.informalidad_no_agro_hombres"][2025], 1) == 58.2
+    # identité comptable à l'arrondi de la publication : occupation = activité × (1 − chômage)
+    for p, v in d.items():
+        assert abs(s["ephc.tasa_fuerza_trabajo"][p] * (1 - v / 100) - s["ephc.tasa_ocupacion"][p]) < 0.01, p

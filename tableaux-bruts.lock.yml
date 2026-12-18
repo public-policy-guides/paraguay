@@ -1,0 +1,34 @@
+# Tableaux bruts admis (cliquet de `ppg-check-tables`, socle.editorial) : {fichier: {classe: n}}.
+# Ne peut que décroître : réécrire par `ppg-check-tables --record` après avoir converti des tableaux.
+site/en/cadre/_macro.qmd:
+  serie: 5
+site/en/cadre/_pauvrete.qmd:
+  serie: 4
+site/en/cotisations_sociales/_gen/ipsa-calcul-tableau-valeurs-2.md:
+  serie: 1
+site/en/fiscalite/_gen/irp-etat-du-droit-valeurs.md:
+  bareme: 1
+site/en/fiscalite/_irp.qmd:
+  serie: 1
+site/en/fiscalite/_iva.qmd:
+  serie: 2
+site/en/marche_travail/_gen/sml-calcul-tableau-valeurs.md:
+  parametre_date: 1
+site/en/marche_travail/_salaire_minimum.qmd:
+  parametre_date: 1
+site/es/cadre/_macro.qmd:
+  serie: 5
+site/es/cadre/_pauvrete.qmd:
+  serie: 4
+site/es/cotisations_sociales/_gen/ipsa-calcul-tableau-valeurs-2.md:
+  serie: 1
+site/es/fiscalite/_gen/irp-etat-du-droit-valeurs.md:
+  bareme: 1
+site/es/fiscalite/_irp.qmd:
+  serie: 1
+site/es/fiscalite/_iva.qmd:
+  serie: 2
+site/es/marche_travail/_gen/sml-calcul-tableau-valeurs.md:
+  parametre_date: 1
+site/es/marche_travail/_salaire_minimum.qmd:
+  serie: 1

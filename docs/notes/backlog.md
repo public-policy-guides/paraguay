@@ -428,8 +428,21 @@
       `marche_travail/_salaire_minimum.qmd`, en + es (es traduit à la main par agent : pas de GEMINI_API_KEY) ;
       glossaire (≈ 30 entrées `provisoire`), manifestes en/es, références fusionnées (91), liens depuis les
       prestations et l'IPS. `socle-verifier-tout` : BILAN OK ; site re-rendu (en, es).
-- [ ] Relecture humaine des 4 nouveaux chapitres (en) puis es ; figures en TODO (séries à verser : py-ine-ephc-* ;
-      pauvreté faite en 15e session, SML et macro en 16e) ; TODO commentés ≈ 80 au total.
+- [ ] Relecture humaine des 4 nouveaux chapitres (en) puis es (toutes les figures sont versées : pauvreté 15e,
+      SML et macro 16e, emploi 17e) ; TODO commentés ≈ 80 au total.
+- [x] Emploi (17e session, 2026-12-19, option A) : tableaux INE de la page Empleo récupérés via Wayback (capture
+      20261024) dans `corpus/ine/empleo/` (PROVENANCE.md, sha256) : `tasas.xlsx` (Cuadro 1, 2017-T1 à 2026-T2),
+      `informal-area-sexo.xls` (annuel 2022-2025), `ocupados-formales.xlsx` (Cuadro 14). `releve_emploi.py` →
+      `data/series/emploi.csv` ; figures `fig-emploi-chomage` (trimestres, total/hommes/femmes) et
+      `fig-emploi-informalite` (2022-2025) ; `figures_poids` gère les périodes « AAAA-Tn » (tracé « trimestres ») ;
+      prose en + es (deux paragraphes + une phrase) ; 2 clés de références ; `test_emploi_releve` (concordance avec
+      les notices INE, identité occupation = activité × (1 − chômage)). BILAN OK ; site re-rendu.
+      Suites : [ ] figure ou tableau occupation/activité trimestriels (déjà relevés) ; [ ] sous-emploi (deux
+      définitions, notes 2/ et 3/ du Cuadro 1, rupture 2019) ; [ ] mesure trimestrielle de la formalité (Cuadro 14,
+      % formels publiés ; l'informel = complément, calcul à décider) → ligne « quarterly » de tbl-emploi-mesures ;
+      [ ] autres tableaux de la page Empleo (informalité par âge, catégorie, revenu 2022-2025 : `tbl-emploi-qui`
+      pourrait citer les tableaux au lieu de la notice) ; [ ] série T3 2026 quand la capture Wayback l'aura ;
+      [ ] les valeurs 2026-T1/T2 ne sont pas commentées dans la notice : relire à la parution du T3 2026.
 - [ ] Socle (à reporter en session socle) : après ajout de chapitres au manifeste, `socle-verifier-tout` /
       `socle-assembler` ne relancent pas `socle-structurer` (« aucune entrée changée ») : les `_quarto.yml` restent
       périmés et les nouveaux chapitres ne sont pas rendus. Lancer `socle-structurer --manifest structure-<l>.yml

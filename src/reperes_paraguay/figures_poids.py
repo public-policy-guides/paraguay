@@ -25,19 +25,35 @@ CSV = Path("data/series/securite-sociale.csv")
 CSV_PAUVRETE = Path("data/series/pauvrete.csv")
 CSV_SML = Path("data/series/salaire-minimum.csv")
 CSV_MACRO = Path("data/series/macro.csv")  # engendré par reperes_paraguay.releve_macro
+CSV_EMPLOI = Path("data/series/emploi.csv")  # engendré par reperes_paraguay.releve_emploi
 
 ONGLETS = {"en": ("Chart", "Data"), "es": ("Gráfico", "Datos")}
 SOURCE = {"en": "Source", "es": "Fuente"}
 NOTE = {"en": "Note", "es": "Nota"}
 ANNEE = {"en": "Year", "es": "Año"}
+TRIMESTRE = {"en": "Quarter", "es": "Trimestre"}
 
 
-def lire_series(chemin: Path) -> dict[str, dict[int, float]]:
+def _periode(p: str):
+    """« 2025 » → 2025 ; « 2025-T4 » → (2025, 4) (trimestre)."""
+    if "-T" in p:
+        a, q = p.split("-T")
+        return (int(a), int(q))
+    return int(p)
+
+
+def _etiquette(p, langue: str) -> str:
+    if isinstance(p, tuple):
+        return f"{p[0]} {'Q' if langue == 'en' else 'T'}{p[1]}"
+    return str(p)
+
+
+def lire_series(chemin: Path) -> dict[str, dict]:
     lignes = [ligne for ligne in chemin.read_text(encoding="utf-8").splitlines()
               if ligne and not ligne.startswith("#")]
     series: dict[str, dict[int, float]] = {}
     for r in csv.DictReader(lignes):
-        series.setdefault(r["serie"], {})[int(r["annee"])] = float(r["valeur"])
+        series.setdefault(r["serie"], {})[_periode(r["annee"])] = float(r["valeur"])
     return series
 
 
@@ -303,6 +319,44 @@ FIGURES = [
         etiquettes={"en": {"bess.cotizantes_7cajas": "Active contributors", "bess.pasivos_7cajas": "Retirees and pensioners", "y": "Persons"},
                     "es": {"bess.cotizantes_7cajas": "Cotizantes activos", "bess.pasivos_7cajas": "Jubilados/pensionados", "y": "Personas"}},
     ),
+    Figure(
+        slug="emploi-chomage", volume="marche_travail", csv=CSV_EMPLOI, prefixe="",
+        titre={"en": "Unemployment rate by sex, Paraguay, by quarter, 2017 Q1-2026 Q2 (% of the labour force, INE, EPHC)",
+               "es": "Tasa de desocupación por sexo, Paraguay, por trimestre, 2017 T1-2026 T2 (% de la fuerza de trabajo, INE, EPHC)"},
+        colonnes=[
+            Colonne("ephc.tasa_desocupacion", {"en": "Total (%)", "es": "Total (%)"}, 1),
+            Colonne("ephc.tasa_desocupacion_hombres", {"en": "Men (%)", "es": "Hombres (%)"}, 1),
+            Colonne("ephc.tasa_desocupacion_mujeres", {"en": "Women (%)", "es": "Mujeres (%)"}, 1),
+        ],
+        source={"en": "Instituto Nacional de Estadística, EPHC, Cuadro N° 1 “Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026”, block “Total país” [@ine-ephc-tasas-2017-2026].",
+                "es": "Instituto Nacional de Estadística, EPHC, Cuadro N° 1 «Tasa de la Fuerza de Trabajo, Ocupación, Desocupación…, Año 2017-2026», bloque «Total país» [@ine-ephc-tasas-2017-2026]."},
+        note={"en": "survey family (INE, continuous household survey, quarterly); rates as published, rounded here to one decimal; weights adjusted to the 2025 revision of the population estimates and projections. The survey excludes the departments of Boquerón and Alto Paraguay, indigenous communities and collective dwellings. For the quarters marked (*) by the INE (2018 Q1 and Q3, 2020 Q2, 2025 Q3, 2026 Q1), non-respondents are not included in the working-age population.",
+              "es": "familia de las encuestas (INE, encuesta continua de hogares, trimestral); tasas tal como se publican, redondeadas aquí a un decimal; factores de ponderación ajustados a la revisión 2025 de las estimaciones y proyecciones de población. La encuesta excluye los departamentos de Boquerón y Alto Paraguay, las comunidades indígenas y las viviendas colectivas. En los trimestres marcados (*) por el INE (2018 T1 y T3, 2020 T2, 2025 T3, 2026 T1), los no respondentes no se incluyen en la población en edad de trabajar."},
+        trace="trimestres",
+        etiquettes={"en": {"ephc.tasa_desocupacion": "Total", "ephc.tasa_desocupacion_hombres": "Men",
+                           "ephc.tasa_desocupacion_mujeres": "Women", "y": "% of the labour force"},
+                    "es": {"ephc.tasa_desocupacion": "Total", "ephc.tasa_desocupacion_hombres": "Hombres",
+                           "ephc.tasa_desocupacion_mujeres": "Mujeres", "y": "% de la fuerza de trabajo"}},
+    ),
+    Figure(
+        slug="emploi-informalite", volume="marche_travail", csv=CSV_EMPLOI, prefixe="",
+        titre={"en": "Informal employment outside agriculture by sex, Paraguay, 2022-2025 (% of employed persons aged 15 and over outside agriculture, INE definition)",
+               "es": "Ocupación informal no agropecuaria por sexo, Paraguay, 2022-2025 (% de los ocupados de 15 y más años no agropecuarios, definición del INE)"},
+        colonnes=[
+            Colonne("ephc.informalidad_no_agro", {"en": "Total (%)", "es": "Total (%)"}, 1),
+            Colonne("ephc.informalidad_no_agro_hombres", {"en": "Men (%)", "es": "Hombres (%)"}, 1),
+            Colonne("ephc.informalidad_no_agro_mujeres", {"en": "Women (%)", "es": "Mujeres (%)"}, 1),
+        ],
+        source={"en": "Instituto Nacional de Estadística, *Ocupación Informal 2022 y 2025*, Cuadro N° 1 [@ine-ocupacion-informal-2022-2025-cuadros].",
+                "es": "Instituto Nacional de Estadística, *Ocupación Informal 2022 y 2025*, cuadro N° 1 [@ine-ocupacion-informal-2022-2025-cuadros]."},
+        note={"en": "survey family (INE, EPHC, annual); INE definition (self-employed not registered in the RUC, employees not contributing to a pension scheme; @sec-emploi-informalite-definition); employment outside agriculture; percentages as published, rounded here to one decimal. Excludes the departments of Boquerón and Alto Paraguay, indigenous communities, collective dwellings and persons employed in economic units abroad.",
+              "es": "familia de las encuestas (INE, EPHC, anual); definición del INE (independientes no inscriptos en el RUC, dependientes que no aportan a un sistema de jubilación; @sec-emploi-informalite-definition); ocupación no agropecuaria; porcentajes tal como se publican, redondeados aquí a un decimal. Excluye los departamentos de Boquerón y Alto Paraguay, las comunidades indígenas, las viviendas colectivas y los ocupados en unidades económicas fuera del país."},
+        trace="lignes",
+        etiquettes={"en": {"ephc.informalidad_no_agro": "Total", "ephc.informalidad_no_agro_hombres": "Men",
+                           "ephc.informalidad_no_agro_mujeres": "Women", "y": "% of non-agricultural employment"},
+                    "es": {"ephc.informalidad_no_agro": "Total", "ephc.informalidad_no_agro_hombres": "Hombres",
+                           "ephc.informalidad_no_agro_mujeres": "Mujeres", "y": "% de la ocupación no agropecuaria"}},
+    ),
 ]
 
 
@@ -312,11 +366,12 @@ def _annees(fig: Figure, series) -> list[int]:
 
 def tableau(fig: Figure, series, langue: str) -> str:
     annees = _annees(fig, series)
-    entete = [ANNEE[langue]] + [c.titre[langue] for c in fig.colonnes]
+    entete = [(TRIMESTRE if fig.trace == "trimestres" else ANNEE)[langue]] + [
+        c.titre[langue] for c in fig.colonnes]
     lignes = ["| " + " | ".join(entete) + " |",
               "|---|" + "---:|" * len(fig.colonnes)]
     for a in annees:
-        cellules = [str(a)] + [nombre(series[c.serie][a], langue, c.decimales)
+        cellules = [_etiquette(a, langue)] + [nombre(series[c.serie][a], langue, c.decimales)
                                if a in series[c.serie] else "" for c in fig.colonnes]
         lignes.append("| " + " | ".join(cellules) + " |")
     return "\n".join(lignes)
@@ -360,6 +415,21 @@ def graphique(fig: Figure, series, langue: str):
         ax.set_ylim(bottom=0)
         ax.set_ylabel(fig.etiquettes[langue]["y"])
         ax.legend(frameon=False, fontsize=9)
+    elif fig.trace == "trimestres":
+        # périodes (année, trimestre) placées à année + (trimestre - 1) / 4 ; graduations annuelles
+        f, ax = plt.subplots(figsize=(7, 3.6))
+        couleurs = (bleu,) if len(fig.colonnes) == 1 else (bleu, gris, orange)
+        styles = ("-", "--", ":")
+        for c, couleur, style in zip(fig.colonnes, couleurs, styles):
+            s = series[c.serie]
+            xs = [p for p in annees if p in s]
+            ax.plot([a + (q - 1) / 4 for a, q in xs], [s[p] for p in xs], style, color=couleur,
+                    linewidth=2 if couleur == bleu else 1.3,
+                    label=fig.etiquettes[langue].get(c.serie, c.titre[langue]))
+        ax.set_ylim(bottom=0)
+        ax.set_ylabel(fig.etiquettes[langue]["y"])
+        ax.legend(frameon=False, fontsize=9)
+        annees = list(range(annees[0][0], annees[-1][0] + 1))
     elif fig.trace == "paliers":
         # niveau constant d'une date d'effet à la suivante ; pas de trait à travers une lacune
         s = series[fig.colonnes[0].serie]

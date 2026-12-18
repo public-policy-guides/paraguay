@@ -2,7 +2,7 @@
 
 <!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte (docs/notes/marche_travail-emploi-plan.yml). Le rédacteur ne remplit que les marqueurs PROSE. -->
 
-<!-- Figures : aucune série n'est encore au cache (data/seriescache/ absent). Les deux cellules de figure du squelette (fig-emploi-chomage, fig-emploi-informalite) sont remplacées par des TODO (données) qui nomment la série ; elles se rétablissent par ppg-scaffold une fois les séries versées. En attendant, les points publiés sont donnés en tableaux courts. -->
+<!-- Figures : fig-emploi-chomage et fig-emploi-informalite sont engendrées par reperes_paraguay.figures_poids depuis data/series/emploi.csv (relevé : reperes_paraguay.releve_emploi, tableaux INE). -->
 
 ```{python}
 #| echo: false
@@ -66,11 +66,13 @@ Fuente: Instituto Nacional de Estadística, comunicado sobre la EPHC del cuarto 
 
 Nota: familia de las encuestas (INE, encuesta continua de hogares, trimestral). Una raya indica un valor no leído en la fuente para ese trimestre; el INE da la variación de la tasa de ocupación entre los dos trimestres, +1,7 puntos. El INE da el número de subocupados como valor aproximado.
 
-<!-- TODO (données) figure fig-emploi-chomage — « Unemployment rate, population aged 15 and over, Paraguay, by quarter (%, INE, EPHC) » : série py-ine-ephc-tasa-desocupacion à verser au cache ; rétablir la cellule par ppg-scaffold ; note de lecture : famille enquête (INE, EPHC trimestrielle), % de la force de travail, population de 15 ans et plus -->
+Dos trimestres separados por un año no forman una serie. El INE publica las tasas trimestrales desde el primer trimestre de 2017 (@fig-emploi-chomage) [@ine-ephc-tasas-2017-2026]. La desocupación osciló entre el 5,1 y el 7,4 % de la fuerza de trabajo en 2017-2019 y entre el 6,6 y el 8,4 % en 2020-2021, y alcanzó su nivel más alto de la serie, el 8,4 %, en el primer trimestre de 2022. Luego bajó: el 3,6 % del cuarto trimestre de 2025 es el valor más bajo de la serie, y la tasa fue del 4,1 % en el segundo trimestre de 2026, el último trimestre del cuadro. La tasa varía uno o dos puntos de un trimestre a otro; conviene, por ello, comparar un trimestre con el mismo trimestre de otros años, como lo hace el INE.
 
-<!-- TODO (données) verser py-ine-ephc-tasa-desocupacion, py-ine-ephc-tasa-ocupacion, py-ine-ephc-subocupacion (tableur EPHC 22-I à 25-III, copie locale indiquée au backlog, puis notices INE) -->
+La desocupación es más alta entre las mujeres que entre los hombres en todos los trimestres salvo uno (el segundo de 2018). La brecha fue máxima en 2020, de unos cinco puntos en el tercer y el cuarto trimestre (10,9 % para las mujeres frente a 5,8 % para los hombres en el tercer trimestre), y casi se había cerrado en el cuarto trimestre de 2025 (3,6 % para ambos).
 
-Dos trimestres separados por un año no forman una serie. La trayectoria trimestral de la desocupación y de la ocupación desde que la encuesta pasó a ser continua se mostrará aquí una vez reunidos los cuadros trimestrales del INE; hasta entonces, las cifras anteriores describen un solo trimestre, comparado con el mismo trimestre del año anterior.
+{{< include _gen/emploi-chomage.md >}}
+
+<!-- TODO (données) taux d'occupation et d'activité trimestriels relevés dans data/series/emploi.csv (ephc.tasa_ocupacion, ephc.tasa_fuerza_trabajo) : figure à décider ; sous-emploi (deux définitions, notes 2/ et 3/ du Cuadro 1) non relevé -->
 
 <!-- TODO (documentaliste) notice INE 3102 (T3 2026) et résumé EPHC 3er trimestre 2026 : taux d'activité, d'occupation, chômage, sous-emploi (Wayback en échec ; rejouer sous VPN) ; valeurs T3 2025 (notice 2668, extrait seulement) et T3 2026 (presse) à ne publier qu'après lecture de la page INE -->
 
@@ -110,9 +112,11 @@ Fuente: INE, comunicado sobre *Ocupación Informal 2022 y 2025* [@ine-ocupacion-
 
 Nota: familia de las encuestas; las tres medidas se estiman a partir de la EPHC. Una raya indica un valor no leído en una página del INE. Las filas no se enlazan: difieren por período, población y criterio.
 
-<!-- TODO (données) figure fig-emploi-informalite — « Informal employment outside agriculture, Paraguay, 2022 and 2025 (% of non-agricultural employment, INE definition) » : série py-ine-informalidad-no-agropecuaria-anual à verser au cache (valeur 2022 à lire dans la publication INE) ; rétablir la cellule par ppg-scaffold ; note de lecture : famille enquête, définition INE (RUC / cotisation), champ non agricole -->
+La medida anual del INE se publica para 2022 a 2025 (@fig-emploi-informalite). La ocupación informal no agropecuaria bajó del 62,5 % en 2022 al 60,1 % en 2025, con una pausa en 2024 (61,4 %, tras 61,1 % en 2023). Es más alta entre las mujeres que entre los hombres cada año, por cuatro a cinco puntos [@ine-ocupacion-informal-2022-2025-cuadros].
 
-<!-- TODO (documentaliste) publication INE « Ocupación informal 2022 y 2025 » (PDF) : valeur 2022, méthode, intervalle de confiance, définition RUC/cotisation -->
+{{< include _gen/emploi-informalite.md >}}
+
+<!-- TODO (documentaliste) publication INE « Ocupación informal 2022 y 2025 » (PDF) : méthode, intervalle de confiance, définition RUC/cotisation -->
 
 <!-- TODO (documentaliste) MTESS, Observatorio Laboral, informalité des 15-29 ans (2022, 2025) et Informe de Gestión 2025 : PDF non ouverts -->
 
