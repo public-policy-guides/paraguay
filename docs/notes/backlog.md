@@ -314,6 +314,10 @@
       traduit le titre « Base législative » → « Legal basis » dans 7 pages en (cotisations, retraites, prestations).
 - [x] Socle : « Base législative » en dur dans `squelette.py` : déjà corrigé sur origin/main (68c327e, « Titre de la
       base législative dans la langue de la page ») ; la branche `gen-es` (worktree utilisé ici) ne l'a pas.
+- [x] (9e session) Poussées sans PR ni fusion : openfisca-policy-app `cas-types-reforme-es` (e3c33b6, public-policy-labs) ;
+      portail `benjello/pages-pays` (42fbf75 ; Paraguay « in preparation », sans lien guide ni app).
+- [ ] Restent : premiers commits de l'app et de `policy-guides-sources/paraguay` (`/commit` dans chaque dossier) ;
+      distant du guide et de l'app à créer (privé recommandé, décision) ; PR du portail après liens guide + app.
 - [ ] Socle : branche `gen-es` (9d167e5, blocs engendrés en es, `langue_origine`) **non poussée**, en avance de 1 et
       en retard de 7 sur origin/main ; à rebaser sur main (conflit probable sur `squelette.py`) puis pousser/fusionner
       (décision) ; ensuite repointer le guide sur le socle main et retirer le worktree.
