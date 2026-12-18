@@ -15,3 +15,4 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Ley N° 7322/2024 que establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión, arts. 3 y 6 [@ley7322_2024]
 - Decreto N° 3139/2024 por el cual se reglamenta la Ley N° 7322/2024, art. 2 c (comunidad indígena inscrita en el INDI) (Gaceta Oficial N° 265 del 26-12-2024)
 - Ley N° 7322/2024 que establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión, art. 16 [@ley7322_2024]
+- Ley N° 7609/2025 que aprueba el Presupuesto General de la Nación para el ejercicio fiscal 2026, arts. 175, 271 [@ley7609_2025]

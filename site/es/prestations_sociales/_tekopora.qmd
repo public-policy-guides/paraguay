@@ -183,21 +183,19 @@ describen aquí (@sec-tek-mise-en-place).
 
 <!-- TODO (documentaliste) contexte de 2011 : sources de l'époque (presse, SAS, exposé des motifs de la Ley 4087) ; Decreto 1928/2009 pour l'« avant » -->
 
-**Entre 2011 y 2026**, se establecen cuatro pasos. En 2015, el Decreto 4615/2015 modificó el
+**Entre 2011 y 2026**, se establecen cuatro pasos. En [2015](#r-tek-2015), el Decreto 4615/2015 modificó el
 Decreto 7743/2011, conforme al cual las reglas operativas del programa se aprueban por resolución,
 para limitar la permanencia de una familia a seis años, ampliables hasta diez si sigue siendo
 elegible [@mds_res433_2024, p. 4]. En 2018, la Ley 6137/2018 elevó la Secretaría de Acción Social a
 rango ministerial como Ministerio de Desarrollo Social, que administra el programa desde entonces
-[@ley6137_2018]. En 2023, bajo el nombre de Tekoporã Mbarete, las transferencias se elevaron de
+[@ley6137_2018]. En [2023](#r-tek-2023), bajo el nombre de Tekoporã Mbarete, las transferencias se elevaron de
 manera uniforme en un 25 %, la primera actualización desde 2015 según el Ministerio de Economía y
 Finanzas [@mef_ifp_2024, p. 23], hasta alcanzar los [montos publicados por el MDS](#r-tek-mds-2026)
 [@mds_tekopora; @cepal_bpsnc_tekopora]; el texto de la medida y su fecha de entrada en vigencia no
-están identificados aquí. El 18 de abril de 2024, la Resolución MDS 433/2024 aprobó un nuevo manual
+están identificados aquí. El [18 de abril de 2024](#r-tek-2024), la Resolución MDS 433/2024 aprobó un nuevo manual
 operativo del programa, derogando la Resolución 563/2016, que a su vez había reemplazado a la
 Resolución 595/2012 [@mds_res433_2024, p. 1]. El registro a continuación enumera estos textos fecha
 por fecha.
-
-<!-- TODO (rédacteur) ancres de registre absentes pour Decreto 4615/2015 et la hausse de 2023 (r-tek-2015, r-tek-2023) : lier les dates une fois les lignes versées au dispositif tekopora.yml -->
 
 <!-- TODO (documentaliste) Leyes 5189/2014, 5282/2014, 7089/2023 (objet, lien avec Tekoporã) — citées par le MDS comme « normativa » -->
 

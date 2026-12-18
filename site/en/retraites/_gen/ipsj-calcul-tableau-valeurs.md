@@ -2,7 +2,7 @@
 Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
-| Parameter | 22 December 1992 | 31 December 2024 |
+| Parameter | 31 December 1992 | 31 December 2024 |
 |---|---:|---:|
 | Ordinary pension: age | 60 years | 60 years |
 | Ordinary pension: years of contributions | 25 years | 25 years |

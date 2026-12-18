@@ -6,8 +6,8 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Decreto-Ley N° 1860/1950 que modifica el Decreto-Ley N° 17.071, arts. 17, 23-24, 59-62 (texto no leído; conocido por su reescritura posterior) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 375/1956 que aprueba el Decreto-Ley N° 1860/1950, texto no leído (ausente del catálogo de la Gaceta) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 537/1958, texto no leído (citado por el título de la Ley 98/1992) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
-- Ley N° 430/1973, texto no leído (citado por el título de la Ley 98/1992; arts. 14, 23, 25 reescritos por la Ley 98 art. 4) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
-- Ley N° 1286/1987, texto no leído (citado por el título de la Ley 98/1992) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
+- Ley N° 430 que establece el derecho al beneficio de jubilaciones y pensiones complementarias a cargo del Instituto de Previsión Social, arts. 4 a)-d), 14 [@ley430_1973] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
+- Ley N° 1286 que modifica y amplía disposiciones de las leyes que rigen el Instituto de Previsión Social (IPS), art. 5 [@ley1286_1987] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 98 que establece el régimen unificado de jubilaciones y pensiones y modifica las disposiciones del Decreto-Ley N° 1860/50, art. 2 (nueva redacción de los arts. 17, 23-24 del Decreto-Ley N° 1860/50) [@ley98_1992] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 98/1992, art. 2 (art. 17 i del Decreto-Ley N° 1860/50) [@ley98_1992] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 98/1992, art. 2 (art. 17, incisos d, f, ll, m, ñ, p del Decreto-Ley N° 1860/50) [@ley98_1992] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}

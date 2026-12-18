@@ -238,6 +238,36 @@ etapes:
         jo: Gaceta Oficial N° 215 del 28-10-2024
         cle: ley7322_2024
 
+  - periode: "2026 (budget law)"
+    nature: >
+      The 2026 budget law requires the MEF directorate of non-contributory pensions and the MDS
+      directorate of the universal pension to check each month, within ten days, that
+      beneficiaries still meet the conditions of arts. 3 and 12 of Ley 7322/2024 (civil registry,
+      INDI, SENADIS, DNIT, SENACSA, pension funds) (art. 175), and authorises the MEF to modify
+      the budget to provide the appropriations required by arts. 3 and 9 of Ley 7322/2024 — the
+      floor of the amount and the minimum yearly incorporation (art. 271). It fixes neither the
+      amount of the pension nor the date of its adjustment.
+    date_effet: "2026-01-01"
+    portee: ajustement
+    statut: verifie
+    regime: general
+    traductions:
+      es:
+        periode: "2026 (ley de presupuesto)"
+        nature: >
+          La ley de presupuesto de 2026 obliga a la dirección de pensiones no contributivas del
+          MEF y a la dirección de la pensión universal del MDS a verificar cada mes, dentro de
+          diez días, que los beneficiarios siguen cumpliendo las condiciones de los arts. 3 y 12
+          de la Ley 7322/2024 (registro civil, INDI, SENADIS, DNIT, SENACSA, cajas) (art. 175), y
+          autoriza al MEF a modificar el presupuesto para prever los créditos exigidos por los
+          arts. 3 y 9 de la Ley 7322/2024 — el piso del monto y la incorporación anual mínima
+          (art. 271). No fija ni el monto de la pensión ni la fecha de su ajuste.
+    textes:
+      - titre: Ley N° 7609/2025 que aprueba el Presupuesto General de la Nación para el ejercicio fiscal 2026
+        article: arts. 175, 271
+        cle: ley7609_2025
+        lecture: PDF MEF (LEY_7609_PGN_2026_OCR.pdf), couche texte OCR
+
 parametres:
   - id: pu_edad
     libelle: Age, general eligibility

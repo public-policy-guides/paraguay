@@ -10,6 +10,53 @@ langue_origine: en  # champs saisis en anglais (socle gen-es) ; es par traductio
 id: iva
 titre: Impuesto al Valor Agregado (IVA)
 etapes:
+  - periode: "1952-1956"
+    nature: >
+      Decreto-Ley N° 5 of 12 January 1952 "De impuestos internos al consumo" (internal
+      consumption taxes), approved by Congress through Ley 344/1956. Its rates ("tabla de
+      tributación") are not established; it was repealed by Ley 125/1991 (art. 254).
+    date_effet: "1956-06-06"
+    portee: etape
+    statut: annonce
+    regime: general
+    traductions:
+      es:
+        nature: >
+          Decreto-Ley N° 5 del 12 de enero de 1952 «De impuestos internos al consumo», aprobado
+          por el Congreso mediante la Ley 344/1956. Sus tasas («tabla de tributación») no están
+          establecidas; fue derogado por la Ley 125/1991 (art. 254).
+    textes:
+      - titre: Ley N° 344 que aprueba el Decreto-Ley N° 5 del 12 de enero de 1952, de impuestos internos al consumo
+        article: art. 1 (texto del Decreto-Ley no leído)
+        cle: ley344_1956
+
+  - periode: "1969"
+    id: iva-1969
+    nature: >
+      Single-stage sales tax on goods ("Impuesto a las Ventas de mercaderías, el cual incidirá
+      en el precio de aquellas en una sola etapa de la comercialización"): sales between
+      registered sellers outside the tax; 3 % on goods of domestic production, 5 % on imported
+      goods, 10 % on a list of imported goods; staple domestic foods, fuels and medicines exempt,
+      domestic tobacco and beverages under their own regime. Whether Ley 125/1991 repealed it is
+      not established.
+    date_effet: "1969-02-01"
+    portee: etape
+    statut: verifie
+    regime: general
+    traductions:
+      es:
+        nature: >
+          Impuesto monofásico a las ventas («Impuesto a las Ventas de mercaderías, el cual
+          incidirá en el precio de aquellas en una sola etapa de la comercialización»): ventas
+          entre vendedores inscritos fuera del impuesto; 3 % sobre bienes de producción nacional,
+          5 % sobre bienes importados, 10 % sobre una lista de bienes importados; alimentos
+          básicos nacionales, combustibles y medicamentos exentos, tabaco y bebidas nacionales
+          bajo régimen propio. No está establecido si la Ley 125/1991 lo derogó.
+    textes:
+      - titre: Ley N° 69 que establece un impuesto a las ventas
+        article: arts. 1-3, 31, 33-34, 61 (promulgada el 26-12-1968)
+        cle: ley69_1968
+
   - periode: "1992"
     id: iva-1992
     nature: >

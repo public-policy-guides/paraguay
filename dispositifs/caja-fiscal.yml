@@ -17,8 +17,8 @@
 # - décret réglementaire de la Ley 7633 (art. 23) : non trouvé — non saisi.
 # - date d'application effective des nouveaux taux dans la paie (la loi dit 18-03-2026 ; « avril
 #   2026 » est de la presse, NV) — non saisie.
-# - action d'inconstitutionnalité devant la CSJ (mai 2026) : presse seule (NV) — non saisie comme
-#   étape (pas de décision connue).
+# - action d'inconstitutionnalité devant la CSJ (26-05-2026) : saisie comme ligne sans effet
+#   (presse, ABC lu) ; aucune décision ni suspension connue au 18-12-2026.
 # - grilles détaillées des arts. 12 et 17 (taux par année/âge) : à saisir plus tard en paramètre
 #   barème (cf_docentes_tasas, cf_fuerzas_tasas) ; non faites dans cette passe.
 
@@ -268,6 +268,32 @@ etapes:
       - titre: Ley N° 7633/2026
         article: art. 17 (nuevo art. 93 de la Ley N° 7280/2024), art. 18
         jo: Gaceta Oficial N° 67 del 18-03-2026
+
+  - periode: "2026 (constitutional challenge)"
+    nature: >
+      Action of unconstitutionality against Ley 7633/2026 filed before the Supreme Court of
+      Justice by teachers' unions, with the sponsorship of the Defensoría del Pueblo, together
+      with a request for a precautionary measure suspending the law (contested: the 19 %
+      contribution, the minimum age of 53 with 25 years of contributions). No decision of the
+      Court and no suspension of the law are identified (press searched up to December 2026):
+      this line has no effect on the rules above.
+    date_effet: "2026-05-26"
+    portee: ajustement
+    statut: annonce
+    traductions:
+      es:
+        periode: "2026 (acción de inconstitucionalidad)"
+        nature: >
+          Acción de inconstitucionalidad contra la Ley 7633/2026 presentada ante la Corte Suprema
+          de Justicia por gremios docentes, con el patrocinio de la Defensoría del Pueblo, junto
+          con un pedido de medida cautelar de suspensión de la ley (se impugnan el aporte del 19 %
+          y la edad mínima de 53 años con 25 años de aportes). No se identifica ninguna decisión
+          de la Corte ni suspensión de la ley (prensa consultada hasta diciembre de 2026): esta
+          línea no tiene efecto sobre las reglas anteriores.
+    textes:
+      - titre: "Jubilación docente: plantean acción de inconstitucionalidad contra reforma de caja fiscal (ABC Color)"
+        article: artículo de prensa del 26-05-2026
+        cle: abc_inconstitucionalidad_caja_fiscal_2026_05_26
 
 parametres:
   - id: cf_aporte_afiliado

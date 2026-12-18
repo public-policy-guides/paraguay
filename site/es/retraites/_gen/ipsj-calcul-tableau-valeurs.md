@@ -2,7 +2,7 @@
 Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
-| Parámetro | 22 de diciembre de 1992 | 31 de diciembre de 2024 |
+| Parámetro | 31 de diciembre de 1992 | 31 de diciembre de 2024 |
 |---|---:|---:|
 | Jubilación ordinaria: edad | 60 years | 60 years |
 | Jubilación ordinaria: años de aportes | 25 years | 25 years |

@@ -204,31 +204,95 @@ etapes:
         jo: Gaceta Oficial N° 186 del 25-09-2019
         url: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
 
-  - periode: "2020-2026"
+  - periode: "2020 (postponement)"
     nature: >
-      Minor adjustments after the 2020 reform: postponement of the withholding on game winnings
-      (art. 4 of Decreto 3184/2019) from 30 June 2020 to 1 January 2021; regulatory resolution on
-      filing forms. No law amending arts. 47-70 of Ley 6380/2019, and no updating decree of the
-      amounts under art. 139 (indexation above 10 % cumulative CPI change), has been found in this
-      pass.
-    date_effet: "2020-06-30"
+      Postponement, in the COVID-19 context, of the IRP withholding on game winnings (art. 4 of
+      Decreto 3184/2019) from 30 June 2020 to 1 January 2021. No law amending arts. 47-70 of Ley
+      6380/2019, and no updating decree of the amounts under art. 139 (indexation above 10 %
+      cumulative CPI change), has been found.
+    date_effet: "2020-06-05"
+    portee: ajustement
+    statut: verifie
+    regime: rsp
+    traductions:
+      es:
+        periode: "2020 (postergación)"
+        nature: >
+          Postergación, en el contexto del COVID-19, de la retención del IRP sobre premios de
+          juegos (art. 4 del Decreto 3184/2019) del 30 de junio de 2020 al 1 de enero de 2021. No
+          se ha encontrado ninguna ley que modifique los arts. 47-70 de la Ley 6380/2019, ni
+          ningún decreto de actualización de los montos previstos en el art. 139 (indexación por
+          encima del 10 % de variación acumulada del IPC).
+    textes:
+      - titre: Decreto N° 3667/2020 modificatorio del Decreto N° 3184/2019
+        article: art. 1 (postergación de la retención sobre premios de juegos al 1-1-2021)
+        cle: decreto3667_2020
+        url: https://impuestospy.com/impuestos/decreto-n-3-667-2020/
+        lecture: texte lu sur relais non officiel (impuestospy.com)
+
+  - periode: "2021 (game winnings)"
+    nature: >
+      Regulation of the IRP withholding on game winnings: 8 % withheld on each cash prize of at
+      least G 500,000 (new art. 50 of the Anexo); property administrators and mandate companies
+      become withholding agents (new art. 16). In force on 1 January 2021, except the art. 16
+      change (day after publication).
+    date_effet: "2021-01-01"
+    portee: ajustement
+    statut: verifie
+    regime: rsp
+    traductions:
+      es:
+        periode: "2021 (premios de juegos)"
+        nature: >
+          Reglamentación de la retención del IRP sobre premios de juegos de azar: 8 % retenido
+          sobre cada premio en dinero igual o superior a G 500.000 (nuevo art. 50 del Anexo); las
+          administradoras de inmuebles y las sociedades de mandato pasan a ser agentes de
+          retención (nuevo art. 16). En vigencia el 1 de enero de 2021, salvo el cambio del art.
+          16 (día siguiente a su publicación).
+    textes:
+      - titre: Decreto N° 4661/2020 por el cual se reglamenta la retención del IRP sobre los premios en dinero provenientes de los juegos de azar y se modifican los artículos 16 y 50 del Anexo al Decreto N° 3184/2019
+        article: arts. 3, 9-11 (Asunción, 31-12-2020; Gaceta no consultada)
+        cle: decreto4661_2020
+        url: https://impuestospy.com/impuestos/decreto-n-4-661-2020/
+        lecture: texte lu sur relais non officiel (impuestospy.com)
+
+  - periode: "2022 (regulation)"
+    nature: >
+      Amendment of arts. 9, 31, 40 and 54 of the Anexo: only the part of severance and notice pay
+      exceeding the legal limit is taxable (art. 9); taxable base on the sale of movable property
+      (lesser of 30 % of the price or the gain, art. 31); registration within 30 working days
+      (art. 40); other personal-service income (art. 54).
+    date_effet: "2022-05-10"
+    portee: ajustement
+    statut: verifie
+    traductions:
+      es:
+        periode: "2022 (reglamento)"
+        nature: >
+          Modificación de los arts. 9, 31, 40 y 54 del Anexo: solo es gravable la parte de las
+          indemnizaciones por despido y por falta de preaviso que excede el límite legal (art.
+          9); base imponible de la venta de bienes muebles (el menor entre el 30 % del precio y la
+          ganancia, art. 31); inscripción dentro de 30 días hábiles (art. 40); otras rentas de
+          servicios personales (art. 54).
+    textes:
+      - titre: Decreto N° 7047/2022 por el cual se modifican los artículos 9°, 31, 40 y 54 del Anexo al Decreto N° 3184/2019
+        article: art. 1 (Asunción, 10-05-2022; Gaceta no consultada)
+        cle: decreto7047_2022
+        lecture: texte lu sur relais non officiel (impuestospy.com)
+
+  - periode: "2020 (filing forms)"
+    nature: >
+      Regulatory resolution on IRP filing forms (date not established here).
     portee: ajustement
     statut: annonce
     regime: rsp
     traductions:
       es:
-        periode: "2020-2026"
+        periode: "2020 (formularios)"
         nature: >
-          Ajustes menores tras la reforma de 2020: postergación de la retención sobre premios de
-          juegos (art. 4 del Decreto 3184/2019) del 30 de junio de 2020 al 1 de enero de 2021;
-          resolución reglamentaria sobre los formularios de declaración. No se ha encontrado en
-          esta pasada ninguna ley que modifique los arts. 47-70 de la Ley 6380/2019, ni ningún
-          decreto de actualización de los montos previstos en el art. 139 (indexación por encima
-          del 10 % de variación acumulada del IPC).
+          Resolución reglamentaria sobre los formularios de declaración del IRP (fecha no
+          establecida aquí).
     textes:
-      - titre: Decreto N° 3667/2020 modificatorio del Decreto N° 3184/2019
-        article: art. 1 (postergación de la retención sobre premios de juegos al 1-1-2021)
-        lecture: annotation consolidée (décret lui-même non ouvert)
       - titre: Resolución General N° 69/2020 (SET) por la cual se reglamentan las disposiciones relativas al IRP y se aprueban los formularios de declaraciones juradas
         article: encabezado y art. 1 (contenido ulterior no leído)
         lecture: texte lu sur relais non officiel (baselegal.com.py) jusqu'à l'art. 1 seulement

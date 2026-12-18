@@ -2,6 +2,8 @@
 Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
+- Ley N° 430 que establece el derecho al beneficio de jubilaciones y pensiones complementarias a cargo del Instituto de Previsión Social, arts. 4, 14 [@ley430_1973] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
+- Ley N° 1286 que modifica y amplía disposiciones de las leyes que rigen el Instituto de Previsión Social (IPS), art. 6 [@ley1286_1987] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 98 que establece el régimen unificado de jubilaciones y pensiones y modifica las disposiciones del Decreto-Ley N° 1860/50, art. 2 (nueva redacción de los arts. 59-62 del Decreto-Ley N° 1860/50) [@ley98_1992] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 98/1992, art. 2 (art. 62 del Decreto-Ley N° 1860/50) [@ley98_1992] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 4290 que establece el derecho a solicitar reconocimiento de servicios anteriores en el Instituto de Previsión Social y modifica parcialmente el artículo 59 del Decreto-Ley N° 1860/50, texto no leído (Gaceta Oficial N° 67 del 06-04-2011) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment} `traduction manquante : jo`{=comment}

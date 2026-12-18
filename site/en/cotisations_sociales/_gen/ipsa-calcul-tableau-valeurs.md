@@ -4,7 +4,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 
 | As from | Employee | Employer |
 |---|---:|---:|
-| 22 December 1992 | 9% | 14% |
+| 31 December 1992 | 9% | 14% |
 
 : IPS general scheme — contribution rates by payer (% of the wage) {#tbl-ipsa-tasas .striped}
 

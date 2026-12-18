@@ -4,7 +4,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 
 | A partir del | Trabajador | Empleador |
 |---|---:|---:|
-| 22 de diciembre de 1992 | 9 % | 14 % |
+| 31 de diciembre de 1992 | 9 % | 14 % |
 
 : Régimen general del IPS: tasas de cotización por sujeto obligado (% del salario) {#tbl-ipsa-tasas .striped}
 

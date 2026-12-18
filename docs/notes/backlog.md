@@ -124,6 +124,9 @@
       le 1-7-2026 (26,3) ; IVA : intérêts de prêts au cas général g). 5 clés ajoutées à `references.json`
       (copié dans `site/en` et `site/es`). Reste : version es ; SML 2020-2024 ; date de vigencia de la
       DNIT (19 ou 22-8-2023) ; décret d'actualisation art. 139 (indécidable).
+- [x] (8e session) Pile du modèle POUSSÉE (accord « B ») : PR empilées #7 (ips-tasas-ley98, base main) → #8 → #9 → #10 →
+      #11 (ips-sin-tope) sur openfisca/openfisca-paraguay ; à fusionner dans l'ordre (revue amont). L'app pointe sur la
+      branche GitHub `tbs/ips-sin-tope` (uv.lock f4eb091 ; 7 tests OK) ; revenir à `main` après fusion.
 - [ ] Modèle (2026-12-18, 4e session) : `tbs/periodicite-irp-add` FUSIONNÉE en amont (PR #5, puis #6 : origin/main 0.2.3) ;
       branche et worktree locaux supprimés, `main` local avancé (ff). Pile LINÉAIRE de branches locales sur origin/main
       (commits locaux, worktrees `~/projets/openfisca-paraguay-tbs/<nom>`, 16 tests et lint OK au sommet) — à pousser
@@ -147,9 +150,13 @@
       - [x] (4e session) Rebranchée sur le sommet de la pile (`ips-sin-tope`) : IPS 9 %, test 8 M mis à jour
         (IRP sur renta bruta 87,36 M) ; version du modèle lue dans les métadonnées ; avertissements à jour ;
         catalogue en complet, catalogue es pour les textes du pays ; 7 tests OK ; lancement es contrôlé.
-      - [ ] es du MOTEUR (`openfisca-policy-app`, ENGINE_CATALOG et shiny/texts.py n'ont que fr/en) : à faire au
-        socle de l'app ; d'ici là les en-têtes génériques restent en français en es.
-      - [ ] paramètres éditables non affichés dans l'onglet Cas types (socle v0.9.1) ;
+      - [x] (8e session, « C ») openfisca-policy-app 0.10.0, commit LOCAL e3c33b6 sur `cas-types-reforme-es` (worktree
+        `~/projets/openfisca-policy-app-wt/cas-types-reforme-es`, NON poussé) : bouton « Reforma » dans Cas types
+        (Ley vigente / Reforma / Diferencia), catalogues es complets, nombres 2.798.309,5 ; 100 tests + 7 Paraguay OK
+        (vérifié). Décision : push + PR. Reports : réforme seulement dans le tableau (cascade graphique, vue latérale,
+        taux : loi en vigueur) ; boucle réactive testée au navigateur seulement ; pays qui ignorent `reform` dans
+        `typical_cascades` → différence nulle silencieuse (opt-out `typical_reform = False`) ; montants du tableau
+        sans séparateur ; es à relire par un locuteur. Après fusion : app Paraguay sur la version publiée.
       - [ ] pas de Hambre Cero ; le SML au 1er janvier ; langue par défaut fr (le guide est en en).
 - [x] Fiscalité en es (2026-12-18, 3e session) : `site/es/fiscalite/{index,_irp,_iva}.qmd` traduits de l'en
       (clés, ancres, renvois, includes identiques, contrôlé par script) ; `structure-es.yml` (résumé, chapitres) ;
@@ -243,6 +250,15 @@
       - [ ] Futurs : autres caisses de retraite ; Hambre Cero ; tarif social ANDE ; chapitre pauvreté.
 - [ ] Courriel à Ernesto : brouillon `~/[privé]/brouillons/2026-12-18-1-ernesto-rodriguez-micropar.txt`
       ([retiré] créée) ; [À COMPLÉTER] liens guide, modèle, app, données ; envoi = humain.
+- [ ] (8e session) Microdonnées annuelles EPHC 2024-2025 : ine.gov.py (168.90.177.189) **filtre https par pays** :
+      443 joignable d'Espagne et des États-Unis (check-host.net), hors délai de TN, FR ([serveur]), NL, SE, SI, RU, IR ;
+      port 80 → 302 vers https. Voies : VPN sortant ES/US ; GitHub Actions (runners US, décision) ; Ernesto. Dans le .eml MICROPAR (fil depuis déc. 2025), les
+      3 liens [retiré] sont les [retiré] (signature), pas des données. [retiré]: 12 fichiers, AUCUN fichier annuel ; 6 nouveaux copiés dans
+      `corpus/[retiré]/` (rapport ES 27-03-2026 et versions intermédiaires, questionnaire docx, liste des membres
+      du ménage), registre à jour. Ernesto a les fichiers annuels (il reproduit 16,0 % / 19,6 %) : les lui demander
+      (ajouter à `micropar-reponse-brouillon.md`) ou télécharger depuis un autre réseau / VPN.
+- [ ] Lire le rapport ES du 27-03-2026 (`corpus/[retiré]/`) contre la version 07-01 et le documento técnico du
+      30-10 : corrections déjà faites ? (source secondaire, index de pistes seulement).
 - [ ] Microdonnées : le tableur EPHC trimestriel (personnes, 22-I à 25-III, 157 variables, FEX.2022,
       revenus E01 dont jubilación, Tekoporã, pensión, adulto mayor ; E01 absents en 25-III) est référencé
       par `~/.config/openfisca-survey-manager/raw_data.ini` à l'emplacement `~/data/paraguay/ephc` :
@@ -307,9 +323,22 @@
       Contrôlé sur pièce : Ley 430/1973 art. 4 (2 % / 3 %), Ley 6380 art. 139 (arts. 27, 39, 62, 69 ; faculté).
       Le rédacteur fiscalité a corrigé une erreur du lot C (« rupture de 2020 » de l'IVA = autre ligne du tableau).
       BILAN OK. PDF mis au corpus : `mef/{ifp-2026,ley-7609-pgn-2026,gasto-social-2026-02}.pdf`,
-      `mds/mds-res433-2024-manual-tekopora.pdf`, `ine/ine-noticia-2806-wayback.html` (lignes de provenance à écrire).
+      `mds/mds-res433-2024-manual-tekopora.pdf`, `ine/ine-noticia-2806-wayback.html` (lignes de provenance écrites en 8e session).
 - [ ] Relecture humaine des passages ajoutés (diff des 8 couples de .qmd).
-- [ ] Dispositifs à compléter (propositions des rédacteurs, schéma à relire) :
+- [x] (8e session) Dispositifs complétés — à relire avec le diff : `ips-aportes` (Ley 98 datée 1992-12-31 partout,
+      aussi `ips-jubilaciones` et `docs/notes/retraites-ips*-plan.yml` ; étapes 1973 complémentaire 2 %/3 % et
+      1987 jubilados 7 % [fin 1992-12-30], paramètre `ips_aporte_jubilados` 7 % → 6 % ; Ley 537/1958 : objet non
+      établi — le dispositif disait « maternité », le lot A dit « maîtres », NV ; date retirée) ; `ips-jubilaciones`
+      (étape 1973) ; `irp` (2020 postergación datée 5-6-2020, 2021 Decreto 4661, 2022 Decreto 7047 sans régime ;
+      RG 69/2020 sans date) ; `iva` (1952-1956 DL 5/Ley 344, 1969 Ley 69, régime `general` pour sortir de l'état du
+      droit) ; `tekopora` (tek-2015, tek-2023 [MEF IFP 2024 p. 23, sans date], tek-2024 lu ; ancres liées en/es,
+      TODO rédacteur retiré) ; `pension_universal` (2026, Ley 7609 arts. 175, 271) ; `caja-fiscal` (action CSJ du
+      26-05-2026, ligne sans effet, statut annonce). socle-engendrer + socle-verifier-tout : BILAN OK.
+      Provenance : 5 copies versées à `~/data/policy-guides-sources/paraguay/sources/registre.yml` (IFP 2026 dans
+      l'entrée IFP ; nouvelles entrées MEF PGN/gasto social, MDS biblioteca, INE noticias) ; URL de
+      `gasto-social-2026-02.pdf` retrouvée et inscrite au registre (sha256 identique) ; reste : horodatage Wayback de
+      `ine-noticia-2806-wayback.html`.
+- [x] ~~Dispositifs à compléter~~ (fait, voir ci-dessus) — propositions d'origine :
       `ips-aportes.yml` (date_effet 1992 → 1992-12-31 ; période « 1987-1992 jubilados » 7 %, Ley 1286 art. 5) ;
       `ips-jubilaciones.yml` (régime complémentaire Ley 430/1973, 2 % / 3 %) ; `irp.yml` (Decretos 4661/2020,
       7047/2022) ; `iva.yml` (antécédents Ley 344/1956, Ley 69/1968) ; `tekopora.yml` (r-tek-2015 Decreto 4615,

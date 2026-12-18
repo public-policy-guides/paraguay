@@ -96,7 +96,7 @@ sections:
     libelles: {ips_edad_ordinaria: 'Ordinary pension: age', ips_anios_ordinaria: 'Ordinary pension: years of contributions', ips_tasa_ordinaria: 'Ordinary pension: replacement rate', ips_tasa_anticipada: 'Early pension at 55: replacement rate', ips_meses_base_objetivo: 'Reference wage: months averaged (once phased in)'}
     orientation: parametres_en_lignes
     entete: Parameter
-    dates: ['1992-12-22', '2024-12-31']
+    dates: ['1992-12-31', '2024-12-31']
   todo:
   - (documentaliste) Ley 4290/2011 (retraite proportionnelle, art. 59) ; plafond « 300 jornales » (article ?) ; revalorisation des pensions en cours ; lecture IPS du comptage des 120 mois (portail c=466)
   - (rédacteur) la montée 36 → 120 se dit en prose et en formule, pas en 84 lignes de tableau ; la valeur de 2026 (48 à 59 mois) est une arithmétique du dépôt

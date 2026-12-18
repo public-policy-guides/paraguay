@@ -22,6 +22,35 @@ id: ips-jubilaciones
 titre: IPS pensions
 
 etapes:
+  - periode: "1973 (complementary scheme)"
+    id: ipsj-1973
+    nature: >
+      Second tier at the IPS, the "Beneficio de Jubilaciones y Pensiones Complementarias", with
+      resources of its own: 2 % of wages from employers and 3 % from workers, plus 5 % of wages
+      for the buy-back of recognised past service. Ley 1286/1987 later capped the complementary
+      pension at 250 times the daily minimum wage (300 times when combined with an old-age pension
+      under Ley 375/1956). How the base pension was calculated before 1992 is not established.
+    date_effet: "1973-12-28"
+    portee: etape
+    statut: verifie
+    traductions:
+      es:
+        periode: "1973 (régimen complementario)"
+        nature: >
+          Segundo nivel en el IPS, el «Beneficio de Jubilaciones y Pensiones Complementarias»,
+          con recursos propios: 2 % de los salarios a cargo de los empleadores y 3 % a cargo de
+          los trabajadores, más un 5 % de los salarios para el reconocimiento de servicios
+          anteriores. La Ley 1286/1987 limitó luego la jubilación complementaria a 250 veces el
+          salario mínimo diario (300 veces cuando se acumula con una pensión de vejez de la Ley
+          375/1956). No está establecido cómo se calculaba la jubilación básica antes de 1992.
+    textes:
+      - titre: Ley N° 430 que establece el derecho al beneficio de jubilaciones y pensiones complementarias a cargo del Instituto de Previsión Social
+        article: arts. 4, 14
+        cle: ley430_1973
+      - titre: Ley N° 1286 que modifica y amplía disposiciones de las leyes que rigen el Instituto de Previsión Social (IPS)
+        article: art. 6
+        cle: ley1286_1987
+
   - periode: "1992"
     id: ipsj-1992
     nature: >
@@ -30,7 +59,7 @@ etapes:
       pension at 55 years and 30 years, 80 % + 4 percentage points per year of age beyond 55, up
       to 59 (96 %); disability 50 % + 1.5 point per 50 weeks of contributions beyond 150;
       survivors' pension 60 % of the deceased's pension.
-    date_effet: "1992-12-22"
+    date_effet: "1992-12-31"
     portee: rupture
     statut: verifie
     ce_que_cherche: "régimen unificado de jubilaciones y pensiones"
@@ -62,7 +91,7 @@ etapes:
       entitled to a pension, having at least 750 weeks of contributions, or dying of a work accident
       or occupational disease. Not modified by Ley
       7446/2024 (its art. 62 is absent from the 2024 reform).
-    date_effet: "1992-12-22"
+    date_effet: "1992-12-31"
     portee: etape
     rupture_de: ipsj-1992
     regime: sobrevivientes
@@ -212,40 +241,40 @@ parametres:
   - id: ips_edad_ordinaria
     libelle: 'Ordinary pension: age'
     unite: years
-    valeurs: {"1992-12-22": 60}
-    etapes: {"1992-12-22": "ipsj-1992"}
+    valeurs: {"1992-12-31": 60}
+    etapes: {"1992-12-31": "ipsj-1992"}
     traductions:
       es:
         libelle: 'Jubilación ordinaria: edad'
   - id: ips_anios_ordinaria
     libelle: 'Ordinary pension: years of contributions'
     unite: years
-    valeurs: {"1992-12-22": 25}
-    etapes: {"1992-12-22": "ipsj-1992"}
+    valeurs: {"1992-12-31": 25}
+    etapes: {"1992-12-31": "ipsj-1992"}
     traductions:
       es:
         libelle: 'Jubilación ordinaria: años de cotizaciones'
   - id: ips_tasa_ordinaria
     libelle: 'Ordinary pension: replacement rate'
     unite: "%"
-    valeurs: {"1992-12-22": 1.0}
-    etapes: {"1992-12-22": "ipsj-1992"}
+    valeurs: {"1992-12-31": 1.0}
+    etapes: {"1992-12-31": "ipsj-1992"}
     traductions:
       es:
         libelle: 'Jubilación ordinaria: tasa de reemplazo'
   - id: ips_tasa_anticipada
     libelle: 'Early pension at 55: replacement rate'
     unite: "%"
-    valeurs: {"1992-12-22": 0.8}
-    etapes: {"1992-12-22": "ipsj-1992"}
+    valeurs: {"1992-12-31": 0.8}
+    etapes: {"1992-12-31": "ipsj-1992"}
     traductions:
       es:
         libelle: 'Jubilación anticipada a los 55: tasa de reemplazo'
   - id: ips_meses_base_objetivo
     libelle: 'Reference wage: months averaged (once phased in)'
     unite: months
-    valeurs: {"1992-12-22": 36, "2024-12-31": 120}
-    etapes: {"1992-12-22": "ipsj-1992", "2024-12-31": "ipsj-2024"}
+    valeurs: {"1992-12-31": 36, "2024-12-31": 120}
+    etapes: {"1992-12-31": "ipsj-1992", "2024-12-31": "ipsj-2024"}
     # La cible de 120 mois est V (Ley 7446 art. 6) ; la montée mensuelle (un mois par mois de
     # vigueur) n'a pas de point de départ fixé par la loi — non saisie comme palier daté ici.
     traductions:
@@ -254,16 +283,16 @@ parametres:
   - id: ips_tasa_invalidez_base
     libelle: 'Disability: base rate'
     unite: "%"
-    valeurs: {"1992-12-22": 0.5}
-    etapes: {"1992-12-22": "ipsj-1992"}
+    valeurs: {"1992-12-31": 0.5}
+    etapes: {"1992-12-31": "ipsj-1992"}
     traductions:
       es:
         libelle: 'Invalidez: tasa base'
   - id: ips_tasa_reversion
     libelle: 'Survivors: rate'
     unite: "%"
-    valeurs: {"1992-12-22": 0.6}
-    etapes: {"1992-12-22": "ipsj-1992"}
+    valeurs: {"1992-12-31": 0.6}
+    etapes: {"1992-12-31": "ipsj-1992"}
     traductions:
       es:
         libelle: 'Sobrevivientes: tasa'

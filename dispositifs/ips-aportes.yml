@@ -63,27 +63,72 @@ etapes:
       - titre: Ley N° 375/1956 que aprueba el Decreto-Ley N° 1860/1950
         article: texto no leído (ausente del catálogo de la Gaceta)
 
-  - periode: "1958-1987"
+  - periode: "1958"
     nature: >
-      Complementary laws cited only by the title of Ley 98/1992 (which the latter amends):
-      Ley 537/1958 (maternity), Ley 430/1973 (complementary pensions, later amended for the
-      buy-back of past service and for voluntary continuation), Ley 1286/1987. Texts not read.
-    date_effet: "1987-12-04"
+      Ley 537/1958, cited by the title of Ley 98/1992 (which amends it). Text not read; its
+      subject is not established here.
     statut: annonce
     traductions:
       es:
         nature: >
-          Leyes complementarias citadas solamente por el título de la Ley 98/1992 (que las
-          modifica): Ley 537/1958 (maternidad), Ley 430/1973 (pensiones complementarias,
-          posteriormente modificada para el rescate de servicios anteriores y para la continuación
-          voluntaria de la afiliación), Ley 1286/1987. Textos no leídos.
+          Ley 537/1958, citada por el título de la Ley 98/1992 (que la modifica). Texto no leído;
+          su objeto no está establecido aquí.
     textes:
       - titre: Ley N° 537/1958
         article: texto no leído (citado por el título de la Ley 98/1992)
-      - titre: Ley N° 430/1973
-        article: texto no leído (citado por el título de la Ley 98/1992; arts. 14, 23, 25 reescritos por la Ley 98 art. 4)
-      - titre: Ley N° 1286/1987
-        article: texto no leído (citado por el título de la Ley 98/1992)
+
+  - periode: "1973 (complementary scheme)"
+    id: ips-1973
+    nature: >
+      Complementary pensions paid by the IPS ("Beneficio de Jubilaciones y Pensiones
+      Complementarias"), a separate scheme financed by a compulsory monthly contribution of 2 %
+      of wages from employers and 3 % from workers (art. 4 a, b), plus 5 % for voluntary
+      continuation and for the buy-back of past service (arts. 4 c, d, 14). These are the rates
+      of the complementary scheme, not those of the basic scheme of 1956. Arts. 14, 23 and 25
+      were later rewritten by Ley 98/1992, art. 4.
+    date_effet: "1973-12-28"
+    portee: etape
+    statut: verifie
+    traductions:
+      es:
+        periode: "1973 (régimen complementario)"
+        nature: >
+          Jubilaciones y pensiones complementarias a cargo del IPS («Beneficio de Jubilaciones y
+          Pensiones Complementarias»), régimen aparte financiado por una contribución mensual
+          obligatoria del 2 % de los salarios a cargo de los empleadores y del 3 % a cargo de los
+          trabajadores (art. 4 a, b), más un 5 % para la continuación voluntaria y el
+          reconocimiento de servicios anteriores (arts. 4 c, d, 14). Son las tasas del régimen
+          complementario, no las del régimen básico de 1956. Los arts. 14, 23 y 25 fueron
+          reescritos luego por la Ley 98/1992, art. 4.
+    textes:
+      - titre: Ley N° 430 que establece el derecho al beneficio de jubilaciones y pensiones complementarias a cargo del Instituto de Previsión Social
+        article: arts. 4 a)-d), 14
+        cle: ley430_1973
+
+  - periode: "1987 (retirees)"
+    id: ips-1987
+    nature: >
+      Health contribution of pensioners: pensioners "están obligados a aportar mensualmente al
+      Instituto de Previsión Social, el siete por ciento calculado sobre el monto de su
+      jubilación o pensión", as a resource for sickness, maternity and accident cover; the same
+      rate applies to pensioners under Ley 375/56.
+    date_effet: "1987-12-14"
+    fin: "1992-12-30"  # remplacé par le 6 % de la Ley 98/1992
+    portee: etape
+    regime: jubilados
+    statut: verifie
+    traductions:
+      es:
+        periode: "1987 (jubilados)"
+        nature: >
+          Cuota de salud de los jubilados: los jubilados y pensionados «están obligados a aportar
+          mensualmente al Instituto de Previsión Social, el siete por ciento calculado sobre el
+          monto de su jubilación o pensión», como recurso de los riesgos de enfermedad, maternidad
+          y accidentes; el mismo porcentaje aportan los pensionados de la Ley 375/56.
+    textes:
+      - titre: Ley N° 1286 que modifica y amplía disposiciones de las leyes que rigen el Instituto de Previsión Social (IPS)
+        article: art. 5
+        cle: ley1286_1987
 
   - periode: "1992"
     id: ips-1992
@@ -94,7 +139,7 @@ etapes:
       12.5 %, sickness-maternity fund 9 %, administration 1.5 %; check: 12.5 + 9 + 1.5 = 23 =
       9 + 14) and the rates of the special schemes. Art. 4 rewrites arts. 14, 23, 25 of Ley
       430/1973 (buy-back of past service, voluntary continuation).
-    date_effet: "1992-12-22"
+    date_effet: "1992-12-31"
     portee: rupture
     statut: verifie
     ce_que_cherche: "régimen unificado de jubilaciones y pensiones"
@@ -125,8 +170,9 @@ etapes:
     nature: >
       Health contribution of pensioners: "cuota del beneficiario de Jubilaciones y Pensiones,
       6 % del monto de los respectivos beneficios" (DL 1860/50 art. 17 i, in the wording of Ley
-      98/1992 art. 2). Verified for 1992; whether it was modified since is not established.
-    date_effet: "1992-12-22"
+      98/1992 art. 2), replacing the 7 % set by Ley 1286/1987, art. 5. Verified for 1992; whether
+      it was modified since is not established.
+    date_effet: "1992-12-31"
     portee: etape
     rupture_de: ips-1992
     regime: jubilados
@@ -137,8 +183,8 @@ etapes:
         nature: >
           Cuota de salud de los jubilados: «cuota del beneficiario de Jubilaciones y Pensiones,
           6 % del monto de los respectivos beneficios» (DL 1860/50 art. 17 i, en la redacción de la
-          Ley 98/1992 art. 2). Verificada para 1992; no está establecido si fue modificada desde
-          entonces.
+          Ley 98/1992 art. 2), que reemplaza el 7 % fijado por la Ley 1286/1987, art. 5. Verificada
+          para 1992; no está establecido si fue modificada desde entonces.
     textes:
       - titre: Ley N° 98/1992
         article: art. 2 (art. 17 i del Decreto-Ley N° 1860/50)
@@ -151,7 +197,7 @@ etapes:
       inciso f, and the Ministry of Education, inciso p), buy-back of past service (5 %, inciso ñ).
       Rates as of 1992; later modifications not generally researched (teachers of the Caja Fiscal:
       see the 2026 step below).
-    date_effet: "1992-12-22"
+    date_effet: "1992-12-31"
     portee: etape
     rupture_de: ips-1992
     regime: especiales
@@ -378,16 +424,16 @@ parametres:
   - id: ips_aporte_obrero
     libelle: Employee
     unite: "%"
-    valeurs: {"1992-12-22": 0.09}
-    etapes: {"1992-12-22": "ips-1992"}
+    valeurs: {"1992-12-31": 0.09}
+    etapes: {"1992-12-31": "ips-1992"}
     traductions:
       es:
         libelle: Obrero
   - id: ips_aporte_patronal
     libelle: Employer
     unite: "%"
-    valeurs: {"1992-12-22": 0.14}
-    etapes: {"1992-12-22": "ips-1992"}
+    valeurs: {"1992-12-31": 0.14}
+    etapes: {"1992-12-31": "ips-1992"}
     traductions:
       es:
         libelle: Patronal
@@ -422,8 +468,8 @@ parametres:
   - id: ips_fondo_jubilaciones
     libelle: Pension fund
     unite: "%"
-    valeurs: {"1992-12-22": 0.125}
-    etapes: {"1992-12-22": "ips-1992"}
+    valeurs: {"1992-12-31": 0.125}
+    etapes: {"1992-12-31": "ips-1992"}
     traductions:
       es:
         libelle: Fondo de jubilaciones
@@ -434,14 +480,14 @@ parametres:
       es:
         libelle: Fondo de enfermedad-maternidad
     valeurs:
-      "1992-12-22": 0.09
+      "1992-12-31": 0.09
       "2025-01-01": 0.10
       "2026-01-01": 0.105
       "2027-01-01": 0.11
       "2028-01-01": 0.115
       "2029-01-01": 0.12
     etapes:
-      "1992-12-22": "ips-1992"
+      "1992-12-31": "ips-1992"
       "2025-01-01": "ips-2024#1"
       "2026-01-01": "ips-2024#1"
       "2027-01-01": "ips-2024#1"
@@ -450,16 +496,16 @@ parametres:
   - id: ips_fondo_administracion
     libelle: Administration
     unite: "%"
-    valeurs: {"1992-12-22": 0.015, "2024-12-31": 0.01}
-    etapes: {"1992-12-22": "ips-1992", "2024-12-31": "ips-2024"}
+    valeurs: {"1992-12-31": 0.015, "2024-12-31": 0.01}
+    etapes: {"1992-12-31": "ips-1992", "2024-12-31": "ips-2024"}
     traductions:
       es:
         libelle: Administración
   - id: ips_aporte_jubilados
     libelle: Pensioners (health)
     unite: "%"
-    valeurs: {"1992-12-22": 0.06}
-    etapes: {"1992-12-22": "ips-1992"}
+    valeurs: {"1987-12-14": 0.07, "1992-12-31": 0.06}
+    etapes: {"1987-12-14": "ips-1987", "1992-12-31": "ips-1992"}
     traductions:
       es:
         libelle: Jubilados (salud)
