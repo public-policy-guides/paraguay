@@ -13,6 +13,8 @@ book:
       · [Todos los países](https://public-policy-guides.github.io/)'
   chapters:
   - index.qmd
+  - _emploi.qmd
+  - _salaire_minimum.qmd
   appendices:
   - _glossaire.qmd
 bibliography:

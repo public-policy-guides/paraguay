@@ -1,0 +1,27 @@
+<!-- Engendré par reperes_paraguay.figures_poids depuis data/series/salaire-minimum.csv ; ne pas éditer. -->
+
+::: {.panel-tabset}
+
+## Chart
+
+![Legal minimum wage for "actividades diversas no especificadas", monthly, November 2016 - July 2026 (guaraníes, current prices)](_gen/sml-nominal.png){#fig-sml-nominal}
+
+## Data
+
+| Year | Monthly (guaraníes) | Daily, jornal (guaraníes) |
+|---|---:|---:|
+| 2016 | 1,964,507 | 75,558 |
+| 2017 | 2,041,123 | 78,505 |
+| 2018 | 2,112,562 | 81,252 |
+| 2019 | 2,192,839 | 84,340 |
+| 2021 | 2,289,324 | 88,051 |
+| 2022 | 2,550,307 | 98,089 |
+| 2023 | 2,680,373 |  |
+| 2025 | 2,899,048 | 111,502 |
+| 2026 | 3,044,000 | 117,077 |
+
+:::
+
+Source: MTESS record of the minimum wage for 2016-2022 [@mtess_sml_historial_oficio]; MTESS report for 2023 [@mtess_reporte_tecnico_2_2024, p. 7]; decrees for 2025 and 2026 [@decreto4122_2025, art. 2; @decreto6225_2026, art. 2].
+
+Note: family of texts and administrative records; amounts in current guaraníes, by year of the date of effect (November in 2016, 1 July from 2017). Each amount applies until the next adjustment; there was none in 2020. The amount of July 2024 is not established from an official text, hence the break in the line between 2023 and 2025; the daily amount of 2023 has not been read. Amounts before 2016 are not shown.

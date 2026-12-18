@@ -1,0 +1,161 @@
+# Empleo e informalidad: lo que miden las encuestas {#sec-emploi}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte (docs/notes/marche_travail-emploi-plan.yml). Le rédacteur ne remplit que les marqueurs PROSE. -->
+
+<!-- Figures : aucune série n'est encore au cache (data/seriescache/ absent). Les deux cellules de figure du squelette (fig-emploi-chomage, fig-emploi-informalite) sont remplacées par des TODO (données) qui nomment la série ; elles se rétablissent par ppg-scaffold une fois les séries versées. En attendant, les points publiés sont donnés en tableaux courts. -->
+
+```{python}
+#| echo: false
+from socle import dispositif
+from socle.quarto import racine
+```
+
+## En resumen {#sec-emploi-vue-ensemble}
+
+Este capítulo expone, para este volumen y para la guía en su conjunto, lo que abarcan las palabras del mercado de trabajo —ocupado, [desocupado](#g-desocupacion), asalariado, [ocupado informal](#g-ocupacion-informal)— y los órdenes de magnitud que se les asocian en el Paraguay. Es un capítulo de marco: no presenta ningún dispositivo ni ninguna reforma, y por lo tanto no tiene cuadro de rupturas. Todas las cifras que emplea provienen de encuestas de hogares. En el cuarto trimestre de 2025, según la encuesta continua de hogares del Instituto Nacional de Estadística (INE), 3.419.032 personas de 15 años y más formaban la [fuerza de trabajo](#g-fuerza-de-trabajo), el 73,4 % de la población de esa edad; 3.297.188 de ellas estaban ocupadas, una tasa de ocupación del 70,8 %, y 121.844 estaban desocupadas, una tasa de desocupación del 3,6 % frente al 4,5 % un año antes; la [subocupación por insuficiencia de tiempo de trabajo](#g-subocupacion) se situaba en el 3,5 % [@ine-ephc-t4-2025-mercado-laboral]. En el conjunto del año 2025, el 60,1 % de las personas ocupadas fuera de la agricultura tenía un empleo informal, según la definición del INE [@ine-ocupacion-informal-2025]. La informalidad, sin embargo, se mide de más de una manera, y las cifras de este capítulo pertenecen a más de una familia.
+
+Cuatro puntos resumen estas magnitudes.
+
+- **Una desocupación baja y una tasa de ocupación elevada.** En el cuarto trimestre de 2025, el 3,6 % de la fuerza de trabajo estaba desocupada y el 70,8 % de la población de 15 años y más estaba ocupada (@sec-emploi-emploi-chomage) [@ine-ephc-t4-2025-mercado-laboral].
+- **El empleo informal es mayoritario.** En 2025, el 60,1 % de las personas ocupadas fuera de la agricultura era informal; la proporción alcanzaba el 62,5 % entre las mujeres, el 89,4 % entre las personas de 15 a 19 años y alrededor de nueve de cada diez entre las trabajadoras y los trabajadores domésticos (@sec-emploi-informalite) [@ine-ocupacion-informal-2025].
+- **La mayoría de los asalariados no aporta a ninguna caja de jubilación.** En 2023, el 58,3 % de los asalariados, alrededor de 966.000 personas, no aportaba a ninguna caja de jubilación, según el Ministerio de Trabajo, Empleo y Seguridad Social (MTESS), que trabaja sobre los microdatos de la encuesta (@sec-emploi-salaries-cotisants) [@mtess_reporte_tecnico_2_2024, p. 6].
+- **Estas cifras provienen de una encuesta, no de los registros del instituto de seguridad social.** El número de personas que aportan al [IPS](#g-ips) es otra cifra, de otra familia, como explica el recuadro siguiente.
+
+::: {.callout-note title="Dos familias de cifras, mantenidas por separado"}
+La guía distingue las cifras por su origen, no por la institución que las publica.
+
+**Las cifras de encuesta** provienen de la encuesta continua de hogares del INE (*Encuesta Permanente de Hogares Continua*, [EPHC](#g-ephc)). Estiman, a partir de una muestra de hogares, cuántas personas trabajan, buscan trabajo o son informales. El INE publica sus propios indicadores; el MTESS, a través de su *Observatorio Laboral*, elabora otros a partir de los mismos microdatos, cada uno con su propia definición. Así, el MTESS considera informal a un asalariado cuando no aporta a ninguna caja de jubilación [@mtess_reporte_tecnico_2_2024, p. 6], mientras que la definición de empleo informal del INE abarca también a los trabajadores independientes (@sec-emploi-informalite).
+
+**Los registros administrativos** cuentan a las personas inscritas en una institución: los [cotizantes activos](#g-cotizante-activo) del IPS, o los de las siete cajas públicas de jubilaciones que el MTESS reúne en su *Boletín Estadístico de Seguridad Social* [@mtess_bess_2025, p. 14].
+
+Las dos familias responden a preguntas distintas y nunca se combinan. En particular, la proporción de asalariados que aportan no se obtiene dividiendo el número de cotizantes del IPS por el número de asalariados estimado por la encuesta: los dos recuentos no abarcan a las mismas personas, en la misma fecha, con las mismas reglas.
+:::
+
+El capítulo expone primero cómo mide el empleo la encuesta (@sec-emploi-definitions), luego los niveles de ocupación, desocupación y subocupación (@sec-emploi-emploi-chomage), las tres medidas de la informalidad (@sec-emploi-informalite) y lo que se sabe de los aportes de los asalariados a la seguridad social (@sec-emploi-salaries-cotisants); cierra con el largo plazo (@sec-emploi-longue-periode). El capítulo siguiente de este volumen presenta el salario mínimo legal (@sec-sml).
+
+## Medir el empleo: la encuesta de hogares y sus definiciones {#sec-emploi-definitions}
+
+Los indicadores del mercado de trabajo empleados en esta guía son los de la EPHC, la encuesta trimestral de hogares que realiza el INE. La encuesta abarca a la población de 15 años y más, a la que se refieren todas sus tasas [@ine-ephc-t4-2025-mercado-laboral]. Su vocabulario es el del INE. La fuerza de trabajo reúne a los ocupados y a los desocupados; el desempleo se denomina *desocupación*; y la encuesta mide por separado la subocupación por insuficiencia de tiempo de trabajo [@ine-ephc-t4-2025-mercado-laboral]. La tasa de ocupación relaciona a los ocupados con toda la población de 15 años y más; la tasa de desocupación relaciona a los desocupados con la fuerza de trabajo.
+
+<!-- TODO (documentaliste) définitions INE de l'occupé, du chômeur, du sous-emploi (questionnaire EPHC T3 2025 et dictionnaire des variables, copies locales indiquées au backlog « Matière première ») -->
+
+Los criterios precisos con los que el INE clasifica a una persona —la semana de referencia, lo que cuenta como búsqueda activa de trabajo, el umbral de horas por debajo del cual un ocupado está subocupado— no se exponen aquí: quedan por leer en la documentación de la encuesta.
+
+Para sus estimaciones anuales de la pobreza, el INE recalibró los factores de expansión de la encuesta según nuevas proyecciones de población derivadas del censo de 2022 (véase el capítulo [Pobreza monetaria](../cadre/_pauvrete.html#sec-pauvrete)); no está establecido si las series trimestrales del mercado de trabajo resultan afectadas.
+
+<!-- TODO (documentaliste) effet de la révision des projections (Censo 2022) sur les séries EPHC du marché du travail -->
+
+## Ocupación, desocupación y subocupación {#sec-emploi-emploi-chomage}
+
+El cuarto trimestre de 2025 es el último trimestre presentado aquí. Ese trimestre, la fuerza de trabajo contaba 3.419.032 personas, el 73,4 % de la población de 15 años y más. El número de ocupados alcanzó 3.297.188, una tasa de ocupación del 70,8 %, 1,7 puntos más que en el cuarto trimestre de 2024, un aumento que el INE califica de «estadísticamente significativo». Los desocupados eran 121.844, es decir el 3,6 % de la fuerza de trabajo, frente al 4,5 % en el cuarto trimestre de 2024. La subocupación por insuficiencia de tiempo de trabajo afectaba a unas 118.191 personas, una tasa del 3,5 % (@tbl-emploi-t4) [@ine-ephc-t4-2025-mercado-laboral].
+
+| Indicador | T4 2024 | T4 2025 |
+|---|---:|---:|
+| Fuerza de trabajo<br>(personas) | — | 3.419.032 |
+| Fuerza de trabajo<br>(% de la población de 15 años y más) | — | 73,4 |
+| Ocupados<br>(personas) | — | 3.297.188 |
+| Tasa de ocupación<br>(% de la población de 15 años y más) | — | 70,8 |
+| Desocupados<br>(personas) | — | 121.844 |
+| Tasa de desocupación<br>(% de la fuerza de trabajo) | 4,5 | 3,6 |
+| Subocupación por insuficiencia de tiempo de trabajo<br>(personas) | — | 118.191 |
+| Subocupación por insuficiencia de tiempo de trabajo<br>(tasa, %) | — | 3,5 |
+
+: Fuerza de trabajo, ocupación, desocupación y subocupación, población de 15 años y más, Paraguay, cuarto trimestre de 2024 y de 2025 (personas y %, INE, EPHC) {#tbl-emploi-t4 .striped}
+
+Fuente: Instituto Nacional de Estadística, comunicado sobre la EPHC del cuarto trimestre de 2025 [@ine-ephc-t4-2025-mercado-laboral].
+
+Nota: familia de las encuestas (INE, encuesta continua de hogares, trimestral). Una raya indica un valor no leído en la fuente para ese trimestre; el INE da la variación de la tasa de ocupación entre los dos trimestres, +1,7 puntos. El INE da el número de subocupados como valor aproximado.
+
+<!-- TODO (données) figure fig-emploi-chomage — « Unemployment rate, population aged 15 and over, Paraguay, by quarter (%, INE, EPHC) » : série py-ine-ephc-tasa-desocupacion à verser au cache ; rétablir la cellule par ppg-scaffold ; note de lecture : famille enquête (INE, EPHC trimestrielle), % de la force de travail, population de 15 ans et plus -->
+
+<!-- TODO (données) verser py-ine-ephc-tasa-desocupacion, py-ine-ephc-tasa-ocupacion, py-ine-ephc-subocupacion (tableur EPHC 22-I à 25-III, copie locale indiquée au backlog, puis notices INE) -->
+
+Dos trimestres separados por un año no forman una serie. La trayectoria trimestral de la desocupación y de la ocupación desde que la encuesta pasó a ser continua se mostrará aquí una vez reunidos los cuadros trimestrales del INE; hasta entonces, las cifras anteriores describen un solo trimestre, comparado con el mismo trimestre del año anterior.
+
+<!-- TODO (documentaliste) notice INE 3102 (T3 2026) et résumé EPHC 3er trimestre 2026 : taux d'activité, d'occupation, chômage, sous-emploi (Wayback en échec ; rejouer sous VPN) ; valeurs T3 2025 (notice 2668, extrait seulement) et T3 2026 (presse) à ne publier qu'après lecture de la page INE -->
+
+<!-- TODO (documentaliste) série annuelle EPHC 2022-2025 des mêmes indicateurs -->
+
+## La informalidad: tres medidas que no deben confundirse {#sec-emploi-informalite}
+
+La informalidad no tiene una medida única en el Paraguay. El INE publica una medida anual y una medida trimestral del empleo informal fuera de la agricultura; el MTESS publica, solo para los asalariados, una medida basada en los aportes a una caja de jubilación. Esta sección presenta la definición del INE, luego las tres medidas lado a lado y, por último, quiénes son informales según la medida anual del INE.
+
+### La definición de empleo informal del INE {#sec-emploi-informalite-definition}
+
+El INE define a los ocupados informales del siguiente modo: «son ocupados informales los trabajadores independientes, que no están inscriptos en el Registro Único de Contribuyentes (RUC) de la Dirección Nacional de Ingresos Tributarios (DNIT) y los dependientes, que no aportan a un sistema de jubilación o pensión» [@ine-ocupacion-informal-2025]. Dicho de otro modo, un trabajador independiente es informal cuando no está inscrito en el [Registro Único de Contribuyentes (RUC)](#g-ruc) que lleva la administración tributaria, la [DNIT](#g-dnit); un trabajador dependiente es informal cuando no aporta a ningún sistema de jubilación o pensión. El INE indica que construyó esta definición a partir de las recomendaciones de la Organización Internacional del Trabajo (OIT), «adaptándolas a la realidad» del país [@ine-ocupacion-informal-2025].
+
+La definición descansa, por lo tanto, en dos criterios distintos: una inscripción tributaria para los independientes, un aporte al seguro de vejez para los dependientes. Registra si un trabajador está inscrito o protegido, no el tamaño de la empresa ni las condiciones de trabajo. La medida abarca el empleo no agropecuario: el trabajo agrícola queda fuera de su ámbito.
+
+### Tres medidas lado a lado {#sec-emploi-informalite-mesures}
+
+Las tres medidas difieren por su período, su población y su criterio, y no se enlazan entre sí en esta guía (@tbl-emploi-mesures).
+
+La primera es la medida **anual** del INE del empleo informal no agropecuario, presentada en su publicación *Ocupación Informal 2022 y 2025*. En 2025, el 60,1 % de las personas ocupadas fuera de la agricultura era informal, alrededor de 1.663.000 personas [@ine-ocupacion-informal-2025].
+
+La segunda es la tasa **trimestral** de empleo informal no agropecuario del INE, que sigue el mismo ámbito con el trimestre como período. Sus valores no se presentan en esta guía. La tasa anual de 2025 y la tasa trimestral del tercer trimestre de 2025 difieren; la razón de la diferencia entre una medida anual y una medida trimestral del mismo ámbito no está establecida, y las dos no se combinan.
+
+<!-- TODO (documentaliste) série trimestrielle INE de l'informalité non agricole (T3 2023, T3 2025, T3 2026 connus par la presse seulement : Hoy 30-10-2026, Revista PLUS 02-11-2026) ; raison de l'écart entre l'annuelle 2025 et la trimestrielle T3 2025 -->
+
+La tercera es la del MTESS, que trabaja sobre los microdatos de la EPHC solo para los asalariados y mide la formalidad «en términos del aporte a una caja de jubilación»: un asalariado que no aporta a ninguna caja de jubilación, cualquiera que sea, es informal. En 2023, el 58,3 % de los asalariados era informal en este sentido, alrededor de 966.000 trabajadores [@mtess_reporte_tecnico_2_2024, p. 6]. Esta medida abarca solo a los asalariados y deja fuera a los independientes; no es comparable con las tasas del INE.
+
+| Medida | Productor | Población | Criterio de informalidad | Período | Valor |
+|---|---|---|---|---|---:|
+| Empleo informal no agropecuario, anual | INE | ocupados no agropecuarios | independientes: sin inscripción en el RUC; dependientes: sin aporte a un sistema de jubilación | 2025 | 60,1 % |
+| Empleo informal no agropecuario, trimestral | INE | ocupados no agropecuarios | misma definición | trimestre | — |
+| Asalariados informales | MTESS, a partir de los microdatos de la EPHC | asalariados | sin aporte a ninguna caja de jubilación | 2023 | 58,3 % |
+
+: Tres medidas de la informalidad, Paraguay (% de la población abarcada) {#tbl-emploi-mesures .striped}
+
+Fuente: INE, comunicado sobre *Ocupación Informal 2022 y 2025* [@ine-ocupacion-informal-2025]; MTESS, *Reporte Técnico N° 2* [@mtess_reporte_tecnico_2_2024, p. 6].
+
+Nota: familia de las encuestas; las tres medidas se estiman a partir de la EPHC. Una raya indica un valor no leído en una página del INE. Las filas no se enlazan: difieren por período, población y criterio.
+
+<!-- TODO (données) figure fig-emploi-informalite — « Informal employment outside agriculture, Paraguay, 2022 and 2025 (% of non-agricultural employment, INE definition) » : série py-ine-informalidad-no-agropecuaria-anual à verser au cache (valeur 2022 à lire dans la publication INE) ; rétablir la cellule par ppg-scaffold ; note de lecture : famille enquête, définition INE (RUC / cotisation), champ non agricole -->
+
+<!-- TODO (documentaliste) publication INE « Ocupación informal 2022 y 2025 » (PDF) : valeur 2022, méthode, intervalle de confiance, définition RUC/cotisation -->
+
+<!-- TODO (documentaliste) MTESS, Observatorio Laboral, informalité des 15-29 ans (2022, 2025) et Informe de Gestión 2025 : PDF non ouverts -->
+
+### Quiénes son informales en 2025 {#sec-emploi-informalite-qui}
+
+Según la medida anual del INE, la informalidad en 2025 era más frecuente entre las mujeres (62,5 %) que entre los hombres (58,2 %), y más alta en los dos extremos de la vida laboral: 89,4 % entre las personas de 15 a 19 años y 79,4 % entre las de 65 años y más. Alrededor de nueve de cada diez trabajadoras y trabajadores domésticos y ocho de cada diez trabajadores independientes eran informales. La informalidad es también menor en los ingresos más altos: afectaba al 79,8 % de quienes ganaban menos de un [salario mínimo legal](#g-sml), y al 26,2 % de quienes ganaban tres salarios mínimos o más (@tbl-emploi-qui) [@ine-ocupacion-informal-2025].
+
+| Grupo | Empleo informal<br>(% de los ocupados no agropecuarios del grupo) |
+|---|---:|
+| Mujeres | 62,5 |
+| Hombres | 58,2 |
+| De 15 a 19 años | 89,4 |
+| De 65 años y más | 79,4 |
+| Trabajadoras y trabajadores domésticos | alrededor de 90 |
+| Trabajadores independientes | alrededor de 80 |
+| Con ingresos inferiores a un salario mínimo | 79,8 |
+| Con ingresos de tres salarios mínimos o más | 26,2 |
+| **Total de los ocupados no agropecuarios** | **60,1** |
+
+: Empleo informal no agropecuario por sexo, edad, categoría ocupacional e ingreso, Paraguay, 2025 (%, definición del INE) {#tbl-emploi-qui .striped}
+
+Fuente: Instituto Nacional de Estadística, comunicado sobre *Ocupación Informal 2022 y 2025* [@ine-ocupacion-informal-2025].
+
+Nota: familia de las encuestas (INE, EPHC, anual). Para las trabajadoras y los trabajadores domésticos y para los independientes, el INE da la proporción como «nueve de cada diez» y «ocho de cada diez». El ingreso se expresa en múltiplos del salario mínimo legal, tal como lo publica el INE; el salario mínimo se presenta en @sec-sml.
+
+## Los asalariados y los aportes a la seguridad social {#sec-emploi-salaries-cotisants}
+
+Los aportes pagados al instituto de seguridad social y el número de sus cotizantes se presentan en el volumen de las cotizaciones sociales ([Aportes a la seguridad social (IPS)](../cotisations_sociales/_ips.html#sec-ips-aportes)). Esta sección expone solo lo que dice la encuesta sobre los aportes de los asalariados, y por qué los dos recuentos se mantienen separados.
+
+La encuesta y los registros administrativos responden a dos preguntas distintas. La encuesta estima cuántos asalariados hay y si aportan: en 2023, de 2.878.716 ocupados, 1.657.982 eran asalariados, el 57,6 % del total [@mtess_reporte_tecnico_2_2024, p. 5], y el 58,3 % de estos asalariados no aportaba a ninguna caja de jubilación [@mtess_reporte_tecnico_2_2024, p. 6]. Los registros cuentan a las personas por las que se declaró un aporte: el IPS contaba 557.564 [cotizantes activos](#g-cotizante-activo) en diciembre de 2020 y 799.664 en diciembre de 2024, según el boletín estadístico del MTESS [@mtess_bess_2025, p. 14].
+
+<!-- TODO (documentaliste) RT n° 2 relu (p. 6) : le rapport publie 58,3 % de salariés informels (≈ 966 000) et, à la page 6, 41,5 % (604 164) comme part des salariés payés sous le SML — il ne publie pas la part des salariés cotisants. Le « 41,5 % de salariés non informels » de la note (§ 3) est une erreur de lecture ; le complément (41,7 %) n'est pas un chiffre publié et n'est pas écrit ici. -->
+
+La encuesta da así la proporción de asalariados que aportan solo de manera indirecta, a través de la de quienes no aportan: un aporte significa aquí un aporte a cualquier caja de jubilación, no solo al IPS. La proporción de asalariados cubiertos por el IPS, en cambio, no se calcula aquí dividiendo los cotizantes del IPS por los asalariados de la encuesta: esa razón exigiría una concordancia entre los dos recuentos —ámbito, mes de referencia, personas con varios empleos— de la que no se dispone.
+
+<!-- TODO (données) tableau salariés EPHC / cotisants IPS avec note de concordance (champ, mois de référence, pluriactivité) ; Anuario IPS 2025 -->
+
+<!-- TODO (documentaliste) base légale de l'affiliation obligatoire des salariés (Ley 98/1992, Código del Trabajo) : reprendre du volume Contributions, pas de nouveau récit -->
+
+<!-- TODO (documentaliste) relais presse 2026 sur les cotisants IPS (ABC 11-04-2026 et 16-05-2026, « Régimen General », actifs du mois) : concept différent du BESS (stock de décembre) ; non publiés -->
+
+## En el largo plazo {#sec-emploi-longue-periode}
+
+Las cifras del mercado de trabajo de este capítulo abarcan solo de 2023 a 2025 (@sec-emploi-emploi-chomage, @sec-emploi-informalite). No se presenta ninguna serie más larga: ni la EPHC anterior a 2022, ni las series que los organismos internacionales compilan con sus propios métodos. Cada una tendrá su propia subsección, por familia y por fuente —la encuesta del INE por un lado, los informes externos como los de la OIT por el otro—, una vez reunidas las series y documentadas sus rupturas de método.
+
+<!-- TODO (documentaliste) ILOSTAT (profil PRY), CEPALSTAT, BCP : séries d'emploi et de chômage, ruptures de méthode de l'EPHC (passage à l'enquête continue) -->

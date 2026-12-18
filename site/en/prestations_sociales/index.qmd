@@ -43,7 +43,7 @@ The volume has two chapters.
 | Related subject | Where it is treated |
 |---|---|
 | Contributory retirement pensions (IPS, Caja Fiscal) | Pensions volume |
-| Monetary poverty (INE household survey) | Framework volume |
+| Monetary poverty (INE household survey) | [Framework volume](../cadre/_pauvrete.html#sec-pauvrete) |
 | School meals ([Hambre Cero](#g-hambre-cero)) | Future chapter of this volume |
 | Social electricity tariff (ANDE) | Future chapter of this volume |
 

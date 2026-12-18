@@ -45,12 +45,12 @@ A person receives the pension at the end of six steps.
 
 1. **Age and nationality or residence.** The person must be over 65 and be Paraguayan by birth, naturalised with at least five years of residence, or a foreigner with at least thirty years of permanent residence [@ley7322_2024, art. 3]. The implementing decree repeats the condition of being "mayor de 65" [@decreto3139_2024, art. 2].
 2. **Exclusions.** The person must not receive any public or private remuneration — salary, retirement pension or other pension — nor contribute to social security; must not be liable to income tax "in any of its forms"; and must not own more than thirty head of cattle [@ley7322_2024, art. 12; @decreto3139_2024, art. 3].
-3. **Registration.** Persons who meet the conditions are entered automatically on a list of potential beneficiaries, which the MDS verifies within sixty days [@ley7322_2024, art. 5]. Being on the list does not mean being paid: the implementing decree specifies that registration does not entail automatic payment [@mds_pension_adultos_mayores, art. 6].
+3. **Registration.** Persons who meet the conditions are entered automatically on a list of potential beneficiaries, which the MDS verifies within sixty days [@ley7322_2024, art. 5]. Being on the list does not mean being paid: the implementing decree provides that inclusion in the “listado de potenciales destinatarios” “no implicará el pago automático de la pensión universal” [@decreto3139_2024, art. 6].
 4. **Gradual incorporation.** Persons on the list enter the pension according to the budget available, from the oldest to the youngest, with a quarterly verification [@ley7322_2024, art. 6]. This [*incorporación gradual*](#g-incorporacion-gradual) has a legal floor: at least 30,000 new beneficiaries a year [@ley7322_2024, art. 9].
 5. **Amount.** The monthly allowance may not be lower than 25 % of the legal minimum wage in force, and is adjusted automatically according to the changes in that wage [@ley7322_2024, art. 3]. It is non-refundable, cannot be assigned and cannot be seized [@ley7322_2024, art. 4].
 6. **Suspension and reinstatement.** The pension may be suspended or withdrawn only for one of the causes of article 12 or on the death of the beneficiary. The official who suspends it without cause is liable to a criminal penalty of up to three years, and the person wrongly excluded is reinstated with the arrears due [@ley7322_2024, arts. 13-15].
 
-<!-- TODO (documentaliste) Decreto 3139/2024 arts. 4-8, 11-12, 14 non relus sur la Gaceta n° 265 : vérifier l'art. 6 (inscription sans paiement automatique), cité ici d'après la copie MDS -->
+<!-- Decreto 3139/2024 art. 6 relu sur la Gaceta n° 265 (lot F, docs/notes/recherches-lot-f.md). TODO (documentaliste) arts. 4-5, 7-8, 11-12, 14 non relus -->
 
 ::: {.callout-note title="Formula: the floor of the universal pension"}
 
@@ -184,7 +184,7 @@ Source: Instituto Nacional de Estadística, *Principales Resultados de Pobreza M
 
 Note: official statistical survey (EPHC 2025), income declared by households. Reference population: excluding Boquerón, Alto Paraguay, Indigenous communities, collective dwellings and live-in domestic employees. Quintiles of the distribution of household income as defined by the INE.
 
-Monetary poverty, measured by the same survey, is the subject of a chapter of the volume on the framework.
+Monetary poverty, measured by the same survey, is the subject of a chapter of the volume on the framework ([Monetary poverty](../cadre/_pauvrete.html#sec-pauvrete)).
 
 <!-- TODO (données) série py-ine-ingreso-adulto-mayor-part (total, Q1), 2022-2025, si l'INE publie les années antérieures de la nouvelle série -->
 <!-- TODO (documentaliste) quintiles : vérifier dans l'INE (cuadro 4) s'il s'agit de quintiles de revenu par habitant des ménages ; renvoi au chapitre « Monetary poverty » du volume cadre une fois créé (arbitrage B, fiche prestations § 7) -->

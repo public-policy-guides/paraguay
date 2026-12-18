@@ -1,0 +1,211 @@
+# El Paraguay en cifras: PIB, impuestos y seguridad social {#sec-macro}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
+
+<!-- Figures : fig-macro-pib, -presion, -presion-dnit, -iva, -cotizantes engendrées par reperes_paraguay.figures_poids depuis data/series/macro.csv (relevé : reperes_paraguay.releve_macro). Les tableaux courts sont gardés en complément. -->
+
+```{python}
+#| echo: false
+from socle import dispositif
+from socle.quarto import racine
+```
+
+## En resumen {#sec-macro-vue-ensemble}
+
+Este capítulo presenta, una sola vez para toda la guía, las magnitudes y los ámbitos a los que los demás volúmenes refieren sus cifras: el tamaño de la economía, medido por el producto interno bruto (PIB) nominal; lo que la administración central recauda en impuestos y lo que gasta; el peso de los dos impuestos presentados en el volumen de Fiscalidad, el Impuesto al Valor Agregado ([IVA](#g-iva)) y el Impuesto a la Renta Personal ([IRP](#g-irp)); y el tamaño de las cajas públicas de jubilaciones. Es un capítulo de marco: no presenta ningún dispositivo ni ninguna reforma, y por lo tanto no tiene cuadro de rupturas. En 2025, el PIB nominal del Paraguay fue de PYG 371.033 mil millones, frente a PYG 338.237 mil millones en 2024 (PIB del Banco Central del Paraguay, [año base 2014](#g-pib-base-2014), según lo difunde el Ministerio de Economía y Finanzas) [@mef-situfin-2025-12]. Los ingresos tributarios de la [Administración Central](#g-administracion-central) representaron el 11,3 % del PIB en 2024 y el 11,2 % en 2025 [@mef-mefp2001-administracion-central-2003-2025]. En diciembre de 2024, siete de las ocho cajas públicas de jubilaciones contaban algo más de un millón de [cotizantes activos](#g-cotizante-activo) y 180.211 [jubilados y pensionados](#g-jubilado-pensionado) [@mtess_bess_2025, p. 122].
+
+Cuatro puntos resumen estas magnitudes.
+
+- **Una presión tributaria baja.** Los impuestos recaudados por la Administración Central representan alrededor del 10 al 11 % del PIB: 10,3 % en 2022, 10,1 % en 2023, 11,3 % en 2024 y 11,2 % en 2025 (@sec-macro-recettes) [@mef-mefp2001-administracion-central-2003-2025].
+- **Un impuesto principal, el IVA.** En 2025, el IVA aportó por sí solo el 5,76 % del PIB, de un 11,16 % para el conjunto de los impuestos de la Administración Central, según el mismo archivo [@mef-mefp2001-administracion-central-2003-2025]. El IRP, en cambio, es un impuesto pequeño: PYG 555 mil millones en 2025, y el 0,1 % del PIB en 2024 (@sec-macro-iva-irp) [@mef_ifp_2025, p. 26].
+- **Alrededor de un millón de cotizantes para 180.000 jubilados y pensionados.** En diciembre de 2024, las siete cajas públicas de jubilaciones que abarca el boletín estadístico del Ministerio de Trabajo contaban 1.050.347 cotizantes activos y 180.211 jubilados y pensionados (@sec-macro-securite-sociale) [@mtess_bess_2025, p. 122].
+- **Familias de cifras que nunca se mezclan.** Un mismo impuesto, en un mismo año, tiene varios montos según la fuente que lo registra; el recuadro siguiente expone las familias de cifras que emplea la guía.
+
+::: {.callout-note title="Tres familias de cifras, mantenidas por separado"}
+La guía distingue las cifras por su origen, no por la institución que las publica.
+
+**Las cifras presupuestarias** provienen de los registros propios del Estado. El Ministerio de Economía y Finanzas (MEF) publica dos de ellas: los ingresos contables de la Administración Central, extraídos del Sistema Integrado de Contabilidad del Estado ([SICO](#g-sico)) y publicados en los informes [SITUFIN](#g-situfin) y en la serie anual presentada según el *Manual de Estadísticas de Finanzas Públicas 2001* del FMI ([MEFP 2001](#g-mefp2001)); y los ingresos registrados por la administración tributaria ([DNIT](#g-dnit)) a partir de las declaraciones juradas de los contribuyentes, publicados en la Tabla 2 del *Informe de las Finanzas Públicas* (IFP) anual. El MEF señala que ambos «difieren levemente»: «Los datos de la DNIT provienen de declaraciones juradas… el SITUFIN… del SICO» [@mef_ifp_2025, p. 26]. La DNIT publica además su propia medida de la presión tributaria.
+
+**Las cuentas nacionales** proporcionan el denominador: el PIB nominal del Banco Central del Paraguay (BCP), año base 2014 (@sec-macro-pib).
+
+**Los informes externos**, como los de la OCDE, aplican sus propias definiciones a todos los países (@sec-macro-comparaison-ocde). **Los registros administrativos** cuentan personas: los de las cajas de jubilaciones, armonizados por el Ministerio de Trabajo, Empleo y Seguridad Social (MTESS).
+
+Un mismo impuesto puede, por lo tanto, tener varios valores para un mismo año. Para el IVA de 2022, la serie larga SITUFIN da PYG 15.142.032 millones [@mef-situfin-1980-2022], la serie MEFP 2001 publicada en mayo de 2026 PYG 15.151.118 millones [@mef-mefp2001-administracion-central-2003-2025], y la clasificación de la DNIT PYG 15.178 mil millones [@mef_ifp_2024, p. 22]. Estos tres valores nunca se combinan en una misma serie.
+:::
+
+El capítulo expone primero el PIB, su año base y sus revisiones (@sec-macro-pib), luego los ingresos tributarios de la Administración Central y tres medidas de la presión tributaria (@sec-macro-recettes), el peso del IVA y del IRP (@sec-macro-iva-irp), y el número de cotizantes y de jubilados y pensionados de las cajas públicas de jubilaciones (@sec-macro-securite-sociale); cierra con lo que se sabe sobre el largo plazo (@sec-macro-longue-periode). El capítulo siguiente de este volumen, Pobreza monetaria, presenta la medición de la pobreza.
+
+## El PIB: nivel, año base y revisiones {#sec-macro-pib}
+
+El PIB nominal es el denominador de toda razón «en porcentaje del PIB» publicada por el MEF, y de las citadas en esta guía. Pertenece a la familia de las cuentas nacionales: lo elabora el Banco Central del Paraguay. La serie del BCP no se lee aquí directamente; los valores siguientes son los que el MEF difunde en la hoja auxiliar de su informe SITUFIN de diciembre de 2025, que da el PIB nominal de 2003 a 2025 [@mef-situfin-2025-12]. Entre 2019 y 2025, el PIB nominal pasó de PYG 236.681 mil millones a PYG 371.033 mil millones, en guaraníes corrientes (@tbl-macro-pib).
+
+| Año | PIB nominal<br>(PYG mil millones, corrientes) |
+|---|---:|
+| 2019 | 236.681 |
+| 2020 | 239.915 |
+| 2021 | 270.542 |
+| 2022 | 292.167 |
+| 2023 | 314.445 |
+| 2024 | 338.237 |
+| 2025 | 371.033 |
+
+: PIB nominal, Paraguay, 2019-2025 (PYG mil millones, precios corrientes, BCP año base 2014 según lo difunde el MEF) {#tbl-macro-pib .striped}
+
+Fuente: Ministerio de Economía y Finanzas, *Informe SITUFIN diciembre 2025*, hoja «Aux», columna «PIB nominal» [@mef-situfin-2025-12].
+
+Nota: familia de las cuentas nacionales (BCP), difundida por el MEF. PYG mil millones: miles de millones de guaraníes. Precios corrientes; la serie en guaraníes constantes queda por calcular. PIB año base 2014; los valores son los publicados por la fuente, sin retropolación por esta guía. Los valores de 2019 y 2020 son valores revisados (véase más abajo).
+
+{{< include _gen/macro-pib.md >}}
+
+El año base de este PIB es 2014. Los informes de finanzas públicas del MEF no lo indican: dicen solo que la serie del Gobierno General está «elaborada con base en las revisiones del PIB realizadas por el BCP» [@mef_ifp_2025]. El año base consta en un documento de la administración tributaria, que indica «Año Base : 2014» junto al PIB que utiliza [@dnit-presion-tributaria-2009-2020]. Ninguna base anterior se describe en las fuentes empleadas aquí. La serie del PIB de esta guía tiene, por lo tanto, un solo segmento, y no interviene ningún encadenamiento de bases.
+
+El PIB se revisa de una edición a otra. Para 2019 y 2020, el documento de la administración tributaria, que utiliza el PIB preliminar del 22 de enero de 2021, da PYG 236.567 mil millones y PYG 239.048 mil millones [@dnit-presion-tributaria-2009-2020]; el archivo del MEF de diciembre de 2025 da PYG 236.681 mil millones y PYG 239.915 mil millones [@mef-situfin-2025-12]. Una razón al PIB remite, por lo tanto, a la edición del PIB que utiliza su propia fuente: dos razones publicadas en fechas distintas pueden diferir solo por la revisión del PIB.
+
+Esta sección sirve de anexo sobre el PIB de la guía; su ancla no cambia. Toda razón al PIB de la guía remite al PIB nominal del BCP, año base 2014, a precios corrientes, sin retropolación más allá de lo que publica la fuente, y remite a esta sección. El MEF publica también proyecciones: el presupuesto 2026 suponía un PIB nominal de PYG 392.375 mil millones para 2026, actualizado a PYG 402.068 mil millones en el informe de 2025 [@mef_ifp_2025]. Se trata de proyecciones para 2026, que no se utilizan como denominadores en esta guía.
+
+<!-- TODO (documentaliste) séries BCP base 2014 (PIB total et par habitant depuis 1950, en volume) et déflateur ou IPC pour la monnaie constante — BCP bloqué (Cloudflare) -->
+
+<!-- TODO (documentaliste) date, ampleur et méthode du passage à la base 2014 (« +30 % » : extrait de moteur seulement) ; base antérieure -->
+
+<!-- TODO (documentaliste) page de la Tabla 17 (hypothèse de PIB du PGN 2026) dans l'IFP 2025, et page de la mention « con base en las revisiones del PIB » (§ 1.2.2) -->
+
+Las cuentas del Gobierno General por sector institucional no se identifican entre las publicaciones del BCP; las cuentas del Gobierno General que utiliza el MEF son propias, elaboradas sobre las revisiones del PIB realizadas por el BCP [@mef_ifp_2025].
+
+<!-- RECHERCHE macro-comptes-apu : comptes des administrations publiques par secteur institutionnel au BCP (voir docs/notes/sources-macro-note.md, fiche recherche-sources-macro-2026-12-18) -->
+
+## Ingresos tributarios y presión tributaria {#sec-macro-recettes}
+
+Esta sección mide lo que el Estado recauda en impuestos, primero como proporción de sus propios recursos y luego como proporción del PIB. El ámbito es el de la Administración Central, y las cifras son los ingresos contables registrados en el SICO, presentados en la serie anual MEFP 2001 [@mef-mefp2001-administracion-central-2003-2025]. En 2025, la Administración Central recaudó PYG 41.501 mil millones en impuestos, sobre un ingreso total de PYG 53.220 mil millones: los impuestos representaron así el 78,0 % de sus ingresos. Su gasto total, en base a obligaciones (*gasto total obligado*), alcanzó PYG 54.890 mil millones (@tbl-macro-ac-2025).
+
+| Agregado, 2025 | Monto<br>(PYG mil millones, corrientes) |
+|---|---:|
+| Ingreso total | 53.220 |
+| de los cuales ingresos tributarios | 41.501 |
+| Gasto total obligado | 54.890 |
+
+: Ingresos y gastos de la Administración Central, Paraguay, 2025 (PYG mil millones, corrientes) {#tbl-macro-ac-2025 .striped}
+
+Fuente: Ministerio de Economía y Finanzas, *MEFP 2001 Administración Central 2003-2025, serie anual*, hoja «Serie» [@mef-mefp2001-administracion-central-2003-2025].
+
+Nota: familia presupuestaria; ejecución de la Administración Central, ingresos contables (SICO), presentación MEFP 2001; valores de 2025 tal como se publicaron en mayo de 2026. PYG mil millones: miles de millones de guaraníes. La participación de los impuestos en el ingreso total (78,0 %) es el cociente de dos montos publicados (valor calculado).
+
+En porcentaje del PIB, los ingresos tributarios de la Administración Central fueron del 10,3 % en 2022, 10,1 % en 2023, 11,3 % en 2024 y 11,2 % en 2025 (@tbl-macro-presion) [@mef-mefp2001-administracion-central-2003-2025].
+
+| Año | Ingresos tributarios de la Administración Central<br>(% del PIB) |
+|---|---:|
+| 2022 | 10,3 |
+| 2023 | 10,1 |
+| 2024 | 11,3 |
+| 2025 | 11,2 |
+
+: Ingresos tributarios de la Administración Central, Paraguay, 2022-2025 (% del PIB, base MEFP 2001) {#tbl-macro-presion .striped}
+
+Fuente: Ministerio de Economía y Finanzas, *MEFP 2001 Administración Central 2003-2025, serie anual*, hoja «% PIB» [@mef-mefp2001-administracion-central-2003-2025].
+
+Nota: familia presupuestaria (numerador: ingresos contables, SICO, Administración Central); denominador: PIB nominal del BCP, año base 2014, según lo difunde el MEF, sin retropolación (@sec-macro-pib). Razones tal como las publica el MEF (10,255, 10,097, 11,297 y 11,161), redondeadas a un decimal. La serie en guaraníes constantes y la participación en el ingreso total de cada año quedan por establecer.
+
+{{< include _gen/macro-presion.md >}}
+
+<!-- TODO (données) [MEFP 2001 versé dans data/series/macro.csv, 2026-12-18] reste : py-situfin-ac-ingresos-tributarios (1980-2022) en segment distinct -->
+
+<!-- TODO (rédacteur) : montants en guaraníes constants (module du dépôt, IPC, « valeurs calculées, non observées ») dès le versement de l'indice -->
+
+Una serie más larga de los ingresos de la Administración Central, en millones de guaraníes, abarca de 1980 a 2022 [@mef-situfin-1980-2022]. Es un archivo distinto de la serie MEFP 2001, y ambos no empalman: para 2022, la serie larga registra ingresos tributarios de PYG 29.963.039 millones, y los montos del IVA de ambos archivos difieren para un mismo año (véase el recuadro de @sec-macro-vue-ensemble). La fuente no indica la razón de esta diferencia. La serie larga se trata, por lo tanto, como un segmento separado (@sec-macro-longue-periode).
+
+<!-- TODO (documentaliste) expliquer la rupture SITUFIN 1980-2022 / MEFP 2001 2003-2025 ; IFP 2015-2021 (Tabla 2) ; IPC pour la monnaie constante -->
+
+La presión tributaria del Paraguay se mide así de tres maneras, que se presentan aquí una junto a otra y nunca se empalman. La primera es la serie MEFP 2001 anterior: ingresos contables de la Administración Central, en porcentaje del PIB. La segunda es la de la Tabla 2 del informe de finanzas públicas, construida sobre la clasificación de la DNIT y sobre las declaraciones juradas de los contribuyentes: sobre esta base, los impuestos recaudados representaron el 11,3 % del PIB en 2024 [@mef_ifp_2025, p. 26]. La tercera es la presión tributaria calculada por la propia administración tributaria para 2009-2020, expuesta en la subsección siguiente. Una cuarta cifra, la de la OCDE, sigue una definición distinta y se presenta al final (@sec-macro-comparaison-ocde).
+
+### La presión tributaria medida por la administración tributaria, 2009-2020 {#sec-macro-presion-dnit}
+
+La administración tributaria ha publicado su propia serie de la [presión tributaria](#g-presion-tributaria) para 2009-2020. Su numerador es la recaudación de la administración tributaria (entonces la SET) y de la administración aduanera ([DNA](#g-dna)); su denominador es el PIB año base 2014, en la edición preliminar del 22 de enero de 2021; el documento indica que sus cifras son «cifras preliminares sujetas a revisión» [@dnit-presion-tributaria-2009-2020]. Sobre esta base, la presión tributaria pasó del 8,2 % del PIB en 2009 (PYG 9.139.382 millones de recaudación para un PIB de PYG 111.030.934 millones) al 10,0 % en 2019, y luego bajó al 9,5 % en 2020 (@tbl-macro-presion-dnit).
+
+| Año | Recaudación tributaria, SET y DNA<br>(PYG millones, corrientes) | PIB, base 2014, preliminar<br>(PYG millones, corrientes) | Presión tributaria<br>(% del PIB) |
+|---|---:|---:|---:|
+| 2009 | 9.139.382 | 111.030.934 | 8,2 |
+| 2019 | 23.555.234 | 236.566.704 | 10,0 |
+| 2020 | 22.770.457 | 239.048.436 | 9,5 |
+
+: Presión tributaria medida por la administración tributaria, Paraguay, 2009, 2019 y 2020 (PYG millones, corrientes, y % del PIB) {#tbl-macro-presion-dnit .striped}
+
+Fuente: Dirección Nacional de Ingresos Tributarios, Asesoría Económica, *Presión tributaria 2009-2020* [@dnit-presion-tributaria-2009-2020].
+
+Nota: familia presupuestaria (numerador: recaudación de la administración tributaria y de aduanas); denominador: PIB del BCP, año base 2014, tal como se conocía el 22 de enero de 2021 (preliminar), que difiere del PIB revisado de @sec-macro-pib. Razones tal como se publicaron. El documento abarca cada año de 2009 a 2020; todos se trazan en la @fig-macro-presion-dnit. Esta serie no empalma con la serie MEFP 2001 de @tbl-macro-presion: su numerador incluye las aduanas y su PIB es una edición anterior.
+
+{{< include _gen/macro-presion-dnit.md >}}
+
+### Una comparación internacional y su alcance {#sec-macro-comparaison-ocde}
+
+La OCDE, en sus *Estadísticas tributarias en América Latina y el Caribe* (*Revenue Statistics in Latin America and the Caribbean*), publica para el Paraguay una relación impuestos/PIB del 15,8 % en 2024, que incluye las cotizaciones a la seguridad social y no es, por lo tanto, comparable con el 11,3 % del informe de finanzas públicas para el mismo año [@ocde-revenue-statistics-lac-2026-paraguay; @mef_ifp_2025, p. 26]. Con la misma definición, la OCDE da el 14,5 % para 2023, el 11,6 % para 2000 y un mínimo del 9,5 % en 2002; compara la relación de 2024 con promedios del 21,7 % para América Latina y el Caribe y del 34,1 % para los países de la OCDE [@ocde-revenue-statistics-lac-2026-paraguay]. En 2024, según la misma publicación, el Impuesto al Valor Agregado representó el 37,0 % de los ingresos tributarios y las cotizaciones a la seguridad social el 25,0 % [@ocde-revenue-statistics-lac-2026-paraguay]. Se trata de puntos citados de un informe externo; no se ponen en serie con las cifras nacionales.
+
+<!-- TODO (documentaliste) série OCDE complète 1990-2024 (édition 2025 annoncée), CEPALSTAT, FMI-GFS — non consultés -->
+
+## El peso del IVA y del IRP {#sec-macro-iva-irp}
+
+La recaudación de cada impuesto, su historia y sus fuentes se presentan en el volumen de Fiscalidad ([Impuesto al valor agregado (IVA)](../fiscalite/_iva.html#sec-iva-rendement); [Impuesto a la renta personal (IRP)](../fiscalite/_irp.html#sec-irp-rendement)). Esta sección solo sitúa estos dos impuestos en los totales de @sec-macro-recettes.
+
+El [IVA](#g-iva) es el principal impuesto de la Administración Central. En la serie MEFP 2001, aportó entre el 50,6 % y el 53,4 % de los ingresos tributarios en 2022-2025, y entre el 5,19 % y el 5,76 % del PIB; en 2021, representó el 5,04 % del PIB (@tbl-macro-iva) [@mef-mefp2001-administracion-central-2003-2025]. El informe de finanzas públicas, según la clasificación de la DNIT, da el 5,2 % del PIB en 2022, el 5,4 % en 2023 y el 5,8 % en 2024 y 2025 [@mef_ifp_2024, p. 22; @mef_ifp_2025, p. 26]. Ambas series utilizan el mismo PIB; la diferencia entre ellas, por ejemplo 5,73 % frente a 5,8 % en 2024, proviene de la fuente de los ingresos — registros contables en un caso, declaraciones juradas en el otro — y no del denominador.
+
+| Año | IVA, MEFP 2001<br>(PYG mil millones, corrientes) | IVA, MEFP 2001<br>(% de los ingresos tributarios) | IVA, MEFP 2001<br>(% del PIB) | IVA, clasificación DNIT<br>(PYG mil millones, corrientes) | IVA, clasificación DNIT<br>(% del PIB) |
+|---|---:|---:|---:|---:|---:|
+| 2021 | — | — | 5,04 | — | — |
+| 2022 | 15.151 | 50,6 | 5,19 | 15.178 | 5,2 |
+| 2023 | 16.964 | 53,4 | 5,40 | 17.077 | 5,4 |
+| 2024 | 19.385 | 50,7 | 5,73 | 19.598 | 5,8 |
+| 2025 | 21.418 | 51,6 | 5,76 | 21.587 | 5,8 |
+
+: Recaudación del IVA en dos fuentes presupuestarias, Paraguay, 2021-2025 (PYG mil millones, corrientes; % de los ingresos tributarios; % del PIB) {#tbl-macro-iva .striped}
+
+Fuente: columnas 2 a 4: Ministerio de Economía y Finanzas, *MEFP 2001 Administración Central 2003-2025, serie anual*, línea «Impuestos sobre el valor agregado», hojas «Serie» y «% PIB» [@mef-mefp2001-administracion-central-2003-2025]; columnas 5 y 6: *Informe de las Finanzas Públicas*, Tabla 2, 2022-2023 [@mef_ifp_2024, p. 22] y 2024-2025 [@mef_ifp_2025, p. 26].
+
+Nota: familia presupuestaria, dos fuentes mantenidas en columnas separadas: ingresos contables de la Administración Central (SICO) e ingresos registrados por la DNIT a partir de las declaraciones juradas; el MEF señala que «difieren levemente» [@mef_ifp_2025, p. 26]. La participación en los ingresos tributarios es el cociente entre la proporción del PIB del IVA y la de los ingresos tributarios, ambas publicadas en la misma hoja (valores calculados). Denominador: PIB nominal del BCP, año base 2014, sin retropolación (@sec-macro-pib). Montos en guaraníes corrientes; la serie en guaraníes constantes queda por calcular. Un guion señala un valor no leído en la fuente para ese año.
+
+{{< include _gen/macro-iva.md >}}
+
+<!-- TODO (données) [mefp.iva, mefp.iva_pib versés dans data/series/macro.csv] reste : py-dnit-iva (IFP 2024 et 2025 Tabla 2, 2022-2025) ; py-dnit-irp (2024-2025) -->
+
+El [IRP](#g-irp) pesa mucho menos. Según la clasificación de la DNIT, recaudó PYG 504 mil millones en 2024, el 0,1 % del PIB, y PYG 555 mil millones en 2025 [@mef_ifp_2025, p. 26]. Estos dos puntos son los únicos leídos aquí; no forman una serie. La línea «impuestos sobre el ingreso» de la serie MEFP 2001, PYG 11.319 mil millones en 2025, no es el IRP: abarca todos los impuestos sobre la renta, incluidos los que gravan las rentas empresariales [@mef-mefp2001-administracion-central-2003-2025].
+
+<!-- TODO (documentaliste) série IRP DNIT avant 2024 (IFP antérieurs ; Recaudación mensual GGII, DNIT bloquée) ; nombre de contribuables IRP sur pièce DNIT (presse seulement) -->
+
+## Seguridad social: cotizantes, jubilados y pensionados, y cuentas públicas {#sec-macro-securite-sociale}
+
+Los aportes y las jubilaciones de cada caja se presentan en sus propios capítulos: los aportes al [IPS](#g-ips) en el volumen de Aportes ([Aportes a la seguridad social (IPS)](../cotisations_sociales/_ips.html#sec-ips-aportes)), las jubilaciones del IPS y las de la [Caja Fiscal](#g-caja-fiscal) en el volumen de Jubilaciones ([Jubilaciones del IPS](../retraites/_ips.html#sec-ips-jubilaciones); [Jubilaciones del sector público (Caja Fiscal)](../retraites/_caja_fiscal.html#sec-caja-fiscal)), donde se dan las cifras de cada caja. Esta sección da el tamaño global de las cajas públicas de jubilaciones.
+
+El único recuento consolidado de las cajas públicas de jubilaciones es el del *Boletín Estadístico de Seguridad Social* del Ministerio de Trabajo, Empleo y Seguridad Social (MTESS). Reúne los registros administrativos de siete de las ocho cajas públicas — el IPS, la Caja Fiscal y las cajas de la ANDE, Bancaria, Ferroviaria, Municipal y CAJUBI — para 2020-2024. Sus cifras son armonizadas por el ministerio, que advierte que «podrían observarse diferencias respecto de las estadísticas publicadas por las propias instituciones» [@mtess_bess_2025, p. 1]. Un cotizante activo es una persona con al menos un salario declarado en diciembre del año o, en su defecto, en octubre o noviembre; un jubilado o pensionado se cuenta en el mes de diciembre [@mtess_bess_2025].
+
+Entre diciembre de 2020 y diciembre de 2024, el número de cotizantes activos de las siete cajas pasó de 798.606 a 1.050.347, y el de jubilados y pensionados de 138.886 a 180.211 (@tbl-macro-cotizantes) [@mtess_bess_2025, p. 122]. El IPS reúne la mayor parte de ambos: 799.664 cotizantes activos y 90.280 jubilados y pensionados en 2024 [@mtess_bess_2025, p. 14]. La Caja Fiscal contaba 222.795 cotizantes activos y 78.967 jubilados y pensionados [@mtess_bess_2025, p. 33]. La relación entre cotizantes activos y jubilados y pensionados fue de 8,86 en el IPS en 2024, frente a 9,00 en 2020; en la Caja Fiscal, bajó de 3,20 a 2,82 en el mismo periodo [@mtess_bess_2025, p. 122].
+
+| Año | Cotizantes activos,<br>siete cajas<br>(personas) | Jubilados y pensionados,<br>siete cajas<br>(personas) | Cotizantes activos por jubilado o pensionado, IPS<br>(relación) | Cotizantes activos por jubilado o pensionado, Caja Fiscal<br>(relación) |
+|---|---:|---:|---:|---:|
+| 2020 | 798.606 | 138.886 | 9,00 | 3,20 |
+| 2021 | 852.986 | 141.979 | 9,47 | 3,21 |
+| 2022 | 944.802 | 148.159 | 10,04 | 3,10 |
+| 2023 | 977.666 | 161.123 | 9,55 | 3,00 |
+| 2024 | 1.050.347 | 180.211 | 8,86 | 2,82 |
+
+: Cotizantes activos y jubilados y pensionados de siete cajas públicas de jubilaciones, Paraguay, diciembre de 2020-2024 (personas y relación) {#tbl-macro-cotizantes .striped}
+
+Fuente: Ministerio de Trabajo, Empleo y Seguridad Social, *Boletín Estadístico de Seguridad Social 2025*, Cuadros 67, 68 y 69 [@mtess_bess_2025, p. 122].
+
+Nota: registros administrativos de siete de las ocho cajas públicas de jubilaciones (IPS, Caja Fiscal, ANDE, Bancaria, Ferroviaria, CAJUBI, Municipal), armonizados por el MTESS; diciembre de cada año. Los totales de la edición 2025 difieren de los de la edición 2024 por actualizaciones de las cajas (Cuadro 67, nota 3). Relaciones tal como se publicaron.
+
+{{< include _gen/macro-cotizantes.md >}}
+
+En cuanto a los flujos financieros, aquí se lee un solo agregado: las cotizaciones a la seguridad social registradas en los ingresos de la Administración Central, PYG 3.377 mil millones en 2025 [@mef-mefp2001-administracion-central-2003-2025]. Esa línea no da su desglose por caja. El gasto en jubilaciones del IPS y de la Caja Fiscal, y los ingresos y las cuentas del IPS, no se establecen en esta edición; el capítulo no da, por lo tanto, ninguna cifra del gasto en seguridad social.
+
+<!-- TODO (documentaliste) dépenses de pensions et recettes de l'IPS (Memoria anual 2025, estados financieros — portail bloqué) ; dépense de la Caja Fiscal (IFP 2025 Tabla 3, Gobierno General) ; définition « aportantes activos » (232 631) vs cotizantes BESS (222 688) -->
+
+<!-- RECHERCHE macro-ips-comptes : recettes, dépenses et étude actuarielle de l'IPS (voir docs/notes/sources-macro-note.md, fiche recherche-sources-macro-2026-12-18) -->
+
+El compromiso de largo plazo de la Caja Fiscal se mide por una evaluación actuarial publicada por el MEF en enero de 2026, basada en el estudio actuarial al 31 de diciembre de 2023. Su resumen ejecutivo sitúa el [déficit actuarial](#g-deficit-actuarial) del [Programa Civil](#g-programa-civil) en USD 13.313 millones — reservas matemáticas de USD 16.713 millones, menos aportes futuros de USD 2.658 millones y superávits acumulados hasta 2024 de USD 741 millones — y el déficit del conjunto del sistema, incluidas la policía y las fuerzas armadas, en USD 18.663 millones [@mef-informe-actuarial-caja-fiscal-2026]. Estos montos se dan en dólares estadounidenses, tal como se publicaron; no se convierten aquí a guaraníes ni se refieren al PIB. El resultado financiero anual de la Caja Fiscal se presenta en el volumen de Jubilaciones ([Jubilaciones del sector público (Caja Fiscal)](../retraites/_caja_fiscal.html#sec-cf-rendement)).
+
+<!-- TODO (documentaliste) relire page par page le déficit annuel moyen 2027-2031 (« USD 796 ») avant toute citation ; page du résumé exécutif à citer -->
+
+## En el largo plazo {#sec-macro-longue-periode}
+
+La única serie larga leída para este capítulo es presupuestaria: los ingresos de la Administración Central, en dos archivos del MEF que no empalman — la serie SITUFIN 1980-2022, en millones de guaraníes [@mef-situfin-1980-2022], y la serie MEFP 2001 2003-2025 [@mef-mefp2001-administracion-central-2003-2025]. Mientras no se explique la diferencia entre ambos archivos, se mantienen como dos segmentos separados; el segmento 2003-2025 es el que se utiliza en @sec-macro-recettes y @sec-macro-iva-irp. Ninguna serie se da en guaraníes constantes, a falta de un índice de precios en esta edición. Aquí se abrirá una subsección por familia de cifras y por fuente a medida que las series estén disponibles.
+
+<!-- TODO (données) figure py-situfin-ac-ingresos-tributarios 1980-2022, segment distinct, après explication de la rupture avec MEFP 2001 -->
+
+<!-- TODO (rédacteur) sous-sections « famille × source, période dans le titre » (SITUFIN 1980-2022 ; MEFP 2001 2003-2025 ; DNIT 2009-2020 ; BESS 2020-2024) à ouvrir quand les séries seront au cache -->

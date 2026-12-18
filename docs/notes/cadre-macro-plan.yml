@@ -1,0 +1,225 @@
+# Plan de l'architecte — « Paraguay in figures: GDP, taxes and social security »
+# (site/en/cadre/_macro.qmd). Fiche : docs/notes/cadre-plan.md. Matière : docs/notes/sources-macro-note.md
+# (statuts vérifié / annoncé / bloqué) ; séries déjà au dépôt : data/series/securite-sociale.csv.
+# Type de chapitre : cadre (§ 5 r. 32) — notions et ordres de grandeur, sans dispositif ni épine de
+# réformes : pas de tableau des ruptures, pas de registre, pas de base législative.
+# Seul le « vérifié » entre au premier plan ; l'« annoncé » et le « bloqué » restent en TODO.
+# Aucune série n'est encore au cache (data/seriescache/ absent) : chaque bloc `serie` est à verser
+# avant rendu (liste et pièces dans la fiche, § 5). Édition es : plan à dériver après traduction.
+chapitre:
+  titre: 'Paraguay in figures: GDP, taxes and social security'
+  ancre: sec-macro
+  prefixe: macro
+qmd: site/en/cadre/_macro.qmd
+base_legislative: false
+sections:
+- id: vue-ensemble
+  type: en_bref
+  titre: Overview
+  etablit: >-
+    les ordres de grandeur qui servent de dénominateurs au guide : PIB nominal de 338 237 (2024) et
+    371 033 (2025) miles de millones de PYG (BCP, base 2014, relayé par le MEF) ; recettes fiscales de
+    l'Administración Central de 11,3 % (2024) et 11,2 % (2025) du PIB (MEFP 2001) ; IVA d'environ
+    5,7-5,8 % du PIB, IRP de 0,1 % ; un peu plus d'un million de cotisants et 180 211 retraités et
+    pensionnés dans sept caisses publiques fin 2024 (MTESS)
+  prose:
+  - >-
+    objet du chapitre en une phrase : donner, une fois pour tout le guide, les grandeurs et les
+    périmètres auxquels les autres volumes rapportent leurs chiffres ; chapitre de cadre, sans
+    dispositif ni réforme (pas de tableau des ruptures)
+  - >-
+    deux à quatre points, l'économique d'abord : (1) pression fiscale basse, d'environ 10-11 % du PIB
+    pour l'Administración Central (MEFP 2001) ; (2) l'IVA en est l'impôt principal (5,76 % du PIB
+    sur 11,16 % en 2025, même fichier), l'IRP un impôt minime (0,1 % du PIB, IFP 2025 Tabla 2) ; (3) sécurité sociale : 1 050 347 cotisants et
+    180 211 retraités et pensionnés en décembre 2024, sept caisses (BESS 2025, Cuadros 67-68) ;
+    (4) trois familles de chiffres jamais mêlées — renvoi à l'encadré de lecture
+  - >-
+    encadré titré « Three families of figures, kept apart » : budgétaire (MEF SITUFIN/MEFP 2001,
+    recette comptable SICO ; MEF IFP Tabla 2, recette DNIT déclarée ; DNIT) ; comptabilité nationale
+    (PIB BCP base 2014) ; rapports extérieurs (OCDE) ; registres administratifs (MTESS) ; exemple
+    de l'IVA 2022 en trois valeurs (15 142 032 ; 15 151 118 millions ; 15 178 Mm PYG), à ne pas
+    mélanger
+  - plan du chapitre en une phrase ; le chapitre suivant du volume traite de la pauvreté monétaire
+- id: pib
+  type: autre
+  titre: 'GDP: level, base year and revisions'
+  etablit: >-
+    le PIB nominal du BCP en base 2014, tel que le MEF le relaie (situfin-2025-12, onglet Aux,
+    2003-2025) : 236 681 (2019) → 371 033 (2025) miles de millones de PYG ; c'est le dénominateur
+    des ratios « % du PIB » du MEF ; il est révisé d'un millésime à l'autre (2019 : 236 566,7 dans la
+    pièce DNIT de 2021, 236 681 dans celle du MEF)
+  prose:
+  - >-
+    le niveau et la croissance nominale, en série (figure) ; famille comptabilité nationale, relayée
+    par le MEF (le dire : la série du BCP n'est pas lue directement)
+  - >-
+    la base : « Año Base : 2014 » (DNIT, Presión tributaria 2009-2020) ; les IFP disent seulement
+    « con base en las revisiones del PIB realizadas por el BCP » ; aucune base antérieure n'est
+    décrite : pas de chaînage, un seul segment
+  - >-
+    les révisions : deux pièces, deux valeurs pour 2019 et 2020 ; conséquence de lecture : un ratio
+    au PIB se rapporte au millésime de PIB de sa source
+  - >-
+    note de lecture (phrase type r. 11) : base 2014, valeurs courantes, non rétropolées au-delà de
+    ce que publie la source ; cette section tient lieu d'annexe PIB du guide (ancre stable)
+  blocs:
+  - type: serie
+    serie: py-mef-pib-nominal
+    titre: 'Nominal GDP, Paraguay, 2003-2025 (thousand million PYG, current prices, BCP base 2014 as relayed by the MEF)'
+    ylabel: thousand million PYG
+    xlabel: Year
+    label: fig-macro-pib
+    ruptures: false
+  todo:
+  - (données) verser py-mef-pib-nominal (situfin-2025-12.xlsx, onglet Aux, 2003-2025) au cache
+  - (documentaliste) séries BCP base 2014 (PIB total et par habitant depuis 1950, en volume) et déflateur ou IPC pour la monnaie constante — BCP bloqué (Cloudflare)
+  - '(documentaliste) date, ampleur et méthode du passage à la base 2014 (« +30 % » : extrait de moteur seulement) ; base antérieure'
+  recherche:
+  - comptes des administrations publiques par secteur institutionnel au BCP non repérés
+- id: recettes
+  type: autre
+  titre: Tax revenue and the tax burden
+  etablit: >-
+    les recettes fiscales de l'Administración Central (MEFP 2001, exécution) : 41 501 milliards de
+    PYG en 2025 sur un revenu total de 53 220 et une dépense totale (obligée) de 54 890 ; 10,3 %
+    (2022), 10,1 % (2023), 11,3 % (2024), 11,2 % (2025) du PIB ; la « presión tributaria » de la
+    DNIT, autre périmètre (SET + DNA), passe de 8,2 % (2009) à 10,0 % (2019) et 9,5 % (2020)
+  prose:
+  - >-
+    objet : ce que l'État prélève, en part de ses ressources puis du PIB (r. 11a) ; périmètre dit :
+    Administración Central, recette comptable SICO
+  - >-
+    l'ordre de grandeur 2025 : ingreso total, ingresos tributarios, gasto total obligado (Mm PYG
+    courants) — tableau court, non replié
+  - >-
+    la série en % du PIB 2003-2025 (figure) ; la série longue SITUFIN 1980-2022 (millions de PYG)
+    seulement comme segment distinct : la rupture entre les deux fichiers n'est pas expliquée
+    (valeurs 2022 différentes)
+  - >-
+    trois mesures de la charge fiscale, côte à côte, jamais raccordées : MEFP 2001 (AC, SICO) ; IFP
+    Tabla 2 (DNIT, déclarations : 11,3 % en 2024) ; DNIT « presión tributaria » 2009-2020 (PIB
+    préliminaire du 22-01-2021)
+  - >-
+    note de lecture : famille, unité, monnaie courante (constante : TODO), base du PIB, renvoi
+    #sec-macro-pib
+  blocs:
+  - type: serie
+    serie: py-mefp-ac-ingresos-tributarios-pib
+    titre: 'Tax revenue of the Central Administration, 2003-2025 (% of GDP, MEFP 2001 basis, GDP base 2014)'
+    ylabel: '% of GDP'
+    xlabel: Year
+    label: fig-macro-presion
+    ruptures: false
+  sous_sections:
+  - id: presion-dnit
+    titre: The tax burden as measured by the tax administration, 2009-2020
+    etablit: >-
+      DNIT, « Presión tributaria 2009-2020 » : recaudación SET + DNA ÷ PIB base 2014 ; 9 139 382 /
+      111 030 934 = 8,2 % (2009) ; 10,0 % (2019) ; 9,5 % (2020) ; « cifras preliminares sujetas a
+      revisión »
+    prose:
+    - >-
+      série distincte, sa méthode dite (numérateur DNIT + douane, PIB préliminaire de janvier 2021) ;
+      ne se raccorde pas à la série MEFP
+    blocs:
+    - type: serie
+      serie: py-dnit-presion-tributaria
+      titre: 'Tax burden measured by the DNIT, 2009-2020 (% of GDP; SET and DNA collection; preliminary GDP base 2014)'
+      ylabel: '% of GDP'
+      xlabel: Year
+      label: fig-macro-presion-dnit
+      ruptures: false
+    todo:
+    - (données) verser py-dnit-presion-tributaria (corpus/dnit/presion-tributaria-2009-2020.pdf)
+  - id: comparaison-ocde
+    titre: An international comparison and its scope
+    etablit: >-
+      OCDE, Revenue Statistics in LAC 2026 : 15,8 % du PIB en 2024 (14,5 % en 2023 ; 11,6 % en 2000 ;
+      minimum 9,5 % en 2002), contre 21,7 % pour l'ALC et 34,1 % pour l'OCDE ; cotisations sociales
+      comprises, d'où l'écart avec les 11,3 % de l'IFP
+    prose:
+    - >-
+      famille rapports extérieurs, en dernier ; la réserve de périmètre (cotisations sociales
+      incluses) dans la même phrase que le chiffre ; points cités, pas de série
+    todo:
+    - (documentaliste) série OCDE complète 1990-2024 (édition 2025 annoncée), CEPALSTAT, FMI-GFS — non consultés
+  todo:
+  - (données) verser py-mefp-ac-ingresos-tributarios, -pib, py-mefp-ac-ingreso-total, py-mefp-ac-gasto-total (mefp2001-ac-2003-2025-anual.xlsx, onglets Serie et % PIB) ; py-situfin-ac-ingresos-tributarios (1980-2022) en segment distinct
+  - (documentaliste) expliquer la rupture SITUFIN 1980-2022 / MEFP 2001 2003-2025 ; IFP 2015-2021 (Tabla 2) ; IPC pour la monnaie constante
+- id: iva-irp
+  type: autre
+  titre: The weight of the IVA and the IRP
+  etablit: >-
+    l'IVA rapporte 5,04 % (2021) à 5,76 % (2025) du PIB (MEFP 2001, SICO) ou 5,2 ; 5,4 ; 5,8 ; 5,8 %
+    de 2022 à 2025 (IFP Tabla 2, DNIT) — l'écart vient de la source de la recette, non du PIB ;
+    l'IRP rapporte 504 Mm PYG en 2024 (0,1 % du PIB) et 555 en 2025 (IFP 2025 Tabla 2)
+  prose:
+  - >-
+    l'IVA d'abord en part des recettes fiscales (série calculée en amont à partir des deux lignes
+    du même fichier MEFP, « valeurs calculées »), puis en % du PIB ; les deux familles budgétaires
+    (SICO, DNIT) dans deux séries, la note de Tabla 2 citée
+  - >-
+    l'IRP : deux points seulement ; la ligne « impuestos sobre el ingreso » du MEFP (11 319 Mm en
+    2025) couvre tous les impôts sur le revenu, pas l'IRP — le dire pour éviter la confusion
+  - >-
+    renvoi en tête : le rendement de chaque impôt a son domicile dans le volume Taxation
+    (#sec-iva, #sec-irp) ; ici, une figure courte tirée des mêmes données
+  blocs:
+  - type: serie
+    serie: py-mefp-ac-iva-pib
+    titre: 'IVA revenue of the Central Administration, 2003-2025 (% of GDP, MEFP 2001 basis, GDP base 2014)'
+    ylabel: '% of GDP'
+    xlabel: Year
+    label: fig-macro-iva
+    ruptures: false
+  todo:
+  - (données) verser py-mefp-ac-iva, py-mefp-ac-iva-pib, py-mefp-ac-iva-part (calculée en amont) ; py-dnit-iva (IFP 2024 et 2025 Tabla 2, 2022-2025) ; py-dnit-irp (2024-2025)
+  - (documentaliste) série IRP DNIT avant 2024 (IFP antérieurs ; Recaudación mensual GGII, DNIT bloquée) ; nombre de contribuables IRP sur pièce DNIT (presse seulement)
+- id: securite-sociale
+  type: autre
+  titre: 'Social security: contributors, pensioners and public accounts'
+  etablit: >-
+    sept des huit caisses publiques comptent 798 606 cotisants (2020) puis 1 050 347 (2024), et
+    138 886 puis 180 211 retraités et pensionnés (BESS 2025, Cuadros 67-68) ; l'IPS a 8,86 actifs par
+    retraité, la Caja Fiscal 2,82 (2024, Cuadro 69) ; les cotisations sociales de l'Administración
+    Central atteignent 3 377 Mm PYG en 2025 (MEFP 2001) ; le déficit actuariel de la Caja Fiscal est
+    évalué à USD 18 663 millions, dont 13 313 pour le Programa Civil (MEF, janvier 2026)
+  prose:
+  - >-
+    les effectifs d'abord (registres administratifs harmonisés par le MTESS, « podrían observarse
+    diferencias » avec les caisses) : total des sept caisses, puis IPS et Caja Fiscal ; définitions
+    (cotisant de décembre ; retraité/pensionné de décembre)
+  - >-
+    les flux : seules les cotisations sociales de l'Administración Central (MEFP 2001) sont lues ;
+    les dépenses de pensions et les comptes de l'IPS ne le sont pas — constat, TODO, aucun chiffre
+  - >-
+    l'engagement de long terme : le déficit actuariel de la Caja Fiscal (résumé exécutif, étude au
+    31-12-2023), en USD, sans le convertir ni le rapporter au PIB
+  - >-
+    renvois en tête : IPS (#sec-ips des volumes Contributions et Pensions), Caja Fiscal ; les
+    figures d'effectifs par caisse y ont leur domicile
+  blocs:
+  - type: serie
+    serie: py-bess-cotizantes-7cajas
+    titre: 'Active contributors to seven public pension funds, December 2020-2024 (persons, MTESS administrative records)'
+    ylabel: persons
+    xlabel: Year
+    label: fig-macro-cotizantes
+    ruptures: false
+  todo:
+  - (données) verser py-bess-cotizantes-7cajas et py-bess-pasivos-7cajas (BESS 2025, Cuadros 67-68) ; py-mefp-ac-cotizaciones et -pib (mefp2001, ligne cotisations sociales)
+  - (documentaliste) dépenses de pensions et recettes de l'IPS (Memoria anual 2025, estados financieros — portail bloqué) ; dépense de la Caja Fiscal (IFP 2025 Tabla 3, Gobierno General) ; définition « aportantes activos » (232 631) vs cotizantes BESS (222 688)
+  - (documentaliste) relire page par page le déficit annuel moyen 2027-2031 (« USD 796 ») avant toute citation
+- id: longue-periode
+  type: autre
+  titre: Over the long period
+  etablit: >-
+    la seule série longue lue est budgétaire : recettes de l'Administración Central 1980-2022
+    (SITUFIN, millions de PYG) et 2003-2025 (MEFP 2001), en deux segments non raccordés
+  prose:
+  - >-
+    une sous-section par famille et par source, à ouvrir quand les séries seront au cache ; en
+    l'état, une phrase et renvoi aux figures des sections précédentes ; pas de monnaie constante
+    tant que l'IPC n'est pas versé
+  todo:
+  - (données) figure py-situfin-ac-ingresos-tributarios 1980-2022, segment distinct, après explication de la rupture avec MEFP 2001

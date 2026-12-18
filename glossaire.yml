@@ -980,15 +980,17 @@ entries:
       la canasta de alimentos como línea (Instituto Nacional de Estadística, encuesta de hogares).
 
 - id: linea-de-pobreza
+  acronyme: LPT
   statut: provisoire
-  voir_aussi: [pobreza-monetaria, canasta-basica]
+  source_definition: {ref: ine_pobreza_monetaria_2025, locator: "p. 5"}
+  voir_aussi: [pobreza-monetaria, canasta-basica, linea-de-pobreza-extrema]
   en:
-    terme: Poverty line
+    terme: Poverty line (total, LPT)
     definition: >
       Monthly income per person needed to buy the basic consumption basket, set separately for urban
       and rural areas.
   es:
-    terme: Línea de pobreza
+    terme: Línea de Pobreza Total (LPT)
     definition: >
       Ingreso mensual por persona necesario para comprar la canasta básica de consumo, fijado por
       separado para áreas urbanas y rurales.
@@ -1033,3 +1035,489 @@ entries:
     terme: Fondo Nacional de Alimentación Escolar
     definition: >
       Fondo creado por la Ley 7264/2024 para financiar la universalización de la alimentación escolar.
+
+# ---------------------------------------------------------------------------
+# Volume « Cadre » : chapitre macro (passe « définitions », 2026-12-18). Termes espagnols = forme
+# des fichiers du MEF, de la DNIT et du BESS (docs/notes/sources-macro-note.md). Traduction anglaise
+# = traduction du guide, donc `provisoire` quand le terme n'a pas d'équivalent officiel.
+# ---------------------------------------------------------------------------
+
+- id: situfin
+  acronyme: SITUFIN
+  statut: provisoire
+  source_definition: {ref: mef-situfin-2025-12}
+  references: [mef-situfin-1980-2022]
+  voir_aussi: [sico, mefp2001, administracion-central]
+  en:
+    terme: SITUFIN (financial situation report of the central administration)
+    definition: >
+      Report of the Ministry of Economy and Finance on the financial situation of the central
+      administration, drawn from the SICO accounting records; published monthly, and as a long
+      series for 1980-2022.
+  es:
+    terme: Informe de Situación Financiera de la Administración Central
+    definition: >
+      Informe del Ministerio de Economía y Finanzas sobre la situación financiera de la
+      Administración Central, elaborado a partir del SICO; se publica mensualmente y como serie
+      larga 1980-2022.
+
+- id: sico
+  acronyme: SICO
+  statut: provisoire
+  source_definition: {ref: mef-situfin-2025-12}
+  voir_aussi: [situfin]
+  en:
+    terme: Integrated Accounting System
+    definition: >
+      The government's integrated accounting system, whose records feed the revenue published in the
+      SITUFIN reports.
+  es:
+    terme: Sistema Integrado de Contabilidad
+    definition: >
+      Sistema de contabilidad del Estado cuyos registros alimentan los ingresos publicados en los
+      informes SITUFIN.
+
+- id: mefp2001
+  acronyme: MEFP 2001
+  statut: provisoire
+  source_definition: {ref: mef-mefp2001-administracion-central-2003-2025}
+  voir_aussi: [situfin, administracion-central]
+  en:
+    terme: Government Finance Statistics Manual 2001
+    definition: >
+      IMF manual (2001) according to which the MEF presents the annual series of the central
+      administration for 2003-2025, with amounts, shares of GDP and annual changes.
+  es:
+    terme: Manual de Estadísticas de Finanzas Públicas 2001
+    definition: >
+      Manual del FMI (2001) según el cual el Ministerio de Economía y Finanzas presenta la serie anual
+      de la Administración Central 2003-2025, en monto, % del PIB y % de variación.
+
+- id: administracion-central
+  statut: provisoire
+  source_definition: {ref: mef-mefp2001-administracion-central-2003-2025}
+  references: [mef_ifp_2025]
+  voir_aussi: [mefp2001, situfin]
+  en:
+    terme: Central administration (Administración Central)
+    definition: >
+      Institutional scope of the MEF's budgetary series: the central government's own accounts,
+      narrower than general government and the public sector as a whole.
+  es:
+    terme: Administración Central
+    definition: >
+      Ámbito institucional de las series presupuestarias del MEF, más estrecho que el Gobierno
+      General y el Sector Público en su conjunto.
+
+- id: presion-tributaria
+  statut: provisoire
+  source_definition: {ref: dnit-presion-tributaria-2009-2020}
+  references: [ocde-revenue-statistics-lac-2026-paraguay]
+  voir_aussi: [dnit, dna]
+  en:
+    terme: Tax burden (presión tributaria)
+    definition: >
+      Tax revenue collected by the tax administration and customs as a share of GDP; it excludes
+      social security contributions and so differs from the OECD's tax-to-GDP ratio.
+  es:
+    terme: Presión tributaria
+    definition: >
+      Recaudación de la administración tributaria y de aduanas como proporción del PIB; no incluye
+      las cotizaciones sociales, a diferencia de la relación impuestos/PIB de la OCDE.
+
+- id: dna
+  acronyme: DNA
+  statut: provisoire
+  source_definition: {ref: ley7143_2023, locator: "arts. 5 y 23"}
+  references: [dnit-presion-tributaria-2009-2020]
+  voir_aussi: [dnit, presion-tributaria]
+  en:
+    terme: National Directorate of Customs
+    definition: >
+      Customs administration, absorbed in 2023 by the DNIT, where it is now the Gerencia General de
+      Aduanas.
+  es:
+    terme: Dirección Nacional de Aduanas
+    definition: >
+      Administración aduanera, absorbida en 2023 por la DNIT, donde es hoy la Gerencia General de
+      Aduanas.
+
+- id: pib-base-2014
+  statut: provisoire
+  source_definition: {ref: dnit-presion-tributaria-2009-2020}
+  references: [mef-situfin-2025-12]
+  en:
+    terme: GDP, base year 2014
+    definition: >
+      Nominal gross domestic product of the Banco Central del Paraguay, with 2014 as base year, used
+      as denominator of every ratio to GDP in the guide.
+  es:
+    terme: PIB año base 2014
+    definition: >
+      Producto interno bruto nominal del Banco Central del Paraguay con año base 2014, utilizado como
+      denominador de todas las razones al PIB de la guía.
+
+- id: cotizante-activo
+  statut: provisoire
+  source_definition: {ref: mtess_bess_2025}
+  voir_aussi: [jubilado-pensionado]
+  en:
+    terme: Active contributor (cotizante activo)
+    definition: >
+      In the MTESS statistical bulletin, a person with at least one wage declared in December, or
+      failing that in October or November.
+  es:
+    terme: Cotizante activo
+    definition: >
+      En el Boletín Estadístico de Seguridad Social, persona con al menos un salario declarado en
+      diciembre o, en su defecto, en octubre o noviembre.
+
+- id: jubilado-pensionado
+  statut: provisoire
+  source_definition: {ref: mtess_bess_2025}
+  voir_aussi: [cotizante-activo]
+  en:
+    terme: Retiree and pensioner (jubilado, pensionado)
+    definition: >
+      In the MTESS statistical bulletin, a person receiving a retirement or survivor pension, counted
+      in the month of December.
+  es:
+    terme: Jubilado y pensionado
+    definition: >
+      En el Boletín Estadístico de Seguridad Social, persona que percibe una jubilación o una pensión,
+      contada en el mes de diciembre.
+
+- id: deficit-actuarial
+  statut: provisoire
+  source_definition: {ref: mef-informe-actuarial-caja-fiscal-2026}
+  voir_aussi: [caja-fiscal, programa-civil]
+  en:
+    terme: Actuarial deficit
+    definition: >
+      In the MEF's evaluation of the Caja Fiscal, the mathematical reserves less future contributions
+      and accumulated surpluses, in US dollars.
+  es:
+    terme: Déficit actuarial
+    definition: >
+      En la evaluación actuarial del MEF sobre la Caja Fiscal, las reservas matemáticas menos los
+      aportes futuros y los superávits acumulados, en dólares estadounidenses.
+
+- id: programa-civil
+  statut: provisoire
+  source_definition: {ref: mef-informe-actuarial-caja-fiscal-2026}
+  voir_aussi: [caja-fiscal, deficit-actuarial]
+  en:
+    terme: Civil programme (Programa Civil)
+    definition: >
+      Civil part of the Caja Fiscal, evaluated separately from the non-civil programme, which covers
+      the police and the armed forces.
+  es:
+    terme: Programa Civil
+    definition: >
+      Parte civil de la Caja Fiscal, evaluada separadamente del Programa No Civil, que comprende a la
+      policía y a las fuerzas armadas.
+
+- id: linea-de-pobreza-extrema
+  acronyme: LPE
+  statut: provisoire
+  source_definition: {ref: ine_pobreza_monetaria_2025, locator: "p. 5"}
+  voir_aussi: [linea-de-pobreza, canasta-basica-de-alimentos, pobreza-monetaria]
+  en:
+    terme: Extreme poverty line (LPE)
+    definition: >
+      Monthly cost per person of the basic food basket; a person whose household income is below it
+      is counted as extremely poor.
+  es:
+    terme: Línea de Pobreza Extrema (LPE)
+    definition: >
+      Costo mensual por persona de la canasta básica de alimentos; la población con ingreso inferior
+      a esta línea es considerada en pobreza extrema.
+
+- id: canasta-basica-de-alimentos
+  acronyme: CBA
+  statut: provisoire
+  source_definition: {ref: ine_pobreza_monetaria_2025, locator: "pp. 5-6"}
+  voir_aussi: [canasta-basica, linea-de-pobreza-extrema]
+  en:
+    terme: Basic food basket
+    definition: >
+      Food part of the basic consumption basket, whose calorie and protein content meets minimum
+      nutritional requirements; its cost is the extreme poverty line.
+  es:
+    terme: Canasta Básica de Alimentos (CBA)
+    definition: >
+      Parte alimentaria de la canasta básica de consumo, cuyo contenido calórico y proteico satisface
+      los requerimientos nutricionales mínimos; su costo es la Línea de Pobreza Extrema.
+
+- id: ephc
+  acronyme: EPHC
+  statut: provisoire
+  source_definition: {ref: ine_pobreza_monetaria_2025, locator: "p. 3"}
+  voir_aussi: [pobreza-monetaria]
+  en:
+    terme: Continuous Permanent Household Survey (EPHC)
+    definition: >
+      Household survey of the National Institute of Statistics, carried out from January to December,
+      from which the official poverty rates are computed.
+  es:
+    terme: Encuesta Permanente de Hogares Continua (EPHC)
+    definition: >
+      Encuesta de hogares del Instituto Nacional de Estadística, realizada de enero a diciembre, de la
+      que se calculan las tasas oficiales de pobreza.
+
+- id: eigcv
+  acronyme: EIGCV
+  statut: provisoire
+  source_definition: {ref: ine_pobreza_monetaria_2025, locator: "p. 5"}
+  voir_aussi: [canasta-basica, canasta-basica-de-alimentos]
+  en:
+    terme: Income and expenditure and living conditions survey (EIGCV)
+    definition: >
+      Survey of 2011/2012 from which the content of the baskets that define the poverty lines is
+      drawn; its method has not been read here.
+  es:
+    terme: Encuesta de Ingresos y Gastos y de Condiciones de Vida (EIGCV)
+    definition: >
+      Encuesta de 2011/2012 de la que proviene el contenido de las canastas que definen las líneas de
+      pobreza; su metodología no ha sido releída aquí.
+
+- id: ingreso-per-capita
+  statut: provisoire
+  source_definition: {ref: ine_pobreza_monetaria_2025, locator: "p. 32"}
+  voir_aussi: [pobreza-monetaria, linea-de-pobreza]
+  en:
+    terme: Per capita income
+    definition: >
+      Sum of all household income minus tax paid, divided by the number of persons usually resident in
+      the household, excluding live-in domestic employees.
+  es:
+    terme: Ingreso per cápita
+    definition: >
+      Suma de todos los ingresos del hogar menos el gasto por impuesto, dividida por la cantidad de
+      personas que residen habitualmente en el hogar, a excepción del servicio doméstico sin retiro.
+
+- id: almuerzo-escolar
+  statut: provisoire
+  source_definition: {ref: ine_pobreza_monetaria_2025, locator: "p. 6"}
+  voir_aussi: [hambre-cero, ingreso-per-capita]
+  en:
+    terme: School lunch
+    definition: >
+      Meal served to schoolchildren under the Hambre Cero programme; the INE values it and imputes it
+      to the income of the households whose children receive it.
+  es:
+    terme: Almuerzo escolar
+    definition: >
+      Comida servida a los escolares en el marco del programa Hambre Cero; el INE la valora y la
+      imputa al ingreso de los hogares cuyos hijos la reciben.
+
+# TODO (terminologue) : définition sourcée de brecha / severidad : INE 2025 p. 17 non relue ; définition usuelle seulement.
+- id: brecha-pobreza
+  statut: provisoire
+  voir_aussi: [pobreza-monetaria, severidad-pobreza]
+  en:
+    terme: Poverty gap
+    definition: >
+      Average shortfall of the income of the poor relative to the poverty line (usual definition, not
+      yet checked against the INE report).
+  es:
+    terme: Brecha de la pobreza (intensidad)
+    definition: >
+      Distancia media entre el ingreso de los pobres y la línea de pobreza (definición usual, aún no
+      contrastada con el informe del INE).
+
+- id: severidad-pobreza
+  statut: provisoire
+  voir_aussi: [pobreza-monetaria, brecha-pobreza]
+  en:
+    terme: Poverty severity
+    definition: >
+      Poverty measure that gives more weight to the poorest (usual definition, not yet checked against
+      the INE report).
+  es:
+    terme: Severidad de la pobreza
+    definition: >
+      Medida de pobreza que da más peso a los más pobres (definición usual, aún no contrastada con el
+      informe del INE).
+
+# TODO (terminologue) : source du Gini : communiqué INE 11-05-2026 (clé ine-noticia-desigualdad-2025) ; définition formelle non lue.
+- id: indice-de-gini
+  statut: provisoire
+  voir_aussi: [ingreso-per-capita]
+  en:
+    terme: Gini index
+    definition: >
+      Measure of income inequality, equal to 0 when all incomes are equal and 1 when a single person
+      receives all income.
+  es:
+    terme: Índice de Gini
+    definition: >
+      Medida de la desigualdad de ingresos, igual a 0 cuando todos los ingresos son iguales y a 1
+      cuando una sola persona recibe todo el ingreso.
+
+
+# Chapitres emploi et salaire minimum (volume marche_travail), passe « définitions ».
+- id: fuerza-de-trabajo
+  statut: provisoire
+  source_definition: {ref: ine-ephc-t4-2025-mercado-laboral}
+  voir_aussi: [desocupacion, subocupacion, ephc]
+  en:
+    terme: Labour force
+    definition: >
+      Persons aged 15 and over who are employed or unemployed; the employment and unemployment rates
+      of the household survey relate to it or to the population of that age.
+  es:
+    terme: Fuerza de trabajo
+    definition: >
+      Personas de 15 años y más que están ocupadas o desocupadas, según la Encuesta Permanente de
+      Hogares Continua.
+
+- id: desocupacion
+  statut: provisoire
+  source_definition: {ref: ine-ephc-t4-2025-mercado-laboral}
+  voir_aussi: [fuerza-de-trabajo, subocupacion]
+  en:
+    terme: Unemployment
+    definition: >
+      Situation of persons in the labour force who are not employed; the unemployment rate relates the
+      unemployed to the labour force (3.6 % in the fourth quarter of 2025).
+  es:
+    terme: Desocupación
+    definition: >
+      Situación de las personas de la fuerza de trabajo que no están ocupadas; la tasa de desocupación
+      relaciona los desocupados con la fuerza de trabajo (3,6 % en el cuarto trimestre de 2025).
+
+- id: subocupacion
+  statut: provisoire
+  source_definition: {ref: ine-ephc-t4-2025-mercado-laboral}
+  voir_aussi: [fuerza-de-trabajo, desocupacion]
+  en:
+    terme: Time-related underemployment
+    definition: >
+      Measure, separate from unemployment, of employed persons whose working time is insufficient
+      (3.5 % in the fourth quarter of 2025). The INE's operational definition is not reproduced here.
+  es:
+    terme: Subocupación por insuficiencia de tiempo de trabajo
+    definition: >
+      Medida, distinta de la desocupación, de las personas ocupadas con tiempo de trabajo insuficiente
+      (3,5 % en el cuarto trimestre de 2025); la definición operativa del INE no se reproduce aquí.
+
+- id: ocupacion-informal
+  statut: valide
+  source_definition: {ref: ine-ocupacion-informal-2025}
+  voir_aussi: [ruc, ephc, dnit]
+  en:
+    terme: Informal employment
+    definition: >
+      In the INE's definition, independent workers not registered in the RUC and dependent workers who
+      contribute to no retirement or pension scheme (60.1 % of employment outside agriculture in 2025).
+  es:
+    terme: Ocupación informal
+    definition: >
+      Según el INE, trabajadores independientes no inscriptos en el RUC y dependientes que no aportan
+      a un sistema de jubilación o pensión (60,1 % de las ocupaciones no agropecuarias en 2025).
+
+- id: ruc
+  acronyme: RUC
+  statut: provisoire
+  source_definition: {ref: ine-ocupacion-informal-2025}
+  voir_aussi: [dnit, ocupacion-informal]
+  en:
+    terme: Taxpayer register
+    definition: >
+      Register of taxpayers kept by the national tax administration (DNIT); in the INE's definition,
+      an independent worker not registered in it is informal.
+  es:
+    terme: Registro Único de Contribuyentes
+    definition: >
+      Registro de contribuyentes de la Dirección Nacional de Ingresos Tributarios (DNIT); según el INE,
+      el trabajador independiente no inscripto en él es ocupado informal.
+
+- id: jornal-minimo
+  statut: provisoire
+  source_definition: {ref: decreto6225_2026, locator: "art. 2"}
+  voir_aussi: [sml, actividades-diversas]
+  en:
+    terme: Minimum daily wage
+    definition: >
+      Daily form of the legal minimum wage, set in the same decree: G. 117,077 a day from 1 July 2026.
+  es:
+    terme: Jornal mínimo
+    definition: >
+      Forma diaria del salario mínimo legal, fijada en el mismo decreto: G. 117.077 por día desde
+      el 1 de julio de 2026.
+
+- id: conasam
+  acronyme: CONASAM
+  statut: provisoire
+  source_definition: {ref: ley5764_2016, locator: "art. 1 (art. 255)"}
+  voir_aussi: [sml, reajuste]
+  en:
+    terme: National Minimum Wage Council
+    definition: >
+      Council whose proposal the Executive considers when adjusting the minimum wage each year; it may
+      also meet outside the calendar in case of serious macroeconomic upheaval or high inflation.
+  es:
+    terme: Consejo Nacional de Salarios Mínimos
+    definition: >
+      Consejo a cuya propuesta el Poder Ejecutivo considera el reajuste anual del salario mínimo; puede
+      reunirse fuera de calendario ante una profunda alteración macroeconómica o elevadas tasas de inflación.
+
+- id: actividades-diversas
+  statut: provisoire
+  source_definition: {ref: decreto6225_2026, locator: "art. 2"}
+  references: [mtess_reporte_tecnico_2_2024]
+  voir_aussi: [sml, escalafonado]
+  en:
+    terme: Miscellaneous activities not otherwise specified
+    definition: >
+      Residual category of the minimum-wage scale whose amount is the reference legal minimum wage;
+      more than ninety other minimum wages apply to particular trades and forms of work.
+  es:
+    terme: Actividades diversas no especificadas
+    definition: >
+      Categoría residual de la escala de salarios mínimos cuyo monto es el salario mínimo legal de
+      referencia; más de noventa otros mínimos rigen para oficios y formas de trabajo particulares.
+
+- id: escalafonado
+  statut: provisoire
+  source_definition: {ref: mtess_reporte_tecnico_2_2024, locator: "p. 2"}
+  voir_aussi: [actividades-diversas]
+  en:
+    terme: Wage earner classified in a pay scale
+    definition: >
+      Worker whose minimum wage is set by a pay scale (escalafón) rather than by the general category.
+  es:
+    terme: Escalafonado
+    definition: >
+      Trabajador clasificado en un escalafón salarial, con salario mínimo propio.
+
+- id: reajuste
+  statut: valide
+  source_definition: {ref: ley5764_2016, locator: "art. 1 (art. 255)"}
+  voir_aussi: [sml, conasam, ipc]
+  en:
+    terme: Adjustment of the minimum wage
+    definition: >
+      Yearly revision of the minimum wage by the Executive, on a proposal of the CONASAM, based on the
+      year-on-year change of the consumer price index to June and its impact on the economy.
+  es:
+    terme: Reajuste del salario mínimo
+    definition: >
+      Revisión anual del salario mínimo por el Poder Ejecutivo, a propuesta del CONASAM, sobre la base
+      de la variación interanual del IPC al mes de junio y su impacto en la economía nacional.
+
+- id: trabajo-domestico
+  statut: valide
+  source_definition: {ref: ley6338_2019, locator: "art. 10"}
+  voir_aussi: [sml, actividades-diversas]
+  en:
+    terme: Domestic work
+    definition: >
+      Work of domestic workers, who benefit from the legal minimum wage for miscellaneous activities
+      (Ley 5407/2015, art. 10 as amended by Ley 6338/2019), in proportion where hours are below the legal maximum.
+  es:
+    terme: Trabajo doméstico
+    definition: >
+      Trabajo de las trabajadoras y trabajadores domésticos, que gozan del salario mínimo legal para
+      actividades diversas no especificadas (Ley 5407/2015, art. 10, modificado por la Ley 6338/2019).

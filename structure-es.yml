@@ -37,6 +37,8 @@ parties:
     resume: ''
     chapitres:
     - index.qmd
+    - _macro.qmd
+    - _pauvrete.qmd
     annexes:
     - _glossaire.qmd
 - titre: II. Los ingresos del trabajo y de la actividad
@@ -48,6 +50,8 @@ parties:
     resume: ''
     chapitres:
     - index.qmd
+    - _emploi.qmd
+    - _salaire_minimum.qmd
     annexes:
     - _glossaire.qmd
 - titre: III. Impuestos, cotizaciones y prestaciones

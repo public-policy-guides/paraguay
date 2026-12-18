@@ -1,0 +1,312 @@
+# Plan de l'architecte — « The legal minimum wage (salario mínimo legal) »
+# (site/en/marche_travail/_salaire_minimum.qmd). Fiche : docs/notes/marche_travail-plan.md.
+# Matière : docs/notes/marche_travail-note.md (V / V-relais / NV / indécidable), seule source des faits.
+# Règle d'entrée : V au premier plan ; V-relais (presse, Wikipédia, impuestospy) jamais seul porteur
+# d'un fait publié (r. 2) — il reste en TODO ou au backlog, sauf montant confirmé par une pièce V ;
+# NV et indécidable : TODO.
+# Le dispositif dispositifs/salaire_minimum.yml n'existe pas encore : à créer d'après la fiche (§ 4) ;
+# le contrôle ppg-scaffold a passé avec une maquette hors dépôt (/tmp/plantest-mt/, non versée).
+# Régimes du dispositif : « general » (SML des actividades diversas no especificadas, cœur),
+# « domestico » (travail domestique), « diferenciados » (minima par activité).
+# Paramètres attendus : sml_mensual, sml_jornal (G. par mois / par jour).
+# Une seule rupture lue pour le cœur (Ley 5764/2016) : tableau « loi fondatrice et principales
+# étapes » (r. 15), aucune étape promue en rupture.
+chapitre:
+  titre: 'The legal minimum wage (salario mínimo legal)'
+  ancre: sec-sml
+  prefixe: sml
+dispositif: dispositifs/salaire_minimum.yml
+qmd: site/en/marche_travail/_salaire_minimum.qmd
+date_etat: '2026-07-01'
+sections:
+- id: vue-ensemble
+  type: en_bref
+  titre: Overview
+  etablit: >-
+    le salaire minimum légal (SML) des « actividades diversas no especificadas » est fixé chaque
+    année par décret de l'Exécutif, sur proposition du CONASAM, sur la base de la variation
+    interannuelle de l'IPC de juin (Código del Trabajo, art. 255, rédaction Ley 5764/2016) ; il vaut
+    G. 3 044 000 par mois et G. 117 077 par jour depuis le 1-7-2026 (Decreto 6225/2026, art. 2) ;
+    il sert de référence à plus de 90 minima différenciés (MTESS, RT n° 2) ; en 2023, 17,1 % des
+    salariés perçoivent environ le SML et 41,5 % moins (EPHC 2023, MTESS RT n° 2)
+  prose:
+  - >-
+    l'essentiel en une phrase : un plancher de rémunération du secteur privé, fixé par décret,
+    révisé une fois l'an sur l'inflation de juin depuis la Ley 5764/2016 ; ce qu'il ne finance pas
+    (aucune dépense publique) ; termes espagnols conservés avec infobulle (#g-sml, #g-jornal-minimo,
+    #g-conasam, #g-actividades-diversas — ancres à créer par le terminologue)
+  - >-
+    tableau « loi fondatrice et principales étapes » (bloc engendré) : une seule rupture lue, la
+    Ley 5764/2016 (art. 255 nouveau ; art. 2 abroge l'art. 256) ; colonne « ce que la loi
+    cherche » : l'intitulé seul (exposé des motifs non lu) ; les décrets annuels sont des
+    ajustements, pas des ruptures
+  - >-
+    deux à quatre points, l'économique d'abord : (1) le niveau : G. 3 044 000 par mois au 1-7-2026,
+    93 % du salaire moyen privé en 2023 (2 680 373 contre 2 871 966 ; RT n° 2) ; (2) la portée :
+    17,1 % des salariés autour du SML, 41,5 % en dessous, 66 % des salariés informels sous le SML
+    contre 7,4 % des cotisants (EPHC 2023, définitions du RT n° 2 dites) ; (3) la règle : indexation
+    sur l'IPC de juin, en vigueur au 1er juillet par décret (le 1er juillet vient des décrets, pas
+    de la loi) ; (4) le SML sert d'unité à d'autres dispositifs (renvoi à la section dédiée)
+  - 'plan du chapitre en une phrase ; le chapitre précédent du volume (@sec-emploi) pose les définitions d''emploi et d''informalité'
+  blocs:
+  - type: reformes
+    legende: 'Legal minimum wage: the 2016 law and its main steps'
+- id: mise-en-place
+  type: mise_en_place
+  titre: 'Before 2016: adjustments at the discretion of the executive'
+  etablit: >-
+    l'antécédent : le SML existe dans le Código del Trabajo de 1993 (Ley 213/1993, arts. 255-256,
+    texte d'origine non lu) ; avant 2016, ses révisions sont irrégulières : 3 variations de 2008 à
+    2013 (cumul 22 %) d'après le MTESS (SalarioMínimoenParaguay.Año2022.pdf) ; la dernière avant la
+    loi de 2016 porte le SML à G. 1 824 055 (mars 2014, montant V-relais)
+  prose:
+  - >-
+    l'antécédent nommé, non décrit : le Código del Trabajo (Ley 213/1993) et ses arts. 255-256
+    d'origine — leur contenu n'est pas lu : ancre RECHERCHE, aucune règle avancée
+  - >-
+    le rythme des révisions avant 2016, par la seule pièce officielle lue : cumuls MTESS par
+    période (2008-2013 : 3 variations, 22 % ; 2014-2018 : 4 variations, 25,1 %) ; les années
+    précises (2009, 2010, 2011, mars 2014) et l'absence de révision en 2015 ne viennent que de
+    relais (Wikipédia, impuestospy) : ne pas les écrire comme établies tant qu'un décret ou une
+    pièce MTESS ne les porte pas
+  - >-
+    contexte de la loi de 2016 : non réuni (la dépêche IP du 28-11-2016 cite le ministre ; une
+    phrase au plus, attribuée) — TODO
+  todo:
+  - '(documentaliste) texte d''origine des arts. 255 et 256 du Código del Trabajo (Ley 213/1993), édition officielle'
+  - '(documentaliste) décret ou Res. MTESS de mars 2014 (Res. MTESS 84/2014 connue par impuestospy seulement) ; décrets antérieurs à 2014'
+  - '(documentaliste) exposé des motifs ou débats de la Ley 5764/2016 (ce que la loi cherche) ; acte de création et composition du CONASAM'
+  - '(documentaliste) série pré-2014 (1964-2011) : tout vient de Wikipédia — pièce primaire (BACN, Gaceta, tableau MTESS/DGEEC) avant toute publication'
+- id: calcul
+  type: calcul
+  titre: How the minimum wage is set and what it amounts to
+  etablit: >-
+    la chaîne de fixation au 1-7-2026 : IPC interannuel de juin → proposition du CONASAM, élevée
+    par l'autorité du travail avant le 30 juin → décret de l'Exécutif, en vigueur au 1er juillet
+    (art. 255, Ley 5764/2016 ; Decretos 4122/2025 et 6225/2026, art. 2) ; réunion hors calendrier
+    possible en cas d'inflation élevée (art. 255, al. 3) ; montant mensuel et jornal du SML des
+    actividades diversas, référence de plus de 90 minima différenciés
+  prose:
+  - "objet : comment le montant se fixe et ce qu'il vaut, pour le SML de référence"
+  - >-
+    la chaîne en étapes numérotées avec leurs sources : (1) variation interannuelle de l'IPC « al
+    mes de junio » et « su impacto en la economía nacional » (art. 255, al. 1) ; (2) proposition
+    du CONASAM, élevée avant le 30 juin (al. 2) ; (3) décret de l'Exécutif ; prise d'effet au
+    1er juillet fixée par le décret lui-même (Decreto 4122/2025 art. 2) ; (4) résolution du MTESS
+    qui « reglamenta » le décret et fixe les minima différenciés (Res. MTESS 507/2024 : V-relais —
+    TODO, ne pas citer seule) ; (5) clause de réunion extraordinaire (al. 3)
+  - >-
+    formule en symboles, notation unique du chapitre : S_t = S_{t-1} · (1 + r_t), r_t taux fixé
+    par le décret de l'année t « sur la base » de l'IPC de juin ; ne pas écrire r_t = inflation
+    (l'égalité n'est pas établie ; la loi ajoute « su impacto en la economía ») ; valeurs en
+    égalités datées : S = G. 2 899 048 au 1-7-2025, S = G. 3 044 000 au 1-7-2026 (r = 5,0 %)
+  - >-
+    le jornal : salaire journalier fixé dans le même décret (G. 117 077 au 1-7-2026) ; le rapport
+    mensuel / 26 se vérifie sur les montants, mais la règle de division par 26 n'a pas d'article
+    identifié : la dire comme constat arithmétique, pas comme règle de droit
+  - >-
+    deux à quatre points : plus de 90 minima différenciés (apprentissage, temps partiel,
+    domestique, agricole…), tous ajustés sur la même inflation de juin (RT n° 2, p. 2) ; le SML ne
+    vise que le secteur privé (le SML des fonctionnaires relève du budget : non documenté, TODO)
+  blocs:
+  - type: tableau_valeurs
+    ids: [sml_mensual, sml_jornal]
+    legende: 'Legal minimum wage for "actividades diversas no especificadas", private sector'
+    label: tbl-sml-montants
+    unite: guaraníes
+    libelles: {sml_mensual: Monthly, sml_jornal: Daily (jornal)}
+    format_date: mois
+  todo:
+  - '(rédacteur) le tableau ne porte que les lignes dont le montant est V (Oficio MTESS 2016-2022 ; Decretos 4122/2025 et 6225/2026) ; 2023 et 2024 entrent quand le montant est lu sur une pièce officielle (RT n° 2 fig. 2 pour 2023 : V-relais) ; la date d''effet de nov. 2016 (rétroactive) est à fixer d''après le décret'
+  - '(documentaliste) IPC interannuel de juin (INE/BCP) de 2017 à 2026, pour rapprocher r_t de l''inflation sans le présumer'
+  recherche:
+  - 'el texte de la loi sur la división por 26 (jornal) — article du Código del Trabajo non relevé'
+- id: reformes
+  type: reformes
+  titre: 'The 2016 law and the annual adjustments since'
+  etablit: >-
+    une seule grande réforme datée : la Ley 5764/2016 (promulguée le 28-11-2016, publiée le
+    29-11-2016) réécrit l'art. 255 et abroge l'art. 256 : révision annuelle sur l'IPC de juin,
+    proposition du CONASAM ; depuis, chaque année un décret au 1er juillet (ajustements) ; écarts
+    notables : 11,4 % en 2022 (Decreto 7270/2022) et aucune révision en 2020 (à établir)
+  prose:
+  - 'objet : la réforme de 2016, puis la suite des ajustements, chaque date liée à son ancre de registre (#r-…)'
+  - >-
+    entre 2016 et 2026, une phrase et renvoi au registre : un décret par an (2018 : 9088 ;
+    2019 : 2046 ; 2021 : 5561, rectifié par 5562 ; 2022 : 7270 ; 2023 : 9584 ; 2024 : 1909 ;
+    2025 : 4122 ; 2026 : 6225), taux de 3,5 % à 11,4 % ; ne citer un décret à l'article que s'il a
+    été lu (4122/2025 et 6225/2026 : V ; 2046/2019 : extrait de l'art. 1 ; les autres : intitulé
+    seul) ; le Decreto 1909/2024 n'est connu que par la presse et le MTESS (absent du catalogue
+    Gaceta) : TODO
+  blocs:
+  - type: registre
+    titre: 'Legal minimum wage: laws and decrees date by date, with their scope, 1993-2026'
+    ancres: true
+  sous_sections:
+  - id: reforme-2016
+    titre: '2016: an annual adjustment indexed on June inflation'
+    etablit: >-
+      la Ley 5764/2016 « que modifica el artículo 255 de la Ley N° 213/93 … y deroga el artículo
+      256 » ; avant : révision à la discrétion de l'Exécutif, irrégulière (aucune entre mars 2014
+      et novembre 2016 d'après les montants MTESS) ; après : révision annuelle, critère de l'IPC
+      de juin, proposition tripartite du CONASAM, clause de réunion extraordinaire
+    prose:
+    - >-
+      ce que la loi cherche : son intitulé seul (objet non relevé au-delà) ; contexte : dépêche IP
+      du 28-11-2016 (le ministre annonce le montant de 1 964 507 dans le décret réglementaire),
+      attribuée ; avant → après en deux phrases
+    - >-
+      première application : SML porté à G. 1 964 507 (+7,7 %, montant V par l'Oficio MTESS) en
+      novembre 2016 ; le décret n'est pas identifié : TODO, pas de numéro avancé
+    - >-
+      lecture disputée de l'art. 255 (« su impacto en la economía » permettrait un ajustement
+      supérieur à l'IPC) : V-relais (Última Hora) — ne pas écrire tant qu'une source primaire ou
+      une étude citée n'est pas lue ; au mieux TODO
+    todo:
+    - '(documentaliste) décret de novembre 2016 (premier SML sous la loi) et décret de juillet 2017 (Res. MTESS 438/17 et 440/17 connues par impuestospy)'
+  - id: ajustements-2017-2026
+    titre: 'Ten years of annual decrees, 2017-2026'
+    etablit: >-
+      les ajustements annuels et leurs taux (3,9 % en 2017 ; 3,5 % en 2018 ; 3,8 % en 2019 ;
+      4,4 % en 2021 ; 11,4 % en 2022 ; 5,1 % en 2023 ; 4,4 % en 2024 ; 3,6 % en 2025 ; 5,0 % en
+      2026) ; la rectification de 2021 (Decreto 5562/2021, objet non lu)
+    prose:
+    - >-
+      récit court, pas une liste : la régularité du calendrier (décret fin juin, effet au
+      1er juillet), l'année 2022 hors norme (11,4 %, Decreto 7270/2022, art. 1 lu sur relais —
+      citer le montant par l'Oficio MTESS) ; l'année 2020 sans révision : l'écrire seulement si
+      l'Oficio MTESS (V) la montre (passage de 2 192 839 en 2019 à 2 289 324 en 2021) — sinon TODO ;
+      aucune explication (pandémie) sans pièce
+    todo:
+    - '(documentaliste) ouvrir le texte (Gaceta, OCR) des Decretos 9088/2018, 2046/2019, 5561/2021, 5562/2021 (ce qu''il rectifie), 7270/2022, 9584/2023 ; chercher le Decreto 1909/2024 par date de fascicule (17-20/06/2024)'
+    - '(documentaliste) confirmer sur l''Oficio MTESS l''absence de révision en 2020 (ABC 13-07-2020 non ouvert)'
+- id: etat-du-droit
+  type: etat_du_droit
+  titre: The minimum wage on 1 July 2026 and the wage earners it reaches
+  etablit: >-
+    au 1-7-2026 : SML G. 3 044 000 par mois, jornal G. 117 077 (Decreto 6225/2026, art. 2) ;
+    population : en 2023, 1 657 982 salariés (57,6 % des 2 878 716 occupés), dont 282 936
+    (17,1 %) autour du SML (94-105 %) ; 21,8 % des salariés privés, 6,2 % des domestiques, 5,7 %
+    des publics ; les salariés privés sous le SML gagnent environ 62 % du SML (EPHC 2023, MTESS
+    RT n° 2)
+  prose:
+  - >-
+    l'état du droit (bloc), puis la population couverte : tableau court non replié (salariés par
+    secteur : effectif ; part autour du SML ; part en dessous quand elle est lue), famille enquête
+    (EPHC 2023, revenu déclaré de l'occupation principale, salarié net), source secondaire
+    officielle (MTESS sur microdonnées INE) dite dans la légende ; définition « autour du SML »
+    (94-105 %, RT n° 2 note 3 p. 5) dans la note
+  - >-
+    effectivité : 66 % des salariés informels sous le SML contre 7,4 % des cotisants ; « informel »
+    = salarié qui ne cotise à aucune caisse de retraite (définition du RT n° 2, différente de celle
+    de l'INE : renvoi @sec-emploi) ; ne jamais rapprocher de cotisants IPS (famille administrative)
+  - >-
+    le SML rapporté au salaire moyen privé : 93 % en 2023, plus de 80 % sur la période (RT n° 2) —
+    une phrase ; la série relève de la longue période
+  blocs:
+  - type: etat_du_droit
+  todo:
+  - '(documentaliste) RT n° 2, fig. 4 : part des domestiques sous le SML (lecture ambiguë) — relire avant citation'
+  - '(documentaliste) même mesure de couverture pour 2024-2025 (EPHC annuelle), si le MTESS ou l''INE la publie'
+- id: domestiques
+  type: secondaire
+  titre: Domestic workers
+  etablit: >-
+    la Ley 5407/2015 « Del trabajo doméstico » (promulguée le 12-10-2015) pose un minimum propre
+    aux travailleurs domestiques (art. 10 d'origine) ; la Ley 6338/2019 (promulguée le 1-7-2019)
+    réécrit l'art. 10 : ils bénéficient du SML des actividades diversas no especificadas, et, à
+    temps partiel, d'une rémunération non proportionnellement inférieure ; en 2023, 206 180
+    domestiques, dont 6,2 % autour du SML (RT n° 2)
+  prose:
+  - >-
+    l'essentiel : depuis 2019, plancher = 100 % du SML général, au prorata du temps de travail ;
+    la citation de l'art. 10 nouveau (V) ; renvoi en tête pour l'affiliation à l'IPS
+    (@sec-ipsa-reformes, domicile Contributions)
+  - >-
+    rupture propre à ce dispositif, hors grande réforme : Ley 6338/2019 (nouveau niveau du
+    plancher pour un public) ; avant : art. 10 de la Ley 5407 — son contenu n'est **pas lu** dans
+    la note de ce volume (le chapitre IPS publie « 60 % » sous @ley5407_2015 : à confirmer par le
+    documentaliste avant tout « avant → après » ; en attendant, ne dire que « un minimum propre »)
+  - >-
+    l'écart entre le droit et les salaires observés : 6,2 % autour du SML en 2023 ; la part sous le
+    SML attend la relecture de la fig. 4
+  blocs:
+  - type: registre
+    titre: 'Domestic workers: minimum-wage texts date by date, 2015-2019'
+    regime: domestico
+  todo:
+  - '(documentaliste) texte d''origine de l''art. 10 de la Ley 5407/2015 (édition officielle) — divergence avec le chapitre IPS qui publie 60 %'
+  - '(documentaliste) date de publication de la Ley 6338/2019 : 07-07-2019 (BACN) ou Gaceta n° 123 du 02-07-2019 (CSJ)'
+  - '(documentaliste) brochure MTESS 2026 (« 100 % del salario mínimo ») : ouvrir le PDF'
+- id: diferenciados
+  type: secondaire
+  titre: Minimum wages differentiated by activity
+  etablit: >-
+    plus de 90 minima différenciés (apprentissage, temps partiel, domestique, agricole, ganadero,
+    yerbatero, presse, boulangerie, transport, hôtellerie, escalafonados…), tous ajustés sur la même
+    inflation de juin ; ils sont fixés par résolution du MTESS qui réglemente le décret annuel
+    (RT n° 2, p. 2)
+  prose:
+  - >-
+    le cœur vu par activité : la règle générale reste dans les réformes ; ici, ce qu'est un
+    minimum différencié et un escalafón (#g-escalafonado) ; la liste complète, en tableau replié,
+    seulement quand une résolution MTESS aura été lue
+  - >-
+    renvoi : la compétence du MTESS (Ley 5115/2013 modifiée par Ley 6320/2019, art. 40 n° 15) n'est
+    citée que par le RT n° 2 : l'attribuer, ou attendre la loi
+  todo:
+  - '(documentaliste) Res. MTESS 507/2024, 677/2025, 670/2026 (texte complet ; tableau des minima différenciés)'
+  - '(documentaliste) Ley 5115/2013 et Ley 6320/2019, art. 40 n° 15 (édition officielle)'
+- id: reference
+  type: autre
+  titre: The minimum wage as a unit in other schemes
+  etablit: >-
+    le SML sert d'unité ou de plancher à d'autres dispositifs, chacun traité dans son volume :
+    pension universelle (25 % du SML, @sec-pension-universal) ; base minimale des affiliés
+    volontaires de l'IPS (un SML, @sec-ipsa-voluntarios) ; ancien rango no incidido de l'IRP en
+    multiples du SML (@sec-irp)
+  prose:
+  - >-
+    une ligne par dispositif, avec la règle telle que son chapitre domicile la publie et le lien ;
+    pas de prose recopiée (r. 31) ; tableau court à deux colonnes possible (dispositif ; règle et
+    renvoi)
+  - >-
+    ne pas écrire : le plancher d'assiette des salariés IPS (pages IPS en V-relais, et le chapitre
+    IPS dit qu'aucun texte identifié ne le fixe) ; les 40 % du SML des retraites de
+    l'Administración Central (Ley 7609/2025, art. 157 : non revérifié ici)
+  todo:
+  - '(documentaliste) Ley 7609/2025 art. 157 (40 % du SML) — à vérifier avant d''entrer dans le tableau'
+- id: longue-periode
+  type: autre
+  titre: Over the long period
+  etablit: >-
+    le SML mensuel de mars 2014 à juillet 2026 en guaraníes courants (série py-sml), avec les
+    cumuls officiels du MTESS par sous-période ; la série en guaraníes constants attend un IPC versé
+  prose:
+  - >-
+    une sous-section par famille et par source : (a) famille textes et administrative : le SML
+    nominal (décrets, Oficio MTESS) ; (b) famille enquête : le SML rapporté au salaire moyen privé
+    (RT n° 2), quand la série sera versée ; pas de raccord
+  - >-
+    note de lecture : guaraníes courants ; monnaie constante (r. 9) : TODO tant que l'IPC n'est
+    pas au dépôt ; la série avant 2014 (Wikipédia) n'est pas publiée
+  blocs:
+  - type: serie
+    serie: py-sml
+    titre: 'Legal minimum wage for "actividades diversas no especificadas", monthly, March 2014 - July 2026 (guaraníes, current prices)'
+    ylabel: guaraníes per month
+    xlabel: Date of effect
+    label: fig-sml-nominal
+    ruptures: true
+  sous_sections:
+  - id: salaire-moyen
+    titre: The minimum wage relative to the average wage
+    etablit: >-
+      le SML vaut 93 % du salaire moyen privé en 2023 et plus de 80 % sur la période étudiée par le
+      MTESS (RT n° 2, EPHC)
+    prose:
+    - 'famille enquête, source secondaire officielle ; un point lu, la série attend le versement (fig. 6 du RT n° 2)'
+    todo:
+    - '(données) verser py-sml-salaire-moyen-ratio depuis le RT n° 2 (fig. 6) si ses valeurs sont lisibles ; sinon demander les données au MTESS (Observatorio Laboral)'
+  todo:
+  - '(données) verser py-sml (mensuel, date d''effet ; montants V seulement — 2014 et 2023-2024 marqués selon leur statut) et py-sml-jornal au cache ; IPC (INE/BCP) pour py-sml-constant'

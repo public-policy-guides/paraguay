@@ -1,0 +1,5 @@
+volume,fichier,cible,commit_source,empreinte_source,date,mode,modele,empreinte_cible
+cadre,_macro.qmd,es,,6a985b2382f2,2026-12-18,recalage,gemini-2.5-flash,a9a844ba1653
+cadre,_pauvrete.qmd,es,,2e9b41fd6430,2026-12-18,recalage,gemini-2.5-flash,3ec43da1e53c
+marche_travail,_emploi.qmd,es,,0c749a311df8,2026-12-18,recalage,gemini-2.5-flash,e8d2676ce902
+marche_travail,_salaire_minimum.qmd,es,,7bab75a79110,2026-12-18,recalage,gemini-2.5-flash,48e6ba3acc55

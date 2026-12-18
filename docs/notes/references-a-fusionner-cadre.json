@@ -1,0 +1,122 @@
+[
+ {
+  "id": "mef-situfin-1980-2022",
+  "type": "dataset",
+  "title": "Situación financiera de la Administración Central, ejercicio fiscal 1980-2022",
+  "author": [
+   {
+    "literal": "Ministerio de Hacienda / Ministerio de Economía y Finanzas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     12
+    ]
+   ]
+  },
+  "URL": "https://www.mef.gov.py/sites/default/files/2024-12/Situacion%20Financiera%201980-2022%281%29.xlsx",
+  "language": "es"
+ },
+ {
+  "id": "mef-mefp2001-administracion-central-2003-2025",
+  "type": "dataset",
+  "title": "MEFP 2001 Administración Central 2003-2025, serie anual (Serie, % PIB, % Var.)",
+  "author": [
+   {
+    "literal": "Ministerio de Economía y Finanzas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5
+    ]
+   ]
+  },
+  "URL": "https://www.mef.gov.py/sites/default/files/2026-05/MEFP%202001%20ADMINISTRACI%C3%93N%20CENTRAL%202003-2025%20serie%20anual.xlsx",
+  "language": "es"
+ },
+ {
+  "id": "mef-situfin-2025-12",
+  "type": "dataset",
+  "title": "Informe SITUFIN diciembre 2025",
+  "author": [
+   {
+    "literal": "Ministerio de Economía y Finanzas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     2
+    ]
+   ]
+  },
+  "URL": "https://www.mef.gov.py/sites/default/files/2026-02/Informe%20SITUFIN%20diciembre%202025_v1.xlsx",
+  "language": "es"
+ },
+ {
+  "id": "mef-informe-actuarial-caja-fiscal-2026",
+  "type": "report",
+  "title": "Informe de Evaluación Actuarial del Sistema de Jubilaciones y Pensiones del Sector Público de la República del Paraguay",
+  "author": [
+   {
+    "literal": "Ministerio de Economía y Finanzas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     1,
+     30
+    ]
+   ]
+  },
+  "URL": "https://www.mef.gov.py/sites/default/files/2026-01/Informe_Actuarial_Caja_Fiscal_30_01_2026.pdf",
+  "language": "es"
+ },
+ {
+  "id": "dnit-presion-tributaria-2009-2020",
+  "type": "report",
+  "title": "Presión tributaria 2009-2020 (PIB año base 2014)",
+  "author": [
+   {
+    "literal": "Dirección Nacional de Ingresos Tributarios, Asesoría Económica"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "note": "Copie Wayback 15-12-2026 de dnit.gov.py/documents/20123/286831/Presíón+Tributaria+2009-2020.pdf ; cifras preliminares",
+  "language": "es"
+ },
+ {
+  "id": "ocde-revenue-statistics-lac-2026-paraguay",
+  "type": "report",
+  "title": "Revenue Statistics in Latin America and the Caribbean 2026: Paraguay",
+  "author": [
+   {
+    "literal": "OECD"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     4
+    ]
+   ]
+  },
+  "URL": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/04/revenue-statistics-in-latin-america-and-the-caribbean-2026-country-notes_968b866c/paraguay_9144026c/c1011fb7-en.pdf",
+  "language": "en"
+ }
+]

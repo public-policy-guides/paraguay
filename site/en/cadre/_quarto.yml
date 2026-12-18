@@ -13,6 +13,8 @@ book:
       · [All countries](https://public-policy-guides.github.io/)'
   chapters:
   - index.qmd
+  - _macro.qmd
+  - _pauvrete.qmd
   appendices:
   - _glossaire.qmd
 bibliography:

@@ -24,9 +24,45 @@ def test_series_relevees():
 
 
 def test_blocs_a_jour():
-    s = fp.lire_series(RACINE / fp.CSV)
     for fig in fp.FIGURES:
+        s = fp.lire_series(RACINE / fig.csv)
         for langue in fp.LANGUES:
-            md = RACINE / "site" / langue / fig.volume / "_gen" / f"poids-{fig.slug}.md"
+            md = RACINE / "site" / langue / fig.volume / "_gen" / f"{fig.nom}.md"
             assert md.read_text(encoding="utf-8") == fp.bloc(fig, s, langue), (
                 f"{md} périmé : relancer python -m reperes_paraguay.figures_poids")
+
+
+def test_pauvrete_relevee():
+    s = fp.lire_series(RACINE / fp.CSV_PAUVRETE)
+    assert s["pobreza.total"][2025] == 16.0  # INE 2025, Anexo 1, cuadro 1, p. 24
+    assert s["pobreza.extrema"][2023] == 4.4  # idem, p. 23
+    for cle in ("total", "extrema"):
+        for a, v in s[f"pobreza.{cle}"].items():  # le national est entre l'urbain et le rural
+            assert s[f"pobreza.{cle}_urbana"][a] <= v <= s[f"pobreza.{cle}_rural"][a]
+
+
+def test_sml_releve():
+    s = fp.lire_series(RACINE / fp.CSV_SML)
+    assert s["sml.mensual"][2026] == 3044000  # Decreto 6225/2026, art. 2
+    assert s["sml.jornal"][2025] == 111502  # Decreto 4122/2025, art. 2
+    assert 2024 not in s["sml.mensual"] and 2020 not in s["sml.mensual"]  # lacune, pas de révision
+    # les montants retenus par le dispositif sont ceux de la série
+    import yaml
+    disp = yaml.safe_load((RACINE / "dispositifs" / "salaire_minimum.yml").read_text(encoding="utf-8"))
+    params = {p["id"]: p["valeurs"] for p in disp["parametres"]}
+    for pid, serie in (("sml_mensual", "sml.mensual"), ("sml_jornal", "sml.jornal")):
+        for date, v in params[pid].items():
+            assert s[serie][int(str(date)[:4])] == v
+
+
+def test_macro_releve():
+    s = fp.lire_series(RACINE / fp.CSV_MACRO)
+    assert round(s["pib.nominal"][2025]) == 371033  # SITUFIN 2025-12, Aux (tbl-macro-pib)
+    assert round(s["mefp.ingresos_tributarios_pib"][2024], 1) == 11.3  # MEFP 2001, % PIB
+    assert s["dnit.presion"][2009] == 8.2 and s["bess.cotizantes_7cajas"][2024] == 1050347
+    # les ratios publiés par le MEF ont pour dénominateur le PIB de SITUFIN (contrôle à 0,01 point),
+    # sauf 2025 : le classeur MEFP (mai 2026) divise par un PIB implicite d'environ 371 830 Mds, non
+    # celui de SITUFIN 2025-12 (371 033) — écart consigné au backlog, à élucider (millésime du PIB).
+    for a, v in s["mefp.iva"].items():
+        ecart = abs(v / s["pib.nominal"][a] * 100 - s["mefp.iva_pib"][a])
+        assert (ecart < 0.01) if a < 2025 else (0.01 < ecart < 0.02), a

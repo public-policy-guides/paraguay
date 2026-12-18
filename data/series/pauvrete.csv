@@ -1,0 +1,31 @@
+# Pauvreté monétaire, % de la population (valeurs LUES dans la pièce, jamais calculées).
+# Pondération révisée en 2025 ; hors Boquerón, Alto Paraguay, communautés indigènes, logements collectifs.
+# ine_pobreza_monetaria_2025 : corpus/ephc-annuelle/doc/Pobreza_Monetaria_EPHC_2025_INE.pdf,
+#   Anexo 1, cuadro Nº 1 (pdf p. 23 : 2022-2023 ; p. 24 : 2024-2025). Lu (pdftotext) le 2026-12-18.
+# Recoupement 2024-2025 : xlsx INE « Pobreza_incidencia absoluta y relativa, según área … 2024_2025 »
+#   (corpus/ine/pobreza/), mêmes valeurs à l'arrondi d'une décimale.
+serie,annee,valeur,unite,source,localisation
+pobreza.total,2022,24.5,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 23"
+pobreza.total,2023,21.6,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 23"
+pobreza.total,2024,19.6,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 24"
+pobreza.total,2025,16.0,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 24"
+pobreza.total_urbana,2022,20.7,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 23"
+pobreza.total_urbana,2023,18.8,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 23"
+pobreza.total_urbana,2024,16.9,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 24"
+pobreza.total_urbana,2025,13.6,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 24"
+pobreza.total_rural,2022,33.5,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 23"
+pobreza.total_rural,2023,28.4,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 23"
+pobreza.total_rural,2024,26.3,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 24"
+pobreza.total_rural,2025,22.1,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 24"
+pobreza.extrema,2022,5.4,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 23"
+pobreza.extrema,2023,4.4,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 23"
+pobreza.extrema,2024,3.7,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 24"
+pobreza.extrema,2025,2.4,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 24"
+pobreza.extrema_urbana,2022,2.9,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 23"
+pobreza.extrema_urbana,2023,2.3,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 23"
+pobreza.extrema_urbana,2024,1.9,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 24"
+pobreza.extrema_urbana,2025,1.2,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 24"
+pobreza.extrema_rural,2022,11.4,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 23"
+pobreza.extrema_rural,2023,9.3,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 23"
+pobreza.extrema_rural,2024,8.2,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 24"
+pobreza.extrema_rural,2025,5.5,%,ine_pobreza_monetaria_2025,"Anexo 1, cuadro 1, p. 24"

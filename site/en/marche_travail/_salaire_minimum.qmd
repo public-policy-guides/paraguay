@@ -1,0 +1,239 @@
+# The legal minimum wage (salario mínimo legal) {#sec-sml}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
+
+```{python}
+#| echo: false
+from socle import dispositif
+from socle.quarto import racine
+disp = dispositif.charger(racine() / "dispositifs" / "salaire_minimum.yml")
+```
+
+## Overview {#sec-sml-vue-ensemble}
+
+The [legal minimum wage](#g-sml), the *salario mínimo legal* (SML), is the floor on the pay of employees of the private sector in Paraguay. The Executive sets it by decree for the residual category of the wage scale, the [*actividades diversas no especificadas*](#g-actividades-diversas) — "miscellaneous activities not otherwise specified" — alongside more than ninety other minimum wages set for particular trades and forms of work [@mtess_reporte_tecnico_2_2024, p. 2]. Since Ley 5764 of [28 November 2016]{.insecable}, the Labour Code (*Código del Trabajo*) requires the Executive to consider its [adjustment](#g-reajuste) once a year, on a proposal of the national minimum-wage council, the [*Consejo Nacional de Salarios Mínimos*](#g-conasam) (CONASAM), "sobre la base de la variación interanual del Índice de Precios al Consumidor (IPC) y su impacto en la economía nacional, al mes de junio de cada año" [@ley5764_2016, art. 1 (new art. 255)]. The minimum wage also has a daily form, the [*jornal mínimo*](#g-jornal-minimo), set in the same decree. Since [1 July 2026]{.insecable}, the two amounts are G. 3,044,000 a month and G. 117,077 a day [@decreto6225_2026, art. 2]. The minimum wage is a floor on the pay of private employment: it is neither a public expenditure nor a public revenue, and it weighs on the budget only where other schemes use it as a unit (@sec-sml-reference).
+
+{{< include _gen/sml-vue-ensemble-reformes.md >}}
+
+The table sets out the one break in the history of the general minimum wage that rests on a text read here: the law of [2016](#r-sml-2016), which rewrites article 255 of the Labour Code and repeals its article 256 [@ley5764_2016, arts. 1-2]. What this law seeks can only be stated through its title, "que modifica el artículo 255 de la Ley N° 213/93 «Que establece el Código del Trabajo» y deroga el artículo 256 del mismo"; its explanatory memorandum is not identified here. The second line belongs to a secondary scheme: in [2019](#r-dom-2019), the minimum wage of [domestic workers](#g-trabajo-domestico) becomes the general one (@sec-sml-domestiques). The yearly decrees that have followed since 2017 change an amount, not a rule; they are adjustments, listed in the register of @sec-sml-reformes.
+
+<!-- TODO (documentaliste) exposé des motifs ou débats de la Ley 5764/2016 (ce que la loi cherche au-delà de l'intitulé) -->
+
+Four features summarise the minimum wage:
+
+- **A level close to the average wage.** In 2023, the minimum wage of G. 2,680,373 a month was worth 93 % of the average wage of private-sector employees (G. 2,871,966), according to the Ministry of Labour (MTESS), which computes that average from the household survey ([EPHC](#g-ephc)); the ratio has stayed above 80 % over the period the ministry studies [@mtess_reporte_tecnico_2_2024, pp. 6-7]. Since [1 July 2026]{.insecable}, the minimum wage is G. 3,044,000 [@decreto6225_2026, art. 2].
+- **A floor that many wage earners do not reach.** In 2023, 17.1 % of wage earners declared a pay close to the minimum wage (between 94 % and 105 % of it) and 41.5 % declared less. Among wage earners who pay into no pension fund, 66 % earned less than the minimum wage, against 7.4 % of those who contribute [@mtess_reporte_tecnico_2_2024, pp. 5-7].
+- **A yearly adjustment based on June prices.** The law ties the adjustment to the year-on-year change in the consumer price index ([IPC](#g-ipc)) in June and to its impact on the economy; it does not fix a date of effect. Each decree sets its own: since 2019, every decree read here takes effect on 1 July [@ley5764_2016, art. 1 (new art. 255); @decreto2046_2019, art. 1; @decreto4122_2025, art. 2].
+- **A unit for other schemes.** The universal pension, the base of voluntary affiliates of the social insurance institute and the former thresholds of the personal income tax are, or were, expressed in minimum wages (@sec-sml-reference).
+
+The chapter first places the minimum wage before 2016 (@sec-sml-mise-en-place), then sets out how its amount is fixed and what it amounts to (@sec-sml-calcul), the law of 2016 and the yearly decrees since (@sec-sml-reformes), and the law in force on 1 July 2026, with the wage earners it reaches (@sec-sml-etat-du-droit). Two sections follow the minimum wage of domestic workers (@sec-sml-domestiques) and the minimum wages differentiated by activity (@sec-sml-diferenciados); a third lists the schemes that use the minimum wage as a unit (@sec-sml-reference), and the chapter closes on the long period (@sec-sml-longue-periode). The definitions of employment, of the wage earner and of informality used in the surveys are those of the preceding chapter (@sec-emploi).
+
+## Before 2016: adjustments at the discretion of the executive {#sec-sml-mise-en-place}
+
+The legal minimum wage predates the law of 2016. The Labour Code, Ley 213 of 1993, already dealt with it in its articles 255 and 256, which the 2016 law respectively rewrites and repeals [@ley5764_2016, arts. 1-2]. The original wording of these two articles is not identified here; the rule under which the minimum wage was revised between 1993 and 2016 — who proposed it, on what criterion, at what intervals — is therefore not established in the texts identified here, and no such rule is stated in this chapter.
+
+<!-- RECHERCHE TRAV-SML-CODIGO-1993 : texte d'origine des arts. 255-256 du Código del Trabajo (Ley 213/1993) (voir docs/notes/recherches.md) -->
+
+<!-- TODO (documentaliste) texte d'origine des arts. 255 et 256 du Código del Trabajo (Ley 213/1993), édition officielle -->
+
+What can be stated is the rhythm of the revisions, through the one official document that covers the years before the law. The Observatorio Laboral of the MTESS counts three changes in the nominal minimum wage over the six years 2008-2013, for a cumulative rise of 22 %, and four over the five years 2014-2018, for a cumulative rise of 25.1 % [@mtess_sml_evolucion_2023, p. 3]. Revisions were thus neither yearly nor of a constant size. The ministry's record of amounts opens in November 2016, when the minimum wage was raised to G. 1,964,507 a month, an increase of 7.7 % on the previous amount [@mtess_sml_historial_oficio; @mtess_sml_evolucion_2023, p. 3]. The year of the previous revision, the amount it fixed and the text that carried it are not established from an official text here.
+
+<!-- TODO (documentaliste) décret ou Res. MTESS de mars 2014 (Res. MTESS 84/2014 connue par impuestospy seulement ; montant 1 824 055 en V-relais) ; décrets antérieurs à 2014 ; années 2009, 2010, 2011 et absence de révision en 2015 (Wikipédia, impuestospy) à établir sur pièce -->
+
+<!-- TODO (documentaliste) série pré-2014 (1964-2011) : tout vient de Wikipédia — pièce primaire (BACN, Gaceta, tableau MTESS/DGEEC) avant toute publication -->
+
+The context of the 2016 law is known through one source of the time. On the day of its promulgation, the government's news agency reported that the Executive had promulgated a law "que modifica política salarial", and quoted the Minister of Labour as announcing that the implementing decree would set the wage at G. 1,964,507 [@ip_2016_11_28_ley5764]. The debates in Congress and the explanatory memorandum, which would say why the legislature tied the minimum wage to June inflation, are not identified here.
+
+<!-- TODO (documentaliste) exposé des motifs ou débats de la Ley 5764/2016 ; acte de création et composition du CONASAM -->
+
+## How the minimum wage is set and what it amounts to {#sec-sml-calcul}
+
+This section describes how the amount of the reference minimum wage, that of the *actividades diversas no especificadas*, is fixed each year, and what it amounts to in the decrees read here. The sequence rests on article 255 of the Labour Code as rewritten in 2016 and on the decrees of 2025 and 2026, which give the amounts in force on 1 July 2026.
+
+{{< include _gen/sml-calcul-tableau-valeurs.md >}}
+
+The table lists only the amounts read in an official document: the ministry's record for 2017 to 2022 and the decrees of 2025 and 2026. The lines of November 2016, July 2023 and July 2024 are missing from it, the first because its date of effect is not established, the other two because the amount they fix has not been read in the decree; the decree-by-decree series in @sec-sml-longue-periode completes them where an official document allows.
+
+<!-- TODO (rédacteur) 2023 et 2024 entrent au tableau quand le montant est lu dans le décret (2023 : RT n° 2 seul ; 2024 : relais seuls) ; la date d'effet de nov. 2016 (rétroactive) est à fixer d'après le décret -->
+
+The amount is fixed in five steps.
+
+1. **The price criterion.** The adjustment is considered "sobre la base de la variación interanual del Índice de Precios al Consumidor (IPC) y su impacto en la economía nacional, al mes de junio de cada año" [@ley5764_2016, art. 1 (new art. 255, para. 1)]. The criterion has two parts: the change in consumer prices over the twelve months to June, and its impact on the national economy.
+2. **The proposal.** CONASAM, the national minimum-wage council, proposes the adjustment; the labour authority submits the proposal to the Executive before 30 June of each year [@ley5764_2016, art. 1 (new art. 255, paras. 1-2)].
+3. **The decree.** The Executive fixes the new amounts by decree. The law gives no date of effect; the decree does. The decree of 2025 sets G. 2,899,048 a month and G. 111,502 a day from 1 July 2025, that of 2026 G. 3,044,000 and G. 117,077 from 1 July 2026 [@decreto4122_2025, art. 2; @decreto6225_2026, art. 2].
+4. **The ministerial resolution.** A resolution of the MTESS then regulates the decree and fixes the differentiated minimum wages by activity [@mtess_reporte_tecnico_2_2024, p. 2] (@sec-sml-diferenciados).
+5. **The extraordinary meeting.** Outside this calendar, CONASAM may meet when there is a "profunda alteración de las condiciones macroeconómicas y financieras" or "elevadas tasas de inflación" [@ley5764_2016, art. 1 (new art. 255, para. 3)].
+
+<!-- TODO (documentaliste) Res. MTESS 507/2024 (« REGLAMENTAR el Decreto N° 1909… », V-relais) et Res. 677/2025, 670/2026 : texte complet, pour citer l'étape 4 sur pièce -->
+
+::: {.callout-note title="The yearly adjustment in symbols"}
+Let $S_t$ be the monthly minimum wage set by the decree of year $t$ and $r_t$ the rate of adjustment that this decree applies. Then
+
+$$S_t = S_{t-1} \times (1 + r_t).$$
+
+The law requires $r_t$ to be fixed on the basis of the year-on-year change in the consumer price index in June and of "su impacto en la economía nacional" [@ley5764_2016, art. 1 (new art. 255)]; it does not make $r_t$ equal to that change, and no text identified here does. For 2026: $S_{2025}$ = G. 2,899,048 from 1 July 2025 and $S_{2026}$ = G. 3,044,000 from 1 July 2026 [@decreto4122_2025, art. 2; @decreto6225_2026, art. 2], so that $r_{2026}$ = 5.0 %. Several of these values change every year; the amounts since 2016 are in @sec-sml-longue-periode.
+:::
+
+<!-- TODO (documentaliste) IPC interannuel de juin (INE/BCP) de 2017 à 2026, pour rapprocher r_t de l'inflation sans le présumer -->
+
+The daily minimum, the *jornal mínimo*, is fixed by the same decree as the monthly amount: G. 117,077 since 1 July 2026 [@decreto6225_2026, art. 2]. In every year of the record, the daily amount equals the monthly amount divided by 26, rounded to the guaraní: G. 3,044,000 / 26 = G. 117,077, and G. 2,899,048 / 26 = G. 111,502. The provision of the Labour Code that would set this division is not identified here; the ratio is an arithmetic observation on the amounts, not a rule of law stated in this chapter.
+
+<!-- RECHERCHE TRAV-SML-JORNAL-26 : article du Código del Trabajo fixant le jornal (division par 26) (voir docs/notes/recherches.md) -->
+
+Two features complete the picture:
+
+- **More than ninety minimum wages move together.** Besides the reference amount, more than ninety minimum wages are set for particular activities and forms of work — apprentices, part-time work, domestic work, agricultural work among them — and all are adjusted on the same June inflation [@mtess_reporte_tecnico_2_2024, p. 2].
+- **The private sector only.** The decrees are titled as fixing "los sueldos y jornales mínimos de trabajadores del sector privado" [@decreto4122_2025; @decreto6225_2026]. The minimum pay of civil servants is set through the public budget; it is not presented in this chapter.
+
+<!-- TODO (documentaliste) SML / salaire minimum des fonctionnaires (loi de budget) : règle et montant -->
+
+## The 2016 law and the annual adjustments since {#sec-sml-reformes}
+
+This section presents the one reform that changed the rule of the minimum wage, the law of [2016](#r-sml-2016), and then the yearly decrees that have applied it. The law turned the revision of the minimum wage into a yearly exercise tied to June prices and entrusted the proposal to CONASAM; it was promulgated on [28 November 2016]{.insecable} and published the next day [@ley5764_2016]. Since then, a decree has adjusted the amount almost every year, by rates ranging from 3.5 % to 11.4 % [@mtess_sml_evolucion_2023, p. 3].
+
+Between 2016 and 2026, one decree followed another: Decreto 9088 for [2018](#r-sml-2018), 2046 for [2019](#r-sml-2019), 5561 — partially rectified by Decreto 5562 of the same day's Gazette — for [2021](#r-sml-2021), 7270 for [2022](#r-sml-2022), 9584 for [2023](#r-sml-2023), 4122 for [2025](#r-sml-2025) and 6225 for [2026](#r-sml-2026) [@decreto9088_2018; @decreto2046_2019; @decreto5561_2021; @decreto7270_2022; @decreto9584_2023; @decreto4122_2025; @decreto6225_2026]. Most are known here by their title and date of publication only; the decrees of 2019, 2025 and 2026 are the ones whose articles have been read. The decree of [2024](#r-sml-2024), dated 17 June 2024, is not identified in the Official Gazette. The register below gives, text by text, what each decree changes and how far its content is established.
+
+<!-- RECHERCHE TRAV-SML-DECRETS : décrets de 2014, 2016, 2017 et Decreto 1909/2024 (voir docs/notes/marche_travail-note.md § 6, fiche TRAV-SML-DECRETS ; docs/notes/recherches.md) -->
+
+{{< include _gen/sml-reformes-registre.md >}}
+
+### 2016: an annual adjustment indexed on June inflation {#sec-sml-reforme-2016}
+
+Ley 5764 of 2016 is the only law identified here that changes the rule of the general minimum wage since the Labour Code of 1993. What it seeks is stated in its title alone: it "modifica el artículo 255 de la Ley N° 213/93 «Que establece el Código del Trabajo» y deroga el artículo 256 del mismo" [@ley5764_2016]. The government's news agency presented it, on the day of its promulgation, as a law that "modifica política salarial" [@ip_2016_11_28_ley5764].
+
+Before the law, the Executive revised the minimum wage at irregular intervals: three changes in 2008-2013, four in 2014-2018 [@mtess_sml_evolucion_2023, p. 3]. After it, the revision is considered every year, on the basis of the year-on-year change in consumer prices in June and its impact on the economy, on a proposal of CONASAM submitted before 30 June, with the possibility of an extraordinary meeting when inflation is high or macroeconomic conditions are deeply altered [@ley5764_2016, art. 1 (new art. 255)].
+
+The first application followed at once. In November 2016, the minimum wage rose by 7.7 % to G. 1,964,507 a month and G. 75,558 a day [@mtess_sml_historial_oficio; @mtess_sml_evolucion_2023, p. 3] — the amount that the Minister of Labour had announced for the implementing decree on the day the law was promulgated [@ip_2016_11_28_ley5764]. The ministry's record dates this amount to November 2016 without giving its day of effect, and the decree that set it is not identified here.
+
+<!-- TODO (documentaliste) décret de novembre 2016 (premier SML sous la loi ; date d'effet, rétroactivité) et décret de juillet 2017 (Res. MTESS 438/17 et 440/17 connues par impuestospy) -->
+
+<!-- TODO (documentaliste) lecture de l'art. 255 permettant un ajustement supérieur à l'IPC (« su impacto en la economía nacional ») : Última Hora (V-relais) ; ne rien écrire avant une source primaire ou une étude citée -->
+
+### Ten years of annual decrees, 2017-2026 {#sec-sml-ajustements-2017-2026}
+
+From 2017, the calendar set by the law took a regular form: a decree signed between 17 and 29 June, published in the Gazette between mid-June and the first days of July, and taking effect in July [@decreto9088_2018; @decreto2046_2019; @decreto5561_2021; @decreto7270_2022; @decreto9584_2023; @decreto4122_2025; @decreto6225_2026]. The decree of [2019](#r-sml-2019) states the pattern in its first article, which raises the minimum wage by 3.8 % "a partir del 1 de julio" [@decreto2046_2019, art. 1]; those of 2025 and 2026 fix their amounts from 1 July as well [@decreto4122_2025, art. 2; @decreto6225_2026, art. 2].
+
+The rates of the first three years were modest and close to one another: 3.9 % in [2017](#r-sml-2017), 3.5 % in [2018](#r-sml-2018) and 3.8 % in [2019](#r-sml-2019), taking the minimum wage from G. 1,964,507 to G. 2,192,839 [@mtess_sml_historial_oficio; @mtess_sml_evolucion_2023, p. 3]. The ministry's record lists no change between July 2019 and July 2021: the minimum wage stayed at G. 2,192,839 throughout 2020, then rose by 4.4 % to G. 2,289,324 in July [2021](#r-sml-2021) [@mtess_sml_historial_oficio]. The reasons for the absence of an adjustment in 2020 are not established in the documents identified here. In 2021, a second decree published in the same Gazette partially rectified the first [@decreto5561_2021]; what it rectifies is not established here.
+
+<!-- TODO (documentaliste) objet du Decreto 5562/2021 ; ABC 13-07-2020 (absence de révision en 2020 et ses motifs) — aucune explication (pandémie) sans pièce -->
+
+The year [2022](#r-sml-2022) stands apart. The decree of that year raised the minimum wage by 11.4 %, to G. 2,550,307 a month and G. 98,089 a day [@decreto7270_2022; @mtess_sml_historial_oficio] — three times the rate of the years 2017-2021. From 2023, the rates returned to the range of the earlier years: 5.1 % in [2023](#r-sml-2023), which brought the minimum wage to G. 2,680,373 [@mtess_sml_evolucion_2023, p. 3; @mtess_reporte_tecnico_2_2024, p. 7], then, after the adjustment of [2024](#r-sml-2024), G. 2,899,048 from 1 July [2025](#r-sml-2025) and G. 3,044,000 from 1 July [2026](#r-sml-2026), an increase of 5.0 % [@decreto4122_2025, art. 2; @decreto6225_2026, art. 2]. Between November 2016 and July 2026, the nominal minimum wage rose by 55 %, from G. 1,964,507 to G. 3,044,000; this cumulative rate is computed here from the amounts of the ministry's record and of the 2026 decree.
+
+<!-- TODO (documentaliste) ouvrir le texte (Gaceta, OCR) des Decretos 9088/2018, 2046/2019, 5561/2021, 5562/2021 (ce qu'il rectifie), 7270/2022, 9584/2023 ; chercher le Decreto 1909/2024 par date de fascicule (17-20/06/2024) ; taux de 2024 (4,4 %) et montant 2 798 309 connus par relais seulement -->
+
+## The minimum wage on 1 July 2026 and the wage earners it reaches {#sec-sml-etat-du-droit}
+
+On 1 July 2026, the legal minimum wage for *actividades diversas no especificadas* in the private sector is G. 3,044,000 a month and G. 117,077 a day [@decreto6225_2026, art. 2]. Its revision follows article 255 of the Labour Code in the wording of 2016: a yearly consideration on the basis of June inflation and its impact on the economy, on a proposal of CONASAM [@ley5764_2016, art. 1]. No text amending that article after 2016 is identified here. The table below gives, for each line of the register, what applies on that date.
+
+<!-- RECHERCHE TRAV-SML-DECRETS : texte postérieur à juin 2026 non identifié (voir docs/notes/marche_travail-note.md § 6) -->
+
+{{< include _gen/sml-etat-du-droit-etat-du-droit.md >}}
+
+Who is paid at or around that floor is known from the household survey. The MTESS has measured it on the microdata of the 2023 EPHC, comparing the pay that each wage earner declares for the main occupation, net, with the minimum wage then in force [@mtess_reporte_tecnico_2_2024, pp. 4-6]. The results are figures of the survey family: they describe declared pay, and they do not mix with the administrative counts of contributors to the social insurance institute ([IPS](#g-ips)).
+
+| Wage earners, 2023 | Number<br>(persons) | Close to the minimum wage<br>(% of the group) |
+|---|---:|---:|
+| Private sector | 1,162,843 | 21.8 |
+| Domestic work | 206,180 | 6.2 |
+| Public sector | 288,959 | 5.7 |
+| All wage earners | 1,657,982 | 17.1 |
+
+: Wage earners and the share paid close to the legal minimum wage, by sector, Paraguay, 2023 {#tbl-sml-couverture .striped}
+
+Source: MTESS, Observatorio Laboral, on the microdata of the EPHC 2023 (INE) [@mtess_reporte_tecnico_2_2024, pp. 5-6]. Reading note: "close to the minimum wage" means a declared monthly pay, net, in the main occupation, between 94 % and 105 % of the legal minimum wage in force in 2023 (G. 2,680,373) [@mtess_reporte_tecnico_2_2024, p. 5, note 3]. Wage earners are 57.6 % of the 2,878,716 employed persons. The three sectors add up to the total of wage earners.
+
+<!-- TODO (rédacteur) colonne « en dessous du SML » par secteur : seule la part totale (41,5 %) est lue ; RT n° 2 fig. 4 à relire -->
+
+**Close to the floor, one wage earner in six; below it, two in five.** In 2023, 282,936 wage earners, 17.1 % of the total, were paid close to the minimum wage, while 41.5 % (604,164) declared less; the share close to the floor reached 21.8 % in the private sector but only 6.2 % among domestic workers and 5.7 % in the public sector (@tbl-sml-couverture) [@mtess_reporte_tecnico_2_2024, pp. 5-6]. Private-sector employees paid less than the minimum wage earned on average about 62 % of it [@mtess_reporte_tecnico_2_2024, p. 7].
+
+**Below the floor, mostly those who do not contribute.** The MTESS calls informal a wage earner who pays into no pension fund in the main occupation; in this sense, 58.3 % of wage earners were informal in 2023. Among them, 66 % (637,227) earned less than the minimum wage, against 7.4 % of the wage earners who contribute [@mtess_reporte_tecnico_2_2024, pp. 6-7]. This definition is that of the ministry's report; it differs from the definition of informal employment used by the national statistics institute, which also counts independent workers without a taxpayer registration (@sec-emploi).
+
+**A floor close to the average wage.** In 2023, the average declared pay of private-sector employees was G. 2,871,966, so that the minimum wage of G. 2,680,373 was worth 93 % of it; the ministry finds the ratio above 80 % over the whole period it studies [@mtess_reporte_tecnico_2_2024, p. 7]. The ratio over time is presented in @sec-sml-salaire-moyen.
+
+<!-- TODO (documentaliste) RT n° 2, fig. 4 : part des domestiques sous le SML (lecture ambiguë) — relire avant citation -->
+
+<!-- TODO (documentaliste) même mesure de couverture pour 2024-2025 (EPHC annuelle), si le MTESS ou l'INE la publie -->
+
+## Domestic workers {#sec-sml-domestiques}
+
+The affiliation of domestic workers to the IPS and their contributions are presented in the Contributions volume ([Social insurance contributions (IPS)](../cotisations_sociales/_ips.html#sec-ipsa-reformes)); this section deals with their minimum wage only.
+
+Since 2019, domestic workers are entitled to the same minimum wage as the general case. The new article 10 of the law on domestic work, in the wording of Ley 6338/2019, reads: "Las trabajadoras y trabajadores domésticos se beneficiarán del régimen de salario mínimo legal para actividades diversas no especificadas establecido por el Poder Ejecutivo. Las personas que desempeñen trabajo doméstico en turnos discontinuos o jornadas inferiores a la jornada máxima legal, no podrán recibir remuneraciones que sean proporcionalmente inferiores al salario mínimo legal para esta actividad" [@ley6338_2019, art. 1 (new art. 10)]. The floor of a full-time domestic worker is therefore the general minimum wage, G. 3,044,000 a month since [1 July 2026]{.insecable} [@decreto6225_2026, art. 2]; that of a part-time domestic worker is the same wage in proportion to the time worked.
+
+<!-- TODO (documentaliste) brochure MTESS 2026 (« 100 % del salario mínimo legal vigente ») : ouvrir le PDF et créer la clé avant de citer -->
+
+The law of [2019](#r-dom-2019) is a break of its own, distinct from the reform of 2016: it changes the level of the floor for one population. Ley 6338 was promulgated on [1 July 2019]{.insecable} [@ley6338_2019]. What it seeks is stated in its title alone: it "modifica el artículo 10 de la Ley N° 5407/15 «Del trabajo doméstico»". Before it, domestic workers had a minimum wage of their own, set by article 10 of Ley 5407, the general law on domestic work promulgated on [12 October 2015]{.insecable} and published the next day [@ley5407_2015]. In its original wording, that article provided that "El salario mínimo legal para el trabajo doméstico no será inferior al 60% (sesenta por ciento) del salario mínimo legal para actividades diversas no especificadas establecido por el Poder Ejecutivo" [@ley5407_2015, art. 10]. Between [2015](#r-dom-2015) and 2019, the floor of a full-time domestic worker was therefore 60 % of the general minimum wage; the law of 2019 removed that discount.
+
+<!-- Art. 10 d'origine lu sur la BACN (juriste, 2026-12-18 ; docs/notes/marche_travail-note.md, addendum) ; divergence avec le chapitre IPS levée (IPS corrigé). Fiche TRAV-SML-LEY5407-ART10 close. -->
+
+<!-- TODO (documentaliste) date de publication de la Ley 6338/2019 : 07-07-2019 (BACN) ou Gaceta n° 123 du 02-07-2019 (CSJ) -->
+
+**Few domestic workers are paid at the floor.** In 2023, 206,180 wage earners worked in domestic service; 6.2 % of them (12,881) declared a pay close to the minimum wage, far below the 21.8 % of the private sector (@tbl-sml-couverture) [@mtess_reporte_tecnico_2_2024, p. 6]. How many earned less is not established from the ministry's report as read here.
+
+{{< include _gen/sml-domestiques-registre.md >}}
+
+## Minimum wages differentiated by activity {#sec-sml-diferenciados}
+
+The general rule of adjustment, presented in @sec-sml-reformes, applies to these minimum wages as well; this section describes what distinguishes them.
+
+Beside the reference amount for *actividades diversas no especificadas*, Paraguay has more than ninety minimum wages set for particular activities, occupations and forms of work: apprentices, part-time work, domestic work, agricultural, livestock (*ganadero*) and yerba-mate (*yerbatero*) work, the press, bakeries, transport and hotels, among others, as well as the minimum wages of workers classified in a pay scale, the [*escalafonados*](#g-escalafonado) [@mtess_reporte_tecnico_2_2024, p. 2]. A differentiated minimum wage is a floor proper to one activity or category of worker. All of them are adjusted each year on the same June inflation as the reference minimum wage [@mtess_reporte_tecnico_2_2024, p. 2]. The MTESS fixes them by a resolution that regulates the yearly decree; the list in force, with its amounts, is in these resolutions, which have not been read here.
+
+<!-- TODO (documentaliste) Res. MTESS 507/2024, 677/2025, 670/2026 (texte complet ; tableau des minima différenciés) ; tableau replié de la liste quand une résolution est lue -->
+
+According to the MTESS, the ministry's competence in the wage policy of the private sector rests on article 40, item 15, of Ley 5115/2013, as amended by Ley 6320/2019 [@mtess_reporte_tecnico_2_2024, p. 2].
+
+<!-- TODO (documentaliste) Ley 5115/2013 et Ley 6320/2019, art. 40 n° 15 (édition officielle) -->
+
+## The minimum wage as a unit in other schemes {#sec-sml-reference}
+
+Several schemes presented in other volumes are expressed in legal minimum wages. Each rule is stated in the chapter that is its home; the table recalls it and gives the link.
+
+| Scheme | Rule expressed in minimum wages, and where it is presented |
+|---|---|
+| Universal pension for older persons | Monthly amount not lower than 25 % of the legal minimum wage in force, adjusted automatically with it [@ley7322_2024, art. 3]; see [Universal pension](../prestations_sociales/_pension_universal.html#sec-pension-universal) |
+| Voluntary affiliation to the IPS | Contribution of 13 % on a base not lower than one legal minimum wage for *actividades diversas no especificadas* [@ley4933_2013, art. 5]; see [Voluntary affiliation](../cotisations_sociales/_ips.html#sec-ipsa-voluntarios) |
+| Continuation of insurance at the IPS | Base never lower than the legal minimum wage [@ley3404_2007, art. 1]; see [Voluntary affiliation](../cotisations_sociales/_ips.html#sec-ipsa-voluntarios) |
+| Personal income tax, 2012-2019 | Untaxed range (*[rango no incidido](#g-rango-no-incidido)*) of ten minimum monthly wages, falling to three [@ley4673_2012, art. 1 (new art. 15.2)]; see [Personal income tax](../fiscalite/_irp.html#sec-irp-mise-en-place) |
+
+: Schemes that use the legal minimum wage as a unit {#tbl-sml-unite .striped}
+
+<!-- TODO (documentaliste) Ley 7609/2025 art. 157 (40 % du SML, retraites de l'Administración Central) — à vérifier avant d'entrer dans le tableau ; plancher d'assiette IPS des salariés = SML : pages IPS en V-relais, et le chapitre IPS dit qu'aucun texte identifié ne le fixe — ne pas l'ajouter -->
+
+## Over the long period {#sec-sml-longue-periode}
+
+This section follows the minimum wage over time in two families of figures, kept apart: the amounts fixed by the decrees, a family of texts and administrative records, and the ratio of the minimum wage to the average wage, a family of survey figures. The two do not connect: the first is a legal amount, the second a comparison with declared pay.
+
+### The nominal minimum wage, decrees and MTESS record, 2016-2026
+
+| Date of effect | Monthly<br>(guaraníes) | Daily (jornal)<br>(guaraníes) | Change<br>(%) | Source of the amount |
+|---|---:|---:|---:|---|
+| November 2016 | 1,964,507 | 75,558 | 7.7 | MTESS record [@mtess_sml_historial_oficio] |
+| July 2017 | 2,041,123 | 78,505 | 3.9 | MTESS record [@mtess_sml_historial_oficio] |
+| July 2018 | 2,112,562 | 81,252 | 3.5 | MTESS record [@mtess_sml_historial_oficio] |
+| July 2019 | 2,192,839 | 84,340 | 3.8 | MTESS record [@mtess_sml_historial_oficio]; [@decreto2046_2019, art. 1] |
+| July 2021 | 2,289,324 | 88,051 | 4.4 | MTESS record [@mtess_sml_historial_oficio] |
+| July 2022 | 2,550,307 | 98,089 | 11.4 | MTESS record [@mtess_sml_historial_oficio] |
+| July 2023 | 2,680,373 | — | 5.1 | MTESS report [@mtess_reporte_tecnico_2_2024, p. 7]; decree text not read |
+| July 2024 | — | — | — | not established from an official text |
+| [1 July 2025]{.insecable} | 2,899,048 | 111,502 | — | [@decreto4122_2025, art. 2] |
+| [1 July 2026]{.insecable} | 3,044,000 | 117,077 | 5.0 | [@decreto6225_2026, art. 2] |
+
+: Legal minimum wage for "actividades diversas no especificadas", private sector, November 2016 - July 2026 (guaraníes, current prices) {#tbl-sml-serie .striped}
+
+Reading note: amounts in current guaraníes. The rates of change for 2016 to 2023 are those published by the MTESS [@mtess_sml_evolucion_2023, p. 3]; that of 2026 is computed from the amounts of the 2025 and 2026 decrees. No change is recorded between July 2019 and July 2021. The amount for July 2024 and the rate of 2025, which depends on it, are not shown, the 2024 decree not being identified in the Official Gazette.
+
+{{< include _gen/sml-nominal.md >}}
+
+<!-- TODO (données) IPC (INE/BCP) pour py-sml-constant : série du SML en guaraníes constants (année de référence = dernier indice publié, « valeurs calculées, non observées ») -->
+
+**A nominal rise of 55 % in ten years.** Between November 2016 and July 2026, the monthly minimum wage rose from G. 1,964,507 to G. 3,044,000, through nine adjustments after that of November 2016, none of them in 2020, the largest being that of 2022, at 11.4 % (@tbl-sml-serie; @fig-sml-nominal). The series is in current guaraníes: how much of this rise is a gain in purchasing power is not measured here, the consumer price index not yet being in the repository. The amounts before 2016 are not shown, no official text or record for them having been read; the MTESS's own count gives three changes in 2008-2013 and four in 2014-2018, for cumulative rises of 22 % and 25.1 % [@mtess_sml_evolucion_2023, p. 3].
+
+### The minimum wage relative to the average wage {#sec-sml-salaire-moyen}
+
+The ratio of the minimum wage to the average wage belongs to the survey family: the average is that of the pay declared by private-sector employees in the EPHC, computed by the MTESS on the microdata of the INE. In 2023, the minimum wage was worth 93 % of that average, and the ministry finds the ratio above 80 % over the whole period it studies [@mtess_reporte_tecnico_2_2024, p. 7]. The series itself, year by year, is published by the ministry only as a chart, which has not been transcribed here.
+
+<!-- TODO (données) verser py-sml-salaire-moyen-ratio depuis le RT n° 2 (fig. 6) si ses valeurs sont lisibles ; sinon demander les données au MTESS (Observatorio Laboral) ; préciser la période couverte par la fig. 6 -->
+
+## Legal basis {.unnumbered}
+
+{{< include _gen/sml-base-legislative.md >}}

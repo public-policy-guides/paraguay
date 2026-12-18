@@ -31,8 +31,9 @@
 - [x] Déménagement vers `~/data/policy-guides-sources` (pilote, 2026-12-18) : corpus.yml en
       `${POLICY_GUIDES_SOURCES}/official-gazettes/paraguay`, `voisins` et `gaceta.py` sur la racine.
 - [ ] Retirer les liens temporaires `~/projets/{jo,sources}-paraguay` vers le 2026-12-25.
-- [ ] Doublon `~/data/paraguay/ephc` (sha256 identique à `paraguay/corpus/ephc`, non sauvegardé) :
-      suppression — accord humain.
+- [x] Doublon `~/data/paraguay/ephc` (sha256 identique à `paraguay/corpus/ephc`, non sauvegardé) :
+      accord donné, `raw_data.ini` repointé vers `policy-guides-sources/paraguay/corpus/ephc`, `~/data/paraguay`
+      mis à la corbeille (2026-12-18, session du socle ; vérifié en 13e session).
 - [x] (10e session) `policy-guides-sources/paraguay` : premier commit c2ad0b5, poussé sur
       `benjello/policy-guides-sources-paraguay` (privé).
 - [ ] Glossaire (`glossaire.yml`) : entrées `en` + `es` ; références (`references.json`).
@@ -131,6 +132,15 @@
 - [x] (8e session) Pile du modèle POUSSÉE (accord « B ») : PR empilées #7 (ips-tasas-ley98, base main) → #8 → #9 → #10 →
       #11 (ips-sin-tope) sur openfisca/openfisca-paraguay ; à fusionner dans l'ordre (revue amont). L'app pointe sur la
       branche GitHub `tbs/ips-sin-tope` (uv.lock f4eb091 ; 7 tests OK) ; revenir à `main` après fusion.
+- [x] (12e session) Pile #7→#11 FUSIONNÉE sur openfisca/openfisca-paraguay (main 90fbfe6, 0.5.0) ; branches distantes et
+      worktrees supprimés. Échecs CI de #9/#10 = job dbnomics (push concurrent refusé), relancés, verts.
+- [x] Modèle : PR #12 (`tbs/forme-anglais`, 0.5.1) FUSIONNÉE (main fef0dda).
+- [ ] Modèle : lien de la Ley 7446/2024 absent dans `tasa_empleador_general.yaml` (SILpy 145203 injoignable d'ici le
+      12e jour ; pas de page BACN trouvée) — ajouter un href vérifié.
+- [ ] Modèle : art. 41 Ley 6380 (IDU « único y definitivo » pour un résident, base de #10) non revérifié en 12e session.
+- [ ] Modèle : aucun agrégat (total des impôts, revenu disponible) ; l'IDU n'est rattaché à rien.
+- [x] App et deploy repointés sur openfisca-paraguay main@fef0dda (0.5.1) : app a38585c (7 tests OK), deploy 03213a7,
+      lab-paraguay redéployé (HTTP 200, 0,13 Go).
 - [ ] Modèle (2026-12-18, 4e session) : `tbs/periodicite-irp-add` FUSIONNÉE en amont (PR #5, puis #6 : origin/main 0.2.3) ;
       branche et worktree locaux supprimés, `main` local avancé (ff). Pile LINÉAIRE de branches locales sur origin/main
       (commits locaux, worktrees `~/projets/openfisca-paraguay-tbs/<nom>`, 16 tests et lint OK au sommet) — à pousser
@@ -268,8 +278,8 @@
       Ernesto la liste des erreurs restantes dans la version 27-03.
 - [ ] Microdonnées : le tableur EPHC trimestriel (personnes, 22-I à 25-III, 157 variables, FEX.2022,
       revenus E01 dont jubilación, Tekoporã, pensión, adulto mayor ; E01 absents en 25-III) est référencé
-      par `~/.config/openfisca-survey-manager/raw_data.ini` à l'emplacement `~/data/paraguay/ephc` :
-      le « doublon » n'est pas à supprimer tant que la configuration n'est pas repointée. Manquent pour
+      par `~/.config/openfisca-survey-manager/raw_data.ini`, repointé le 2026-12-18 vers
+      `~/data/policy-guides-sources/paraguay/corpus/ephc` (ancien doublon supprimé). Manquent pour
       la pauvreté officielle : fichiers annuels INE (REG01, REG02, INGREFAM, lignes de pauvreté) et l'EIGCV.
 
 ## Journal officiel (Gaceta Oficial) — 2026-12-18
@@ -315,8 +325,8 @@
 - [x] (11e session) Guide PUBLIÉ : https://public-policy-guides.github.io/paraguay/ (en, es), workflow Pages multi-book
       optimisé (`[publication] optimiser = true` : sans lui, la recette refuse le polyfill cdnjs des pages à formules),
       clé « CI public-policy-guides/paraguay (lecture) » + secret, Pages actif ; run 50289909441 OK ; verify --url OK.
-- [ ] Portail : PR #6 (`benjello/guide-paraguay`, liens guide en/es + dépôt, « draft »/« borrador ») à fusionner ;
-      textes es à relire. Lien lab à ajouter quand lab-paraguay sera derrière Keycloak.
+- [x] Portail : PR #6 (`benjello/guide-paraguay`, liens guide en/es + dépôt, « draft »/« borrador ») FUSIONNÉE (12e session) ;
+      textes es encore à relire. Lien lab à ajouter quand lab-paraguay sera derrière Keycloak.
 - [x] (11e session) Socle : `gen-es` rebasée sur origin/main 68c327e sans conflit (cb82e7c) + 66a5e55 (doublon de la clé
       `"es"` dans `repere.LIBELLES` retiré — version de main gardée : « por encima de », « Ámbito », « derogación » ;
       docstring de `squelette`). Tests socle 999 OK ; guide : socle-engendrer (1 bloc es : « más de » → « por encima de »),
@@ -346,7 +356,7 @@
 - [ ] Decreto 3139/2024 art. 6 (inscription sans paiement automatique) cité d'après la copie MDS : à relire sur la Gaceta n° 265.
 - [ ] Renvoi « Monetary poverty » (volume cadre, arbitrage B) écrit en clair, sans lien : poser le `@sec-…` quand le chapitre existera.
 - [ ] Tableau des montants Tekoporã 2020 → actuel et date d'effet : après le texte du relèvement de 25 % (PREST-TEK-MANUAL).
-- [ ] Plancher de la pension en guaraníes courants et constants, 2024-2026 (SML × 0,25) : figure à construire après la série `py-sml`.
+- [ ] Plancher de la pension en guaraníes courants et constants, 2024-2026 (SML × 0,25) : figure à construire après la série `py-sml` (versée le 2026-12-18 dans data/series/salaire-minimum.csv, mais SML 2024 non établi sur pièce : bloque l'année 2024 ; IPC requis pour les constants).
 
 ## Fiches de recherche — passe du 2026-12-18 (7e session)
 
@@ -404,5 +414,116 @@
       README) ; `./deployer.sh paraguay` fait : unité active, HTTP 200 sur 10.131.1.2:8813, 0,13 Go.
 - [ ] Lab : demande à Emmanuel (DNS `lab-paraguay.tax-benefit.org`, client Keycloak `lab-paraguay` realm `tax-benefit`,
       rôle `lab-paraguay-lecteur` / groupe `lab-paraguay`, oauth2-proxy → http://10.131.1.2:8813/, vhost comme les autres) ;
-      puis lien lab dans le portail.
+      puis lien lab dans le portail. (12e session) Message rédigé, à envoyer par l'utilisateur. Courriel à Ernesto : attendre
+      le lab derrière Keycloak (sauf délai > 1 semaine).
 - [x] Guide public : correspondance retirée du backlog et de l'historique (10e session), avant le premier push.
+
+## Volumes cadre et marché du travail, lot F (14e session, 2026-12-18)
+
+- [x] Notes documentaires : `docs/notes/marche_travail-note.md` (17 V, 22 V-relais, 8 NV) ;
+      `docs/notes/cadre-pauvrete-note.md` (12 V, 8 V-relais, 8 NV ; addendum : xlsx INE 2024-2025 par aire
+      et lignes 2022-2025 dépouillés). PDF MTESS rangés dans `corpus/mtess/` (PROVENANCE.md, SHA256SUMS).
+- [x] Plan du chapitre macro : `docs/notes/cadre-plan.md`, `cadre-macro-plan.yml`.
+- [x] Rédaction (2026-12-18) : `cadre/_macro.qmd`, `cadre/_pauvrete.qmd`, `marche_travail/_emploi.qmd`,
+      `marche_travail/_salaire_minimum.qmd`, en + es (es traduit à la main par agent : pas de GEMINI_API_KEY) ;
+      glossaire (≈ 30 entrées `provisoire`), manifestes en/es, références fusionnées (91), liens depuis les
+      prestations et l'IPS. `socle-verifier-tout` : BILAN OK ; site re-rendu (en, es).
+- [ ] Relecture humaine des 4 nouveaux chapitres (en) puis es ; figures en TODO (séries à verser : py-ine-ephc-* ;
+      pauvreté faite en 15e session, SML et macro en 16e) ; TODO commentés ≈ 80 au total.
+- [ ] Socle (à reporter en session socle) : après ajout de chapitres au manifeste, `socle-verifier-tout` /
+      `socle-assembler` ne relancent pas `socle-structurer` (« aucune entrée changée ») : les `_quarto.yml` restent
+      périmés et les nouveaux chapitres ne sont pas rendus. Lancer `socle-structurer --manifest structure-<l>.yml
+      --root site` à la main, ou faire suivre le manifeste par l'assemblage.
+- [ ] Socle : la recette refuse « openfisca » même dans les commentaires HTML des .qmd (TODO de chemins locaux) —
+      voulu ? sinon retirer les commentaires du rendu.
+- [x] Chapitre `site/en/cadre/_macro.qmd` rédigé (en) depuis `cadre-macro-plan.yml` et `sources-macro-note.md`.
+      Suites :
+  - [ ] Bibliographe : fusionner `docs/notes/references-a-fusionner-cadre.json` (6 clés) dans `site/en/references.json`
+        (et es) — sans quoi les citations du chapitre restent non résolues.
+  - [ ] Terminologue : notions à créer (SITUFIN, SICO, MEFP 2001, Administración Central, presión tributaria,
+        cotizante activo, jubilado/pensionado, déficit actuarial, Programa Civil/No Civil, DNA, PIB base 2014).
+  - [ ] Inscrire `_macro.qmd` dans `structure-en.yml` / `structure-es.yml` (chapitres de `cadre`) ; tant qu'il n'y est
+        pas, le chapitre n'est pas rendu.
+  - [x] (16e session, 2026-12-18) Données : `data/series/macro.csv` engendré par `reperes_paraguay.releve_macro`
+        (`uv run --with openpyxl …` ; PIB SITUFIN Aux 2003-2025, MEFP 2001 Serie et % PIB pour tributaires, IVA,
+        cotisations, recette et dépense totales, DNIT pression 2009-2020, BESS totaux 7 caisses) ; 5 figures
+        (`fig-macro-pib`, `-presion`, `-presion-dnit`, `-iva`, `-cotizantes`) par `figures_poids.py`, en + es ;
+        tableaux courts gardés ; note DNIT « 2010-2018 restent à saisir » corrigée ; test `test_macro_releve`.
+  - [ ] Restent : SITUFIN 1980-2022 (segment distinct, après explication de la rupture) ; py-dnit-iva (IFP Tabla 2,
+        2022-2025) et py-dnit-irp ; part de l'IVA dans les recettes (valeur calculée).
+  - [ ] **Écart de dénominateur 2025** (trouvé par le test) : dans le classeur MEFP 2001 (mai 2026), les % PIB de 2025
+        impliquent un PIB d'environ 371 830 Mds de PYG, non les 371 033 de SITUFIN 2025-12 (Aux) ; 2003-2024 concordent
+        à 0,01 point. Millésime du PIB à établir sur pièce (BCP / note du MEF) avant d'écrire que tous les ratios ont
+        le PIB de @sec-macro-pib pour dénominateur (vrai jusqu'en 2024 seulement).
+  - [ ] Socle / éditorial : `figures_riches` (22, non bloquant) signale toutes les figures de `figures_poids.py`
+        (onglets « Chart/Data » sans les onglets riches du socle) ; migrer vers `socle.quarto.figure_serie` ou
+        faire reconnaître ce bloc par le contrôle (session socle).
+- [x] Chapitre `site/en/cadre/_pauvrete.qmd` rédigé (en) depuis `cadre-pauvrete-plan.yml` et `cadre-pauvrete-note.md`
+      (ancre `sec-pauvrete`). Suites :
+  - [ ] Bibliographe : fusionner `docs/notes/references-a-fusionner-pauvrete.json` (4 clés : ine-noticia-desigualdad-2025,
+        mef-dee-pobreza-2021, mef-dee-pobreza-2022, banque-mondiale-poverty-equity-brief-paraguay-2023).
+  - [ ] Terminologue : Gini (lien à poser), EPHC, LPT/LPE (ligne totale / extrême), canasta básica de alimentos, brecha /
+        severidad, ingreso per cápita, almuerzo escolar, Comité Técnico Interinstitucional de Pobreza, EIGCV.
+  - [ ] Inscrire `_pauvrete.qmd` dans `structure-en.yml` (après `_macro.qmd`) ; version es.
+  - [ ] Poser `@sec-pauvrete` dans `_pension_universal.qmd` (l. 187-190) — fait par l'utilisateur.
+  - [x] (15e session) Données : pauvreté totale et extrême 2022-2025, national/urbain/rural, versées dans
+        `data/series/pauvrete.csv` (INE 2025, Anexo 1 cuadro 1, pp. 23-24 ; recoupé au xlsx 2024-2025) ; figures
+        `fig-pauvrete-total` et `fig-pauvrete-extreme` engendrées par `reperes_paraguay.figures_poids` (généralisé :
+        `csv`, `prefixe`, tracé « lignes ») et incluses en + es ; extrême 2023 (4,4) confirmé sur tableau (p. 23).
+  - [ ] Données (reste) : lignes py-ine-lpe/lpt-urbana/rural (xlsx lu, valeurs déjà en tableau), effectifs par aire,
+        py-mef-pobreza-total-ancienne-ponderation (relais) ; blocs `_gen/` restants par la même voie (pas ppg-scaffold).
+  - [ ] Documentaliste : série rétropolée 1997-2021 (INE-POBREZA-SERIE-RETRO) ; rapport Gini (INE-GINI-RAPPORT) ; méthode
+        du contrefactuel (PREST-INE-CONTREF) ; IPC général/alimentaire ; −0,5/−0,7 pt vs 0,2 pt (2022) ; ~~extrême 2023~~ (fait) ;
+        définitions brecha/severidad p. 17 ; départements complets ; 2017-2018 et 20,1 (2024 ancienne pondération) ;
+        reporter les deux fiches de la note dans `recherches.md`.
+  - [ ] Monnaie constante : aucun montant du chapitre en guaraníes constants (IPC/déflateur BCP non versé).
+  - [ ] Documentaliste : pages de l'IFP 2025 pour Tabla 17 (PIB PGN 2026) et § 1.2.2 ; page du résumé exécutif du
+        rapport actuariel Caja Fiscal ; rupture SITUFIN 1980-2022 / MEFP 2001 ; dépenses de pensions IPS et Caja Fiscal.
+  - [ ] Fiscalité/_iva : le TODO « IVA en % du PIB — base du PIB à identifier » peut se fermer (base 2014, voir
+        `cadre/_macro`, sec-macro-pib) ; renvoyer à l'annexe PIB.
+- [x] **Tranché le 2026-12-18 (recommandation suivie)** : séries de sécurité sociale gardées dans
+      `data/series/securite-sociale.csv` avec le générateur actuel (`figures_poids.py`) ; les séries nouvelles suivent la même voie.
+- [x] **Tranché le 2026-12-18** : les 8 écarts de terminologie es du volume cadre (casse INE, titres de chapitres) restent
+      tels quels jusqu'à la relecture par un locuteur.
+- [x] Lot F (juriste) : `docs/notes/recherches-lot-f.md`. Suites :
+  - [x] (fait en en+es, citation `decreto3139_2024, art. 6` ; plan YAML non retouché) Pension universelle : « listado de potenciales destinatarios » (Decreto 3139/2024, art. 6, lu sur la Gaceta
+        n° 265) au lieu d'« inscription » dans le plan et le chapitre ; citer la Gaceta (remplace le TODO de la
+        ligne « Decreto 3139/2024 art. 6 » ci-dessus).
+  - [ ] Modèle : `tasa_empleador_general` → art. 17 du Decreto-Ley 1860/1950 modifié (Ley 98/1992) ; la Ley 7446/2024
+        (Gaceta n° 269) crée le 2,5 % additionnel (art. 7, art. 17 bis) et l'affecte au fonds Enfermedad-Maternidad
+        (art. 9, +0,5 point par an) : réponse au « NV bloquant : fondement du 2,5 % ».
+  - [ ] IRP : l'art. 41 de la Ley 6380 (V, BACN) rend l'IDU « único y definitivo » aussi pour le non-résident.
+  - [ ] R.G. 69/2020 : arts. 8 et suivants non lus (PDF DNIT injoignable) ; IVA 8 → 10 % toujours indécidable.
+- [ ] Pauvreté, série 2017-2021 : xlsx INE « Factor Revision 2025 » non archivé (8 essais en 404) → Ernesto / VPN.
+
+## Salaire minimum légal — rédaction (`marche_travail/_salaire_minimum.qmd`, 2026-12-18)
+
+- [x] (réglé 2026-12-18 : art. 10 d'origine lu sur la BACN, « no inferior al 60 % … actividades diversas no especificadas » ; IPS en+es précisé et Ley 6338 citée ; chapitre SML complété) **Divergence art. 10 Ley 5407/2015** : `cotisations_sociales/_ips.qmd` (l. 94) publie « at least 60 % of the
+      general legal minimum wage » [@ley5407_2015, art. 10] ; la note marche_travail le donne NV. Le chapitre SML
+      n'écrit aucun chiffre. Documentaliste : lire l'art. 10 d'origine (fiche TRAV-SML-LEY5407-ART10), puis
+      corriger l'un des deux chapitres.
+- [x] (fusionné 2026-12-18, avec emploi, cadre, pauvreté ; reste : titre IP à vérifier) Bibliographe : fusionner `docs/notes/references-a-fusionner-sml.json` (11 clés) dans `site/en/references.json` ;
+      vérifier le titre de la dépêche IP (`ip_2016_11_28_ley5764`, reconstruit d'après l'URL).
+- [x] (fait, en + es) Architecte/structure : ajouter `_salaire_minimum.qmd` aux `chapitres:` de `marche_travail` dans `structure-en.yml`.
+- [x] (fait, 11 entrées) Terminologue : créer `jornal-minimo`, `conasam`, `actividades-diversas`, `escalafonado` (et `reajuste`,
+      `trabajo-domestico`) ; poser les liens dans le chapitre ensuite.
+- [x] (fait 2026-12-18, 15e session) `py-sml` + jornal : `data/series/salaire-minimum.csv` (montants V du tableau
+      tbl-sml-serie, 2016-2026, lacune 2024) ; `fig-sml-nominal` par `figures_poids.py` (tracé « paliers ») en + es ;
+      test de cohérence avec `dispositifs/salaire_minimum.yml`. Non fait : 2014 et 2024 marqués (aucun montant V).
+- [ ] Données : IPC (INE/BCP) pour `py-sml-constant` ; `py-sml-salaire-moyen-ratio` (RT n° 2 fig. 6).
+- [ ] Documentaliste : fiches TRAV-SML-DECRETS, -CODIGO-1993, -JORNAL-26 ; textes des Decretos 9088/2018, 5561 et
+      5562/2021, 7270/2022, 9584/2023 (montant 2023 dans le décret) ; Res. MTESS 507/2024, 677/2025, 670/2026 ;
+      RT n° 2 fig. 4 ; Ley 7609/2025 art. 157 ; Ley 5115/2013 mod. 6320/2019 ; date de publication Ley 6338/2019 ;
+      exposé des motifs Ley 5764/2016 ; CONASAM ; IPC de juin 2017-2026.
+- [ ] Socle (remarque) : le bloc `etat_du_droit` liste chaque ajustement annuel comme « ce qui s'applique » ; le
+      tableau `reformes` de l'Overview inclut la rupture du régime `domestico` (le plan voulait la seule Ley 5764) —
+      un filtre `regime` sur ces blocs du plan corrigerait.
+- [x] Traductions es du dispositif `salaire_minimum.yml` saisies (étapes, articles, paramètres) avec le plan
+      `marche_travail-salaire_minimum-es-plan.yml` ; chapitres es `_emploi.qmd`, `_salaire_minimum.qmd` traduits (2026-12-18).
+- [ ] Socle : `CeQueCherche.texte` n'est pas traduisible (pas `Traduisible`) — « (title of the law) » reste en anglais
+      dans le tableau es des ruptures SML ; rendre le champ traduisible ou saisir `texte` par langue.
+- [ ] Registre de traduction : `socle-traduire recaler` inscrit le modèle par défaut (gemini-2.5-flash) pour une
+      traduction manuelle (marche_travail, comme cadre) ; colonne `modele` à corriger ou option `--modele manuel`.
+- [ ] Parité es marche_travail : 6 écarts de terminologie non bloquants (casse : « Salario mínimo legal »,
+      « Desocupación », « Índice de precios al consumidor », « Actividades diversas no especificadas », « Ocupación
+      informal » ; « Pobreza monetaria total y extrema » vs titre de chapitre « Pobreza monetaria »).

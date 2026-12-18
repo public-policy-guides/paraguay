@@ -113,7 +113,8 @@ Una persona recibe la pensión al término de seis pasos.
 3. **Inscripción.** Las personas que cumplen las condiciones se inscriben automáticamente en una
    lista de beneficiarios potenciales, que el MDS verifica dentro de los sesenta días
    [@ley7322_2024, art. 5]. Estar en la lista no significa recibir el pago: el decreto reglamentario
-   precisa que la inscripción no conlleva el pago automático [@mds_pension_adultos_mayores, art. 6].
+   dispone que la inclusión en el «listado de potenciales destinatarios» «no implicará el pago
+   automático de la pensión universal» [@decreto3139_2024, art. 6].
 4. **Incorporación gradual.** Las personas de la lista ingresan a la pensión según el presupuesto
    disponible, de mayor a menor edad, con una verificación trimestral [@ley7322_2024, art. 6]. Esta
    [*incorporación gradual*](#g-incorporacion-gradual) tiene un piso legal: al menos 30.000 nuevos
@@ -126,7 +127,7 @@ Una persona recibe la pensión al término de seis pasos.
    sin causa queda sujeto a una pena penal de hasta tres años, y la persona excluida indebidamente
    es reincorporada con los atrasos adeudados [@ley7322_2024, arts. 13-15].
 
-<!-- TODO (documentaliste) Decreto 3139/2024 arts. 4-8, 11-12, 14 non relus sur la Gaceta n° 265 : vérifier l'art. 6 (inscription sans paiement automatique), cité ici d'après la copie MDS -->
+<!-- Decreto 3139/2024 art. 6 relu sur la Gaceta n° 265 (lot F, docs/notes/recherches-lot-f.md). TODO (documentaliste) arts. 4-5, 7-8, 11-12, 14 non relus -->
 
 ::: {.callout-note title="Fórmula: el piso de la pensión universal"}
 

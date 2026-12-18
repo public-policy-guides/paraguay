@@ -1,0 +1,221 @@
+# Plan de l'architecte — « Monetary poverty » (site/en/cadre/_pauvrete.qmd). Fiche : docs/notes/cadre-plan.md,
+# section « Chapitre pauvreté ». Matière : docs/notes/cadre-pauvrete-note.md (statuts V / V-relais / NV / indécidable),
+# addendum compris (xlsx INE 2024-2025 par aire ; lignes 2022-2025). Seuls V et V-relais entrent en prose ; le NV
+# reste en TODO. Type de chapitre : cadre (§ 5 r. 32) — mesure statistique, sans dispositif ni épine de réformes :
+# pas de tableau des ruptures législatives, pas de registre, pas de base législative. Les « ruptures » de ce
+# chapitre sont des ruptures de série (enquête, pondération, revenu imputé), traitées en section propre.
+# Famille unique : étude statistique officielle (enquête de ménages EPHC) ; MEF et Banque mondiale = relais, nommés.
+# Règle de présentation : série homogène 2022-2025 (pondération révisée 2025) au premier plan ; 2019-2022 sur
+# l'ancienne pondération à part, marquées ; 2017-2018 en trou ; aucun raccord.
+# Aucune série au cache : chaque bloc `serie` / `tableau_series` est à verser avant rendu (fiche, tableau des séries).
+# Ancre du chapitre : sec-pauvrete (attendue par le chapitre Pensión Universal, l. 187-190, et backlog l. 357).
+chapitre:
+  titre: Monetary poverty
+  ancre: sec-pauvrete
+  prefixe: pauvrete
+qmd: site/en/cadre/_pauvrete.qmd
+base_legislative: false
+sections:
+- id: vue-ensemble
+  type: en_bref
+  titre: Overview
+  etablit: >-
+    en 2025, 16,0 % de la population (≈ 985 mille personnes) vit sous la ligne de pauvreté totale de l'INE
+    et 2,4 % (≈ 147 mille) sous la ligne de pauvreté extrême ; 13,6 % en zone urbaine, 22,1 % en zone
+    rurale ; la pauvreté totale baisse de 24,5 % (2022) à 16,0 % (2025) sur une série homogène ; le Gini
+    du revenu est de 0,431 (2025) ; sans Tekoporã, Hambre Cero et la pension des personnes âgées, la
+    pauvreté totale aurait été de 19,9 % selon l'INE
+  prose:
+  - >-
+    objet du chapitre en une phrase : la mesure officielle de la pauvreté monétaire (INE, EPHC), ses
+    chiffres et ses limites, à laquelle les chapitres de prestations rapportent leur public ; chapitre de
+    cadre, sans dispositif ni tableau des ruptures
+  - >-
+    trois ou quatre points, le chiffre d'abord : (1) niveau 2025 total et extrême, national, urbain,
+    rural (INE, publié le 27-03-2026) ; (2) la tendance sur la seule série comparable, 2022-2025 ;
+    (3) l'écart rural/urbain (22,1 contre 13,6 %) et entre départements (Concepción 28,7 %, Asunción
+    6,0 %) ; (4) l'effet des trois programmes selon l'INE (19,9 % sans eux), méthode non publiée — le dire
+  - >-
+    encadré de lecture titré « One survey, one comparable series » : pauvreté = revenu par habitant du
+    ménage, net d'impôt, sous le coût d'un panier ; série comparable depuis 2022 seulement ; les années
+    antérieures sur une autre pondération ne se raccordent pas (renvoi #sec-pauvrete-ruptures) ; les
+    taux officiels incluent les transferts dans le revenu
+  - plan du chapitre en une phrase ; renvoi au chapitre macro (#sec-macro) pour les grandeurs budgétaires
+- id: mesure
+  type: autre
+  titre: 'How the INE measures poverty: income against the cost of a basket'
+  etablit: >-
+    méthode de la ligne de pauvreté sur le revenu : est pauvre la personne d'un ménage dont le revenu par
+    habitant (tous revenus, moins l'impôt, déjeuner scolaire imputé) est inférieur au coût de la Canasta
+    Básica de Consumo (LPT) ; pauvre extrême sous le coût de la canasta alimentaire (LPE) ; paniers de
+    l'EIGCV 2011/12, actualisés chaque année par l'IPC du BCP ; deux lignes, urbaine et rurale ; en 2025,
+    LPT 933 108 Gs/mois (urbain) et 681 839 (rural), LPE 412 618 et 376 816
+  prose:
+  - >-
+    l'indicateur et le seuil, dans les mots de l'INE (définition p. 5, citée) : revenu, non consommation ;
+    le panier fixe le seuil ; besoins caloriques et protéiques minimaux, puis part non alimentaire
+  - >-
+    le revenu retenu (p. 6, p. 32) : tous les membres, travail et hors travail, moins l'impôt, divisé par
+    le nombre de résidents habituels hors domestiques logés ; valeurs ramenées à juin ; transferts
+    publics (Tekoporã, pension) inclus : les taux officiels sont nets des transferts
+  - >-
+    les lignes, au premier plan (tableau 2022-2025, quatre colonnes, Gs/personne/mois courants, valeurs
+    du fichier INE) ; une phrase sur l'écart urbain/rural 2025 (LPT +27 %) et l'équivalent journalier
+    (31 104 Gs urbain, communiqué) ; pas de ligne propre à Asunción
+  - >-
+    le champ : national, urbain/rural, 15 départements ; hors Boquerón et Alto Paraguay, communautés
+    indigènes, logements collectifs ; échantillon EPHC de 21 000 ménages ; Comité Técnico
+    Interinstitucional de Pobreza depuis 2009
+  - >-
+    note de lecture (r. 11) : famille enquête de ménages ; lignes en guaraníes courants, non comparables
+    aux seuils internationaux en dollars PPA (pas de seuil Banque mondiale dans ce chapitre)
+  blocs:
+  - type: tableau_series
+    series:
+    - {serie: py-ine-lpe-urbana, libelle: 'Urban, extreme'}
+    - {serie: py-ine-lpt-urbana, libelle: 'Urban, total'}
+    - {serie: py-ine-lpe-rural, libelle: 'Rural, extreme'}
+    - {serie: py-ine-lpt-rural, libelle: 'Rural, total'}
+    legende: 'Monthly poverty lines per person, urban and rural, 2022-2025 (INE, EPHC)'
+    label: tbl-pauvrete-lignes
+    unite: guaraníes per person per month, current prices
+    decimales: 0
+    note: Values rounded to the guaraní, as in the INE file; updated each year by the BCP consumer price index.
+  todo:
+  - (données) verser py-ine-lpe-urbana, py-ine-lpt-urbana, py-ine-lpe-rural, py-ine-lpt-rural (xlsx INE « Pobreza_valores mensuales … EPHC_2022_2025 », Wayback 20261217171516)
+  - (documentaliste) IPC général (p. 5) ou IPC alimentaire (p. 32) pour l'actualisation des lignes — lire l'anexo metodológico complet
+  - (documentaliste) méthode de l'EIGCV 2011/12 (Metodologia_EIG_y_CV.pdf, local, non relu) ; Ley 6670/2020 art. 13 inc. h (non ouverte)
+- id: niveau
+  type: autre
+  titre: 'Poverty from 2022 to 2025: the comparable series'
+  etablit: >-
+    sur la pondération révisée (projections 2025, Censo 2022) : pauvreté totale 24,5 % (2022), 21,6
+    (2023), 19,6 (2024), 16,0 (2025) ; extrême 5,4 ; 4,4 ; 3,7 ; 2,4 ; en 2025, 597 mille pauvres urbains
+    et 388 mille ruraux, mais un taux rural de 22,1 % contre 13,6 % ; baisses 2024-2025 toutes
+    significatives selon l'INE
+  prose:
+  - >-
+    la série nationale 2022-2025, total et extrême (figures) ; la baisse dite en points, sans
+    l'attribuer à une cause (l'INE n'en donne pas dans la pièce lue)
+  - >-
+    urbain et rural, 2024-2025 (tableau : population, pauvres, %, extrêmes, % ; fichier INE) : le taux
+    rural est plus haut, mais les pauvres sont plus nombreux en ville — les deux lectures dans la même
+    phrase
+  - >-
+    les départements, 2025 : extrêmes seulement (Concepción, Caazapá, San Pedro ; Asunción, Central),
+    points cités du communiqué, pas de carte
+  - >-
+    intensité et sévérité 2025 (brecha 26,8 % national, 29,8 rural, 24,9 urbain) : une phrase,
+    définition de l'écart moyen à la ligne
+  blocs:
+  - type: serie
+    serie: py-ine-pobreza-total
+    titre: 'Total monetary poverty, Paraguay, 2022-2025 (% of population; INE, EPHC, weights revised in 2025)'
+    ylabel: '% of population'
+    xlabel: Year
+    label: fig-pauvrete-total
+    ruptures: false
+  - type: serie
+    serie: py-ine-pobreza-extrema
+    titre: 'Extreme monetary poverty, Paraguay, 2022-2025 (% of population; INE, EPHC, weights revised in 2025)'
+    ylabel: '% of population'
+    xlabel: Year
+    label: fig-pauvrete-extreme
+    ruptures: false
+  - type: tableau_series
+    series:
+    - {serie: py-ine-pobreza-total-urbana, libelle: 'Urban, total'}
+    - {serie: py-ine-pobreza-total-rural, libelle: 'Rural, total'}
+    - {serie: py-ine-pobreza-extrema-urbana, libelle: 'Urban, extreme'}
+    - {serie: py-ine-pobreza-extrema-rural, libelle: 'Rural, extreme'}
+    legende: 'Monetary poverty by area, 2024-2025 (INE, EPHC, weights adjusted to the 2022 census)'
+    label: tbl-pauvrete-aire
+    unite: '% of population'
+    decimales: 2
+    note: Excluding the departments of Boquerón and Alto Paraguay. Poverty includes extreme and non-extreme poor.
+  todo:
+  - '(données) verser py-ine-pobreza-total et py-ine-pobreza-extrema 2022-2025 (2024-2025 : xlsx INE par aire ; 2022-2023 : PDF INE 2025, cuadro 2 et graphique 17) ; les séries par aire 2024-2025 et les effectifs (population, pauvres) du même xlsx'
+  - (documentaliste) extrême 2023 (4,4) lu sur le texte d'un graphique — confirmer sur le tableau ; taux urbain/rural de pauvreté totale 2022-2023 non relevés
+  - (documentaliste) incidences départementales 2025 complètes (seuls cinq départements cités) ; pagination imprimée des citations
+- id: ruptures
+  type: autre
+  titre: Breaks in the series and the years before 2022
+  etablit: >-
+    l'INE n'a pas changé de ligne depuis la base 2011/12 ; la série change d'enquête (EPH de fin d'année
+    jusqu'en 2016, EPHC continue depuis 2017), de revenu (2020-2021 : module de revenus supprimé,
+    entretiens téléphoniques), de calendrier (première publication annuelle en 2022) et de pondération
+    (projections révisées et valorisation du déjeuner scolaire, août 2025 : −0,5 à −0,7 pt en 2022-2024) ;
+    sur l'ancienne pondération, 23,5 % (2019), 26,9 % (2020), 26,9 % (2021), 24,7 % (2022), d'après le MEF
+    et la Banque mondiale
+  prose:
+  - >-
+    les quatre ruptures datées, une ligne chacune, avec ce qui change (enquête, revenu, calendrier,
+    pondération) et ce qui ne change pas (la ligne) — tableau court au premier plan, « Breaks in the
+    official poverty series » ; c'est la seule chronologie du chapitre
+  - >-
+    les années 2019-2022 sur l'ancienne pondération, à part (tableau), marquées « earlier weighting, not
+    comparable » ; source relais nommée (MEF, Nota Técnica DEE ; Banque mondiale) ; 2020-2021 signalées
+    pour le revenu incomplet
+  - >-
+    le recouvrement 2022 (24,7 ancienne contre 24,5 révisée) dit comme mesure de l'écart à cette date,
+    sans servir de coefficient de raccord ; 2017-2018 : trou dit en clair ; la série rétropolée de l'INE
+    (1997-2021, poids révisés) existe mais n'a pas été obtenue
+  - >-
+    pas de série longue 1997-2021 tant que le fichier rétropolé n'est pas versé (cette section tient lieu
+    de « longue période » du chapitre)
+  blocs:
+  - type: tableau_series
+    series:
+    - {serie: py-mef-pobreza-total-ancienne-ponderation, libelle: 'Total poverty, earlier weighting'}
+    legende: 'Total monetary poverty on the earlier weighting (2015 population projections), 2019-2022 (INE data as relayed by the MEF and the World Bank)'
+    label: tbl-pauvrete-ancienne
+    unite: '% of population'
+    decimales: 1
+    note: Not comparable with the 2022-2025 series. Income in 2020-2021 was collected without the specific income modules.
+  todo:
+  - '(données) verser py-mef-pobreza-total-ancienne-ponderation (2019-2021 : MEF NT 002/2022 graph. 4 et Banque mondiale avr. 2023 ; 2022 : MEF NT 001/2023), famille « relais », non fusionnée avec py-ine-pobreza-total'
+  - (documentaliste) xlsx INE « Factor Revision 2025 … EPH 1997-98_2021 » (relatif et absolu) — fiche INE-POBREZA-SERIE-RETRO, 8 essais Wayback en 404 ; à demander depuis le Paraguay
+  - (documentaliste) taux 2017-2018 (ancienne pondération) et 2024 sur l'ancienne pondération (20,1, NV) — exclus en l'état
+  - (documentaliste) cohérence de −0,5 à −0,7 pt (p. 12) avec l'écart 2022 de 0,2 pt (24,7/24,5) — relire le tableau p. 12
+- id: inegalites
+  type: autre
+  titre: Income inequality
+  etablit: >-
+    le Gini du revenu, INE : 0,439 (2024), 0,431 (2025) ; le plus élevé à Caaguazú (0,605), le plus bas
+    dans le Central (0,359) ; sur l'ancienne pondération, 0,573 (2002) et 0,431 (2021) d'après le MEF
+  prose:
+  - >-
+    deux points récents, du communiqué INE du 11-05-2026 (le rapport n'est pas lu : le dire) ;
+    départements extrêmes cités ; pas de figure (deux points)
+  - >-
+    le temps long sur l'ancienne pondération, à part, en relais MEF ; avertir que l'égalité 0,431
+    (2021) = 0,431 (2025) est fortuite et ne mesure pas une stabilité
+  - >-
+    le Gini de la Banque mondiale (en points, concept harmonisé) n'est pas cité à côté : une phrase pour
+    dire pourquoi
+  todo:
+  - (documentaliste) rapport INE « Desigualdad de ingresos 2022-2025 » (resumen/312) — fiche INE-GINI-RAPPORT ; Gini 2022-2023, urbain/rural, P90/P10, Palma non lus
+  - (données) figure du Gini 2022-2025 quand la série est lue (py-ine-gini)
+- id: transferts
+  type: autre
+  titre: Social transfers and poverty
+  etablit: >-
+    selon l'INE, sans Tekoporã, Hambre Cero et la pension des personnes âgées, la pauvreté totale aurait
+    été de 19,9 % en 2025 (≈ 239 000 personnes de plus) et l'extrême de 4,8 % (≈ 150 000) ; la pension
+    des personnes âgées pèse 1,5 % du revenu total des ménages et 5,6 % de celui du premier quintile,
+    Tekoporã 1,9 % de ce quintile ; retraites et pensions contributives 9,2 % du revenu total
+  prose:
+  - >-
+    le contrefactuel de l'INE (communiqué du 27-03-2026, cité) : effet des trois programmes ensemble,
+    méthode non publiée dans les pièces lues — la limite dans la même phrase ; pas d'attribution à un
+    programme
+  - >-
+    la part des transferts dans le revenu (cuadros 4-5) : premier quintile d'abord
+  - >-
+    le ciblage : Tekoporã sélectionne par un indice de qualité de vie, non par la ligne de l'INE ; la
+    pension des personnes âgées, ouverte sous condition de pauvreté puis universalisée — renvois en tête
+    (#sec-tekopora, #sec-pension-universal) : le détail y a son domicile
+  todo:
+  - (documentaliste) méthode du contrefactuel INE (19,9 / 4,8) — fiche PREST-INE-CONTREF, reste la méthode
+  - (documentaliste) contrefactuel MEF NT 001/2023 (2022, graph. 6 vs texte « 26,9 %, 2,1 p.p. ») — non réconcilié, exclu en l'état
+  - (documentaliste) xls INE « Población de 60 y más años … pobreza 2022-2025 » non archivé ; étude officielle du ciblage (Banque mondiale Poverty and Equity Assessment 2003-2022, non ouvert)

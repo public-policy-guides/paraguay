@@ -110,3 +110,32 @@ déclarée indécidable depuis ce poste ; case vide = partielle, la suite est da
 7. Wayback : `web/2026id_/<URL>` passe quand `web/2026/<URL>` renvoie 429.
 8. MEF : loi de budget en OCR (`/sites/default/files/AAAA-MM/LEY_NNNN_PGN_AAAA_OCR.pdf`), IFP
    (`/sites/default/files/AAAA-MM/IFP_AAAA.pdf`) avec couche texte ; page `mef.gov.py/es/marco-legal/ley-de-presupuesto`.
+
+## Cadre macro (`cadre/_macro`)
+
+- [ ] **macro-comptes-apu** — Comptes des administrations publiques par secteur institutionnel (BCP) : non repérés.
+  Où : bcp.gov.py (HTTP 403, défi Cloudflare, 2026-12-18), instantanés Wayback des pages « cuentas nacionales
+  anuales », « serie histórica del PIB base 2014 », « anexo estadístico » (fichiers 404). Couverture : aucune lecture
+  directe ; PIB connu par relais MEF (situfin-2025-12, onglet Aux). Prochaine requête : navigateur passant le défi
+  Cloudflare ; à défaut, IFP Tabla 3 (Gobierno General, MEF). Voir `docs/notes/sources-macro-note.md`, fiche
+  `recherche-sources-macro-2026-12-18`.
+- [ ] **macro-ips-comptes** — Recettes, dépenses de pensions et étude actuarielle de l'IPS. Où : ips.gov.py,
+  portal.ips.gov.py (code 000, 2026-12-18) ; Wayback `transpariencia.php?t=89` (Memoria 2025 listée, PDF non archivés) ;
+  étude actuarielle `…/1644341208.pdf` tronquée à 5 Mo. Couverture : effectifs seulement (MTESS, BESS 2025).
+  Prochaine requête : Memoria anual 2025, estados financieros, depuis un autre réseau. Même note.
+
+
+## Salaire minimum légal (`marche_travail/_salaire_minimum`, rédacteur, 2026-12-18)
+
+- [ ] **TRAV-SML-DECRETS** — Décrets du SML de mars 2014, novembre 2016, juillet 2017 et Decreto 1909/2024 ;
+  texte postérieur à juin 2026. Où : Gaceta (`buscarContenidos` tipo 1219, année ; `reperes-py-gaceta trouver`),
+  BACN. Requêtes lancées le 18-12-2026 : web par montant et numéro ; `trouver … 1909 2024` : aucun décret.
+  Couverture : catalogue Gaceta au 18-12-2026. Non lus : fascicules nov.-déc. 2016, 28-06→03-07-2017,
+  17-06→20-06-2024. Prochaine requête : fascicules par date. Note : `marche_travail-note.md` § 6.
+- [ ] **TRAV-SML-CODIGO-1993** — Texte d'origine des arts. 255-256 du Código del Trabajo (Ley 213/1993).
+  Où : BACN, Gaceta 1993, édition officielle du Código. Aucune requête lancée (note § 1.1 : NV).
+- [ ] **TRAV-SML-JORNAL-26** — Article du Código del Trabajo fixant le jornal (mensuel / 26). Où : Código del
+  Trabajo (édition officielle). Aucune requête lancée (note § 1.2 : règle NV, rapport vérifié par calcul).
+- [ ] **TRAV-SML-LEY5407-ART10** — Texte d'origine de l'art. 10 de la Ley 5407/2015 (minimum des domestiques
+  avant 2019). Où : Gaceta n° 195 du 13-10-2015 (`getDocumento/29931`, clé `ley5407_2015`), BACN 4392.
+  Divergence : le chapitre IPS (`cotisations_sociales/_ips.qmd`) publie « 60 % » ; la note marche_travail : NV.

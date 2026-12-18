@@ -1,0 +1,220 @@
+[
+ {
+  "id": "ley5764_2016",
+  "type": "legislation",
+  "title": "Ley N° 5764 que modifica el artículo 255 de la Ley N° 213/93 «Que establece el Código del Trabajo» y deroga el artículo 256 del mismo",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "5764",
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     11,
+     28
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/8310/ley-n-5764-modifica-el-articulo-255-de-la-ley-n-21393-que-establece-el-codigo-del-trabajo-y-deroga-el-articulo-256-del-mismo",
+  "note": "Promulgación 28-11-2016; publicación 29-11-2016 (BACN). Texto HTML leído (V)."
+ },
+ {
+  "id": "ley6338_2019",
+  "type": "legislation",
+  "title": "Ley N° 6338 que modifica el artículo 10 de la Ley N° 5407/15 «Del trabajo doméstico»",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "6338",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     7,
+     1
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/8840/ley-n-6338-modifica-el-articulo-10-de-la-ley-n-540715-",
+  "note": "Promulgación 01-07-2019; publicación 07-07-2019 (BACN) o Gaceta N° 123 del 02-07-2019 (copia CSJ): por resolver. Texto del art. 10 nuevo leído (V)."
+ },
+ {
+  "id": "decreto9088_2018",
+  "type": "legislation",
+  "title": "Decreto N° 9088 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado",
+  "authority": "Poder Ejecutivo",
+  "number": "9088",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     6,
+     22
+    ]
+   ]
+  },
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "119",
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/55291",
+  "note": "Gaceta N° 119 del 27-06-2018. Existencia e intitulado según el catálogo de la Gaceta Oficial (18-12-2026); texto no leído."
+ },
+ {
+  "id": "decreto2046_2019",
+  "type": "legislation",
+  "title": "Decreto N° 2046 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado",
+  "authority": "Poder Ejecutivo",
+  "number": "2046",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     6,
+     28
+    ]
+   ]
+  },
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "125",
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/59700",
+  "note": "Gaceta N° 125 del 04-07-2019. Art. 1 leído en extracto (reajuste de 3,8 % a partir del 1 de julio)."
+ },
+ {
+  "id": "decreto5561_2021",
+  "type": "legislation",
+  "title": "Decreto N° 5561 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado",
+  "authority": "Poder Ejecutivo",
+  "number": "5561",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     6,
+     25
+    ]
+   ]
+  },
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "130",
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/69355",
+  "note": "Gaceta N° 130 del 30-06-2021. Rectificado parcialmente por el Decreto N° 5562/2021 (misma Gaceta). Texto no leído."
+ },
+ {
+  "id": "decreto7270_2022",
+  "type": "legislation",
+  "title": "Decreto N° 7270 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado",
+  "authority": "Poder Ejecutivo",
+  "number": "7270",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     6,
+     21
+    ]
+   ]
+  },
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "120",
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/74897",
+  "note": "Gaceta N° 120 del 22-06-2022. Existencia e intitulado según el catálogo; art. 1 leído solo en un relevo (impuestospy)."
+ },
+ {
+  "id": "decreto9584_2023",
+  "type": "legislation",
+  "title": "Decreto N° 9584 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado",
+  "authority": "Poder Ejecutivo",
+  "number": "9584",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     29
+    ]
+   ]
+  },
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "124",
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/83808",
+  "note": "Gaceta N° 124 del 30-06-2023. Existencia e intitulado según el catálogo; texto no leído."
+ },
+ {
+  "id": "mtess_sml_historial_oficio",
+  "type": "report",
+  "title": "Historial de variación del Salario Mínimo (Oficio de la Dirección del Trabajo)",
+  "author": [
+   {
+    "literal": "Ministerio de Trabajo, Empleo y Seguridad Social"
+   }
+  ],
+  "language": "es",
+  "URL": "https://informacionpublica.paraguay.gov.py/public/506462-HistorialdeSalarioyJornalMinimopdf-HistorialdeSalarioyJornalMinimo.pdf",
+  "note": "1 p. (imagen), firmada por la Directora de Trabajo; noviembre de 2016 a julio de 2022, sin línea para 2020; fecha del documento no relevada. Copia: corpus/mtess/HistorialdeSalarioyJornalMinimo.pdf."
+ },
+ {
+  "id": "mtess_reporte_tecnico_2_2024",
+  "type": "report",
+  "title": "Salario mínimo legal en Paraguay: normativa, evolución y cobertura",
+  "collection-title": "Reporte Técnico",
+  "number": "2",
+  "author": [
+   {
+    "literal": "Ministerio de Trabajo, Empleo y Seguridad Social, Dirección del Observatorio Laboral"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     6
+    ]
+   ]
+  },
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.mtess.gov.py/wp-content/uploads/2025/11/documentos_dol/ReporteTecnicoNro_2-SalarioM%C3%ADnimoLegalenParaguay_Normativa,evoluci%C3%B3nycobertura.pdf",
+  "note": "10 p.; EPHC 2023 (microdatos INE); sha256 ba904115b430c9cd146f08fded8be18cd63b63bda313d1796653e5cecc584e3a. Copia: corpus/mtess/ReporteTecnicoNro_2-SalarioMinimoLegal.pdf."
+ },
+ {
+  "id": "mtess_sml_evolucion_2023",
+  "type": "report",
+  "title": "Salario Mínimo en Paraguay: Evolución, escenario de actualización, cobertura legal, nivel de cumplimiento y suficiencia",
+  "author": [
+   {
+    "literal": "Ministerio de Trabajo, Empleo y Seguridad Social, Dirección de Observatorio Laboral"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.mtess.gov.py/wp-content/uploads/2025/11/documentos_dol/SalarioM%C3%ADnimoenParaguay.A%C3%B1o2022.pdf",
+  "note": "Presentación, 18 p.; gráfico de evolución 2008-2023 con variaciones acumuladas por período (p. 3). Fecha: metadatos del PDF (junio de 2023); nombre del archivo «Año2022». Copia: corpus/mtess/SalarioMinimoenParaguay.Anio2022.pdf."
+ },
+ {
+  "id": "ip_2016_11_28_ley5764",
+  "type": "article-newspaper",
+  "title": "Ejecutivo promulga ley que modifica política salarial",
+  "container-title": "Agencia de Información Paraguaya (IP)",
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     11,
+     28
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.ip.gov.py/ip/2016/11/28/ejecutivo-promulga-ley-que-modifica-politica-salarial/",
+  "note": "Título reconstruido a partir de la URL: verificar. Cita al ministro de Trabajo sobre el decreto reglamentario (1.964.507)."
+ }
+]

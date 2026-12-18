@@ -35,6 +35,8 @@ parties:
     resume: ''
     chapitres:
     - index.qmd
+    - _macro.qmd
+    - _pauvrete.qmd
     annexes:
     - _glossaire.qmd
 - titre: II. Income from work and activity
@@ -46,6 +48,8 @@ parties:
     resume: ''
     chapitres:
     - index.qmd
+    - _emploi.qmd
+    - _salaire_minimum.qmd
     annexes:
     - _glossaire.qmd
 - titre: III. Taxes, contributions and benefits

@@ -1,0 +1,161 @@
+# Employment and informality: what the surveys measure {#sec-emploi}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte (docs/notes/marche_travail-emploi-plan.yml). Le rédacteur ne remplit que les marqueurs PROSE. -->
+
+<!-- Figures : aucune série n'est encore au cache (data/seriescache/ absent). Les deux cellules de figure du squelette (fig-emploi-chomage, fig-emploi-informalite) sont remplacées par des TODO (données) qui nomment la série ; elles se rétablissent par ppg-scaffold une fois les séries versées. En attendant, les points publiés sont donnés en tableaux courts. -->
+
+```{python}
+#| echo: false
+from socle import dispositif
+from socle.quarto import racine
+```
+
+## Overview {#sec-emploi-vue-ensemble}
+
+This chapter sets out, for this volume and for the guide as a whole, what the words of the labour market cover — employed, [unemployed](#g-desocupacion), wage earner, [informal worker](#g-ocupacion-informal) — and the orders of magnitude attached to them in Paraguay. It is a framework chapter: it presents no scheme and no reform, and therefore has no table of breaks. All the figures it uses come from household surveys. In the fourth quarter of 2025, according to the continuous household survey of the National Institute of Statistics (Instituto Nacional de Estadística, INE), 3,419,032 persons aged 15 and over made up the [labour force](#g-fuerza-de-trabajo), 73.4 % of the population of that age; 3,297,188 of them were employed, an employment rate of 70.8 %, and 121,844 were unemployed, an unemployment rate of 3.6 % against 4.5 % a year earlier; [time-related underemployment](#g-subocupacion) stood at 3.5 % [@ine-ephc-t4-2025-mercado-laboral]. Over the year 2025, 60.1 % of persons employed outside agriculture held an informal job, as the INE defines it [@ine-ocupacion-informal-2025]. Informality, however, is measured in more than one way, and the figures of this chapter belong to more than one family.
+
+Four points summarise these magnitudes.
+
+- **Low unemployment and a high employment rate.** In the fourth quarter of 2025, 3.6 % of the labour force was unemployed and 70.8 % of the population aged 15 and over was employed (@sec-emploi-emploi-chomage) [@ine-ephc-t4-2025-mercado-laboral].
+- **Informal employment is the majority.** In 2025, 60.1 % of persons employed outside agriculture were informal; the share reached 62.5 % among women, 89.4 % among those aged 15 to 19, and about nine in ten among domestic workers (@sec-emploi-informalite) [@ine-ocupacion-informal-2025].
+- **Most wage earners contribute to no pension fund.** In 2023, 58.3 % of wage earners, about 966,000 persons, paid contributions to no pension fund, according to the Ministry of Labour, Employment and Social Security (MTESS), working on the survey's microdata (@sec-emploi-salaries-cotisants) [@mtess_reporte_tecnico_2_2024, p. 6].
+- **These figures come from a survey, not from the records of the social insurance institute.** The number of persons who contribute to the [IPS](#g-ips) is a different figure, from a different family, as the box below explains.
+
+::: {.callout-note title="Two families of figures, kept apart"}
+The guide distinguishes figures by their origin, not by the institution that publishes them.
+
+**Survey figures** come from the INE's continuous household survey (*Encuesta Permanente de Hogares Continua*, [EPHC](#g-ephc)). They estimate, from a sample of households, how many persons work, look for work or are informal. The INE publishes its own indicators; the MTESS, through its Labour Observatory (*Observatorio Laboral*), produces others from the same microdata, each with its own definition. Thus the MTESS calls a wage earner informal when he or she contributes to no pension fund [@mtess_reporte_tecnico_2_2024, p. 6], while the INE's definition of informal employment also covers independent workers (@sec-emploi-informalite).
+
+**Administrative records** count persons registered with an institution: the [active contributors](#g-cotizante-activo) of the IPS, or those of the seven public pension funds gathered by the MTESS in its *Boletín Estadístico de Seguridad Social* [@mtess_bess_2025, p. 14].
+
+The two families answer different questions and are never combined. In particular, the share of wage earners who contribute is not obtained by dividing the number of IPS contributors by the number of wage earners estimated by the survey: the two counts do not cover the same persons, at the same date, with the same rules.
+:::
+
+The chapter first sets out how the survey measures employment (@sec-emploi-definitions), then the levels of employment, unemployment and underemployment (@sec-emploi-emploi-chomage), the three measures of informality (@sec-emploi-informalite), and what is known of wage earners' contributions to social insurance (@sec-emploi-salaries-cotisants); it closes on the long period (@sec-emploi-longue-periode). The next chapter of this volume presents the legal minimum wage (@sec-sml).
+
+## Measuring employment: the household survey and its definitions {#sec-emploi-definitions}
+
+The labour-market indicators used in this guide are those of the EPHC, the quarterly household survey conducted by the INE. The survey covers the population aged 15 and over, to which all its rates relate [@ine-ephc-t4-2025-mercado-laboral]. Its vocabulary is the INE's, in Spanish. The labour force (*fuerza de trabajo*) gathers the employed (*ocupados*) and the unemployed; unemployment is called *desocupación*; and the survey separately measures time-related underemployment (*subocupación por insuficiencia de tiempo de trabajo*) [@ine-ephc-t4-2025-mercado-laboral]. The employment rate relates the employed to the whole population aged 15 and over; the unemployment rate relates the unemployed to the labour force.
+
+<!-- TODO (documentaliste) définitions INE de l'occupé, du chômeur, du sous-emploi (questionnaire EPHC T3 2025 et dictionnaire des variables, copies locales indiquées au backlog « Matière première ») -->
+
+The precise criteria by which the INE classifies a person — the reference week, what counts as an active search for work, the threshold of hours below which an employed person is underemployed — are not set out here: they remain to be read in the survey's documentation.
+
+For its annual poverty estimates, the INE has recalibrated the survey's weights to new population projections derived from the 2022 census (see the chapter [Monetary poverty](../cadre/_pauvrete.html#sec-pauvrete)); whether the quarterly labour-market series are affected is not established.
+
+<!-- TODO (documentaliste) effet de la révision des projections (Censo 2022) sur les séries EPHC du marché du travail -->
+
+## Employment, unemployment and underemployment {#sec-emploi-emploi-chomage}
+
+The fourth quarter of 2025 is the latest quarter presented here. That quarter, the labour force numbered 3,419,032 persons, 73.4 % of the population aged 15 and over. The number of employed persons reached 3,297,188, an employment rate of 70.8 %, 1.7 points higher than in the fourth quarter of 2024, a rise that the INE describes as “estadísticamente significativo”. The unemployed numbered 121,844, or 3.6 % of the labour force, against 4.5 % in the fourth quarter of 2024. Time-related underemployment concerned about 118,191 persons, a rate of 3.5 % (@tbl-emploi-t4) [@ine-ephc-t4-2025-mercado-laboral].
+
+| Indicator | Q4 2024 | Q4 2025 |
+|---|---:|---:|
+| Labour force<br>(persons) | — | 3,419,032 |
+| Labour force<br>(% of the population aged 15 and over) | — | 73.4 |
+| Employed persons<br>(persons) | — | 3,297,188 |
+| Employment rate<br>(% of the population aged 15 and over) | — | 70.8 |
+| Unemployed persons<br>(persons) | — | 121,844 |
+| Unemployment rate<br>(% of the labour force) | 4.5 | 3.6 |
+| Time-related underemployment<br>(persons) | — | 118,191 |
+| Time-related underemployment<br>(rate, %) | — | 3.5 |
+
+: Labour force, employment, unemployment and underemployment, population aged 15 and over, Paraguay, fourth quarter of 2024 and 2025 (persons and %, INE, EPHC) {#tbl-emploi-t4 .striped}
+
+Source: Instituto Nacional de Estadística, release on the EPHC for the fourth quarter of 2025 [@ine-ephc-t4-2025-mercado-laboral].
+
+Note: survey family (INE, continuous household survey, quarterly). A dash marks a value not read in the source for that quarter; the INE gives the change in the employment rate between the two quarters, +1.7 points. The number of underemployed persons is given by the INE as an approximate value.
+
+<!-- TODO (données) figure fig-emploi-chomage — « Unemployment rate, population aged 15 and over, Paraguay, by quarter (%, INE, EPHC) » : série py-ine-ephc-tasa-desocupacion à verser au cache ; rétablir la cellule par ppg-scaffold ; note de lecture : famille enquête (INE, EPHC trimestrielle), % de la force de travail, population de 15 ans et plus -->
+
+<!-- TODO (données) verser py-ine-ephc-tasa-desocupacion, py-ine-ephc-tasa-ocupacion, py-ine-ephc-subocupacion (tableur EPHC 22-I à 25-III, copie locale indiquée au backlog, puis notices INE) -->
+
+Two quarters a year apart do not make a series. The quarterly path of unemployment and employment since the survey became continuous will be shown here once the INE's quarterly tables are collected; until then, the figures above describe one quarter only, compared with the same quarter of the previous year.
+
+<!-- TODO (documentaliste) notice INE 3102 (T3 2026) et résumé EPHC 3er trimestre 2026 : taux d'activité, d'occupation, chômage, sous-emploi (Wayback en échec ; rejouer sous VPN) ; valeurs T3 2025 (notice 2668, extrait seulement) et T3 2026 (presse) à ne publier qu'après lecture de la page INE -->
+
+<!-- TODO (documentaliste) série annuelle EPHC 2022-2025 des mêmes indicateurs -->
+
+## Informality: three measures, not to be confused {#sec-emploi-informalite}
+
+Informality has no single measure in Paraguay. The INE publishes an annual measure and a quarterly measure of informal employment outside agriculture; the MTESS publishes, for wage earners alone, a measure based on contributions to a pension fund. This section presents the INE's definition, then the three measures side by side, then who is informal according to the INE's annual measure.
+
+### The INE's definition of informal employment {#sec-emploi-informalite-definition}
+
+The INE defines informal workers as follows: “son ocupados informales los trabajadores independientes, que no están inscriptos en el Registro Único de Contribuyentes (RUC) de la Dirección Nacional de Ingresos Tributarios (DNIT) y los dependientes, que no aportan a un sistema de jubilación o pensión” [@ine-ocupacion-informal-2025]. In other words, an independent worker is informal when he or she is not registered in the taxpayer register ([*Registro Único de Contribuyentes*, RUC](#g-ruc)) kept by the tax administration, the [DNIT](#g-dnit); a dependent worker is informal when he or she pays contributions to no retirement or pension scheme. The INE states that it built this definition from the recommendations of the International Labour Organization (ILO), “adaptándolas a la realidad” of the country [@ine-ocupacion-informal-2025].
+
+The definition therefore rests on two different criteria: a tax registration for the self-employed, a contribution to old-age insurance for employees. It records whether a worker is registered or protected, not the size of the business or the conditions of work. The measure covers employment outside agriculture (*no agropecuaria*): agricultural work lies outside its scope.
+
+### Three measures side by side {#sec-emploi-informalite-mesures}
+
+The three measures differ by their period, their population and their criterion, and they are not linked to one another in this guide (@tbl-emploi-mesures).
+
+The first is the INE's **annual** measure of informal employment outside agriculture, presented in its publication *Ocupación Informal 2022 y 2025*. In 2025, 60.1 % of persons employed outside agriculture were informal, about 1,663,000 persons [@ine-ocupacion-informal-2025].
+
+The second is the INE's **quarterly** rate of informal employment outside agriculture, which follows the same scope with the quarter as its period. Its values are not presented in this guide. The annual rate for 2025 and the quarterly rate for the third quarter of 2025 differ; the reason for the gap between an annual and a quarterly measure of the same scope is not established, and the two are not combined.
+
+<!-- TODO (documentaliste) série trimestrielle INE de l'informalité non agricole (T3 2023, T3 2025, T3 2026 connus par la presse seulement : Hoy 30-10-2026, Revista PLUS 02-11-2026) ; raison de l'écart entre l'annuelle 2025 et la trimestrielle T3 2025 -->
+
+The third is that of the MTESS, which works on the EPHC microdata for wage earners only and measures formality “en términos del aporte a una caja de jubilación”: a wage earner who contributes to no pension fund, whatever the fund, is informal. In 2023, 58.3 % of wage earners were informal in this sense, about 966,000 workers [@mtess_reporte_tecnico_2_2024, p. 6]. This measure covers wage earners only and leaves out the self-employed; it is not comparable with the INE's rates.
+
+| Measure | Producer | Population | Criterion of informality | Period | Value |
+|---|---|---|---|---|---:|
+| Informal employment outside agriculture, annual | INE | employed persons outside agriculture | self-employed: no RUC registration; employees: no contribution to a pension scheme | 2025 | 60.1 % |
+| Informal employment outside agriculture, quarterly | INE | employed persons outside agriculture | same definition | quarter | — |
+| Informal wage earners | MTESS, from EPHC microdata | wage earners | no contribution to any pension fund | 2023 | 58.3 % |
+
+: Three measures of informality, Paraguay (% of the population covered) {#tbl-emploi-mesures .striped}
+
+Source: INE, release on *Ocupación Informal 2022 y 2025* [@ine-ocupacion-informal-2025]; MTESS, *Reporte Técnico N° 2* [@mtess_reporte_tecnico_2_2024, p. 6].
+
+Note: survey family; the three measures are estimated from the EPHC. A dash marks a value not read on a page of the INE. The rows are not linked: they differ by period, population and criterion.
+
+<!-- TODO (données) figure fig-emploi-informalite — « Informal employment outside agriculture, Paraguay, 2022 and 2025 (% of non-agricultural employment, INE definition) » : série py-ine-informalidad-no-agropecuaria-anual à verser au cache (valeur 2022 à lire dans la publication INE) ; rétablir la cellule par ppg-scaffold ; note de lecture : famille enquête, définition INE (RUC / cotisation), champ non agricole -->
+
+<!-- TODO (documentaliste) publication INE « Ocupación informal 2022 y 2025 » (PDF) : valeur 2022, méthode, intervalle de confiance, définition RUC/cotisation -->
+
+<!-- TODO (documentaliste) MTESS, Observatorio Laboral, informalité des 15-29 ans (2022, 2025) et Informe de Gestión 2025 : PDF non ouverts -->
+
+### Who is informal in 2025 {#sec-emploi-informalite-qui}
+
+According to the INE's annual measure, informality in 2025 was more frequent among women (62.5 %) than among men (58.2 %), and highest at both ends of working life: 89.4 % among those aged 15 to 19 and 79.4 % among those aged 65 and over. About nine domestic workers in ten and eight independent workers in ten were informal. Informality is also lower at higher incomes: it concerned 79.8 % of those who earned less than one [legal minimum wage](#g-sml), and 26.2 % of those who earned three minimum wages or more (@tbl-emploi-qui) [@ine-ocupacion-informal-2025].
+
+| Group | Informal employment<br>(% of employed persons outside agriculture in the group) |
+|---|---:|
+| Women | 62.5 |
+| Men | 58.2 |
+| Aged 15 to 19 | 89.4 |
+| Aged 65 and over | 79.4 |
+| Domestic workers | about 90 |
+| Independent workers | about 80 |
+| Earning less than one minimum wage | 79.8 |
+| Earning three minimum wages or more | 26.2 |
+| **All employed persons outside agriculture** | **60.1** |
+
+: Informal employment outside agriculture by sex, age, occupational category and income, Paraguay, 2025 (%, INE definition) {#tbl-emploi-qui .striped}
+
+Source: Instituto Nacional de Estadística, release on *Ocupación Informal 2022 y 2025* [@ine-ocupacion-informal-2025].
+
+Note: survey family (INE, EPHC, annual). For domestic and independent workers, the INE gives the share as “nine in ten” and “eight in ten”. Income is expressed as a multiple of the legal minimum wage, as published by the INE; the minimum wage is presented in @sec-sml.
+
+## Wage earners and contributions to social insurance {#sec-emploi-salaries-cotisants}
+
+The contributions paid to the social insurance institute and the number of its contributors are presented in the Contributions volume ([Social insurance contributions (IPS)](../cotisations_sociales/_ips.html#sec-ips-aportes)). This section only sets out what the survey says about wage earners' contributions, and why the two counts are kept apart.
+
+The survey and the administrative records answer two different questions. The survey estimates how many wage earners there are and whether they contribute: in 2023, out of 2,878,716 employed persons, 1,657,982 were wage earners, 57.6 % of the total [@mtess_reporte_tecnico_2_2024, p. 5], and 58.3 % of these wage earners contributed to no pension fund [@mtess_reporte_tecnico_2_2024, p. 6]. The records count persons for whom a contribution was declared: the IPS counted 557,564 [active contributors](#g-cotizante-activo) in December 2020 and 799,664 in December 2024, according to the statistical bulletin of the MTESS [@mtess_bess_2025, p. 14].
+
+<!-- TODO (documentaliste) RT n° 2 relu (p. 6) : le rapport publie 58,3 % de salariés informels (≈ 966 000) et, à la page 6, 41,5 % (604 164) comme part des salariés payés sous le SML — il ne publie pas la part des salariés cotisants. Le « 41,5 % de salariés non informels » de la note (§ 3) est une erreur de lecture ; le complément (41,7 %) n'est pas un chiffre publié et n'est pas écrit ici. -->
+
+The survey thus gives the share of wage earners who contribute only indirectly, through the share who do not: a contribution here means a contribution to any pension fund, not only to the IPS. The share of wage earners covered by the IPS, by contrast, is not computed here by dividing the IPS's contributors by the survey's wage earners: such a ratio would require a concordance between the two counts — scope, reference month, persons holding several jobs — which is not available.
+
+<!-- TODO (données) tableau salariés EPHC / cotisants IPS avec note de concordance (champ, mois de référence, pluriactivité) ; Anuario IPS 2025 -->
+
+<!-- TODO (documentaliste) base légale de l'affiliation obligatoire des salariés (Ley 98/1992, Código del Trabajo) : reprendre du volume Contributions, pas de nouveau récit -->
+
+<!-- TODO (documentaliste) relais presse 2026 sur les cotisants IPS (ABC 11-04-2026 et 16-05-2026, « Régimen General », actifs du mois) : concept différent du BESS (stock de décembre) ; non publiés -->
+
+## Over the long period {#sec-emploi-longue-periode}
+
+The labour-market figures of this chapter cover 2023 to 2025 only (@sec-emploi-emploi-chomage, @sec-emploi-informalite). No longer series is presented: neither the EPHC before 2022, nor the series that international organisations compile with their own methods. Each will be given its own subsection, by family and by source — the INE's survey on the one hand, external reports such as those of the ILO on the other — once the series are collected and their breaks of method documented.
+
+<!-- TODO (documentaliste) ILOSTAT (profil PRY), CEPALSTAT, BCP : séries d'emploi et de chômage, ruptures de méthode de l'EPHC (passage à l'enquête continue) -->

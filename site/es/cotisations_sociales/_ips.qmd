@@ -247,8 +247,10 @@ vuelve a él, paso a paso.
 
 La Ley N° 5407, «del trabajo doméstico», publicada en la Gaceta Oficial el [13 de octubre de
 2015]{.insecable}, es una ley general sobre el trabajo doméstico, cuyo objeto se enuncia únicamente
-en su título [@ley5407_2015]. Entre otras cosas, garantiza a los trabajadores domésticos un salario
-mínimo de al menos el 60 % del salario mínimo legal general [@ley5407_2015, art. 10].
+en su título [@ley5407_2015]. Entre otras cosas, fijó el salario mínimo del trabajo doméstico en no menos del
+60 % del salario mínimo legal para *actividades diversas no especificadas* [@ley5407_2015, art. 10];
+la Ley 6338/2019 suprimió luego esa reducción y los incorporó al salario mínimo de esas actividades
+[@ley6338_2019, art. 1] (véase [el capítulo sobre el salario mínimo](../marche_travail/_salaire_minimum.html#sec-sml)).
 
 En materia de seguridad social, la ley reemplaza un régimen separado por el régimen común. Antes de
 2015, los trabajadores domésticos aportaban según los incisos e) y h) del artículo 17 de la carta

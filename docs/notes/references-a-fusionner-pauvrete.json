@@ -1,0 +1,81 @@
+[
+ {
+  "id": "ine-noticia-desigualdad-2025",
+  "type": "webpage",
+  "title": "El INE presenta el análisis sobre la desigualdad de ingresos en Paraguay (2022-2025)",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     11
+    ]
+   ]
+  },
+  "URL": "https://www.ine.gov.py/noticias/2869/el-ine-presenta-el-analisis-sobre-la-desigualdad-de-ingresos-en-paraguay",
+  "note": "Lu via Wayback (20260815163835). Rapport complet : https://www.ine.gov.py/resumen/312/desigualdad-de-ingresos-2022-al-2025 (non ouvert)."
+ },
+ {
+  "id": "mef-dee-pobreza-2021",
+  "type": "report",
+  "title": "Nota Técnica DEE N° 002/2022 — Paraguay: resultados de pobreza 2021",
+  "author": [
+   {
+    "literal": "Ministerio de Economía y Finanzas, Dirección de Estudios Económicos"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "URL": "https://www.mef.gov.py/sites/default/files/2025-07/NT_002_PARAGUAY_RESULTADOS_DE_POBREZA_2021.pdf",
+  "note": "Relais : reprend INE (EPHC), ancienne pondération. Copie corpus/mef/."
+ },
+ {
+  "id": "mef-dee-pobreza-2022",
+  "type": "report",
+  "title": "Nota Técnica DEE N° 001/2023 — Paraguay: resultados de pobreza 2022",
+  "author": [
+   {
+    "literal": "Ministerio de Economía y Finanzas, Dirección de Estudios Económicos"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "URL": "https://www.mef.gov.py/sites/default/files/2025-07/NT_001_Pobreza_2022_vf_vf.pdf",
+  "note": "Étude du MEF sur données INE ; effet des transferts (graph. 6-7). Copie corpus/mef/."
+ },
+ {
+  "id": "banque-mondiale-poverty-equity-brief-paraguay-2023",
+  "type": "report",
+  "title": "Poverty & Equity Brief — Paraguay",
+  "author": [
+   {
+    "literal": "World Bank"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     4
+    ]
+   ]
+  },
+  "URL": "https://databankfiles.worldbank.org/public/ddpext_download/poverty/987B9C90-CB9F-4D93-AE8C-750588BF00QA/current/Global_POVEQ_PRY.pdf",
+  "note": "Source non nationale, recoupement seulement (statut annonce)."
+ }
+]

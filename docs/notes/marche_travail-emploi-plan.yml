@@ -1,0 +1,159 @@
+# Plan de l'architecte — « Employment and informality: what the surveys measure »
+# (site/en/marche_travail/_emploi.qmd). Fiche : docs/notes/marche_travail-plan.md.
+# Matière : docs/notes/marche_travail-note.md, §§ 1.4, 1.5, 2 et 3 (seule source des faits).
+# Type de chapitre : cadre (r. 32) — notions et ordres de grandeur, en tête du volume, sans
+# dispositif ni épine de réformes : pas de tableau des ruptures, pas de registre, pas de base
+# législative. Règle d'entrée : V au premier plan ; V-relais (presse citant l'INE, extraits de
+# moteur) et NV restent en TODO — en particulier toutes les valeurs du T3 2026.
+# Aucune série au cache (data/seriescache/ absent) : chaque bloc `serie` est à verser avant rendu.
+chapitre:
+  titre: 'Employment and informality: what the surveys measure'
+  ancre: sec-emploi
+  prefixe: emploi
+qmd: site/en/marche_travail/_emploi.qmd
+base_legislative: false
+sections:
+- id: vue-ensemble
+  type: en_bref
+  titre: Overview
+  etablit: >-
+    au T4 2025, 3 419 032 personnes de 15 ans et plus forment la force de travail (73,4 %),
+    3 297 188 sont occupées (taux d'occupation 70,8 %), 121 844 chômeuses (taux de chômage 3,6 %,
+    contre 4,5 % au T4 2024), le sous-emploi par insuffisance de temps touche 3,5 % (INE, EPHC) ; en
+    2025, 60,1 % des occupés non agricoles sont informels (INE, Ocupación informal 2022 y 2025) ;
+    trois mesures de l'informalité et deux familles de chiffres coexistent
+  prose:
+  - >-
+    objet du chapitre en une phrase : poser, pour le volume et pour le guide, les notions de
+    l'emploi (occupé, chômeur, salarié, informel) et leurs ordres de grandeur ; chapitre de cadre,
+    sans dispositif ni réforme
+  - >-
+    deux à quatre points, l'économique d'abord : (1) un chômage bas (3,6 % au T4 2025) et un taux
+    d'occupation élevé (70,8 %) ; (2) une informalité majoritaire : 60,1 % des occupés non
+    agricoles en 2025, 62,5 % des femmes, 89,4 % des 15-19 ans, environ 9 sur 10 des domestiques ;
+    (3) une majorité de salariés hors de toute caisse de retraite (58,3 % en 2023, MTESS) ;
+    (4) les chiffres viennent d'une enquête (EPHC), pas des registres de l'IPS — renvoi à l'encadré
+  - >-
+    encadré titré « Two families of figures, kept apart » : enquête (EPHC de l'INE, et exploitations
+    du MTESS sur ses microdonnées, chacune avec sa définition) ; registres administratifs (cotisants
+    de l'IPS, BESS du MTESS) ; exemple : la part des salariés qui cotisent ne se calcule pas en
+    divisant les cotisants IPS par les salariés de l'enquête
+  - plan du chapitre en une phrase ; le chapitre suivant traite du salaire minimum légal (@sec-sml)
+- id: definitions
+  type: autre
+  titre: 'Measuring employment: the household survey and its definitions'
+  etablit: >-
+    les indicateurs viennent de l'Encuesta Permanente de Hogares Continua (EPHC) de l'INE,
+    trimestrielle, sur la population de 15 ans et plus : force de travail, occupés, desocupación,
+    subocupación por insuficiencia de tiempo de trabajo
+  prose:
+  - >-
+    objet : ce que chaque mot recouvre, avec le terme espagnol et son infobulle (#g-ephc,
+    #g-fuerza-de-trabajo, #g-desocupacion, #g-subocupacion — ancres à créer par le terminologue) ;
+    seule la population de référence (15 ans et plus) est lue : les définitions précises (semaine de
+    référence, recherche active, seuil d'heures) attendent le documentaliste — ne rien écrire de
+    mémoire
+  - >-
+    les révisions : la note pauvreté signale une révision des projections de population
+    (Censo 2022) ; ne pas supposer qu'elle touche ces séries (NV) — une phrase au plus, comme réserve
+  todo:
+  - '(documentaliste) définitions INE de l''occupé, du chômeur, du sous-emploi (questionnaire EPHC T3 2025 et dictionnaire des variables, dans ../../openfisca-paraguay/drive-download-20260117T220600Z-3-001/, cf. backlog « Matière première »)'
+  - '(documentaliste) effet de la révision des projections (Censo 2022) sur les séries EPHC du marché du travail'
+- id: emploi-chomage
+  type: autre
+  titre: Employment, unemployment and underemployment
+  etablit: >-
+    T4 2025 : taux d'occupation 70,8 % (+1,7 point, « estadísticamente significativo »), taux de
+    chômage 3,6 % (4,5 % au T4 2024), sous-emploi par insuffisance de temps 3,5 % (≈ 118 191
+    personnes) (INE, notice du T4 2025)
+  prose:
+  - >-
+    le dernier trimestre lu sur une page de l'INE (T4 2025) comparé au même trimestre de 2024 ;
+    tableau court (indicateur ; T4 2024 si lu ; T4 2025), famille enquête dite en légende
+  - >-
+    pas de chiffre isolé : la figure trimestrielle attend la série ; les valeurs du T3 2025 et du
+    T3 2026 (presse citant l'INE, extraits de moteur) ne sont pas publiées tant que la page de
+    l'INE n'est pas lue
+  blocs:
+  - type: serie
+    serie: py-ine-ephc-tasa-desocupacion
+    titre: 'Unemployment rate, population aged 15 and over, Paraguay, by quarter (%, INE, EPHC)'
+    ylabel: '% of the labour force'
+    xlabel: Quarter
+    label: fig-emploi-chomage
+    ruptures: false
+  todo:
+  - '(données) verser py-ine-ephc-tasa-desocupacion, py-ine-ephc-tasa-ocupacion, py-ine-ephc-subocupacion (tableur EPHC 22-I à 25-III du drive openfisca-paraguay, puis notices INE)'
+  - '(documentaliste) notice INE 3102 (T3 2026) et résumé EPHC 3er trimestre 2026 : taux d''activité, d''occupation, chômage, sous-emploi (Wayback en échec ; rejouer sous VPN)'
+  - '(documentaliste) série annuelle EPHC 2022-2025 des mêmes indicateurs'
+- id: informalite
+  type: autre
+  titre: 'Informality: three measures, not to be confused'
+  etablit: >-
+    l'INE définit l'occupé informel comme l'indépendant non inscrit au RUC de la DNIT ou le
+    dépendant qui ne cotise à aucun système de retraite, d'après les recommandations de l'OIT
+    adaptées ; mesure annuelle non agricole : 60,1 % en 2025 (≈ 1 663 000 personnes) ; le MTESS
+    (RT n° 2) mesure autrement : 58,3 % des salariés ne cotisent à aucune caisse (EPHC 2023)
+  prose:
+  - >-
+    la définition de l'INE, citée en espagnol puis traduite ; ce qu'elle mesure (une protection, une
+    inscription), ce qu'elle ne mesure pas (l'activité agricole est hors champ)
+  - >-
+    les trois mesures côte à côte, jamais raccordées : (a) INE annuelle non agricole (V) ; (b) INE
+    trimestrielle non agricole (relais presse seulement : TODO, aucune valeur) ; (c) MTESS RT n° 2,
+    salariés seulement, cotisation à une caisse quelconque (V) ; l'écart entre l'annuelle 2025
+    (60,1 %) et la trimestrielle T3 2025 n'est pas expliqué : ne pas l'interpréter
+  - >-
+    qui est informel en 2025 (INE) : femmes 62,5 %, hommes 58,2 % ; 15-19 ans 89,4 %, 65 ans et
+    plus 79,4 % ; environ 9 domestiques sur 10, 8 indépendants sur 10 ; 79,8 % parmi ceux qui
+    gagnent moins d'un SML, 26,2 % à partir de trois SML — tableau court ou figure en barres
+  - >-
+    le « 61,1 % » d'une dépêche EFE contredit la notice de l'INE (60,1 %) : on retient l'INE, sans
+    mentionner la coquille
+  blocs:
+  - type: serie
+    serie: py-ine-informalidad-no-agropecuaria-anual
+    titre: 'Informal employment outside agriculture, Paraguay, 2022 and 2025 (% of non-agricultural employment, INE definition)'
+    ylabel: '% of employed persons'
+    xlabel: Year
+    label: fig-emploi-informalite
+    ruptures: false
+  todo:
+  - '(documentaliste) publication INE « Ocupación informal 2022 y 2025 » (PDF) : valeur 2022, méthode, intervalle de confiance, définition RUC/cotisation ; raison de l''écart annuel/trimestriel'
+  - '(documentaliste) série trimestrielle INE de l''informalité non agricole (T3 2023, T3 2025, T3 2026 connus par la presse seulement)'
+  - '(documentaliste) MTESS, Observatorio Laboral, informalité des 15-29 ans (2022, 2025) et Informe de Gestión 2025 : PDF non ouverts'
+- id: salaries-cotisants
+  type: autre
+  titre: Wage earners and contributions to social insurance
+  etablit: >-
+    deux familles qui ne se divisent pas l'une par l'autre : l'enquête (salariés de l'EPHC, dont
+    58,3 % ne cotisent à aucune caisse de retraite en 2023, MTESS RT n° 2) et les registres (cotisants
+    de l'IPS, 557 564 en 2020, 799 664 en 2024, BESS du MTESS)
+  prose:
+  - >-
+    renvoi en tête : les cotisants de l'IPS ont leur domicile dans le volume Contributions
+    (@sec-ips-aportes, fig-ips-cotizantes) ; ici, une phrase et le lien
+  - >-
+    la part des salariés qui cotisent par l'enquête seulement (complément des 58,3 %, à
+    vérifier : la note écrit 41,5 %, qui est aussi la part des salariés sous le SML — TODO avant
+    toute citation du complément) ; pas de ratio cotisants IPS / salariés EPHC tant qu'une note de
+    concordance n'existe pas
+  - >-
+    les relais presse 2026 sur les cotisants IPS (« Régimen General », mois courant) : concept
+    différent, non publiés
+  todo:
+  - '(documentaliste) RT n° 2 : part des salariés cotisants (41,5 % dans la note contre 41,7 % par complément de 58,3 %) — relire'
+  - '(données) tableau salariés EPHC / cotisants IPS avec note de concordance (champ, mois de référence, pluriactivité) ; Anuario IPS 2025'
+  - '(documentaliste) base légale de l''affiliation obligatoire des salariés (Ley 98/1992, Código del Trabajo) : reprendre du volume Contributions, pas de nouveau récit'
+- id: longue-periode
+  type: autre
+  titre: Over the long period
+  etablit: >-
+    aucune série longue du marché du travail n'est lue : ni EPHC avant 2022, ni ILOSTAT, ni CEPAL
+  prose:
+  - >-
+    une phrase et renvoi aux figures du chapitre ; une sous-section par famille et par source à
+    ouvrir quand les séries seront versées (EPHC INE ; ILOSTAT, famille rapports extérieurs, avec
+    sa méthode)
+  todo:
+  - '(documentaliste) ILOSTAT (profil PRY), CEPALSTAT, BCP : séries d''emploi et de chômage, ruptures de méthode de l''EPHC (passage à l''enquête continue)'

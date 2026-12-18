@@ -1,0 +1,211 @@
+# Paraguay in figures: GDP, taxes and social security {#sec-macro}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
+
+<!-- Figures : fig-macro-pib, -presion, -presion-dnit, -iva, -cotizantes engendrées par reperes_paraguay.figures_poids depuis data/series/macro.csv (relevé : reperes_paraguay.releve_macro). Les tableaux courts sont gardés en complément. -->
+
+```{python}
+#| echo: false
+from socle import dispositif
+from socle.quarto import racine
+```
+
+## Overview {#sec-macro-vue-ensemble}
+
+This chapter gives, once for the whole guide, the magnitudes and the scopes to which the other volumes relate their figures: the size of the economy, measured by nominal gross domestic product (GDP); what the central government collects in taxes and spends; the weight of the two taxes presented in the Taxation volume, the value added tax ([IVA](#g-iva)) and the personal income tax ([IRP](#g-irp)); and the size of the public pension funds. It is a framework chapter: it presents no scheme and no reform, and therefore has no table of breaks. In 2025, Paraguay's nominal GDP stood at PYG 371,033 billion, against PYG 338,237 billion in 2024 (GDP of the Banco Central del Paraguay, [base year 2014](#g-pib-base-2014), as relayed by the Ministry of Economy and Finance) [@mef-situfin-2025-12]. The tax revenue of the central administration ([*Administración Central*](#g-administracion-central)) amounted to 11.3 % of GDP in 2024 and 11.2 % in 2025 [@mef-mefp2001-administracion-central-2003-2025]. In December 2024, seven of the eight public pension funds counted a little over one million [active contributors](#g-cotizante-activo) and 180,211 [retirees and pensioners](#g-jubilado-pensionado) [@mtess_bess_2025, p. 122].
+
+Four points summarise these magnitudes.
+
+- **A low tax burden.** The taxes collected by the central administration represent about 10 to 11 % of GDP: 10.3 % in 2022, 10.1 % in 2023, 11.3 % in 2024 and 11.2 % in 2025 (@sec-macro-recettes) [@mef-mefp2001-administracion-central-2003-2025].
+- **One main tax, the IVA.** In 2025, the IVA alone brought in 5.76 % of GDP out of 11.16 % for all taxes of the central administration, according to the same file [@mef-mefp2001-administracion-central-2003-2025]. The IRP, by contrast, is a small tax: PYG 555 billion in 2025, and 0.1 % of GDP in 2024 (@sec-macro-iva-irp) [@mef_ifp_2025, p. 26].
+- **About one million contributors for 180,000 pensioners.** In December 2024, the seven public pension funds covered by the statistical bulletin of the Ministry of Labour counted 1,050,347 active contributors and 180,211 retirees and pensioners (@sec-macro-securite-sociale) [@mtess_bess_2025, p. 122].
+- **Families of figures that are never mixed.** The same tax, in the same year, has several amounts depending on the source that records it; the box below sets out the families of figures used in the guide.
+
+::: {.callout-note title="Three families of figures, kept apart"}
+The guide distinguishes figures by their origin, not by the institution that publishes them.
+
+**Budgetary figures** come from the State's own records. The Ministry of Economy and Finance (MEF) publishes two of them: the accounting revenue of the central administration, drawn from the government's integrated accounting system ([SICO](#g-sico)) and published in the [SITUFIN](#g-situfin) reports and in the annual series presented according to the IMF's *Government Finance Statistics Manual 2001* ([MEFP 2001](#g-mefp2001)); and the revenue recorded by the tax administration ([DNIT](#g-dnit)) from taxpayers' sworn returns, published in Table 2 (Tabla 2) of the annual *Informe de las Finanzas Públicas* (IFP). The MEF notes that the two “difieren levemente”: “Los datos de la DNIT provienen de declaraciones juradas… el SITUFIN… del SICO” [@mef_ifp_2025, p. 26]. The DNIT also publishes its own measure of the tax burden.
+
+**National accounts** supply the denominator: the nominal GDP of the Banco Central del Paraguay (BCP), base year 2014 (@sec-macro-pib).
+
+**External reports**, such as those of the OECD, apply their own definitions to all countries (@sec-macro-comparaison-ocde). **Administrative records** count persons: those of the pension funds, harmonised by the Ministry of Labour, Employment and Social Security (MTESS).
+
+The same tax can therefore carry several values for the same year. For the IVA of 2022, the long SITUFIN series gives PYG 15,142,032 million [@mef-situfin-1980-2022], the MEFP 2001 series published in May 2026 PYG 15,151,118 million [@mef-mefp2001-administracion-central-2003-2025], and the DNIT classification PYG 15,178 billion [@mef_ifp_2024, p. 22]. These three values are never combined in a single series.
+:::
+
+The chapter first sets out GDP, its base year and its revisions (@sec-macro-pib), then the tax revenue of the central administration and three measures of the tax burden (@sec-macro-recettes), the weight of the IVA and of the IRP (@sec-macro-iva-irp), and the number of contributors and pensioners of the public pension funds (@sec-macro-securite-sociale); it closes on what is known over the long period (@sec-macro-longue-periode). The next chapter of this volume, Monetary poverty, presents the measurement of poverty.
+
+## GDP: level, base year and revisions {#sec-macro-pib}
+
+Nominal GDP is the denominator of every ratio “as a share of GDP” published by the MEF, and of those quoted in this guide. It belongs to the national-accounts family: it is produced by the Banco Central del Paraguay. The BCP series itself is not read directly here; the values below are those that the MEF relays in the auxiliary sheet of its SITUFIN report for December 2025, which gives nominal GDP for 2003 to 2025 [@mef-situfin-2025-12]. Over 2019-2025, nominal GDP rose from PYG 236,681 billion to PYG 371,033 billion, in current guaraníes (@tbl-macro-pib).
+
+| Year | Nominal GDP<br>(PYG billion, current) |
+|---|---:|
+| 2019 | 236,681 |
+| 2020 | 239,915 |
+| 2021 | 270,542 |
+| 2022 | 292,167 |
+| 2023 | 314,445 |
+| 2024 | 338,237 |
+| 2025 | 371,033 |
+
+: Nominal GDP, Paraguay, 2019-2025 (PYG billion, current prices, BCP base year 2014 as relayed by the MEF) {#tbl-macro-pib .striped}
+
+Source: Ministerio de Economía y Finanzas, *Informe SITUFIN diciembre 2025*, sheet “Aux”, column “PIB nominal” [@mef-situfin-2025-12].
+
+Note: national-accounts family (BCP), relayed by the MEF. PYG billion: thousand million guaraníes (*miles de millones*). Current prices; the series in constant guaraníes remains to be computed. GDP base year 2014; values are those published by the source, without backcasting by this guide. The 2019 and 2020 values are revised values (see below).
+
+{{< include _gen/macro-pib.md >}}
+
+The base year of this GDP is 2014. The MEF's public-finance reports do not state it: they say only that the general-government series is “elaborada con base en las revisiones del PIB realizadas por el BCP” [@mef_ifp_2025]. The base year is written in a document of the tax administration, which states “Año Base : 2014” next to the GDP it uses [@dnit-presion-tributaria-2009-2020]. No earlier base is described in the sources used here. The GDP series of this guide therefore has a single segment, and no chaining of bases is involved.
+
+GDP is revised from one vintage to the next. For 2019 and 2020, the document of the tax administration, which uses the preliminary GDP of 22 January 2021, gives PYG 236,567 billion and PYG 239,048 billion [@dnit-presion-tributaria-2009-2020]; the MEF file of December 2025 gives PYG 236,681 billion and PYG 239,915 billion [@mef-situfin-2025-12]. A ratio to GDP therefore relates to the GDP vintage used by its own source: two ratios published at different dates may differ by the revision of GDP alone.
+
+This section serves as the GDP appendix of the guide; its anchor does not change. Every ratio to GDP in the guide relates to the nominal GDP of the BCP, base year 2014, in current prices, without backcasting beyond what the source publishes, and refers to this section. The MEF also publishes forecasts: the 2026 budget assumed a nominal GDP of PYG 392,375 billion for 2026, updated to PYG 402,068 billion in the 2025 report [@mef_ifp_2025]. These are forecasts for 2026 and are not used as denominators in this guide.
+
+<!-- TODO (documentaliste) séries BCP base 2014 (PIB total et par habitant depuis 1950, en volume) et déflateur ou IPC pour la monnaie constante — BCP bloqué (Cloudflare) -->
+
+<!-- TODO (documentaliste) date, ampleur et méthode du passage à la base 2014 (« +30 % » : extrait de moteur seulement) ; base antérieure -->
+
+<!-- TODO (documentaliste) page de la Tabla 17 (hypothèse de PIB du PGN 2026) dans l'IFP 2025, et page de la mention « con base en las revisiones del PIB » (§ 1.2.2) -->
+
+The accounts of general government by institutional sector are not identified among the BCP's publications; the general-government accounts used by the MEF are its own, built on the BCP's revisions of GDP [@mef_ifp_2025].
+
+<!-- RECHERCHE macro-comptes-apu : comptes des administrations publiques par secteur institutionnel au BCP (voir docs/notes/sources-macro-note.md, fiche recherche-sources-macro-2026-12-18) -->
+
+## Tax revenue and the tax burden {#sec-macro-recettes}
+
+This section measures what the State levies in taxes, first as a share of its own resources, then as a share of GDP. The scope is that of the central administration (*Administración Central*), and the figures are the accounting revenue recorded in the SICO, presented in the MEFP 2001 annual series [@mef-mefp2001-administracion-central-2003-2025]. In 2025, the central administration collected PYG 41,501 billion in taxes, out of a total revenue of PYG 53,220 billion: taxes thus made up 78.0 % of its revenue. Its total expenditure, on a commitment basis (*gasto total obligado*), reached PYG 54,890 billion (@tbl-macro-ac-2025).
+
+| Aggregate, 2025 | Amount<br>(PYG billion, current) |
+|---|---:|
+| Total revenue (*ingreso total*) | 53,220 |
+| of which tax revenue (*ingresos tributarios*) | 41,501 |
+| Total expenditure, commitments (*gasto total obligado*) | 54,890 |
+
+: Revenue and expenditure of the central administration, Paraguay, 2025 (PYG billion, current) {#tbl-macro-ac-2025 .striped}
+
+Source: Ministerio de Economía y Finanzas, *MEFP 2001 Administración Central 2003-2025, serie anual*, sheet “Serie” [@mef-mefp2001-administracion-central-2003-2025].
+
+Note: budgetary family; execution of the central administration, accounting revenue (SICO), MEFP 2001 presentation; 2025 values as published in May 2026. PYG billion: thousand million guaraníes. The share of taxes in total revenue (78.0 %) is the ratio of two published amounts (calculated value).
+
+As a share of GDP, the tax revenue of the central administration was 10.3 % in 2022, 10.1 % in 2023, 11.3 % in 2024 and 11.2 % in 2025 (@tbl-macro-presion) [@mef-mefp2001-administracion-central-2003-2025].
+
+| Year | Tax revenue of the central administration<br>(% of GDP) |
+|---|---:|
+| 2022 | 10.3 |
+| 2023 | 10.1 |
+| 2024 | 11.3 |
+| 2025 | 11.2 |
+
+: Tax revenue of the central administration, Paraguay, 2022-2025 (% of GDP, MEFP 2001 basis) {#tbl-macro-presion .striped}
+
+Source: Ministerio de Economía y Finanzas, *MEFP 2001 Administración Central 2003-2025, serie anual*, sheet “% PIB” [@mef-mefp2001-administracion-central-2003-2025].
+
+Note: budgetary family (numerator: accounting revenue, SICO, central administration); denominator: nominal GDP of the BCP, base year 2014, as relayed by the MEF, without backcasting (@sec-macro-pib). Ratios as published by the MEF (10.255, 10.097, 11.297 and 11.161), rounded to one decimal. The series in constant guaraníes and the share of total revenue for each year remain to be established.
+
+{{< include _gen/macro-presion.md >}}
+
+<!-- TODO (données) [MEFP 2001 versé dans data/series/macro.csv, 2026-12-18] reste : py-situfin-ac-ingresos-tributarios (1980-2022) en segment distinct -->
+
+<!-- TODO (rédacteur) : montants en guaraníes constants (module du dépôt, IPC, « valeurs calculées, non observées ») dès le versement de l'indice -->
+
+A longer series of the revenue of the central administration, in millions of guaraníes, covers 1980 to 2022 [@mef-situfin-1980-2022]. It is a different file from the MEFP 2001 series, and the two do not join: for 2022, the long series records tax revenue of PYG 29,963,039 million, and the IVA amounts of the two files differ for the same year (see the box in @sec-macro-vue-ensemble). The reason for this difference is not stated by the source. The long series is therefore treated as a separate segment (@sec-macro-longue-periode).
+
+<!-- TODO (documentaliste) expliquer la rupture SITUFIN 1980-2022 / MEFP 2001 2003-2025 ; IFP 2015-2021 (Tabla 2) ; IPC pour la monnaie constante -->
+
+The tax burden of Paraguay is thus measured in three ways, which are set side by side here and never joined. The first is the MEFP 2001 series above: accounting revenue of the central administration, as a share of GDP. The second is that of Table 2 of the public-finance report, built on the DNIT's classification and on taxpayers' sworn returns: on this basis, taxes collected represented 11.3 % of GDP in 2024 [@mef_ifp_2025, p. 26]. The third is the tax burden (*presión tributaria*) computed by the tax administration itself for 2009-2020, set out in the next subsection. A fourth figure, that of the OECD, follows a different definition and is presented last (@sec-macro-comparaison-ocde).
+
+### The tax burden as measured by the tax administration, 2009-2020 {#sec-macro-presion-dnit}
+
+The tax administration has published its own series of the tax burden ([*presión tributaria*](#g-presion-tributaria)) for 2009-2020. Its numerator is the revenue collected by the tax administration (then the SET) and by the customs administration ([DNA](#g-dna)); its denominator is GDP of base year 2014, in the preliminary vintage of 22 January 2021; the document states that its figures are “cifras preliminares sujetas a revisión” [@dnit-presion-tributaria-2009-2020]. On this basis, the tax burden rose from 8.2 % of GDP in 2009 (PYG 9,139,382 million of revenue for a GDP of PYG 111,030,934 million) to 10.0 % in 2019, then fell to 9.5 % in 2020 (@tbl-macro-presion-dnit).
+
+| Year | Tax revenue, SET and DNA<br>(PYG million, current) | GDP, base 2014, preliminary<br>(PYG million, current) | Tax burden<br>(% of GDP) |
+|---|---:|---:|---:|
+| 2009 | 9,139,382 | 111,030,934 | 8.2 |
+| 2019 | 23,555,234 | 236,566,704 | 10.0 |
+| 2020 | 22,770,457 | 239,048,436 | 9.5 |
+
+: Tax burden measured by the tax administration, Paraguay, 2009, 2019 and 2020 (PYG million, current, and % of GDP) {#tbl-macro-presion-dnit .striped}
+
+Source: Dirección Nacional de Ingresos Tributarios, Asesoría Económica, *Presión tributaria 2009-2020* [@dnit-presion-tributaria-2009-2020].
+
+Note: budgetary family (numerator: collection of the tax administration and of customs); denominator: GDP of the BCP, base year 2014, as known on 22 January 2021 (preliminary), which differs from the revised GDP of @sec-macro-pib. Ratios as published. The document covers each year from 2009 to 2020; all are drawn in @fig-macro-presion-dnit. This series does not join the MEFP 2001 series of @tbl-macro-presion: its numerator covers customs and its GDP is an earlier vintage.
+
+{{< include _gen/macro-presion-dnit.md >}}
+
+### An international comparison and its scope {#sec-macro-comparaison-ocde}
+
+The OECD, in its *Revenue Statistics in Latin America and the Caribbean*, publishes a tax-to-GDP ratio of 15.8 % for Paraguay in 2024, a ratio that includes social security contributions and is therefore not comparable with the 11.3 % of the public-finance report for the same year [@ocde-revenue-statistics-lac-2026-paraguay; @mef_ifp_2025, p. 26]. On the same definition, the OECD gives 14.5 % for 2023, 11.6 % for 2000 and a low point of 9.5 % in 2002; it compares the 2024 ratio with averages of 21.7 % for Latin America and the Caribbean and 34.1 % for OECD countries [@ocde-revenue-statistics-lac-2026-paraguay]. In 2024, according to the same publication, the value added tax made up 37.0 % of tax revenue and social security contributions 25.0 % [@ocde-revenue-statistics-lac-2026-paraguay]. These are points cited from an external report; they are not set in series with the national figures.
+
+<!-- TODO (documentaliste) série OCDE complète 1990-2024 (édition 2025 annoncée), CEPALSTAT, FMI-GFS — non consultés -->
+
+## The weight of the IVA and the IRP {#sec-macro-iva-irp}
+
+The yield of each tax, its history and its sources are presented in the Taxation volume ([Value added tax (IVA)](../fiscalite/_iva.html#sec-iva-rendement); [Personal income tax (IRP)](../fiscalite/_irp.html#sec-irp-rendement)). This section only sets these two taxes in the totals of @sec-macro-recettes.
+
+The [IVA](#g-iva) is the main tax of the central administration. In the MEFP 2001 series, it brought in between 50.6 % and 53.4 % of tax revenue over 2022-2025, and between 5.19 % and 5.76 % of GDP; in 2021, it represented 5.04 % of GDP (@tbl-macro-iva) [@mef-mefp2001-administracion-central-2003-2025]. The public-finance report, on the DNIT's classification, gives 5.2 % of GDP in 2022, 5.4 % in 2023 and 5.8 % in 2024 and 2025 [@mef_ifp_2024, p. 22; @mef_ifp_2025, p. 26]. The two series use the same GDP; the gap between them, for instance 5.73 % against 5.8 % in 2024, comes from the source of the revenue — accounting records in one case, sworn returns in the other — and not from the denominator.
+
+| Year | IVA, MEFP 2001<br>(PYG billion, current) | IVA, MEFP 2001<br>(% of tax revenue) | IVA, MEFP 2001<br>(% of GDP) | IVA, DNIT classification<br>(PYG billion, current) | IVA, DNIT classification<br>(% of GDP) |
+|---|---:|---:|---:|---:|---:|
+| 2021 | — | — | 5.04 | — | — |
+| 2022 | 15,151 | 50.6 | 5.19 | 15,178 | 5.2 |
+| 2023 | 16,964 | 53.4 | 5.40 | 17,077 | 5.4 |
+| 2024 | 19,385 | 50.7 | 5.73 | 19,598 | 5.8 |
+| 2025 | 21,418 | 51.6 | 5.76 | 21,587 | 5.8 |
+
+: Revenue from the IVA in two budgetary sources, Paraguay, 2021-2025 (PYG billion, current; % of tax revenue; % of GDP) {#tbl-macro-iva .striped}
+
+Source: columns 2 to 4: Ministerio de Economía y Finanzas, *MEFP 2001 Administración Central 2003-2025, serie anual*, line “Impuestos sobre el valor agregado”, sheets “Serie” and “% PIB” [@mef-mefp2001-administracion-central-2003-2025]; columns 5 and 6: *Informe de las Finanzas Públicas*, Tabla 2, 2022-2023 [@mef_ifp_2024, p. 22] and 2024-2025 [@mef_ifp_2025, p. 26].
+
+Note: budgetary family, two sources kept in separate columns: accounting revenue of the central administration (SICO) and revenue recorded by the DNIT from sworn returns; the MEF notes that they “difieren levemente” [@mef_ifp_2025, p. 26]. The share of tax revenue is the ratio of the IVA's share of GDP to that of tax revenue, both published in the same sheet (calculated values). Denominator: nominal GDP of the BCP, base year 2014, without backcasting (@sec-macro-pib). Amounts in current guaraníes; the series in constant guaraníes remains to be computed. A dash marks a value not read in the source for that year.
+
+{{< include _gen/macro-iva.md >}}
+
+<!-- TODO (données) [mefp.iva, mefp.iva_pib versés dans data/series/macro.csv] reste : py-dnit-iva (IFP 2024 et 2025 Tabla 2, 2022-2025) ; py-dnit-irp (2024-2025) -->
+
+The [IRP](#g-irp) weighs far less. According to the DNIT's classification, it brought in PYG 504 billion in 2024, 0.1 % of GDP, and PYG 555 billion in 2025 [@mef_ifp_2025, p. 26]. These two points are the only ones read here; they do not form a series. The line “impuestos sobre el ingreso” of the MEFP 2001 series, PYG 11,319 billion in 2025, is not the IRP: it covers all taxes on income, including those on business income [@mef-mefp2001-administracion-central-2003-2025].
+
+<!-- TODO (documentaliste) série IRP DNIT avant 2024 (IFP antérieurs ; Recaudación mensual GGII, DNIT bloquée) ; nombre de contribuables IRP sur pièce DNIT (presse seulement) -->
+
+## Social security: contributors, pensioners and public accounts {#sec-macro-securite-sociale}
+
+The contributions and pensions of each fund are presented in their own chapters: the contributions of the [IPS](#g-ips) in the Contributions volume ([Social insurance contributions (IPS)](../cotisations_sociales/_ips.html#sec-ips-aportes)), IPS pensions and those of the [Caja Fiscal](#g-caja-fiscal) in the Pensions volume ([IPS pensions](../retraites/_ips.html#sec-ips-jubilaciones); [Public-sector pensions (Caja Fiscal)](../retraites/_caja_fiscal.html#sec-caja-fiscal)), where the figures of each fund are given. This section gives the overall size of the public pension funds.
+
+The only consolidated count of the public pension funds is that of the *Boletín Estadístico de Seguridad Social* of the Ministry of Labour, Employment and Social Security (MTESS). It gathers the administrative records of seven of the eight public funds — the IPS, the Caja Fiscal and the ANDE, Bancaria, Ferroviaria, Municipal and CAJUBI funds — for 2020-2024. Its figures are harmonised by the ministry, which warns that “podrían observarse diferencias respecto de las estadísticas publicadas por las propias instituciones” [@mtess_bess_2025, p. 1]. An active contributor (*cotizante activo*) is a person with at least one wage declared in December of the year, or failing that in October or November; a retiree or pensioner (*jubilado* or *pensionado*) is counted in the month of December [@mtess_bess_2025].
+
+Between December 2020 and December 2024, the number of active contributors to the seven funds rose from 798,606 to 1,050,347, and the number of retirees and pensioners from 138,886 to 180,211 (@tbl-macro-cotizantes) [@mtess_bess_2025, p. 122]. The IPS accounts for most of both: 799,664 active contributors and 90,280 retirees and pensioners in 2024 [@mtess_bess_2025, p. 14]. The Caja Fiscal counted 222,795 active contributors and 78,967 retirees and pensioners [@mtess_bess_2025, p. 33]. The ratio of active contributors to retirees and pensioners was 8.86 at the IPS in 2024, against 9.00 in 2020; at the Caja Fiscal, it fell from 3.20 to 2.82 over the same period [@mtess_bess_2025, p. 122].
+
+| Year | Active contributors,<br>seven funds<br>(persons) | Retirees and pensioners,<br>seven funds<br>(persons) | Active contributors per pensioner, IPS<br>(ratio) | Active contributors per pensioner, Caja Fiscal<br>(ratio) |
+|---|---:|---:|---:|---:|
+| 2020 | 798,606 | 138,886 | 9.00 | 3.20 |
+| 2021 | 852,986 | 141,979 | 9.47 | 3.21 |
+| 2022 | 944,802 | 148,159 | 10.04 | 3.10 |
+| 2023 | 977,666 | 161,123 | 9.55 | 3.00 |
+| 2024 | 1,050,347 | 180,211 | 8.86 | 2.82 |
+
+: Active contributors and retirees and pensioners of seven public pension funds, Paraguay, December 2020-2024 (persons and ratio) {#tbl-macro-cotizantes .striped}
+
+Source: Ministerio de Trabajo, Empleo y Seguridad Social, *Boletín Estadístico de Seguridad Social 2025*, Cuadros 67, 68 and 69 [@mtess_bess_2025, p. 122].
+
+Note: administrative records of seven of the eight public pension funds (IPS, Caja Fiscal, ANDE, Bancaria, Ferroviaria, CAJUBI, Municipal), harmonised by the MTESS; December of each year. The totals of the 2025 edition differ from those of the 2024 edition because of updates by the funds (Cuadro 67, note 3). Ratios as published.
+
+{{< include _gen/macro-cotizantes.md >}}
+
+On the side of financial flows, only one aggregate is read here: the social security contributions recorded in the revenue of the central administration, PYG 3,377 billion in 2025 [@mef-mefp2001-administracion-central-2003-2025]. Their breakdown by fund is not given in that line. The pension expenditure of the IPS and of the Caja Fiscal, and the revenue and accounts of the IPS, are not established in this edition; the chapter therefore gives no figure for social security expenditure.
+
+<!-- TODO (documentaliste) dépenses de pensions et recettes de l'IPS (Memoria anual 2025, estados financieros — portail bloqué) ; dépense de la Caja Fiscal (IFP 2025 Tabla 3, Gobierno General) ; définition « aportantes activos » (232 631) vs cotizantes BESS (222 688) -->
+
+<!-- RECHERCHE macro-ips-comptes : recettes, dépenses et étude actuarielle de l'IPS (voir docs/notes/sources-macro-note.md, fiche recherche-sources-macro-2026-12-18) -->
+
+The long-term commitment of the Caja Fiscal is measured by an actuarial evaluation published by the MEF in January 2026, based on the actuarial study at 31 December 2023. Its executive summary puts the [actuarial deficit](#g-deficit-actuarial) of the [civil programme](#g-programa-civil) at USD 13,313 million — mathematical reserves of USD 16,713 million, less future contributions of USD 2,658 million and surpluses accumulated up to 2024 of USD 741 million — and the deficit of the whole system, including the police and the armed forces, at USD 18,663 million [@mef-informe-actuarial-caja-fiscal-2026]. These amounts are given in US dollars as published; they are neither converted into guaraníes nor related to GDP here. The annual financial result of the Caja Fiscal is presented in the Pensions volume ([Public-sector pensions (Caja Fiscal)](../retraites/_caja_fiscal.html#sec-cf-rendement)).
+
+<!-- TODO (documentaliste) relire page par page le déficit annuel moyen 2027-2031 (« USD 796 ») avant toute citation ; page du résumé exécutif à citer -->
+
+## Over the long period {#sec-macro-longue-periode}
+
+The only long series read for this chapter is budgetary: the revenue of the central administration, in two files of the MEF that do not join — the SITUFIN series for 1980-2022, in millions of guaraníes [@mef-situfin-1980-2022], and the MEFP 2001 series for 2003-2025 [@mef-mefp2001-administracion-central-2003-2025]. Until the difference between the two files is explained, they are kept as two separate segments; the 2003-2025 segment is the one used in @sec-macro-recettes and @sec-macro-iva-irp. No series is given in constant guaraníes, for lack of a price index in this edition. A subsection by family of figures and by source will open here as the series become available.
+
+<!-- TODO (données) figure py-situfin-ac-ingresos-tributarios 1980-2022, segment distinct, après explication de la rupture avec MEFP 2001 -->
+
+<!-- TODO (rédacteur) sous-sections « famille × source, période dans le titre » (SITUFIN 1980-2022 ; MEFP 2001 2003-2025 ; DNIT 2009-2020 ; BESS 2020-2024) à ouvrir quand les séries seront au cache -->
