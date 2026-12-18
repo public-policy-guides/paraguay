@@ -33,8 +33,8 @@
 - [ ] Retirer les liens temporaires `~/projets/{jo,sources}-paraguay` vers le 2026-12-25.
 - [ ] Doublon `~/data/paraguay/ephc` (sha256 identique à `paraguay/corpus/ephc`, non sauvegardé) :
       suppression — accord humain.
-- [ ] `sources-paraguay` : premier commit et dépôt distant (`benjello/sources-paraguay`, privé) —
-      accord humain.
+- [x] (10e session) `policy-guides-sources/paraguay` : premier commit c2ad0b5, poussé sur
+      `benjello/policy-guides-sources-paraguay` (privé).
 - [ ] Glossaire (`glossaire.yml`) : entrées `en` + `es` ; références (`references.json`).
 
 ## Volume fiscalité (IRP, IVA) — chantier du 2026-12-18
@@ -81,7 +81,7 @@
 ## MICROPAR (courriel du 30-10-2026) — 2026-12-18
 
 - [x] Pièces récupérées (4 PDF, .eml, ZIP), texte et liens extraits, registre des sources mis à jour ;
-      inventaire et pistes : `docs/notes/micropar-2026-10-30.md` (source secondaire, rien de citable tel quel).
+      inventaire et pistes : `~/data/policy-guides-sources/paraguay/docs/notes/ernesto/micropar-2026-10-30.md` (source secondaire, rien de citable tel quel).
 - [ ] Vérifier sur pièce les pistes F1 (Ley 7143/2023 DNIT), F2 (arts. 48-51), F3 (IPS : art. 63 ou
       64 n° 5, divergence avec notre note), F4-F5 (art. 139, Decreto 6225/2026 SML), F9 (arts. 90 et 100),
       F11 (Ley 4673/2012).
@@ -89,8 +89,8 @@
       vérifié sur BACN 9332 le 2026-12-18) ; seuil de 80 M testé après exclusion (certitude moyenne).
       Voir `docs/notes/arbitrage-irp-ips.md`. Le modèle est en cours de correction (branche
       tbs/irp-rsp-ips-renta-bruta) ; le point figure dans le brouillon de réponse.
-- [ ] Ensemble à proposer à Ernesto (guide + modèle + données + app) : `docs/notes/plan-paraguay-ernesto.md`
-      (§7 : décisions attendues) ; brouillon de courriel `docs/notes/micropar-reponse-brouillon.md`.
+- [ ] Ensemble à proposer à Ernesto (guide + modèle + données + app) : `~/data/policy-guides-sources/paraguay/docs/notes/ernesto/plan-paraguay-ernesto.md`
+      (§7 : décisions attendues) ; brouillon de courriel `~/data/policy-guides-sources/paraguay/docs/notes/ernesto/micropar-reponse-brouillon.md`.
 - [ ] Autres volumes (cotisations, retraites, prestations, pauvreté) : notes documentaires à partir du §3
       - [x] `docs/notes/sources-macro-note.md` et `docs/notes/ephc-annuelle-note.md` rendues ; leurs entrées sont
       versées au registre des sources (17 entrées ; registre réparé, il n'était pas un YAML valide).
@@ -117,7 +117,7 @@
       Écarts avec MICROPAR : la règle « SML de juillet de l'année précédente » n'est que la pratique ;
       Tekoporã est versé tous les deux mois ; le plafond de 500 000 n'est pas trouvé.
       Lacunes : Hambre Cero, ANDE, Decreto 2519/2024, Ley 3728/2009, manuel de Tekoporã (Res. MDS 433/2024).
-- [x] Pistes fiscales vérifiées (`docs/notes/micropar-verif-fiscal.md`) : F1 Ley 7143/2023 (Gaceta 149,
+- [x] Pistes fiscales vérifiées (`~/data/policy-guides-sources/paraguay/docs/notes/ernesto/micropar-verif-fiscal.md`) : F1 Ley 7143/2023 (Gaceta 149,
       4-8-2023 ; vigencia Decreto 82/2023, date à trancher) ; F5 Decreto 6225 du 17-6-2026 (Gaceta 156)
       3 044 000 Gs ; F9 art. 90 : cinq assiettes au 5 % plus les médicaments ; F4 art. 139 facultatif (IPC,
       10 %), « non réajusté » indécidable ; F10 Decreto 3107 hors Gaceta ; F11 Ley 4673 du 23-7-2012.
@@ -147,7 +147,7 @@
       Restent : IVA (variable d'entrée sans formule : rien à corriger ; la modéliser = décision, il faudrait la
       consommation par taux) ; intérêts exonérés (art. 56) non modélisés ; plafond des dons (5 %) ;
       `salario_minimo.mensual` absent avant 2024-07 ; IDU non-résidents (15 %) non modélisé.
-- [ ] App : `~/projets/public-policy-labs/paraguay` (local, git init, rien commité). Lancement :
+- [ ] App : `~/projets/public-policy-labs/paraguay` (local, premier commit fdee2ae en 10e session, 7 tests OK, sans distant). Lancement :
       `POLICY_APP_COUNTRY=paraguay POLICY_APP_GENERIC_TABS=0 [POLICY_APP_LANGUAGE=es] uv run python -m
       openfisca_policy_app.shiny --port 8767`.
       - [x] IVA par convention retirée (2026-12-18) : la cascade s'arrête au revenu disponible.
@@ -252,22 +252,14 @@
         texte fixant le montant payé de la PAM ; Decreto 2519/2024 ; Res. MDS 433/2024 et date des montants
         Tekoporã ; bénéficiaires et dépenses (MDS, MEF, IPS) ; fiches PREST-MEF-1, PREST-PAM-MONTANT, PREST-TEK-MANUAL.
       - [ ] Futurs : autres caisses de retraite ; Hambre Cero ; tarif social ANDE ; chapitre pauvreté.
-- [ ] Courriel à Ernesto : brouillon `~/[privé]/brouillons/2026-12-18-1-ernesto-rodriguez-micropar.txt`
-      ([retiré] créée) ; [À COMPLÉTER] liens guide, modèle, app, données ; envoi = humain. **Version de
-      référence** (décision du 2026-12-18) : celle de [privé] ; puce « Legal references » (erreurs du
-      rapport du 27-03) ajoutée ; `docs/notes/micropar-reponse-brouillon.md` marqué REMPLACÉ, plus tenu. **Déposé dans [messagerie]** le 2026-12-18 (API,
-      brouillon [retiré], fil [retiré], À Ernesto, Cc [retiré]), NON envoyé : avant envoi, remplir les
-      [À COMPLÉTER] et revoir « apologies for the slow reply » ([retiré] a déjà répondu brièvement le 16-12 ; [retiré] a
-      demandé le 12-12 où trouver le code de MICROPAR). En cas de nouvelle version : `--remplacer`.
+- [ ] Courriel à Ernesto : suivi (brouillon, envoi, relances) tenu dans le backlog privé des sources,
+      `~/data/policy-guides-sources/paraguay/docs/notes/ernesto/backlog-correspondance.md`. Envoi = humain.
 - [ ] (8e session) Microdonnées annuelles EPHC 2024-2025 : ine.gov.py (168.90.177.189) **filtre https par pays** :
-      443 joignable d'Espagne et des États-Unis (check-host.net), hors délai de TN, FR ([serveur]), NL, SE, SI, RU, IR ;
-      port 80 → 302 vers https. Voies : VPN sortant ES/US ; GitHub Actions (runners US, décision) ; Ernesto. Dans le .eml MICROPAR (fil depuis déc. 2025), les
-      3 liens [retiré] sont les [retiré] (signature), pas des données. [retiré]: 12 fichiers, AUCUN fichier annuel ; 6 nouveaux copiés dans
-      `corpus/[retiré]/` (rapport ES 27-03-2026 et versions intermédiaires, questionnaire docx, liste des membres
-      du ménage), registre à jour. Ernesto a les fichiers annuels (il reproduit 16,0 % / 19,6 %) : les lui demander
-      (ajouter à `micropar-reponse-brouillon.md`) ou télécharger depuis un autre réseau / VPN.
+      443 joignable d'Espagne et des États-Unis (check-host.net), hors délai depuis plusieurs autres pays ;
+      port 80 → 302 vers https. Voies : VPN sortant ES/US ; GitHub Actions (runners US, décision) ; Ernesto
+      (détail dans le backlog privé des sources).
 - [x] (9e session) Rapport ES du 27-03-2026 comparé à la version 07-01 et au documento técnico du 30-10 :
-      `docs/notes/rapport-es-2026-03-27-comparaison.md`. Dans la version 27-03, « Ley 6535/2022 », « Ley 6494/2024 »,
+      `~/data/policy-guides-sources/paraguay/docs/notes/ernesto/rapport-es-2026-03-27-comparaison.md`. Dans la version 27-03, « Ley 6535/2022 », « Ley 6494/2024 »,
       les 30 % sans Decreto 8175 et l'IPS en déduction sont toujours là (vérifié par grep). Le rapport cite aussi un
       « Decreto 3109/2019 » pour l'IVA, alors que nous avons 3107. Le documento técnico corrige tout sauf l'IPS.
 - [ ] Suites de la comparaison : pistes NV du §3 (Decreto 3109 vs 3107, Decreto 4589/2025, Ley 6800/2024 « aporte
@@ -316,8 +308,8 @@
       base législative dans la langue de la page ») ; la branche `gen-es` (worktree utilisé ici) ne l'a pas.
 - [x] (9e session) Poussées sans PR ni fusion : openfisca-policy-app `cas-types-reforme-es` (e3c33b6, public-policy-labs) ;
       portail `benjello/pages-pays` (42fbf75 ; Paraguay « in preparation », sans lien guide ni app).
-- [ ] Restent : premiers commits de l'app et de `policy-guides-sources/paraguay` (`/commit` dans chaque dossier) ;
-      distant du guide et de l'app à créer (privé recommandé, décision) ; PR du portail après liens guide + app.
+- [x] (10e session) Premiers commits : app fdee2ae ; sources c2ad0b5, poussé (`benjello/policy-guides-sources-paraguay`).
+- [ ] Restent : distant du guide et de l'app à créer (privé recommandé, décision) ; PR du portail après liens guide + app.
 - [ ] Socle : branche `gen-es` (9d167e5, blocs engendrés en es, `langue_origine`) **non poussée**, en avance de 1 et
       en retard de 7 sur origin/main ; à rebaser sur main (conflit probable sur `squelette.py`) puis pousser/fusionner
       (décision) ; ensuite repointer le guide sur le socle main et retirer le worktree.
@@ -386,3 +378,13 @@
       Caja Fiscal — rouvrir la CSJ (csj.gov.py, presse depuis juin 2026) et le décret de l'art. 23 à la prochaine passe.
       Prestations — exécution PAM/Tekoporã 2024-2025 ; texte du +25 % (2023) ; périodicité de Tekoporã ; plafond par
       famille ; écart de G 830 (calcul vs ministre) ; Decretos 7743/2011, 4615/2015 ; part du PIB (1,6 %) non reprise.
+
+## Lab Paraguay en ligne (10e session, 2026-12-19)
+
+- [ ] Instance `lab-paraguay.tax-benefit.org` sur le modèle de `public-policy-labs/deploy` (privé) : `pays/paraguay/`
+      (pyproject + uv.lock ; adaptateur `public-policy-labs/paraguay` **privé** → épinglage git+ssh comme `pays/tunisia`),
+      `lab.env` (port libre, p. ex. 8813, écoute 10.131.1.2), données EPHC (`donnees.sh` ou `data_files()`).
+      Côté Emmanuel : DNS, client Keycloak `lab-paraguay` (realm `tax-benefit`), rôle `lab-paraguay-lecteur` / groupe
+      `lab-paraguay`, oauth2-proxy + vhost. Puis lien « Public Policy Lab » dans la page Paraguay du portail (comme
+      Mali, Sénégal), accès restreint par Keycloak. Décision : lancement.
+- [x] Guide public : correspondance retirée du backlog et de l'historique (10e session), avant le premier push.

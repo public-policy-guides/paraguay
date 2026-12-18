@@ -129,7 +129,7 @@ du site ; écris ta note dans `docs/notes/` et rien d'autre.
    Corpus local des fascicules : `~/data/policy-guides-sources/official-gazettes/paraguay` (`corpus.yml`). Si la commande n'existe
    pas encore, interroge le site comme décrit ci-dessous.
 3. **Matière secondaire** : rapport « The tax and social benefits system in Paraguay » (07-01-2026),
-   texte dans `docs/notes/matiere/rapport-2026-01-07-{en,es}.txt`. Il oriente, il ne se cite pas.
+   texte dans `~/data/policy-guides-sources/paraguay/docs/notes/ernesto/matiere/rapport-2026-01-07-{en,es}.txt`. Il oriente, il ne se cite pas.
 
 ## Où trouver quoi
 
