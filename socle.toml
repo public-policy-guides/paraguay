@@ -18,6 +18,8 @@ langue = "en"
 # Dépôt GitHub du repère (lu par `socle-deployer publier`).
 [publication]
 depot = "public-policy-guides/paraguay"
+# Post-traitement HTML (ppg-optimize) : auto-héberge le polyfill cdnjs des pages à formules, sinon la recette échoue.
+optimiser = true
 
 # Traduction (lue par `socle-traduire`) ; clé du modèle dans l'environnement, jamais ici.
 [traduction]

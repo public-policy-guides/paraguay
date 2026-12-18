@@ -1,0 +1,80 @@
+# Généré par ppg-deploy (socle.deploiement). Idempotent : réexécuter la commande pour régénérer.
+name: Déployer le site (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Clé de lecture du socle (dépôt privé)
+        uses: webfactory/ssh-agent@v0.9.0
+        with:
+          ssh-private-key: ${{ secrets.SOCLE_DEPLOY_KEY }}
+
+      - name: known_hosts GitHub
+        run: ssh-keyscan github.com >> ~/.ssh/known_hosts
+
+      - name: Installer Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Installer uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Synchroniser l'environnement
+        run: uv sync --extra site
+
+      - name: Assembler le multi-book (structure-es.yml)
+        run: uv run ppg-assemble --manifest structure-es.yml --root site --output site/_site --optimize
+      - name: Assembler le multi-book (structure-en.yml)
+        run: uv run ppg-assemble --manifest structure-en.yml --root site --output site/_site --optimize
+      - name: Garde-fou golden (non-régression du contenu)
+        run: |
+          if [ -f golden/contenu.json ]; then
+            uv run ppg-golden verify --site site/_site --golden golden/contenu.json
+          else echo 'pas de golden — garde-fou ignoré'; fi
+      - name: Recette de qualité (code visible, mentions, tiers, actifs, budget)
+        run: uv run ppg-acceptance --site site/_site --max-page-kb 1800
+      - name: Pages HTML en artefact (diagnostic d'un échec)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pages-html-diagnostic
+          path: site/_site/**/*.html
+          retention-days: 3
+          if-no-files-found: ignore
+
+      - name: Assembler le site public
+        run: |
+          rm -rf _public && mkdir -p _public
+          cp -a site/_site/. _public/
+
+      - name: Préparer l'artefact Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Déployer sur Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

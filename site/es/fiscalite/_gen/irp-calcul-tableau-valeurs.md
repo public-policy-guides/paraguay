@@ -5,8 +5,8 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 | Tramo de renta neta | 1 de enero de 2020 |
 |---|---:|
 | Tramo 1 | 8 % hasta 50.000.000 |
-| Tramo 2 | 9 % más de 50.000.000 |
-| Tramo 3 | 10 % más de 150.000.000 |
+| Tramo 2 | 9 % por encima de 50.000.000 |
+| Tramo 3 | 10 % por encima de 150.000.000 |
 
 : IRP sobre las rentas de servicios personales: tasas marginales por tramo de renta neta (Ley 6380/2019, art. 69) (guaraníes por año) {#tbl-irp-bareme .striped}
 

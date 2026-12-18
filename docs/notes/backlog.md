@@ -309,10 +309,23 @@
 - [x] (9e session) Poussées sans PR ni fusion : openfisca-policy-app `cas-types-reforme-es` (e3c33b6, public-policy-labs) ;
       portail `benjello/pages-pays` (42fbf75 ; Paraguay « in preparation », sans lien guide ni app).
 - [x] (10e session) Premiers commits : app fdee2ae ; sources c2ad0b5, poussé (`benjello/policy-guides-sources-paraguay`).
-- [ ] Restent : distant du guide et de l'app à créer (privé recommandé, décision) ; PR du portail après liens guide + app.
-- [ ] Socle : branche `gen-es` (9d167e5, blocs engendrés en es, `langue_origine`) **non poussée**, en avance de 1 et
-      en retard de 7 sur origin/main ; à rebaser sur main (conflit probable sur `squelette.py`) puis pousser/fusionner
-      (décision) ; ensuite repointer le guide sur le socle main et retirer le worktree.
+- [x] (10e session) Guide poussé en PUBLIC sur `public-policy-guides/paraguay` (historique nettoyé : notes Ernesto, correspondance,
+      `.pi/ghost-autocomplete` retirés ; sauvegarde d'avant : `/tmp/guide-paraguay-avant-filtre.bundle`). App en PRIVÉ sur
+      `public-policy-labs/paraguay`.
+- [ ] GitHub Pages du guide (11e session) : `.github/workflows/pages.yml` écrit par `ppg-deploy install` (multi-book en+es),
+      `ppg-deploy verify` OK, **non commité**. `ppg-deploy publish` (simulation) : reste clé « CI public-policy-guides/paraguay
+      (lecture) » sur le socle + secret `SOCLE_DEPLOY_KEY`, et activation de Pages. Ordre : push du socle main (gen-es) →
+      `uv lock --upgrade-package socle-socio-fiscal` (uv.lock pointe f01616a) → commit + push du guide → `ppg-deploy publish
+      --root . --executer` → `gh run watch` → `ppg-deploy verify --url https://public-policy-guides.github.io/paraguay/`.
+- [ ] Portail (11e session) : branche locale `benjello/guide-paraguay` (sur `benjello/quarto` d1dd95b, passage du portail à
+      Quarto, **non poussée**, d'une autre session) dans `public-policy-guides.github.io` : liens guide en/es + dépôt, étiquette
+      « draft »/« borrador » ; non commité. Textes es à relire. PR après mise en ligne du guide ; lien lab ensuite.
+- [ ] (ancien) Restent : distant du guide et de l'app à créer (privé recommandé, décision) ; PR du portail après liens guide + app.
+- [x] (11e session) Socle : `gen-es` rebasée sur origin/main 68c327e sans conflit (cb82e7c) + 66a5e55 (doublon de la clé
+      `"es"` dans `repere.LIBELLES` retiré — version de main gardée : « por encima de », « Ámbito », « derogación » ;
+      docstring de `squelette`). Tests socle 999 OK ; guide : socle-engendrer (1 bloc es : « más de » → « por encima de »),
+      BILAN OK. **Non poussée** : fusion = `git merge --ff-only gen-es` dans le socle main + push (décision) ; puis retirer
+      le worktree `wt-socle-gen-es` et lancer le guide sans `--with-editable`.
 - [ ] Suites du lot E : décret de mise en vigueur de l'IVA en
       1992, Ley 3307 (report 2006 → ?), Decreto 9371/2012 sur pièce officielle, transition SET → DNIT (dispositions
       finales de la Ley 7143), actualisation art. 139.
@@ -387,4 +400,10 @@
       Côté Emmanuel : DNS, client Keycloak `lab-paraguay` (realm `tax-benefit`), rôle `lab-paraguay-lecteur` / groupe
       `lab-paraguay`, oauth2-proxy + vhost. Puis lien « Public Policy Lab » dans la page Paraguay du portail (comme
       Mali, Sénégal), accès restreint par Keycloak. Décision : lancement.
+      (11e session) **Préparé, non commité** : `public-policy-labs/deploy` cloné dans `~/projets/public-policy-labs/deploy`,
+      `pays/paraguay/` (lab.env port 8813 — libre sur le serveur, vérifié ; LAB_MEMORY_MAX=2G à mesurer ; service.env
+      `POLICY_APP_GENERIC_TABS=0` ; `donnees.sh` vide, l'adaptateur n'a pas `data_files()` ; pyproject : app@fdee2ae git+ssh,
+      overrides policy-app v0.9.1 et openfisca-paraguay@f4eb091 ; uv.lock), ligne au tableau du README. Essai local de
+      l'environnement verrouillé : HTTP 200, « Public Policy Lab — Paraguay ». Reste : commit + push du dépôt deploy,
+      `./deployer.sh paraguay`, demande à Emmanuel (DNS, Keycloak, proxy → 10.131.1.2:8813).
 - [x] Guide public : correspondance retirée du backlog et de l'historique (10e session), avant le premier push.
