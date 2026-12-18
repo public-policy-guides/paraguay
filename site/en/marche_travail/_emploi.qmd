@@ -17,7 +17,7 @@ This chapter sets out, for this volume and for the guide as a whole, what the wo
 Four points summarise these magnitudes.
 
 - **Low unemployment and a high employment rate.** In the fourth quarter of 2025, 3.6 % of the labour force was unemployed and 70.8 % of the population aged 15 and over was employed (@sec-emploi-emploi-chomage) [@ine-ephc-t4-2025-mercado-laboral].
-- **Informal employment is the majority.** In 2025, 60.1 % of persons employed outside agriculture were informal; the share reached 62.5 % among women, 89.4 % among those aged 15 to 19, and about nine in ten among domestic workers (@sec-emploi-informalite) [@ine-ocupacion-informal-2025].
+- **Informal employment is the majority.** In 2025, 60.1 % of persons employed outside agriculture were informal; the share reached 62.5 % among women, 89.4 % among those aged 15 to 19, and 95.0 % among domestic workers (@sec-emploi-informalite-qui) [@ine-ocupacion-informal-2025; @ine-ocupacion-informal-2022-2025-cuadros-2-6].
 - **Most wage earners contribute to no pension fund.** In 2023, 58.3 % of wage earners, about 966,000 persons, paid contributions to no pension fund, according to the Ministry of Labour, Employment and Social Security (MTESS), working on the survey's microdata (@sec-emploi-salaries-cotisants) [@mtess_reporte_tecnico_2_2024, p. 6].
 - **These figures come from a survey, not from the records of the social insurance institute.** The number of persons who contribute to the [IPS](#g-ips) is a different figure, from a different family, as the box below explains.
 
@@ -76,7 +76,9 @@ The same table gives the labour force participation rate and the employment rate
 
 {{< include _gen/emploi-activite.md >}}
 
-<!-- TODO (données) sous-emploi (deux définitions, notes 2/ et 3/ du Cuadro 1, rupture 2019) non relevé -->
+The same Cuadro also carries the rate of time-related underemployment (*subocupación por insuficiencia de tiempo de trabajo*, “visible underemployment”). The table gives it in two versions, which the source marks with footnotes 2/ and 3/ and which are shown here as two separate series, never joined (@fig-emploi-subocupacion) [@ine-ephc-tasas-2017-2026]. The series marked 3/ runs from the first quarter of 2017 to the second quarter of 2026, except for the second quarter of 2020, which the INE does not publish for this line; it ranged from 2.6 % (third quarter of 2023) to 8.9 % (third quarter of 2020) and stood at 3.5 % in the fourth quarter of 2025, consistent with @tbl-emploi-t4. The series marked 2/ starts only in the first quarter of 2019, after the INE recalculated the rate on the main occupation alone following changes to the questionnaire; it ranged from 2.7 to 9.3 % over its own period and stood at 3.7 % in the fourth quarter of 2025. The two series track each other closely from 2019 onward but are not identical, and the guide does not choose between them.
+
+{{< include _gen/emploi-subocupacion.md >}}
 
 <!-- TODO (documentaliste) notice INE 3102 (T3 2026) et résumé EPHC 3er trimestre 2026 : taux d'activité, d'occupation, chômage, sous-emploi (Wayback en échec ; rejouer sous VPN) ; valeurs T3 2025 (notice 2668, extrait seulement) et T3 2026 (presse) à ne publier qu'après lecture de la page INE -->
 
@@ -98,25 +100,27 @@ The three measures differ by their period, their population and their criterion,
 
 The first is the INE's **annual** measure of informal employment outside agriculture, presented in its publication *Ocupación Informal 2022 y 2025*. In 2025, 60.1 % of persons employed outside agriculture were informal, about 1,663,000 persons [@ine-ocupacion-informal-2025].
 
-The second is the INE's **quarterly** rate of informal employment outside agriculture, which follows the same scope with the quarter as its period. Its values are not presented in this guide. The annual rate for 2025 and the quarterly rate for the third quarter of 2025 differ; the reason for the gap between an annual and a quarterly measure of the same scope is not established, and the two are not combined.
+The second is the INE's **quarterly** measure, which follows the same scope and definition with the quarter as its period. In the table it publishes on its employment page, the INE gives it as the share of **formal** employment outside agriculture, by occupational category but not by sex (Cuadro N° 14); the informal share is not published in that table and is not computed here (@fig-emploi-formalite) [@ine-ephc-ocupados-formales-2017-2026]. Between the first quarter of 2017 and the second quarter of 2026, the formal share ranged from 35.3 % (fourth quarter of 2017) to 41.5 % (third quarter of 2025) of persons employed outside agriculture, and stood at 38.3 % in the second quarter of 2026. It differs widely by category: in the second quarter of 2026, 80.3 % of public-sector employees, 43.1 % of private-sector employees, 20.3 % of own-account workers and 4.4 % of domestic workers were formal. The annual rate for 2025 and the quarterly rate for the third quarter of 2025 differ; the reason for the gap between an annual and a quarterly measure of the same scope is not established, and the two are not combined.
 
-<!-- TODO (documentaliste) série trimestrielle INE de l'informalité non agricole (T3 2023, T3 2025, T3 2026 connus par la presse seulement : Hoy 30-10-2026, Revista PLUS 02-11-2026) ; raison de l'écart entre l'annuelle 2025 et la trimestrielle T3 2025 -->
+<!-- TODO (documentaliste) taux trimestriel d'INFORMALITÉ publié par l'INE (T3 2023, T3 2025, T3 2026 connus par la presse seulement : Hoy 30-10-2026, Revista PLUS 02-11-2026 ; le Cuadro 14 ne donne que les formels) ; raison de l'écart entre l'annuelle 2025 et la trimestrielle T3 2025 ; âge du champ du Cuadro 14 non indiqué -->
 
 The third is that of the MTESS, which works on the EPHC microdata for wage earners only and measures formality “en términos del aporte a una caja de jubilación”: a wage earner who contributes to no pension fund, whatever the fund, is informal. In 2023, 58.3 % of wage earners were informal in this sense, about 966,000 workers [@mtess_reporte_tecnico_2_2024, p. 6]. This measure covers wage earners only and leaves out the self-employed; it is not comparable with the INE's rates.
 
 | Measure | Producer | Population | Criterion of informality | Period | Value |
 |---|---|---|---|---|---:|
 | Informal employment outside agriculture, annual | INE | employed persons outside agriculture | self-employed: no RUC registration; employees: no contribution to a pension scheme | 2025 | 60.1 % |
-| Informal employment outside agriculture, quarterly | INE | employed persons outside agriculture | same definition | quarter | — |
+| Formal employment outside agriculture, quarterly | INE | employed persons outside agriculture | same definition, published as the formal share | 2025 Q3 | 41.5 % formal |
 | Informal wage earners | MTESS, from EPHC microdata | wage earners | no contribution to any pension fund | 2023 | 58.3 % |
 
 : Three measures of informality, Paraguay (% of the population covered) {#tbl-emploi-mesures .striped}
 
-Source: INE, release on *Ocupación Informal 2022 y 2025* [@ine-ocupacion-informal-2025]; MTESS, *Reporte Técnico N° 2* [@mtess_reporte_tecnico_2_2024, p. 6].
+Source: INE, release on *Ocupación Informal 2022 y 2025* [@ine-ocupacion-informal-2025]; INE, EPHC, Cuadro N° 14 [@ine-ephc-ocupados-formales-2017-2026]; MTESS, *Reporte Técnico N° 2* [@mtess_reporte_tecnico_2_2024, p. 6].
 
 Note: survey family; the three measures are estimated from the EPHC. A dash marks a value not read on a page of the INE. The rows are not linked: they differ by period, population and criterion.
 
 The INE's annual measure is published for 2022 to 2025 (@fig-emploi-informalite). Informal employment outside agriculture fell from 62.5 % in 2022 to 60.1 % in 2025, with a pause in 2024 (61.4 %, after 61.1 % in 2023). It is higher among women than among men in each year, by four to five points [@ine-ocupacion-informal-2022-2025-cuadros].
+
+{{< include _gen/emploi-formalite.md >}}
 
 {{< include _gen/emploi-informalite.md >}}
 
@@ -126,25 +130,71 @@ The INE's annual measure is published for 2022 to 2025 (@fig-emploi-informalite)
 
 ### Who is informal in 2025 {#sec-emploi-informalite-qui}
 
-According to the INE's annual measure, informality in 2025 was more frequent among women (62.5 %) than among men (58.2 %), and highest at both ends of working life: 89.4 % among those aged 15 to 19 and 79.4 % among those aged 65 and over. About nine domestic workers in ten and eight independent workers in ten were informal. Informality is also lower at higher incomes: it concerned 79.8 % of those who earned less than one [legal minimum wage](#g-sml), and 26.2 % of those who earned three minimum wages or more (@tbl-emploi-qui) [@ine-ocupacion-informal-2025].
+According to the INE's annual measure, informality in 2025 was more frequent among women (62.5 %) than among men (58.2 %), and in rural areas (72.1 %) than in urban areas (57.3 %). By age, it was highest at both ends of working life: 89.4 % among those aged 15 to 19 and 79.4 % among those aged 65 and over, against 51.0 % to 52.2 % between the ages of 35 and 49. By occupational category, it concerned 95.0 % of domestic workers, 77.1 % of own-account workers and all unpaid family workers, but 18.6 % of public-sector employees. Among wage earners, the only group for which the INE crosses informality with income, it concerned 79.8 % of those who earned less than one [legal minimum wage](#g-sml), fell to 17.3 % between 2.5 and 3 minimum wages, and stood at 26.2 % at three minimum wages or more (@tbl-emploi-qui) [@ine-ocupacion-informal-2022-2025-cuadros; @ine-ocupacion-informal-2022-2025-cuadros-2-6]. The share fell between 2022 and 2025 in most groups of the table; it rose among those aged 65 and over (from 75.3 % to 79.4 %) and, slightly, among wage earners earning three minimum wages or more.
 
-| Group | Informal employment<br>(% of employed persons outside agriculture in the group) |
-|---|---:|
-| Women | 62.5 |
-| Men | 58.2 |
-| Aged 15 to 19 | 89.4 |
-| Aged 65 and over | 79.4 |
-| Domestic workers | about 90 |
-| Independent workers | about 80 |
-| Earning less than one minimum wage | 79.8 |
-| Earning three minimum wages or more | 26.2 |
-| **All employed persons outside agriculture** | **60.1** |
+| Group | 2022 | 2025 |
+|---|---:|---:|
+| **All employed persons outside agriculture** | **62.5** | **60.1** |
+| *By sex and area* | | |
+| Women | 65.4 | 62.5 |
+| Men | 60.3 | 58.2 |
+| Urban areas | 59.8 | 57.3 |
+| Rural areas | 74.7 | 72.1 |
+| *By age (selected groups)* | | |
+| 15 to 19 | 91.8 | 89.4 |
+| 20 to 24 | 72.9 | 68.2 |
+| 35 to 39 | 56.8 | 51.0 |
+| 60 to 64 | 67.9 | 66.2 |
+| 65 and over | 75.3 | 79.4 |
+| *By occupational category* | | |
+| Public-sector employees | 21.7 | 18.6 |
+| Private-sector employees | 59.8 | 57.2 |
+| Employers | 36.6 | 26.9 |
+| Own-account workers | 77.5 | 77.1 |
+| Unpaid family workers | 100.0 | 100.0 |
+| Domestic workers | 95.7 | 95.0 |
+| *Wage earners, by monthly income (in minimum wages)* | | |
+| All wage earners | 56.8 | 55.0 |
+| Less than 1 | 80.9 | 79.8 |
+| 1 to less than 1.5 | 54.6 | 49.3 |
+| 1.5 to less than 2 | 44.2 | 40.9 |
+| 2 to less than 2.5 | 32.5 | 28.0 |
+| 2.5 to less than 3 | 23.7 | 17.3 |
+| 3 or more | 25.9 | 26.2 |
 
-: Informal employment outside agriculture by sex, age, occupational category and income, Paraguay, 2025 (%, INE definition) {#tbl-emploi-qui .striped}
+: Informal employment outside agriculture by sex, area, age, occupational category and income, Paraguay, 2022 and 2025 (% of employed persons outside agriculture in the group, INE definition) {#tbl-emploi-qui .striped}
 
-Source: Instituto Nacional de Estadística, release on *Ocupación Informal 2022 y 2025* [@ine-ocupacion-informal-2025].
+Source: Instituto Nacional de Estadística, EPHC, *Ocupación informal 2022-2025*, Cuadros N° 1 (sex and area), 2 (age), 4 (income) and 6 (occupational category) [@ine-ocupacion-informal-2022-2025-cuadros; @ine-ocupacion-informal-2022-2025-cuadros-2-6].
 
-Note: survey family (INE, EPHC, annual). For domestic and independent workers, the INE gives the share as “nine in ten” and “eight in ten”. Income is expressed as a multiple of the legal minimum wage, as published by the INE; the minimum wage is presented in @sec-sml.
+Note: survey family (INE, EPHC, annual; persons aged 15 and over; weights revised in 2025; excluding the departments of Boquerón and Alto Paraguay, indigenous communities and collective dwellings). The income rows cover wage earners only (public and private employees and domestic workers); income is expressed as a multiple of the legal minimum wage in force each year, as published by the INE; the minimum wage is presented in @sec-sml. The other age groups are given in Cuadro N° 2.
+
+Informality also falls with schooling and with the size of the firm. In 2025 it concerned 84.2 % of employed persons with one to six years of schooling and 36.5 % of those with thirteen to eighteen years; 73.5 % of those working in micro-enterprises (one to ten persons) and 19.2 % of those working in firms of 51 persons or more. By branch, it was highest in construction (81.7 %) and in trade, restaurants and hotels (63.9 %), and lowest in finance, insurance and real estate (36.1 %) (@tbl-emploi-qui-travail) [@ine-ocupacion-informal-2022-2025-cuadros-3-8].
+
+| Group | 2022 | 2025 |
+|---|---:|---:|
+| *By years of schooling* | | |
+| No schooling | 98.9 | 90.1 |
+| 1 to 6 years | 85.3 | 84.2 |
+| 7 to 12 years | 70.1 | 68.5 |
+| 13 to 18 years | 38.6 | 36.5 |
+| *By size of the firm* | | |
+| 1 to 10 persons | 76.1 | 73.5 |
+| 11 to 30 persons | 40.1 | 36.3 |
+| 31 to 50 persons | 28.9 | 29.6 |
+| 51 persons or more | 22.0 | 19.2 |
+| *By branch of activity* | | |
+| Manufacturing | 58.5 | 55.1 |
+| Construction | 84.3 | 81.7 |
+| Trade, restaurants and hotels | 67.8 | 63.9 |
+| Transport, storage and communications | 56.7 | 57.6 |
+| Finance, insurance and real estate | 38.8 | 36.1 |
+| Social, community and personal services | 59.3 | 59.3 |
+
+: Informal employment outside agriculture by years of schooling, size of the firm and branch of activity, Paraguay, 2022 and 2025 (% of employed persons outside agriculture in the group, INE definition) {#tbl-emploi-qui-travail .striped}
+
+Source: Instituto Nacional de Estadística, EPHC, *Ocupación informal 2022-2025*, Cuadros N° 3 (schooling), 7 (size of the firm) and 8 (branch) [@ine-ocupacion-informal-2022-2025-cuadros-3-8].
+
+Note: same scope as @tbl-emploi-qui. Domestic workers form a separate row of Cuadro N° 7 (shown in @tbl-emploi-qui); the rows “does not know” and “not available” are omitted. The branch “electricity, gas and water” is omitted: the INE flags its estimate as based on fewer than 30 sample cases.
 
 ## Wage earners and contributions to social insurance {#sec-emploi-salaries-cotisants}
 

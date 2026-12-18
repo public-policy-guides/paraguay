@@ -2,6 +2,8 @@
 
 from pathlib import Path
 
+import pytest
+
 from reperes_paraguay import figures_poids as fp
 
 RACINE = Path(__file__).resolve().parents[1]
@@ -84,3 +86,77 @@ def test_emploi_releve():
     # identité comptable à l'arrondi de la publication : occupation = activité × (1 − chômage)
     for p, v in d.items():
         assert abs(s["ephc.tasa_fuerza_trabajo"][p] * (1 - v / 100) - s["ephc.tasa_ocupacion"][p]) < 0.01, p
+    # sous-emploi (subocupación visible), deux définitions (notes 2/ et 3/ du Cuadro 1), jamais
+    # raccordées : T4 2025 = 3,5 % (nota 3/, concordant avec @tbl-emploi-t4) et 3,7 % (nota 2/)
+    n3, n2 = s["ephc.tasa_subocupacion_nota3"], s["ephc.tasa_subocupacion_nota2"]
+    assert round(n3[(2025, 4)], 1) == 3.5
+    assert round(n2[(2025, 4)], 1) == 3.7
+    assert min(n3) == (2017, 1) and max(n3) == (2026, 2) and (2020, 2) not in n3  # nota 3/ : lacune
+    assert min(n2) == (2019, 1) and max(n2) == (2026, 2)  # nota 2/ : recalculée à partir de 2019
+    # formalité trimestrielle (Cuadro 14, % de formels publié ; l'informel n'est pas calculé)
+    f = s["ephc.formalidad_no_agro"]
+    assert len(f) == 38 and min(f) == (2017, 1) and max(f) == (2026, 2)
+    assert round(f[(2025, 3)], 1) == 41.5 and round(f[(2017, 1)], 1) == 36.2
+    assert "ephc.informalidad_no_agro_trimestral" not in s
+
+
+# tbl-emploi-qui : libellé de ligne (en) → série de data/series/emploi.csv (Cuadros 1, 2, 4, 6 de l'INE).
+_QUI = {
+    "**All employed persons outside agriculture**": "ephc.informalidad_no_agro",
+    "Women": "ephc.informalidad_no_agro_mujeres", "Men": "ephc.informalidad_no_agro_hombres",
+    "Urban areas": "ephc.informalidad_no_agro_urbana", "Rural areas": "ephc.informalidad_no_agro_rural",
+    "15 to 19": "ephc.informalidad_no_agro_edad_15_19", "20 to 24": "ephc.informalidad_no_agro_edad_20_24",
+    "35 to 39": "ephc.informalidad_no_agro_edad_35_39", "60 to 64": "ephc.informalidad_no_agro_edad_60_64",
+    "65 and over": "ephc.informalidad_no_agro_edad_65_mas",
+    "Public-sector employees": "ephc.informalidad_no_agro_cat_publico",
+    "Private-sector employees": "ephc.informalidad_no_agro_cat_privado",
+    "Employers": "ephc.informalidad_no_agro_cat_empleador",
+    "Own-account workers": "ephc.informalidad_no_agro_cat_cuenta_propia",
+    "Unpaid family workers": "ephc.informalidad_no_agro_cat_familiar",
+    "Domestic workers": "ephc.informalidad_no_agro_cat_domestico",
+    "All wage earners": "ephc.informalidad_asalariados_no_agro",
+    "Less than 1": "ephc.informalidad_asalariados_no_agro_sm_0_1",
+    "1 to less than 1.5": "ephc.informalidad_asalariados_no_agro_sm_1_15",
+    "1.5 to less than 2": "ephc.informalidad_asalariados_no_agro_sm_15_2",
+    "2 to less than 2.5": "ephc.informalidad_asalariados_no_agro_sm_2_25",
+    "2.5 to less than 3": "ephc.informalidad_asalariados_no_agro_sm_25_3",
+    "3 or more": "ephc.informalidad_asalariados_no_agro_sm_3_mas",
+}
+
+# tbl-emploi-qui-travail (Cuadros 3, 7, 8).
+_I = "ephc.informalidad_no_agro"
+_QUI_TRAVAIL = {
+    "No schooling": _I + "_estudio_0", "1 to 6 years": _I + "_estudio_1_6", "7 to 12 years": _I + "_estudio_7_12",
+    "13 to 18 years": _I + "_estudio_13_18", "1 to 10 persons": _I + "_empresa_1_10",
+    "11 to 30 persons": _I + "_empresa_11_30", "31 to 50 persons": _I + "_empresa_31_50",
+    "51 persons or more": _I + "_empresa_51_mas", "Manufacturing": _I + "_rama_industria",
+    "Construction": _I + "_rama_construccion", "Trade, restaurants and hotels": _I + "_rama_comercio",
+    "Transport, storage and communications": _I + "_rama_transporte",
+    "Finance, insurance and real estate": _I + "_rama_finanzas",
+    "Social, community and personal services": _I + "_rama_servicios",
+}
+
+
+@pytest.mark.parametrize("ancre,table", [("tbl-emploi-qui", _QUI), ("tbl-emploi-qui-travail", _QUI_TRAVAIL)])
+def test_tableau_informalite_qui(ancre, table):
+    """Les valeurs des tableaux d'informalité (en et es) sont celles relevées dans les Cuadros de l'INE."""
+    s = fp.lire_series(RACINE / fp.CSV_EMPLOI)
+    textes = {l: (RACINE / f"site/{l}/marche_travail/_emploi.qmd").read_text(encoding="utf-8") for l in ("en", "es")}
+    def lignes(texte):
+        bloc = texte[: texte.index("{#" + ancre + " ")]
+        bloc = bloc[bloc.rindex("| Gr"):]
+        return [[c.strip() for c in l.strip("|").split("|")] for l in bloc.splitlines()
+                if l.startswith("|") and not l.startswith("|---") and l.count("|") == 4]
+    en, es = lignes(textes["en"]), lignes(textes["es"])
+    assert len(en) == len(es)
+    vues = 0
+    for (lib, v22, v25), (_, w22, w25) in zip(en[1:], es[1:]):
+        if not v22:
+            continue  # intertitre
+        serie = s[table[lib]]
+        for annee, ven, ves in ((2022, v22, w22), (2025, v25, w25)):
+            attendu = round(serie[annee], 1)
+            assert float(ven.strip("*")) == attendu, (lib, annee)
+            assert float(ves.strip("*").replace(",", ".")) == attendu, (lib, annee)
+        vues += 1
+    assert vues == len(table)

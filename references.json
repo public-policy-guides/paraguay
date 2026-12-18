@@ -1890,6 +1890,31 @@
   "note": "Classeur « 1. Tasas.xlsx », page Empleo de l'INE ; copie Wayback 20261024000959 ; trimestres 2017-T1 à 2026-T2 ; pondération révisée 2025 ; sha256 fa4c7fd3…"
  },
  {
+  "id": "ine-ephc-ocupados-formales-2017-2026",
+  "type": "dataset",
+  "title": "Cuadro N° 14. Población ocupada por año y ocupación formal no agropecuaria, según categoría ocupacional en la ocupación principal. Año 2017 - 2026",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares Continua (EPHC)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/328/14.%20Ocupados%20Formales.xlsx",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur « 14. Ocupados Formales.xlsx », page Empleo de l'INE ; copie Wayback 20261024001000 ; trimestres 2017-T1 à 2026-T2 ; pondération révisée 2025 ; sha256 b3b9cf65…"
+ },
+ {
   "id": "ine-ocupacion-informal-2022-2025-cuadros",
   "type": "dataset",
   "title": "Cuadro N° 1. Población de 15 y más años de edad ocupada por año y ocupación informal no agropecuaria, según área de residencia y sexo. Años 2022-2025",
@@ -1913,5 +1938,55 @@
    ]
   },
   "note": "Copie Wayback 20261024000956 ; sha256 1d0406de…"
+ },
+ {
+  "id": "ine-ocupacion-informal-2022-2025-cuadros-2-6",
+  "type": "dataset",
+  "title": "Cuadros N° 2, 4 y 6. Población de 15 y más años de edad ocupada por año y ocupación informal no agropecuaria, según grupos de edad (Cuadro 2), tramos de ingreso mensual de los asalariados (Cuadro 4) y categoría ocupacional (Cuadro 6). Años 2022-2025",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Ocupación Informal 2022 y 2025 (EPHC anual)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/publicacion/3/empleo",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     20
+    ]
+   ]
+  },
+  "note": "Fichiers .xls du dossier assets/documento/318 (2_…grupos de edad, 4_…tramos de ingreso mensual, 6_…categoría ocupacional), copies Wayback 20260717221439-41 ; sha256 b40a3a05… (Cuadro 2), 9e9e8f56… (Cuadro 4), 2756091b… (Cuadro 6)."
+ },
+ {
+  "id": "ine-ocupacion-informal-2022-2025-cuadros-3-8",
+  "type": "dataset",
+  "title": "Cuadros N° 3, 7 y 8. Población de 15 y más años de edad ocupada por año y ocupación informal no agropecuaria, según años de estudio (Cuadro 3), tamaño de la empresa (Cuadro 7) y rama de actividad (Cuadro 8). Años 2022-2025",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Ocupación Informal 2022 y 2025 (EPHC anual)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/publicacion/3/empleo",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     20
+    ]
+   ]
+  },
+  "note": "Fichiers .xls du dossier assets/documento/318 (3_…años de estudio, 7_…tamaño de la empresa, 8_…rama de actividad), copies Wayback 20260717221440-41 ; sha256 5d18499a… (Cuadro 3), 05f26ccd… (Cuadro 7), 37c25bf2… (Cuadro 8)."
  }
 ]

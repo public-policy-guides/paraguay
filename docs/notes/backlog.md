@@ -437,11 +437,26 @@
       `fig-emploi-informalite` (2022-2025) ; `figures_poids` gère les périodes « AAAA-Tn » (tracé « trimestres ») ;
       prose en + es (deux paragraphes + une phrase) ; 2 clés de références ; `test_emploi_releve` (concordance avec
       les notices INE, identité occupation = activité × (1 − chômage)). BILAN OK ; site re-rendu.
-      Suites : [x] figure `fig-emploi-activite` (taux d'activité et d'occupation trimestriels, 18e session, en + es, prose + correction de la phrase « 2023 à 2025 » de @sec-emploi-longue-periode) ; [ ] sous-emploi (deux
-      définitions, notes 2/ et 3/ du Cuadro 1, rupture 2019) ; [ ] mesure trimestrielle de la formalité (Cuadro 14,
-      % formels publiés ; l'informel = complément, calcul à décider) → ligne « quarterly » de tbl-emploi-mesures ;
-      [ ] autres tableaux de la page Empleo (informalité par âge, catégorie, revenu 2022-2025 : `tbl-emploi-qui`
-      pourrait citer les tableaux au lieu de la notice) ; [ ] série T3 2026 quand la capture Wayback l'aura ;
+      Suites : [x] figure `fig-emploi-activite` (taux d'activité et d'occupation trimestriels, 18e session, en + es, prose + correction de la phrase « 2023 à 2025 » de @sec-emploi-longue-periode) ; [x] sous-emploi (18e session : séries `ephc.tasa_subocupacion_nota3` 2017-2026 sans 2020-T2 et `_nota2`
+      « ocupación principal » dès 2019, jamais raccordées ; figure `fig-emploi-subocupacion` ; courbe coupée sur un
+      trimestre manquant) ; [x] mesure trimestrielle de la formalité (18e session, option B : % de FORMELS tel que publié, informel non
+      calculé ; séries `ephc.formalidad_no_agro*` par catégorie ; figure `fig-emploi-formalite` ; ligne de
+      tbl-emploi-mesures ; clé `ine-ephc-ocupados-formales-2017-2026`). Reste [ ] : âge du champ du Cuadro 14 non
+      indiqué ; taux trimestriel d'informalité connu par la presse seulement (TODO documentaliste) ;
+      [x] autres tableaux de la page Empleo (19e session, 2026-12-20) : Cuadros 2 (âge), 4 (revenu, SALARIÉS seuls),
+      6 (catégorie) + aires du Cuadro 1 relevés (`releve_emploi.CUADROS_INFORMEL`, séries `ephc.informalidad_no_agro_*`
+      et `ephc.informalidad_asalariados_no_agro_*`) ; `tbl-emploi-qui` refait (2022 et 2025, valeurs lues, en + es),
+      « about nine in ten » remplacé par 95,0 % (prose + vue d'ensemble) ; la phrase sur le revenu précise désormais
+      « parmi les salariés » (elle laissait croire à tous les occupés) ; clé `ine-ocupacion-informal-2022-2025-cuadros-2-6` ;
+      `test_tableau_informalite_qui`. [x] Cuadros 3 (années d'études), 7 (taille d'entreprise), 8 (branche ; « Electricidad,
+      gas y agua » écartée, < 30 cas, signalée par le format « ( ) » du classeur) relevés, tableau `tbl-emploi-qui-travail`
+      (en + es), clé `ine-ocupacion-informal-2022-2025-cuadros-3-8`. Reste [ ] : Cuadros 5, 9, 10, 11 non téléchargés ;
+      [ ] série T3 2026 : PUBLIÉE par l'INE (accueil, capture Wayback 20261217091735 : « Principales resultados EPHC
+      tercer trimestre 2026 », publication-single.php?codec=344) ; fichiers `Publicaciones/Biblioteca/documento/344/`
+      `Anexo_EPHC_2017-2026.xlsx`, `Boletin trimestral_EPHC_3er Trimestre 2026.pdf`, `Presentación_EPHC_3er Trim 2026.pdf`,
+      `ANEXO I - Aspecto Metologico_EPHC_3er Trim 2026.pdf`, `ANEXO ll_Indicadores de Precisión_EPHC_3er Trim 2026.pdf` ;
+      NON archivés (CDX vide le 2026-12-20), Save Page Now en 520, ine.gov.py hors délai d'ici → VPN ES/US. La page
+      Empleo (publicacion/3/empleo) n'a pas de capture après 20261024 ; l'Anexo 2017-2026 remplacerait sans doute les Cuadros 1/14 ;
       [ ] les valeurs 2026-T1/T2 ne sont pas commentées dans la notice : relire à la parution du T3 2026.
 - [ ] Socle (à reporter en session socle) : après ajout de chapitres au manifeste, `socle-verifier-tout` /
       `socle-assembler` ne relancent pas `socle-structurer` (« aucune entrée changée ») : les `_quarto.yml` restent
@@ -464,7 +479,16 @@
         tableaux courts gardés ; note DNIT « 2010-2018 restent à saisir » corrigée ; test `test_macro_releve`.
   - [ ] Restent : SITUFIN 1980-2022 (segment distinct, après explication de la rupture) ; py-dnit-iva (IFP Tabla 2,
         2022-2025) et py-dnit-irp ; part de l'IVA dans les recettes (valeur calculée).
-  - [ ] **Écart de dénominateur 2025** (trouvé par le test) : dans le classeur MEFP 2001 (mai 2026), les % PIB de 2025
+  - [x] (18e session) Dénominateur lu dans le classeur MEFP lui-même : onglet « % PIB », Y116 = 371 826,24 Mds
+        (« *Cifras preliminares 2025 »), sans source ni date ; phrase ajoutée en + es dans sec-macro-pib (§ révisions).
+        Note : `docs/notes/ecart-pib-2025.md`. (19e session) 371 826 rattaché à l'Anexo Estadístico du BCP par deux
+        relais (MarketData, FocusEconomics ; NV sur pièce primaire) ; le PIB 2025 a été RÉVISÉ par les CNA 2025 du BCP
+        fin nov. 2026 (croissance 7,1 % contre 6,6 % en mars ; ABC Color, page relue). Reste [ ] : ouvrir l'Anexo
+        Estadístico xlsx (CDX `bcp.gov.py/documents/20117/213069/*` quand Wayback revient, ou VPN) et le rapport CNA 2025 ;
+        DÉCIDÉ (utilisateur, 2026-12-20) : garder SITUFIN 2025-12 comme dénominateur tant que le rapport CNA 2025 n'est pas
+        ouvert sur pièce, puis basculer. Wayback rejoué le 2026-12-20 : aucun fichier archivé sous
+        `bcp.gov.py/documents/20117/213069/` ; bcp.gov.py 403 en direct → VPN nécessaire. SITUFIN 2026 xlsx, nota metodológica MEF : non suivis.
+  - [ ] (historique) **Écart de dénominateur 2025** (trouvé par le test) : dans le classeur MEFP 2001 (mai 2026), les % PIB de 2025
         impliquent un PIB d'environ 371 830 Mds de PYG, non les 371 033 de SITUFIN 2025-12 (Aux) ; 2003-2024 concordent
         à 0,01 point. Millésime du PIB à établir sur pièce (BCP / note du MEF) avant d'écrire que tous les ratios ont
         le PIB de @sec-macro-pib pour dénominateur (vrai jusqu'en 2024 seulement).
