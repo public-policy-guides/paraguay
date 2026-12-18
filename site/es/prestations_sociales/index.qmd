@@ -14,7 +14,7 @@ la familia en materia de escolaridad y salud [@ley4087_2011, art. 4].
 | Prestación | Quién la recibe | Qué paga | Texto fundacional |
 |---|---|---|---|
 | Pensión universal para personas adultas mayores (@sec-pension-universal) | Personas mayores de 65 años (60 con discapacidad severa, 55 en comunidades indígenas) sin salario, jubilación, aporte a la seguridad social ni impuesto a la renta | Una asignación mensual de al menos el 25 % del salario mínimo legal | Ley 7322/2024 [@ley7322_2024] |
-| Tekoporã (@sec-tekopora) | Familias en situación de pobreza y pobreza extrema que cumplen condiciones de escolaridad, vacunación y controles de salud | Un bono alimentario por familia y un monto por integrante elegible, pagado cada dos meses [@mds_tekopora] | Ley 4087/2011 [@ley4087_2011] |
+| Tekoporã (@sec-tekopora) | Familias en situación de pobreza y pobreza extrema que cumplen condiciones de escolaridad, vacunación y controles de salud | Un bono alimentario por familia y un monto por integrante elegible [@mds_tekopora] | Ley 4087/2011 [@ley4087_2011] |
 
 : Prestaciones monetarias no contributivas que cubre este volumen, Paraguay, 1 de enero de 2026 {#tbl-prestations-carte .striped}
 
@@ -35,6 +35,17 @@ Distribución de Ingresos – 2025*, cuadro 4 [@ine_pobreza_monetaria_2025, p. 2
 Nota: encuesta estadística oficial (EPHC 2025), ingreso declarado por los hogares. Población de
 referencia: excluidos Boquerón, Alto Paraguay, comunidades indígenas, viviendas colectivas y
 empleados domésticos que residen en el hogar [@ine_pobreza_monetaria_2025, pp. 15-17].
+
+El INE estima también el efecto de los principales programas sociales sobre la pobreza. Según su
+comunicado del 27 de marzo de 2026, las dos prestaciones de este volumen y el programa de
+alimentación escolar [Hambre Cero](#g-hambre-cero), en conjunto, evitaron que la pobreza monetaria
+total llegara al 19,9 % en 2025, frente al 16,0 % observado, y que la pobreza extrema ascendiera al
+4,8 %, frente al 2,4 % observado [@ine_noticia_pobreza_2025]. El comunicado no expone el método del
+cálculo, y el efecto no puede repartirse entre los tres programas.
+
+En el presupuesto general de 2026, la pensión tiene asignados G 3.200 mil millones y Tekoporã
+Mbarete G 586 mil millones; se trata de asignaciones, no de gasto ejecutado [@mef_ifp_2025, p. 51].
+Cada capítulo presenta estas cifras con sus fuentes y el proyecto para 2027.
 
 El volumen tiene dos capítulos.
 

@@ -86,7 +86,7 @@ Values on 1 January 2020: $M$ = G 80,000,000 [@ley6380_2019, art. 62]; $s_1$ = G
 Four features follow from this chain.
 
 - **The threshold applies to gross income, the schedule to net income.** A person with gross income just above G 80,000,000 may thus owe tax on a net income well below that amount [@ley6380_2019, arts. 62 and 69].
-- **Amounts are fixed in current guaraníes.** The threshold, the brackets and the income limit for dependants may be updated by the Executive on the consumer price index once the cumulative change exceeds 10 %, the updated amounts being published before the end of January [@ley6380_2019, art. 139].
+- **Amounts are fixed in current guaraníes.** The threshold (art. 62) and the brackets (art. 69), like the amounts of articles 27 and 39 that concern the business income tax, “podrán ser actualizados” by the Executive on the twelve-month change in the consumer price index; the adjustment remains suspended until the cumulative change since the law took effect, or since the last adjustment, exceeds 10 %, and the updated amounts must be published before the end of January of the year in which they apply [@ley6380_2019, art. 139]. The update is thus a power of the Executive, not an automatic indexation. The income limit of G 30,000,000 a year for dependants [@ley6380_2019, art. 65 n° 3] is not among the amounts that article 139 lists, and can be changed only by law.
 - **Each spouse is taxed separately.** In a marital partnership (*sociedad conyugal*), each spouse is a taxpayer in his or her own right and declares 100 % of the income from his or her own work and own property, and of the income from community property of which he or she is the holder; income from property held in co-ownership is shared in proportion to each one's part [@ley6380_2019, art. 51].
 - **Losses are not carried forward**, except those arising from the purchase of a dwelling, which may be offset up to 20 % of net income over five years [@ley6380_2019, arts. 64 and 66].
 
@@ -112,29 +112,32 @@ Compared with the regime of 2012, the reform changes five things [@ley4673_2012,
 
 The same text creates, or moves, three things. It creates a separate category for capital income and gains, the [IRP-RGC](#r-irp-2020-rgc) [@ley6380_2019, arts. 57-61], described in @sec-irp-rgc. It creates the dividend tax, the IDU [@ley6380_2019, arts. 40-46], which will have its own chapter. And it carries taxpayers over: the persons liable to the former tax became liable to the new IRP automatically, while those who received only dividends, now subject to the IDU, ceased to be liable [@decreto3184_2019, art. 3].
 
-**Between 2020 and 2026**, the tax has been adjusted by regulation only: Decreto 3184/2019 of 30 December 2019 regulates both categories [@decreto3184_2019]; Resolución General N° 69/2020 of the tax administration, of 5 November 2020, regulates the IRP and approves the return forms [@rg69_2020, art. 1]; Decreto 3667/2020 postponed the withholding on game winnings from 30 June 2020 to 1 January 2021 [@decreto3667_2020, art. 1]. No law amending articles 47 to 70 of Ley 6380/2019, and no decree updating the amounts under article 139, is identified here; on 1 January 2026, the legislative provisions of the IRP therefore stand as enacted in 2019. The register below lists these texts date by date.
+**Between 2020 and 2026**, the tax has been adjusted by regulation only: Decreto 3184/2019 of 30 December 2019 regulates both categories [@decreto3184_2019]; Resolución General N° 69/2020 of the tax administration, of 5 November 2020, regulates the IRP and approves the return forms [@rg69_2020, art. 1]; Decreto 3667/2020 of [5 June 2020]{.insecable}, adopted in the context of the COVID-19 emergency, postponed the withholding on game winnings from 30 June 2020 to 1 January 2021 [@decreto3667_2020, art. 1].
+
+Two decrees have since rewritten articles of the Annex to Decreto 3184/2019. Decreto 4661/2020 of [31 December 2020]{.insecable} organises the withholding of the IRP on cash prizes from games of chance: it sets a withholding of 8 % on the prizes [@decreto4661_2020, art. 3], makes the operator a withholding agent for every cash prize that “en forma individual sea igual o superior a quinientos mil guaraníes (G. 500.000.-)” (new article 50 of the Annex), and designates real-estate management and mandate companies as withholding agents (new article 16). It takes effect on 1 January 2021, except for the new article 16, in force from the day after its publication [@decreto4661_2020, arts. 9-11]. Decreto 7047/2022 of [10 May 2022]{.insecable} rewrites articles 9, 31, 40 and 54 of the Annex — severance pay, the base of sales of movable goods, registration and other income from personal services [@decreto7047_2022]. Under the new article 9, only “el monto que excediera el límite legal establecido en la legislación laboral, en concepto de indemnización por falta de preaviso y por despido” enters the base of the tax [@decreto7047_2022, art. 1].
+
+On the legislative side, the only law identified as amending Ley 6380/2019 since 2020, Ley 7067/2023, concerns the IVA (article 100) and leaves the IRP untouched [@ley7067_2023]. No law amending articles 47 to 70 of Ley 6380/2019 is identified here, and the list of tax decrees published by the tax administration, in its state of 15 June 2026, contains no decree updating the amounts under article 139 [@dnit_decretos_2026]; on 1 January 2026, the legislative provisions of the IRP therefore stand as enacted in 2019. The register below lists these texts date by date.
 
 <!-- RECHERCHE FR-IRP-02 : lois 2020-2025 modifiant les arts. 47-70 de la Ley 6380/2019 (voir docs/notes/fiscalite-irp-note.md, § 11) -->
-<!-- RECHERCHE FR-IRP-01 : décrets modifiant l'Anexo du Decreto 3184/2019 (voir docs/notes/fiscalite-irp-note.md, § 11) -->
 
 {{< include _gen/irp-reformes-registre.md >}}
 
 <!-- TODO (documentaliste) exposé des motifs de la Ley 6380 (Mensaje n° 188) et sources de l'époque (presse, FMI) pour le contexte -->
 
-<!-- TODO (documentaliste) numéros et dates des décrets modifiant l'Anexo du Decreto 3184 (arts. 9, 31, 40, 54 ; 16 et 50), page IRP/Decretos de la DNIT -->
+<!-- TODO (documentaliste) Decretos 4661/2020 et 7047/2022 : n° et date de Gaceta (textes lus sur relais impuestospy) ; numéros d'articles du 7047 pour les arts. 31, 40 et 54 de l'Anexo ; vérifier que l'art. 54 de l'Anexo cité au § calcul (vouchers, food cards) est bien la rédaction de 2022 -->
 
 ## The IRP on 1 January 2026 {#sec-irp-etat-du-droit}
 
-On 1 January 2026, the IRP is the tax enacted in 2019 and in force since 1 January 2020. The threshold of the tax on personal-service income is G 80,000,000 of gross income a year [@ley6380_2019, art. 62]; the schedule taxes net income at 8 % up to G 50,000,000, 9 % up to G 150,000,000 and 10 % above [@ley6380_2019, art. 69]; capital income and gains are taxed at 8 % [@ley6380_2019, art. 60]. These amounts have not changed in current guaraníes since 2020: no decree updating them under article 139 is identified here. Their value in constant guaraníes is not computed in this edition.
+On 1 January 2026, the IRP is the tax enacted in 2019 and in force since 1 January 2020. The threshold of the tax on personal-service income is G 80,000,000 of gross income a year [@ley6380_2019, art. 62]; the schedule taxes net income at 8 % up to G 50,000,000, 9 % up to G 150,000,000 and 10 % above [@ley6380_2019, art. 69]; capital income and gains are taxed at 8 % [@ley6380_2019, art. 60]. These amounts have not changed in current guaraníes since 2020: no decree updating them under article 139 is identified here (@sec-irp-reformes). That article allows the Executive to update the threshold and the brackets on the consumer price index, but does not oblige it to; the income limit of G 30,000,000 for dependants lies outside its scope [@ley6380_2019, arts. 65 and 139]. Their value in constant guaraníes is not computed in this edition.
 
-<!-- RECHERCHE FR-IRP-03 : décret d'actualisation des montants (art. 139 : G 80 M, 50 M, 150 M, 30 M) (voir docs/notes/fiscalite-irp-note.md, § 11) -->
+<!-- RECHERCHE FR-IRP-03 : décret d'actualisation des montants (art. 139 : arts. 27, 39, 62 et 69 ; G 80 M, 50 M, 150 M ; Gaceta de janvier 2021-2026) (voir docs/notes/fiscalite-irp-note.md, § 11) -->
 <!-- TODO (données) : seuil et tranches en guaraníes constants (déflateur IPC, module unique du dépôt), 2020-2025. -->
 
 {{< include _gen/irp-etat-du-droit-etat-du-droit.md >}}
 
 {{< include _gen/irp-etat-du-droit-valeurs.md >}}
 
-The main exemptions, common to both categories, are set out in article 56 of Ley 6380/2019. They cover the *aguinaldo* [@ley6380_2019, art. 56 n° 5]; severance pay up to the legal minimum, the excess, voluntary-retirement payments and the benefits of collective agreements remaining taxable [@ley6380_2019, art. 56 n° 6; @decreto3184_2019, Anexo art. 9]; retirement and other pensions that are "graciables o no contributivas" [@ley6380_2019, art. 56 n° 8]; interest paid by banks and by savings cooperatives [@ley6380_2019, art. 56 n° 12]; interest on public debt issued by the Treasury or by municipalities; the proceeds of regulated stock-market products; gains on expropriation; exchange-rate differences; the pay of foreign diplomats, subject to reciprocity; lottery prizes below G 500,000; scholarships abroad; and sales of movable goods up to a cumulative G 20,000,000 a year [@ley6380_2019, art. 56].
+The main exemptions, common to both categories, are set out in article 56 of Ley 6380/2019. They cover the *aguinaldo* [@ley6380_2019, art. 56 n° 5]; severance pay up to the legal minimum, the excess, voluntary-retirement payments and the benefits of collective agreements remaining taxable [@ley6380_2019, art. 56 n° 6; @decreto3184_2019, Anexo art. 9; @decreto7047_2022, art. 1]; retirement and other pensions that are "graciables o no contributivas" [@ley6380_2019, art. 56 n° 8]; interest paid by banks and by savings cooperatives [@ley6380_2019, art. 56 n° 12]; interest on public debt issued by the Treasury or by municipalities; the proceeds of regulated stock-market products; gains on expropriation; exchange-rate differences; the pay of foreign diplomats, subject to reciprocity; lottery prizes below G 500,000; scholarships abroad; and sales of movable goods up to a cumulative G 20,000,000 a year [@ley6380_2019, art. 56].
 
 The law does not name contributory retirement pensions, such as those paid by the social-security institute; their treatment is not established by the texts identified here.
 
@@ -148,7 +151,7 @@ The threshold can be set against the legal minimum wage for "actividades diversa
 
 <!-- TODO (documentaliste) nombre de contribuables et de déclarations IRP (DNIT, primaire), 2020-2025 -->
 
-<!-- TODO (documentaliste) décret d'actualisation art. 139 (G 80 M, 50 M, 150 M, 30 M) — fiche FR-IRP-03 à lancer -->
+<!-- TODO (documentaliste) décret d'actualisation art. 139 (arts. 27, 39, 62, 69 : G 80 M, 50 M, 150 M ; le plafond de 30 M de l'art. 65 n'y est pas) — Gaceta de janvier 2021-2026 ; IPC cumulé (BCP) pour le seuil de 10 % -->
 
 ## The IRP on capital income and gains (IRP-RGC) {#sec-irp-rgc}
 

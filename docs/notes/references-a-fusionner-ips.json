@@ -1,0 +1,117 @@
+[
+ {
+  "id": "ley430_1973",
+  "type": "legislation",
+  "title": "Ley N° 430 que establece el derecho al beneficio de jubilaciones y pensiones complementarias a cargo del Instituto de Previsión Social",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "430",
+  "issued": {
+   "date-parts": [
+    [
+     1973,
+     12,
+     28
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/2601/establece-el-derecho-al-beneficio-de-jubilaciones-y-pensiones-complementarias-a-cargo-del-instituto-de-prevision-social",
+  "note": "Date = promulgation (« Asunción, 28 de Diciembre de 1.973 », texte signé). Copie PDF lue : https://www.portafoliocorporativo.com.py/archivos/LEY_No_430.pdf. Art. 4 : ressources du régime complémentaire (employeur 2 %, travailleur 3 %) ; art. 14 : aporte complementario de 5 % (services reconnus)."
+ },
+ {
+  "id": "ley1286_1987",
+  "type": "legislation",
+  "title": "Ley N° 1286 que modifica y amplía disposiciones de las leyes que rigen el Instituto de Previsión Social (IPS)",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "1286",
+  "issued": {
+   "date-parts": [
+    [
+     1987,
+     12,
+     14
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/8309/ley-n-1286-modifica-y-amplia-disposiciones-de-las-leyes-que-rigen-el-instituto-de-prevision-social-ips",
+  "note": "Date = promulgation selon la fiche BACN (le titre de la Ley 98/1992 cite « 4 de diciembre de 1987 », non vérifié). Art. 5 : aporte de 7 % des jubilados ; art. 6 : plafond 250/300 fois le salaire minimum journalier."
+ },
+ {
+  "id": "ley1652_2000",
+  "type": "legislation",
+  "title": "Ley N° 1652 que crea el Sistema Nacional de Formación y Capacitación Laboral",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "1652",
+  "issued": {
+   "date-parts": [
+    [
+     2000
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/1733/ley-n-1652--crea-el-sistema-nacional-de-formacion-y-capacitacion-laboral",
+  "note": "Ressources du système : « f) el aporte patronal del 1 % » (numéro d'article à relever, art. 7 ?). Date exacte non vérifiée (26-12-2000 selon Justia, NV)."
+ },
+ {
+  "id": "mtess-guia-seguridad-social-2025",
+  "type": "report",
+  "title": "Guía de Seguridad Social para trabajadores asalariados del sector privado",
+  "author": [
+   {
+    "literal": "Ministerio de Trabajo, Empleo y Seguridad Social, Dirección General de Seguridad Social"
+   }
+  ],
+  "publisher": "MTESS",
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     10
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.mtess.gov.py/wp-content/uploads/2025/10/Guia-de-Seguridad-Social-para-trabajadores-Asalariados-del-Sector-Privado-MTESS-MODIFICADO-FINAL.pdf",
+  "note": "§ 3.4, pp. 22-23 : employeur 16,5 %, travailleur 9 % ; § 3.5, p. 24 : répartition 12/12/1 (Ley 7446)."
+ },
+ {
+  "id": "ips-resolucion-ca-046-015-2026",
+  "type": "legislation",
+  "title": "Resolución C.A. N° 046-015/2026 por la que se adopta un criterio único de actualización de salarios para el cálculo del haber jubilatorio",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social, Consejo de Administración"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     2
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://impuestospy.com/impuestos/resolucion-c-a-n-046-015-2026/",
+  "note": "Relais impuestospy (texte reproduit) ; cite la Res. C.A. N° 016-013/2025 du 25-03-2025 comme réglementation de la Ley 7446/2024."
+ },
+ {
+  "id": "ips-preguntas-respuestas-aporte-obrero-patronal",
+  "type": "report",
+  "title": "Preguntas y respuestas de los trabajadores y empleadores (Aporte Obrero Patronal)",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://web.archive.org/web/2025/https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1516730167.pdf",
+  "note": "Brochure non datée (salaire minimum cité G 2.041.123, barème 2017-2018) ; capture Wayback. Pp. 27-41 : base minimale = SML, aguinaldo exclu, tableau des taux ; p. 38 : répartition du 2,5 % (1,5 % MSPyBS/SENEPA, 1 % SNPP/SINAFOCAL)."
+ }
+]

@@ -188,9 +188,12 @@
         Entrées inutilisées : icv, pobreza-monetaria, linea-de-pobreza, canasta-basica, fonae (garder pour le volume cadre ?).
       - [x] (5e session) Terminologue : afiliacion-voluntaria, ipc, fondo-pension-universal → `valide` (23 valides) ;
         glossaires régénérés (`socle-assembler --sans-rendu`, en+es) ; BILAN OK.
-      - [ ] Glossaire, restées `provisoire` : `pension-sobrevivientes` (lire l'art. 62, Ley 98/1992 ; terme es pris du
-        dispositif, non du texte) ; `revalorizacion` (art. 6, Ley 7633 : « Reajuste de haberes » du glossaire non
-        attesté, le chapitre es dit « Revalorización » — trancher après lecture). `afiliacion-voluntaria` : glossaire es
+      - [x] (7e session) `pension-sobrevivientes` et `revalorizacion` → `valide` après lecture BACN (art. 62 via
+        Ley 98 ; art. 6 Ley 7633). Art. 62 : 4e cas ouvrant droit (décès par accident du travail ou maladie
+        professionnelle) ajouté au glossaire, aux chapitres `retraites/_ips` en/es et au dispositif
+        `ips-jubilaciones` ; terme es de `revalorizacion` = intitulé de l'art. 6 « Actualización anual de las
+        prestaciones previsionales », puce du chapitre es alignée. BILAN OK.
+      - [ ] Glossaire, points restants : `afiliacion-voluntaria` : glossaire es
         « Incorporación voluntaria » (titre Ley 4933/2013) vs titre du chapitre es « Afiliación voluntaria » — aligner ou
         synonyme. `ipc` : la forme es développée est le nom BCP de l'indice, la loi dit « IPC (BCP) ».
         Note : `socle-structurer` ne régénère pas les `_glossaire.qmd` ; c'est `socle-assembler` (`--sans-rendu` suffit).
@@ -293,3 +296,30 @@
 - [ ] Renvoi « Monetary poverty » (volume cadre, arbitrage B) écrit en clair, sans lien : poser le `@sec-…` quand le chapitre existera.
 - [ ] Tableau des montants Tekoporã 2020 → actuel et date d'effet : après le texte du relèvement de 25 % (PREST-TEK-MANUAL).
 - [ ] Plancher de la pension en guaraníes courants et constants, 2024-2026 (SML × 0,25) : figure à construire après la série `py-sml`.
+
+## Fiches de recherche — passe du 2026-12-18 (7e session)
+
+- [x] 22 fiches menées par 4 documentalistes (comptes rendus `docs/notes/recherches-lot-{a,b,c,d}.md`), statuts
+      reportés dans `docs/notes/recherches.md` (9 closes, 13 ancres restantes en en/es). Résultats V intégrés par
+      3 rédacteurs dans fiscalite/_irp, _iva ; cotisations_sociales/_ips, retraites/_ips ; retraites/_caja_fiscal ;
+      prestations_sociales/{index,_pension_universal,_tekopora} (en + es). 23 clés fusionnées dans `references.json`
+      (+ site/en, site/es) depuis `docs/notes/references-a-fusionner-*.json` ; `decreto3667_2020` daté du 5-6-2020.
+      Contrôlé sur pièce : Ley 430/1973 art. 4 (2 % / 3 %), Ley 6380 art. 139 (arts. 27, 39, 62, 69 ; faculté).
+      Le rédacteur fiscalité a corrigé une erreur du lot C (« rupture de 2020 » de l'IVA = autre ligne du tableau).
+      BILAN OK. PDF mis au corpus : `mef/{ifp-2026,ley-7609-pgn-2026,gasto-social-2026-02}.pdf`,
+      `mds/mds-res433-2024-manual-tekopora.pdf`, `ine/ine-noticia-2806-wayback.html` (lignes de provenance à écrire).
+- [ ] Relecture humaine des passages ajoutés (diff des 8 couples de .qmd).
+- [ ] Dispositifs à compléter (propositions des rédacteurs, schéma à relire) :
+      `ips-aportes.yml` (date_effet 1992 → 1992-12-31 ; période « 1987-1992 jubilados » 7 %, Ley 1286 art. 5) ;
+      `ips-jubilaciones.yml` (régime complémentaire Ley 430/1973, 2 % / 3 %) ; `irp.yml` (Decretos 4661/2020,
+      7047/2022) ; `iva.yml` (antécédents Ley 344/1956, Ley 69/1968) ; `tekopora.yml` (r-tek-2015 Decreto 4615,
+      r-tek-2023 +25 %, date inconnue — un TODO du chapitre attend ces ancres) ; `pension_universal.yml` (Ley 7609/2025
+      arts. 175, 271) ; `caja-fiscal.yml` (action CSJ du 26-05-2026, note sans effet).
+- [ ] Reports des lots (détail dans chaque « Reports et lacunes ») :
+      IPS — base légale du 1,5 % SENEPA ; article exact Ley 1652/2000 ; publication de la Ley 98 ; DL 1860/50, Leyes
+      375/56, 537/58 non lus ; écart 25/25,5 du guide MTESS ; clé `ley2263_2003` à créer.
+      IRP — Gaceta des Decretos 4661/2020 et 7047/2022 ; rédaction 2022 de l'art. 54 de l'Anexo ; FR-IRP-02 (SILpy).
+      IVA — taux du DL 5/1952 ; abrogation de la Ley 69/1968 ; IVA intérieur/douane ; IVA 2013-2016 et 2024-2025.
+      Caja Fiscal — rouvrir la CSJ (csj.gov.py, presse depuis juin 2026) et le décret de l'art. 23 à la prochaine passe.
+      Prestations — exécution PAM/Tekoporã 2024-2025 ; texte du +25 % (2023) ; périodicité de Tekoporã ; plafond par
+      famille ; écart de G 830 (calcul vs ministre) ; Decretos 7743/2011, 4615/2015 ; part du PIB (1,6 %) non reprise.

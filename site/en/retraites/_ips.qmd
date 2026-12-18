@@ -25,15 +25,17 @@ The chapter first presents the unified scheme of 1992 (@sec-ipsj-mise-en-place),
 
 ## Origins: the unified pension scheme of 1992 {#sec-ipsj-mise-en-place}
 
-The IPS was created by Decreto-Ley 17.071 of 18 February 1943 [@ley7446_2024, art. 1]; its organic charter is Decreto-Ley 1860 of 1 December 1950, approved by Ley 375 of 1956 [@ley98_1992, art. 2]. Pensions were then organised by these texts and by complementary laws, among them Ley 430/1973 and Ley 1286/1987 on complementary pensions, which are known here only through the title of Ley 98/1992, which modified them. The pension rules in force before 1992 are not identified here; what the 1992 law took over from the earlier regime, and what it discarded, therefore cannot be stated.
+The IPS was created by Decreto-Ley 17.071 of 18 February 1943 [@ley7446_2024, art. 1]; its organic charter is Decreto-Ley 1860 of 1 December 1950, approved by Ley 375 of 1956 [@ley98_1992, art. 2]. Pensions were then organised by these texts and by complementary laws, which Ley 98/1992 modified. The rules of the base pension under the charter of 1950 and Ley 375/1956 are not identified here in their original wording; two of the complementary laws are.
+
+Ley 430, promulgated on [28 December 1973]{.insecable}, created at the IPS a second tier, the *Beneficio de Jubilaciones y Pensiones Complementarias*, with resources of its own: a contribution of 2 % of wages from employers and of 3 % from workers, and an additional 5 % of wages for the buy-back of recognised past service [@ley430_1973, arts. 4 and 14]. Ley 1286 of December 1987 capped the complementary pension of Ley 430 at 250 times the daily minimum wage, and at 300 times when it was combined with an old-age pension under Ley 375/1956 [@ley1286_1987, art. 6]; it also required the pensioners it covers, and those of Ley 375/1956, to pay 7 % of their pension to the IPS for sickness, maternity and accident cover [@ley1286_1987, art. 5]. On the eve of 1992, an IPS pensioner could thus draw a base pension and a complementary pension, each with its own financing. How the base pension was calculated before 1992 is not established by the texts identified here; what the 1992 law took over from the base pension, and what it discarded, therefore cannot be stated.
 
 <!-- RECHERCHE ley98-1992-gaceta : Gaceta de la Ley 98/1992 et textes antérieurs (DL 1860/50 original, Leyes 430/1973 et 1286/1987) (voir docs/notes/cotisations-retraites-note.md, § 10) -->
 
-Ley 98/1992, published on [22 December 1992]{.insecable} [@ley98_1992], states its object in its title: it "establece el régimen unificado de jubilaciones y pensiones" and modifies Decreto-Ley 1860/50. What exactly it unified — which separate pension regimes existed before — is said by that title and by nothing more in the texts identified here. Its article 2 rewrote, among others, articles 59 to 62 of the decree-law, which define the benefits.
+Ley 98/1992, sanctioned on [10 December 1992]{.insecable} and promulgated on [31 December 1992]{.insecable} [@ley98_1992], states its object in its title: it "establece el régimen unificado de jubilaciones y pensiones" and modifies Decreto-Ley 1860/50. What exactly it unified — which separate pension regimes existed before — is said by that title and by nothing more in the texts identified here. Its article 2 rewrote, among others, articles 59 to 62 of the decree-law, which define the benefits.
 
 The [*jubilación ordinaria*](#g-jubilacion-ordinaria), the ordinary old-age pension, was due at 60 years of age with 25 years of contributions, at 100 % of the average of the last 36 months of wages. The [*jubilación anticipada*](#g-jubilacion-anticipada), the early pension, was open at 55 with 30 years of contributions, at 80 % of the same average, increased by 4 points for each year of age beyond 55, up to 59 [@ley98_1992, art. 2 (art. 60)]. The [*jubilación por invalidez*](#g-jubilacion-invalidez), the disability pension, was 50 % of the reference wage plus 1.5 points for each 50 weeks of contributions beyond 150 weeks [@ley98_1992, art. 2 (art. 61)]. The survivors' pension was 60 % of the pension of the deceased [@ley98_1992, art. 2 (art. 62)]. The same law set the contribution rates — 9 % for the employee, 14 % for the employer — that still finance these pensions ([IPS contributions](../cotisations_sociales/_ips.html#sec-ips-aportes)).
 
-<!-- TODO (documentaliste) Ley 430/1973 et Ley 1286/1987 (pensions complémentaires) ; Gaceta 1992 -->
+<!-- TODO (documentaliste) DL 1860/50 original et Ley 375/1956 (règles de la pension de base avant 1992) ; Registro Oficial 1992 (date de publication de la Ley 98 ; BACN donne 03-12 et 22-12-1992, contredits par le texte signé du 31-12-1992) ; plafond de 250/300 fois le salaire minimum journalier (Ley 1286 art. 6) : sort après 1992 -->
 
 ## Who receives an IPS pension, and how much {#sec-ipsj-calcul}
 
@@ -105,8 +107,6 @@ The ages and rates of the ordinary and early pensions are unchanged (@tbl-ipsj-p
 
 On 1 January 2026, the IPS pays the ordinary pension at 60 with 25 years of contributions at 100 % of the reference wage, the early pension from 55 with 30 years at 80 % to 96 %, and the proportional pension at 65 with 15 years at 60 % [@ley7446_2024, art. 2]. The reference period is in the course of lengthening from 36 towards 120 months (@sec-ipsj-calcul) [@ley7446_2024, art. 6]. No pension is lower than 33 % of the legal minimum wage [@ley4426_2011, art. 1]. No text amending these rules after the 2024 reform is identified here.
 
-<!-- RECHERCHE ips-tabla-aportes-2025 : portail IPS (tabla de aportes, page c=466 sur le comptage des 120 mois) (voir docs/notes/cotisations-retraites-note.md, § 10) -->
-
 {{< include _gen/ipsj-etat-du-droit-etat-du-droit.md >}}
 
 {{< include _gen/ipsj-etat-du-droit-valeurs.md >}}
@@ -140,7 +140,7 @@ The rule has had two states. From 1992 to 2024, the pension was 50 % of the refe
 
 ## Survivors' pensions {#sec-ipsj-sobrevivientes}
 
-When an insured person dies, the IPS pays a [survivors' pension](#g-pension-sobrevivientes) to the family members the law designates. Its rule dates from Ley 98/1992; the regime it replaced is not identified here. The pension is 60 % of the pension the deceased received or would have been entitled to, paid to the survivors in an exclusive order of beneficiaries — each category excluding the following ones. It is due if the deceased was a pensioner, was entitled to a pension, or had at least 750 weeks of contributions [@ley98_1992, art. 2 (art. 62)].
+When an insured person dies, the IPS pays a [survivors' pension](#g-pension-sobrevivientes) to the family members the law designates. Its rule dates from Ley 98/1992; the regime it replaced is not identified here. The pension is 60 % of the pension the deceased received or would have been entitled to, paid to the survivors in an exclusive order of beneficiaries — each category excluding the following ones. It is due if the deceased was a pensioner, was entitled to a pension, had at least 750 weeks of contributions without having reached the minimum pension age, or died as a result of a work accident or occupational disease [@ley98_1992, art. 2 (art. 62)].
 
 The age conditions that apply to the surviving spouse and any lump-sum payment in lieu of a pension are not established by the texts identified here. The 2024 reform does not modify article 62: its rule has remained unchanged since 1992 in the texts identified here.
 

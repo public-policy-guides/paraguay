@@ -1,0 +1,72 @@
+[
+  {
+    "id": "abc_caja_fiscal_aportes_2026_04_05",
+    "type": "article-newspaper",
+    "title": "Caja Fiscal: nuevo porcentaje de aportes y otros parámetros que rigen desde este mes",
+    "container-title": "ABC Color",
+    "issued": {"date-parts": [[2026, 4, 5]]},
+    "URL": "https://www.abc.com.py/economia/2026/04/05/caja-fiscal-nuevo-porcentaje-de-aportes-y-otros-parametros-que-rigen-desde-este-mes/",
+    "accessed": {"date-parts": [[2026, 12, 18]]},
+    "language": "es",
+    "note": "Prensa; indicio de la aplicación del 19 % en la liquidación desde abril de 2026, no fuente de derecho (recherches-lot-b, reglamentacion-ley7633)."
+  },
+  {
+    "id": "abc_inconstitucionalidad_caja_fiscal_2026_05_26",
+    "type": "article-newspaper",
+    "title": "Jubilación docente: plantean acción de inconstitucionalidad contra reforma de caja fiscal",
+    "author": [{"family": "Ramos", "given": "Rene"}],
+    "container-title": "ABC Color",
+    "issued": {"date-parts": [[2026, 5, 26]]},
+    "URL": "https://www.abc.com.py/nacionales/2026/05/26/jubilacion-docente-plantean-accion-de-inconstitucionalidad-contra-reforma-de-caja-fiscal/",
+    "accessed": {"date-parts": [[2026, 12, 18]]},
+    "language": "es",
+    "note": "Prensa; acción promovida el 26-05-2026 por gremios docentes (OTEP-Auténtica) con patrocinio de la Defensoría del Pueblo, con pedido de medida cautelar (recherches-lot-b, csj-inconstitucionalidad-ley7633)."
+  },
+  {
+    "id": "ine_noticia_pobreza_2025",
+    "type": "webpage",
+    "title": "En Paraguay la Pobreza Monetaria total se ubicó en 16,0% en el año 2025",
+    "author": [{"literal": "Instituto Nacional de Estadística (INE)"}],
+    "container-title": "INE, Noticias",
+    "issued": {"date-parts": [[2026, 3, 27]]},
+    "URL": "https://www.ine.gov.py/noticias/2806/en-paraguay-la-pobreza-monetaria-total-se-ubico-en-160-en-el-ano-2025",
+    "accessed": {"date-parts": [[2026, 12, 18]]},
+    "language": "es",
+    "note": "Comunicado de prensa; leído vía Wayback (web.archive.org/web/2026id_/...), ine.gov.py inalcanzable. Contrafactual: Tekoporã, Hambre Cero y Adultos Mayores en conjunto (19,9 % y 4,8 %). Distinto del informe ine_pobreza_monetaria_2025 (PDF de 35 p.)."
+  },
+  {
+    "id": "mef_ifp_2026",
+    "type": "report",
+    "title": "Informe de las Finanzas Públicas de la República del Paraguay 2026",
+    "author": [{"literal": "Ministerio de Economía y Finanzas"}],
+    "issued": {"date-parts": [[2026, 10]]},
+    "URL": "https://www.mef.gov.py/sites/default/files/2026-10/IFP_2026.pdf",
+    "accessed": {"date-parts": [[2026, 12, 18]]},
+    "language": "es",
+    "note": "Páginas impresas: tabla 27 (proyecto PGN 2027, programas sociales), p. 60; § 5.2.1 (asignaciones PGN 2026: pensión PYG 3,2 billones, Tekoporã PYG 554 mil millones), p. 90."
+  },
+  {
+    "id": "ley7609_2025",
+    "type": "legislation",
+    "title": "Ley N° 7609/2025 que aprueba el Presupuesto General de la Nación para el ejercicio fiscal 2026",
+    "authority": "Congreso Nacional",
+    "number": "7609",
+    "issued": {"date-parts": [[2025, 12, 31]]},
+    "URL": "https://www.mef.gov.py/sites/default/files/2026-01/LEY_7609_PGN_2026_OCR.pdf",
+    "accessed": {"date-parts": [[2026, 12, 18]]},
+    "language": "es",
+    "note": "Texto OCR publicado por el MEF (95 p.); promulgación el 31-12-2025 según el MEF. Arts. 175 (verificación mensual de requisitos, DGPNC-MEF y MDS) y 271 (modificaciones presupuestarias, arts. 3 y 9 de la Ley 7322/2024). Gaceta Oficial no identificada."
+  },
+  {
+    "id": "abc_pension_sml_2026_07_23",
+    "type": "article-newspaper",
+    "title": "¿Desde cuándo rige el reajuste del salario mínimo para la pensión de adultos mayores? Esto dice el MDS",
+    "author": [{"family": "Da Ré", "given": "Pedro"}],
+    "container-title": "ABC Color",
+    "issued": {"date-parts": [[2026, 7, 23]]},
+    "URL": "https://www.abc.com.py/economia/2026/07/23/desde-cuando-rige-el-reajuste-del-salario-minimo-para-la-pension-de-adultos-mayores-esto-dice-el-mds/",
+    "accessed": {"date-parts": [[2026, 12, 18]]},
+    "language": "es",
+    "note": "Prensa; fuente de la declaración del Ministro de Desarrollo Social sobre el ajuste en enero, no fuente de derecho."
+  }
+]

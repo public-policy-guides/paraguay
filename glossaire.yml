@@ -558,24 +558,26 @@ entries:
       escala propia (Ley 7446/2024, art. 3).
 
 - id: pension-sobrevivientes
-  statut: provisoire
+  statut: valide
   source_definition: {ref: ley98_1992, locator: "art. 2 (art. 62 del Decreto-Ley 1860/50)"}
   voir_aussi: [jubilacion-invalidez, haber-jubilatorio]
-  # Ancre à poser dans retraites/_ips.qmd, § « Survivors' pensions ». Terme es à confirmer sur le texte
-  # de l'art. 62 (non relu par la passe) ; la Caja Fiscal a sa propre règle (Ley 7633/2026, art. 7).
+  # Art. 62 relu sur BACN 4394 (2026-12-18) : « los familiares sobrevivientes tendran derecho a percibir en
+  # concepto de pension el 60 % » ; le texte n'emploie pas la locution « pensión de sobrevivientes », formée sur
+  # ses mots (forme courante). La Caja Fiscal a sa propre règle (Ley 7633/2026, art. 7).
   en:
     terme: Survivors' pension
     definition: >
       Pension paid when an insured person dies, equal to 60 % of the pension the deceased received or was
       entitled to, to the survivors in an exclusive order of beneficiaries; due if the deceased was a
-      pensioner, was entitled to a pension or had at least 750 weeks of contributions (Ley 98/1992, art. 2).
+      pensioner, was entitled to a pension, had at least 750 weeks of contributions, or died of a work accident
+      or occupational disease (Ley 98/1992, art. 2).
   es:
     terme: Pensión de sobrevivientes
     definition: >
       Pensión que se paga al fallecer un asegurado, equivalente al 60 % de la jubilación que percibía o a
       la que tenía derecho, a los sobrevivientes en un orden excluyente de beneficiarios; corresponde si el
-      causante era jubilado, tenía derecho a jubilación o contaba con al menos 750 semanas de aportes
-      (Ley 98/1992, art. 2).
+      causante era jubilado, tenía derecho a jubilación, contaba con al menos 750 semanas de aportes o
+      falleció a consecuencia de un accidente de trabajo o enfermedad profesional (Ley 98/1992, art. 2).
 
 - id: haber-minimo
   statut: valide
@@ -701,12 +703,13 @@ entries:
       número de afiliados (Ley 7633/2026, art. 4 b).
 
 - id: revalorizacion
-  statut: provisoire
+  statut: valide
   source_definition: {ref: ley7633_2026, locator: "art. 6"}
   references: [ley2345_2003]
   voir_aussi: [caja-fiscal, sml]
   # Ancre à poser dans retraites/_caja_fiscal.qmd, puce « Revaluation » de la liste des six règles.
-  # Terme es à confirmer sur l'art. 6 (« reajuste » / « actualización » ?) : non relu par la passe.
+  # Terme es pris de l'intitulé de l'art. 6, Ley 7633 (BACN 12960, relu le 2026-12-18) : « Actualización anual
+  # de las prestaciones previsionales » ; « en proporción a la variación del salario mínimo legal vigente ».
   en:
     terme: Revaluation of pensions (Caja Fiscal)
     definition: >
@@ -714,10 +717,10 @@ entries:
       of the minimum wage per beneficiary, in place of the average increase in public-sector pay capped
       by consumer prices (Ley 7633/2026, art. 6; Ley 2345/2003, art. 8).
   es:
-    terme: Reajuste de haberes
+    terme: Actualización anual de las prestaciones previsionales
     definition: >
-      Ajuste de las jubilaciones y pensiones en curso de pago: desde 2026, según la variación del salario
-      mínimo, con tope del 25 % del salario mínimo por beneficiario, en lugar del aumento promedio de las
+      Ajuste de las jubilaciones y pensiones en curso de pago: desde 2026, en proporción a la variación del
+      salario mínimo, con tope del 25 % del salario mínimo por beneficiario, en lugar del aumento promedio de las
       remuneraciones del sector público con tope en el índice de precios (Ley 7633/2026, art. 6;
       Ley 2345/2003, art. 8).
 

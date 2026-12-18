@@ -113,12 +113,14 @@
   "issued": {
    "date-parts": [
     [
-     2020
+     2020,
+     6,
+     5
     ]
    ]
   },
   "language": "es",
-  "note": "Cita por anotación consolidada (impuestospy.com); texto no abierto. Art. 1: posterga al 1-1-2021 la retención sobre premios de juegos (Decreto 3184, art. 4); art. 3: posterga al 1-1-2021 la percepción sobre servicios digitales del exterior (Decreto 3107)."
+  "note": "Asunción, 5-06-2020. Texto leído (art. 1: postergación al 1-1-2021 de la retención del IRP sobre premios), ver docs/notes/recherches-lot-b.md."
  },
  {
   "id": "decreto4122_2025",
@@ -905,5 +907,518 @@
   "URL": "https://scielo.iics.una.py/scielo.php?script=sci_arttext&pid=S2076-054X2018004600062",
   "language": "es",
   "note": "Fuente secundaria; autor y paginación no relevados; datos SET."
+ },
+ {
+  "id": "decreto4661_2020",
+  "type": "legislation",
+  "title": "Decreto N° 4661/2020 por el cual se reglamenta la retención del Impuesto a la Renta Personal sobre los premios en dinero provenientes de los juegos de azar establecida en la Ley N° 6380/2019, y se modifican los artículos 16 y 50 del anexo al Decreto N° 3184/2019",
+  "authority": "Poder Ejecutivo",
+  "number": "4661",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     31
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://impuestospy.com/impuestos/decreto-n-4-661-2020/",
+  "note": "Texto leído en relais no oficial (impuestospy.com); título confirmado en la lista «Decretos» de la DNIT (Wayback 15-06-2026). Art. 3: retención del 8 %; arts. 9-10: nuevos arts. 16 y 50 del Anexo; art. 11: vigencia 1-01-2021 (art. 9: día siguiente a la publicación). Gaceta no identificada."
+ },
+ {
+  "id": "decreto7047_2022",
+  "type": "legislation",
+  "title": "Decreto N° 7047/2022 por el cual se modifican los artículos 9°, 31, 40 y 54 del Anexo al Decreto N° 3184/2019",
+  "authority": "Poder Ejecutivo",
+  "number": "7047",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     5,
+     10
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://impuestospy.com/impuestos/decreto-n-7-047-2022",
+  "note": "Texto leído en relais no oficial (impuestospy.com); Expediente M.H. SIME N° 37.068/2022. Art. 1: nuevo art. 9 del Anexo (indemnizaciones). Gaceta no identificada."
+ },
+ {
+  "id": "dnit_decretos_2026",
+  "type": "webpage",
+  "title": "Decretos — Portal institucional",
+  "container-title": "Dirección Nacional de Ingresos Tributarios (DNIT)",
+  "author": [
+   {
+    "literal": "Dirección Nacional de Ingresos Tributarios"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     15
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://web.archive.org/web/20260615013043/https://www.dnit.gov.py/en/web/portal-institucional/decretos",
+  "note": "Lista de decretos tributarios, captura de Internet Archive del 15-06-2026 (sitio de la DNIT inaccesible en directo)."
+ },
+ {
+  "id": "ley344_1956",
+  "type": "legislation",
+  "title": "Ley N° 344 que aprueba el Decreto-Ley N° 5 del 12 de enero de 1952, De impuestos internos al consumo",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "344",
+  "issued": {
+   "date-parts": [
+    [
+     1956,
+     6,
+     6
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "http://www.bacn.gov.py/leyes-paraguayas/2581/ley-n-344-aprueba-el-decreto-ley-n-5-del-12-de-enero-de-1952-de-impuestos-internos-al-consumo",
+  "note": "Promulgación 06-06-1956 (BACN); sanción 04-06-1956. Texto del Decreto-Ley 5/1952 (tasas) no leído."
+ },
+ {
+  "id": "ley69_1968",
+  "type": "legislation",
+  "title": "Ley N° 69 que establece un impuesto a las ventas de mercaderías",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "69",
+  "issued": {
+   "date-parts": [
+    [
+     1968,
+     12,
+     26
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/2467/establece-un-impuesto-a-las-ventas-de-mercaderias",
+  "note": "Sanción 19-12-1968, promulgación 26-12-1968 (BACN); vigencia 1-02-1969 (art. 61). Texto leído en BACN."
+ },
+ {
+  "id": "mef_ifp_pgn2020",
+  "type": "report",
+  "title": "Informe de Finanzas Públicas de la República del Paraguay — Proyecto de Presupuesto General de la Nación 2020",
+  "author": [
+   {
+    "literal": "Ministerio de Hacienda"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2020.pdf",
+  "note": "Cuadro N° 1.2.1 «Ingresos Fiscales 2017-2018» (p. 11 del PDF). Copia local: corpus/mef/ifp-pgn2020.pdf."
+ },
+ {
+  "id": "mef_ifp_pgn2021",
+  "type": "report",
+  "title": "Informe de Finanzas Públicas de la República del Paraguay — Proyecto de Presupuesto General de la Nación 2021",
+  "author": [
+   {
+    "literal": "Ministerio de Hacienda"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2021.pdf",
+  "note": "Cuadro N° 1.2.1 «Ingresos Fiscales 2018-2019» (p. 13 del PDF). Copia local: corpus/mef/ifp-pgn2021.pdf."
+ },
+ {
+  "id": "mef_ifp_pgn2022",
+  "type": "report",
+  "title": "Informe de Finanzas Públicas de la República del Paraguay — Proyecto de Presupuesto General de la Nación 2022",
+  "author": [
+   {
+    "literal": "Ministerio de Hacienda"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2022.pdf",
+  "note": "Cuadro N° 1.2.1 «Ingresos Fiscales 2019-2020» (p. 13 del PDF). Copia local: corpus/mef/ifp-pgn2022.pdf."
+ },
+ {
+  "id": "mef_ifp_pgn2023",
+  "type": "report",
+  "title": "Informe de las Finanzas Públicas de la República del Paraguay — Proyecto de Presupuesto General de la Nación 2023",
+  "author": [
+   {
+    "literal": "Ministerio de Hacienda"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2023.pdf",
+  "note": "Cuadro N° 1.2.1 «Ingresos Fiscales 2020-2021» (p. 12 del PDF); IVA interno e importaciones 2021 (p. 13). Copia local: corpus/mef/ifp-2023.pdf. Autor (Hacienda o MEF) a confirmar en la portada."
+ },
+ {
+  "id": "lanacion_veto_iva_2022",
+  "type": "article-newspaper",
+  "title": "Abdo rechazó la deducibilidad del IVA al 100 % y el proyecto vuelve al Congreso",
+  "container-title": "La Nación",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     11,
+     18
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.lanacion.com.py/politica/2022/11/18/abdo-rechazo-la-deducibilidad-del-iva-al-100-y-el-proyecto-vuelve-al-congreso/",
+  "note": "Prensa; veto total del proyecto (expediente D-2164401)."
+ },
+ {
+  "id": "elpoder_veto_iva_2022",
+  "type": "article-newspaper",
+  "title": "Diputados aceptan veto total del Ejecutivo a la deducibilidad del 100 % del IVA",
+  "container-title": "El Poder",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     11,
+     30
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.elpoder.com.py/politica/2022/11/30/%F0%9F%93%9D-diputados-aceptan-veto-total-del-ejecutivo-a-la-deducibilidad-del-100-del-iva/",
+  "note": "Prensa; aceptación del veto por la Cámara de Diputados el 30-11-2022."
+ },
+ {
+  "id": "ley430_1973",
+  "type": "legislation",
+  "title": "Ley N° 430 que establece el derecho al beneficio de jubilaciones y pensiones complementarias a cargo del Instituto de Previsión Social",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "430",
+  "issued": {
+   "date-parts": [
+    [
+     1973,
+     12,
+     28
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/2601/establece-el-derecho-al-beneficio-de-jubilaciones-y-pensiones-complementarias-a-cargo-del-instituto-de-prevision-social",
+  "note": "Date = promulgation (« Asunción, 28 de Diciembre de 1.973 », texte signé). Copie PDF lue : https://www.portafoliocorporativo.com.py/archivos/LEY_No_430.pdf. Art. 4 : ressources du régime complémentaire (employeur 2 %, travailleur 3 %) ; art. 14 : aporte complementario de 5 % (services reconnus)."
+ },
+ {
+  "id": "ley1286_1987",
+  "type": "legislation",
+  "title": "Ley N° 1286 que modifica y amplía disposiciones de las leyes que rigen el Instituto de Previsión Social (IPS)",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "1286",
+  "issued": {
+   "date-parts": [
+    [
+     1987,
+     12,
+     14
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/8309/ley-n-1286-modifica-y-amplia-disposiciones-de-las-leyes-que-rigen-el-instituto-de-prevision-social-ips",
+  "note": "Date = promulgation selon la fiche BACN (le titre de la Ley 98/1992 cite « 4 de diciembre de 1987 », non vérifié). Art. 5 : aporte de 7 % des jubilados ; art. 6 : plafond 250/300 fois le salaire minimum journalier."
+ },
+ {
+  "id": "ley1652_2000",
+  "type": "legislation",
+  "title": "Ley N° 1652 que crea el Sistema Nacional de Formación y Capacitación Laboral",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "1652",
+  "issued": {
+   "date-parts": [
+    [
+     2000
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/1733/ley-n-1652--crea-el-sistema-nacional-de-formacion-y-capacitacion-laboral",
+  "note": "Ressources du système : « f) el aporte patronal del 1 % » (numéro d'article à relever, art. 7 ?). Date exacte non vérifiée (26-12-2000 selon Justia, NV)."
+ },
+ {
+  "id": "mtess-guia-seguridad-social-2025",
+  "type": "report",
+  "title": "Guía de Seguridad Social para trabajadores asalariados del sector privado",
+  "author": [
+   {
+    "literal": "Ministerio de Trabajo, Empleo y Seguridad Social, Dirección General de Seguridad Social"
+   }
+  ],
+  "publisher": "MTESS",
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     10
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.mtess.gov.py/wp-content/uploads/2025/10/Guia-de-Seguridad-Social-para-trabajadores-Asalariados-del-Sector-Privado-MTESS-MODIFICADO-FINAL.pdf",
+  "note": "§ 3.4, pp. 22-23 : employeur 16,5 %, travailleur 9 % ; § 3.5, p. 24 : répartition 12/12/1 (Ley 7446)."
+ },
+ {
+  "id": "ips-resolucion-ca-046-015-2026",
+  "type": "legislation",
+  "title": "Resolución C.A. N° 046-015/2026 por la que se adopta un criterio único de actualización de salarios para el cálculo del haber jubilatorio",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social, Consejo de Administración"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     2
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://impuestospy.com/impuestos/resolucion-c-a-n-046-015-2026/",
+  "note": "Relais impuestospy (texte reproduit) ; cite la Res. C.A. N° 016-013/2025 du 25-03-2025 comme réglementation de la Ley 7446/2024."
+ },
+ {
+  "id": "ips-preguntas-respuestas-aporte-obrero-patronal",
+  "type": "report",
+  "title": "Preguntas y respuestas de los trabajadores y empleadores (Aporte Obrero Patronal)",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://web.archive.org/web/2025/https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1516730167.pdf",
+  "note": "Brochure non datée (salaire minimum cité G 2.041.123, barème 2017-2018) ; capture Wayback. Pp. 27-41 : base minimale = SML, aguinaldo exclu, tableau des taux ; p. 38 : répartition du 2,5 % (1,5 % MSPyBS/SENEPA, 1 % SNPP/SINAFOCAL)."
+ },
+ {
+  "id": "abc_caja_fiscal_aportes_2026_04_05",
+  "type": "article-newspaper",
+  "title": "Caja Fiscal: nuevo porcentaje de aportes y otros parámetros que rigen desde este mes",
+  "container-title": "ABC Color",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     4,
+     5
+    ]
+   ]
+  },
+  "URL": "https://www.abc.com.py/economia/2026/04/05/caja-fiscal-nuevo-porcentaje-de-aportes-y-otros-parametros-que-rigen-desde-este-mes/",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     18
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Prensa; indicio de la aplicación del 19 % en la liquidación desde abril de 2026, no fuente de derecho (recherches-lot-b, reglamentacion-ley7633)."
+ },
+ {
+  "id": "abc_inconstitucionalidad_caja_fiscal_2026_05_26",
+  "type": "article-newspaper",
+  "title": "Jubilación docente: plantean acción de inconstitucionalidad contra reforma de caja fiscal",
+  "author": [
+   {
+    "family": "Ramos",
+    "given": "Rene"
+   }
+  ],
+  "container-title": "ABC Color",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     26
+    ]
+   ]
+  },
+  "URL": "https://www.abc.com.py/nacionales/2026/05/26/jubilacion-docente-plantean-accion-de-inconstitucionalidad-contra-reforma-de-caja-fiscal/",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     18
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Prensa; acción promovida el 26-05-2026 por gremios docentes (OTEP-Auténtica) con patrocinio de la Defensoría del Pueblo, con pedido de medida cautelar (recherches-lot-b, csj-inconstitucionalidad-ley7633)."
+ },
+ {
+  "id": "ine_noticia_pobreza_2025",
+  "type": "webpage",
+  "title": "En Paraguay la Pobreza Monetaria total se ubicó en 16,0% en el año 2025",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "INE, Noticias",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     27
+    ]
+   ]
+  },
+  "URL": "https://www.ine.gov.py/noticias/2806/en-paraguay-la-pobreza-monetaria-total-se-ubico-en-160-en-el-ano-2025",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     18
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Comunicado de prensa; leído vía Wayback (web.archive.org/web/2026id_/...), ine.gov.py inalcanzable. Contrafactual: Tekoporã, Hambre Cero y Adultos Mayores en conjunto (19,9 % y 4,8 %). Distinto del informe ine_pobreza_monetaria_2025 (PDF de 35 p.)."
+ },
+ {
+  "id": "mef_ifp_2026",
+  "type": "report",
+  "title": "Informe de las Finanzas Públicas de la República del Paraguay 2026",
+  "author": [
+   {
+    "literal": "Ministerio de Economía y Finanzas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     10
+    ]
+   ]
+  },
+  "URL": "https://www.mef.gov.py/sites/default/files/2026-10/IFP_2026.pdf",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     18
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Páginas impresas: tabla 27 (proyecto PGN 2027, programas sociales), p. 60; § 5.2.1 (asignaciones PGN 2026: pensión PYG 3,2 billones, Tekoporã PYG 554 mil millones), p. 90."
+ },
+ {
+  "id": "ley7609_2025",
+  "type": "legislation",
+  "title": "Ley N° 7609/2025 que aprueba el Presupuesto General de la Nación para el ejercicio fiscal 2026",
+  "authority": "Congreso Nacional",
+  "number": "7609",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     31
+    ]
+   ]
+  },
+  "URL": "https://www.mef.gov.py/sites/default/files/2026-01/LEY_7609_PGN_2026_OCR.pdf",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     18
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Texto OCR publicado por el MEF (95 p.); promulgación el 31-12-2025 según el MEF. Arts. 175 (verificación mensual de requisitos, DGPNC-MEF y MDS) y 271 (modificaciones presupuestarias, arts. 3 y 9 de la Ley 7322/2024). Gaceta Oficial no identificada."
+ },
+ {
+  "id": "abc_pension_sml_2026_07_23",
+  "type": "article-newspaper",
+  "title": "¿Desde cuándo rige el reajuste del salario mínimo para la pensión de adultos mayores? Esto dice el MDS",
+  "author": [
+   {
+    "family": "Da Ré",
+    "given": "Pedro"
+   }
+  ],
+  "container-title": "ABC Color",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     23
+    ]
+   ]
+  },
+  "URL": "https://www.abc.com.py/economia/2026/07/23/desde-cuando-rige-el-reajuste-del-salario-minimo-para-la-pension-de-adultos-mayores-esto-dice-el-mds/",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     18
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Prensa; fuente de la declaración del Ministro de Desarrollo Social sobre el ajuste en enero, no fuente de derecho."
  }
 ]

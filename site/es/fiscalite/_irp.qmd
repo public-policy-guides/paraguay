@@ -213,10 +213,15 @@ De esta cadena se desprenden cuatro características.
 - **El umbral se aplica al ingreso bruto, el baremo a la renta neta.** Una persona con un ingreso
   bruto apenas superior a G 80.000.000 puede así adeudar el impuesto sobre una renta neta muy
   inferior a ese monto [@ley6380_2019, arts. 62 y 69].
-- **Los montos están fijados en guaraníes corrientes.** El umbral, los tramos y el límite de ingresos
-  de los dependientes pueden ser actualizados por el Poder Ejecutivo según el índice de precios al
-  consumidor una vez que la variación acumulada supere el 10 %, publicándose los montos actualizados
-  antes de fin de enero [@ley6380_2019, art. 139].
+- **Los montos están fijados en guaraníes corrientes.** El umbral (art. 62) y los tramos (art. 69),
+  al igual que los montos de los artículos 27 y 39 relativos al impuesto a la renta empresarial,
+  «podrán ser actualizados» por el Poder Ejecutivo según la variación en doce meses del índice de
+  precios al consumo; el ajuste queda suspendido hasta que la variación acumulada desde la vigencia
+  de la ley, o desde el último ajuste, supere el 10 %, y los montos actualizados deben publicarse
+  antes de finalizar el mes de enero del ejercicio en que se aplican [@ley6380_2019, art. 139]. La
+  actualización es, por tanto, una facultad del Poder Ejecutivo y no una indexación automática. El
+  límite de ingresos de G 30.000.000 al año de los familiares a cargo [@ley6380_2019, art. 65 n° 3]
+  no figura entre los montos que enumera el artículo 139, y solo puede modificarse por ley.
 - **Cada cónyuge tributa por separado.** En una sociedad conyugal, cada cónyuge es contribuyente por
   derecho propio y declara el 100 % de la renta de su propio trabajo y de sus propios bienes, y de la
   renta de los bienes gananciales de los que es titular; la renta de los bienes en condominio se
@@ -275,21 +280,39 @@ sujetos al IDU, dejaron de estarlo [@decreto3184_2019, art. 3].
 **Entre 2020 y 2026**, el impuesto solo se ajustó por vía reglamentaria: el Decreto 3184/2019 del 30
 de diciembre de 2019 reglamenta ambas categorías [@decreto3184_2019]; la Resolución General N°
 69/2020 de la administración tributaria, del 5 de noviembre de 2020, reglamenta el IRP y aprueba los
-formularios de declaración [@rg69_2020, art. 1]; el Decreto 3667/2020 postergó la retención sobre los
-premios de juegos de azar del 30 de junio de 2020 al 1 de enero de 2021 [@decreto3667_2020, art. 1].
-No se identifica aquí ninguna ley que modifique los artículos 47 a 70 de la Ley 6380/2019, ni ningún
-decreto que actualice los montos conforme al artículo 139; al 1 de enero de 2026, las disposiciones
-legislativas del IRP se mantienen por tanto tal como fueron sancionadas en 2019. El registro a
-continuación enumera estos textos fecha por fecha.
+formularios de declaración [@rg69_2020, art. 1]; el Decreto 3667/2020 del [5 de junio de 2020]{.insecable},
+dictado en el marco de la emergencia del COVID-19, postergó la retención sobre los premios de juegos
+de azar del 30 de junio de 2020 al 1 de enero de 2021 [@decreto3667_2020, art. 1].
+
+Dos decretos han reescrito desde entonces artículos del Anexo del Decreto 3184/2019. El Decreto
+4661/2020 del [31 de diciembre de 2020]{.insecable} reglamenta la retención del IRP sobre los premios
+en dinero de los juegos de azar: fija una retención del 8 % sobre los premios [@decreto4661_2020,
+art. 3], convierte al operador en agente de retención por cada premio en dinero que «en forma
+individual sea igual o superior a quinientos mil guaraníes (G. 500.000.-)» (nuevo artículo 50 del
+Anexo) y designa como agentes de retención a las administradoras de inmuebles y a las sociedades de
+mandato (nuevo artículo 16). Rige desde el 1 de enero de 2021, salvo el nuevo artículo 16, vigente
+desde el día siguiente al de su publicación [@decreto4661_2020, arts. 9-11]. El Decreto 7047/2022 del
+[10 de mayo de 2022]{.insecable} reescribe los artículos 9, 31, 40 y 54 del Anexo — indemnizaciones,
+base imponible de la venta de bienes muebles, inscripción y otras rentas de servicios personales
+[@decreto7047_2022]. Según el nuevo artículo 9, solo «el monto que excediera el límite legal
+establecido en la legislación laboral, en concepto de indemnización por falta de preaviso y por
+despido» forma parte de la base imponible [@decreto7047_2022, art. 1].
+
+En el plano legislativo, la única ley identificada que modifica la Ley 6380/2019 desde 2020, la Ley
+7067/2023, concierne al IVA (artículo 100) y deja intacto el IRP [@ley7067_2023]. No se identifica aquí
+ninguna ley que modifique los artículos 47 a 70 de la Ley 6380/2019, y la lista de decretos
+tributarios publicada por la administración tributaria, en su estado del 15 de junio de 2026, no
+contiene ningún decreto que actualice los montos conforme al artículo 139 [@dnit_decretos_2026]; al 1
+de enero de 2026, las disposiciones legislativas del IRP se mantienen por tanto tal como fueron
+sancionadas en 2019. El registro a continuación enumera estos textos fecha por fecha.
 
 <!-- RECHERCHE FR-IRP-02 : lois 2020-2025 modifiant les arts. 47-70 de la Ley 6380/2019 (voir docs/notes/fiscalite-irp-note.md, § 11) -->
-<!-- RECHERCHE FR-IRP-01 : décrets modifiant l'Anexo du Decreto 3184/2019 (voir docs/notes/fiscalite-irp-note.md, § 11) -->
 
 {{< include _gen/irp-reformes-registre.md >}}
 
 <!-- TODO (documentaliste) exposé des motifs de la Ley 6380 (Mensaje n° 188) et sources de l'époque (presse, FMI) pour le contexte -->
 
-<!-- TODO (documentaliste) numéros et dates des décrets modifiant l'Anexo du Decreto 3184 (arts. 9, 31, 40, 54 ; 16 et 50), page IRP/Decretos de la DNIT -->
+<!-- TODO (documentaliste) Decretos 4661/2020 et 7047/2022 : n° et date de Gaceta (textes lus sur relais impuestospy) ; numéros d'articles du 7047 pour les arts. 31, 40 et 54 de l'Anexo ; vérifier que l'art. 54 de l'Anexo cité au § calcul (vouchers, food cards) est bien la rédaction de 2022 -->
 
 ## El IRP al 1 de enero de 2026 {#sec-irp-etat-du-droit}
 
@@ -298,10 +321,13 @@ Al 1 de enero de 2026, el IRP es el impuesto sancionado en 2019 y vigente desde 
 bruto al año [@ley6380_2019, art. 62]; el baremo grava la renta neta al 8 % hasta G 50.000.000, al 9 %
 hasta G 150.000.000 y al 10 % por encima [@ley6380_2019, art. 69]; las rentas y ganancias del capital
 se gravan al 8 % [@ley6380_2019, art. 60]. Estos montos no han cambiado en guaraníes corrientes desde
-2020: no se identifica aquí ningún decreto que los actualice conforme al artículo 139. Su valor en
-guaraníes constantes no se calcula en esta edición.
+2020: no se identifica aquí ningún decreto que los actualice conforme al artículo 139 (@sec-irp-reformes).
+Ese artículo permite al Poder Ejecutivo actualizar el umbral y los tramos según el índice de precios
+al consumo, pero no lo obliga a hacerlo; el límite de ingresos de G 30.000.000 de los familiares a
+cargo queda fuera de su alcance [@ley6380_2019, arts. 65 y 139]. Su valor en guaraníes constantes no
+se calcula en esta edición.
 
-<!-- RECHERCHE FR-IRP-03 : décret d'actualisation des montants (art. 139 : G 80 M, 50 M, 150 M, 30 M) (voir docs/notes/fiscalite-irp-note.md, § 11) -->
+<!-- RECHERCHE FR-IRP-03 : décret d'actualisation des montants (art. 139 : arts. 27, 39, 62 et 69 ; G 80 M, 50 M, 150 M ; Gaceta de janvier 2021-2026) (voir docs/notes/fiscalite-irp-note.md, § 11) -->
 <!-- TODO (données) : seuil et tranches en guaraníes constants (déflateur IPC, module unique du dépôt), 2020-2025. -->
 
 {{< include _gen/irp-etat-du-droit-etat-du-droit.md >}}
@@ -311,7 +337,7 @@ guaraníes constantes no se calcula en esta edición.
 Las principales exoneraciones, comunes a ambas categorías, están establecidas en el artículo 56 de la
 Ley 6380/2019. Comprenden el *aguinaldo* [@ley6380_2019, art. 56 n° 5]; la indemnización por despido
 hasta el mínimo legal, permaneciendo gravado el excedente, los pagos por retiro voluntario y los
-beneficios de los convenios colectivos [@ley6380_2019, art. 56 n° 6; @decreto3184_2019, Anexo art. 9];
+beneficios de los convenios colectivos [@ley6380_2019, art. 56 n° 6; @decreto3184_2019, Anexo art. 9; @decreto7047_2022, art. 1];
 las jubilaciones y demás pensiones «graciables o no contributivas» [@ley6380_2019, art. 56 n° 8]; los
 intereses pagados por bancos y por cooperativas de ahorro [@ley6380_2019, art. 56 n° 12]; los
 intereses de la deuda pública emitida por el Tesoro o por las municipalidades; el producto de
@@ -340,7 +366,7 @@ decretos.
 
 <!-- TODO (documentaliste) nombre de contribuables et de déclarations IRP (DNIT, primaire), 2020-2025 -->
 
-<!-- TODO (documentaliste) décret d'actualisation art. 139 (G 80 M, 50 M, 150 M, 30 M) — fiche FR-IRP-03 à lancer -->
+<!-- TODO (documentaliste) décret d'actualisation art. 139 (arts. 27, 39, 62, 69 : G 80 M, 50 M, 150 M ; le plafond de 30 M de l'art. 65 n'y est pas) — Gaceta de janvier 2021-2026 ; IPC cumulé (BCP) pour le seuil de 10 % -->
 
 ## El IRP sobre las rentas y ganancias del capital (IRP-RGC) {#sec-irp-rgc}
 

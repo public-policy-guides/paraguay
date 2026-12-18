@@ -66,11 +66,9 @@ Three points complete the picture.
 
 - **Before 2026, the deficit went through the budget.** Ley 2345/2003 provided no employer contribution; whatever the members' contributions did not cover was financed by a budget appropriation ("partida presupuestaria") [@ley2345_2003, art. 1].
 - **The rates adopted differ from those the MEF proposed.** In January 2026, the MEF presented a total rate of 22 %, made of 19 % paid by members and 3 % paid by the employer [@mef_caja_fiscal_2026]. The law adopted in March retains 16 % or 19 % for members and at least 10 % for the State [@ley7633_2026, art. 4].
-- **Application date.** The law took effect on its promulgation and publication, on 18 March 2026 [@ley7633_2026, art. 24]. The month from which the new rates were applied in payroll is not established by the texts identified here.
+- **Application date.** The law took effect on its promulgation and publication, on 18 March 2026, and sets no later date for the new rates [@ley7633_2026, art. 24]; it leaves its regulation to the Executive [@ley7633_2026, art. 23], and no implementing decree is identified here. According to the press, the 19 % rate was deducted from pay from April 2026 [@abc_caja_fiscal_aportes_2026_04_05], and in May teachers' unions complained of deductions "desde abril" [@abc_inconstitucionalidad_caja_fiscal_2026_05_26]. No administrative text setting that month is identified here.
 
 {{< include _gen/cf-calcul-registre.md >}}
-
-<!-- RECHERCHE reglamentacion-ley7633 : décret réglementaire de la Ley 7633 (art. 23) et textes d'application (voir docs/notes/cotisations-retraites-note.md, § 10) -->
 
 <!-- TODO (documentaliste) décret réglementaire de la Ley 7633 (art. 23) et liste officielle des secteurs déficitaires 2026 ; circulaire DGJP sur la date d'application -->
 
@@ -97,10 +95,9 @@ The reform protects rights already consolidated: those who acquired a right unde
 
 **Between 2003 and 2026**, the Caja Fiscal was amended by several laws — Ley 2527/2004, Ley 3856/2009, Ley 4493/2011 — and the police regime was rewritten by Ley 7280/2024 on the reform and modernisation of the National Police, whose articles 87, 93 and 94 the 2026 law rewrites in turn [@ley7633_2026, art. 17]. The texts of these laws are not identified here; the register lists them with that reservation.
 
-{{< include _gen/cf-reformes-registre.md >}}
+The 2026 reform was soon challenged before the courts. On 26 May 2026, teachers' unions, with the sponsorship of the Defensoría del Pueblo, filed an action of unconstitutionality against Ley 7633/2026 before the Supreme Court of Justice and asked for a precautionary measure suspending its effects. They contest, in particular, the rise of the members' contribution to 19 % and the minimum retirement age of 53 with 25 years of contributions, and describe the law as "regresiva" [@abc_inconstitucionalidad_caja_fiscal_2026_05_26]. No decision of the Court on this action, and no suspension of the law, is identified here.
 
-<!-- TODO (documentaliste) action d'inconstitutionnalité contre la Ley 7633 (presse de mai 2026, NV) : rien au premier plan avant décision de la CSJ -->
-<!-- RECHERCHE csj-inconstitucionalidad-ley7633 : issue de l'action devant la CSJ (voir docs/notes/cotisations-retraites-note.md, § 10) -->
+{{< include _gen/cf-reformes-registre.md >}}
 
 <!-- TODO (documentaliste) décision de la CSJ sur l'action contre la Ley 7633 ; exposé des motifs (SILpy) -->
 

@@ -42,7 +42,9 @@ Cuatro puntos resumen los aportes al 1 de enero de 2026.
 
 - **Un cuarto del salario.** Los aportes al IPS en el régimen general ascienden al 25,5 % del
   salario: 9 % pagado por el empleado y 16,5 % por el empleador, es decir, 14 % más el adicional
-  del 2,5 % [@ley98_1992, art. 2; @ley7446_2024, art. 7].
+  del 2,5 % [@ley98_1992, art. 2; @ley7446_2024, art. 7]. El Ministerio de Trabajo presenta las
+  mismas dos tasas, 9 % y 16,5 %, en su guía de 2025 para los trabajadores asalariados del sector
+  privado [@mtess-guia-seguridad-social-2025, pp. 22-23].
 - **Tasas fijadas desde 1992.** Ningún texto aquí identificado ha modificado el 9 % y el 14 % desde
   1992 [@ley98_1992, art. 2]. La reforma de 2024 cambia la asignación de los aportes, no el costo
   laboral: el empleador sigue pagando el 16,5 % [@ley7446_2024, arts. 7-9].
@@ -72,15 +74,28 @@ El Instituto de Previsión Social fue creado por el Decreto-Ley N° 17.071 del [
 de Previsión Social» [@ley7446_2024, art. 1]. El instituto recibió su carta orgánica del Decreto-Ley
 N° 1860 del [1 de diciembre de 1950]{.insecable}, que modificó el decreto de 1943 y fue aprobado por
 la Ley N° 375/1956 [@ley98_1992, art. 2]. Tres leyes posteriores complementaron esa carta orgánica —
-las Leyes 537/1958, 430/1973 y 1286/1987 — y se conocen a través del título de la ley de 1992 que
-las modificó [@ley98_1992]. Ninguno de estos textos está identificado aquí en su redacción
-original. Las tasas de aporte vigentes antes de 1992, y cómo evolucionaron, no están por tanto
-establecidas por los textos aquí identificados; la historia de los aportes comienza, en este
-capítulo, con la ley de 1992.
+las Leyes 537/1958, 430/1973 y 1286/1987 — y se citan en el título de la ley de 1992 que las
+modificó [@ley98_1992]. Los decretos-leyes de 1943 y 1950, la Ley 375/1956 y la Ley 537/1958 no
+están identificados aquí en su redacción original; las dos leyes posteriores sí lo están.
+
+La Ley N° 430, promulgada el [28 de diciembre de 1973]{.insecable}, no tocó los aportes del
+régimen de base: creó en el IPS un beneficio separado, el *Beneficio de Jubilaciones y Pensiones
+Complementarias*, con recursos propios. Los empleadores aportaban a él una contribución mensual
+obligatoria del 2 % de los salarios y los trabajadores el 3 % de su salario [@ley430_1973, art. 4 a)
+y b)]; un aporte adicional del 5 % de los salarios servía para el reconocimiento de servicios
+anteriores [@ley430_1973, arts. 4 d) y 14]. La Ley N° 1286 de diciembre de 1987 hizo luego
+participar a los jubilados en el financiamiento de la salud: los jubilados y pensionados que ella
+rige, y los de la Ley 375/1956, quedaron obligados a aportar mensualmente al IPS el 7 % de su
+jubilación o pensión «como recurso de los riesgos» de enfermedad, maternidad y accidentes
+[@ley1286_1987, art. 5]. Las tasas del propio régimen de base antes de 1992 — las que pagaban
+trabajadores y empleadores según la carta orgánica de 1950 — no están establecidas por los textos
+aquí identificados; para el régimen de base, la historia de los aportes comienza, en este capítulo,
+con la ley de 1992.
 
 <!-- RECHERCHE ips-textos-1943-1987 : DL 17.071/1943, DL 1860/50, Ley 375/1956 et lois 537/1958, 430/1973, 1286/1987, texte original et taux antérieurs à 1992 (voir docs/notes/cotisations-retraites-note.md, § 1 et § 9) -->
 
-La Ley N° 98, publicada el [22 de diciembre de 1992]{.insecable}, establece en sus propios términos
+La Ley N° 98, sancionada por el Congreso el [10 de diciembre de 1992]{.insecable} y promulgada el
+[31 de diciembre de 1992]{.insecable}[^ipsa-ley98-fechas], establece en sus propios términos
 un «régimen unificado de jubilaciones y pensiones» y modifica las disposiciones del Decreto-Ley
 1860/50 [@ley98_1992]. Su artículo 2 reescribe, entre otros, el artículo 17 de la carta orgánica,
 que enumera los recursos del instituto, y los artículos 23 y 24, que los asignan entre cajas. En el
@@ -93,7 +108,16 @@ empleadores se reparten luego así: 12,5 % de los salarios gravados van a la [ca
 jubilaciones](#g-fondo-comun-jubilaciones), 9 % a la [caja de enfermedad y
 maternidad](#g-fondo-enfermedad-maternidad) y 1,5 % a la administración [@ley98_1992, art. 2
 (arts. 23-24 del Decreto-Ley 1860/50)]. Las tres cuotas agotan los dos aportes: 12,5 + 9 + 1,5 = 23
-= 9 + 14.
+= 9 + 14. El 1,5 % del Estado no entra en ese reparto: el mismo artículo 24 destina cada año «la
+totalidad del aporte del Estado» a un *Fondo de Imprevisto* [@ley98_1992, art. 2 (art. 24 del
+Decreto-Ley 1860/50)].
+
+[^ipsa-ley98-fechas]: El texto firmado de la ley se cierra con «Asunción, 31 de diciembre de 1992» y
+    señala que la ley fue sancionada «a diez días del mes de diciembre» de 1992 [@ley98_1992]. La
+    ficha de la Biblioteca y Archivo Central del Congreso Nacional (BACN) indica el 3 de diciembre de
+    1992 como fecha de promulgación y el 22 de diciembre de 1992 como fecha de publicación; ambas
+    preceden a la fecha de la firma. La fecha de publicación en el Registro Oficial no está
+    establecida aquí.
 
 <!-- RECHERCHE ley98-1992-gaceta : Gaceta de la Ley 98/1992, date de promulgation (voir docs/notes/cotisations-retraites-note.md, § 10) -->
 
@@ -102,9 +126,9 @@ artículo 17 les daban un régimen propio, con aportes del 2,5 % y del 5,5 % cal
 remuneración efectiva sino sobre el salario mínimo de la categoría A; ese régimen se conoce a través
 de su derogación en 2015 [@ley5407_2015, art. 25 d)], descrita en @sec-ipsa-reformes.
 
-<!-- TODO (documentaliste) DL 17.071/1943, DL 1860/50 et Ley 375/1956 (texte, édition officielle) ; taux antérieurs à 1992 -->
+<!-- TODO (documentaliste) DL 17.071/1943, DL 1860/50, Ley 375/1956 et Ley 537/1958 (texte, édition officielle) ; taux du régime de base antérieurs à 1992 ; piste : PDF IPS « Índice – Decretos y leyes » (archivos/1737376516.pdf) via Wayback -->
 
-<!-- TODO (documentaliste) Gaceta de la Ley 98/1992 (date de promulgation) -->
+<!-- TODO (documentaliste) Registro Oficial de la Ley 98/1992 (date de publication ; BACN incohérent) -->
 
 ## Cómo se calculan y se reparten los aportes entre cajas {#sec-ipsa-calcul}
 
@@ -125,9 +149,9 @@ Nota de lectura: en @tbl-ipsa-fondos, la fila «2024» se aplica desde el 31 de 
 día en que entró en vigencia la Ley 7446/2024 [@ley7446_2024, art. 12]. Las filas de 2025 a 2029
 siguen la redacción literal de la ley: la gradualidad comienza con el ejercicio fiscal siguiente a
 la promulgación, que tuvo lugar el 30 de diciembre de 2024, y el primer año es por tanto 2025
-[@ley7446_2024, arts. 8-9]. El adicional del 2,5 % no aparece en @tbl-ipsa-tasas: el texto que lo
-creó no está identificado aquí, de modo que la fecha desde la cual se aplica no está establecida
-(@sec-ipsa-adicional).
+[@ley7446_2024, arts. 8-9]. El adicional del 2,5 % no aparece en @tbl-ipsa-tasas: ningún texto único
+aquí identificado lo creó en su conjunto, de modo que la fecha desde la cual se aplica no está
+establecida (@sec-ipsa-adicional).
 
 El aporte debido resulta de cinco pasos.
 
@@ -137,7 +161,10 @@ El aporte debido resulta de cinco pasos.
 2. **Base.** El aporte se calcula sobre el salario pagado [@ley98_1992, art. 2 (art. 17 a y b)].
    Para los trabajadores domésticos, la base es la remuneración total percibida, incluida la de
    varios empleadores [@ley5407_2015, art. 19]. Ningún texto aquí identificado fija un tope ni un
-   piso para la base de los empleados.
+   piso para la base de los empleados. El IPS, en un folleto sin fecha dirigido a trabajadores y
+   empleadores — que cita el salario mínimo de 2017-2018 —, trata el salario mínimo legal como «la
+   base mínima de cálculo del aporte» y excluye del salario el aguinaldo y la bonificación familiar
+   [@ips-preguntas-respuestas-aporte-obrero-patronal, pp. 27-41]; no menciona ningún tope.
 3. **Tasas.** El empleado paga el 9 % y el empleador el 14 % del salario [@ley98_1992, art. 2
    (art. 17 a y b)]; los trabajadores domésticos y sus empleadores pagan las mismas tasas
    [@ley5407_2015, art. 20]. El empleador paga también el adicional del 2,5 % que el IPS cobra
@@ -168,7 +195,7 @@ C_{IPS}(t) = \bigl(c_s + c_e + a_{IPS}(t)\bigr) \cdot W, \qquad
 C_{M}(t) = \bigl(a - a_{IPS}(t)\bigr) \cdot W .
 $$
 
-Valores desde el 22 de diciembre de 1992: $c_s$ = 9 %, $c_e$ = 14 % [@ley98_1992, art. 2]. Valor de
+Valores desde la Ley 98/1992, promulgada el 31 de diciembre de 1992: $c_s$ = 9 %, $c_e$ = 14 % [@ley98_1992, art. 2]. Valor de
 $a$ al 31 de diciembre de 2024: $a$ = 2,5 % [@ley7446_2024, art. 7]. A partir de 2025, $a_{IPS}$
 sube 0,5 punto por ejercicio fiscal: $a_{IPS}(2025)$ = 0,5 %, $a_{IPS}(2026)$ = 1 %,
 $a_{IPS}(2027)$ = 1,5 %, $a_{IPS}(2028)$ = 2 %, $a_{IPS}(2029)$ = 2,5 % [@ley7446_2024, art. 9]. En
@@ -186,21 +213,27 @@ Tres puntos más sitúan el aporte en su marco legal.
   [@ley6380_2019, art. 64 n° 5]. El cálculo del impuesto a la renta se expone en el volumen de
   Fiscalidad ([Cómo se calcula el impuesto sobre las rentas de servicios
   personales](../fiscalite/_irp.html#sec-irp-calcul)).
-- **El aporte del Estado.** El 1,5 % de los salarios gravados que el Estado pagaba según la
-  redacción de 1992 [@ley98_1992, art. 2 (art. 17 c)] no se menciona en la reforma de 2024. Su
-  nuevo artículo 24 remite a un artículo 17 «modificado por esta ley», aunque ningún artículo de
-  esa ley modifica el artículo 17 [@ley7446_2024, art. 8]. Si el aporte del Estado sigue vigente al
-  1 de enero de 2026 no está por tanto establecido por los textos aquí identificados.
+- **El aporte del Estado.** Según la redacción de 1992, el Estado paga el 1,5 % de los salarios
+  gravados [@ley98_1992, art. 2 (art. 17 c)], que esa misma redacción destina íntegramente al
+  fondo de imprevisto (@sec-ipsa-mise-en-place). La reforma de 2024 no modifica el artículo 17:
+  incorpora un artículo 17 *bis* sobre el aporte patronal adicional del 2,5 %. Su nuevo artículo 24
+  remite sin embargo a «el artículo 17, incisos a), b), ll), y m), modificado por esta ley», una
+  lista en la que no figura el aporte del Estado (inciso c), y solo nombra el fondo de
+  enfermedad-maternidad y el fondo de administración, sin el fondo de imprevisto [@ley7446_2024,
+  arts. 7-8]. Ni esa reforma ni ningún texto posterior aquí identificado deroga el inciso c), y la
+  ley se cierra con una derogación general de «todas las disposiciones que se opongan expresa o
+  tácitamente» [@ley7446_2024, art. 11]. Si el Estado sigue debiendo y pagando el 1,5 % al 1 de
+  enero de 2026, y qué fue del fondo de imprevisto, no está por tanto establecido por los textos
+  aquí identificados.
 - **El salario mínimo.** El [salario mínimo legal](#g-sml) — G 3.044.000 al mes desde el 1 de julio
-  de 2026, según el Ministerio de Trabajo [@decreto6225_2026] — no cumple ningún papel en los
-  aportes de los empleados del régimen general. Sirve de piso para los afiliados voluntarios y para
-  los ex empleados que continúan aportando (@sec-ipsa-voluntarios).
+  de 2026, según el Ministerio de Trabajo [@decreto6225_2026] — no está fijado por ningún texto
+  aquí identificado como piso de la base de aporte de los empleados del régimen general, aunque el
+  IPS lo presenta como tal (punto 2 más arriba). Es un piso legal para los afiliados voluntarios y
+  para los ex empleados que continúan aportando (@sec-ipsa-voluntarios).
 
 <!-- RECHERCHE ips-aporte-estado-1-5 : vigueur actuelle de la contribution de l'État de 1,5 % (art. 17 c) et du fonds d'imprévus (voir docs/notes/cotisations-retraites-note.md, § 2.4 et § 9 n° 3) -->
 
-<!-- RECHERCHE ips-tabla-aportes-2025 : tabla de aportes de l'IPS — base, plafond, plancher, aguinaldo (voir docs/notes/cotisations-retraites-note.md, § 10) -->
-
-<!-- TODO (documentaliste) tabla de aportes de l'IPS (portail injoignable le 2026-12-18) : base, plafond, plancher, aguinaldo ; contribution de l'État de 1,5 % et fonds d'imprévus (texte consolidé de la carte organique) -->
+<!-- TODO (documentaliste) tabla de aportes de l'IPS en vigueur (c=466 et Res. C.A. sur la base) : plafond, plancher, aguinaldo — la brochure IPS citée date de ~2017-2018 ; contribution de l'État de 1,5 % : PGN et états financiers IPS (la presse 2025 la dit due et impayée, NV) ; fonds d'imprévus (consolidé de la carte organique) ; écart 12+12+1 = 25 contre 25,5 dans la Guía MTESS 2025, p. 24 -->
 
 ## Grandes reformas: trabajadores domésticos (2015) y el 2,5 % de vuelta al IPS (2024) {#sec-ipsa-reformes}
 
@@ -241,8 +274,10 @@ documentados en esta edición.
 
 Antes de la reforma, el adicional patronal del 2,5 % era cobrado por el IPS por cuenta del MSPyBS y
 del MTESS, actuando el IPS como [agente recaudador](#g-agente-recaudador) de ellos [@ley7446_2024,
-art. 7]; la caja de enfermedad y maternidad recibía el 9 % del salario y la administración el 1,5 %
-[@ley98_1992, art. 2]. La reforma convierte el 2,5 % en recurso propio del IPS, con una gradualidad
+art. 7]; según el IPS, el 1,5 % iba al Ministerio de Salud y el 1 % a los servicios de formación
+profesional (@sec-ipsa-adicional); la caja de enfermedad y maternidad recibía el 9 % del salario y la administración el 1,5 %
+[@ley98_1992, art. 2]. La reforma, mediante un nuevo artículo 17 *bis* incorporado a la carta orgánica, convierte el
+2,5 % en recurso propio del IPS, con una gradualidad
 de cinco ejercicios fiscales a razón de 0,5 punto por año a partir del ejercicio siguiente a la
 promulgación; el IPS transfiere cada mes a los dos ministerios la parte que aún no retiene
 [@ley7446_2024, arts. 7 y 9]. Al compás de esa gradualidad, la caja de enfermedad y maternidad sube
@@ -258,7 +293,11 @@ calculan; esa reforma se presenta en el volumen de Jubilaciones ([Jubilaciones d
 IPS](../retraites/_ips.html#sec-ips-jubilaciones)). Ajusta también la indexación de la continuidad
 voluntaria del seguro [@ley7446_2024, art. 5], descrita en @sec-ipsa-voluntarios.
 
-<!-- RECHERCHE reglamentacion-ley7446-art9 : règlement MEF prévu par l'art. 9 de la Ley 7446 (voir docs/notes/cotisations-retraites-note.md, § 10) -->
+La reglamentación del artículo 9 por el Ministerio de Economía y Finanzas no está identificada aquí.
+En julio de 2026, el Consejo de Administración del IPS señala que la Ley 7446 está reglamentada por
+su propia Resolución C.A. N° 016-013/2025 del 25 de marzo de 2025
+[@ips-resolucion-ca-046-015-2026], cuyo texto no está identificado aquí. El calendario anual de la
+transferencia descansa por tanto, en los textos aquí identificados, solo en la redacción de la ley.
 
 Entre 1992 y 2024, el IPS también abrió su caja de jubilaciones a dos nuevos públicos, fuera del
 régimen general: los ex empleados que continúan aportando, en [2007](#r-ips-2007) [@ley3404_2007,
@@ -271,7 +310,7 @@ entre 1992 y 2015. El registro a continuación enumera todos los textos fecha po
 
 <!-- TODO (documentaliste) contexte des deux réformes (sources de l'époque, primaires de préférence) ; Mensaje 180/2024 -->
 
-<!-- TODO (documentaliste) décret ou règlement MEF prévu par l'art. 9 de la Ley 7446 (fiche reglamentacion-ley7446-art9) -->
+<!-- TODO (documentaliste) décret ou règlement MEF prévu par l'art. 9 de la Ley 7446 (non trouvé, couverture web ~juil. 2026) ; texte de la Res. C.A. 016-013/2025 -->
 
 ## Los aportes al IPS al 1 de enero de 2026 {#sec-ipsa-etat-du-droit}
 
@@ -309,15 +348,27 @@ independientes que no se han afiliado voluntariamente.
 El adicional del 2,5 % es un aporte del empleador, calculado sobre el salario y cobrado por el IPS
 junto con los demás aportes, que hasta 2024 financiaba a otros organismos públicos. La ley de 2024
 lo describe como el «aporte adicional del empleador del 2,5 %» previsto en las normas que obligan al
-IPS a actuar como agente recaudador del MSPyBS y del MTESS [@ley7446_2024, art. 7]. El texto que lo
-creó, y la fecha desde la cual se aplica, no están identificados aquí; tampoco la forma en que el
-2,5 % se repartía entre los organismos que financiaba. Su historia comienza, por tanto, en este
-capítulo, con la reforma de 2024.
+IPS a actuar como agente recaudador del MSPyBS y del MTESS [@ley7446_2024, art. 7]. El IPS lo
+describe, en su folleto dirigido a los empleadores, como una obligación «por ley» de todos los
+empleadores del régimen general, «un aporte adicional del 2,5 % sobre la nómina», del cual el
+1,5 % se destinaba al Ministerio de Salud Pública y Bienestar Social «para financiar programas de
+prevención y los gastos del SENEPA» y el
+1 % al Servicio Nacional de Promoción Profesional (SNPP) y al Sistema Nacional de Formación y
+Capacitación Laboral (SINAFOCAL) [@ips-preguntas-respuestas-aporte-obrero-patronal, p. 38].
+
+Las dos partes descansan en textos distintos. El 1 % tiene su fundamento legal en la Ley N°
+1652/2000, que creó el sistema nacional de formación y capacitación laboral y enumera entre sus
+recursos «el aporte patronal del 1 % (uno por ciento) sobre las remuneraciones pagadas a los
+trabajadores de las empresas privadas» [@ley1652_2000]. El texto que creó el 1,5 % para el
+Ministerio de Salud no está identificado aquí, como tampoco la fecha desde la cual se aplica el
+2,5 % en su conjunto. Su historia como recurso del IPS comienza con la reforma de 2024.
 
 <!-- RECHERCHE ips-adicional-2-5-origen : fondement légal initial du 2,5 % et répartition entre bénéficiaires (voir docs/notes/cotisations-retraites-note.md, § 2.3 et § 9 n° 4) -->
 
 El mecanismo es el siguiente. El empleador paga el 2,5 % del salario sobre el 14 % del régimen
-general [@ley7446_2024, art. 7]. Desde 2025, el IPS retiene para sí un punto adicional de 0,5 de ese
+general [@ley7446_2024, art. 7]. La reforma de 2024 incorpora a la carta orgánica un
+artículo 17 *bis*, que convierte este aporte en recurso del instituto [@ley7446_2024, art. 7].
+Desde 2025, el IPS retiene para sí un punto adicional de 0,5 de ese
 2,5 % en cada ejercicio fiscal, durante cinco ejercicios, y transfiere la diferencia cada mes a los
 dos ministerios [@ley7446_2024, art. 9]. La ley cuenta los cinco años desde el ejercicio fiscal
 siguiente a la promulgación; la promulgación tuvo lugar el 30 de diciembre de 2024, de modo que el
@@ -332,7 +383,7 @@ gradualidad año por año.
 
 {{< include _gen/ipsa-adicional-registre.md >}}
 
-<!-- TODO (documentaliste) fondement du 2,5 % (Ley 430/73 art. 14 ? lois du SNPP, de Sinafocal, du SENEPA) et répartition entre bénéficiaires -->
+<!-- TODO (documentaliste) fondement légal du 1,5 % (SENEPA, MSPyBS) ; article exact de la Ley 1652/2000 pour le 1 % (art. 7 f ?) ; date de création du 2,5 % (piste Ley 430/73 art. 14 écartée : cet article vise l'aporte complementario de 5 %) -->
 
 <!-- TODO (documentaliste) lecture IPS ou MEF du calendrier (2029 d'après la loi ; « 2028 » dans la presse et MICROPAR, écart à signaler au modèle) -->
 
@@ -341,8 +392,11 @@ gradualidad año por año.
 Los jubilados del IPS aportan a su propia cobertura de salud. La redacción del artículo 17 adoptada
 en 1992 enumera entre los recursos del instituto la «cuota del beneficiario de Jubilaciones y
 Pensiones, 6 % del monto de los respectivos beneficios» [@ley98_1992, art. 2 (art. 17 i del
-Decreto-Ley 1860/50)]. El aporte data así, en los textos aquí identificados, del régimen unificado
-de 1992 (@sec-ipsa-mise-en-place); si existía antes no está establecido.
+Decreto-Ley 1860/50)]. El aporte es anterior al régimen unificado: desde la Ley 1286/1987, los
+jubilados y pensionados que esa ley rige, y los de la Ley 375/1956, pagaban al IPS el 7 % de su
+jubilación o pensión para la cobertura de enfermedad, maternidad y accidentes [@ley1286_1987,
+art. 5]. La ley de 1992 bajó así la tasa del 7 % al 6 % y la extendió a los beneficiarios del
+régimen unificado (@sec-ipsa-mise-en-place).
 
 El mecanismo es simple: el aporte es el 6 % del monto de la jubilación o de la pensión de
 sobreviviente. El artículo lo incluye entre los recursos para salud, sin asignarlo a una caja
@@ -352,14 +406,15 @@ Fiscal pagan el 5,5 % de su remuneración o jubilación al IPS para su seguro de
 obligatoriamente para el Magisterio Nacional y voluntariamente para los docentes universitarios y
 los institutos de educación superior [@ley7633_2026, art. 16].
 
-No se identifica aquí ninguna modificación del aporte del 6 % desde 1992; al 1 de enero de 2026, la
-tasa es por tanto la tasa de 1992.
-
-<!-- RECHERCHE ips-17i-actualidad : modification éventuelle de l'art. 17 i depuis 1992 (voir docs/notes/cotisations-retraites-note.md, § 9 n° 8) -->
+No se identifica aquí ninguna modificación del aporte del 6 % desde 1992. La reforma de 2024, que
+reescribe varios artículos de la carta orgánica, deja intacto el artículo 17: incorpora un artículo
+17 *bis* sin reescribir el artículo 17 [@ley7446_2024, arts. 7-8]. Al 1 de enero de 2026, la tasa
+es por tanto la de 1992, y el IPS la sigue enumerando entre sus tasas de aporte como «6 % del Haber
+Jubilatorio» [@ips-preguntas-respuestas-aporte-obrero-patronal, pp. 27-41].
 
 {{< include _gen/ipsa-jubilados-registre.md >}}
 
-<!-- TODO (documentaliste) vérifier que l'art. 17 i n'a pas été modifié depuis 1992 (carte organique consolidée) -->
+<!-- TODO (documentaliste) art. 17 i : consolidé de la carte organique non lu ; Leyes 4290/2011, 5407/2015, 4933/2013, 7633/2026 non vérifiées pour l'art. 17 ; clé ley2263_2003 à créer (BACN …/4932/…) pour citer la Ley 2263/2003 -->
 
 ## Afiliación voluntaria: trabajadores independientes y continuidad del seguro {#sec-ipsa-voluntarios}
 

@@ -36,8 +36,11 @@ Tres puntos resumen el programa al 1 de enero de 2026.
   G 226.000 al mes en promedio por este concepto, y el programa representó el 1,9 % del ingreso del
   quinto más pobre de los hogares, según la encuesta nacional de hogares (@sec-tek-chiffres-ephc)
   [@ine_pobreza_monetaria_2025, pp. 20-21].
-- **Familias cubiertas y costo.** Ninguna serie administrativa o presupuestaria primaria se publica
-  en esta edición (@sec-tek-chiffres).
+- **Familias cubiertas y costo.** El presupuesto general de 2026 asigna G 586 mil millones a
+  Tekoporã Mbarete, para 220.000 familias, y el proyecto del Poder Ejecutivo para 2027 G 587 mil
+  millones, para 200.000 familias [@mef_ifp_2025, p. 51; @mef_ifp_2026, p. 60]. Se trata de
+  asignaciones, no de gasto ejecutado; ninguna serie administrativa de las familias efectivamente
+  pagadas se publica en esta edición (@sec-tek-chiffres).
 
 El capítulo expone primero cómo el programa pasó a regirse por una ley en 2011
 (@sec-tek-mise-en-place), explica luego quién recibe la transferencia y cuánto (@sec-tek-calcul),
@@ -85,20 +88,28 @@ Nota: montos tal como los publica el MDS, consultados el 18 de diciembre de 2026
 cual se aplican no está establecida. La columna «Desde» da la fecha de referencia del capítulo, no
 una fecha legal de entrada en vigencia [@mds_tekopora].
 
-<!-- RECHERCHE PREST-TEK-MANUAL : Manual Operativo (Res. MDS 433/2024) et texte du relèvement des montants (date d'effet, plafond par famille, durée, périodicité, ciblage) (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
+<!-- RECHERCHE PREST-TEK-MANUAL : texte de la hausse de 25 % de 2023 (date d'effet) et périodicité des paiements (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
 
 La transferencia que recibe una familia resulta de cuatro pasos.
 
 1. **Elegibilidad.** La familia debe estar en situación de pobreza o pobreza extrema
-   [@ley4087_2011, art. 1]. El instrumento con que el MDS identifica a estas familias se establece
-   en el manual operativo del programa, aprobado por la Resolución MDS 433/2024
-   [@mds_res433_2024], cuyo contenido no está identificado aquí.
+   [@ley4087_2011, art. 1]. El MDS selecciona y acompaña a las familias conforme al manual
+   operativo del programa, aprobado por la Resolución MDS 433/2024 del 18 de abril de 2024
+   [@mds_res433_2024, p. 1].
 2. **Compromiso y condiciones.** La familia firma un acta de compromiso y cumple las condiciones de
    escolaridad, vacunación, control prenatal y controles anuales [@ley4087_2011, art. 4].
 3. **Monto.** La transferencia es el bono alimentario más la suma de los montos por cada
-   integrante elegible, dentro de los límites sobre su número [@mds_tekopora].
-4. **Pago.** El MDS declara que la transferencia se paga cada dos meses («forma bimensual»)
-   [@mds_tekopora].
+   integrante elegible, dentro de los límites sobre su número [@mds_tekopora]. El manual operativo
+   enumera estos componentes — el bono alimentario familiar; un monto por cada niño, niña o
+   adolescente de 0 a 18 años, hasta cuatro; por una mujer embarazada; por un adulto mayor; por una
+   persona con discapacidad leve; por hasta dos personas con discapacidad severa; y un monto fijo
+   para las familias indígenas — pero no indica ningún monto en guaraníes [@mds_res433_2024, p. 5].
+   Los montos son los que publica el MDS [@mds_tekopora].
+4. **Pago.** El MDS declara en la página del programa que la transferencia se paga cada dos meses
+   («forma bimensual») [@mds_tekopora]; el manual operativo no indica la periodicidad de los pagos.
+   Fija las modalidades de pago — cajero móvil, ventanilla, tarjeta de débito y billetera
+   electrónica — y dispone que los participantes que no retiren sus transferencias en dos pagos
+   consecutivos pasan a suspensión temporal [@mds_res433_2024, p. 13].
 
 ::: {.callout-note title="Fórmula: la transferencia de Tekoporã (escala general)"}
 
@@ -111,38 +122,48 @@ T = B + a \cdot n_p + h \cdot n_h,
 $$
 
 donde $n_p$ cuenta como máximo cuatro niños, niñas o adolescentes de 0 a 18 años, una mujer
-embarazada, un adulto mayor y una persona con discapacidad leve ($n_p \leq 7$), y $n_h \leq 2$.
+embarazada, un adulto mayor que no percibe la pensión universal para personas adultas mayores, y una
+persona con discapacidad leve ($n_p \leq 7$), y $n_h \leq 2$ [@mds_res433_2024, p. 5].
 
 Valores tal como los publica el MDS, consultados el 18 de diciembre de 2026: $B$ = G 112.500,
 $a$ = G 50.000, $h$ = G 187.500 [@mds_tekopora]. La fecha desde la cual se aplican estos valores no
 está establecida. Con esta escala, la transferencia más alta es
-$112{.}500 + 7 \times 50{.}000 + 2 \times 187{.}500$ = G 887.500. Si estos montos son montos
-mensuales o montos por pago bimestral, y si se aplica un tope por familia, no está establecido por
-los textos aquí identificados.
+$112{.}500 + 7 \times 50{.}000 + 2 \times 187{.}500$ = G 887.500. El manual operativo no indica estos montos, ni
+un tope por familia, ni la periodicidad del pago [@mds_res433_2024]. Si estos montos son montos
+mensuales o montos por pago bimestral, y si se aplica un tope por familia, no está por tanto
+establecido por los textos aquí identificados.
 
 :::
 
-<!-- TODO (documentaliste) mensuel ou par paiement bimestriel ; plafond par famille (« 500 000 » cité par la presse, absent de la page MDS : ne pas l'écrire avant lecture du manuel) -->
+<!-- TODO (documentaliste) mensuel ou par paiement bimestriel (manuel 2024 muet ; Agencia IP 28-09-2023, NV : passage au mensuel par zones dès octobre 2023 ; calendriers de paiement MDS 2025-2026) ; plafond par famille (« 500 000 » cité par la presse, absent du manuel et de la page MDS : ne pas l'écrire) -->
 
-Tres rasgos se desprenden de esta escala.
+Cuatro rasgos se desprenden de esta escala.
 
 - **Un aumento uniforme del 25 %.** La CEPAL registra, para 2020, G 90.000 para el bono
   alimentario, G 40.000 por participante, G 150.000 por persona con discapacidad severa y
   G 225.000 para las familias indígenas [@cepal_bpsnc_tekopora]. Cada monto publicado por el MDS es
-  1,25 veces su valor de 2020 [@mds_tekopora]. El texto que fijó este aumento, y su fecha, no están
-  identificados aquí.
+  1,25 veces su valor de 2020 [@mds_tekopora]. El Ministerio de Economía y Finanzas registra que en
+  2023 las transferencias de Tekoporã Mbarete aumentaron un 25 %, «la primera actualización desde
+  2015», año en que habían aumentado un 12 % [@mef_ifp_2024, p. 23]. El texto que fijó este
+  aumento, y el mes desde el cual se aplicó, no están identificados aquí.
 - **Una transferencia que crece con la familia, dentro de límites.** Más allá de cuatro niños, un
   hijo adicional no agrega nada; un segundo integrante con discapacidad severa sí, un tercero no
   [@mds_tekopora].
-- **Una permanencia limitada.** La CEPAL registra una permanencia máxima en el programa de seis
-  años, ampliable a diez, y un límite de cuatro participantes por hogar [@cepal_bpsnc_tekopora]; el
-  manual operativo que fijaría estas reglas al 1 de enero de 2026 no se lee aquí.
+- **Una permanencia limitada.** Una familia permanece en el programa seis años, plazo que puede
+  extenderse hasta diez años si sigue siendo elegible; el manual operativo aplica esta regla, fijada
+  por el Decreto 4615/2015, que modificó el Decreto 7743/2011 [@mds_res433_2024, p. 4]. La CEPAL
+  registra los mismos límites [@cepal_bpsnc_tekopora].
+- **Sin doble pago a los adultos mayores.** El componente por adulto mayor se paga solo si esa
+  persona no es beneficiaria de la pensión universal para personas adultas mayores, el programa
+  «Adultos Mayores» (@sec-pension-universal) [@mds_res433_2024, p. 5]. Un integrante mayor de una
+  familia de Tekoporã percibe así el componente de la transferencia familiar o la pensión, nunca
+  ambos.
 
-<!-- TODO (documentaliste) durée de permanence (CEPAL : 6 ans, jusqu'à 10) et nombre de participants à confirmer dans le manuel (Res. MDS 433/2024) ; Índice de Calidad de Vida (ancre icv) à n'écrire qu'après lecture -->
+<!-- TODO (documentaliste) Decreto 7743/2011 et Decreto 4615/2015 (cités par le manuel, p. 4) à ouvrir dans la Gaceta ; Índice de Calidad de Vida (ancre icv) à n'écrire qu'après lecture -->
 
 {{< include _gen/tek-calcul-registre.md >}}
 
-<!-- TODO (documentaliste) Res. MDS 433/2024 (manuel opératoire, OCR) : plafond par famille, durée, périodicité, ciblage ; texte de la hausse de 25 % de 2023 (décret ou résolution) — sans lui, aucune date d'effet au dispositif ; fiche PREST-TEK-MANUAL -->
+<!-- TODO (documentaliste) texte de la hausse de 25 % de 2023 (décret ou résolution ; juillet ou septembre 2023 selon la presse, NV) — sans lui, aucune date d'effet au dispositif ; fiche PREST-TEK-MANUAL -->
 
 <!-- TODO (rédacteur) tableau des montants : quand le texte de 2023 sera lu, remplacer le bloc « valeurs » par un tableau_valeurs (2020 → 2023) engendré du dispositif ; jusque-là, le tableau 2020 / actuel de la note n'entre pas en tableau fait main -->
 
@@ -162,13 +183,21 @@ describen aquí (@sec-tek-mise-en-place).
 
 <!-- TODO (documentaliste) contexte de 2011 : sources de l'époque (presse, SAS, exposé des motifs de la Ley 4087) ; Decreto 1928/2009 pour l'« avant » -->
 
-**Entre 2011 y 2026**, se establecen tres pasos. En 2018, la Ley 6137/2018 elevó la Secretaría de
-Acción Social a rango ministerial como Ministerio de Desarrollo Social, que administra el programa
-desde entonces [@ley6137_2018]. En una fecha no establecida aquí, los montos se elevaron de manera
-uniforme en un 25 % sobre su nivel de 2020 (@sec-tek-calcul), hasta alcanzar los
-[montos publicados por el MDS](#r-tek-mds-2026) [@mds_tekopora; @cepal_bpsnc_tekopora]. En 2024, la
-Resolución MDS 433/2024 aprobó un nuevo manual operativo del programa, derogando la resolución de
-2016 [@mds_res433_2024]. El registro a continuación enumera estos textos fecha por fecha.
+**Entre 2011 y 2026**, se establecen cuatro pasos. En 2015, el Decreto 4615/2015 modificó el
+Decreto 7743/2011, conforme al cual las reglas operativas del programa se aprueban por resolución,
+para limitar la permanencia de una familia a seis años, ampliables hasta diez si sigue siendo
+elegible [@mds_res433_2024, p. 4]. En 2018, la Ley 6137/2018 elevó la Secretaría de Acción Social a
+rango ministerial como Ministerio de Desarrollo Social, que administra el programa desde entonces
+[@ley6137_2018]. En 2023, bajo el nombre de Tekoporã Mbarete, las transferencias se elevaron de
+manera uniforme en un 25 %, la primera actualización desde 2015 según el Ministerio de Economía y
+Finanzas [@mef_ifp_2024, p. 23], hasta alcanzar los [montos publicados por el MDS](#r-tek-mds-2026)
+[@mds_tekopora; @cepal_bpsnc_tekopora]; el texto de la medida y su fecha de entrada en vigencia no
+están identificados aquí. El 18 de abril de 2024, la Resolución MDS 433/2024 aprobó un nuevo manual
+operativo del programa, derogando la Resolución 563/2016, que a su vez había reemplazado a la
+Resolución 595/2012 [@mds_res433_2024, p. 1]. El registro a continuación enumera estos textos fecha
+por fecha.
+
+<!-- TODO (rédacteur) ancres de registre absentes pour Decreto 4615/2015 et la hausse de 2023 (r-tek-2015, r-tek-2023) : lier les dates une fois les lignes versées au dispositif tekopora.yml -->
 
 <!-- TODO (documentaliste) Leyes 5189/2014, 5282/2014, 7089/2023 (objet, lien avec Tekoporã) — citées par le MDS comme « normativa » -->
 
@@ -181,12 +210,16 @@ Al 1 de enero de 2026, Tekoporã se apoya en la Ley 4087/2011, que fija su objet
 que publica el MDS — consultados el 18 de diciembre de 2026, sin fecha de entrada en vigencia
 establecida — son un bono alimentario de G 112.500 por familia, G 50.000 por participante y
 G 187.500 por persona con discapacidad severa, y un monto único de G 281.250 para las familias
-indígenas [@mds_tekopora].
+indígenas [@mds_tekopora]. Una familia permanece en el programa seis años, ampliables hasta diez, y
+el componente por adulto mayor no se paga a quien percibe la pensión universal
+[@mds_res433_2024, pp. 4-5].
 
 {{< include _gen/tek-etat-du-droit-etat-du-droit.md >}}
 
 El número de familias cubiertas al 1 de enero de 2026 no se publica en esta edición: ninguna serie
-administrativa primaria del MDS se lee aquí. La población en situación de pobreza, a la que apunta
+administrativa primaria del MDS se lee aquí. El presupuesto de 2026 prevé transferencias a 220.000
+familias [@mef_ifp_2025, p. 51]; se trata de una meta presupuestaria, no de un recuento de las
+familias pagadas (@sec-tek-chiffres-budget). La población en situación de pobreza, a la que apunta
 el programa, se mide con la encuesta de hogares del Instituto Nacional de Estadística y es el tema
 de un capítulo del volumen de Marco general.
 
@@ -200,8 +233,9 @@ consultada el 18 de diciembre de 2026 [@mds_tekopora]. El texto que creó este r
 no están identificados aquí.
 
 El mecanismo es un monto fijo por familia: no varía con el número de niños, adultos mayores o
-personas con discapacidad [@mds_tekopora]. Las condiciones propias de las familias indígenas se
-establecen en el manual operativo [@mds_res433_2024], cuyo contenido no está identificado aquí.
+personas con discapacidad [@mds_tekopora]. El manual operativo
+enumera el bono para las familias indígenas entre los componentes del programa como un «monto
+fijo», sin indicarlo en guaraníes [@mds_res433_2024, p. 5].
 
 El monto ha seguido la escala general. La CEPAL registra G 225.000 para 2020
 [@cepal_bpsnc_tekopora]; el monto publicado por el MDS es 1,25 veces ese valor, la misma razón que
@@ -213,21 +247,46 @@ los demás componentes (@sec-tek-calcul).
 
 Tres familias de cifras podrían medir Tekoporã: el presupuesto, que dice cuánto cuesta; los
 registros administrativos del MDS, que dicen a cuántas familias se les paga; y la encuesta de
-hogares del INE, que dice qué representa la transferencia en el ingreso de los hogares. Solo la
-última se publica en esta edición: en 2025, Tekoporã representó el 0,2 % del ingreso total de los
+hogares del INE, que dice qué representa la transferencia en el ingreso de los hogares. Dos se
+publican en esta edición. Las asignaciones presupuestarias de 2026 y 2027 dan el monto que el
+presupuesto general autoriza para el programa (@sec-tek-chiffres-budget). La encuesta de hogares da
+su peso en el ingreso: en 2025, Tekoporã representó el 0,2 % del ingreso total de los
 hogares y el 1,9 % del ingreso del quinto más pobre, y los hogares que lo reciben declararon
 G 226.000 al mes en promedio por este concepto [@ine_pobreza_monetaria_2025, pp. 20-21]. Estas
 familias no se mezclan. En particular, el monto declarado en la encuesta no es comparable con la
-escala administrativa: es un monto mensual declarado por los hogares, mientras que el MDS paga cada
-dos meses montos que dependen de la composición de cada familia.
+escala administrativa: es un monto mensual declarado por los hogares, mientras que la escala
+administrativa da montos por familia, que dependen de su composición y cuya periodicidad de pago no
+está establecida por los textos aquí identificados (@sec-tek-calcul).
 
 ### En el presupuesto {#sec-tek-chiffres-budget}
 
-El costo de Tekoporã no se publica en esta edición: ninguna serie presupuestaria del Ministerio de
-Economía y Finanzas, ni ninguna serie de gasto de la CEPAL, se lee aquí.
+Tekoporã se financia con el Presupuesto General de la Nación (PGN), aprobado cada año por ley. Las
+cifras siguientes son asignaciones informadas por el Ministerio de Economía y Finanzas (MEF): dan el
+monto que el presupuesto autoriza para las transferencias, no lo efectivamente gastado. Para 2026,
+el presupuesto aprobado por la Ley 7609/2025 [@ley7609_2025] asigna G 586 mil millones a Tekoporã
+Mbarete, para 220.000 familias [@mef_ifp_2025, p. 51]. Un año después, el MEF expone la asignación
+de 2026 en G 554 mil millones [@mef_ifp_2026, p. 90], sin explicar la diferencia entre ambas
+cifras. El proyecto de presupuesto del Poder Ejecutivo para 2027 prevé G 587 mil millones, para
+200.000 familias (@tbl-tek-pgn) [@mef_ifp_2026, p. 60].
 
-<!-- RECHERCHE PREST-MEF-1 : dépenses de la pension (PAM) et de Tekoporã dans le PGN 2024-2026, famille budgétaire (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
-<!-- TODO (documentaliste) MEF (PGN, IFP) et CEPAL bpsnc : dépense annuelle Tekoporã, série longue, monnaie courante et constante -->
+| Ejercicio presupuestario | Asignación<br>(G mil millones, corrientes) | Familias previstas | Fuente |
+|---|---:|---:|---|
+| 2026 (Ley 7609/2025), según el informe de 2025 | 586 | 220.000 | MEF, *Informe de las Finanzas Públicas 2025*, tabla 23 |
+| 2026 (Ley 7609/2025), según el informe de 2026 | 554 | — | MEF, *Informe de las Finanzas Públicas 2026*, § 5.2.1 |
+| 2027 (proyecto del Poder Ejecutivo, aún no aprobado) | 587 | 200.000 | MEF, *Informe de las Finanzas Públicas 2026*, tabla 27 |
+
+: Asignaciones presupuestarias de Tekoporã Mbarete, Paraguay, 2026-2027 (mil millones de guaraníes corrientes) {#tbl-tek-pgn .striped}
+
+Fuente: Ministerio de Economía y Finanzas, *Informe de las Finanzas Públicas* 2025 y 2026
+[@mef_ifp_2025, p. 51; @mef_ifp_2026, pp. 60 y 90].
+
+Nota: cifras presupuestarias; asignaciones del presupuesto general, no gasto ejecutado; mil millones
+= 10⁹ guaraníes. Las dos cifras de 2026 las publica el MEF; la fuente no indica si la segunda
+refleja modificaciones del presupuesto durante el año. «—»: no indicado por la fuente.
+
+<!-- RECHERCHE PREST-MEF-1 : exécution annuelle de la pension (PAM) et de Tekoporã (2024-2025), PGN 2024 et série longue, famille budgétaire (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
+<!-- TODO (documentaliste) MEF : exécution annuelle Tekoporã 2024-2025 (IFP 2026, graphique 92 ; base MEF par objet de dépense 846), PGN 2024 et 2025, écart 586 / 554 (crédit initial ou modifié ?) ; CEPAL bpsnc ; série longue ; monnaie courante et constante -->
+<!-- TODO (rédacteur) part du PIB (MEF : Tekoporã + Adultos Mayores + Hambre Cero = 1,6 % du PIB en 2025, IFP 2026) : à n'écrire qu'avec la base du PIB et le renvoi à l'annexe PIB -->
 
 ### En el ingreso de los hogares (encuesta de hogares del INE) {#sec-tek-chiffres-ephc}
 
@@ -243,6 +302,15 @@ los hogares y el 1,9 % del ingreso del quinto más pobre; los hogares que lo rec
 G 226.000 al mes en promedio (@tbl-tek-ingreso-ephc) [@ine_pobreza_monetaria_2025, pp. 20-21]. La
 transferencia está dirigida a los pobres: su peso en el ingreso del quinto más pobre es de nueve a
 diez veces su peso en el ingreso de la totalidad de los hogares.
+
+El INE estima también cuál habría sido la pobreza sin los tres principales programas sociales en
+conjunto. En su comunicado del 27 de marzo de 2026, señala que Tekoporã, el programa de alimentación
+escolar [Hambre Cero](#g-hambre-cero) y la pensión para personas mayores («Adultos Mayores»)
+evitaron que la pobreza monetaria total llegara al 19,9 % en 2025, frente al 16,0 % observado —
+alrededor de 239.000 personas —, y que la pobreza extrema ascendiera al 4,8 %, frente al 2,4 %
+observado — cerca de 150.000 personas [@ine_noticia_pobreza_2025]. El comunicado no expone el
+método de este cálculo, y el efecto es el de los tres programas en conjunto: no puede atribuirse
+solo a Tekoporã.
 
 | Indicador | Valor |
 |---|---:|

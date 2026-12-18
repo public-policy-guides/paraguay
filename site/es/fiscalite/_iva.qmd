@@ -75,12 +75,29 @@ independientes (@sec-iva-servicios-personales) y los servicios digitales prestad
 
 El IVA nació de la reforma tributaria general de 1991, la Ley 125 *Que establece el nuevo régimen
 tributario*, promulgada el [18 de diciembre de 1991]{.insecable} y publicada el [7 de enero de
-1992]{.insecable} [@ley125_1991]. Su Libro III, Título 1 (artículos 77 a 96) crea el impuesto. La
+1992]{.insecable} [@ley125_1991]; la Ley 2421/2004 la designa como Ley 125/91 «del 9 de enero de 1992»
+[@mef_comparacion_ley125_ley2421, p. 32]. Su Libro III, Título 1 (artículos 77 a 96) crea el impuesto. La
 reforma sustituyó un conjunto anterior de tributación indirecta: su artículo 254 deroga el
 Decreto-Ley N° 5 del [12 de enero de 1952]{.insecable} «y sus modificaciones», que el artículo
 transitorio 118 de la misma ley asocia con un impuesto a la producción, junto con otros
-decretos-leyes [@ley125_1991, arts. 118, 254]. El contenido de estos impuestos anteriores — su base,
-sus tasas, los bienes que cubrían — no está establecido por los textos aquí identificados.
+decretos-leyes [@ley125_1991, arts. 118, 254]. Ese decreto-ley lleva el título «De impuestos internos
+al consumo»: es el decreto-ley de los impuestos internos al consumo, que el Congreso aprobó cuatro
+años después de su dictado, por la Ley 344 del [6 de junio de 1956]{.insecable} [@ley344_1956, art. 1].
+
+Un impuesto general a las ventas precedió al IVA. La Ley 69, promulgada el [26 de diciembre de
+1968]{.insecable} y vigente desde el [1 de febrero de 1969]{.insecable}, estableció «un Impuesto a las
+Ventas de mercaderías, el cual incidirá en el precio de aquellas en una sola etapa de la
+comercialización» [@ley69_1968, arts. 1, 61]. Las ventas entre firmas inscriptas en el Registro de
+Vendedores quedaban fuera del impuesto, de modo que este recaía una sola vez, en la venta a un
+comprador no inscripto o en el consumo personal [@ley69_1968, arts. 2-3]. Sus tasas eran del 3 % sobre
+las mercaderías de producción nacional, del 5 % sobre las mercaderías importadas y del 10 % sobre una
+lista de mercaderías importadas — cámaras, relojes, joyas, televisores, automóviles, entre otras
+[@ley69_1968, art. 31]; los alimentos básicos de producción nacional, los combustibles y los
+medicamentos estaban exentos, al igual que el tabaco y las bebidas de producción nacional
+[@ley69_1968, arts. 33-34]. A diferencia de ese impuesto, cobrado en una sola etapa, el IVA se cobra
+en todas, y cada contribuyente deduce el impuesto pagado en sus compras (@sec-iva-calcul). No están
+establecidos por los textos aquí identificados ni la derogación del impuesto a las ventas de 1968
+por la Ley 125 ni las tasas de los impuestos al consumo de 1952.
 
 <!-- RECHERCHE iva-decreto-ley-5-1952 : objet et taux des impôts du Decreto-Ley 5/1952 remplacés par la Ley 125 (voir docs/notes/fiscalite-iva-note.md §1.5 et §4 ; fiche à créer au §5) -->
 
@@ -95,7 +112,10 @@ vez derogado ese otro impuesto. Las disposiciones tributarias de la reforma entr
 [@ley125_1991, art. 253]. La fecha a partir de la cual el IVA se cobró efectivamente, y la fecha en
 que la tasa pasó del 8 % al 10 %, no están establecidas en los textos identificados. La tasa del 10 %
 se data aquí, por tanto, solo desde 2004, cuando la Ley 2421 la confirma como tasa general
-(@sec-iva-reforme-2004).
+(@sec-iva-reforme-2004). Esa ley sustituye íntegramente el artículo 91, de modo que la tasa del 8 %
+desaparece del texto; reescribe además el artículo 128 y dispone que, transcurridos tres años de su
+vigencia, los numerales 26 y 27 del impuesto a los actos y documentos «quedarán automáticamente
+derogados» [@ley2421_2004, arts. 6, 43; @mef_comparacion_ley125_ley2421, pp. 32, 34, 60].
 
 <!-- RECHERCHE iva-ley125-vigencia-taux : date effective d'application de l'IVA en 1992 et du passage 8 % → 10 % (voir docs/notes/fiscalite-iva-note.md §5) -->
 
@@ -103,7 +123,7 @@ se data aquí, por tanto, solo desde 2004, cuando la Ley 2421 la confirma como t
 
 <!-- TODO (documentaliste) Ley 125 : contribuables et exonérations d'origine ; contexte (exposé des motifs, presse 1991) -->
 
-<!-- TODO (documentaliste) Decreto-Ley 5/1952 : objet des impôts remplacés (Gaceta / Registro Oficial) -->
+<!-- TODO (documentaliste) Decreto-Ley 5/1952 (impuestos internos al consumo) : texte intégral et taux ; art. 118 de la Ley 125 à relire ; abrogation de la Ley 69/1968 par la Ley 125 à vérifier -->
 
 ## Cómo se calcula el IVA {#sec-iva-calcul}
 
@@ -198,8 +218,6 @@ amplió la exoneración del transporte público de pasajeros (@sec-iva-exoneraci
 5584/2021 y 6738/2022 modificaron las reglas de retención aplicables a los exportadores
 (@sec-iva-exoneraciones). No se identifica ninguna ley de 2024 o 2025 que modifique el IVA; la ley
 vigente al 1 de enero de 2026 es por tanto la Ley 6380/2019 modificada por la Ley 7067/2023.
-
-<!-- RECHERCHE iva-ley-6494-2024 : loi de 2024-2025 modifiant l'IVA (voir docs/notes/fiscalite-iva-note.md §5) -->
 
 {{< include _gen/iva-reformes-registre.md >}}
 
@@ -432,7 +450,12 @@ alimentación [@decreto3107_2019, Anexo, art. 19]. El Decreto 8175 del [7 de nov
 2022]{.insecable} la reescribió «con el objetivo de aclarar dudas y controversias en cuanto a su
 alcance», en palabras de su preámbulo; entra en vigencia al día siguiente de su publicación en la
 *Gaceta Oficial* [@decreto8175_2022, art. 3]. No se identifica ningún texto posterior que modifique
-estas reglas.
+estas reglas. Una regla más amplia se debatió en 2022: el Congreso sancionó un proyecto de ley sobre
+la deducibilidad del IVA «al 100 %» para estos contribuyentes, que el Poder Ejecutivo vetó
+totalmente en noviembre de 2022, según la prensa de la época [@lanacion_veto_iva_2022]; el 30 de
+noviembre de 2022, la Cámara de Diputados aceptó el veto [@elpoder_veto_iva_2022]. El desenlace
+final del proyecto en el Senado no está establecido, y no se identifica ningún texto que otorgue un
+crédito del 100 % sobre el alquiler de la oficina.
 
 <!-- RECHERCHE iva-alquiler-100-2025 : décret ou loi de 2025 sur le crédit IVA des loyers des prestataires (voir docs/notes/fiscalite-iva-note.md §5) -->
 
@@ -504,6 +527,47 @@ del informe de 2024 [@mef_ifp_2025, p. 26].
 <!-- TODO (documentaliste) : IVA en % du PIB tel que publié par le MEF (IFP 2024-2025 : 5,2 ; 5,4 ; 5,8 ; 5,8) — base du PIB à identifier avant toute mention ; pas de calcul maison -->
 
 <!-- TODO (données) verser au cache les séries py-dnit-iva et py-dnit-impuestos-total (Mm PYG courants, 2022-2025, IFP 2024 et 2025, Tabla 2), la part calculée en amont (py-dnit-iva-part) et le déflateur IPC ; puis ajouter à cette section un bloc tableau_series (label tbl-iva-recaudacion) et, si la série s'allonge (IFP 2019-2023), un bloc serie (fig-iva-part) -->
+
+### El IVA en los ingresos de la administración central, 2017-2023 (MEF, *Informe de las Finanzas Públicas*, Cuadro 1.2.1 y Tabla 1) {#sec-iva-rendement-ac}
+
+Una serie más larga procede de otro cuadro de los mismos informes: los ingresos en base caja de la
+administración central (*Ingresos fiscales*), publicados cada año con el proyecto de presupuesto. Sobre
+esta base, el IVA — sobre las ventas internas y sobre las importaciones en conjunto — aportó entre el
+49,6 % (2019) y el 53,4 % (2023) de los ingresos tributarios en 2017-2023. Su recaudación se mantuvo
+cerca de PYG 11.700 mil millones de 2018 a 2020, y luego subió a PYG 13.631 mil millones en 2021 y a
+PYG 16.963 mil millones en 2023, en guaraníes corrientes (@tbl-iva-recaudacion-ac). En 2021, el
+informe atribuye el aumento a la recuperación de las importaciones: el IVA recaudado sobre las
+importaciones creció un 28,0 % y el IVA interno un 9,0 % [@mef_ifp_pgn2023, p. 13].
+
+| Año | IVA<br>(PYG mil millones, corrientes) | Ingresos tributarios de la administración central<br>(PYG mil millones, corrientes) | Participación del IVA<br>(%) | Edición |
+|---|---:|---:|---:|---|
+| 2017 | 11.180 | 21.730 | 51,4 | proyecto de presupuesto 2020 |
+| 2018 | 11.812 | 23.137 | 51,1 | proyecto de presupuesto 2021 |
+| 2019 | 11.690 | 23.577 | 49,6 | proyecto de presupuesto 2022 |
+| 2020 | 11.686 | 22.739 | 51,4 | proyecto de presupuesto 2023 |
+| 2021 | 13.631 | 26.409 | 51,6 | proyecto de presupuesto 2023 |
+| 2022 | 15.151 | 29.962 | 50,6 | informe 2024 |
+| 2023 | 16.963 | 31.750 | 53,4 | informe 2024 |
+
+: El IVA en los ingresos tributarios de la administración central, Paraguay, 2017-2023 (PYG mil
+millones, corrientes, y %) {#tbl-iva-recaudacion-ac .striped}
+
+Fuente: Ministerio de Hacienda (ediciones que acompañan los proyectos de presupuesto 2020 a 2023) y
+Ministerio de Economía y Finanzas (informe 2024), *Informe de las Finanzas Públicas*, cuadro
+«Ingresos fiscales» (Cuadro N° 1.2.1), líneas «Ingresos Tributarios» e «Impuesto sobre el valor
+agregado»: 2017 [@mef_ifp_pgn2020, p. 11]; 2018 [@mef_ifp_pgn2021, p. 13]; 2019 [@mef_ifp_pgn2022,
+p. 13]; 2020-2021 [@mef_ifp_pgn2023, p. 12]; 2022-2023, cuadro «Ingresos totales de la Administración
+Central» (Tabla 1) [@mef_ifp_2024, p. 20].
+
+Nota: familia presupuestaria; base caja, administración central. Cada año se toma de la edición más
+reciente que lo publica; las páginas son las de los archivos PDF. El monto de 2018 fue revisado de
+11.827 (edición del proyecto de presupuesto 2020) a 11.812 (edición del proyecto de presupuesto 2021)
+[@mef_ifp_pgn2020, p. 11; @mef_ifp_pgn2021, p. 13]. La participación es la razón entre los dos montos
+publicados. Montos en guaraníes corrientes. Esta serie y la del @tbl-iva-recaudacion-ifp no empalman:
+para 2022 y 2023, los mismos informes dan aquí PYG 15.151 y 16.963 mil millones, frente a 15.178 y
+17.077 mil millones en la clasificación de la administración tributaria [@mef_ifp_2024, pp. 20, 22].
+
+<!-- TODO (documentaliste) : IVA 2013-2016 (IFP 2014-2018, non téléchargés) ; niveaux IVA intérieur / importation (situfin-1980-2022.xlsx, graphiques IFP) ; IVA 2024-2025 en Tabla 1 (IFP 2025) -->
 
 <!-- RECHERCHE iva-recaudacion-longue : série des recettes de l'IVA avant 2022, IVA intérieur et douane (voir docs/notes/fiscalite-iva-note.md §5) -->
 

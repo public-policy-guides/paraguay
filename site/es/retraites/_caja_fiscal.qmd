@@ -130,7 +130,7 @@ Los aportes y las jubilaciones resultan de cinco pasos.
    promedio de los últimos cinco años [@ley2345_2003, art. 5]. El retiro es obligatorio a los 62
    años con al menos 10 años de servicio; la tasa es del 20 % a los 10 años, más 2,7 puntos por año
    adicional, hasta el 100 %, alcanzado a los 40 años [@ley2345_2003, art. 9].
-5. **[Revalorización](#g-revalorizacion).** La DGJP revaloriza las jubilaciones cada año, de oficio, según la variación
+5. **[Actualización anual](#g-revalorizacion).** La DGJP actualiza las prestaciones cada año, de oficio, en proporción a la variación
    del salario mínimo legal; el aumento otorgado a cada beneficiario no puede superar el 25 % del
    salario mínimo [@ley7633_2026, art. 6].
 
@@ -170,12 +170,14 @@ Tres puntos completan el panorama.
   [@mef_caja_fiscal_2026]. La ley adoptada en marzo mantiene el 16 % o el 19 % para los afiliados y
   al menos el 10 % para el Estado [@ley7633_2026, art. 4].
 - **Fecha de aplicación.** La ley entró en vigencia con su promulgación y publicación, el 18 de
-  marzo de 2026 [@ley7633_2026, art. 24]. El mes desde el cual se aplicaron las nuevas tasas en la
-  liquidación de haberes no está establecido por los textos aquí identificados.
+  marzo de 2026, y no fija una fecha posterior para las nuevas tasas [@ley7633_2026, art. 24];
+  encomienda su reglamentación al Poder Ejecutivo [@ley7633_2026, art. 23], y no se identifica aquí
+  ningún decreto reglamentario. Según la prensa, la tasa del 19 % se descontó de los haberes desde
+  abril de 2026 [@abc_caja_fiscal_aportes_2026_04_05], y en mayo los gremios docentes denunciaron
+  descuentos «desde abril» [@abc_inconstitucionalidad_caja_fiscal_2026_05_26]. No se identifica aquí
+  ningún texto administrativo que fije ese mes.
 
 {{< include _gen/cf-calcul-registre.md >}}
-
-<!-- RECHERCHE reglamentacion-ley7633 : décret réglementaire de la Ley 7633 (art. 23) et textes d'application (voir docs/notes/cotisations-retraites-note.md, § 10) -->
 
 <!-- TODO (documentaliste) décret réglementaire de la Ley 7633 (art. 23) et liste officielle des secteurs déficitaires 2026 ; circulaire DGJP sur la date d'application -->
 
@@ -240,10 +242,15 @@ reforma y modernización de la Policía Nacional, cuyos artículos 87, 93 y 94 l
 a su vez [@ley7633_2026, art. 17]. Los textos de estas leyes no están identificados aquí; el
 registro los enumera con esa reserva.
 
-{{< include _gen/cf-reformes-registre.md >}}
+La reforma de 2026 fue pronto impugnada ante la justicia. El 26 de mayo de 2026, gremios docentes,
+con el patrocinio de la Defensoría del Pueblo, promovieron ante la Corte Suprema de Justicia una
+acción de inconstitucionalidad contra la Ley 7633/2026 y solicitaron una medida cautelar que
+suspendiera sus efectos. Cuestionan, en particular, el aumento del aporte de los afiliados al 19 % y
+la edad mínima de jubilación de 53 años con 25 años de aportes, y califican la ley de «regresiva»
+[@abc_inconstitucionalidad_caja_fiscal_2026_05_26]. No se identifica aquí ninguna decisión de la
+Corte sobre esta acción ni suspensión alguna de la ley.
 
-<!-- TODO (documentaliste) action d'inconstitutionnalité contre la Ley 7633 (presse de mai 2026, NV) : rien au premier plan avant décision de la CSJ -->
-<!-- RECHERCHE csj-inconstitucionalidad-ley7633 : issue de l'action devant la CSJ (voir docs/notes/cotisations-retraites-note.md, § 10) -->
+{{< include _gen/cf-reformes-registre.md >}}
 
 <!-- TODO (documentaliste) décision de la CSJ sur l'action contre la Ley 7633 ; exposé des motifs (SILpy) -->
 

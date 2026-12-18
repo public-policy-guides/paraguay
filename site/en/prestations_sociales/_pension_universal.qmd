@@ -19,7 +19,7 @@ Four points summarise the pension on 1 January 2026.
 - **Two rules drive the cost.** The amount has a floor, 25 % of the legal minimum wage [@ley7322_2024, art. 3], and the number of persons paid grows at a pace set by the budget, with at least 30,000 new beneficiaries a year [@ley7322_2024, arts. 6 and 9].
 - **"Universal" within exclusions.** No salary, no retirement or other pension, no social-security contribution, no income tax, and no more than thirty head of cattle [@ley7322_2024, art. 12]: the pension is the State's allowance for older persons outside both the labour market and the contributory pension schemes.
 - **A large share of the income of the poorest households.** In 2025, income declared under "Adulto Mayor" made up 1.5 % of the total income of households and 5.6 % of the income of the poorest fifth, according to the national household survey (@sec-pu-chiffres-ephc) [@ine_pobreza_monetaria_2025, p. 20].
-- **Cost and number of beneficiaries.** No primary budgetary or administrative series is published in this edition (@sec-pu-chiffres).
+- **Cost and number of beneficiaries.** The general budget for 2026 allocates G 3,200 billion to the pension, for a target of 370,000 beneficiaries, and the Executive's draft for 2027 G 3,600 billion, for 406,196 persons [@mef_ifp_2025, p. 51; @mef_ifp_2026, p. 60]. These are appropriations, not executed expenditure; no administrative series of the persons actually paid is published in this edition (@sec-pu-chiffres).
 
 The chapter first sets out the antecedents of the pension, from 2009 to 2024 (@sec-pu-mise-en-place), then explains who receives it and how much (@sec-pu-calcul), presents the 2024 law that gave it its present form (@sec-pu-reformes), states the law on 1 January 2026 (@sec-pu-etat-du-droit), describes the earlier access granted to two groups (@sec-pu-acceso-anticipado) and the other entitlements granted from age 65 (@sec-pu-beneficios), and closes on what the pension weighs in household income (@sec-pu-chiffres).
 
@@ -64,10 +64,12 @@ $$
 
 :::
 
-The [legal minimum wage](#g-sml) is set by decree for private-sector workers. The law fixes a floor and an indexation rule, but no text fixing the amount actually paid in guaraníes, nor the date at which a change in the minimum wage passes into the pension, is identified here.
+The [legal minimum wage](#g-sml) is set by decree for private-sector workers, most recently with effect from 1 July 2025 and from 1 July 2026 [@decreto4122_2025, art. 2; @decreto6225_2026, arts. 1-2]. The law fixes a floor and an indexation rule; no text fixing the amount actually paid in guaraníes is identified here.
 
-<!-- RECHERCHE PREST-PAM-MONTANT : texte fixant le montant payé de la pension universelle et date de passage d'un nouveau salaire minimum dans la pension (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
-<!-- TODO (documentaliste) pratique administrative : la presse (Paraguay TV, chaîne publique, 27-07-2026) rapporte un montant de G 724 762 en 2026, « 25 % du salaire minimum en vigueur jusqu'au 30 juin » ; règle non écrite dans la loi ni dans le décret (NV comme norme) ; clé de citation absente (bibliographe) ; à ne dire qu'en tant que pratique, après lecture d'une source MDS -->
+The pension is in practice adjusted once a year, in January. According to the Minister of Social Development, a change in the minimum wage decided in July passes into the pension only from January of the following year, under a provision of the general budget law, as for the minimum wage of public servants [@abc_pension_sml_2026_07_23]. Ley 7609/2025, which approves the budget for 2026, contains no article that fixes the amount of the pension or the date of its adjustment [@ley7609_2025]; the provision to which the minister refers is not identified here. On this practice, the floor paid in 2026 rests on the wage in force from July 2025, $0.25 \times 2{,}899{,}048$ = G 724,762 a month [@decreto4122_2025, art. 2], and the floor paid from January 2027 on the wage in force from July 2026, $0.25 \times 3{,}044{,}000$ = G 761,000 [@decreto6225_2026, arts. 1-2]; the minister announced for January 2027 "un poco más de G. 761.830" [@abc_pension_sml_2026_07_23]. The annual adjustment in January is thus a budgetary practice stated by the ministry, not a rule written in Ley 7322/2024.
+
+<!-- RECHERCHE PREST-PAM-MONTANT : texte de la règle de report à janvier du nouveau salaire minimum dans la pension (Decreto 5311/2026 réglementant le PGN 2026, Ley 7408/2024, résolution MDS) (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
+<!-- TODO (documentaliste) écart de G 830 entre le calcul (761 000) et l'annonce du ministre (761 830), non expliqué ; montant effectivement payé en 2026 (presse : 724 762, NV) à lire dans une source MDS -->
 
 Three features follow from this chain.
 
@@ -77,7 +79,7 @@ Three features follow from this chain.
 
 {{< include _gen/pu-calcul-registre.md >}}
 
-<!-- TODO (documentaliste) texte fixant le montant payé (résolution MDS ou planilla) et SML 2024-2025 sur texte (décrets de salaire minimum) : sans eux, aucun montant en guaraníes n'entre au dispositif ni au tableau ; fiche PREST-PAM-MONTANT -->
+<!-- TODO (documentaliste) texte fixant le montant payé (résolution MDS ou planilla) et décret du SML de juillet 2024 (G 2 798 309, NV) : sans eux, aucun montant payé en guaraníes n'entre au dispositif ni au tableau ; fiche PREST-PAM-MONTANT -->
 
 <!-- TODO (documentaliste) Decreto 3139/2024 arts. 4-8, 11-12, 14 non relus (OCR de la Gaceta n° 265) -->
 
@@ -115,7 +117,7 @@ On 1 January 2026, the universal pension is governed by Ley 7322/2024 and its im
 
 {{< include _gen/pu-etat-du-droit-valeurs.md >}}
 
-From 1 July 2026, the legal minimum wage rises to G 3,044,000 a month [@decreto6225_2026, arts. 1-2]. The law ties the floor of the pension to the minimum wage "vigente" [@ley7322_2024, art. 3]; the date from which the new wage passes into the amount paid is not established by the texts identified here.
+From 1 July 2026, the legal minimum wage rises to G 3,044,000 a month [@decreto6225_2026, arts. 1-2]. The law ties the floor of the pension to the minimum wage "vigente" [@ley7322_2024, art. 3]. According to the Minister of Social Development, the new wage passes into the pension from January 2027 [@abc_pension_sml_2026_07_23]; the text that sets this date is not identified here (@sec-pu-calcul).
 
 The number of persons receiving the pension on 1 January 2026 is not published in this edition: no primary administrative series of the MDS is read here. For the same reason, the number of persons over 65 who are not covered — because they fall under an exclusion or have not yet been incorporated — is not measured.
 
@@ -141,20 +143,36 @@ They do not depend on the pension. A person over 65 who draws a contributory pen
 
 ## Cost, beneficiaries and weight in household income {#sec-pu-chiffres}
 
-Three families of figures could measure the universal pension: the budget, which says what it costs; the administrative records of the MDS, which say how many persons are paid; and the household survey of the National Institute of Statistics (INE), which says what the pension weighs in the income of households. Only the last is published in this edition: income declared under "Adulto Mayor" made up 1.5 % of the total income of households in 2025, and 5.6 % of the income of the poorest fifth [@ine_pobreza_monetaria_2025, p. 20]. These families are not mixed: a survey share is not a budget ratio.
+Three families of figures could measure the universal pension: the budget, which says what it costs; the administrative records of the MDS, which say how many persons are paid; and the household survey of the National Institute of Statistics (INE), which says what the pension weighs in the income of households. Two are published in this edition. The budget appropriations of 2026 and 2027 give the amount that the general budget authorises for the pension (@sec-pu-chiffres-budget). The household survey gives its weight in income: income declared under "Adulto Mayor" made up 1.5 % of the total income of households in 2025, and 5.6 % of the income of the poorest fifth [@ine_pobreza_monetaria_2025, p. 20]. These families are not mixed: a survey share is not a budget ratio.
 
 ### In the budget {#sec-pu-chiffres-budget}
 
-The cost of the universal pension — the appropriation and execution of the Fondo de Pensión Universal in the general budget — is not published in this edition: no budgetary series of the Ministry of Economy and Finance is read here.
+The universal pension is financed through the general budget of the nation (*Presupuesto General de la Nación*, PGN), voted each year by law, under the dedicated item of the Fondo de Pensión Universal [@ley7322_2024, arts. 7-8]. The figures below are appropriations (*asignaciones*) reported by the Ministry of Economy and Finance (MEF): they give the amount that the budget authorises, not what was actually spent. For 2026, the budget approved by Ley 7609/2025 [@ley7609_2025] allocates G 3,200 billion to the pension, for a target of 370,000 beneficiaries, which includes the incorporation of 30,000 new ones [@mef_ifp_2025, p. 51]; the MEF restates the same amount a year later [@mef_ifp_2026, p. 90]. The Executive's draft budget for 2027 provides G 3,600 billion, to bring in 30,000 new beneficiaries and reach 406,196 persons (@tbl-pu-pgn) [@mef_ifp_2026, p. 60].
 
-<!-- RECHERCHE PREST-MEF-1 : dépenses de la pension (PAM) et de Tekoporã dans le PGN 2024-2026, famille budgétaire (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
-<!-- TODO (documentaliste) MEF : crédit et exécution du Fondo de Pensión Universal (PGN, IFP), 2024-2026, et série longue de la pension alimentaire 2010-2023 ; fiche PREST-MEF-1 ; puis séries au cache en monnaie courante et constante (déflateur IPC du module unique) -->
+| Budget year | Appropriation<br>(G billion, current) | Beneficiaries targeted<br>(persons) | Source |
+|---|---:|---:|---|
+| 2026 (Ley 7609/2025) | 3,200 | 370,000 | MEF, *Informe de las Finanzas Públicas 2025*, table 23 |
+| 2027 (Executive's draft, not yet voted) | 3,600 | 406,196 | MEF, *Informe de las Finanzas Públicas 2026*, table 27 |
+
+: Budget appropriations for the universal pension for older persons, Paraguay, 2026-2027 (billion current guaraníes) {#tbl-pu-pgn .striped}
+
+Source: Ministerio de Economía y Finanzas, *Informe de las Finanzas Públicas* 2025 and 2026 [@mef_ifp_2025, p. 51; @mef_ifp_2026, p. 60].
+
+Note: budget figures; appropriations of the general budget, not executed expenditure; one billion = 10⁹ guaraníes. The MEF publishes these amounts rounded to the hundred billion ("PYG 3,2 billones", "PYG 3,6 billones").
+
+The budget law also governs the management of the pension. It requires the directorate of non-contributory pensions of the MEF and the directorate of the universal pension of the MDS to obtain each month, within ten days, the information needed to check that beneficiaries still meet the legal conditions — deaths and marriages from the civil registry, among other sources [@ley7609_2025, art. 175]. And it authorises the Executive, through the MEF, to modify the budget to provide the appropriations required by articles 3 and 9 of Ley 7322/2024, that is, the floor of the amount and the minimum of 30,000 new beneficiaries a year [@ley7609_2025, art. 271]. The legal pace of incorporation (@sec-pu-calcul) is thus written into the budget itself.
+
+<!-- RECHERCHE PREST-MEF-1 : exécution annuelle de la pension (PAM) et de Tekoporã (2024-2025), PGN 2024 et série longue, famille budgétaire (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
+<!-- TODO (documentaliste) MEF : exécution du Fondo de Pensión Universal 2024-2026 (IFP 2026 graphique 92 ; rapport d'exécution ; presse : G 2,4 billones à septembre 2026, NV), PGN 2024-2025 (Ley 7408/2024 : montant PAM non lu), série longue de la pension alimentaire 2010-2023 ; puis séries au cache en monnaie courante et constante (déflateur IPC du module unique) -->
+<!-- TODO (rédacteur) part du PIB (MEF : Tekoporã + Adultos Mayores + Hambre Cero = 1,6 % du PIB en 2025, 1,8 % prévu en 2026, IFP 2026) : à n'écrire qu'avec la base du PIB et le renvoi à l'annexe PIB -->
 
 ### In household income (INE household survey) {#sec-pu-chiffres-ephc}
 
 The figures below come from the annual Permanent Household Survey (EPHC) of the INE, an official statistical survey; they are neither budgetary nor administrative figures. The survey does not cover the whole population: its reference population excludes the departments of Boquerón and Alto Paraguay, Indigenous communities, collective dwellings and live-in domestic employees [@ine_pobreza_monetaria_2025, pp. 15-17]. Its series for 2022-2025 is weighted on the population projections revised after the 2022 census [@ine_pobreza_monetaria_2025, pp. 3-5].
 
 In 2025, the income that households declare under "Adulto Mayor" — the pension for older persons — made up 1.5 % of the total income of households and 5.6 % of the income of the poorest fifth (@tbl-pu-ingreso-ephc) [@ine_pobreza_monetaria_2025, p. 20]. For the poorest households, the pension thus weighs almost four times as much as for households as a whole.
+
+The INE also estimates what poverty would have been without the three main social programmes taken together. In its release of 27 March 2026, it states that Tekoporã, the school-meal programme [Hambre Cero](#g-hambre-cero) and the pension for older persons ("Adultos Mayores") kept total monetary poverty from reaching 19.9 % in 2025, against 16.0 % observed — about 239,000 persons — and extreme poverty from reaching 4.8 %, against 2.4 % observed — about 150,000 persons [@ine_noticia_pobreza_2025]. The release does not state the method of this calculation, and the effect is that of the three programmes together: it cannot be attributed to the pension alone.
 
 | Income source | All households<br>(% of total income) | Poorest fifth<br>(% of total income) |
 |---|---:|---:|

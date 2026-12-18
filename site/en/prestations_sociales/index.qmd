@@ -5,7 +5,7 @@ This volume covers Paraguay's two main non-contributory cash benefits, both run 
 | Benefit | Who receives it | What it pays | Founding text |
 |---|---|---|---|
 | Universal pension for older persons (@sec-pension-universal) | Persons over 65 (60 with a severe disability, 55 in Indigenous communities) with no salary, pension, social-security contribution or income tax | A monthly allowance of at least 25 % of the legal minimum wage | Ley 7322/2024 [@ley7322_2024] |
-| Tekoporã (@sec-tekopora) | Families in poverty and extreme poverty that meet conditions on schooling, vaccination and health checks | A food allowance per family and an amount per eligible member, paid every two months [@mds_tekopora] | Ley 4087/2011 [@ley4087_2011] |
+| Tekoporã (@sec-tekopora) | Families in poverty and extreme poverty that meet conditions on schooling, vaccination and health checks | A food allowance per family and an amount per eligible member [@mds_tekopora] | Ley 4087/2011 [@ley4087_2011] |
 
 : Non-contributory cash benefits covered by this volume, Paraguay, 1 January 2026 {#tbl-prestations-carte .striped}
 
@@ -21,6 +21,10 @@ In 2025, the two benefits made up 5.6 % and 1.9 % of the income of the poorest f
 Source: Instituto Nacional de Estadística, *Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025*, cuadro 4 [@ine_pobreza_monetaria_2025, p. 20].
 
 Note: official statistical survey (EPHC 2025), income declared by households. Reference population: excluding Boquerón, Alto Paraguay, Indigenous communities, collective dwellings and live-in domestic employees [@ine_pobreza_monetaria_2025, pp. 15-17].
+
+The INE also estimates the effect of the main social programmes on poverty. According to its release of 27 March 2026, the two benefits of this volume and the school-meal programme [Hambre Cero](#g-hambre-cero), taken together, kept total monetary poverty from reaching 19.9 % in 2025, against 16.0 % observed, and extreme poverty from reaching 4.8 %, against 2.4 % observed [@ine_noticia_pobreza_2025]. The release does not state the method of the calculation, and the effect cannot be split between the three programmes.
+
+In the general budget for 2026, the pension is allocated G 3,200 billion and Tekoporã Mbarete G 586 billion; these are appropriations, not executed expenditure [@mef_ifp_2025, p. 51]. Each chapter gives these figures with their sources and the draft for 2027.
 
 The volume has two chapters.
 

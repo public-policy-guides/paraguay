@@ -48,8 +48,11 @@ Cuatro puntos resumen la pensión al 1 de enero de 2026.
   declarado bajo «Adulto Mayor» representó el 1,5 % del ingreso total de los hogares y el 5,6 % del
   ingreso del quinto más pobre, según la encuesta nacional de hogares (@sec-pu-chiffres-ephc)
   [@ine_pobreza_monetaria_2025, p. 20].
-- **Costo y número de beneficiarios.** Ninguna serie presupuestaria o administrativa primaria se
-  publica en esta edición (@sec-pu-chiffres).
+- **Costo y número de beneficiarios.** El presupuesto general de 2026 asigna G 3.200 mil millones
+  a la pensión, para una meta de 370.000 beneficiarios, y el proyecto del Poder Ejecutivo para 2027
+  G 3.600 mil millones, para 406.196 personas [@mef_ifp_2025, p. 51; @mef_ifp_2026, p. 60]. Se
+  trata de asignaciones, no de gasto ejecutado; ninguna serie administrativa de las personas
+  efectivamente pagadas se publica en esta edición (@sec-pu-chiffres).
 
 El capítulo expone primero los antecedentes de la pensión, de 2009 a 2024
 (@sec-pu-mise-en-place), explica luego quién la recibe y cuánto (@sec-pu-calcul), presenta la ley
@@ -143,13 +146,27 @@ pensión pagada. El salario mínimo, y con él el piso, cambia con cada decreto 
 
 :::
 
-El [salario mínimo legal](#g-sml) lo fija un decreto para los trabajadores del sector privado. La
-ley fija un piso y una regla de indexación, pero ningún texto que fije el monto efectivamente pagado
-en guaraníes, ni la fecha en que un cambio del salario mínimo pasa a la pensión, está identificado
-aquí.
+El [salario mínimo legal](#g-sml) lo fija un decreto para los trabajadores del sector privado, por
+última vez con efecto desde el 1 de julio de 2025 y desde el 1 de julio de 2026
+[@decreto4122_2025, art. 2; @decreto6225_2026, arts. 1-2]. La ley fija un piso y una regla de
+indexación; ningún texto que fije el monto efectivamente pagado en guaraníes está identificado aquí.
 
-<!-- RECHERCHE PREST-PAM-MONTANT : texte fixant le montant payé de la pension universelle et date de passage d'un nouveau salaire minimum dans la pension (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
-<!-- TODO (documentaliste) pratique administrative : la presse (Paraguay TV, chaîne publique, 27-07-2026) rapporte un montant de G 724 762 en 2026, « 25 % du salaire minimum en vigueur jusqu'au 30 juin » ; règle non écrite dans la loi ni dans le décret (NV comme norme) ; clé de citation absente (bibliographe) ; à ne dire qu'en tant que pratique, après lecture d'une source MDS -->
+En la práctica, la pensión se ajusta una vez al año, en enero. Según el Ministro de Desarrollo
+Social, el cambio del salario mínimo decidido en julio pasa a la pensión recién a partir de enero
+del año siguiente, en virtud de un articulado de la ley del Presupuesto General de la Nación, como
+ocurre con el salario mínimo de los funcionarios públicos [@abc_pension_sml_2026_07_23]. La Ley
+7609/2025, que aprueba el presupuesto de 2026, no contiene ningún artículo que fije el monto de la
+pensión ni la fecha de su ajuste [@ley7609_2025]; la disposición a la que se refiere el ministro no
+está identificada aquí. Según esta práctica, el piso pagado en 2026 se basa en el salario vigente
+desde julio de 2025, $0.25 \times 2{.}899{.}048$ = G 724.762 al mes [@decreto4122_2025, art. 2], y el
+piso pagado desde enero de 2027 en el salario vigente desde julio de 2026,
+$0.25 \times 3{.}044{.}000$ = G 761.000 [@decreto6225_2026, arts. 1-2]; el ministro anunció para
+enero de 2027 «un poco más de G. 761.830» [@abc_pension_sml_2026_07_23]. El ajuste anual en enero
+es así una práctica presupuestaria declarada por el ministerio, no una regla escrita en la Ley
+7322/2024.
+
+<!-- RECHERCHE PREST-PAM-MONTANT : texte de la règle de report à janvier du nouveau salaire minimum dans la pension (Decreto 5311/2026 réglementant le PGN 2026, Ley 7408/2024, résolution MDS) (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
+<!-- TODO (documentaliste) écart de G 830 entre le calcul (761 000) et l'annonce du ministre (761 830), non expliqué ; montant effectivement payé en 2026 (presse : 724 762, NV) à lire dans une source MDS -->
 
 Tres rasgos se desprenden de esta cadena.
 
@@ -166,7 +183,7 @@ Tres rasgos se desprenden de esta cadena.
 
 {{< include _gen/pu-calcul-registre.md >}}
 
-<!-- TODO (documentaliste) texte fixant le montant payé (résolution MDS ou planilla) et SML 2024-2025 sur texte (décrets de salaire minimum) : sans eux, aucun montant en guaraníes n'entre au dispositif ni au tableau ; fiche PREST-PAM-MONTANT -->
+<!-- TODO (documentaliste) texte fixant le montant payé (résolution MDS ou planilla) et décret du SML de juillet 2024 (G 2 798 309, NV) : sans eux, aucun montant payé en guaraníes n'entre au dispositif ni au tableau ; fiche PREST-PAM-MONTANT -->
 
 <!-- TODO (documentaliste) Decreto 3139/2024 arts. 4-8, 11-12, 14 non relus (OCR de la Gaceta n° 265) -->
 
@@ -243,8 +260,9 @@ menos 30.000 nuevos beneficiarios cada año [@ley7322_2024, art. 9].
 
 Desde el 1 de julio de 2026, el salario mínimo legal sube a G 3.044.000 al mes [@decreto6225_2026,
 arts. 1-2]. La ley vincula el piso de la pensión al salario mínimo «vigente» [@ley7322_2024, art.
-3]; la fecha desde la cual el nuevo salario pasa al monto pagado no está establecida por los textos
-aquí identificados.
+3]. Según el Ministro de Desarrollo Social, el nuevo salario pasa a la pensión a partir de enero de
+2027 [@abc_pension_sml_2026_07_23]; el texto que fija esa fecha no está identificado aquí
+(@sec-pu-calcul).
 
 El número de personas que reciben la pensión al 1 de enero de 2026 no se publica en esta edición:
 ninguna serie administrativa primaria del MDS se lee aquí. Por la misma razón, no se mide el número
@@ -291,19 +309,51 @@ número de personas que los utilizan no se mide en esta edición.
 Tres familias de cifras podrían medir la pensión universal: el presupuesto, que dice cuánto cuesta;
 los registros administrativos del MDS, que dicen a cuántas personas se les paga; y la encuesta de
 hogares del Instituto Nacional de Estadística (INE), que dice qué representa la pensión en el
-ingreso de los hogares. Solo la última se publica en esta edición: el ingreso declarado bajo «Adulto
-Mayor» representó el 1,5 % del ingreso total de los hogares en 2025, y el 5,6 % del ingreso del
+ingreso de los hogares. Dos se publican en esta edición. Las asignaciones presupuestarias de 2026 y 2027 dan el monto que
+el presupuesto general autoriza para la pensión (@sec-pu-chiffres-budget). La encuesta de hogares
+da su peso en el ingreso: el ingreso declarado bajo «Adulto Mayor» representó el 1,5 % del ingreso total de los hogares en 2025, y el 5,6 % del ingreso del
 quinto más pobre [@ine_pobreza_monetaria_2025, p. 20]. Estas familias no se mezclan: una
 participación de encuesta no es una razón presupuestaria.
 
 ### En el presupuesto {#sec-pu-chiffres-budget}
 
-El costo de la pensión universal — la asignación y la ejecución del Fondo de Pensión Universal en
-el presupuesto general — no se publica en esta edición: ninguna serie presupuestaria del Ministerio
-de Economía y Finanzas se lee aquí.
+La pensión universal se financia con el Presupuesto General de la Nación (PGN), aprobado cada año
+por ley, en el rubro propio del Fondo de Pensión Universal [@ley7322_2024, arts. 7-8]. Las cifras
+siguientes son asignaciones informadas por el Ministerio de Economía y Finanzas (MEF): dan el monto
+que el presupuesto autoriza, no lo efectivamente gastado. Para 2026, el presupuesto aprobado por la
+Ley 7609/2025 [@ley7609_2025] asigna G 3.200 mil millones a la pensión, para una meta de 370.000
+beneficiarios, que incluye la incorporación de 30.000 nuevos [@mef_ifp_2025, p. 51]; el MEF repite
+el mismo monto un año después [@mef_ifp_2026, p. 90]. El proyecto de presupuesto del Poder
+Ejecutivo para 2027 prevé G 3.600 mil millones, para incorporar 30.000 nuevos beneficiarios y
+alcanzar 406.196 personas (@tbl-pu-pgn) [@mef_ifp_2026, p. 60].
 
-<!-- RECHERCHE PREST-MEF-1 : dépenses de la pension (PAM) et de Tekoporã dans le PGN 2024-2026, famille budgétaire (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
-<!-- TODO (documentaliste) MEF : crédit et exécution du Fondo de Pensión Universal (PGN, IFP), 2024-2026, et série longue de la pension alimentaire 2010-2023 ; fiche PREST-MEF-1 ; puis séries au cache en monnaie courante et constante (déflateur IPC du module unique) -->
+| Ejercicio presupuestario | Asignación<br>(G mil millones, corrientes) | Beneficiarios previstos<br>(personas) | Fuente |
+|---|---:|---:|---|
+| 2026 (Ley 7609/2025) | 3.200 | 370.000 | MEF, *Informe de las Finanzas Públicas 2025*, tabla 23 |
+| 2027 (proyecto del Poder Ejecutivo, aún no aprobado) | 3.600 | 406.196 | MEF, *Informe de las Finanzas Públicas 2026*, tabla 27 |
+
+: Asignaciones presupuestarias de la pensión universal para personas adultas mayores, Paraguay, 2026-2027 (mil millones de guaraníes corrientes) {#tbl-pu-pgn .striped}
+
+Fuente: Ministerio de Economía y Finanzas, *Informe de las Finanzas Públicas* 2025 y 2026
+[@mef_ifp_2025, p. 51; @mef_ifp_2026, p. 60].
+
+Nota: cifras presupuestarias; asignaciones del presupuesto general, no gasto ejecutado; mil millones
+= 10⁹ guaraníes. El MEF publica estos montos redondeados a la centena de miles de millones
+(«PYG 3,2 billones», «PYG 3,6 billones»).
+
+La ley de presupuesto rige también la gestión de la pensión. Obliga a la Dirección General de
+Pensiones No Contributivas del MEF y a la Dirección del Programa de Pensión Universal del MDS a
+obtener cada mes, dentro de los diez días, la información necesaria para verificar que los
+beneficiarios siguen cumpliendo los requisitos legales — entre otras fuentes, las defunciones y los
+matrimonios del Registro del Estado Civil [@ley7609_2025, art. 175]. Y autoriza al Poder Ejecutivo,
+a través del MEF, a modificar el presupuesto para prever los créditos que exigen los artículos 3 y 9
+de la Ley 7322/2024, es decir, el piso del monto y el mínimo de 30.000 nuevos beneficiarios por año
+[@ley7609_2025, art. 271]. El ritmo legal de incorporación (@sec-pu-calcul) queda así inscrito en el
+propio presupuesto.
+
+<!-- RECHERCHE PREST-MEF-1 : exécution annuelle de la pension (PAM) et de Tekoporã (2024-2025), PGN 2024 et série longue, famille budgétaire (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
+<!-- TODO (documentaliste) MEF : exécution du Fondo de Pensión Universal 2024-2026 (IFP 2026 graphique 92 ; rapport d'exécution ; presse : G 2,4 billones à septembre 2026, NV), PGN 2024-2025 (Ley 7408/2024 : montant PAM non lu), série longue de la pension alimentaire 2010-2023 ; puis séries au cache en monnaie courante et constante (déflateur IPC du module unique) -->
+<!-- TODO (rédacteur) part du PIB (MEF : Tekoporã + Adultos Mayores + Hambre Cero = 1,6 % du PIB en 2025, 1,8 % prévu en 2026, IFP 2026) : à n'écrire qu'avec la base du PIB et le renvoi à l'annexe PIB -->
 
 ### En el ingreso de los hogares (encuesta de hogares del INE) {#sec-pu-chiffres-ephc}
 
@@ -319,6 +369,15 @@ En 2025, el ingreso que los hogares declaran bajo «Adulto Mayor» — la pensi�
 mayores — representó el 1,5 % del ingreso total de los hogares y el 5,6 % del ingreso del quinto más
 pobre (@tbl-pu-ingreso-ephc) [@ine_pobreza_monetaria_2025, p. 20]. Para los hogares más pobres, la
 pensión pesa así casi cuatro veces más que para el conjunto de los hogares.
+
+El INE estima también cuál habría sido la pobreza sin los tres principales programas sociales en
+conjunto. En su comunicado del 27 de marzo de 2026, señala que Tekoporã, el programa de alimentación
+escolar [Hambre Cero](#g-hambre-cero) y la pensión para personas mayores («Adultos Mayores»)
+evitaron que la pobreza monetaria total llegara al 19,9 % en 2025, frente al 16,0 % observado —
+alrededor de 239.000 personas —, y que la pobreza extrema ascendiera al 4,8 %, frente al 2,4 %
+observado — cerca de 150.000 personas [@ine_noticia_pobreza_2025]. El comunicado no expone el
+método de este cálculo, y el efecto es el de los tres programas en conjunto: no puede atribuirse
+solo a la pensión.
 
 | Fuente de ingreso | Todos los hogares<br>(% del ingreso total) | Quinto más pobre<br>(% del ingreso total) |
 |---|---:|---:|
