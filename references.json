@@ -850,6 +850,28 @@
   "note": "Tabla 2 (p. 26): ingresos tributarios según clasificación DNIT, 2024-2025."
  },
  {
+  "id": "mtess_bess_2025",
+  "type": "report",
+  "title": "Boletín Estadístico de Seguridad Social 2025",
+  "author": [
+   {
+    "literal": "Ministerio de Trabajo, Empleo y Seguridad Social, Dirección General de Seguridad Social"
+   }
+  ],
+  "publisher": "MTESS",
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://www.mtess.gov.py/?p=35598",
+  "language": "es",
+  "note": "Cuadros 2 (p. 14) et 12 (p. 33) : cotizantes et jubilados/pensionados de l'IPS et de la Caja Fiscal ; cuadros 67-69 (p. 122) : toutes caisses, 2020-2024."
+ },
+ {
   "id": "rg69_2020",
   "type": "legislation",
   "title": "Resolución General N° 69/2020 por la cual se reglamentan las disposiciones relativas al Impuesto a la Renta Personal (IRP) y se aprueban los formularios de declaraciones juradas",

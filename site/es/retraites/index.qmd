@@ -21,11 +21,25 @@ sociales.
 Fuente: [@ley98_1992; @ley4426_2011; @ley4933_2013; @ley5407_2015; @ley7446_2024; @ley2345_2003;
 @ley7633_2026].
 
-Lo que pesan estos regímenes se conoce solo en parte. En diciembre de 2025, la Caja Fiscal contaba
-con 237.853 aportantes y 83.437 jubilados y sobrevivientes, y su déficit alcanzó USD 380 millones en
-2025 [@mef_caja_fiscal_2026]. No se establece aquí ninguna cifra comparable para el IPS.
+Lo que pesan estos regímenes se conoce solo en parte. **El IPS tiene más de tres veces y media
+los cotizantes activos de la Caja Fiscal, pero apenas más jubilados.** En diciembre de 2024, el IPS
+contaba con 799.664 cotizantes activos y 90.280 jubilados y pensionados, es decir 8,86 cotizantes por
+jubilado; la Caja Fiscal contaba con 222.795 y 78.967, es decir 2,82 (@fig-retraites-effectifs)
+[@mtess_bess_2025, p. 122].
 
-<!-- TODO (documentaliste) figure « What pensions weigh » : dépense des pensions IPS et Caja Fiscal en part des dépenses de l'État (périmètre dit), puis du PIB par segments de base ; séries à constituer (états financiers IPS, DGJP) -->
+{{< include _gen/poids-retraites-effectifs.md >}}
+
+**El déficit de la Caja Fiscal se duplicó con creces entre 2023 y 2025**, de USD 156 millones a
+USD 379 millones, el 0,8 % del PIB. El programa no civil, el de las Fuerzas Armadas y la Policía,
+fue deficitario todos los años de 2021 a 2025; el programa civil, superavitario en 2022 y 2023 gracias
+a ingresos extraordinarios, vuelve a ser deficitario desde 2024 (@fig-caja-fiscal-saldo)
+[@mef_ifp_2025, tabla 33]. El Ministerio de Economía y Finanzas cuenta, a diciembre de 2025, 237.853
+aportantes y 83.437 jubilados y sobrevivientes [@mef_caja_fiscal_2026], con definiciones distintas de
+las de la serie anterior. No se establece aquí ninguna serie del gasto en jubilaciones del IPS.
+
+{{< include _gen/poids-caja-fiscal-saldo.md >}}
+
+<!-- TODO (documentaliste) figure « What pensions weigh », 2e temps : dépense des pensions IPS et Caja Fiscal en part des dépenses de l'État puis du PIB ; séries à constituer (Informe actuarial FCJP de l'IPS, IFP antérieures) — voir docs/notes/donnees-ips-caja-fiscal-note.md -->
 
 El volumen tiene dos capítulos.
 

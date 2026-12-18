@@ -11,9 +11,15 @@ This volume covers Paraguay's two main contributory pension schemes. The first i
 
 Source: [@ley98_1992; @ley4426_2011; @ley4933_2013; @ley5407_2015; @ley7446_2024; @ley2345_2003; @ley7633_2026].
 
-What these schemes weigh is known only in part. In December 2025, the Caja Fiscal counted 237,853 contributors and 83,437 pensioners and survivors, and its deficit reached USD 380 million in 2025 [@mef_caja_fiscal_2026]. No comparable figure is established here for the IPS.
+What these schemes weigh is known only in part. **The IPS has more than three and a half times as many active contributors as the Caja Fiscal, but scarcely more pensioners.** In December 2024, the IPS counted 799,664 active contributors and 90,280 pensioners, or 8.86 contributors per pensioner; the Caja Fiscal counted 222,795 and 78,967, or 2.82 (@fig-retraites-effectifs) [@mtess_bess_2025, p. 122].
 
-<!-- TODO (documentaliste) figure « What pensions weigh » : dépense des pensions IPS et Caja Fiscal en part des dépenses de l'État (périmètre dit), puis du PIB par segments de base ; séries à constituer (états financiers IPS, DGJP) -->
+{{< include _gen/poids-retraites-effectifs.md >}}
+
+**The deficit of the Caja Fiscal more than doubled between 2023 and 2025**, from USD 156 million to USD 379 million, 0.8 % of GDP. The non-civil programme, that of the armed forces and the police, was in deficit in every year from 2021 to 2025; the civil programme, in surplus in 2022 and 2023 thanks to non-recurring revenue, has been in deficit again since 2024 (@fig-caja-fiscal-saldo) [@mef_ifp_2025, tabla 33]. The Ministry of Economy and Finance counts, for December 2025, 237,853 contributors and 83,437 pensioners and survivors [@mef_caja_fiscal_2026], on definitions other than those of the series above. No series of IPS pension expenditure is established here.
+
+{{< include _gen/poids-caja-fiscal-saldo.md >}}
+
+<!-- TODO (documentaliste) figure « What pensions weigh », 2e temps : dépense des pensions IPS et Caja Fiscal en part des dépenses de l'État puis du PIB ; séries à constituer (Informe actuarial FCJP de l'IPS, IFP antérieures) — voir docs/notes/donnees-ips-caja-fiscal-note.md -->
 
 The volume has two chapters.
 

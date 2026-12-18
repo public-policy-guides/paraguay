@@ -196,9 +196,26 @@
         Note : `socle-structurer` ne régénère pas les `_glossaire.qmd` ; c'est `socle-assembler` (`--sans-rendu` suffit).
       - [x] (5e session) Fiches RECHERCHE créées : `docs/notes/recherches.md` (21 ids ancrés + 2 sans ancre,
         trace rejouable, prochaine requête). Reste : mener les recherches (fiche par fiche) et retirer les ancres closes.
-      - [ ] Données : statistiques IPS (pensionnés, dépenses), série DGJP, saisie des barèmes art. 3 b), 12, 17 de la
-        Ley 7633, effectifs et résultats MEF de la Caja Fiscal au cache ; figures d'index « What IPS contributions
-        weigh », « What pensions weigh ».
+      - [x] (5e session) Note `docs/notes/donnees-ips-caja-fiscal-note.md` : effectifs IPS et Caja Fiscal 2020-2024
+        (MTESS Boletín 2025, Cuadros 2, 12, 67-68) ; Caja Fiscal déc. 2025 par secteur, déficit 2021-2025 en M USD,
+        recettes/dépenses 2025 (IFP 2025, Tablas 32-34). Sondage fait (799 664 ; 237 853 / 83 437 trouvés dans les PDF).
+      - [ ] Données, suites : recettes/dépenses IPS (portail injoignable ; presse Última Hora 09-01-2026 NV) ; Anuario
+        IPS 2023-2025 et Informe actuarial IPS 2024-2100 (autre réseau) ; lire `ifp-2024.pdf`, chercher IFP 2019-2023 et
+        bulletins MTESS < 2024 ; définir les lignes MEFP avant d'en tirer une série Caja Fiscal ; piège : l'étude
+        actuarielle compte des cotisations, pas des personnes (2023 : 232 631 vs 222 688 MTESS) ; pages imprimées à
+        revérifier ; registre (sources MTESS, MEF) et `catalog.yml` à compléter.
+      - [x] (6e session) Figures d'index, 1er temps (effectifs et soldes) : `data/series/securite-sociale.csv` (valeurs
+        revérifiées sur PDF : MTESS cuadros 67-69 p. 122 ; MEF IFP 2025 tabla 33) ; générateur
+        `reperes-py-figures-poids` (`src/reperes_paraguay/figures_poids.py`, PNG + bloc Markdown dans `_gen/`, sans
+        noyau) ; `fig-ips-cotizantes` (Cotisations), `fig-retraites-effectifs`, `fig-caja-fiscal-saldo` (Retraites),
+        en+es ; prose des index et du § Gasto IPS ; clé `mtess_bess_2025` ajoutée ; 3 tests ; BILAN OK.
+      - [ ] Figures d'index, 2e temps (TODO laissés dans les index) : recettes de cotisations et dépense de pensions
+        IPS et Caja Fiscal en part des recettes/dépenses publiques puis du PIB — attend les pièces IPS (Informe
+        actuarial FCJP, Anuario) et les IFP antérieures. Le générateur est propre au dépôt : à remonter au socle
+        (bloc figure statique depuis un CSV sourcé, libellés par langue) si un autre pays en a besoin ; `socle.quarto`
+        a des onglets en français seulement (`ONGLETS`).
+      - [ ] Données (reste) : série DGJP, saisie des barèmes art. 3 b), 12, 17 de la Ley 7633 ; Caja Fiscal par
+        secteur (IFP 2025 tabla 32-33, détail par secteur non saisi).
       - [ ] Tekoporã : la CEPAL dit 4 participants par ménage, le barème MDS en compte jusqu'à 7 — à trancher au manuel.
       - [ ] Relecture es par un locuteur : incorporación gradual, acceso anticipado, sectores deficitarios/superavitarios,
         equiparación, titres de section (En resumen, Recaudación, Gasto, Base legislativa).

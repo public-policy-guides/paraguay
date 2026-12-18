@@ -1,0 +1,55 @@
+# Séries de sécurité sociale pour les figures d'index (valeurs LUES dans la pièce, jamais calculées).
+# Note documentaire : docs/notes/donnees-ips-caja-fiscal-note.md. Vérifiées sur PDF (pdftotext) le 2026-12-18.
+# mtess_bess_2025 : corpus/mtess/boletin-seguridad-social-2025.pdf (cuadros 2 p. 14, 12 p. 33, 67-69 p. 122).
+# mef_ifp_2025 : corpus/mef/ifp-2025.pdf (tabla 33, pdf p. 67).
+serie,annee,valeur,unite,source,localisation
+ips.cotizantes,2020,557564,personas,mtess_bess_2025,cuadro 67
+ips.cotizantes,2021,608074,personas,mtess_bess_2025,cuadro 67
+ips.cotizantes,2022,699728,personas,mtess_bess_2025,cuadro 67
+ips.cotizantes,2023,726972,personas,mtess_bess_2025,cuadro 67
+ips.cotizantes,2024,799664,personas,mtess_bess_2025,cuadro 67
+cajafiscal.cotizantes,2020,215465,personas,mtess_bess_2025,cuadro 67
+cajafiscal.cotizantes,2021,217420,personas,mtess_bess_2025,cuadro 67
+cajafiscal.cotizantes,2022,219043,personas,mtess_bess_2025,cuadro 67
+cajafiscal.cotizantes,2023,222688,personas,mtess_bess_2025,cuadro 67
+cajafiscal.cotizantes,2024,222795,personas,mtess_bess_2025,cuadro 67
+ips.pasivos,2020,61962,personas,mtess_bess_2025,cuadro 68
+ips.pasivos,2021,64236,personas,mtess_bess_2025,cuadro 68
+ips.pasivos,2022,69669,personas,mtess_bess_2025,cuadro 68
+ips.pasivos,2023,76105,personas,mtess_bess_2025,cuadro 68
+ips.pasivos,2024,90280,personas,mtess_bess_2025,cuadro 68
+cajafiscal.pasivos,2020,67339,personas,mtess_bess_2025,cuadro 68
+cajafiscal.pasivos,2021,67797,personas,mtess_bess_2025,cuadro 68
+cajafiscal.pasivos,2022,70619,personas,mtess_bess_2025,cuadro 68
+cajafiscal.pasivos,2023,74330,personas,mtess_bess_2025,cuadro 68
+cajafiscal.pasivos,2024,78967,personas,mtess_bess_2025,cuadro 68
+ips.ratio_activos_pasivos,2020,9.00,ratio,mtess_bess_2025,cuadro 69
+ips.ratio_activos_pasivos,2021,9.47,ratio,mtess_bess_2025,cuadro 69
+ips.ratio_activos_pasivos,2022,10.04,ratio,mtess_bess_2025,cuadro 69
+ips.ratio_activos_pasivos,2023,9.55,ratio,mtess_bess_2025,cuadro 69
+ips.ratio_activos_pasivos,2024,8.86,ratio,mtess_bess_2025,cuadro 69
+cajafiscal.ratio_activos_pasivos,2020,3.20,ratio,mtess_bess_2025,cuadro 69
+cajafiscal.ratio_activos_pasivos,2021,3.21,ratio,mtess_bess_2025,cuadro 69
+cajafiscal.ratio_activos_pasivos,2022,3.10,ratio,mtess_bess_2025,cuadro 69
+cajafiscal.ratio_activos_pasivos,2023,3.00,ratio,mtess_bess_2025,cuadro 69
+cajafiscal.ratio_activos_pasivos,2024,2.82,ratio,mtess_bess_2025,cuadro 69
+cajafiscal.saldo_civil,2021,-30,millones USD,mef_ifp_2025,tabla 33
+cajafiscal.saldo_civil,2022,12,millones USD,mef_ifp_2025,tabla 33
+cajafiscal.saldo_civil,2023,2,millones USD,mef_ifp_2025,tabla 33
+cajafiscal.saldo_civil,2024,-114,millones USD,mef_ifp_2025,tabla 33
+cajafiscal.saldo_civil,2025,-170,millones USD,mef_ifp_2025,tabla 33
+cajafiscal.saldo_no_civil,2021,-137,millones USD,mef_ifp_2025,tabla 33
+cajafiscal.saldo_no_civil,2022,-138,millones USD,mef_ifp_2025,tabla 33
+cajafiscal.saldo_no_civil,2023,-158,millones USD,mef_ifp_2025,tabla 33
+cajafiscal.saldo_no_civil,2024,-179,millones USD,mef_ifp_2025,tabla 33
+cajafiscal.saldo_no_civil,2025,-210,millones USD,mef_ifp_2025,tabla 33
+cajafiscal.saldo,2021,-167,millones USD,mef_ifp_2025,tabla 33
+cajafiscal.saldo,2022,-126,millones USD,mef_ifp_2025,tabla 33
+cajafiscal.saldo,2023,-156,millones USD,mef_ifp_2025,tabla 33
+cajafiscal.saldo,2024,-294,millones USD,mef_ifp_2025,tabla 33
+cajafiscal.saldo,2025,-379,millones USD,mef_ifp_2025,tabla 33
+cajafiscal.saldo_pib,2021,-0.4,% PIB,mef_ifp_2025,tabla 33
+cajafiscal.saldo_pib,2022,-0.3,% PIB,mef_ifp_2025,tabla 33
+cajafiscal.saldo_pib,2023,-0.4,% PIB,mef_ifp_2025,tabla 33
+cajafiscal.saldo_pib,2024,-0.7,% PIB,mef_ifp_2025,tabla 33
+cajafiscal.saldo_pib,2025,-0.8,% PIB,mef_ifp_2025,tabla 33

@@ -23,7 +23,13 @@ Jubilaciones.
 Fuente: [@ley98_1992, art. 2; @ley3404_2007, art. 1; @ley4933_2013, art. 5; @ley5407_2015, art. 20;
 @ley7446_2024, arts. 5 y 7-9].
 
-<!-- TODO (documentaliste) figure « What IPS contributions weigh » : recettes de cotisations de l'IPS (états financiers), en part des recettes publiques à périmètre dit puis du PIB par segment de base — aucune série relevée dans cette édition -->
+**El IPS contaba con 799.664 cotizantes activos en diciembre de 2024, frente a 557.564 en 2020**
+(@fig-ips-cotizantes) [@mtess_bess_2025, p. 122]. Lo que recaudan sus aportes no se establece aquí:
+ninguna serie de ingresos por aportes del IPS se ha leído en una fuente primaria para esta edición.
+
+{{< include _gen/poids-ips-cotizantes.md >}}
+
+<!-- TODO (documentaliste) figure « What IPS contributions weigh », 2e temps : recettes de cotisations de l'IPS (Informe actuarial FCJP, Anuario estadístico), en part des recettes publiques puis du PIB — voir docs/notes/donnees-ips-caja-fiscal-note.md -->
 
 El volumen tiene, por ahora, un único capítulo.
 
