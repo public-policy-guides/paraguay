@@ -1,0 +1,423 @@
+# Impuesto a la renta personal (IRP) {#sec-irp}
+
+<!-- Squelette engendré par socle-squelette depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par socle-engendrer. -->
+
+## En resumen {#sec-irp-vue-ensemble}
+
+El impuesto a la renta personal ([*Impuesto a la Renta Personal*, IRP](#g-irp)) es el impuesto anual
+del Paraguay sobre la renta de las personas físicas. Recae sobre los residentes, sobre las sucesiones
+indivisas y sobre los paraguayos que prestan servicios en el exterior en misiones diplomáticas,
+consulares u oficiales [@ley6380_2019, arts. 47 y 49], y es administrado por la Dirección Nacional de
+Ingresos Tributarios ([DNIT](#g-dnit)), creada por la Ley 7143/2023 para reunir a la antigua
+subsecretaría de tributación (SET) y a la dirección de aduanas [@ley7143_2023, arts. 1, 5 y 23;
+@decreto82_2023]. Desde el 1 de enero de 2020 se organiza en dos categorías que se liquidan por
+separado, sin compensación entre una y otra [@ley6380_2019, arts. 47 y 53]: las rentas derivadas de la
+prestación de servicios personales, en relación de dependencia o no ([*IRP-RSP*](#g-irp-rsp)), y las
+rentas y ganancias del capital que no están alcanzadas por el impuesto a los dividendos
+([*IRP-RGC*](#g-irp-rgc)). El impuesto alcanza las rentas del trabajo solo cuando el ingreso bruto de
+esa categoría de una persona supera G 80.000.000 en el año calendario [@ley6380_2019, art. 62].
+
+Su historia, en la medida en que la establecen los textos aquí identificados, se reduce a dos
+rupturas. En [2012](#r-irp-2012), la Ley 4673/2012 reescribió un impuesto a las rentas de servicios
+personales que una ley de [2004](#r-irp-2004) había creado y que solo se conoce por su título
+[@ley4673_2012, art. 1]. En [2020](#r-irp-2020), la Ley 6380/2019 sustituyó ese impuesto por el
+actual IRP de dos categorías [@ley6380_2019, arts. 47-70; @decreto2787_2019, art. 1 n° 4].
+
+{{< include _gen/irp-vue-ensemble-reformes.md >}}
+
+El cuadro expone estas dos rupturas. La creación del impuesto en 2004, por el Capítulo III de la
+Ley 2421/2004, las precede, pero no se la incluye como ruptura: el texto de 2004 no está identificado
+aquí, y el impuesto solo se conoce a través del título que le da la Ley 4673/2012 y de su derogación
+en 2020 [@ley4673_2012; @ley6380_2019, art. 153]. Figura, señalada como tal, en el registro de textos
+de @sec-irp-reformes. Para ambas rupturas, la columna «qué busca la ley» solo puede citar el título
+de la ley; las exposiciones de motivos no están identificadas aquí.
+
+Cuatro puntos resumen el impuesto al 1 de enero de 2026.
+
+- **Un impuesto sobre las rentas del trabajo por encima de un umbral alto.** El impuesto sobre las
+  rentas de servicios personales solo se debe cuando el ingreso bruto de esa categoría de la persona,
+  contado desde el 1 de enero, supera G 80.000.000; por debajo de ese monto, conocido en el uso
+  administrativo como el [*monto no alcanzado*](#g-monto-no-alcanzado), la persona tiene obligaciones
+  formales pero no paga nada [@ley6380_2019, arts. 62 y 69].
+- **Un baremo marginal corto.** La renta neta se grava al 8 % hasta G 50.000.000, al 9 % desde
+  G 50.000.001 hasta G 150.000.000, y al 10 % por encima [@ley6380_2019, art. 69].
+- **Los dividendos de sociedades han salido del IRP.** Desde 2020, los dividendos distribuidos por las
+  sociedades están alcanzados por el impuesto a los dividendos y a las utilidades ([*Impuesto a los
+  Dividendos y a las Utilidades*, IDU](#g-idu)); el IRP sobre las rentas del capital solo alcanza las
+  distribuciones que escapan a él [@ley6380_2019, arts. 40-43 y 57].
+- **Una recaudación pequeña.** El IRP recaudó PYG 555 mil millones en 2025, el 1,3 % de los impuestos
+  recaudados por la administración tributaria ese año (@sec-irp-rendement) [@mef_ifp_2025, p. 26].
+
+El capítulo traza primero los orígenes del impuesto, desde su creación en 2004 hasta el régimen de
+2012 (@sec-irp-mise-en-place), explica luego cómo se calcula el impuesto sobre las rentas de
+servicios personales (@sec-irp-calcul), presenta la reforma de 2020 que dio al impuesto su forma
+actual (@sec-irp-reformes), expone el estado del derecho al 1 de enero de 2026
+(@sec-irp-etat-du-droit), describe la categoría separada de rentas y ganancias del capital
+(@sec-irp-rgc), y cierra con la recaudación (@sec-irp-rendement).
+
+<!-- TODO (documentaliste) ce que la Ley 6380 cherche : son intitulé (« modernización y simplificación ») est V ; l'exposé des motifs (Mensaje n° 188 du 9-05-2019, SILpy) est NV — à lire pour la colonne « ce que la loi cherche » au-delà de l'intitulé -->
+
+## Orígenes: el impuesto a la renta de servicios de carácter personal, 2004-2019 {#sec-irp-mise-en-place}
+
+Antes de 2020, el sistema tributario del Paraguay se apoyaba en la Ley 125/1991, el «Nuevo Régimen
+Tributario», cuyos Libros I, III y IV derogó la reforma de 2019 [@ley6380_2019, art. 153;
+@ley125_1991]. Ese sistema gravaba la renta empresarial: el régimen de 2012 se refiere a los
+dividendos distribuidos por entidades sujetas a los impuestos a la renta empresarial IRACIS e
+IMAGRO [@ley4673_2012, art. 1 (nuevo art. 10 de la Ley 2421)]. Si también alcanzaba los salarios y
+honorarios de las personas físicas no lo establecen los textos aquí identificados.
+
+<!-- TODO (documentaliste) : Ley 125/1991, livre I — confirmer l'absence d'impôt personnel sur le salaire avant 2004 ; fiche de recherche à ouvrir (aucune fiche FR-IRP ne couvre cet objet). -->
+
+Un impuesto a la renta personal aparece por primera vez en la Ley 2421/2004, cuyo Capítulo III lleva
+el título «De la creación del Impuesto a la Renta del Servicio de Carácter Personal» — el
+[*Impuesto a la Renta del Servicio de Carácter Personal*](#g-renta-servicio-personal), un impuesto
+sobre las rentas de servicios personales [@ley2421_2004; @ley4673_2012]. El capítulo fue derogado con
+efecto desde 2020 [@ley6380_2019, art. 153]. Su contenido original, y la fecha a partir de la cual el
+impuesto de 2004 se cobró efectivamente, no están identificados aquí; el capítulo describe por tanto
+el impuesto solo en la forma que le dio la Ley 4673/2012. Una modificación intermedia, la Ley
+4064/2010, fue a su vez derogada por la ley de 2012 [@ley4673_2012, art. 4].
+
+<!-- TODO (documentaliste) : texte original du chapitre III de la Ley 2421/2004, date d'application, contenu de la Ley 4064/2010 ; fiche de recherche à ouvrir (aucune fiche FR-IRP ne couvre cet objet). -->
+
+La Ley 4673/2012, sancionada por la Cámara de Diputados el 3 de mayo de 2012 y por la Cámara de
+Senadores el 5 de julio de 2012, promulgada y publicada el [23 de julio de 2012]{.insecable},
+reescribió todo el capítulo como los nuevos artículos 10 a 19 de la Ley 2421/2004 [@ley4673_2012,
+art. 1]. Su título enuncia su propósito en sus propios términos: «modifica y amplía disposiciones de
+la creación del Impuesto a la Renta del Servicio de Carácter Personal».
+
+El impuesto de [2012](#r-irp-2012) ya era un impuesto a la renta personal de base amplia. Alcanzaba
+las rentas de fuente paraguaya de las personas físicas y de las sociedades simples derivadas de
+servicios personales, pero también el 50 % de los dividendos pagados por entidades sujetas a IRACIS
+o IMAGRO, las ganancias de capital por la venta ocasional de inmuebles, por la cesión de derechos,
+títulos y acciones, los intereses y comisiones, y cualquier otra renta que superase 30 salarios
+mínimos mensuales [@ley4673_2012, art. 1 (nuevo art. 10)]. Del ingreso bruto, el contribuyente
+deducía los aportes propios al instituto de previsión social (IPS) o a fondos de jubilación, las
+donaciones, los gastos de la actividad y los gastos personales y familiares — alimentación,
+educación, salud, vestimenta, vivienda y esparcimiento, este último solo cuando se incurría en él en
+el Paraguay; una persona que no aportaba a un régimen de jubilación podía también deducir hasta el
+15 % del ingreso bruto colocado en ahorro a largo plazo [@ley4673_2012, art. 1 (nuevo art. 13)]. Las
+jubilaciones estaban exoneradas siempre que se hubiesen pagado los aportes obligatorios
+[@ley4673_2012, art. 1 (nuevo art. 15)].
+
+El umbral tomaba la forma de un [*rango no incidido*](#g-rango-no-incidido), un tramo no gravado
+expresado por la propia ley en salarios mínimos mensuales: diez salarios mínimos al mes (120 al año)
+el primer año, reduciéndose en un salario mínimo cada año hasta tres (36 al año), con indexación
+sobre los precios al consumidor en caso de liberalizarse los salarios [@ley4673_2012, art. 1 (nuevo
+art. 15.2)]. La tasa era del 10 % para una persona cuyos ingresos superasen diez salarios mínimos
+mensuales y del 8 % en caso contrario [@ley4673_2012, art. 1 (nuevo art. 16.3)]. Las personas no
+domiciliadas en el Paraguay pagaban el 20 % sobre el 50 % de sus ingresos [@ley4673_2012, art. 1
+(nuevo art. 17)].
+
+La ley dejó la fecha de entrada en vigencia al Poder Ejecutivo, que debía fijarla dentro de los 90
+días, conforme al artículo 38 de la Ley 2421/2004 en su redacción de 2012 [@ley4673_2012]. El decreto
+reglamentario y la fecha a partir de la cual el impuesto de 2012 se cobró efectivamente no están
+identificados aquí; el registro de @sec-irp-reformes enumera los textos de 2012-2019 con esa reserva.
+
+<!-- TODO (rédacteur) rien de replié ici : les textes 2004-2019 sont au registre de la section des réformes (renvoi), un fait raconté une fois -->
+
+<!-- TODO (documentaliste) texte original du chapitre III de la Ley 2421/2004 et sa date de promulgation (bacn) -->
+
+<!-- TODO (documentaliste) Decreto 9371/2012 et le texte fixant l'entrée en vigueur (1-08-2012 selon une source secondaire) -->
+
+<!-- TODO (documentaliste) Ley 4064/2010 (contenu) et Decreto 6560/2016 ; seuils annuels 2012-2017 en guaraníes (SET, primaire) -->
+
+<!-- TODO (documentaliste) Ley 125/1991 : confirmer l'absence d'impôt personnel sur le salaire (livre I) -->
+
+## Cómo se calcula el impuesto sobre las rentas de servicios personales {#sec-irp-calcul}
+
+Esta sección describe la categoría que lleva la línea de continuidad del impuesto desde 2012: el IRP
+sobre las rentas de servicios personales ([*IRP-RSP*](#g-irp-rsp)), tal como se presenta al 1 de
+enero de 2026. La cadena va desde el ingreso bruto [@ley6380_2019, art. 63] hasta el umbral
+[@ley6380_2019, art. 62], los gastos deducibles [@ley6380_2019, arts. 64-68] y el baremo marginal
+[@ley6380_2019, art. 69], y termina con una declaración anual [@decreto3184_2019, Anexo art. 61]. La
+categoría de rentas y ganancias del capital se liquida por separado y tiene su propia sección
+(@sec-irp-rgc). El baremo es el siguiente.
+
+{{< include _gen/irp-calcul-tableau-valeurs.md >}}
+
+El impuesto a pagar resulta de seis pasos.
+
+1. **Ámbito.** La categoría abarca las rentas de fuente paraguaya del trabajo personal, profesional o
+   no, en relación de dependencia o no, en seis grupos: los ingresos de los trabajadores
+   independientes; los salarios, bonificaciones y viáticos no respaldados por comprobantes; las
+   remuneraciones de las tripulaciones; los honorarios de directores y miembros de directorios; los
+   regímenes de jubilación anticipada incentivada de los funcionarios públicos; y cualquier otra
+   remuneración [@ley6380_2019, art. 62].
+2. **Ingreso bruto.** El ingreso bruto excluye los aportes propios del trabajador a un régimen de
+   jubilación o de previsión social y los beneficios que el empleador paga directamente a los
+   prestadores médicos [@ley6380_2019, art. 63], incluido el seguro médico pagado por el empleador
+   [@decreto3184_2019, Anexo art. 53]. Los vales, las tarjetas de alimentación y los aranceles
+   escolares pagados por el empleador, en cambio, son renta gravada [@decreto3184_2019, Anexo
+   art. 54]. Para un trabajador del sector privado, el aporte excluido es el 9 % del salario pagado al
+   instituto de previsión social (IPS) [@ley98_1992, art. 2]. El [*aguinaldo*](#g-aguinaldo), el
+   décimo tercer sueldo del Código del Trabajo, está exonerado [@ley6380_2019, art. 56 n° 5].
+3. **Umbral.** Una persona queda alcanzada cuando el ingreso bruto de la categoría, contado desde el
+   1 de enero, supera G 80.000.000. En ese primer año, el impuesto recae sobre todo el ingreso bruto
+   del año, pero solo pueden deducirse los gastos deducibles incurridos a partir del día siguiente a
+   aquel en que se supera el umbral; en los años siguientes, cuenta todo el año calendario
+   [@ley6380_2019, art. 62]. La persona debe inscribirse dentro de los 30 días hábiles [@decreto3184_2019,
+   Anexo art. 60], y la obligación de declarar cesa tras dos años consecutivos por debajo del umbral
+   [@decreto3184_2019, Anexo art. 62]. Como el umbral cuenta el ingreso bruto *gravado* [@ley6380_2019,
+   art. 62] y el aporte propio del trabajador queda excluido de él [@ley6380_2019, art. 63], un
+   empleado que paga el aporte IPS del 9 % solo supera el umbral cuando su salario anual excede
+   aproximadamente G 87,9 millones (G 80.000.000 / 0,91 = G 87.912.088). Ningún texto aquí
+   identificado lo afirma de manera explícita: es la lectura de los artículos 62 y 63 adoptada en
+   esta guía.
+4. **Renta neta.** La renta neta es el ingreso bruto menos los gastos de la actividad y los gastos
+   personales del contribuyente y de los [*familiares a cargo*](#g-familiares-a-cargo), los
+   dependientes que enumera la ley [@ley6380_2019, arts. 64-66]. Los gastos deben estar documentados,
+   ser reales y a precios de mercado; la salud y la educación cuentan tanto si se incurren en el
+   Paraguay como en el exterior, los demás gastos personales solo en el Paraguay. El aporte patronal a
+   la previsión social es deducible [@ley6380_2019, art. 64 n° 5]; la disposición solo nombra el
+   aporte del empleador (y, para los trabajadores independientes, los aportes a un régimen privado
+   aprobado por ley), de modo que el aporte propio del trabajador no constituye una deducción en este
+   paso sino una exclusión del ingreso bruto (paso 2); y las donaciones son deducibles hasta el 5 %
+   del ingreso bruto gravado [@decreto3184_2019, Anexo art. 57]. La lista detallada — vehículo,
+   vivienda, dependientes, rubros deducibles solo en la venta, rubros no deducibles — se da en el
+   registro replegado al final de la sección.
+5. **Baremo.** La renta neta se grava al 8 % hasta G 50.000.000, al 9 % en el tramo de G 50.000.001 a
+   G 150.000.000 y al 10 % por encima (@tbl-irp-bareme) [@ley6380_2019, art. 69].
+6. **Declaración y pago.** El año fiscal es el año calendario; los ingresos cuentan cuando se
+   perciben, los gastos cuando efectivamente se realizan [@ley6380_2019, art. 52]. La declaración se
+   presenta y el impuesto se paga en el tercer mes posterior al cierre del año [@decreto3184_2019,
+   Anexo art. 61]. La ley no organiza una retención general sobre los salarios: permite a la
+   administración tributaria designar agentes de retención [@ley6380_2019, art. 54]. Se aplica un
+   régimen especial al personal diplomático y militar en el exterior, gravado mediante un pago único y
+   definitivo sobre una base presunta [@decreto3184_2019, Anexo arts. 63-64].
+
+<!-- TODO (documentaliste) : R.G. 69/2020 — désignation éventuelle d'agents de retenue sur salaires ; ne rien affirmer sur la pratique avant lecture. -->
+
+::: {.callout-note title="Fórmula: el impuesto sobre las rentas de servicios personales"}
+
+Sea $B$ el ingreso bruto de la categoría en el año calendario, $D$ los gastos deducibles,
+$R = B - D$ la renta neta, $M$ el umbral (*monto no alcanzado*), $s_k$ el límite inferior del tramo
+$k$ y $t_k$ su tasa, con $s_0 = 0$ y $s_3 = +\infty$. El impuesto $T$ es
+
+$$
+T = \begin{cases}
+\displaystyle\sum_{k=0}^{2} t_k \cdot \max\bigl(0,\ \min(R, s_{k+1}) - s_k\bigr) & \text{si } B > M,\\
+0 & \text{en caso contrario.}
+\end{cases}
+$$
+
+Valores al 1 de enero de 2020: $M$ = G 80.000.000 [@ley6380_2019, art. 62]; $s_1$ = G 50.000.000,
+$s_2$ = G 150.000.000; $t_0$ = 8 %, $t_1$ = 9 %, $t_2$ = 10 % [@ley6380_2019, art. 69]. En el primer
+año de la obligación, $D$ cuenta solo los gastos realizados a partir del día siguiente a aquel en que
+$B$ supera $M$ [@ley6380_2019, art. 62]. Estos valores no han cambiado al 1 de enero de 2026
+(@sec-irp-etat-du-droit).
+
+:::
+
+De esta cadena se desprenden cuatro características.
+
+- **El umbral se aplica al ingreso bruto, el baremo a la renta neta.** Una persona con un ingreso
+  bruto apenas superior a G 80.000.000 puede así adeudar el impuesto sobre una renta neta muy
+  inferior a ese monto [@ley6380_2019, arts. 62 y 69].
+- **Los montos están fijados en guaraníes corrientes.** El umbral, los tramos y el límite de ingresos
+  de los dependientes pueden ser actualizados por el Poder Ejecutivo según el índice de precios al
+  consumidor una vez que la variación acumulada supere el 10 %, publicándose los montos actualizados
+  antes de fin de enero [@ley6380_2019, art. 139].
+- **Cada cónyuge tributa por separado.** En una sociedad conyugal, cada cónyuge es contribuyente por
+  derecho propio y declara el 100 % de la renta de su propio trabajo y de sus propios bienes, y de la
+  renta de los bienes gananciales de los que es titular; la renta de los bienes en condominio se
+  reparte en proporción a la parte de cada uno [@ley6380_2019, art. 51].
+- **Las pérdidas no se trasladan**, salvo las originadas en la compra de una vivienda, que pueden
+  compensarse hasta el 20 % de la renta neta durante cinco años [@ley6380_2019, arts. 64 y 66].
+
+{{< include _gen/irp-calcul-registre.md >}}
+
+<!-- TODO (documentaliste) R.G. 69/2020 : retenues sur salaires éventuelles, retraites contributives (IPS) imposables ou non (art. 56 n° 8 ne vise que les pensions « graciables o no contributivas »), plafonds et formulaires — rien de cela au premier plan avant lecture -->
+
+<!-- TODO (rédacteur) le barème est un tableau court non replié ; la liste des dépenses (arts. 64-68) va dans le registre replié -->
+
+## La reforma de 2020: un impuesto a la renta personal, dos categorías {#sec-irp-reformes}
+
+El impuesto actual data de la reforma de [2020](#r-irp-2020), la única reescritura del IRP desde el
+régimen de 2012. La Ley 6380/2019, «De modernización y simplificación del sistema tributario
+nacional», fue sancionada por la Cámara de Diputados el 10 de julio de 2019 y por la Cámara de
+Senadores el 12 de septiembre de 2019, y promulgada y publicada el [25 de septiembre de
+2019]{.insecable} [@ley6380_2019]. Su Libro I, Título III (arts. 47-70) reinstaura el impuesto a la
+renta personal. La ley dejó la fecha de entrada en vigencia al Poder Ejecutivo, dentro de los 90 días
+de su promulgación [@ley6380_2019, art. 154]; el Decreto 2787/2019 del 31 de octubre de 2019 la fijó
+el [1 de enero de 2020]{.insecable} para el IRP [@decreto2787_2019, art. 1 n° 4]. El artículo 153 de
+la ley de 2019 derogó los Capítulos III y IV de la Ley 2421/2004 y los artículos 1 y 2 de la Ley
+4673/2012 [@ley6380_2019, art. 153].
+
+Lo que la ley busca está enunciado, en sus propios términos, por su título: la «modernización y
+simplificación del sistema tributario nacional». Más allá del título, su propósito para el IRP no
+está enunciado en los textos aquí identificados, y el contexto económico y político de su adopción no
+está documentado en esta edición.
+
+Comparado con el régimen de 2012, la reforma cambia cinco cosas [@ley4673_2012, art. 1;
+@ley6380_2019].
+
+- **Umbral.** El tramo no gravado expresado en salarios mínimos mensuales, decreciente de diez a
+  tres, da paso a un umbral fijo de G 80.000.000 de ingreso bruto al año [@ley6380_2019, art. 62].
+- **Tasas.** La tasa del 8 % o del 10 %, según que el ingreso superara diez salarios mínimos
+  mensuales, da paso a un baremo marginal de 8, 9 y 10 % por tramos de renta neta [@ley6380_2019,
+  art. 69].
+- **Dividendos.** El 50 % de los dividendos de entidades IRACIS e IMAGRO que entraba en la base del
+  impuesto personal sale de ella: los dividendos de sociedades quedan ahora alcanzados por el IDU
+  [@ley6380_2019, arts. 40-43].
+- **Deducciones.** Los gastos personales y familiares siguen siendo deducibles, pero la ley ahora los
+  enumera, con límites — un vehículo cada tres años, una vivienda cada cinco años [@ley6380_2019,
+  arts. 64-66].
+- **Jubilaciones.** La exoneración de las jubilaciones condicionada al pago de los aportes da paso a
+  una exoneración de las jubilaciones «graciables o no contributivas» [@ley6380_2019, art. 56 n° 8].
+
+El mismo texto crea, o traslada, tres cosas. Crea una categoría separada para las rentas y ganancias
+del capital, el [IRP-RGC](#r-irp-2020-rgc) [@ley6380_2019, arts. 57-61], descrita en @sec-irp-rgc.
+Crea el impuesto a los dividendos, el IDU [@ley6380_2019, arts. 40-46], que tendrá su propio
+capítulo. Y traslada a los contribuyentes: las personas alcanzadas por el antiguo impuesto quedaron
+alcanzadas automáticamente por el nuevo IRP, mientras que quienes solo percibían dividendos, ahora
+sujetos al IDU, dejaron de estarlo [@decreto3184_2019, art. 3].
+
+**Entre 2020 y 2026**, el impuesto solo se ajustó por vía reglamentaria: el Decreto 3184/2019 del 30
+de diciembre de 2019 reglamenta ambas categorías [@decreto3184_2019]; la Resolución General N°
+69/2020 de la administración tributaria, del 5 de noviembre de 2020, reglamenta el IRP y aprueba los
+formularios de declaración [@rg69_2020, art. 1]; el Decreto 3667/2020 postergó la retención sobre los
+premios de juegos de azar del 30 de junio de 2020 al 1 de enero de 2021 [@decreto3667_2020, art. 1].
+No se identifica aquí ninguna ley que modifique los artículos 47 a 70 de la Ley 6380/2019, ni ningún
+decreto que actualice los montos conforme al artículo 139; al 1 de enero de 2026, las disposiciones
+legislativas del IRP se mantienen por tanto tal como fueron sancionadas en 2019. El registro a
+continuación enumera estos textos fecha por fecha.
+
+<!-- RECHERCHE FR-IRP-02 : lois 2020-2025 modifiant les arts. 47-70 de la Ley 6380/2019 (voir docs/notes/fiscalite-irp-note.md, § 11) -->
+<!-- RECHERCHE FR-IRP-01 : décrets modifiant l'Anexo du Decreto 3184/2019 (voir docs/notes/fiscalite-irp-note.md, § 11) -->
+
+{{< include _gen/irp-reformes-registre.md >}}
+
+<!-- TODO (documentaliste) exposé des motifs de la Ley 6380 (Mensaje n° 188) et sources de l'époque (presse, FMI) pour le contexte -->
+
+<!-- TODO (documentaliste) numéros et dates des décrets modifiant l'Anexo du Decreto 3184 (arts. 9, 31, 40, 54 ; 16 et 50), page IRP/Decretos de la DNIT -->
+
+## El IRP al 1 de enero de 2026 {#sec-irp-etat-du-droit}
+
+Al 1 de enero de 2026, el IRP es el impuesto sancionado en 2019 y vigente desde el 1 de enero de
+2020. El umbral del impuesto sobre las rentas de servicios personales es de G 80.000.000 de ingreso
+bruto al año [@ley6380_2019, art. 62]; el baremo grava la renta neta al 8 % hasta G 50.000.000, al 9 %
+hasta G 150.000.000 y al 10 % por encima [@ley6380_2019, art. 69]; las rentas y ganancias del capital
+se gravan al 8 % [@ley6380_2019, art. 60]. Estos montos no han cambiado en guaraníes corrientes desde
+2020: no se identifica aquí ningún decreto que los actualice conforme al artículo 139. Su valor en
+guaraníes constantes no se calcula en esta edición.
+
+<!-- RECHERCHE FR-IRP-03 : décret d'actualisation des montants (art. 139 : G 80 M, 50 M, 150 M, 30 M) (voir docs/notes/fiscalite-irp-note.md, § 11) -->
+<!-- TODO (données) : seuil et tranches en guaraníes constants (déflateur IPC, module unique du dépôt), 2020-2025. -->
+
+{{< include _gen/irp-etat-du-droit-etat-du-droit.md >}}
+
+{{< include _gen/irp-etat-du-droit-valeurs.md >}}
+
+Las principales exoneraciones, comunes a ambas categorías, están establecidas en el artículo 56 de la
+Ley 6380/2019. Comprenden el *aguinaldo* [@ley6380_2019, art. 56 n° 5]; la indemnización por despido
+hasta el mínimo legal, permaneciendo gravado el excedente, los pagos por retiro voluntario y los
+beneficios de los convenios colectivos [@ley6380_2019, art. 56 n° 6; @decreto3184_2019, Anexo art. 9];
+las jubilaciones y demás pensiones «graciables o no contributivas» [@ley6380_2019, art. 56 n° 8]; los
+intereses pagados por bancos y por cooperativas de ahorro [@ley6380_2019, art. 56 n° 12]; los
+intereses de la deuda pública emitida por el Tesoro o por las municipalidades; el producto de
+instrumentos bursátiles regulados; las ganancias por expropiación; las diferencias de cambio; las
+remuneraciones de los diplomáticos extranjeros, sujetas a reciprocidad; los premios de lotería
+inferiores a G 500.000; las becas en el exterior; y las ventas de bienes muebles hasta un acumulado
+de G 20.000.000 al año [@ley6380_2019, art. 56].
+
+La ley no nombra las jubilaciones contributivas, como las que paga el instituto de previsión social;
+su tratamiento no está establecido por los textos aquí identificados.
+
+<!-- TODO (documentaliste) : régime des retraites contributives (IPS) — lire la R.G. 69/2020 et le Decreto 3184 Anexo art. 10. -->
+
+El número de personas alcanzadas por el IRP no se mide en esta edición: no se publica aquí ninguna
+serie primaria de contribuyentes o de declaraciones.
+
+El umbral puede compararse con el salario mínimo legal para «actividades diversas no especificadas».
+Al 1 de enero de 2026, ese salario es de G 2.899.048 al mes, vigente desde el 1 de julio de 2025
+[@decreto4122_2025, art. 2]: el umbral de G 80.000.000 equivale entonces a 27,6 salarios mínimos
+mensuales, o 2,3 años de ingresos al salario mínimo. Desde el 1 de julio de 2026, el salario mínimo
+sube un 5 % a G 3.044.000 [@decreto6225_2026, arts. 1-2], y el umbral, sin cambios, cae a 26,3
+salarios mínimos mensuales. Estas proporciones se calculan aquí a partir de los montos de los
+decretos.
+
+<!-- TODO (documentaliste) : salaire minimum légal 2020-2024 (décrets de fixation) pour suivre le seuil en salaires minimums sur toute la période. -->
+
+<!-- TODO (documentaliste) nombre de contribuables et de déclarations IRP (DNIT, primaire), 2020-2025 -->
+
+<!-- TODO (documentaliste) décret d'actualisation art. 139 (G 80 M, 50 M, 150 M, 30 M) — fiche FR-IRP-03 à lancer -->
+
+## El IRP sobre las rentas y ganancias del capital (IRP-RGC) {#sec-irp-rgc}
+
+El IRP sobre las rentas y ganancias del capital ([*IRP-RGC*](#g-irp-rgc)) nació de la reforma de
+[2020](#r-irp-2020-rgc) (@sec-irp-reformes). Grava a una tasa fija del 8 % [@ley6380_2019, art. 60]
+once tipos de rentas y ganancias del capital [@ley6380_2019, art. 57], por lo general sobre bases
+presuntas [@ley6380_2019, art. 59], y a menudo mediante un pago único y definitivo [@ley6380_2019,
+art. 61]. Alcanza los dividendos solo cuando escapan al impuesto a los dividendos.
+
+Su ámbito abarca los dividendos no sujetos al IDU — en la práctica los de las sociedades simples,
+cooperativas y mutuales [@decreto3184_2019, Anexo art. 2]; los intereses y rendimientos del capital;
+las rentas de las estructuras jurídicas transparentes; las regalías; las ganancias por la cesión de
+derechos, acciones y participaciones; las ganancias por la venta o el alquiler de inmuebles; las
+ganancias por bienes muebles; los premios de lotería; los incrementos patrimoniales a título
+gratuito; los rescates de acciones por encima del capital aportado; y cualquier incremento
+patrimonial no justificado [@ley6380_2019, art. 57].
+
+La base se presume para las operaciones más comunes [@ley6380_2019, art. 59]. En la venta de
+inmuebles, bienes muebles, acciones o participaciones, o en la cesión de derechos, la ganancia
+gravada es la menor entre el 30 % del precio de venta y la ganancia real — precio menos costo de
+adquisición y gastos —, cuando esta última está respaldada por documentos. En los alquileres, el
+contribuyente elige entre el 50 % de la renta percibida y la renta neta del impuesto inmobiliario,
+mantenimiento y gastos de administración documentados. Las regalías, intereses y dividendos no
+sujetos al IDU se gravan sobre su monto total. Las ventas de bienes muebles están exoneradas hasta un
+acumulado de G 20.000.000 al año [@ley6380_2019, art. 56 n° 3].
+
+Los premios de lotería, la venta de inmuebles y las regalías se gravan por retención o percepción en
+la fuente como [*pago único y definitivo*](#g-pago-unico-definitivo), un pago único que cancela el
+impuesto [@ley6380_2019, art. 61; @decreto3184_2019, Anexo arts. 47-48]. Las demás rentas del capital
+se declaran en una declaración anual, presentada en el tercer mes posterior al cierre del año
+[@decreto3184_2019, Anexo art. 41].
+
+El límite con el impuesto a los dividendos está trazado por los artículos 40 a 43 de la Ley
+6380/2019: el IDU grava los dividendos al 8 % cuando el beneficiario es residente y al 15 % cuando no
+lo es [@ley6380_2019, art. 43], y para una persona física residente es un pago único y definitivo
+[@ley6380_2019, art. 41]. Las cooperativas, mutuales y empresas maquiladoras quedan fuera del IDU
+[@ley6380_2019, art. 40]; las distribuciones de las sociedades simples, cooperativas y mutuales
+quedan por tanto alcanzadas por el IRP-RGC [@decreto3184_2019, Anexo art. 2]. El IDU se describirá en
+su propio capítulo.
+
+No se identifica ninguna modificación de los artículos 57 a 61 desde su entrada en vigencia el 1 de
+enero de 2020.
+
+{{< include _gen/irp-rgc-registre.md >}}
+
+<!-- TODO (documentaliste) délai de 30 jours ouvrables (Anexo art. 44 ?) et R.G. 69 pour les loyers (Anexo art. 3) -->
+
+## Recaudación {#sec-irp-rendement}
+
+Las cifras a continuación son cifras presupuestarias, tomadas del mismo cuadro del Ministerio de
+Economía y Finanzas que las del IVA (@sec-iva-rendement). El IRP es un impuesto de recaudación
+pequeña: entre 2022 y 2025 aportó entre el 1,3 % y el 1,4 % de los impuestos recaudados por la
+administración tributaria, y su recaudación pasó de PYG 433 mil millones en 2022 a PYG 555 mil
+millones en 2025, en guaraníes corrientes (@tbl-irp-recaudacion-ifp). En 2025 el IVA recaudó unas 39
+veces más.
+
+| Año | IRP<br>(PYG mil millones, corrientes) | Total de impuestos recaudados<br>(PYG mil millones, corrientes) | Participación del IRP<br>(%) |
+|---|---:|---:|---:|
+| 2022 | 433 | 29.976 | 1,4 |
+| 2023 | 455 | 31.723 | 1,4 |
+| 2024 | 504 | 38.273 | 1,3 |
+| 2025 | 555 | 41.483 | 1,3 |
+
+: Recaudación del IRP y su participación en los impuestos recaudados por la administración
+tributaria, Paraguay, 2022-2025 (PYG mil millones, corrientes, y %) {#tbl-irp-recaudacion-ifp .striped}
+
+Fuente: Ministerio de Economía y Finanzas, *Informe de las Finanzas Públicas*, cuadro «Ingresos
+tributarios directos e indirectos conforme a clasificación de la DNIT» (Tabla 2), línea «Impuesto a
+la renta personal»: 2022-2023 [@mef_ifp_2024, p. 22]; 2024-2025 [@mef_ifp_2025, p. 26].
+
+Nota: familia presupuestaria. Ámbito: el mismo que para el IVA (@tbl-iva-recaudacion-ifp). El cuadro
+da una sola línea para el IRP y no separa las rentas de servicios personales de las rentas y
+ganancias del capital; los dividendos gravados por el IDU figuran en una línea aparte. La
+participación es la razón entre los dos montos publicados. Montos en guaraníes corrientes.
+
+<!-- TODO (données) séries py-dnit-irp et py-dnit-impuestos-total au cache ; série longue (IFP antérieurs) ; guaraníes constants (déflateur IPC, module unique du dépôt) -->
+
+## Base legislativa {.unnumbered}
+
+{{< include _gen/irp-base-legislative.md >}}

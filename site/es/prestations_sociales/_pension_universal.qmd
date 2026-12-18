@@ -1,0 +1,345 @@
+# Pensión universal para personas adultas mayores {#sec-pension-universal}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
+
+## En resumen {#sec-pu-vue-ensemble}
+
+La [*pensión universal para las personas adultas mayores*](#g-pension-universal) es una asignación
+mensual no contributiva que paga el Estado a las personas mayores de 65 años que no tienen otro
+ingreso del trabajo ni de una jubilación. Se rige por la Ley 7322/2024, promulgada y publicada el
+[28 de octubre de 2024]{.insecable} [@ley7322_2024]. La ley la confía al Ministerio de Desarrollo
+Social ([MDS](#g-mds)) [@ley7322_2024, art. 2] y la abre a los paraguayos por nacimiento, a los
+paraguayos naturalizados con al menos cinco años de residencia y a los extranjeros con al menos
+treinta años de residencia permanente [@ley7322_2024, art. 3]. Su monto, la
+[*asignación mensual*](#g-asignacion-mensual), no puede ser inferior al 25 % del salario mínimo
+legal vigente, y sigue automáticamente ese salario [@ley7322_2024, art. 3]. La pensión se financia
+con un fondo propio, el Fondo de Pensión Universal, alimentado por «ingresos genuinos» recaudados
+por la administración tributaria ([DNIT](#g-dnit)) [@ley7322_2024, arts. 7-8].
+
+La palabra «universal» tiene un significado jurídico preciso. La pensión no se paga a toda persona
+mayor de 65 años: la ley excluye a quien recibe un salario, una jubilación u otra pensión, o aporta
+a la seguridad social, a quien está sujeto al impuesto a la renta en cualquiera de sus formas, y a
+quien posee más de treinta cabezas de ganado [@ley7322_2024, art. 12]. Y el derecho que se abre a
+los 65 años no significa el pago a los 65: el ingreso a la pensión es gradual, de mayor a menor
+edad, según el presupuesto disponible [@ley7322_2024, art. 6].
+
+{{< include _gen/pu-vue-ensemble-reformes.md >}}
+
+El cuadro tiene una sola fila, porque la ley de [2024](#r-pu-2024) es el único texto de la línea de
+continuidad que se lee aquí. La precede una pensión para personas mayores creada en
+[2009](#r-pu-2009) por la Ley 3728/2009 y modificada cuatro veces entre 2014 y 2021; estos textos
+se conocen a través de su derogación por el artículo 19 de la Ley 7322/2024, que los enumera, no a
+través de su contenido [@ley7322_2024, art. 19]. Figuran, señalados como tales, en el registro de
+textos de @sec-pu-reformes, junto con el traspaso del programa al MDS en 2024. La columna «qué
+busca la ley» cita el título de la ley; su exposición de motivos no está identificada aquí.
+
+<!-- TODO (documentaliste) exposé des motifs de la Ley 7322 (Diputados, 2024) et Decreto 2519/2024 (objection partielle de l'Exécutif) : sans eux, « ce que la loi cherche » s'en tient à l'intitulé -->
+
+Cuatro puntos resumen la pensión al 1 de enero de 2026.
+
+- **Dos reglas determinan el costo.** El monto tiene un piso, el 25 % del salario mínimo legal
+  [@ley7322_2024, art. 3], y el número de personas pagadas crece a un ritmo fijado por el
+  presupuesto, con al menos 30.000 nuevos beneficiarios al año [@ley7322_2024, arts. 6 y 9].
+- **«Universal» dentro de exclusiones.** Sin salario, sin jubilación ni otra pensión, sin aporte a
+  la seguridad social, sin impuesto a la renta, y sin más de treinta cabezas de ganado
+  [@ley7322_2024, art. 12]: la pensión es la asignación del Estado para las personas mayores que
+  quedan fuera tanto del mercado laboral como de los regímenes contributivos de jubilación.
+- **Una participación importante en el ingreso de los hogares más pobres.** En 2025, el ingreso
+  declarado bajo «Adulto Mayor» representó el 1,5 % del ingreso total de los hogares y el 5,6 % del
+  ingreso del quinto más pobre, según la encuesta nacional de hogares (@sec-pu-chiffres-ephc)
+  [@ine_pobreza_monetaria_2025, p. 20].
+- **Costo y número de beneficiarios.** Ninguna serie presupuestaria o administrativa primaria se
+  publica en esta edición (@sec-pu-chiffres).
+
+El capítulo expone primero los antecedentes de la pensión, de 2009 a 2024
+(@sec-pu-mise-en-place), explica luego quién la recibe y cuánto (@sec-pu-calcul), presenta la ley
+de 2024 que le dio su forma actual (@sec-pu-reformes), expone el derecho al 1 de enero de 2026
+(@sec-pu-etat-du-droit), describe el acceso anticipado otorgado a dos grupos
+(@sec-pu-acceso-anticipado) y los demás derechos otorgados desde los 65 años (@sec-pu-beneficios), y
+cierra con lo que la pensión representa en el ingreso de los hogares (@sec-pu-chiffres).
+
+## Orígenes: una pensión para personas mayores en situación de pobreza, 2009-2024 {#sec-pu-mise-en-place}
+
+La pensión universal reemplaza un régimen anterior, la
+[*pensión alimentaria*](#g-pension-alimentaria) para personas mayores. Lo que se establece de ese
+régimen proviene de la ley de 2024 que le puso fin. El artículo 19 de la Ley 7322/2024 deroga la Ley
+3728/2009 y las cinco leyes que la habían modificado o trasladado: las Leyes 5371/2014, 5483/2015,
+6381/2020, 6795/2021 y 7232/2024 [@ley7322_2024, art. 19]. El artículo 17 traspasa al nuevo Fondo de
+Pensión Universal los saldos del antiguo Fondo de Pensión Alimentaria [@ley7322_2024, art. 17]. La
+pensión anterior tenía así su propio fondo, y la ley de 2024 traspasa sus recursos al nuevo.
+
+El contenido de la Ley 3728/2009 — sus condiciones de ingreso, su monto y su fecha de promulgación —
+no está identificado aquí, ni tampoco el de las modificaciones de 2014 a 2021. La Ley 6381/2020,
+publicada en la Gaceta Oficial del 15 de enero de 2020, se conoce por su título, que enuncia que
+«modifica y amplía» la Ley 3728/2009 [@ley6381_2020]. El capítulo no describe, por tanto, la
+pensión tal como estaba antes de 2024; el registro en @sec-pu-reformes enumera estos textos con esa
+reserva.
+
+<!-- TODO (documentaliste) Ley 3728/2009 (texte, date de promulgation, art. 3) — MEF ou BACN ; l'intitulé (« en situación de pobreza ») et la règle du quart du salaire minimum en 2009 ne sont connus que par un extrait vLex (NV) : rien au premier plan avant lecture -->
+
+<!-- TODO (documentaliste) contenu des Leyes 5371/2014, 5483/2015, 6381/2020 (inscription automatique à 65 ans ?), 6795/2021 -->
+
+En enero de 2024, el Estado cambió el organismo a cargo de la pensión. La Ley 7232/2024, publicada
+en la Gaceta Oficial del 16 de enero de 2024, traspasa el programa de la *pensión alimentaria* para
+personas mayores al Ministerio de Desarrollo Social [@ley7232_2024]; hasta entonces, lo administraba
+la Dirección de Pensiones No Contributivas del Ministerio de Economía y Finanzas. Su decreto
+reglamentario, el Decreto 1675/2024, fue derogado en diciembre de 2024 por el decreto que reglamenta
+la pensión universal [@decreto3139_2024, art. 16]. El traspaso se conoce por su título: cambia el
+organismo a cargo del programa, no, en la medida en que lo establecen los textos aquí identificados,
+sus reglas.
+
+## Quién recibe la pensión, y cuánto {#sec-pu-calcul}
+
+Esta sección describe el régimen general de la pensión universal al 1 de enero de 2026: quién tiene
+derecho a ella, a quién se le paga efectivamente, y cuánto. Las personas con discapacidad severa y
+los miembros de comunidades indígenas pueden ingresar antes y fuera del orden por edad; su régimen
+se describe en @sec-pu-acceso-anticipado. Las reglas fijadas por la ley son las siguientes.
+
+{{< include _gen/pu-calcul-tableau-valeurs.md >}}
+
+Una persona recibe la pensión al término de seis pasos.
+
+1. **Edad y nacionalidad o residencia.** La persona debe ser mayor de 65 años y paraguaya por
+   nacimiento, naturalizada con al menos cinco años de residencia, o extranjera con al menos treinta
+   años de residencia permanente [@ley7322_2024, art. 3]. El decreto reglamentario repite la
+   condición de ser «mayor de 65» [@decreto3139_2024, art. 2].
+2. **Exclusiones.** La persona no debe recibir ninguna remuneración pública o privada — salario,
+   jubilación u otra pensión — ni aportar a la seguridad social; no debe estar sujeta al impuesto a
+   la renta «en ninguna de sus formas»; y no debe poseer más de treinta cabezas de ganado
+   [@ley7322_2024, art. 12; @decreto3139_2024, art. 3].
+3. **Inscripción.** Las personas que cumplen las condiciones se inscriben automáticamente en una
+   lista de beneficiarios potenciales, que el MDS verifica dentro de los sesenta días
+   [@ley7322_2024, art. 5]. Estar en la lista no significa recibir el pago: el decreto reglamentario
+   precisa que la inscripción no conlleva el pago automático [@mds_pension_adultos_mayores, art. 6].
+4. **Incorporación gradual.** Las personas de la lista ingresan a la pensión según el presupuesto
+   disponible, de mayor a menor edad, con una verificación trimestral [@ley7322_2024, art. 6]. Esta
+   [*incorporación gradual*](#g-incorporacion-gradual) tiene un piso legal: al menos 30.000 nuevos
+   beneficiarios al año [@ley7322_2024, art. 9].
+5. **Monto.** La asignación mensual no puede ser inferior al 25 % del salario mínimo legal vigente,
+   y se ajusta automáticamente según los cambios de ese salario [@ley7322_2024, art. 3]. No es
+   reembolsable, no puede cederse y no puede embargarse [@ley7322_2024, art. 4].
+6. **Suspensión y reincorporación.** La pensión solo puede suspenderse o retirarse por una de las
+   causales del artículo 12 o por el fallecimiento del beneficiario. El funcionario que la suspende
+   sin causa queda sujeto a una pena penal de hasta tres años, y la persona excluida indebidamente
+   es reincorporada con los atrasos adeudados [@ley7322_2024, arts. 13-15].
+
+<!-- TODO (documentaliste) Decreto 3139/2024 arts. 4-8, 11-12, 14 non relus sur la Gaceta n° 265 : vérifier l'art. 6 (inscription sans paiement automatique), cité ici d'après la copie MDS -->
+
+::: {.callout-note title="Fórmula: el piso de la pensión universal"}
+
+Sea $P$ la asignación mensual de la pensión universal y $S$ el salario mínimo legal mensual
+vigente. La ley fija
+
+$$
+P \geq 0.25 \cdot S
+$$
+
+[@ley7322_2024, art. 3]. Al 1 de enero de 2026, el salario mínimo legal para «actividades diversas
+no especificadas» es $S$ = G 2.899.048 al mes, vigente desde el 1 de julio de 2025
+[@decreto4122_2025, art. 2]; el piso es por tanto $0.25 \times 2{.}899{.}048$ = G 724.762 al mes.
+Este valor se calcula aquí a partir del monto del decreto; no es el monto de un texto que fije la
+pensión pagada. El salario mínimo, y con él el piso, cambia con cada decreto de salario
+(@sec-pu-etat-du-droit).
+
+:::
+
+El [salario mínimo legal](#g-sml) lo fija un decreto para los trabajadores del sector privado. La
+ley fija un piso y una regla de indexación, pero ningún texto que fije el monto efectivamente pagado
+en guaraníes, ni la fecha en que un cambio del salario mínimo pasa a la pensión, está identificado
+aquí.
+
+<!-- RECHERCHE PREST-PAM-MONTANT : texte fixant le montant payé de la pension universelle et date de passage d'un nouveau salaire minimum dans la pension (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
+<!-- TODO (documentaliste) pratique administrative : la presse (Paraguay TV, chaîne publique, 27-07-2026) rapporte un montant de G 724 762 en 2026, « 25 % du salaire minimum en vigueur jusqu'au 30 juin » ; règle non écrite dans la loi ni dans le décret (NV comme norme) ; clé de citation absente (bibliographe) ; à ne dire qu'en tant que pratique, après lecture d'une source MDS -->
+
+Tres rasgos se desprenden de esta cadena.
+
+- **65 años es la edad del derecho, no la edad de ingreso.** Como la incorporación avanza de mayor
+  a menor edad y depende del presupuesto, la edad a la que una persona efectivamente recibe el pago
+  depende de la cohorte alcanzada en un año dado [@ley7322_2024, arts. 6 y 9]. La cohorte alcanzada
+  al 1 de enero de 2026 no está establecida por los textos aquí identificados.
+- **El monto es un piso indexado al salario.** La ley dice «no menor al 25 %»: el Estado puede
+  pagar más, no menos, y el piso sigue el salario mínimo legal, no los precios al consumidor
+  [@ley7322_2024, art. 3].
+- **Un complemento a las jubilaciones contributivas.** Al excluir a quien percibe una jubilación o
+  aporta a la seguridad social [@ley7322_2024, art. 12], la pensión universal cubre a las personas
+  mayores que quedan fuera de los regímenes contributivos descritos en el volumen de Jubilaciones.
+
+{{< include _gen/pu-calcul-registre.md >}}
+
+<!-- TODO (documentaliste) texte fixant le montant payé (résolution MDS ou planilla) et SML 2024-2025 sur texte (décrets de salaire minimum) : sans eux, aucun montant en guaraníes n'entre au dispositif ni au tableau ; fiche PREST-PAM-MONTANT -->
+
+<!-- TODO (documentaliste) Decreto 3139/2024 arts. 4-8, 11-12, 14 non relus (OCR de la Gaceta n° 265) -->
+
+## La ley de 2024: de una pensión para los pobres a una pensión universal {#sec-pu-reformes}
+
+La pensión universal data de la reforma de [2024](#r-pu-2024), el único texto de la línea de
+continuidad leído aquí. La Ley 7322/2024 hace de la pensión un derecho de toda persona mayor de 65
+años que no incurre en ninguna de las exclusiones del artículo 12, le da un fondo propio y fija un
+ritmo mínimo para incorporar nuevos beneficiarios [@ley7322_2024, arts. 3, 7-9 y 12].
+
+Su tramitación pasó por un veto parcial. La Cámara de Diputados aprobó el proyecto el 7 de agosto de
+2024 y el Senado lo sancionó el 14 de agosto de 2024. Por el Decreto 2519 del 12 de septiembre de
+2024, el Poder Ejecutivo objetó parte de él; la objeción fue aceptada, y la parte no objetada fue
+sancionada nuevamente por el Senado el 25 de septiembre de 2024 y por la Cámara de Diputados el 15
+de octubre de 2024. La ley fue promulgada y publicada el [28 de octubre de
+2024]{.insecable}, en la Gaceta Oficial n° 215 [@ley7322_2024]. Qué disposiciones objetó el Poder
+Ejecutivo no está establecido por los textos aquí identificados.
+
+<!-- TODO (documentaliste) Decreto 2519/2024 : quelle partie de la loi a été objetée -->
+
+Lo que la ley busca está enunciado, en sus propios términos, por su título: «establece la pensión
+universal para las personas adultas mayores y dispone beneficios de acceso e inclusión». Más allá
+del título, su propósito no está enunciado en los textos aquí identificados, y el contexto económico
+y político de su adopción no está documentado en esta edición.
+
+<!-- TODO (documentaliste) contexte 2024 : sources de l'époque (presse, MDS, MEF) -->
+
+El régimen anterior, creado en 2009 y derogado por el artículo 19, no se describe aquí
+(@sec-pu-mise-en-place). Lo que la ley de 2024 establece es lo siguiente [@ley7322_2024].
+
+- **Un derecho para toda persona mayor bajo exclusiones.** Todo paraguayo mayor de 65 años, y todo
+  extranjero con treinta años de residencia permanente, tiene derecho a la pensión, salvo que se le
+  aplique una de las exclusiones del artículo 12 [@ley7322_2024, arts. 3 y 12].
+- **Un piso vinculado al salario mínimo.** La asignación mensual no puede ser inferior al 25 % del
+  salario mínimo legal y lo sigue automáticamente [@ley7322_2024, art. 3].
+- **[Un fondo propio](#g-fondo-pension-universal).** El Fondo de Pensión Universal se financia con «ingresos genuinos» de la
+  DNIT, se registra en el presupuesto bajo un rubro de gasto propio y no puede reducirse
+  [@ley7322_2024, arts. 7-8].
+- **Un ritmo mínimo de incorporación.** Al menos 30.000 nuevos beneficiarios al año, por orden de
+  edad [@ley7322_2024, arts. 6 y 9].
+- **Garantías para el beneficiario.** Suspensión solo por una causal enumerada por la ley, una
+  pena penal para el funcionario que suspende sin causa, y reincorporación con atrasos
+  [@ley7322_2024, arts. 13-15].
+
+La misma ley crea dos regímenes que tienen sus propias secciones: el
+[acceso anticipado](#r-pu-2024-acceso) a los 60 años para las personas con discapacidad severa y a
+los 55 años para los miembros de comunidades indígenas (@sec-pu-acceso-anticipado), y
+[otros derechos](#r-pu-2024-beneficios) para toda persona mayor de 65 años, como la media tarifa en
+el transporte público (@sec-pu-beneficios). El Fondo de Pensión Universal se retoma en
+@sec-pu-chiffres.
+
+**Entre 2024 y 2026**, la pensión se ajustó solo por vía reglamentaria. El Decreto 3139/2024 del 23
+de diciembre de 2024, publicado en la Gaceta Oficial n° 265 del 26 de diciembre de 2024, reglamenta
+la ley y deroga el Decreto 1675/2024 [@decreto3139_2024, arts. 2-3 y 16]. No se identifica aquí
+ninguna ley que modifique la Ley 7322/2024; al 1 de enero de 2026, sus disposiciones se mantienen
+por tanto tal como fueron sancionadas en 2024. El registro a continuación enumera los textos fecha
+por fecha.
+
+{{< include _gen/pu-reformes-registre.md >}}
+
+## La pensión universal al 1 de enero de 2026 {#sec-pu-etat-du-droit}
+
+Al 1 de enero de 2026, la pensión universal se rige por la Ley 7322/2024 y su decreto
+reglamentario, el Decreto 3139/2024, ambos sin cambios desde su publicación [@ley7322_2024;
+@decreto3139_2024]. Una persona tiene derecho desde los 65 años, o desde los 60 con discapacidad
+severa y desde los 55 como miembro de una comunidad indígena, bajo las exclusiones del artículo 12;
+la asignación mensual no puede ser inferior al 25 % del salario mínimo legal vigente, G 2.899.048 al
+mes en esa fecha [@ley7322_2024, arts. 3 y 12; @decreto4122_2025, art. 2]; y deben incorporarse al
+menos 30.000 nuevos beneficiarios cada año [@ley7322_2024, art. 9].
+
+{{< include _gen/pu-etat-du-droit-etat-du-droit.md >}}
+
+{{< include _gen/pu-etat-du-droit-valeurs.md >}}
+
+Desde el 1 de julio de 2026, el salario mínimo legal sube a G 3.044.000 al mes [@decreto6225_2026,
+arts. 1-2]. La ley vincula el piso de la pensión al salario mínimo «vigente» [@ley7322_2024, art.
+3]; la fecha desde la cual el nuevo salario pasa al monto pagado no está establecida por los textos
+aquí identificados.
+
+El número de personas que reciben la pensión al 1 de enero de 2026 no se publica en esta edición:
+ninguna serie administrativa primaria del MDS se lee aquí. Por la misma razón, no se mide el número
+de personas mayores de 65 años que no están cubiertas — porque les aplica una exclusión o aún no han
+sido incorporadas.
+
+<!-- TODO (documentaliste) bénéficiaires par mois, MDS primaire (listadoam.mds.gov.py, transparence), 2024-2026 ; les chiffres de presse (356 203 en février 2026, 378 204 annoncés en octobre 2026) ne se publient pas avant ; complément (plus de 65 ans non couverts) avec une population de référence datée -->
+
+## Acceso anticipado: discapacidad severa y comunidades indígenas {#sec-pu-acceso-anticipado}
+
+Este régimen nació de la ley de [2024](#r-pu-2024-acceso) (@sec-pu-reformes). Dos grupos ingresan a
+la pensión universal antes de los 65 años y fuera del orden por edad: las personas con discapacidad
+severa, desde los 60 años, y los miembros de comunidades indígenas, desde los 55 años
+[@ley7322_2024, arts. 3 y 6].
+
+El mecanismo se apoya en una certificación y en una excepción al orden de incorporación. La
+discapacidad severa debe estar constatada y certificada por la SENADIS, el organismo público que
+certifica la discapacidad [@ley7322_2024, art. 3]. Para las comunidades indígenas, la ley otorga la
+pensión, en sus propios términos, como «universal» desde los 55 años [@ley7322_2024, art. 3]; el
+decreto reglamentario exige que la comunidad esté registrada en el INDI [@decreto3139_2024, art. 2
+c)]. Ambos grupos son excepciones a la regla por la cual los beneficiarios ingresan de mayor a
+menor edad según el presupuesto [@ley7322_2024, art. 6]. Las demás condiciones — nacionalidad o
+residencia, exclusiones del artículo 12 — y el monto son los del régimen general (@sec-pu-calcul).
+
+No se identifica ninguna modificación de estas disposiciones desde la ley de 2024.
+
+{{< include _gen/pu-acceso-anticipado-registre.md >}}
+
+## Otros derechos desde los 65 años {#sec-pu-beneficios}
+
+Estos derechos nacieron de la ley de [2024](#r-pu-2024-beneficios) (@sec-pu-reformes). El artículo
+16 de la Ley 7322/2024 otorga a las personas mayores de 65 años la media tarifa en el transporte
+público y el acceso preferencial a actividades culturales y recreativas [@ley7322_2024, art. 16].
+
+No dependen de la pensión. Una persona mayor de 65 años que percibe una jubilación contributiva, y
+que por tanto queda excluida de la pensión universal, se sigue beneficiando de ellos
+[@ley7322_2024, arts. 12 y 16]. La ley no les asigna un fondo ni una estimación de costo, y el
+número de personas que los utilizan no se mide en esta edición.
+
+{{< include _gen/pu-beneficios-registre.md >}}
+
+## Costo, beneficiarios y participación en el ingreso de los hogares {#sec-pu-chiffres}
+
+Tres familias de cifras podrían medir la pensión universal: el presupuesto, que dice cuánto cuesta;
+los registros administrativos del MDS, que dicen a cuántas personas se les paga; y la encuesta de
+hogares del Instituto Nacional de Estadística (INE), que dice qué representa la pensión en el
+ingreso de los hogares. Solo la última se publica en esta edición: el ingreso declarado bajo «Adulto
+Mayor» representó el 1,5 % del ingreso total de los hogares en 2025, y el 5,6 % del ingreso del
+quinto más pobre [@ine_pobreza_monetaria_2025, p. 20]. Estas familias no se mezclan: una
+participación de encuesta no es una razón presupuestaria.
+
+### En el presupuesto {#sec-pu-chiffres-budget}
+
+El costo de la pensión universal — la asignación y la ejecución del Fondo de Pensión Universal en
+el presupuesto general — no se publica en esta edición: ninguna serie presupuestaria del Ministerio
+de Economía y Finanzas se lee aquí.
+
+<!-- RECHERCHE PREST-MEF-1 : dépenses de la pension (PAM) et de Tekoporã dans le PGN 2024-2026, famille budgétaire (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
+<!-- TODO (documentaliste) MEF : crédit et exécution du Fondo de Pensión Universal (PGN, IFP), 2024-2026, et série longue de la pension alimentaire 2010-2023 ; fiche PREST-MEF-1 ; puis séries au cache en monnaie courante et constante (déflateur IPC du module unique) -->
+
+### En el ingreso de los hogares (encuesta de hogares del INE) {#sec-pu-chiffres-ephc}
+
+Las cifras siguientes provienen de la Encuesta Permanente de Hogares (EPHC) anual del INE, una
+encuesta estadística oficial; no son cifras presupuestarias ni administrativas. La encuesta no
+cubre a toda la población: su población de referencia excluye los departamentos de Boquerón y Alto
+Paraguay, las comunidades indígenas, las viviendas colectivas y los empleados domésticos que
+residen en el hogar [@ine_pobreza_monetaria_2025, pp. 15-17]. Su serie para 2022-2025 está ponderada
+con las proyecciones de población revisadas después del censo de 2022
+[@ine_pobreza_monetaria_2025, pp. 3-5].
+
+En 2025, el ingreso que los hogares declaran bajo «Adulto Mayor» — la pensión para personas
+mayores — representó el 1,5 % del ingreso total de los hogares y el 5,6 % del ingreso del quinto más
+pobre (@tbl-pu-ingreso-ephc) [@ine_pobreza_monetaria_2025, p. 20]. Para los hogares más pobres, la
+pensión pesa así casi cuatro veces más que para el conjunto de los hogares.
+
+| Fuente de ingreso | Todos los hogares<br>(% del ingreso total) | Quinto más pobre<br>(% del ingreso total) |
+|---|---:|---:|
+| Pensión para personas mayores ("Adulto Mayor") | 1,5 | 5,6 |
+
+: Participación de la pensión para personas mayores en el ingreso de los hogares, Paraguay, 2025 (%) {#tbl-pu-ingreso-ephc .striped}
+
+Fuente: Instituto Nacional de Estadística, *Principales Resultados de Pobreza Monetaria y
+Distribución de Ingresos – 2025*, cuadro 4 [@ine_pobreza_monetaria_2025, p. 20].
+
+Nota: encuesta estadística oficial (EPHC 2025), ingreso declarado por los hogares. Población de
+referencia: excluidos Boquerón, Alto Paraguay, comunidades indígenas, viviendas colectivas y
+empleados domésticos que residen en el hogar. Quintiles de la distribución del ingreso de los
+hogares tal como los define el INE.
+
+La pobreza monetaria, medida por la misma encuesta, es el tema de un capítulo del volumen de Marco
+general.
+
+<!-- TODO (données) série py-ine-ingreso-adulto-mayor-part (total, Q1), 2022-2025, si l'INE publie les années antérieures de la nouvelle série -->
+<!-- TODO (documentaliste) quintiles : vérifier dans l'INE (cuadro 4) s'il s'agit de quintiles de revenu par habitant des ménages ; renvoi au chapitre « Monetary poverty » du volume cadre une fois créé (arbitrage B, fiche prestations § 7) -->
+
+## Base legislativa {.unnumbered}
+
+{{< include _gen/pu-base-legislative.md >}}

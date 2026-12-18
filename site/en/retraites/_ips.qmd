@@ -1,0 +1,171 @@
+# IPS pensions {#sec-ips-jubilaciones}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
+
+## Overview {#sec-ipsj-vue-ensemble}
+
+The Instituto de Previsión Social ([IPS](#g-ips)) pays the contributory pensions of Paraguay's general social insurance scheme, which covers employees of the private sector. These pensions — the [*haber jubilatorio*](#g-haber-jubilatorio) of the retired worker, and the disability and survivors' pensions — are paid from the [*Fondo Común de Jubilaciones y Pensiones*](#g-fondo-comun-jubilaciones), the common pension fund that receives 12.5 % of insured wages out of the contributions of employees and employers [@ley98_1992, art. 2 (art. 23 of Decreto-Ley 1860/50)]; those contributions are described in the Social contributions volume ([IPS contributions](../cotisations_sociales/_ips.html#sec-ips-aportes)). Public servants, teachers, judges, the police and the armed forces belong to a separate scheme, the Caja Fiscal (@sec-caja-fiscal).
+
+On 1 January 2026, the IPS pays a worker who has reached 60 years of age with 25 years of contributions an ordinary pension equal to 100 % of his or her average wage [@ley7446_2024, art. 2 a)]. What has changed is the period over which that average is taken. Since [31 December 2024](#r-ipsj-2024), the reference period lengthens from the last 36 months to the last 120, at the rate of one month for each month the law has been in force [@ley7446_2024, arts. 6 and 12]. The pension thus comes to depend on the last ten years of a career rather than on its last three.
+
+{{< include _gen/ipsj-vue-ensemble-reformes.md >}}
+
+The table sets out the breaks in the history of IPS pensions as far as the texts identified here establish it. The general scheme has two: the unification of pensions by Ley 98/1992 in [1992](#r-ipsj-1992), which rewrote articles 59 to 62 of the institute's organic decree-law and set the ages, rates and 36-month reference wage that held for three decades [@ley98_1992, art. 2]; and the reform of [2024](#r-ipsj-2024), Ley 7446/2024, which lengthened the reference wage, recast the disability pension and redefined the proportional pension [@ley7446_2024, arts. 1-3 and 6]. No intermediate step is promoted to the table. The third row, the minimum pension of [2011](#r-ipsj-2011), is a break of its own — a new objective, a floor under every pension — but it is not a general reform of the scheme, and it has its own section (@sec-ipsj-minimo). For both general breaks, the column "what the law seeks" can only quote the title of the law: the explanatory memoranda are not identified here.
+
+Four points summarise IPS pensions on 1 January 2026.
+
+- **A full replacement rate at 60.** An insured worker aged 60 with 25 years of contributions receives 100 % of the reference wage; at 55 with 30 years, 80 %, rising by 4 points for each year of age beyond 55 up to 59 [@ley7446_2024, art. 2 a) and b)]. Both rates date from 1992 [@ley98_1992, art. 2 (art. 60)].
+- **A reference wage moving from 36 to 120 months.** The lengthening proceeds one month for each month of validity of the law; the 36 most recent months are taken at face value and earlier months are revalued on the [consumer price index](#g-ipc) [@ley7446_2024, art. 6]. The law does not fix the month from which the counting starts. Read from January 2025, the period reaches 48 months in January 2026 and 120 months at the beginning of 2032 (36 + 84 months); this timetable is the reading adopted in this guide, not a date set by any text.
+- **A floor at a third of the minimum wage.** Since 2011, no IPS pension may be lower than 33 % of the legal minimum wage, updated each year on consumer prices [@ley4426_2011, art. 1].
+- **Weight not yet measured.** The number of IPS pensioners and the amount the fund pays out each year are not established here (@sec-ipsj-rendement).
+
+The chapter first presents the unified scheme of 1992 (@sec-ipsj-mise-en-place), then explains who receives an old-age pension and how it is calculated (@sec-ipsj-calcul), describes the 2024 reform (@sec-ipsj-reformes) and states the law on 1 January 2026 (@sec-ipsj-etat-du-droit). Three sections follow on the disability pension (@sec-ipsj-invalidez), the survivors' pension (@sec-ipsj-sobrevivientes) and the minimum pension (@sec-ipsj-minimo); the last section concerns expenditure (@sec-ipsj-rendement).
+
+<!-- TODO (documentaliste) exposé des motifs de la Ley 7446 (Mensaje 180/2024) pour « ce que la loi cherche » -->
+
+## Origins: the unified pension scheme of 1992 {#sec-ipsj-mise-en-place}
+
+The IPS was created by Decreto-Ley 17.071 of 18 February 1943 [@ley7446_2024, art. 1]; its organic charter is Decreto-Ley 1860 of 1 December 1950, approved by Ley 375 of 1956 [@ley98_1992, art. 2]. Pensions were then organised by these texts and by complementary laws, among them Ley 430/1973 and Ley 1286/1987 on complementary pensions, which are known here only through the title of Ley 98/1992, which modified them. The pension rules in force before 1992 are not identified here; what the 1992 law took over from the earlier regime, and what it discarded, therefore cannot be stated.
+
+<!-- RECHERCHE ley98-1992-gaceta : Gaceta de la Ley 98/1992 et textes antérieurs (DL 1860/50 original, Leyes 430/1973 et 1286/1987) (voir docs/notes/cotisations-retraites-note.md, § 10) -->
+
+Ley 98/1992, published on [22 December 1992]{.insecable} [@ley98_1992], states its object in its title: it "establece el régimen unificado de jubilaciones y pensiones" and modifies Decreto-Ley 1860/50. What exactly it unified — which separate pension regimes existed before — is said by that title and by nothing more in the texts identified here. Its article 2 rewrote, among others, articles 59 to 62 of the decree-law, which define the benefits.
+
+The [*jubilación ordinaria*](#g-jubilacion-ordinaria), the ordinary old-age pension, was due at 60 years of age with 25 years of contributions, at 100 % of the average of the last 36 months of wages. The [*jubilación anticipada*](#g-jubilacion-anticipada), the early pension, was open at 55 with 30 years of contributions, at 80 % of the same average, increased by 4 points for each year of age beyond 55, up to 59 [@ley98_1992, art. 2 (art. 60)]. The [*jubilación por invalidez*](#g-jubilacion-invalidez), the disability pension, was 50 % of the reference wage plus 1.5 points for each 50 weeks of contributions beyond 150 weeks [@ley98_1992, art. 2 (art. 61)]. The survivors' pension was 60 % of the pension of the deceased [@ley98_1992, art. 2 (art. 62)]. The same law set the contribution rates — 9 % for the employee, 14 % for the employer — that still finance these pensions ([IPS contributions](../cotisations_sociales/_ips.html#sec-ips-aportes)).
+
+<!-- TODO (documentaliste) Ley 430/1973 et Ley 1286/1987 (pensions complémentaires) ; Gaceta 1992 -->
+
+## Who receives an IPS pension, and how much {#sec-ipsj-calcul}
+
+This section describes the old-age pensions — ordinary, early and proportional — as they stand on 1 January 2026. Disability and survivors' pensions have their own sections (@sec-ipsj-invalidez, @sec-ipsj-sobrevivientes). The conditions and rates are set by article 2 of Ley 7446/2024, the reference wage by its article 6, and the floor by Ley 4426/2011. The main parameters, before and after 2024, are the following.
+
+{{< include _gen/ipsj-calcul-tableau-valeurs.md >}}
+
+The pension results from four steps.
+
+1. **Conditions of age and contributions.** The ordinary pension requires 60 years of age and 25 years of contributions to the common fund; the early pension, 55 years and 30 years of contributions; the [*jubilación proporcional*](#g-jubilacion-proporcional), the proportional pension, 65 years, at least 15 years of recognised contributions, and retirement from activity [@ley7446_2024, art. 2 a)-c)].
+2. **Reference wage.** The [*base reguladora*](#g-base-reguladora) is the average of the wages declared and recorded over the last $N$ months before the last contribution [@ley7446_2024, art. 2 a)]. The 36 most recent months are taken at their nominal value; earlier months are revalued on the consumer price index [@ley7446_2024, art. 6 b) and c)]. $N$ rises from 36 to 120 at the rate of one month for each month the law has been in force [@ley7446_2024, art. 6]. During the transition, the insured person may ask for the full 120-month average to be applied [@ley7446_2024, art. 6 a)].
+3. **Replacement rate.** The [*tasa de sustitución*](#g-tasa-de-sustitucion) is 100 % for the ordinary pension; 80 % for the early pension, plus 4 points for each year of age beyond 55 up to 59, so that it reaches 96 % at 59; and 60 % for the proportional pension with 15 years of contributions, "proporcional al tiempo de aportes efectivamente realizados" [@ley7446_2024, art. 2 a)-c)]. How the proportional rate rises with contributions beyond 15 years is not stated in the 2024 text.
+4. **Floor.** The pension cannot be lower than 33 % of the legal minimum wage ([SML](#g-sml)) for miscellaneous activities, a floor updated each year on the consumer price index (@sec-ipsj-minimo) [@ley4426_2011, art. 1].
+
+<!-- TODO (documentaliste) règle de la retraite proportionnelle au-delà de 15 ans : Ley 4290/2011 (art. 59 du DL 1860/50) non lue ; ne rien écrire avant lecture -->
+
+::: {.callout-note title="Formula: the IPS old-age pension"}
+
+Let $W_m$ be the wage declared for month $m$, counted backwards from the last contribution ($m = 1$ the most recent), $N$ the number of months averaged, $\mathrm{IPC}_t$ the consumer price index at the time of calculation and $\mathrm{IPC}_m$ its value in month $m$, $\tau$ the replacement rate and $S$ the legal minimum wage. The pension $P$ is
+
+$$
+P = \max\!\left( \tau(a, n) \cdot \frac{1}{N} \sum_{m=1}^{N} W_m \, I_m \;,\; 0.33 \cdot S \right),
+\qquad
+I_m = \begin{cases} 1 & m \le 36,\\ \mathrm{IPC}_t / \mathrm{IPC}_m & m > 36, \end{cases}
+$$
+
+where $\tau(a, n)$ depends on age $a$ and years of contributions $n$: $\tau = 1$ for $a \ge 60$ and $n \ge 25$; $\tau = 0.80 + 0.04 \cdot (a - 55)$ for $55 \le a \le 59$ and $n \ge 30$; $\tau = 0.60$ for $a \ge 65$ and $n = 15$ [@ley7446_2024, arts. 2 and 6; @ley4426_2011, art. 1]. The floor $0.33 \cdot S$ is updated on consumer prices (@sec-ipsj-minimo).
+
+The number of months averaged is $N(t) = \min(120,\ 36 + k)$, where $k$ is the number of months the law has been in force at date $t$ [@ley7446_2024, art. 6]. The rule — one month per month of validity — is the law's; the month from which $k$ is counted is not fixed by it. Counting from January 2025, $N$ is 48 in January 2026, 59 in December 2026, and reaches 120 at the beginning of 2032; these values are the reading adopted in this guide. Before 31 December 2024, $N = 36$ and all months were taken at face value [@ley98_1992, art. 2 (art. 60)].
+
+:::
+
+<!-- TODO (documentaliste) lecture IPS du comptage des 120 mois (portail c=466, NV) : point de départ officiel -->
+
+Three features of this calculation deserve attention.
+
+- **The 120-month average already existed for voluntary members.** Since 2013, independent workers, employers and others who join the IPS voluntarily receive a pension equal to 100 % of the average of their last 120 months of contribution base [@ley4933_2013]; voluntary affiliation is described in the Social contributions volume ([IPS contributions](../cotisations_sociales/_ips.html#sec-ips-aportes)). The 2024 reform extends to the general scheme a rule first applied to that population.
+- **The rate does not rise with a longer career.** Beyond 25 years of contributions, the ordinary pension stays at 100 % of the reference wage: an additional year of contributions changes the pension only through its effect on the average wage [@ley7446_2024, art. 2 a)].
+- **Tax treatment.** Whether contributory IPS pensions are subject to the personal income tax is not settled by the texts identified here; the tax is described in the Fiscal volume ([IRP](../fiscalite/_irp.html#sec-irp-calcul)).
+
+The revaluation of pensions already in payment, the maximum pension and the rules for recognising earlier periods of service are not established by the texts identified here.
+
+<!-- TODO (documentaliste) Ley 4290/2011 (retraite proportionnelle, art. 59) ; plafond « 300 jornales » (article ?) ; revalorisation des pensions en cours ; lecture IPS du comptage des 120 mois (portail c=466) -->
+
+## The 2024 reform: from the last three years to the last ten {#sec-ipsj-reformes}
+
+The reform of [31 December 2024](#r-ipsj-2024) is the only general reform of IPS pensions since 1992. Ley 7446/2024, passed by the Chamber of Deputies on 17 December 2024 and by the Senate on 18 December, was promulgated by President Santiago Peña on [30 December 2024]{.insecable} and published the same day in the Gaceta Oficial (N° 269); it came into force on the following day [@ley7446_2024, art. 12]. It lengthens the reference wage from 36 to 120 months, recasts the disability pension and redefines the proportional pension.
+
+The law states its aim only through its title: it "sustituyen, modifican e incorporan varias disposiciones del régimen legal del Instituto de Previsión Social" [@ley7446_2024]. The explanatory memorandum of the Executive's bill is not identified here, and neither are primary sources on the situation of the pension fund at the time; the context of the reform therefore cannot be stated. The same law also reorganises the financing of the IPS, returning to it the additional 2.5 % employer contribution it had collected for other bodies ([IPS contributions](../cotisations_sociales/_ips.html#sec-ips-aportes)).
+
+<!-- TODO (documentaliste) contexte de 2024 : presse de l'époque seule (La Nación 30-12-2024 ; ABC 12-01-2025 et 13-05-2025 : « pilar de protección social », « inconsistencias »), NV — à remplacer par une source primaire (Mensaje 180/2024, IPS, MEF) -->
+
+The reform changes four rules.
+
+- **Reference wage.** The average of the last 36 months gives way to the average of the last 120, reached progressively at the rate of one month per month of validity; the 36 most recent months stay at face value and earlier months are revalued on the consumer price index [@ley98_1992, art. 2 (art. 60); @ley7446_2024, art. 6].
+- **Disability.** The rate of 50 % plus 1.5 points per 50 weeks of contributions beyond 150 weeks becomes 50 % of the average of the last 120 months plus 1.5 points per year of contributions beyond 3 years, up to 100 %; occupational accidents and diseases receive their own scale (@sec-ipsj-invalidez) [@ley98_1992, art. 2 (art. 61); @ley7446_2024, art. 3].
+- **Proportional pension.** It is defined as a pension at 65 with at least 15 years of contributions, at 60 % for 15 years, proportional to the contributions actually made [@ley7446_2024, art. 2 c)]. The rule it replaces is not identified here.
+- **Electricity company staff.** The special pension of the employees of the national electricity company ANDE — 42.5 % at 60 with 15 years, plus 1.5 points per year up to 57.5 % — is now calculated on a 120-month base [@ley7446_2024, art. 4].
+
+The ages and rates of the ordinary and early pensions are unchanged (@tbl-ipsj-parametros).
+
+**Between 1992 and 2024**, the general rules of the old-age pension did not change in the texts identified here. Two laws added to them: the minimum pension of [2011](#r-ipsj-2011) (@sec-ipsj-minimo) and the voluntary affiliation of 2013, which introduced the 120-month base for its members ([IPS contributions](../cotisations_sociales/_ips.html#sec-ips-aportes)). A third, Ley 4290/2011, partly modified article 59 of Decreto-Ley 1860/50 and organised the recognition of earlier periods of service [@ley4290_2011]; its text is not identified here, and the register lists it with that reservation.
+
+{{< include _gen/ipsj-reformes-registre.md >}}
+
+<!-- TODO (documentaliste) Mensaje 180/2024 et sources primaires de l'époque (IPS, MEF : situation du fonds de pensions) -->
+
+## IPS pensions on 1 January 2026 {#sec-ipsj-etat-du-droit}
+
+On 1 January 2026, the IPS pays the ordinary pension at 60 with 25 years of contributions at 100 % of the reference wage, the early pension from 55 with 30 years at 80 % to 96 %, and the proportional pension at 65 with 15 years at 60 % [@ley7446_2024, art. 2]. The reference period is in the course of lengthening from 36 towards 120 months (@sec-ipsj-calcul) [@ley7446_2024, art. 6]. No pension is lower than 33 % of the legal minimum wage [@ley4426_2011, art. 1]. No text amending these rules after the 2024 reform is identified here.
+
+<!-- RECHERCHE ips-tabla-aportes-2025 : portail IPS (tabla de aportes, page c=466 sur le comptage des 120 mois) (voir docs/notes/cotisations-retraites-note.md, § 10) -->
+
+{{< include _gen/ipsj-etat-du-droit-etat-du-droit.md >}}
+
+{{< include _gen/ipsj-etat-du-droit-valeurs.md >}}
+
+The number of IPS pensioners, by type of pension, and the average amount paid are not established here. Older persons who receive no contributory pension may be entitled to the non-contributory pension for older persons, described in the Social benefits volume ([universal pension for older persons](../prestations_sociales/_pension_universal.html#sec-pension-universal)).
+
+<!-- TODO (documentaliste) annuaire statistique IPS : retraités et pensionnés par type, pension moyenne -->
+
+## Disability pensions {#sec-ipsj-invalidez}
+
+The IPS pays a disability pension to the insured worker who loses all or part of the capacity to work. Created in its present form by Ley 98/1992 [@ley98_1992, art. 2 (art. 61)], it was recast by the 2024 reform (@sec-ipsj-reformes), which distinguishes two pensions [@ley7446_2024, art. 3].
+
+- **Common illness or non-occupational accident.** The pension is 50 % of the average wage of the 120 months preceding the declaration of disability, increased by 1.5 points for each year of contributions beyond 3 years, up to 100 %. When the career is shorter than 120 months, the average is taken over the months available [@ley7446_2024, art. 3 a)].
+- **Occupational accident or disease.** The pension follows a scale that crosses the degree of loss of capacity, from 30 % to 100 %, with five bands of seniority [@ley7446_2024, art. 3 b)]. For a total loss of capacity, it is the following.
+
+| Seniority<br>(years of contributions) | 3-5 | 6-9 | 10-14 | 15-19 | 20 or more |
+|---|---:|---:|---:|---:|---:|
+| Pension for a 100 % loss of capacity<br>(% of average pay) | 75 | 79.5 | 85.5 | 93 | 100 |
+
+: IPS disability pension for occupational accident or disease, total loss of capacity, from 31 December 2024 (% of average pay) {#tbl-ipsj-invalidez-at}
+
+Source: [@ley7446_2024, art. 3 b)].
+
+The scale of the law also sets rates for partial losses of capacity between 30 % and 100 %, which are not reproduced here. The conditions under which disability is recognised are set by article 54 of Decreto-Ley 1860/50, whose text is not identified here.
+
+The rule has had two states. From 1992 to 2024, the pension was 50 % of the reference wage plus 1.5 points per 50 weeks of contributions beyond 150 weeks, on the 36-month reference wage of the old-age pension [@ley98_1992, art. 2 (art. 61)]. Since [31 December 2024](#r-ipsj-2024), the increment is counted per year beyond three, on a 120-month average [@ley7446_2024, art. 3].
+
+{{< include _gen/ipsj-invalidez-registre.md >}}
+
+<!-- TODO (documentaliste) art. 54 du DL 1860/50 (conditions) ; (données) saisir la grille art. 3 b) comme paramètre barème pour un bloc tableau_valeurs -->
+
+## Survivors' pensions {#sec-ipsj-sobrevivientes}
+
+When an insured person dies, the IPS pays a [survivors' pension](#g-pension-sobrevivientes) to the family members the law designates. Its rule dates from Ley 98/1992; the regime it replaced is not identified here. The pension is 60 % of the pension the deceased received or would have been entitled to, paid to the survivors in an exclusive order of beneficiaries — each category excluding the following ones. It is due if the deceased was a pensioner, was entitled to a pension, or had at least 750 weeks of contributions [@ley98_1992, art. 2 (art. 62)].
+
+The age conditions that apply to the surviving spouse and any lump-sum payment in lieu of a pension are not established by the texts identified here. The 2024 reform does not modify article 62: its rule has remained unchanged since 1992 in the texts identified here.
+
+{{< include _gen/ipsj-sobrevivientes-registre.md >}}
+
+<!-- TODO (documentaliste) règles d'âge et de durée pour le conjoint survivant (texte en vigueur) -->
+
+## The minimum pension {#sec-ipsj-minimo}
+
+Since 2011, the IPS guarantees a minimum amount to every pension it pays, the [*haber mínimo jubilatorio*](#g-haber-minimo). Ley 4426/2011, passed by the Chamber of Deputies on 9 June 2011 and by the Senate on 25 August 2011, published in the Gaceta Oficial on [14 September 2011]{.insecable} (N° 178) [@ley4426_2011], introduced this floor. It is a break of its own in the history of IPS pensions: a new objective — a floor under the amount of every pension — that the general rules of 1992 did not contain. The law states its aim in its title: it "establece un haber mínimo jubilatorio y de pensiones para los asegurados del Instituto de Previsión Social".
+
+The mechanism has three elements. The minimum is 33 % of the legal minimum wage for miscellaneous unspecified activities, updated each year on the consumer price index published by the Central Bank of Paraguay (BCP) [@ley4426_2011, art. 1]. It applies to pensions already in payment as well as to new ones [@ley4426_2011, art. 2]. It cannot be combined with other IPS benefits whose amount already exceeds the minimum [@ley4426_2011, art. 3].
+
+No amendment to Ley 4426/2011 is identified here: the floor has kept its 2011 rule.
+
+{{< include _gen/ipsj-minimo-registre.md >}}
+
+<!-- TODO (documentaliste) nombre de pensions portées au minimum (IPS) -->
+
+## Expenditure {#sec-ipsj-rendement}
+
+What IPS pensions cost each year, how many pensioners receive them, and the balance between the contributions paid into the common pension fund and the pensions paid out of it, are not established here: no series of IPS pension expenditure or of the number of pensioners is presented in this edition. The chapter therefore gives no figure on the weight of the scheme.
+
+<!-- TODO (documentaliste) états financiers IPS (fonds commun de jubilaciones : cotisations, prestations, réserves), étude actuarielle si publiée → séries py-ips-jubilaciones-gasto, py-ips-jubilados ; monnaie constante ; bloc serie (fig-ipsj-gasto, réforme 2024 marquée) -->
+
+## Base législative {.unnumbered}
+
+{{< include _gen/ipsj-base-legislative.md >}}

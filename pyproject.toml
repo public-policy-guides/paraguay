@@ -1,0 +1,38 @@
+[project]
+name = "paraguay"
+version = "0.1.0"
+description = "Public Policy Guide — Paraguay (English and Spanish editions). Built on socle-socio-fiscal."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "socle-socio-fiscal",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+site = ["jupyter>=1.0", "pandas>=2.0", "tabulate>=0.9", "matplotlib>=3.7", "itables>=2.0", "pyyaml>=6.0"]
+
+[project.scripts]
+reperes-py-gaceta = "reperes_paraguay.gaceta:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/reperes_paraguay"]
+
+[tool.uv.sources]
+# Le cœur est un dépôt privé : on le tire par git (SSH).
+socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+# Le modèle OpenFisca du Paraguay (../../openfisca-paraguay) n'est PAS une dépendance du site :
+# ses barèmes et valeurs sont figés dans data/instantanes.yml (socle.instantanes), lu au rendu
+# SANS le modèle. Pour régénérer l'instantané après un changement du modèle :
+#   uv run --with-editable ../../openfisca-paraguay socle-instantanes \
+#       --module openfisca_paraguay:CountryTaxBenefitSystem \
+#       --demandes data/instantanes_demandes.yml --depuis-dispositifs dispositifs \
+#       --sortie data/instantanes.yml
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

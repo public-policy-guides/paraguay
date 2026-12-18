@@ -1,0 +1,93 @@
+# Manifeste de l'édition « es » (engendré par socle-amorcer, à relire).
+# Volumes : catalogue du socle (assets/plans/volumes-types.yml), rangés par compte
+# (gabarit sequence-comptes) ; titres et chapôs génériques, à réécrire pour le pays.
+# Titres non français : propositions du socle (formes tunisiennes pour l'arabe), à relire par un locuteur du pays.
+# Édition espagnole complète (volumes propres, non renvoyés à l'anglais) : ajout manuel au
+# sortir de socle-amorcer, qui ne crée les volumes que dans la langue principale.
+site:
+  titre: Guía de políticas públicas — Paraguay
+  sous_titre: Historia, textos, datos y análisis de las políticas públicas
+  auteur: ''
+  langue: es
+  langues:
+  - en
+  - es
+  langue_defaut: en
+  glossaire: ../glossaire.yml
+  glossaire_annexe: par_volume
+  couleur_principale: '#1b6b4f'
+  repo_url: https://github.com/public-policy-guides/paraguay
+  include_after_body:
+  - _glossaire.infobulles.html
+  bibliography:
+  - references.json
+  - ../references.json
+  objet: ''
+  gabarit_parties: sequence-comptes
+  comptes_vides: masquer
+  pages_generales:
+  - index
+parties:
+- titre: I. El marco
+  compte: cadre
+  resume: ''
+  volumes:
+  - slug: cadre
+    titre: El marco
+    resume: ''
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+- titre: II. Los ingresos del trabajo y de la actividad
+  compte: revenus_primaires
+  resume: ''
+  volumes:
+  - slug: marche_travail
+    titre: El mercado de trabajo
+    resume: ''
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+- titre: III. Impuestos, cotizaciones y prestaciones
+  compte: distribution_secondaire
+  resume: ''
+  volumes:
+  - slug: fiscalite
+    titre: La tributación
+    resume: 'El impuesto a la renta personal (IRP) y el impuesto al valor agregado (IVA) desde la
+      reforma de 2019 (Ley 6380/2019), con su historia desde 1991, sus tasas y umbrales, y el peso
+      del IVA en la recaudación tributaria.'
+    chapitres:
+    - index.qmd
+    - _irp.qmd
+    - _iva.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: cotisations_sociales
+    titre: Las cotizaciones sociales
+    resume: ''
+    chapitres:
+    - index.qmd
+    - _ips.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: retraites
+    titre: Las jubilaciones y pensiones
+    resume: ''
+    chapitres:
+    - index.qmd
+    - _ips.qmd
+    - _caja_fiscal.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: prestations_sociales
+    titre: Las prestaciones sociales
+    resume: ''
+    chapitres:
+    - index.qmd
+    - _pension_universal.qmd
+    - _tekopora.qmd
+    annexes:
+    - _glossaire.qmd

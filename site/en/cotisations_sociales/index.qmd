@@ -1,0 +1,52 @@
+# Overview {#sec-cotisations-sociales-presentation}
+
+This volume covers the [social insurance contributions](#g-aportes) paid to the
+[Social Insurance Institute](#g-ips) (*Instituto de Previsión Social*, IPS) by private-sector
+employees, who pay 9 % of the wage, and by their employers, who pay 14 % plus an additional 2.5 %
+— rates unchanged since the unified scheme of 1992 [@ley98_1992, art. 2; @ley7446_2024, art. 7].
+It also covers the contributions of domestic workers, who joined the general scheme in 2015
+[@ley5407_2015, arts. 18-20], of pensioners, and of voluntary affiliates. Contributions to the
+public-sector pension fund, the [Caja Fiscal](#g-caja-fiscal), are presented with its pensions, in
+the Pensions volume.
+
+| Contribution | Who pays | Rate on 1 January 2026 | Chapter |
+|---|---|---|---|
+| General scheme | Private-sector employees and domestic workers; their employers | 9 % (employee) + 14 % (employer) of the wage | @sec-ipsa-calcul |
+| Additional employer contribution | Employers of the general scheme | 2.5 % of the wage | @sec-ipsa-adicional |
+| Health contribution of pensioners | IPS pensioners | 6 % of the pension | @sec-ipsa-jubilados |
+| Voluntary affiliation | Independent workers, employers, persons working in the home | 13 % of a base of at least one minimum wage | @sec-ipsa-voluntarios |
+| Continuation of insurance | Former employees | 12.5 % of the average of the last 36 contributed wages | @sec-ipsa-voluntarios |
+
+: Social insurance contributions to the IPS, by payer, on 1 January 2026 {#tbl-cotisations-sociales-carte .striped}
+
+Source: [@ley98_1992, art. 2; @ley3404_2007, art. 1; @ley4933_2013, art. 5; @ley5407_2015, art. 20;
+@ley7446_2024, arts. 5 and 7-9].
+
+<!-- TODO (documentaliste) figure « What IPS contributions weigh » : recettes de cotisations de l'IPS (états financiers), en part des recettes publiques à périmètre dit puis du PIB par segment de base — aucune série relevée dans cette édition -->
+
+The volume has, so far, a single chapter.
+
+- [Social insurance contributions (IPS)](_ips.qmd) traces the contributions from the creation of
+  the IPS in 1943 to the unified scheme of 1992, explains how they are calculated and shared
+  between the pension fund, the sickness and maternity fund and administration, and presents the
+  two reforms that changed the general scheme: the entry of domestic workers in 2015 and the
+  return of the additional 2.5 % to the IPS from 2025. Three secondary contributions — the
+  additional 2.5 %, the health contribution of pensioners and voluntary affiliation — have their
+  own sections (@sec-ips-aportes).
+
+::: {.callout-note title="Conventions used in this volume"}
+
+Rates are expressed as a percentage of the wage, or of the pension for pensioners. The state of
+the law is given on 1 January 2026. Each law is cited by its number and year, with the article
+concerned; where a law is cited by its title only, the column "what the law seeks" quotes that
+title. The phase-in of the 2.5 % from 2025 to 2029 follows the literal wording of Ley 7446/2024.
+
+:::
+
+| Related subject | Where it is covered |
+|---|---|
+| IPS pensions (retirement, disability, survivors) | Pensions volume, [IPS pensions](../retraites/_ips.html#sec-ips-jubilaciones) |
+| Contributions and pensions of the public sector | Pensions volume, [Public-sector pensions (Caja Fiscal)](../retraites/_caja_fiscal.html#sec-caja-fiscal) |
+| Treatment of contributions in the personal income tax | Taxation volume, [Personal income tax (IRP)](../fiscalite/_irp.html#sec-irp-calcul) |
+
+: Subjects related to this volume and where they are covered {#tbl-cotisations-sociales-limitrophes .striped}

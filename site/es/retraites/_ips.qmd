@@ -1,0 +1,347 @@
+# Jubilaciones del IPS {#sec-ips-jubilaciones}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
+
+## En resumen {#sec-ipsj-vue-ensemble}
+
+El Instituto de Previsión Social ([IPS](#g-ips)) paga las jubilaciones contributivas del régimen
+general de seguridad social del Paraguay, que cubre a los empleados del sector privado. Estas
+jubilaciones — el [*haber jubilatorio*](#g-haber-jubilatorio) del trabajador retirado, y las
+jubilaciones por invalidez y de sobrevivientes — se pagan con el
+[*Fondo Común de Jubilaciones y Pensiones*](#g-fondo-comun-jubilaciones), la caja común de
+jubilaciones que recibe el 12,5 % de los salarios asegurados de los aportes de empleados y
+empleadores [@ley98_1992, art. 2 (art. 23 del Decreto-Ley 1860/50)]; esos aportes se describen en
+el volumen de aportes a la seguridad social ([Aportes al
+IPS](../cotisations_sociales/_ips.html#sec-ips-aportes)). Los funcionarios públicos, docentes,
+jueces, policía y fuerzas armadas pertenecen a un régimen separado, la Caja Fiscal (@sec-caja-fiscal).
+
+Al 1 de enero de 2026, el IPS paga a un trabajador que ha alcanzado los 60 años de edad con 25 años
+de aportes una jubilación ordinaria igual al 100 % de su salario promedio [@ley7446_2024, art. 2 a)].
+Lo que ha cambiado es el período sobre el que se toma ese promedio. Desde el
+[31 de diciembre de 2024](#r-ipsj-2024), el período de referencia se alarga de los últimos 36 meses
+a los últimos 120, a razón de un mes por cada mes de vigencia de la ley [@ley7446_2024, arts. 6 y
+12]. La jubilación pasa así a depender de los últimos diez años de una carrera en lugar de sus
+últimos tres.
+
+{{< include _gen/ipsj-vue-ensemble-reformes.md >}}
+
+El cuadro expone las rupturas en la historia de las jubilaciones del IPS en la medida en que las
+establecen los textos aquí identificados. El régimen general tiene dos: la unificación de las
+jubilaciones por la Ley 98/1992 en [1992](#r-ipsj-1992), que reescribió los artículos 59 a 62 del
+decreto-ley orgánico del instituto y fijó las edades, las tasas y el salario de referencia de 36
+meses que rigieron durante tres décadas [@ley98_1992, art. 2]; y la reforma de
+[2024](#r-ipsj-2024), la Ley 7446/2024, que alargó el salario de referencia, rediseñó la jubilación
+por invalidez y redefinió la jubilación proporcional [@ley7446_2024, arts. 1-3 y 6]. Ningún paso
+intermedio se eleva al cuadro. La tercera fila, la jubilación mínima de [2011](#r-ipsj-2011), es una
+ruptura propia — un objetivo nuevo, un piso bajo cada jubilación —, pero no es una reforma general
+del régimen, y tiene su propia sección (@sec-ipsj-minimo). Para ambas rupturas generales, la columna
+«qué busca la ley» solo puede citar el título de la ley: las exposiciones de motivos no están
+identificadas aquí.
+
+Cuatro puntos resumen las jubilaciones del IPS al 1 de enero de 2026.
+
+- **Una tasa de reemplazo plena a los 60.** Un trabajador asegurado de 60 años con 25 años de
+  aportes recibe el 100 % del salario de referencia; a los 55 con 30 años, el 80 %, que sube 4
+  puntos por cada año de edad más allá de 55 hasta los 59 [@ley7446_2024, art. 2 a) y b)]. Ambas
+  tasas datan de 1992 [@ley98_1992, art. 2 (art. 60)].
+- **Un salario de referencia que pasa de 36 a 120 meses.** El alargamiento avanza un mes por cada
+  mes de vigencia de la ley; los 36 meses más recientes se toman a su valor nominal y los meses
+  anteriores se revalorizan según el [índice de precios al consumidor](#g-ipc) [@ley7446_2024, art. 6]. La
+  ley no fija el mes desde el cual comienza el conteo. Contado desde enero de 2025, el período
+  alcanza 48 meses en enero de 2026 y 120 meses a comienzos de 2032 (36 + 84 meses); este
+  calendario es la lectura adoptada en esta guía, no una fecha fijada por ningún texto.
+- **Un piso de un tercio del salario mínimo.** Desde 2011, ninguna jubilación del IPS puede ser
+  inferior al 33 % del salario mínimo legal, actualizado cada año según los precios al consumidor
+  [@ley4426_2011, art. 1].
+- **Peso aún no medido.** El número de jubilados del IPS y el monto que la caja paga cada año no se
+  establecen aquí (@sec-ipsj-rendement).
+
+El capítulo presenta primero el régimen unificado de 1992 (@sec-ipsj-mise-en-place), explica luego
+quién recibe una jubilación por vejez y cómo se calcula (@sec-ipsj-calcul), describe la reforma de
+2024 (@sec-ipsj-reformes) y expone el estado del derecho al 1 de enero de 2026
+(@sec-ipsj-etat-du-droit). Siguen tres secciones sobre la jubilación por invalidez
+(@sec-ipsj-invalidez), la pensión de sobrevivientes (@sec-ipsj-sobrevivientes) y la jubilación
+mínima (@sec-ipsj-minimo); la última sección trata el gasto (@sec-ipsj-rendement).
+
+<!-- TODO (documentaliste) exposé des motifs de la Ley 7446 (Mensaje 180/2024) pour « ce que la loi cherche » -->
+
+## Orígenes: el régimen unificado de jubilaciones de 1992 {#sec-ipsj-mise-en-place}
+
+El IPS fue creado por el Decreto-Ley 17.071 del 18 de febrero de 1943 [@ley7446_2024, art. 1]; su
+carta orgánica es el Decreto-Ley 1860 del 1 de diciembre de 1950, aprobado por la Ley 375 de 1956
+[@ley98_1992, art. 2]. Las jubilaciones se organizaban entonces por estos textos y por leyes
+complementarias, entre ellas la Ley 430/1973 y la Ley 1286/1987 sobre jubilaciones complementarias,
+que se conocen aquí solo a través del título de la Ley 98/1992, que las modificó. Las reglas de
+jubilación vigentes antes de 1992 no están identificadas aquí; lo que la ley de 1992 tomó del
+régimen anterior, y lo que descartó, no puede por tanto afirmarse.
+
+<!-- RECHERCHE ley98-1992-gaceta : Gaceta de la Ley 98/1992 et textes antérieurs (DL 1860/50 original, Leyes 430/1973 et 1286/1987) (voir docs/notes/cotisations-retraites-note.md, § 10) -->
+
+La Ley 98/1992, publicada el [22 de diciembre de 1992]{.insecable} [@ley98_1992], enuncia su objeto
+en el título: «establece el régimen unificado de jubilaciones y pensiones» y modifica el Decreto-Ley
+1860/50. Qué exactamente unificó — qué regímenes de jubilación separados existían antes — lo dice
+ese título y nada más en los textos aquí identificados. Su artículo 2 reescribió, entre otros, los
+artículos 59 a 62 del decreto-ley, que definen las prestaciones.
+
+La [*jubilación ordinaria*](#g-jubilacion-ordinaria) se debía a los 60 años de edad con 25 años de
+aportes, al 100 % del promedio de los últimos 36 meses de salarios. La
+[*jubilación anticipada*](#g-jubilacion-anticipada) se abría a los 55 con 30 años de aportes, al
+80 % del mismo promedio, aumentado en 4 puntos por cada año de edad más allá de 55, hasta los 59
+[@ley98_1992, art. 2 (art. 60)]. La [*jubilación por invalidez*](#g-jubilacion-invalidez) era el
+50 % del salario de referencia más 1,5 puntos por cada 50 semanas de aportes más allá de 150
+semanas [@ley98_1992, art. 2 (art. 61)]. La pensión de sobrevivientes era el 60 % de la jubilación
+del fallecido [@ley98_1992, art. 2 (art. 62)]. La misma ley fijó las tasas de aporte — 9 % para el
+empleado, 14 % para el empleador — que todavía financian estas jubilaciones ([Aportes al
+IPS](../cotisations_sociales/_ips.html#sec-ips-aportes)).
+
+<!-- TODO (documentaliste) Ley 430/1973 et Ley 1286/1987 (pensions complémentaires) ; Gaceta 1992 -->
+
+## Quién recibe una jubilación del IPS, y cuánto {#sec-ipsj-calcul}
+
+Esta sección describe las jubilaciones por vejez — ordinaria, anticipada y proporcional — tal como
+se presentan al 1 de enero de 2026. Las jubilaciones por invalidez y de sobrevivientes tienen sus
+propias secciones (@sec-ipsj-invalidez, @sec-ipsj-sobrevivientes). Las condiciones y tasas las fija
+el artículo 2 de la Ley 7446/2024, el salario de referencia su artículo 6, y el piso la Ley
+4426/2011. Los principales parámetros, antes y después de 2024, son los siguientes.
+
+{{< include _gen/ipsj-calcul-tableau-valeurs.md >}}
+
+La jubilación resulta de cuatro pasos.
+
+1. **Condiciones de edad y aportes.** La jubilación ordinaria exige 60 años de edad y 25 años de
+   aportes a la caja común; la jubilación anticipada, 55 años y 30 años de aportes; la
+   [*jubilación proporcional*](#g-jubilacion-proporcional), 65 años, al menos 15 años de aportes
+   reconocidos, y el retiro de la actividad [@ley7446_2024, art. 2 a)-c)].
+2. **Salario de referencia.** La [*base reguladora*](#g-base-reguladora) es el promedio de los
+   salarios declarados y registrados durante los últimos $N$ meses previos al último aporte
+   [@ley7446_2024, art. 2 a)]. Los 36 meses más recientes se toman a su valor nominal; los meses
+   anteriores se revalorizan según el índice de precios al consumidor [@ley7446_2024, art. 6 b) y
+   c)]. $N$ sube de 36 a 120 a razón de un mes por cada mes de vigencia de la ley [@ley7446_2024,
+   art. 6]. Durante la transición, el asegurado puede pedir que se aplique el promedio completo de
+   120 meses [@ley7446_2024, art. 6 a)].
+3. **Tasa de reemplazo.** La [*tasa de sustitución*](#g-tasa-de-sustitucion) es del 100 % para la
+   jubilación ordinaria; del 80 % para la jubilación anticipada, más 4 puntos por cada año de edad
+   más allá de 55 hasta 59, de modo que alcanza el 96 % a los 59; y del 60 % para la jubilación
+   proporcional con 15 años de aportes, «proporcional al tiempo de aportes efectivamente
+   realizados» [@ley7446_2024, art. 2 a)-c)]. Cómo sube la tasa proporcional más allá de 15 años de
+   aportes no lo dice el texto de 2024.
+4. **Piso.** La jubilación no puede ser inferior al 33 % del salario mínimo legal ([SML](#g-sml))
+   para actividades diversas, un piso actualizado cada año según el índice de precios al
+   consumidor (@sec-ipsj-minimo) [@ley4426_2011, art. 1].
+
+<!-- TODO (documentaliste) règle de la retraite proportionnelle au-delà de 15 ans : Ley 4290/2011 (art. 59 du DL 1860/50) non lue ; ne rien écrire avant lecture -->
+
+::: {.callout-note title="Fórmula: la jubilación por vejez del IPS"}
+
+Sea $W_m$ el salario declarado para el mes $m$, contado hacia atrás desde el último aporte
+($m = 1$ el más reciente), $N$ el número de meses promediados, $\mathrm{IPC}_t$ el índice de precios
+al consumidor en el momento del cálculo y $\mathrm{IPC}_m$ su valor en el mes $m$, $\tau$ la tasa de
+reemplazo y $S$ el salario mínimo legal. La jubilación $P$ es
+
+$$
+P = \max\!\left( \tau(a, n) \cdot \frac{1}{N} \sum_{m=1}^{N} W_m \, I_m \;,\; 0.33 \cdot S \right),
+\qquad
+I_m = \begin{cases} 1 & m \le 36,\\ \mathrm{IPC}_t / \mathrm{IPC}_m & m > 36, \end{cases}
+$$
+
+donde $\tau(a, n)$ depende de la edad $a$ y de los años de aportes $n$: $\tau = 1$ para $a \ge 60$ y
+$n \ge 25$; $\tau = 0.80 + 0.04 \cdot (a - 55)$ para $55 \le a \le 59$ y $n \ge 30$; $\tau = 0.60$
+para $a \ge 65$ y $n = 15$ [@ley7446_2024, arts. 2 y 6; @ley4426_2011, art. 1]. El piso
+$0.33 \cdot S$ se actualiza según los precios al consumidor (@sec-ipsj-minimo).
+
+El número de meses promediados es $N(t) = \min(120,\ 36 + k)$, donde $k$ es el número de meses de
+vigencia de la ley en la fecha $t$ [@ley7446_2024, art. 6]. La regla — un mes por cada mes de
+vigencia — es de la ley; el mes desde el cual se cuenta $k$ no lo fija. Contado desde enero de 2025,
+$N$ es 48 en enero de 2026, 59 en diciembre de 2026, y alcanza 120 a comienzos de 2032; estos
+valores son la lectura adoptada en esta guía. Antes del 31 de diciembre de 2024, $N = 36$ y todos
+los meses se tomaban a su valor nominal [@ley98_1992, art. 2 (art. 60)].
+
+:::
+
+<!-- TODO (documentaliste) lecture IPS du comptage des 120 mois (portail c=466, NV) : point de départ officiel -->
+
+Tres rasgos de este cálculo merecen atención.
+
+- **El promedio de 120 meses ya existía para los afiliados voluntarios.** Desde 2013, los
+  trabajadores independientes, empleadores y otros que se afilian voluntariamente al IPS reciben
+  una jubilación igual al 100 % del promedio de sus últimos 120 meses de base de aporte
+  [@ley4933_2013]; la afiliación voluntaria se describe en el volumen de aportes a la seguridad
+  social ([Aportes al IPS](../cotisations_sociales/_ips.html#sec-ips-aportes)). La reforma de 2024
+  extiende al régimen general una regla aplicada primero a esa población.
+- **La tasa no sube con una carrera más larga.** Más allá de 25 años de aportes, la jubilación
+  ordinaria permanece en el 100 % del salario de referencia: un año adicional de aportes solo
+  cambia la jubilación a través de su efecto sobre el salario promedio [@ley7446_2024, art. 2 a)].
+- **Tratamiento tributario.** Si las jubilaciones contributivas del IPS están sujetas al impuesto a
+  la renta personal no está resuelto por los textos aquí identificados; el impuesto se describe en
+  el volumen de Fiscalidad ([IRP](../fiscalite/_irp.html#sec-irp-calcul)).
+
+La revalorización de las jubilaciones ya en pago, la jubilación máxima y las reglas para reconocer
+períodos de servicio anteriores no están establecidas por los textos aquí identificados.
+
+<!-- TODO (documentaliste) Ley 4290/2011 (retraite proportionnelle, art. 59) ; plafond « 300 jornales » (article ?) ; revalorisation des pensions en cours ; lecture IPS du comptage des 120 mois (portail c=466) -->
+
+## La reforma de 2024: de los últimos tres años a los últimos diez {#sec-ipsj-reformes}
+
+La reforma del [31 de diciembre de 2024](#r-ipsj-2024) es la única reforma general de las
+jubilaciones del IPS desde 1992. La Ley 7446/2024, sancionada por la Cámara de Diputados el 17 de
+diciembre de 2024 y por el Senado el 18 de diciembre, fue promulgada por el presidente Santiago Peña
+el [30 de diciembre de 2024]{.insecable} y publicada el mismo día en la Gaceta Oficial (N° 269);
+entró en vigencia al día siguiente [@ley7446_2024, art. 12]. Alarga el salario de referencia de 36 a
+120 meses, rediseña la jubilación por invalidez y redefine la jubilación proporcional.
+
+La ley enuncia su objeto solo a través de su título: «sustituyen, modifican e incorporan varias
+disposiciones del régimen legal del Instituto de Previsión Social» [@ley7446_2024]. La exposición de
+motivos del proyecto del Poder Ejecutivo no está identificada aquí, ni tampoco fuentes primarias
+sobre la situación de la caja de jubilaciones en ese momento; el contexto de la reforma no puede por
+tanto afirmarse. La misma ley reorganiza también el financiamiento del IPS, devolviéndole el
+adicional patronal del 2,5 % que cobraba para otros organismos ([Aportes al
+IPS](../cotisations_sociales/_ips.html#sec-ips-aportes)).
+
+<!-- TODO (documentaliste) contexte de 2024 : presse de l'époque seule (La Nación 30-12-2024 ; ABC 12-01-2025 et 13-05-2025 : « pilar de protección social », « inconsistencias »), NV — à remplacer par une source primaire (Mensaje 180/2024, IPS, MEF) -->
+
+La reforma cambia cuatro reglas.
+
+- **Salario de referencia.** El promedio de los últimos 36 meses da paso al promedio de los
+  últimos 120, alcanzado de manera progresiva a razón de un mes por mes de vigencia; los 36 meses
+  más recientes se mantienen a su valor nominal y los meses anteriores se revalorizan según el
+  índice de precios al consumidor [@ley98_1992, art. 2 (art. 60); @ley7446_2024, art. 6].
+- **Invalidez.** La tasa del 50 % más 1,5 puntos por cada 50 semanas de aportes más allá de 150
+  semanas pasa a ser el 50 % del promedio de los últimos 120 meses más 1,5 puntos por año de
+  aportes más allá de 3 años, hasta el 100 %; los accidentes y enfermedades laborales reciben su
+  propia escala (@sec-ipsj-invalidez) [@ley98_1992, art. 2 (art. 61); @ley7446_2024, art. 3].
+- **Jubilación proporcional.** Se define como una jubilación a los 65 años con al menos 15 años de
+  aportes, al 60 % para 15 años, proporcional a los aportes efectivamente realizados
+  [@ley7446_2024, art. 2 c)]. La regla que reemplaza no está identificada aquí.
+- **Personal de la empresa de electricidad.** La jubilación especial de los empleados de la
+  empresa nacional de electricidad ANDE — 42,5 % a los 60 con 15 años, más 1,5 puntos por año hasta
+  el 57,5 % — ahora se calcula sobre una base de 120 meses [@ley7446_2024, art. 4].
+
+Las edades y tasas de las jubilaciones ordinaria y anticipada no cambian (@tbl-ipsj-parametros).
+
+**Entre 1992 y 2024**, las reglas generales de la jubilación por vejez no cambiaron en los textos
+aquí identificados. Dos leyes las complementaron: la jubilación mínima de
+[2011](#r-ipsj-2011) (@sec-ipsj-minimo) y la afiliación voluntaria de 2013, que introdujo la base de
+120 meses para sus afiliados ([Aportes al IPS](../cotisations_sociales/_ips.html#sec-ips-aportes)).
+Una tercera, la Ley 4290/2011, modificó parcialmente el artículo 59 del Decreto-Ley 1860/50 y
+organizó el reconocimiento de períodos de servicio anteriores [@ley4290_2011]; su texto no está
+identificado aquí, y el registro lo enumera con esa reserva.
+
+{{< include _gen/ipsj-reformes-registre.md >}}
+
+<!-- TODO (documentaliste) Mensaje 180/2024 et sources primaires de l'époque (IPS, MEF : situation du fonds de pensions) -->
+
+## Las jubilaciones del IPS al 1 de enero de 2026 {#sec-ipsj-etat-du-droit}
+
+Al 1 de enero de 2026, el IPS paga la jubilación ordinaria a los 60 años con 25 años de aportes al
+100 % del salario de referencia, la jubilación anticipada desde los 55 con 30 años del 80 % al
+96 %, y la jubilación proporcional a los 65 con 15 años al 60 % [@ley7446_2024, art. 2]. El período
+de referencia se encuentra en curso de alargarse de 36 a 120 meses (@sec-ipsj-calcul)
+[@ley7446_2024, art. 6]. Ninguna jubilación es inferior al 33 % del salario mínimo legal
+[@ley4426_2011, art. 1]. No se identifica aquí ningún texto que modifique estas reglas después de la
+reforma de 2024.
+
+<!-- RECHERCHE ips-tabla-aportes-2025 : portail IPS (tabla de aportes, page c=466 sur le comptage des 120 mois) (voir docs/notes/cotisations-retraites-note.md, § 10) -->
+
+{{< include _gen/ipsj-etat-du-droit-etat-du-droit.md >}}
+
+{{< include _gen/ipsj-etat-du-droit-valeurs.md >}}
+
+El número de jubilados del IPS, por tipo de jubilación, y el monto promedio pagado no se establecen
+aquí. Las personas mayores que no reciben ninguna jubilación contributiva pueden tener derecho a la
+pensión no contributiva para personas mayores, descrita en el volumen de Prestaciones sociales
+([pensión universal para personas adultas mayores](../prestations_sociales/_pension_universal.html#sec-pension-universal)).
+
+<!-- TODO (documentaliste) annuaire statistique IPS : retraités et pensionnés par type, pension moyenne -->
+
+## Jubilaciones por invalidez {#sec-ipsj-invalidez}
+
+El IPS paga una jubilación por invalidez al trabajador asegurado que pierde toda o parte de su
+capacidad de trabajo. Creada en su forma actual por la Ley 98/1992 [@ley98_1992, art. 2 (art. 61)],
+fue rediseñada por la reforma de 2024 (@sec-ipsj-reformes), que distingue dos jubilaciones
+[@ley7446_2024, art. 3].
+
+- **Enfermedad común o accidente no laboral.** La jubilación es el 50 % del salario promedio de los
+  120 meses anteriores a la declaración de invalidez, aumentado en 1,5 puntos por cada año de
+  aportes más allá de 3 años, hasta el 100 %. Cuando la carrera es más corta que 120 meses, el
+  promedio se toma sobre los meses disponibles [@ley7446_2024, art. 3 a)].
+- **Accidente o enfermedad laboral.** La jubilación sigue una escala que cruza el grado de pérdida
+  de capacidad, del 30 % al 100 %, con cinco tramos de antigüedad [@ley7446_2024, art. 3 b)]. Para
+  una pérdida total de capacidad, es la siguiente.
+
+| Antigüedad<br>(años de aportes) | 3-5 | 6-9 | 10-14 | 15-19 | 20 o más |
+|---|---:|---:|---:|---:|---:|
+| Jubilación para una pérdida de capacidad del 100 %<br>(% de la remuneración promedio) | 75 | 79,5 | 85,5 | 93 | 100 |
+
+: Jubilación del IPS por invalidez por accidente o enfermedad laboral, pérdida total de capacidad,
+desde el 31 de diciembre de 2024 (% de la remuneración promedio) {#tbl-ipsj-invalidez-at}
+
+Fuente: [@ley7446_2024, art. 3 b)].
+
+La escala de la ley fija también tasas para pérdidas parciales de capacidad entre el 30 % y el
+100 %, que no se reproducen aquí. Las condiciones en que se reconoce la invalidez las fija el
+artículo 54 del Decreto-Ley 1860/50, cuyo texto no está identificado aquí.
+
+La regla ha tenido dos estados. De 1992 a 2024, la jubilación era el 50 % del salario de referencia
+más 1,5 puntos por cada 50 semanas de aportes más allá de 150 semanas, sobre el salario de
+referencia de 36 meses de la jubilación por vejez [@ley98_1992, art. 2 (art. 61)]. Desde el
+[31 de diciembre de 2024](#r-ipsj-2024), el incremento se cuenta por año más allá de tres, sobre un
+promedio de 120 meses [@ley7446_2024, art. 3].
+
+{{< include _gen/ipsj-invalidez-registre.md >}}
+
+<!-- TODO (documentaliste) art. 54 du DL 1860/50 (conditions) ; (données) saisir la grille art. 3 b) comme paramètre barème pour un bloc tableau_valeurs -->
+
+## Pensiones de sobrevivientes {#sec-ipsj-sobrevivientes}
+
+Cuando fallece un asegurado, el IPS paga una [pensión de sobrevivientes](#g-pension-sobrevivientes) a los familiares que designa
+la ley. Su regla data de la Ley 98/1992; el régimen que reemplazó no está identificado aquí. La
+pensión es el 60 % de la jubilación que recibía o a la que tenía derecho el fallecido, pagada a los
+sobrevivientes en un orden excluyente de beneficiarios — cada categoría excluye a las siguientes. Se
+debe si el fallecido era jubilado, tenía derecho a una jubilación, o tenía al menos 750 semanas de
+aportes [@ley98_1992, art. 2 (art. 62)].
+
+Las condiciones de edad que se aplican al cónyuge sobreviviente y cualquier pago único en lugar de
+una pensión no están establecidas por los textos aquí identificados. La reforma de 2024 no modifica
+el artículo 62: su regla ha permanecido sin cambios desde 1992 en los textos aquí identificados.
+
+{{< include _gen/ipsj-sobrevivientes-registre.md >}}
+
+<!-- TODO (documentaliste) règles d'âge et de durée pour le conjoint survivant (texte en vigueur) -->
+
+## La jubilación mínima {#sec-ipsj-minimo}
+
+Desde 2011, el IPS garantiza un monto mínimo a cada jubilación que paga, el
+[*haber mínimo jubilatorio*](#g-haber-minimo). La Ley 4426/2011, sancionada por la Cámara de
+Diputados el 9 de junio de 2011 y por el Senado el 25 de agosto de 2011, publicada en la Gaceta
+Oficial el [14 de septiembre de 2011]{.insecable} (N° 178) [@ley4426_2011], introdujo este piso. Es
+una ruptura propia en la historia de las jubilaciones del IPS: un objetivo nuevo — un piso bajo el
+monto de cada jubilación — que las reglas generales de 1992 no contenían. La ley enuncia su objeto
+en el título: «establece un haber mínimo jubilatorio y de pensiones para los asegurados del
+Instituto de Previsión Social».
+
+El mecanismo tiene tres elementos. El mínimo es el 33 % del salario mínimo legal para actividades
+diversas no especificadas, actualizado cada año según el índice de precios al consumidor publicado
+por el Banco Central del Paraguay (BCP) [@ley4426_2011, art. 1]. Se aplica tanto a las jubilaciones
+ya en pago como a las nuevas [@ley4426_2011, art. 2]. No se puede combinar con otras prestaciones
+del IPS cuyo monto ya supera el mínimo [@ley4426_2011, art. 3].
+
+No se identifica aquí ninguna modificación de la Ley 4426/2011: el piso ha conservado su regla de
+2011.
+
+{{< include _gen/ipsj-minimo-registre.md >}}
+
+<!-- TODO (documentaliste) nombre de pensions portées au minimum (IPS) -->
+
+## Gasto {#sec-ipsj-rendement}
+
+Lo que cuestan cada año las jubilaciones del IPS, cuántos jubilados las reciben, y el equilibrio
+entre los aportes que ingresan a la caja común de jubilaciones y las jubilaciones que de ella se
+pagan, no se establecen aquí: ninguna serie de gasto en jubilaciones del IPS ni del número de
+jubilados se presenta en esta edición. El capítulo no da por tanto ninguna cifra sobre el peso del
+régimen.
+
+<!-- TODO (documentaliste) états financiers IPS (fonds commun de jubilaciones : cotisations, prestations, réserves), étude actuarielle si publiée → séries py-ips-jubilaciones-gasto, py-ips-jubilados ; monnaie constante ; bloc serie (fig-ipsj-gasto, réforme 2024 marquée) -->
+
+## Base legislativa {.unnumbered}
+
+{{< include _gen/ipsj-base-legislative.md >}}

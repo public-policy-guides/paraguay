@@ -1,0 +1,150 @@
+# Tekoporã: conditional cash transfers {#sec-tekopora}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
+
+## Overview {#sec-tek-vue-ensemble}
+
+[Tekoporã](#g-tekopora), known in its present form as Tekoporã Mbarete, is Paraguay's programme of [conditional cash transfers](#g-tmc) (*transferencias monetarias condicionadas*, TMC) to families in poverty and extreme poverty. Its legal basis is Ley 4087/2011, which regulates direct cash subsidies to poor and extremely poor persons [@ley4087_2011, art. 1] and makes them conditional on [*corresponsabilidades*](#g-corresponsabilidades), commitments of the family on schooling, vaccination and health checks [@ley4087_2011, art. 4]. The programme is run by the Ministry of Social Development ([MDS](#g-mds)). According to the programme page of the MDS, a family receives a [*bono alimentario*](#g-bono-alimentario), a fixed food allowance, and an amount for each eligible member, within limits on their number, paid every two months [@mds_tekopora].
+
+{{< include _gen/tek-vue-ensemble-reformes.md >}}
+
+The table has a single line, because the law of [2011](#r-tek-2011) is the only text of the lineage read here. The programme is older than its law: the database of non-contributory social-protection programmes of the Economic Commission for Latin America and the Caribbean (CEPAL) records it as running since 2005 [@cepal_bpsnc_tekopora]. The texts that governed it before 2011, the 2018 change of ministry and the 2024 operating manual appear, flagged as such, in the register of texts in @sec-tek-reformes. The column "what the law seeks" quotes the title of the law; its explanatory memorandum is not identified here.
+
+Three points summarise the programme on 1 January 2026.
+
+- **The amount depends on the composition of the family.** To the food allowance are added [G 50,000 for each child](#g-bono-familiar) or adolescent up to four, for one pregnant woman, one older adult and one person with a mild disability, and G 187,500 for each person with a severe disability, up to two, according to the MDS [@mds_tekopora] (@sec-tek-calcul).
+- **What households declare receiving.** In 2025, households receiving Tekoporã declared G 226,000 a month from it on average, and the programme made up 1.9 % of the income of the poorest fifth of households, according to the national household survey (@sec-tek-chiffres-ephc) [@ine_pobreza_monetaria_2025, pp. 20-21].
+- **Families covered and cost.** No primary administrative or budgetary series is published in this edition (@sec-tek-chiffres).
+
+The chapter first sets out how the programme came under a law in 2011 (@sec-tek-mise-en-place), then explains who receives the transfer and how much (@sec-tek-calcul), presents the steps since 2011 (@sec-tek-reformes), states the programme on 1 January 2026 (@sec-tek-etat-du-droit), describes the single amount paid to Indigenous families (@sec-tek-indigena), and closes on what the transfer weighs in household income (@sec-tek-chiffres).
+
+## Origins: a programme before its law, 2005-2011 {#sec-tek-mise-en-place}
+
+Tekoporã existed as a programme before it had a law. CEPAL dates its start to 2005 [@cepal_bpsnc_tekopora], and CEPAL cites a Decreto 1928/2009 as its regulatory basis before 2011 [@cepal_bpsnc_tekopora]. That decree, and any earlier text that created the programme, are not identified here; the chapter therefore does not describe the programme as it ran before 2011.
+
+<!-- TODO (documentaliste) Decreto 1928/2009 et date de création du programme (2005 ?) ; Ley 4087 arts. 8 et suivants -->
+
+Ley 4087/2011, "De regulación de transferencias monetarias condicionadas", promulgated on 20 May 2011 and published in the Gaceta Oficial n° 97 of [23 May 2011]{.insecable}, gives these transfers a legal framework [@ley4087_2011]. Its first articles define the instrument and its conditions.
+
+- **Object.** The State grants direct subsidies in cash to persons in poverty and extreme poverty [@ley4087_2011, art. 1].
+- **Conditions.** The beneficiary family commits to the school attendance of its children, the vaccination of children under 15, prenatal care, and annual medical check-ups, and signs an act of commitment [@ley4087_2011, art. 4].
+- **Purpose of the money.** The transfers are intended for food and clothing [@ley4087_2011, art. 6].
+- **Register.** The law provides for a register of beneficiaries [@ley4087_2011, art. 7].
+
+The programme has since changed ministry: in 2018 the Social Action Secretariat (SAS), which ran it, was raised to ministerial rank as the Ministry of Social Development [@ley6137_2018].
+
+## Who receives Tekoporã, and how much {#sec-tek-calcul}
+
+This section describes the general scale of Tekoporã, as published by the MDS. Indigenous families receive a single amount, described in @sec-tek-indigena. The amounts are the following.
+
+{{< include _gen/tek-calcul-valeurs.md >}}
+
+Note: amounts as published by the MDS, consulted on 18 December 2026; the date from which they apply is not established. The "Since" column gives the reference date of the chapter, not a legal date of effect [@mds_tekopora].
+
+<!-- RECHERCHE PREST-TEK-MANUAL : Manual Operativo (Res. MDS 433/2024) et texte du relèvement des montants (date d'effet, plafond par famille, durée, périodicité, ciblage) (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
+
+The transfer a family receives results from four steps.
+
+1. **Eligibility.** The family must be in poverty or extreme poverty [@ley4087_2011, art. 1]. The instrument by which the MDS identifies these families is set out in the operating manual of the programme, approved by Resolución MDS 433/2024 [@mds_res433_2024], whose content is not identified here.
+2. **Commitment and conditions.** The family signs an act of commitment and fulfils the conditions on schooling, vaccination, prenatal care and annual check-ups [@ley4087_2011, art. 4].
+3. **Amount.** The transfer is the food allowance plus the sum of the amounts for each eligible member, within the limits on their number [@mds_tekopora].
+4. **Payment.** The MDS states that the transfer is paid every two months ("forma bimensual") [@mds_tekopora].
+
+::: {.callout-note title="Formula: the Tekoporã transfer (general scale)"}
+
+Let $T$ be the transfer of a family, $B$ the food allowance, $a$ the amount per participant, $n_p$ the number of participants, $h$ the amount per person with a severe disability and $n_h$ the number of such persons. Then
+
+$$
+T = B + a \cdot n_p + h \cdot n_h,
+$$
+
+where $n_p$ counts at most four children or adolescents aged 0 to 18, one pregnant woman, one older adult and one person with a mild disability ($n_p \leq 7$), and $n_h \leq 2$.
+
+Values as published by the MDS, consulted on 18 December 2026: $B$ = G 112,500, $a$ = G 50,000, $h$ = G 187,500 [@mds_tekopora]. The date from which these values apply is not established. On this scale, the largest transfer is $112{,}500 + 7 \times 50{,}000 + 2 \times 187{,}500$ = G 887,500. Whether these amounts are monthly amounts or amounts per two-monthly payment, and whether a ceiling per family applies, is not established by the texts identified here.
+
+:::
+
+<!-- TODO (documentaliste) mensuel ou par paiement bimestriel ; plafond par famille (« 500 000 » cité par la presse, absent de la page MDS : ne pas l'écrire avant lecture du manuel) -->
+
+Three features follow from this scale.
+
+- **A uniform rise of 25 %.** CEPAL records, for 2020, G 90,000 for the food allowance, G 40,000 per participant, G 150,000 per person with a severe disability and G 225,000 for Indigenous families [@cepal_bpsnc_tekopora]. Each amount published by the MDS is 1.25 times its 2020 value [@mds_tekopora]. The text that set this rise, and its date, are not identified here.
+- **A transfer that grows with the family, within limits.** Beyond four children, an additional child brings nothing more; a second severely disabled member does, a third does not [@mds_tekopora].
+- **A limited stay.** CEPAL records a maximum stay in the programme of six years, extendable to ten, and a limit of four participants per household [@cepal_bpsnc_tekopora]; the operating manual that would set these rules on 1 January 2026 is not read here.
+
+<!-- TODO (documentaliste) durée de permanence (CEPAL : 6 ans, jusqu'à 10) et nombre de participants à confirmer dans le manuel (Res. MDS 433/2024) ; Índice de Calidad de Vida (ancre icv) à n'écrire qu'après lecture -->
+
+{{< include _gen/tek-calcul-registre.md >}}
+
+<!-- TODO (documentaliste) Res. MDS 433/2024 (manuel opératoire, OCR) : plafond par famille, durée, périodicité, ciblage ; texte de la hausse de 25 % de 2023 (décret ou résolution) — sans lui, aucune date d'effet au dispositif ; fiche PREST-TEK-MANUAL -->
+
+<!-- TODO (rédacteur) tableau des montants : quand le texte de 2023 sera lu, remplacer le bloc « valeurs » par un tableau_valeurs (2020 → 2023) engendré du dispositif ; jusque-là, le tableau 2020 / actuel de la note n'entre pas en tableau fait main -->
+
+## Main steps since 2011 {#sec-tek-reformes}
+
+Tekoporã has been governed by the same law since [2011](#r-tek-2011). No text identified here amends Ley 4087/2011; the steps since then concern the ministry in charge, the amounts and the operating rules.
+
+What the law of 2011 seeks is stated, in its own words, by its title: "De regulación de transferencias monetarias condicionadas". Beyond the title, its purpose is not stated in the texts identified here, and the context of its adoption is not documented in this edition. With it, a programme that had run without a law since 2005 [@cepal_bpsnc_tekopora] became a set of cash transfers regulated by law, with conditions [@ley4087_2011, art. 4] and a register of beneficiaries [@ley4087_2011, art. 7]. The rules that applied before 2011 are not described here (@sec-tek-mise-en-place).
+
+<!-- TODO (documentaliste) contexte de 2011 : sources de l'époque (presse, SAS, exposé des motifs de la Ley 4087) ; Decreto 1928/2009 pour l'« avant » -->
+
+**Between 2011 and 2026**, three steps are established. In 2018, Ley 6137/2018 raised the Social Action Secretariat to ministerial rank as the Ministry of Social Development, which has run the programme since [@ley6137_2018]. At a date not established here, the amounts were raised uniformly by 25 % over their 2020 level (@sec-tek-calcul), reaching the [amounts published by the MDS](#r-tek-mds-2026) [@mds_tekopora; @cepal_bpsnc_tekopora]. In 2024, Resolución MDS 433/2024 approved a new operating manual of the programme, repealing the resolution of 2016 [@mds_res433_2024]. The register below lists these texts date by date.
+
+<!-- TODO (documentaliste) Leyes 5189/2014, 5282/2014, 7089/2023 (objet, lien avec Tekoporã) — citées par le MDS comme « normativa » -->
+
+{{< include _gen/tek-reformes-registre.md >}}
+
+## Tekoporã on 1 January 2026 {#sec-tek-etat-du-droit}
+
+On 1 January 2026, Tekoporã rests on Ley 4087/2011, which sets its object and its conditions [@ley4087_2011, arts. 1-7], and on the operating manual approved in 2024 [@mds_res433_2024]. The amounts that the MDS publishes — consulted on 18 December 2026, with no established date of effect — are a food allowance of G 112,500 per family, G 50,000 per participant and G 187,500 per person with a severe disability, and a single amount of G 281,250 for Indigenous families [@mds_tekopora].
+
+{{< include _gen/tek-etat-du-droit-etat-du-droit.md >}}
+
+The number of families covered on 1 January 2026 is not published in this edition: no primary administrative series of the MDS is read here. The population in poverty, which the programme targets, is measured by the household survey of the National Institute of Statistics and is the subject of a chapter of the volume on the framework.
+
+<!-- TODO (documentaliste) familles et personnes couvertes, MDS primaire (transparence) ou CEPAL bpsnc (Excel), série longue ; Agencia IP (≈ 197 000 familles, mars 2025, « selon les données officielles du MDS », V-secondaire) : clé absente, à n'écrire que si la revue admet ce relais -->
+
+## Indigenous families {#sec-tek-indigena}
+
+Indigenous families receive, instead of the per-participant scale, a [single amount](#r-tek-mds-2026-indigena) of G 281,250, according to the programme page of the MDS consulted on 18 December 2026 [@mds_tekopora]. The text that created this regime, and its date, are not identified here.
+
+The mechanism is a flat amount per family: it does not vary with the number of children, older adults or persons with a disability [@mds_tekopora]. The conditions specific to Indigenous families are set out in the operating manual [@mds_res433_2024], whose content is not identified here.
+
+The amount has followed the general scale. CEPAL records G 225,000 for 2020 [@cepal_bpsnc_tekopora]; the amount published by the MDS is 1.25 times that value, the same ratio as the other components (@sec-tek-calcul).
+
+{{< include _gen/tek-indigena-registre.md >}}
+
+## Cost, families covered and weight in household income {#sec-tek-chiffres}
+
+Three families of figures could measure Tekoporã: the budget, which says what it costs; the administrative records of the MDS, which say how many families are paid; and the household survey of the INE, which says what the transfer weighs in household income. Only the last is published in this edition: in 2025, Tekoporã made up 0.2 % of the total income of households and 1.9 % of the income of the poorest fifth, and receiving households declared G 226,000 a month from it on average [@ine_pobreza_monetaria_2025, pp. 20-21]. These families are not mixed. In particular, the amount declared in the survey is not comparable with the administrative scale: it is a monthly amount declared by households, whereas the MDS pays every two months amounts that depend on the composition of each family.
+
+### In the budget {#sec-tek-chiffres-budget}
+
+The cost of Tekoporã is not published in this edition: no budgetary series of the Ministry of Economy and Finance, and no expenditure series of CEPAL, is read here.
+
+<!-- RECHERCHE PREST-MEF-1 : dépenses de la pension (PAM) et de Tekoporã dans le PGN 2024-2026, famille budgétaire (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
+<!-- TODO (documentaliste) MEF (PGN, IFP) et CEPAL bpsnc : dépense annuelle Tekoporã, série longue, monnaie courante et constante -->
+
+### In household income (INE household survey) {#sec-tek-chiffres-ephc}
+
+The figures below come from the annual Permanent Household Survey (EPHC) of the INE, an official statistical survey. Its reference population excludes the departments of Boquerón and Alto Paraguay, Indigenous communities, collective dwellings and live-in domestic employees [@ine_pobreza_monetaria_2025, pp. 15-17]; the households of Indigenous communities, to which a specific amount applies (@sec-tek-indigena), are therefore outside its scope.
+
+In 2025, the income households declare from Tekoporã made up 0.2 % of the total income of households and 1.9 % of the income of the poorest fifth; households receiving it declared G 226,000 a month on average (@tbl-tek-ingreso-ephc) [@ine_pobreza_monetaria_2025, pp. 20-21]. The transfer is targeted on the poor: its weight in the income of the poorest fifth is roughly nine to ten times its weight in the income of all households.
+
+| Indicator | Value |
+|---|---:|
+| Share of Tekoporã in the total income of all households<br>(%) | 0.2 |
+| Share of Tekoporã in the total income of the poorest fifth<br>(%) | 1.9 |
+| Average amount declared by receiving households<br>(guaraníes a month) | 226,000 |
+
+: Tekoporã in household income, Paraguay, 2025 {#tbl-tek-ingreso-ephc .striped}
+
+Source: Instituto Nacional de Estadística, *Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025*, cuadros 4 and 5 [@ine_pobreza_monetaria_2025, pp. 20-21].
+
+Note: official statistical survey (EPHC 2025), income declared by households, current guaraníes. Reference population: excluding Boquerón, Alto Paraguay, Indigenous communities, collective dwellings and live-in domestic employees. The average amount is not comparable with the administrative scale of @sec-tek-calcul.
+
+<!-- TODO (données) série des parts de Tekoporã (total, Q1) 2022-2025 si l'INE publie les années antérieures de la nouvelle série ; renvoi au chapitre « Monetary poverty » du volume cadre une fois créé (arbitrage B, fiche prestations § 7) -->
+
+## Base législative {.unnumbered}
+
+{{< include _gen/tek-base-legislative.md >}}

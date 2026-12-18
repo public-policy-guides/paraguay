@@ -1,0 +1,91 @@
+# Manifeste de l'édition « en » (engendré par socle-amorcer, à relire).
+# Volumes : catalogue du socle (assets/plans/volumes-types.yml), rangés par compte
+# (gabarit sequence-comptes) ; titres et chapôs génériques, à réécrire pour le pays.
+# Titres non français : propositions du socle (formes tunisiennes pour l'arabe), à relire par un locuteur du pays.
+site:
+  titre: Public Policy Guide — Paraguay
+  sous_titre: History, texts, data and analysis of public policy
+  auteur: ''
+  langue: en
+  langues:
+  - en
+  - es
+  langue_defaut: en
+  glossaire: ../glossaire.yml
+  glossaire_annexe: par_volume
+  couleur_principale: '#1b6b4f'
+  repo_url: https://github.com/public-policy-guides/paraguay
+  include_after_body:
+  - _glossaire.infobulles.html
+  bibliography:
+  - references.json
+  - ../references.json
+  objet: ''
+  gabarit_parties: sequence-comptes
+  comptes_vides: masquer
+  pages_generales:
+  - index
+parties:
+- titre: I. The framework
+  compte: cadre
+  resume: ''
+  volumes:
+  - slug: cadre
+    titre: The framework
+    resume: ''
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+- titre: II. Income from work and activity
+  compte: revenus_primaires
+  resume: ''
+  volumes:
+  - slug: marche_travail
+    titre: The labour market
+    resume: ''
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+- titre: III. Taxes, contributions and benefits
+  compte: distribution_secondaire
+  resume: ''
+  volumes:
+  - slug: fiscalite
+    titre: Taxation
+    resume: 'The personal income tax (IRP) and the value added tax (IVA) since the 2019 reform
+      (Ley 6380/2019), with their history since 1991, their rates and thresholds, and the weight
+      of the IVA in tax revenue.'
+    chapitres:
+    - index.qmd
+    - _irp.qmd
+    - _iva.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: cotisations_sociales
+    titre: Social contributions
+    resume: ''
+    chapitres:
+    - index.qmd
+    - _ips.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: retraites
+    titre: Pensions
+    resume: ''
+    chapitres:
+    - index.qmd
+    - _ips.qmd
+    - _caja_fiscal.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: prestations_sociales
+    titre: Social benefits
+    resume: ''
+    chapitres:
+    - index.qmd
+    - _pension_universal.qmd
+    - _tekopora.qmd
+    annexes:
+    - _glossaire.qmd

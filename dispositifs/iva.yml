@@ -1,0 +1,324 @@
+# Dispositif « IVA — Impuesto al Valor Agregado » (Paraguay) — étapes datées et textes.
+# Validé par socle.dispositif ; alimente la chronologie ET la base législative du chapitre IVA.
+# Régimes : general (mécanisme débit-crédit) ; tasa_reducida ; exoneraciones ;
+#           servicios_personales ; digitales.
+# statut : verifie | annonce | a_reconstituer, d'après docs/notes/fiscalite-iva-note.md
+# (V / V-secondaire → verifie avec mention du relais / NV).
+# Plan du chapitre : docs/notes/fiscalite-iva-plan.yml. Ids repris de la maquette /tmp/plantest/dispositifs/iva.yml.
+
+langue_origine: en  # champs saisis en anglais (socle gen-es) ; es par traductions
+id: iva
+titre: Impuesto al Valor Agregado (IVA)
+etapes:
+  - periode: "1992"
+    id: iva-1992
+    nature: >
+      Creation of the value added tax ("Créase un impuesto que se denominará Impuesto al Valor
+      Agregado", art. 77), replacing the 1952 production tax and other decree-laws abrogated by
+      the same reform. Initial rate of 8 %, to rise to 10 % once the tax on acts and documents
+      (impuesto a los Actos y Documentos) was repealed under art. 128; the effective date of that
+      rate change has not been established in this pass.
+    date_effet: "1992-01-11"
+    portee: rupture
+    statut: verifie
+    regime: general
+    ce_que_cherche: "Que establece el nuevo régimen tributario"
+    avant: "production tax under Decreto-Ley N° 5/1952 and related decree-laws (contents not read)"
+    apres: "a general value added tax, Ley 125/1991, Libro III, Título 1, arts. 77-96, rate of 8 % rising to 10 % on repeal of the tax on acts and documents"
+    traductions:
+      es:
+        periode: "1992"
+        nature: >
+          Creación del impuesto al valor agregado («Créase un impuesto que se denominará Impuesto
+          al Valor Agregado», art. 77), en reemplazo del impuesto a la producción de 1952 y de
+          otros decretos-leyes derogados por la misma reforma. Tasa inicial del 8 %, que subiría
+          al 10 % una vez derogado el impuesto a los Actos y Documentos en virtud del art. 128; la
+          fecha efectiva de ese cambio de tasa no ha sido establecida en esta pasada.
+        avant: >-
+          impuesto a la producción bajo el Decreto-Ley N° 5/1952 y decretos-leyes conexos
+          (contenido no leído)
+        apres: >-
+          un impuesto al valor agregado general, Ley 125/1991, Libro III, Título 1, arts. 77-96,
+          tasa del 8 % que sube al 10 % al derogarse el impuesto a los Actos y Documentos
+    textes:
+      - titre: Ley N° 125 Que establece el nuevo régimen tributario
+        article: Libro III, Título 1, arts. 77-96 (IVA) ; art. 253 (vigencia)
+        url: https://www.bacn.gov.py/leyes-paraguayas/2345/ley-n-125-establece-el-nuevo-regimen-tributario
+
+  - periode: "2004"
+    id: iva-2004
+    nature: >
+      Introduction of a reduced rate of 5 % (new art. 91 of Ley 125/1991): rental and sale of real
+      property; "up to 5 %" on a list of basic foodstuffs (rice, pasta, yerba mate, vegetable oil,
+      milk, eggs, flour, iodised salt); interest and commissions on loans; pharmaceutical products;
+      10 % kept as the general rate ("para todos los demás casos"). The executive branch was
+      empowered to raise the interest and pharmaceutical rates by one point per year, up to 10 %,
+      after two years.
+    date_effet: "2004-07-05"
+    portee: rupture
+    statut: verifie
+    regime: tasa_reducida
+    ce_que_cherche: "De reordenamiento administrativo y de adecuación fiscal"
+    avant: "single general rate of 8 %/10 % (Ley 125/1991, original art. 91)"
+    apres: "two-rate structure: 5 % reduced rate on a defined list of goods and operations (real property, basic foodstuffs, loan interest, pharmaceuticals), 10 % general rate kept for everything else"
+    traductions:
+      es:
+        periode: "2004"
+        nature: >
+          Introducción de una tasa reducida del 5 % (nuevo art. 91 de la Ley 125/1991): alquiler y
+          venta de inmuebles; «hasta el 5 %» sobre una lista de productos alimenticios básicos
+          (arroz, fideos, yerba mate, aceite vegetal, leche, huevos, harina, sal yodada); intereses
+          y comisiones de préstamos; productos farmacéuticos; se mantiene el 10 % como tasa
+          general («para todos los demás casos»). Se facultó al Poder Ejecutivo a elevar las tasas
+          de intereses y productos farmacéuticos en un punto por año, hasta el 10 %, después de
+          dos años.
+        avant: "tasa general única del 8 %/10 % (Ley 125/1991, art. 91 original)"
+        apres: >-
+          estructura de dos tasas: tasa reducida del 5 % sobre una lista definida de bienes y
+          operaciones (inmuebles, productos alimenticios básicos, intereses de préstamos,
+          productos farmacéuticos), tasa general del 10 % mantenida para todo lo demás
+    textes:
+      - titre: Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal
+        article: art. 6 (nuevo art. 91 de la Ley N° 125/1991)
+        url: https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/
+        lecture: texte lu sur relais non officiel (paraguay.justia.com) ; comparaison officieuse MEF
+
+  - periode: "2020"
+    id: iva-2020
+    nature: >
+      Full re-enactment of the IVA within the 2019 tax-modernisation law (Ley 6380/2019, Libro II,
+      Título I, arts. 80-106), repealing Libro III of Ley 125/1991 and Capítulo III of Ley
+      2421/2004 (art. 153), in force from 1 January 2020. Keeps the 10 %/5 % architecture but
+      extends the 5 % list (agricultural, horticultural, fruit and livestock products; housing
+      rental) and removes the reduced rate on loan interest and commissions; taxes the sale of
+      real property on a presumed base of 30 % of the transaction value (art. 85.3); brings
+      digital services supplied from abroad into the tax (arts. 81.2.i, 84.5, 97).
+    date_effet: "2020-01-01"
+    portee: rupture
+    statut: verifie
+    regime: general
+    ce_que_cherche: "De modernización y simplificación del sistema tributario nacional"
+    avant: "2004 architecture: general rate 10 %, reduced rate 5 % on real property, basic foodstuffs, loan interest and commissions, pharmaceuticals"
+    apres: "same two-rate architecture, extended 5 % list (agricultural, horticultural, fruit and livestock products, housing rental), interest and commissions moved out of the 5 % list, real property sales taxed on 30 % of the transaction value, digital services from abroad taxed, executive branch empowered to set intermediate rates between 5 % and 10 % for several categories"
+    traductions:
+      es:
+        periode: "2020"
+        nature: >
+          Nueva promulgación integral del IVA dentro de la ley de modernización tributaria de 2019
+          (Ley 6380/2019, Libro II, Título I, arts. 80-106), que deroga el Libro III de la Ley
+          125/1991 y el Capítulo III de la Ley 2421/2004 (art. 153), en vigencia desde el 1 de
+          enero de 2020. Mantiene la arquitectura 10 %/5 % pero amplía la lista del 5 % (productos
+          agrícolas, hortícolas, frutícolas y ganaderos; alquiler de vivienda) y suprime la tasa
+          reducida sobre intereses y comisiones de préstamos; grava la venta de inmuebles sobre
+          una base presunta del 30 % del valor de la operación (art. 85.3); incorpora al impuesto
+          los servicios digitales prestados desde el exterior (arts. 81.2.i, 84.5, 97).
+        avant: >-
+          arquitectura de 2004: tasa general del 10 %, tasa reducida del 5 % sobre inmuebles,
+          productos alimenticios básicos, intereses y comisiones de préstamos, productos
+          farmacéuticos
+        apres: >-
+          misma arquitectura de dos tasas, lista del 5 % ampliada (productos agrícolas,
+          hortícolas, frutícolas y ganaderos, alquiler de vivienda), intereses y comisiones
+          excluidos de la lista del 5 %, venta de inmuebles gravada sobre el 30 % del valor de la
+          operación, servicios digitales del exterior gravados, Poder Ejecutivo facultado a fijar
+          tasas intermedias entre el 5 % y el 10 % para varias categorías
+    textes:
+      - titre: Ley N° 6380 De modernización y simplificación del sistema tributario nacional
+        article: Libro II, Título I, arts. 80-106 y 153 (Impuesto al Valor Agregado)
+        jo: Gaceta Oficial N° 186 del 25-09-2019
+        url: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+
+  - periode: "2020 (règlement)"
+    nature: >
+      Implementing decree of the new IVA: technical balance carried forward without refund outside
+      exporters (Anexo art. 20); composition of the "canasta familiar" at 5 % (Anexo art. 23: rice
+      without additives, pasta, oils, treated yerba mate, fluid milk, eggs in shell, wheat/maize/
+      cassava flour, iodised salt); fish at 5 %, seafood at 10 % (Anexo art. 24); original list of
+      eight deductible expenditures (without food) for independent personal-service providers
+      (Anexo art. 19, later replaced, see Decreto 8175/2022 below).
+    date_effet: "2020-01-01"
+    portee: etape
+    rupture_de: iva-2020
+    statut: verifie
+    regime: general
+    traductions:
+      es:
+        periode: "2020 (reglamento)"
+        nature: >
+          Decreto reglamentario del nuevo IVA: saldo técnico arrastrado sin devolución fuera de
+          los exportadores (Anexo art. 20); composición de la «canasta familiar» al 5 % (Anexo
+          art. 23: arroz sin aditivos, fideos, aceites, yerba mate elaborada, leche fluida, huevos
+          con cáscara, harina de trigo/maíz/mandioca, sal yodada); pescado al 5 %, mariscos al
+          10 % (Anexo art. 24); lista original de ocho gastos deducibles (sin alimentos) para
+          prestadores independientes de servicios personales (Anexo art. 19, luego reemplazada,
+          ver el Decreto 8175/2022 abajo).
+    textes:
+      - titre: Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019
+        article: Anexo (arts. 19, 20, 23, 24)
+        url: https://impuestospy.com/impuestos/decreto-n-3-107-2019
+        lecture: texte lu sur relais non officiel (impuestospy.com)
+
+  - periode: "2020 digitales"
+    id: iva-2020-digitales
+    nature: >
+      Digital services supplied from abroad and used in Paraguay are deemed supplied in national
+      territory, determined by criteria such as IP address, SIM card, billing address, and the
+      issuing bank or account (arts. 81.2.i, 84.5); banks and payment processors act as perception
+      agents (art. 97). Collection on these services was scheduled to start on 1 July 2020 under
+      the implementing decree, postponed to 1 January 2021 (date not confirmed against a text read
+      in this pass).
+    date_effet: "2020-01-01"
+    portee: etape
+    rupture_de: iva-2020
+    statut: verifie
+    regime: digitales
+    traductions:
+      es:
+        periode: "2020 digitales"
+        nature: >
+          Los servicios digitales prestados desde el exterior y utilizados en Paraguay se
+          consideran prestados en territorio nacional, determinado por criterios como la
+          dirección IP, la tarjeta SIM, el domicilio de facturación y el banco o cuenta emisora
+          (arts. 81.2.i, 84.5); los bancos y procesadores de pago actúan como agentes de
+          percepción (art. 97). La percepción sobre estos servicios estaba prevista para
+          comenzar el 1 de julio de 2020 según el decreto reglamentario, postergada al 1 de enero
+          de 2021 (fecha no confirmada contra un texto leído en esta pasada).
+    textes:
+      - titre: Ley N° 6380 De modernización y simplificación del sistema tributario nacional
+        article: arts. 81.2.i, 84.5 y 97 (servicios digitales)
+        jo: Gaceta Oficial N° 186 del 25-09-2019
+        url: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+
+  - periode: "2020-2021 (perception des services digitaux)"
+    nature: >
+      Postponement of the collection obligation on digital services supplied by foreign providers
+      from 1 July 2020 to 1 January 2021.
+    date_effet: "2020-07-01"
+    portee: ajustement
+    statut: annonce
+    regime: digitales
+    traductions:
+      es:
+        periode: "2020-2021 (percepción de los servicios digitales)"
+        nature: >
+          Postergación de la obligación de percepción sobre los servicios digitales prestados por
+          proveedores extranjeros, del 1 de julio de 2020 al 1 de enero de 2021.
+    textes:
+      - titre: Decreto N° 3667/2020 art. 3 modificatorio del Decreto N° 3107/2019
+        article: art. 3 (postergación de la percepción sobre servicios digitales del exterior al 1-1-2021)
+        lecture: annotation consolidée (décret lui-même non ouvert)
+
+  - periode: "2021-2022 (retenues des exportateurs)"
+    nature: >
+      Successive amendments to the input-VAT withholding rules applicable to registered exporters
+      and to the transport of agricultural products (Anexo art. 37 of Decreto 3107/2019).
+    date_effet: "2021-06-30"
+    portee: ajustement
+    statut: verifie
+    regime: exoneraciones
+    traductions:
+      es:
+        periode: "2021-2022 (retenciones de los exportadores)"
+        nature: >
+          Modificaciones sucesivas a las reglas de retención del IVA crédito aplicables a los
+          exportadores registrados y al transporte de productos agrícolas (Anexo art. 37 del
+          Decreto 3107/2019).
+    textes:
+      - titre: Decreto N° 5584/2021 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019
+        article: art. 37
+        lecture: texte lu sur relais non officiel (impuestospy.com), en-tête et considérants seulement
+      - titre: Decreto N° 6738/2022 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019
+        article: art. 37
+        lecture: texte lu sur relais non officiel (impuestospy.com), date et objet seulement
+
+  - periode: "2022"
+    nature: >
+      Rewriting of the input-credit rules for independent personal/professional service providers
+      (Anexo art. 19): eleven categories of deductible expenditure, including food and non-
+      alcoholic beverages up to 30 % of the credit on invoices; personal health; electricity,
+      water and telecommunications at 50 % when used for both business and private purposes;
+      office rental, fully deductible if used exclusively for the activity, up to 50 % if also
+      used for private housing; office maintenance; computer equipment; professional clothing;
+      advertising; outsourcing; vehicle parts and insurance.
+    date_effet: "2022-11-08"
+    portee: ajustement
+    statut: verifie
+    regime: servicios_personales
+    traductions:
+      es:
+        periode: "2022"
+        nature: >
+          Reescritura de las reglas del crédito fiscal para prestadores independientes de
+          servicios personales/profesionales (Anexo art. 19): once categorías de gastos
+          deducibles, incluidos alimentos y bebidas no alcohólicas hasta el 30 % del crédito de
+          las facturas; salud personal; electricidad, agua y telecomunicaciones al 50 % cuando se
+          usan tanto para la actividad como para fines privados; alquiler de oficina, totalmente
+          deducible si se usa exclusivamente para la actividad, hasta el 50 % si también se usa
+          como vivienda particular; mantenimiento de oficina; equipos informáticos; indumentaria
+          profesional; publicidad; tercerización; repuestos y seguros de vehículos.
+    textes:
+      - titre: Decreto N° 8175/2022 por el cual se modifica el artículo 19 del Anexo del Decreto N° 3107/2019
+        article: art. 1 (nuevo art. 19 del Anexo)
+        jo: Gaceta Oficial N° 217 del 08-11-2022
+        url: https://impuestospy.com/impuestos/decreto-n-8175-2022
+        lecture: texte lu sur relais non officiel (impuestospy.com)
+
+  - periode: "2023"
+    id: iva-2023-exoneraciones
+    nature: >
+      Extension of the public-transport exemption (art. 100.3.h) from round trips of up to 100 km
+      to all national public passenger transport, whether urban, metropolitan, or short, medium or
+      long distance. Adopted despite a total veto by the executive branch (Decreto 9153/2023 of
+      18 April 2023), rejected by both chambers of Congress.
+    date_effet: "2023-07-13"
+    portee: etape
+    rupture_de: iva-2020
+    statut: verifie
+    regime: exoneraciones
+    avant: "public transport exempt only for round trips of up to 100 km (art. 100.3.h, 2019 wording)"
+    apres: "all national public passenger transport exempt, urban, metropolitan, or short, medium or long distance"
+    traductions:
+      es:
+        periode: "2023"
+        nature: >
+          Extensión de la exoneración del transporte público (art. 100.3.h) de los viajes de ida
+          y vuelta de hasta 100 km a todo el transporte público nacional de pasajeros, sea urbano,
+          metropolitano, o de corta, media o larga distancia. Adoptada pese al veto total del
+          Poder Ejecutivo (Decreto 9153/2023 del 18 de abril de 2023), rechazado por ambas cámaras
+          del Congreso.
+        avant: >-
+          transporte público exonerado únicamente para viajes de ida y vuelta de hasta 100 km
+          (art. 100.3.h, redacción de 2019)
+        apres: >-
+          todo el transporte público nacional de pasajeros exonerado, urbano, metropolitano, o de
+          corta, media o larga distancia
+    textes:
+      - titre: Ley N° 7067 Que modifica el artículo 100 numeral 3) inciso h) de la Ley N° 6380/2019
+        article: artículo único
+        url: https://www.bacn.gov.py/leyes-paraguayas/11881/ley-n-7067-modifica-el-articulo-100-numeral-3-inciso-h-de-la-ley-n-63802019-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+
+parametres:
+  - id: iva_tasa_general
+    libelle: Taux général
+    unite: "%"
+    valeurs:
+      "2004-07-05": 0.10
+    etapes: {"2004-07-05": "iva-2004"}
+    # Taux initial de 8 % (1992, Ley 125/1991 art. 91) non saisi ici : la date du passage à 10 %
+    # n'est pas établie (abrogation de l'impuesto a los Actos y Documentos, art. 128) ; seule la
+    # valeur de 10 % confirmée par la Ley 2421/2004 ("para todos los demás casos") est datée.
+    traductions:
+      es:
+        libelle: Tasa general
+
+  - id: iva_tasa_reducida
+    libelle: Taux réduit
+    unite: "%"
+    glossaire: canasta-familiar
+    valeurs:
+      "2004-07-05": 0.05
+      "2020-01-01": 0.05
+    etapes: {"2004-07-05": "iva-2004", "2020-01-01": "iva-2020"}
+    traductions:
+      es:
+        libelle: Tasa reducida

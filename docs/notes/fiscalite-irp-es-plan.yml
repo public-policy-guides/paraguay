@@ -1,0 +1,243 @@
+# Variante es (engendrée de fiscalite-irp-plan.yml : chemin site/es, légendes des blocs en
+# espagnol ; le reste du plan suit la version en — la tenir à jour avec elle).
+# Plan de l'architecte — « Personal income tax (IRP) » (site/es/fiscalite/_irp.qmd).
+# Fiche : docs/notes/fiscalite-plan.md. Matière : docs/notes/fiscalite-irp-note.md (V / NV).
+# Seuls les faits V entrent au premier plan ; le NV reste en TODO ou au backlog.
+# Le dispositif dispositifs/irp.yml n'existe pas encore : à créer d'après la fiche (§ 4,
+# classement des étapes, ids d'étapes et de paramètres ci-dessous) avant socle-squelette.
+# Régimes du dispositif : « rsp » (servicios personales, et ancien impuesto a la renta del
+# servicio de carácter personal) et « rgc » (rentas y ganancias del capital, depuis 2020).
+chapitre:
+  titre: Personal income tax (IRP)
+  ancre: sec-irp
+  prefixe: irp
+dispositif: dispositifs/irp.yml
+qmd: site/es/fiscalite/_irp.qmd
+date_etat: '2026-01-01'
+sections:
+- id: vue-ensemble
+  type: en_bref
+  titre: Overview
+  etablit: >-
+    l'IRP est l'impôt annuel des personnes physiques résidentes sur deux catégories de revenus
+    liquidées séparément (Ley 6380/2019, art. 47 et 53) ; il ne touche les revenus du travail qu'au-delà
+    de G 80 000 000 de revenus bruts annuels (art. 62) ; son histoire tient en deux ruptures lues
+    (2012, 2020) précédées d'une création de 2004 connue par son seul intitulé
+  prose:
+  - >-
+    l'essentiel en une phrase : impôt annuel sur le revenu des personnes physiques résidentes, deux
+    catégories (IRP-RSP, services personnels ; IRP-RGC, revenus et gains du capital hors IDU), au
+    profit du Trésor, administré par la DNIT (ex-SET ; transition non sourcée : dire « the tax
+    administration » tant que la loi de création de la DNIT n'est pas lue) ; termes espagnols
+    conservés avec infobulle (#g-irp, #g-irp-rsp, #g-irp-rgc)
+  - >-
+    tableau des ruptures à quatre colonnes (date d'effet ; texte et article ; ce que la loi cherche,
+    ses mots ; avant → après) : 2012, Ley 4673/2012 (arts. 10-19 nouveaux de la Ley 2421) ; 2020,
+    Ley 6380/2019 arts. 47-70 (vigueur 1-1-2020, Decreto 2787/2019 art. 1 n° 4). La Ley 2421/2004
+    (création) y figure en ligne signalée « text not yet read », sans colonne « ce que la loi
+    cherche »
+  - >-
+    deux à quatre points, l'économique d'abord : (1) le seuil « monto no alcanzado » (#g-monto-no-alcanzado)
+    de G 80 000 000 de revenus bruts fait de l'IRP un impôt des revenus élevés du travail ; (2) un
+    barème marginal court, 8/9/10 % (art. 69) ; (3) les dividendes des sociétés relèvent depuis
+    2020 de l'IDU (#g-idu), pas de l'IRP (art. 57 n° 1, arts. 40-43) ; (4) poids dans les recettes :
+    non publié ici tant que la ligne IRP des recettes DNIT n'est pas relevée (TODO, renvoi à la
+    section Revenue)
+  - plan du chapitre en une phrase
+  todo:
+  - >-
+    (documentaliste) ce que la Ley 6380 cherche : son intitulé (« modernización y simplificación »)
+    est V ; l'exposé des motifs (Mensaje n° 188 du 9-05-2019, SILpy) est NV — à lire pour la colonne
+    « ce que la loi cherche » au-delà de l'intitulé
+  blocs:
+  - type: reformes
+    legende: "Impuesto a la renta personal: rupturas, 2012-2020"
+- id: mise-en-place
+  type: mise_en_place
+  titre: 'Origins: the personal-service income tax, 2004-2019'
+  etablit: >-
+    l'antécédent (le système de la Ley 125/1991, sans impôt personnel sur le salaire : NV) ; un
+    impôt sur le revenu des services personnels inscrit dans la Ley 2421/2004 (chapitre III, abrogé
+    en 2020 : V par l'art. 153 de la Ley 6380) et réécrit par la Ley 4673/2012, première version lue
+  prose:
+  - >-
+    l'antécédent : la Ley 125/1991 (Nuevo Régimen Tributario) imposait les entreprises ; seule
+    l'abrogation de ses livres I, III et IV par l'art. 153 de la Ley 6380 est lue (V) ; le constat
+    « pas d'impôt personnel sur le salaire » est NV : ne pas l'affirmer, ancre RECHERCHE
+  - >-
+    la Ley 2421/2004 : son chapitre III « De la creación del Impuesto a la Renta del Servicio de
+    Carácter Personal » (#g-renta-servicio-personal) est connu par l'intitulé de la Ley 4673 et par
+    l'abrogation de 2020 ; le contenu de 2004 et l'éventuel délai d'application (2004-2012) ne sont
+    pas lus : constat sans récit, ancre RECHERCHE
+  - >-
+    la Ley 4673/2012 (promulgation et publication 23-07-2012), arts. 10-19 nouveaux de la Ley 2421,
+    tout lus : champ (services personnels, 50 % des dividendes IRACIS/IMAGRO, plus-values, intérêts,
+    autres revenus > 30 salaires minimums) ; déductions de dépenses personnelles et familiales
+    (art. 13) ; « rango no incidido » (#g-rango-no-incidido) de 10 salaires minimums mensuels la
+    première année, diminuant d'un salaire minimum par an jusqu'à 3 (art. 15.2) — multiples du
+    salaire minimum employés par le droit lui-même (règle 11b) ; taux 8 % ou 10 % selon que le
+    revenu dépasse 10 salaires minimums (art. 16.3) ; non-domiciliés 20 % sur 50 % (art. 17)
+  - >-
+    l'entrée en vigueur : l'art. 38 de la Ley 2421 (version 2012) la renvoie à l'Exécutif dans les
+    90 jours ; la date du 1-08-2012 et le Decreto 9371/2012 sont NV (TODO, pas de date dans la
+    prose)
+  todo:
+  - '(rédacteur) rien de replié ici : les textes 2004-2019 sont au registre de la section des réformes (renvoi), un fait raconté une fois'
+  - (documentaliste) texte original du chapitre III de la Ley 2421/2004 et sa date de promulgation (bacn)
+  - (documentaliste) Decreto 9371/2012 et le texte fixant l'entrée en vigueur (1-08-2012 selon une source secondaire)
+  - (documentaliste) Ley 4064/2010 (contenu) et Decreto 6560/2016 ; seuils annuels 2012-2017 en guaraníes (SET, primaire)
+  - '(documentaliste) Ley 125/1991 : confirmer l''absence d''impôt personnel sur le salaire (livre I)'
+- id: calcul
+  type: calcul
+  titre: How the tax on personal-service income is calculated
+  etablit: >-
+    la chaîne de liquidation de l'IRP-RSP au 1-1-2026 : revenu brut (art. 63), seuil de
+    G 80 000 000 (art. 62), dépenses déductibles (arts. 64-68), barème marginal (art. 69),
+    déclaration annuelle (Decreto 3184 Anexo art. 61)
+  prose:
+  - >-
+    objet : l'IRP-RSP, catégorie qui porte l'essentiel de l'impôt et sa lignée (2012) ; l'IRP-RGC a
+    sa section (renvoi)
+  - >-
+    la chaîne en étapes numérotées, chacune avec son article : (1) champ, six catégories de revenus
+    du travail, salarié ou non (art. 62) ; (2) revenu brut, hors cotisations du travailleur à la
+    sécurité sociale et prestations médicales payées par l'employeur (art. 63 ; Anexo art. 53),
+    aguinaldo exonéré (#g-aguinaldo ; art. 56 n° 5) ; (3) assujettissement si le revenu brut cumulé
+    depuis le 1er janvier dépasse G 80 000 000 ; la première année, seules les dépenses faites à
+    partir du lendemain du franchissement se déduisent (art. 62) ; (4) revenu net = brut moins
+    dépenses de l'activité et dépenses personnelles et des familiares a cargo (#g-familiares-a-cargo ;
+    arts. 64-66), dons plafonnés à 5 % du brut (Anexo art. 57), cotisation patronale déductible
+    (art. 64 n° 5) ; (5) barème marginal 8 % jusqu'à G 50 000 000, 9 % jusqu'à G 150 000 000,
+    10 % au-delà (art. 69) ; (6) déclaration et paiement le 3e mois suivant l'année civile (art. 52 ;
+    Anexo art. 61) ; aucune retenue générale sur salaires dans la loi (art. 54 : faculté de désigner
+    des agents) — dire « la loi n'organise pas », sans conclure sur la pratique (R.G. 69 non lue)
+  - >-
+    formule en symboles, notation unique du chapitre : B revenu brut, D dépenses déductibles,
+    R = B − D, s_k seuils, t_k taux ; T = Σ_k t_k · max(0, min(R, s_{k+1}) − s_k) si B > M, sinon 0
+    (M = monto no alcanzado) ; valeurs en égalités datées (M = G 80 000 000 au 1-1-2020)
+  - >-
+    deux à quatre points : le seuil porte sur le brut, le barème sur le net ; montants fixes en
+    guaraníes courants depuis 2020, actualisables sur l'IPC au-delà de 10 % de hausse cumulée
+    (art. 139) ; la société conjugale n'est pas une unité d'imposition (art. 51) ; pas de report
+    de pertes sauf logement (art. 66)
+  blocs:
+  - type: tableau_valeurs
+    ids: [irp_rsp_bareme]
+    legende: "IRP sobre las rentas de servicios personales: tasas marginales por tramo de renta neta (Ley 6380/2019, art. 69)"
+    label: tbl-irp-bareme
+    unite: guaraníes por año
+    orientation: parametres_en_lignes
+    entete: Tramo de renta neta
+  - type: registre
+    titre: 'Gastos deducibles, familiares a cargo y gastos no deducibles: artículos 64-68 de la Ley 6380 y Decreto 3184/2019'
+    regime: rsp
+  todo:
+  - >-
+    (documentaliste) R.G. 69/2020 : retenues sur salaires éventuelles, retraites contributives (IPS)
+    imposables ou non (art. 56 n° 8 ne vise que les pensions « graciables o no contributivas »),
+    plafonds et formulaires — rien de cela au premier plan avant lecture
+  - (rédacteur) le barème est un tableau court non replié ; la liste des dépenses (arts. 64-68) va dans le registre replié
+- id: reformes
+  type: reformes
+  titre: 'The 2020 reform: one personal income tax, two categories'
+  etablit: >-
+    la Ley 6380/2019 (« De modernización y simplificación del sistema tributario nacional »),
+    Libro I Título III, en vigueur le 1-1-2020 (Decreto 2787/2019 art. 1 n° 4), remplace l'impôt de
+    2012 et fait naître l'IRP-RGC ; l'entre-temps 2020-2026 n'apporte aucune loi modificative trouvée
+  prose:
+  - >-
+    objet : la grande réforme de 2020, seule depuis la mise en application de 2012 ; date en lien
+    vers son ancre de registre (#r-…)
+  - >-
+    ce que la loi cherche : ses mots (intitulé ; exposé des motifs à lire, sinon « objet non relevé »
+    au-delà de l'intitulé) ; contexte : sources de l'époque non réunies (TODO) ; avant → après, cinq
+    points lus dans la note (§ 2) : seuil en salaires minimums décroissant → seuil fixe G 80 000 000 ;
+    taux unique 8 % ou 10 % selon le seuil → barème marginal 8/9/10 % ; 50 % des dividendes dans
+    l'IRP → dividendes des sociétés à l'IDU (arts. 40-43) ; dépenses personnelles déductibles
+    désormais listées (art. 64) ; exonération des retraites (2012 : conditionnée aux cotisations) →
+    pensions graciables ou non contributives (art. 56 n° 8)
+  - >-
+    naissances groupées dans le texte de 2020, une ligne chacune avec renvoi : IRP-RGC (arts. 57-61,
+    section propre) ; IDU (arts. 40-46, chapitre à venir) ; passage automatique des contribuables de
+    l'ancien impôt (Decreto 3184 art. 3)
+  - >-
+    entre-temps 2020-2026, une phrase et renvoi au registre : Decreto 3184/2019 (règlement),
+    R.G. 69/2020 (formulaires), Decreto 3667/2020 (report de la retenue sur les gains de jeux) ;
+    aucun décret d'actualisation des montants (art. 139) ni loi modifiant les arts. 47-70 trouvés —
+    constat sans récit, ancre RECHERCHE
+  blocs:
+  - type: registre
+    titre: 'Impuesto a la renta personal: textos fecha por fecha, con su alcance, 2004-2026'
+    ancres: true
+  todo:
+  - (documentaliste) exposé des motifs de la Ley 6380 (Mensaje n° 188) et sources de l'époque (presse, FMI) pour le contexte
+  - (documentaliste) numéros et dates des décrets modifiant l'Anexo du Decreto 3184 (arts. 9, 31, 40, 54 ; 16 et 50), page IRP/Decretos de la DNIT
+- id: etat-du-droit
+  type: etat_du_droit
+  titre: The IRP on 1 January 2026
+  etablit: >-
+    seuil, barème, taux de l'IRP-RGC et principales exonérations en vigueur au 1-1-2026 ; montants
+    inchangés en guaraníes courants depuis 2020 (aucune actualisation art. 139 trouvée) ;
+    population assujettie non mesurée
+  prose:
+  - l'état du droit, dit par sa date (1 January 2026), et ce qui est inchangé depuis le 1-1-2020
+  - >-
+    exonérations principales (art. 56), V : aguinaldo, indemnités de licenciement au minimum légal,
+    pensions graciables ou non contributives, intérêts bancaires et des coopératives, intérêts de la
+    dette publique, ventes de biens meubles jusqu'à G 20 000 000 par an ; le sort des retraites
+    contributives reste ouvert (TODO, pas d'affirmation)
+  - >-
+    population couverte : non mesurée ici ; les seuls chiffres vus (déclarations 2025, presse ;
+    contribuables 2012-2017, source secondaire) sont NV et ne se publient pas ; le seuil de
+    G 80 000 000 se compare au salaire minimum légal seulement quand un texte du dépôt le date (TODO)
+  blocs:
+  - type: etat_du_droit
+  - type: valeurs
+    ids: [irp_rsp_mna, irp_rsp_bareme, irp_rgc_tasa]
+  todo:
+  - (documentaliste) nombre de contribuables et de déclarations IRP (DNIT, primaire), 2020-2025
+  - (documentaliste) décret d'actualisation art. 139 (G 80 M, 50 M, 150 M, 30 M) — fiche FR-IRP-03 à lancer
+- id: rgc
+  type: secondaire
+  titre: The IRP on capital income and gains (IRP-RGC)
+  etablit: >-
+    né en 2020 (renvoi à la réforme), l'IRP-RGC impose à 8 % (art. 60) onze types de revenus du
+    capital (art. 57) sur des bases présumées (art. 59), souvent en paiement unique et définitif
+    (art. 61) ; il ne couvre que les dividendes qui échappent à l'IDU
+  prose:
+  - né de la Ley 6380/2019 (renvoi #sec-irp-reformes)
+  - >-
+    le mécanisme : champ (art. 57 ; dividendes hors IDU = sociétés simples, coopératives, mutuelles,
+    Anexo art. 2) ; bases présumées : ventes d'immeubles, meubles, titres = le moindre de 30 % du
+    prix ou du gain réel justifié ; loyers = 50 % du loyer ou loyer net de frais documentés
+    (art. 59) ; taux 8 % (art. 60) ; paiement unique et définitif (#g-pago-unico-definitivo) pour
+    loteries, cessions d'immeubles, redevances (art. 61) ; sinon déclaration annuelle (Anexo art. 41)
+  - >-
+    l'articulation avec l'IDU (arts. 40-43 : 8 % résident, 15 % non résident, paiement définitif
+    pour la personne physique résidente) : un renvoi, pas un récit (chapitre IDU à venir)
+  - 'son évolution propre : aucune modification lue depuis 2020 ; une phrase'
+  blocs:
+  - type: registre
+    titre: 'IRP sobre las rentas y ganancias del capital: tipos de renta, bases presuntas y exoneraciones, 2020-2026'
+    regime: rgc
+  todo:
+  - (documentaliste) délai de 30 jours ouvrables (Anexo art. 44 ?) et R.G. 69 pour les loyers (Anexo art. 3)
+- id: rendement
+  type: rendement
+  titre: Revenue
+  etablit: >-
+    ce que l'IRP rapporte, famille budgétaire (recaudación DNIT, déclarations) d'abord — aucune
+    série primaire n'est encore relevée : la section reste un constat et un TODO
+  prose:
+  - >-
+    constat sans récit de recherche : pas de série primaire de l'IRP dans cette édition ; renvoi à la
+    section Revenue du chapitre IVA pour le total des recettes DNIT 2022-2025 ; aucun chiffre isolé,
+    aucun chiffre de presse ni de la série 2012-2017 de source secondaire
+  todo:
+  - >-
+    (documentaliste) relever la ligne IRP du même tableau que l'IVA (MEF, Informe de las Finanzas
+    Públicas, Tabla 2 « clasificación de la DNIT » : IFP 2024 p. 22, IFP 2025 p. 26) → série
+    py-dnit-irp (Mm PYG courants) ; puis série longue (IFP antérieurs, SET) et monnaie constante
+    (déflateur IPC, module unique du dépôt)
+  - (données) entrée de catalogue « Recaudación DNIT — IRP, Mm PYG, annuel, famille budgétaire »
+base_legislative: true

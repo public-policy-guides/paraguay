@@ -1,0 +1,38 @@
+# Overview {#sec-retraites-presentation}
+
+This volume covers Paraguay's two main contributory pension schemes. The first is that of the Instituto de Previsión Social ([IPS](#g-ips)), which insures private-sector employees and pays them an ordinary pension at 60 with 25 years of contributions, equal to 100 % of their average wage; its reform of 2024 lengthens the period over which that average is taken from the last 36 months to the last 120 [@ley7446_2024, arts. 2 and 6]. The second is the [Caja Fiscal](#g-caja-fiscal), the scheme of civil servants, teachers, university staff, judges, the police and the armed forces, reformed in March 2026 [@ley7633_2026]. Other occupational funds — banking, municipal, ANDE, Itaipú, parliamentary, railway — will follow. The non-contributory pension for older persons is described in the Social benefits volume.
+
+| Scheme | Who is covered | Manager | Founding texts in force | Chapter |
+|---|---|---|---|---|
+| IPS pensions | Private-sector employees, domestic workers, voluntary members | Instituto de Previsión Social | Ley 98/1992; Ley 4426/2011; Ley 7446/2024 | @sec-ips-jubilaciones |
+| Caja Fiscal | Civil administration, teachers, university staff, judges, police, armed forces | DGJP, Ministry of Economy and Finance | Ley 2345/2003; Ley 7633/2026 | @sec-caja-fiscal |
+
+: The pension schemes covered by the volume {#tbl-retraites-carte .striped}
+
+Source: [@ley98_1992; @ley4426_2011; @ley4933_2013; @ley5407_2015; @ley7446_2024; @ley2345_2003; @ley7633_2026].
+
+What these schemes weigh is known only in part. In December 2025, the Caja Fiscal counted 237,853 contributors and 83,437 pensioners and survivors, and its deficit reached USD 380 million in 2025 [@mef_caja_fiscal_2026]. No comparable figure is established here for the IPS.
+
+<!-- TODO (documentaliste) figure « What pensions weigh » : dépense des pensions IPS et Caja Fiscal en part des dépenses de l'État (périmètre dit), puis du PIB par segments de base ; séries à constituer (états financiers IPS, DGJP) -->
+
+The volume has two chapters.
+
+- **IPS pensions** (@sec-ips-jubilaciones). The unified scheme of 1992, the calculation of the ordinary, early and proportional pensions, the 2024 reform that lengthens the reference wage, and the disability, survivors' and minimum pensions.
+- **Public-sector pensions (Caja Fiscal)** (@sec-caja-fiscal). The 2003 sustainability reform, the financing of the scheme by members and, since 2026, by the State as employer, the 2026 reform, the rules of teachers, judges and the uniformed forces, and the deficit by sector.
+
+::: {.callout-note title="Reading conventions"}
+
+- **Date of the law.** The IPS chapter states the law on 1 January 2026. The Caja Fiscal chapter states it on 18 March 2026, the day its reform came into force.
+- **Words of the law.** Spanish terms are kept, in italics, where they name a rule of Paraguayan law (*haber jubilatorio*, *jubilación ordinaria*); each is defined at its first occurrence and in the glossary.
+- **Figures.** Amounts are given as published by their source, with the source, the year and the currency; budget figures of the Ministry of Economy and Finance are not national-accounts figures.
+- **Gaps.** What the texts identified here do not establish is said as such, without estimate.
+
+:::
+
+| Related topic | Where it is covered |
+|---|---|
+| IPS contributions of employees, employers, pensioners and voluntary members | Social contributions volume, [IPS contributions](../cotisations_sociales/_ips.html#sec-ips-aportes) |
+| Non-contributory pension for older persons | Social benefits volume, [Universal pension for older persons](../prestations_sociales/_pension_universal.html#sec-pension-universal) |
+| Personal income tax and social contributions | Taxation volume, [Personal income tax (IRP)](../fiscalite/_irp.html#sec-irp) |
+
+: Topics bordering the volume {#tbl-retraites-limitrophes .striped}

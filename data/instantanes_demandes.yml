@@ -1,0 +1,14 @@
+# Instantanés OpenFisca à capturer pour le volume fiscalité (volet A, voir
+# ../../socle-socio-fiscal/docs/conventions/rejeux-incrementaux.md).
+# Le site ne lit que data/instantanes.yml (aucun import du modèle au rendu).
+# Régénération (seulement quand le modèle openfisca-paraguay change) :
+#   uv run --with-editable ../../socle-socio-fiscal --with-editable ../../openfisca-paraguay \
+#       socle-instantanes --module openfisca_paraguay.paraguay_taxbenefitsystem:ParaguayTaxBenefitSystem \
+#       --demandes data/instantanes_demandes.yml --sortie data/instantanes.yml
+# Une valeur du modèle n'entre dans une page que si le texte primaire la confirme
+# (notes docs/notes/fiscalite-irp-note.md et fiscalite-iva-note.md).
+
+irp_rsp_bareme_2026:
+  type: bareme
+  chemin: impuestos.irp.rentas_servicios.bareme
+  date: "2026-01-01"

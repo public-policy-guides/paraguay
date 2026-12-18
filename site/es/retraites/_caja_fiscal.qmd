@@ -1,0 +1,406 @@
+# Jubilaciones del sector público (Caja Fiscal) {#sec-caja-fiscal}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
+
+## En resumen {#sec-cf-vue-ensemble}
+
+La [Caja Fiscal](#g-caja-fiscal) es el régimen de jubilaciones de los funcionarios públicos del
+Paraguay. Distinta de la seguridad social de los empleados del sector privado, administrada por el
+IPS (@sec-ips-jubilaciones), paga las jubilaciones de la administración civil, los docentes, el
+personal docente universitario, los jueces, las fuerzas armadas y la policía, y la administra la
+Dirección General de Jubilaciones y Pensiones ([DGJP](#g-dgjp)) del Ministerio de Economía y
+Finanzas (MEF) [@ley7633_2026, arts. 1-2]. Se organiza en programas contributivos, uno civil y otro
+no civil, que describe este capítulo; los programas no contributivos que administra la misma
+dirección — las jubilaciones de los excombatientes de la Guerra del Chaco y sus herederos, y las
+*pensiones graciables* otorgadas por ley — se llevan en cuentas separadas y quedan fuera del
+capítulo [@ley2345_2003, art. 3].
+
+Hasta marzo de 2026, el régimen se financiaba con un único aporte del 16 % de la remuneración
+imponible de los afiliados, fijado «hasta tanto se logre el equilibrio financiero», y con el
+presupuesto [@ley2345_2003, art. 1]. Desde la Ley 7633/2026, en vigencia desde el
+[18 de marzo de 2026](#r-cf-2026), los afiliados pagan el 16 % o el 19 % según el resultado
+financiero de su sector, y el Estado paga, como empleador, al menos el 10 % de la remuneración
+imponible [@ley7633_2026, arts. 3-4]. Según el MEF, el régimen registró un déficit acumulado de
+USD 1.380 millones entre 2021 y 2025 [@mef_caja_fiscal_2026].
+
+{{< include _gen/cf-vue-ensemble-reformes.md >}}
+
+El cuadro expone las dos rupturas de la Caja Fiscal en la medida en que las establecen los textos
+aquí identificados. En [2003](#r-cf-2003), la Ley 2345/2003 «de reforma y sostenibilidad de la Caja
+Fiscal» fijó una tasa de aporte única para todos los programas, una edad obligatoria de jubilación
+de 62 años para la administración civil y una base de cálculo de cinco años [@ley2345_2003,
+arts. 1, 5 y 8-10]. En [2026](#r-cf-2026), la Ley 7633/2026 diferenció los aportes por sector, creó
+un aporte del Estado como empleador, indexó las jubilaciones al salario mínimo, introdujo edades
+mínimas para docentes, jueces y fuerzas uniformadas y terminó la equiparación de las jubilaciones de
+las fuerzas al salario del personal en actividad [@ley7633_2026, arts. 3-6, 12 y 17-18]. Textos
+anteriores — la Ley de Organización Administrativa del 22 de junio de 1909 y decretos-leyes de 1937
+a 1954 — se conocen solo a través de su derogación por estas dos leyes; figuran, señalados como
+tales, en el registro de @sec-cf-reformes.
+
+Cuatro puntos resumen la Caja Fiscal en marzo de 2026.
+
+- **Un déficit cubierto por tributos y por el programa civil.** Según el MEF, el déficit del
+  régimen fue de USD 380 millones en 2025. Entre 2021 y 2025, el déficit de USD 801 millones de
+  las fuerzas armadas y la policía se cubrió con tributos, y el déficit de USD 579 millones del
+  programa docente con el superávit del programa civil (cifras presupuestarias, dólares corrientes
+  tal como se publican) [@mef_caja_fiscal_2026].
+- **2,9 aportantes por jubilado.** En diciembre de 2025, el régimen contaba con 237.853 aportantes
+  y 83.437 jubilados y sobrevivientes [@mef_caja_fiscal_2026].
+- **Retiros tempranos.** El MEF sitúa la edad promedio de jubilación en 57 años, y en 52 para
+  docentes, fuerzas armadas y policía [@mef_caja_fiscal_2026].
+- **Una reforma de financiamiento y edades.** La reforma de 2026 cambia los aportes, la
+  revalorización y las edades de los sectores especiales; para la administración civil, se mantiene
+  la edad obligatoria de jubilación de 62 años fijada en 2003 [@ley2345_2003, art. 9;
+  @ley7633_2026, art. 12].
+
+El capítulo presenta primero la reforma de 2003 que dio a la Caja Fiscal su arquitectura actual
+(@sec-cf-mise-en-place), explica luego cómo se financia el régimen y cómo se calculan las
+jubilaciones de la administración civil (@sec-cf-calcul), describe la reforma de 2026
+(@sec-cf-reformes) y expone el derecho al 18 de marzo de 2026, con el número de aportantes y
+jubilados por sector (@sec-cf-etat-du-droit). Siguen dos secciones sobre los docentes, el personal
+universitario y los jueces (@sec-cf-docentes) y sobre la policía y las fuerzas armadas
+(@sec-cf-fuerzas); la última sección trata el financiamiento y el déficit (@sec-cf-rendement).
+
+## Orígenes: la reforma de sostenibilidad de 2003 {#sec-cf-mise-en-place}
+
+Las jubilaciones del sector público en el Paraguay preceden a la ley de 2003 en casi un siglo. La
+Ley de Organización Administrativa del 22 de junio de 1909 contenía disposiciones jubilatorias
+(arts. 241, 248, 260-262 y 264), derogadas por la Ley 2345/2003, y una disposición adicional
+(art. 246 n° 5) derogada por la Ley 7633/2026; decretos-leyes de 1937 (11.308), 1945 (7.648 y
+11.071) y 1954 (23/1954, sobre el retiro militar) se citan en las mismas derogaciones
+[@ley2345_2003; @ley7633_2026, art. 21]. Su contenido no está identificado aquí: lo que la reforma
+de 2003 tomó del régimen anterior, y lo que dejó de lado, no puede por tanto afirmarse.
+
+<!-- TODO (documentaliste) Ley de Organización Administrativa (1909) et décrets-lois 11.308/1937, 7.648/1945, 11.071/1945, 23/1954 : textes non lus ; contexte de 2003 (sources primaires) -->
+
+La Ley 2345/2003, sancionada por la Cámara de Diputados el 9 de diciembre de 2003 y por el Senado el
+17 de diciembre, fue promulgada por el presidente Nicanor Duarte Frutos el 24 de diciembre de 2003 y
+publicada el [30 de diciembre de 2003]{.insecable} en la Gaceta Oficial (N° 250 bis)
+[@ley2345_2003]. Su título enuncia su objeto: la «reforma y sostenibilidad de la Caja Fiscal». Su
+primer artículo fijó una tasa de aporte del 16 % para todos los programas administrados por la
+dirección de jubilaciones, «hasta tanto se logre el equilibrio financiero» [@ley2345_2003, art. 1].
+
+La ley organizó el régimen en programas llevados en cuentas separadas: programas contributivos para
+la administración civil, los docentes (el *Magisterio*), el personal docente de las universidades
+nacionales, los jueces, el personal de la imprenta del Estado, las fuerzas armadas y la policía; y
+programas no contributivos para los excombatientes de la Guerra del Chaco, sus herederos y las
+*pensiones graciables* [@ley2345_2003, art. 3]. Para la administración civil, fijó una base de
+cálculo igual a la remuneración imponible promedio de los últimos cinco años [@ley2345_2003,
+art. 5]; el retiro obligatorio a los 62 años con al menos 10 años de servicio, a una tasa de
+reemplazo del 20 % para 10 años, aumentada en 2,7 puntos por año adicional hasta el 100 %
+[@ley2345_2003, art. 9]; y un retiro optativo a los 50 años con 20 años de servicio, multiplicada la
+tasa por la razón entre la edad y 62 [@ley2345_2003, art. 10]. Las jubilaciones debían revalorizarse
+cada año según el aumento promedio de la remuneración del sector público, sin superar el índice de
+precios al consumidor [@ley2345_2003, art. 8]. Los docentes se jubilaban con 25 años de servicio al
+83 % y con 28 años al 87 % [@ley2345_2003, art. 13]; la pensión de sobrevivientes era del 65 % para
+un cónyuge sin hijos, 45 % más 20 % repartido entre los hijos, y 25 % para cada ascendiente
+[@ley2345_2003, art. 6].
+
+<!-- TODO (documentaliste) date d'effet de la Ley 2345 (promulgation 24-12-2003, publication 30-12-2003, vigueur ?) ; Ley 2527/2004 ; contexte de 2003 (sources primaires) -->
+
+## Cómo se financia la Caja Fiscal, y cómo se calculan las jubilaciones {#sec-cf-calcul}
+
+Esta sección describe el financiamiento del régimen — los aportes de los afiliados y del Estado — y
+la jubilación de la administración civil, tal como se presentan al 18 de marzo de 2026. Los
+docentes, el personal universitario y los jueces (@sec-cf-docentes) y la policía y las fuerzas
+armadas (@sec-cf-fuerzas) tienen sus propias reglas de jubilación. Las tasas de aporte son las
+siguientes.
+
+{{< include _gen/cf-calcul-tableau-valeurs.md >}}
+
+Los aportes y las jubilaciones resultan de cinco pasos.
+
+1. **Base de aporte.** Los aportes se calculan sobre la
+   [*remuneración imponible*](#g-remuneracion-imponible), la remuneración gravada del afiliado,
+   topeada en la remuneración del Contralor General de la República (rubros 111 y 113)
+   [@ley7633_2026, art. 5].
+2. **Aporte del afiliado.** El afiliado paga el 16 % en los sectores superavitarios y el 19 % en los
+   sectores deficitarios [@ley7633_2026, art. 4 a)]. La ley no enumera los
+   [*sectores deficitarios*](#g-sectores-deficitarios): los define por el resultado financiero del
+   sector en el ejercicio fiscal anterior [@ley7633_2026, art. 3 f)]. La lista oficial de sectores
+   deficitarios para 2026 no está identificada aquí.
+3. **Aporte del Estado.** El Estado paga, «en carácter de contribución patronal», el 10 % de la
+   remuneración imponible de todos los afiliados — el [*aporte del Estado*](#g-aporte-del-estado).
+   Todas las asignaciones presupuestarias anuales hechas al régimen (cobertura de salud de los
+   afiliados en actividad, el bono anual especial, la cobertura del déficit), divididas entre el
+   número de afiliados, cuentan como la cuota del Estado, incluso cuando su total supera el 10 %;
+   el MEF publica cada año su monto y su equivalente como participación en la masa salarial
+   [@ley7633_2026, art. 4 b)].
+4. **Jubilación de la administración civil.** El salario de referencia es la remuneración imponible
+   promedio de los últimos cinco años [@ley2345_2003, art. 5]. El retiro es obligatorio a los 62
+   años con al menos 10 años de servicio; la tasa es del 20 % a los 10 años, más 2,7 puntos por año
+   adicional, hasta el 100 %, alcanzado a los 40 años [@ley2345_2003, art. 9].
+5. **[Revalorización](#g-revalorizacion).** La DGJP revaloriza las jubilaciones cada año, de oficio, según la variación
+   del salario mínimo legal; el aumento otorgado a cada beneficiario no puede superar el 25 % del
+   salario mínimo [@ley7633_2026, art. 6].
+
+Los docentes pagan también el 5,5 % de su remuneración o jubilación al IPS para su cobertura de
+salud, obligatoriamente en el Magisterio y voluntariamente para el personal universitario y los
+institutos de educación superior [@ley7633_2026, art. 16]; este aporte se describe junto con los
+aportes al IPS en el volumen de aportes a la seguridad social ([Aportes al
+IPS](../cotisations_sociales/_ips.html#sec-ips-aportes)).
+
+::: {.callout-note title="Fórmula: aportes a la Caja Fiscal y jubilación de la administración civil"}
+
+Sea $W$ la remuneración del afiliado, $W_{\max}$ la remuneración del Contralor General, $B = \min(W,
+W_{\max})$ la remuneración imponible, $c_s$ la tasa del afiliado en el sector $s$, $n$ los años de
+servicio y $\bar{W}_5$ la remuneración imponible promedio de los últimos cinco años. El aporte del
+afiliado $C_a$, el aporte mínimo del Estado $C_e$ y la jubilación $P$ son
+
+$$
+C_a = c_s \cdot B, \qquad C_e \ge 0.10 \cdot B, \qquad
+P = \min\bigl(1,\ 0.20 + 0.027 \cdot (n - 10)\bigr) \cdot \bar{W}_5 \quad (n \ge 10),
+$$
+
+con $c_s = 16\,\%$ en un sector superavitario y $c_s = 19\,\%$ en un sector deficitario desde el
+18 de marzo de 2026; antes de esa fecha, $c_s = 16\,\%$ para todos y $C_e$ no existía
+[@ley2345_2003, arts. 1, 5 y 9; @ley7633_2026, arts. 4-5]. El retiro es obligatorio a los 62 años;
+desde los 50 años con 20 de servicio, $P$ se multiplica por $a/62$, donde $a$ es la edad al
+momento del retiro [@ley2345_2003, art. 10].
+
+:::
+
+Tres puntos completan el panorama.
+
+- **Antes de 2026, el déficit pasaba por el presupuesto.** La Ley 2345/2003 no preveía ningún
+  aporte patronal; lo que los aportes de los afiliados no cubrían se financiaba con una partida
+  presupuestaria [@ley2345_2003, art. 1].
+- **Las tasas adoptadas difieren de las propuestas por el MEF.** En enero de 2026, el MEF presentó
+  una tasa total del 22 %, compuesta por 19 % a cargo de los afiliados y 3 % a cargo del empleador
+  [@mef_caja_fiscal_2026]. La ley adoptada en marzo mantiene el 16 % o el 19 % para los afiliados y
+  al menos el 10 % para el Estado [@ley7633_2026, art. 4].
+- **Fecha de aplicación.** La ley entró en vigencia con su promulgación y publicación, el 18 de
+  marzo de 2026 [@ley7633_2026, art. 24]. El mes desde el cual se aplicaron las nuevas tasas en la
+  liquidación de haberes no está establecido por los textos aquí identificados.
+
+{{< include _gen/cf-calcul-registre.md >}}
+
+<!-- RECHERCHE reglamentacion-ley7633 : décret réglementaire de la Ley 7633 (art. 23) et textes d'application (voir docs/notes/cotisations-retraites-note.md, § 10) -->
+
+<!-- TODO (documentaliste) décret réglementaire de la Ley 7633 (art. 23) et liste officielle des secteurs déficitaires 2026 ; circulaire DGJP sur la date d'application -->
+
+<!-- TODO (documentaliste) Ley 2345 arts. 2, 4, 11, 12 (invalidité, réversion détaillée) non lus -->
+
+## La reforma de 2026: aporte del Estado, tasas diferenciadas y edades mínimas {#sec-cf-reformes}
+
+La reforma del [18 de marzo de 2026](#r-cf-2026) es la única reforma general de la Caja Fiscal desde
+2003. La Ley 7633/2026 fue sancionada por el Senado el 11 de marzo de 2026 y por la Cámara de
+Diputados el 17 de marzo, y promulgada y publicada el [18 de marzo de 2026]{.insecable} en la Gaceta
+Oficial (N° 67), fecha en que entró en vigencia [@ley7633_2026, art. 24]. Diferencia el aporte del
+afiliado según el resultado del sector, crea un aporte del Estado como empleador, indexa las
+jubilaciones al salario mínimo, introduce edades mínimas para docentes, jueces y fuerzas uniformadas,
+y termina la «equiparación» — la equiparación de las jubilaciones de las fuerzas armadas y la
+policía con la remuneración del personal en actividad.
+
+La ley enuncia su objeto en el título: «establece medidas para la reforma del sistema de
+jubilaciones y pensiones del sector público (De la reforma de la Caja Fiscal)» [@ley7633_2026]. Su
+contexto se expone en una presentación del MEF de enero de 2026, basada en datos de la DGJP a
+diciembre de 2025 y en un estudio actuarial de 2024. El resumen del ministerio sobre la situación
+previa a la reforma es «todos aportan el 16 %»; informa un déficit en todos los sectores salvo la
+administración civil, y proyecta que «en 2028» el déficit del programa civil comenzaría a cubrirse
+con tributos si nada cambiaba [@mef_caja_fiscal_2026]. Esa fecha es una proyección del ministerio,
+no un hecho observado.
+
+<!-- TODO (documentaliste) exposé des motifs de la Ley 7633 (SILpy) pour « ce que la loi cherche » au-delà de l'intitulé -->
+
+La reforma cambia seis reglas.
+
+- **Aporte del afiliado.** El 16 % único para todos los programas [@ley2345_2003, art. 1],
+  derogado, da paso al 16 % en los sectores superavitarios y al 19 % en los sectores deficitarios
+  [@ley7633_2026, arts. 4 a) y 21 a)].
+- **Aporte del Estado.** El régimen no tenía aporte patronal; el Estado ahora aporta al menos el
+  10 % de la remuneración imponible [@ley7633_2026, art. 4 b)].
+- **Revalorización.** La revalorización según el aumento promedio de la remuneración del sector
+  público, topeada por el índice de precios al consumidor [@ley2345_2003, art. 8], da paso a la
+  revalorización según la variación del salario mínimo, topeada al 25 % del salario mínimo por
+  beneficiario [@ley7633_2026, art. 6].
+- **Docentes.** Según el MEF, los docentes podían jubilarse a cualquier edad después de 25 a 28
+  años de servicio [@mef_caja_fiscal_2026]; ahora pueden jubilarse desde los 53 años
+  (@sec-cf-docentes) [@ley7633_2026, art. 12].
+- **Fuerzas armadas y policía.** Según la misma fuente, podían jubilarse a cualquier edad, con
+  jubilaciones [«equiparado al activo»](#g-haber-de-retiro) [@mef_caja_fiscal_2026]; ahora se jubilan a los 55 años con
+  25 años de aportes, y la equiparación termina (@sec-cf-fuerzas) [@ley7633_2026, arts. 17-18 y 21].
+- **Sobrevivientes y reintegro.** Un cónyuge menor de 57 años, o cuya unión duró menos de 10 años,
+  recibe una pensión de sobreviviente temporal de hasta tres años [@ley7633_2026, art. 7]; una
+  persona con derecho tanto a una jubilación como a una pensión de sobreviviente debe elegir la más
+  favorable [@ley7633_2026, art. 8]; un afiliado que se retira sin jubilación recibe el reintegro
+  del 90 % de los aportes, ajustado según el salario mínimo, salvo en los sectores deficitarios
+  [@ley7633_2026, art. 11].
+
+La reforma protege los derechos ya consolidados: quienes adquirieron un derecho bajo el régimen
+anterior lo conservan, con una opción irrevocable por la nueva ley, mientras que los nuevos
+afiliados y quienes tienen una mera expectativa — el [*derecho adquirido*](#g-derecho-adquirido)
+frente a la *mera expectativa* — quedan bajo la nueva ley [@ley7633_2026, arts. 19-20]. Opciones
+transitorias se aplican a los docentes y jueces (@sec-cf-docentes) y a las fuerzas armadas
+(@sec-cf-fuerzas).
+
+**Entre 2003 y 2026**, la Caja Fiscal fue modificada por varias leyes — la Ley 2527/2004, la Ley
+3856/2009, la Ley 4493/2011 — y el régimen policial fue reescrito por la Ley 7280/2024 sobre la
+reforma y modernización de la Policía Nacional, cuyos artículos 87, 93 y 94 la ley de 2026 reescribe
+a su vez [@ley7633_2026, art. 17]. Los textos de estas leyes no están identificados aquí; el
+registro los enumera con esa reserva.
+
+{{< include _gen/cf-reformes-registre.md >}}
+
+<!-- TODO (documentaliste) action d'inconstitutionnalité contre la Ley 7633 (presse de mai 2026, NV) : rien au premier plan avant décision de la CSJ -->
+<!-- RECHERCHE csj-inconstitucionalidad-ley7633 : issue de l'action devant la CSJ (voir docs/notes/cotisations-retraites-note.md, § 10) -->
+
+<!-- TODO (documentaliste) décision de la CSJ sur l'action contre la Ley 7633 ; exposé des motifs (SILpy) -->
+
+## La Caja Fiscal al 18 de marzo de 2026 {#sec-cf-etat-du-droit}
+
+El derecho de la Caja Fiscal se expone aquí al 18 de marzo de 2026, el día en que entró en vigencia
+la Ley 7633/2026 [@ley7633_2026, art. 24]. La fecha del 1 de enero de 2026 utilizada en los demás
+capítulos de la guía describiría un régimen reemplazado menos de tres meses después. Al 18 de marzo
+de 2026, los afiliados pagan el 16 % o el 19 % de la remuneración imponible según el resultado de su
+sector, y el Estado al menos el 10 %; las jubilaciones se revalorizan según el salario mínimo; la
+administración civil se jubila a los 62 años, los docentes, el personal universitario y los jueces
+desde los 53, y la policía y las fuerzas armadas a los 55 [@ley2345_2003, art. 9; @ley7633_2026,
+arts. 4, 6, 12 y 17-18]. No se identifica aquí ningún texto que modifique estas reglas después de la
+Ley 7633/2026.
+
+{{< include _gen/cf-etat-du-droit-etat-du-droit.md >}}
+
+{{< include _gen/cf-etat-du-droit-valeurs.md >}}
+
+En diciembre de 2025, en vísperas de la reforma, la Caja Fiscal contaba con 237.853 aportantes y
+83.437 jubilados y sobrevivientes, 2,9 aportantes por jubilado. El programa civil representaba
+182.172 aportantes y 64.018 jubilados, el programa no civil 55.681 y 19.419
+(@tbl-cf-afiliados) [@mef_caja_fiscal_2026].
+
+| Sector | Aportantes | Jubilados y sobrevivientes |
+|---|---:|---:|
+| Administración civil | 83.697 | 20.669 |
+| Jueces | 3.007 | 954 |
+| Docentes (*Magisterio*) | 82.292 | 40.344 |
+| Personal docente universitario | 13.176 | 2.051 |
+| Fuerzas armadas | 17.315 | 8.649 |
+| Policía | 38.366 | 10.770 |
+| **Total** | **237.853** | **83.437** |
+
+: Caja Fiscal — aportantes y jubilados por sector, diciembre de 2025 (personas) {#tbl-cf-afiliados .striped}
+
+Fuente: [@mef_caja_fiscal_2026]. Registros administrativos de la DGJP (sistemas SINARH y JUPE). El
+programa civil agrupa los cuatro primeros sectores, el programa no civil los dos últimos.
+
+Cuántos empleados públicos están afiliados al IPS o a otras cajas en lugar de la Caja Fiscal no se
+establece aquí.
+
+<!-- TODO (données) verser les effectifs MEF déc. 2025 au cache (py-mef-caja-fiscal-afiliados) et remplacer le tableau fait main par un bloc tableau_series -->
+
+## Docentes, personal universitario y jueces {#sec-cf-docentes}
+
+Los docentes del Magisterio, el personal docente de las universidades nacionales e institutos de
+educación superior, y los jueces tienen sus propias reglas de jubilación dentro de la Caja Fiscal.
+Para los docentes, estas reglas datan de la Ley 2345/2003 [@ley2345_2003, art. 13]; la reforma de
+2026 (@sec-cf-reformes) las reemplazó por una escala común que introduce una edad mínima.
+
+Desde el 18 de marzo de 2026, estos afiliados pueden tomar la jubilación ordinaria desde los 53 años
+de edad con 25 años de aportes. La tasa depende de la edad al momento del retiro y sube un punto por
+cada año adicional de aportes hasta los 30 años [@ley7633_2026, art. 12].
+
+| Años de aportes | 53 | 54 | 55 | 56 | 57 | 58 o más |
+|---|---:|---:|---:|---:|---:|---:|
+| 25 | 78,0 | 79,0 | 80,8 | 82,2 | 83,6 | 85,0 |
+| 30 | 83,0 | 84,0 | 85,8 | 87,2 | 88,6 | 90,0 |
+
+: Caja Fiscal — tasa de reemplazo de docentes, personal universitario y jueces por edad al momento
+del retiro, desde el 18 de marzo de 2026 (% del salario de referencia) {#tbl-cf-docentes-tasas .striped}
+
+Fuente: [@ley7633_2026, art. 12]. Entre 25 y 30 años de aportes, la tasa sube un punto por año.
+
+Las docentes mujeres reciben un año adicional de servicio reconocido por cada hijo nacido mientras
+enseñaban, hasta dos hijos [@ley7633_2026, art. 12]. El salario de referencia es el promedio de los
+últimos cinco años; para el Magisterio, es el promedio de los últimos diez años cuando el número de
+turnos u horas de clase aumentó durante ese período [@ley7633_2026, art. 15]. Para el personal
+universitario, los institutos de educación superior y los jueces, es el promedio de cinco años de
+la Ley 2345/2003 [@ley2345_2003, art. 5; @ley7633_2026, art. 15].
+
+Opciones transitorias protegen las carreras ya avanzadas. Un docente con 20 o más años de aportes al
+18 de marzo de 2026 puede elegir entre las nuevas reglas y las de la Ley 2345/2003 [@ley7633_2026,
+art. 13]. Un juez con 20 años de aportes y 58 años de edad en esa fecha puede elegir entre la nueva
+ley y el régimen del Decreto-Ley 23/1954; la opción caduca si no se ejerce dentro de los seis meses
+[@ley7633_2026, art. 14].
+
+Estas reglas han tenido dos estados. De 2003 a 2026, los docentes se jubilaban con 25 años de
+servicio al 83 % y con 28 años al 87 % [@ley2345_2003, art. 13], sin edad mínima según el MEF; según
+el MEF, los jueces se jubilaban a los 50 años con 24 años al 94 % [@mef_caja_fiscal_2026]. Desde el
+[18 de marzo de 2026](#r-cf-2026), la escala de la ley de 2026 se aplica a los cuatro grupos.
+
+{{< include _gen/cf-docentes-registre.md >}}
+
+<!-- TODO (données) saisir la grille art. 12 comme paramètre barème (cf_docentes_tasas) pour un bloc tableau_valeurs -->
+
+## Policía y fuerzas armadas {#sec-cf-fuerzas}
+
+Los miembros de la Policía Nacional y de las fuerzas armadas forman el programa no civil de la Caja
+Fiscal. Sus reglas de jubilación antes de 2026 las fijan la Ley 222/1993, la Ley 1115/1997 y la Ley
+4493/2011, cuyos textos no están identificados aquí; según el MEF, el personal militar podía
+jubilarse a cualquier edad después de 15 a 30 años de servicio al 50 % al 100 %, y la policía
+después de 10 a 30 años al 30 % al 100 %, en ambos casos con una jubilación «equiparado al
+activo» — equiparada a la remuneración del personal en actividad [@mef_caja_fiscal_2026]. La
+reforma de 2026 (@sec-cf-reformes) reemplazó estas reglas.
+
+Desde el 18 de marzo de 2026, los policías se jubilan a los 55 años con 25 años de aportes, a una
+tasa que va del 75 % (25 años de aportes, 55 años) al 90 % (30 años, 60 años o más), sobre un
+salario de referencia igual al promedio de los últimos cinco años [@ley7633_2026, art. 17 (nuevo
+art. 93 de la Ley 7280/2024)]. Las mismas reglas se aplican a las fuerzas armadas [@ley7633_2026,
+art. 18]. La equiparación de las jubilaciones con la remuneración del personal en actividad queda
+derogada [@ley7633_2026, art. 21]. Los miembros de las fuerzas armadas que ingresaron bajo la Ley
+1115/1997 pueden conservar el beneficio desde los 15 años de servicio [@ley7633_2026, art. 18].
+
+<!-- TODO (données) saisir la grille art. 17 (nouvel art. 93 de la Ley 7280/2024) comme paramètre barème (cf_fuerzas_tasas) : seules les bornes 75 % et 90 % sont reprises ici -->
+
+El único cambio leído en los textos aquí identificados es el del [18 de marzo de 2026](#r-cf-2026).
+
+{{< include _gen/cf-fuerzas-registre.md >}}
+
+<!-- TODO (documentaliste) Ley 1115/1997, Ley 222/1993, Ley 4493/2011, Ley 7280/2024 (régimes antérieurs) -->
+
+## Financiamiento y déficit {#sec-cf-rendement}
+
+El resultado financiero de la Caja Fiscal se conoce aquí a través de la presentación del MEF de
+enero de 2026, que se basa en los sistemas presupuestario y de liquidación de haberes del Estado
+(DGJP, SINARH y JUPE) y da montos en millones de dólares estadounidenses corrientes tal como se
+publican, sin una serie en guaraníes [@mef_caja_fiscal_2026]. Son cifras presupuestarias; no
+provienen de las cuentas nacionales.
+
+**El déficit se concentra en el programa docente y en las fuerzas uniformadas.** En 2025, la
+administración civil registró un superávit de USD 17 millones, mientras que todos los demás
+sectores estuvieron en déficit: docentes USD 174 millones, policía USD 108 millones y fuerzas
+armadas USD 102 millones. El déficit total fue de USD 380 millones: USD 170 millones para el
+programa civil y USD 210 millones para el programa no civil (@tbl-cf-deficit)
+[@mef_caja_fiscal_2026]. Entre 2021 y 2025, el déficit acumulado alcanzó USD 1.380 millones, de los
+cuales USD 801 millones para las fuerzas armadas y la policía, cubiertos con tributos, y
+USD 579 millones para el programa docente, cubiertos con el superávit del programa civil
+[@mef_caja_fiscal_2026]. El ministerio proyecta que, sin reforma, el déficit del programa civil
+comenzaría a cubrirse con tributos en 2028 [@mef_caja_fiscal_2026].
+
+| Programa y sector | Resultado 2025<br>(USD millones) |
+|---|---:|
+| Administración civil | +17 |
+| Jueces | −6 |
+| Docentes (*Magisterio*) | −174 |
+| Personal docente universitario | −7 |
+| *Programa civil* | *−170* |
+| Fuerzas armadas | −102 |
+| Policía | −108 |
+| *Programa no civil* | *−210* |
+| **Caja Fiscal** | **−380** |
+
+: Caja Fiscal — resultado financiero por programa y sector, 2025 (millones de dólares
+estadounidenses corrientes) {#tbl-cf-deficit .striped}
+
+Fuente: [@mef_caja_fiscal_2026]. Datos presupuestarios (DGJP, SINARH, JUPE), en dólares
+estadounidenses corrientes tal como los publica el MEF; un signo negativo es un déficit.
+
+Una serie más larga, en guaraníes y a precios constantes, permitiría comparar estas cifras con la
+reforma de 2003; no está disponible en esta edición.
+
+<!-- TODO (données) verser au cache py-mef-caja-fiscal-resultado (USD M, par secteur, 2021-2025) et, si disponible, en guaraníes (budget, MEF) ; monnaie constante ; puis bloc tableau_series (tbl-cf-deficit) et bloc serie (fig-cf-deficit, réformes 2026 marquées) quand la série s'allonge -->
+
+<!-- TODO (documentaliste) série longue DGJP (rapports annuels) et étude actuarielle MEF 2024 -->
+
+## Base legislativa {.unnumbered}
+
+{{< include _gen/cf-base-legislative.md >}}

@@ -1,0 +1,215 @@
+# Variante es (engendrée de retraites-ips-plan.yml : chemin site/es, légendes des blocs en
+# espagnol ; le reste du plan suit la version en — la tenir à jour avec elle).
+# Plan de l'architecte — « IPS pensions » (site/es/retraites/_ips.qmd).
+# Fiche : docs/notes/cotisations-retraites-plan.md. Matière : docs/notes/cotisations-retraites-note.md
+# (V / V-sec / NV). Seuls les faits V entrent au premier plan ; le NV reste en TODO ou au backlog.
+# Le dispositif dispositifs/ips-jubilaciones.yml n'existe pas encore : à créer d'après la fiche
+# (§ 5). Régimes : (aucun) retraite ordinaire, anticipée, proportionnelle ; « invalidez » ;
+# « sobrevivientes » ; « minimo » (haber mínimo).
+chapitre:
+  titre: IPS pensions
+  ancre: sec-ips-jubilaciones
+  prefixe: ipsj
+dispositif: dispositifs/ips-jubilaciones.yml
+qmd: site/es/retraites/_ips.qmd
+date_etat: '2026-01-01'
+sections:
+- id: vue-ensemble
+  type: en_bref
+  titre: Overview
+  etablit: >-
+    l'IPS sert aux salariés du secteur privé une retraite à 60 ans et 25 ans de cotisations égale
+    à 100 % de leur salaire moyen (Ley 7446/2024 art. 2) ; la réforme de 2024 porte la période de
+    ce salaire moyen de 36 à 120 mois, un mois par mois de vigueur (art. 6) : la pension dépend
+    désormais de la carrière plutôt que des trois dernières années
+  prose:
+  - >-
+    l'essentiel en une phrase : pensions contributives du régime général de l'IPS (#g-ips,
+    #g-haber-jubilatorio), financées par le fonds commun de pensions (12,5 % du salaire, renvoi
+    #sec-ips-aportes) ; le secteur public relève de la Caja Fiscal (renvoi #sec-caja-fiscal)
+  - >-
+    tableau des ruptures à quatre colonnes : 1992, Ley 98/1992 art. 2 (arts. 59-62 du DL 1860/50 :
+    « régimen unificado ») ; 31-12-2024, Ley 7446/2024 arts. 1-3 et 6. Deux ruptures : aucune
+    étape promue
+  - >-
+    deux à quatre points, l'économique d'abord : (1) un taux de remplacement de 100 % à 60 ans et
+    25 ans ; (2) le passage de 36 à 120 mois, progressif jusqu'au début de 2032 (arithmétique du
+    dépôt, point de départ non fixé par la loi), les mois anciens revalorisés sur l'IPC ; (3) un
+    plancher, 33 % du salaire minimum (Ley 4426/2011) ; (4) retraités et dépense : non mesurés
+    ici (TODO)
+  - plan du chapitre en une phrase
+  todo:
+  - (documentaliste) exposé des motifs de la Ley 7446 (Mensaje 180/2024) pour « ce que la loi cherche »
+  blocs:
+  - type: reformes
+    legende: 'Jubilaciones del IPS: rupturas, 1992-2024'
+- id: mise-en-place
+  type: mise_en_place
+  titre: 'Origins: the unified pension scheme of 1992'
+  etablit: >-
+    la Ley 98/1992 unifie le régime des pensions de l'IPS (art. 2 : arts. 59-62 du DL 1860/50) :
+    retraite ordinaire à 60 ans et 25 ans, 100 % de la moyenne des 36 derniers mois ; anticipée à
+    55 ans et 30 ans, 80 % + 4 points par an jusqu'à 59 ans ; invalidité et survivants
+  prose:
+  - >-
+    l'antécédent : DL 1860/50 et lois 430/1973, 1286/1987 (pensions complémentaires), connus par
+    l'intitulé de la Ley 98 ; leur contenu n'est pas lu — constat, ancre RECHERCHE
+  - >-
+    la Ley 98/1992 (publication 22-12-1992) : types de pensions, âges, taux de remplacement et base
+    de 36 mois (art. 60) ; invalidité 50 % + 1,5 point par 50 semaines au-delà de 150 (art. 61) ;
+    survivants 60 % (art. 62) ; ce qu'elle unifie : son intitulé, sans plus (objet non relevé)
+  todo:
+  - (documentaliste) Ley 430/1973 et Ley 1286/1987 (pensions complémentaires) ; Gaceta 1992
+- id: calcul
+  type: calcul
+  titre: Who receives an IPS pension, and how much
+  etablit: >-
+    au 1-1-2026 : conditions et taux des retraites ordinaire, anticipée et proportionnelle
+    (Ley 7446 art. 2) ; salaire de référence = moyenne des N derniers mois, N passant de 36 à 120
+    (art. 6) ; plancher de 33 % du SML (Ley 4426 art. 1)
+  prose:
+  - 'objet : les retraites de vieillesse (ordinaire, anticipée, proportionnelle) ; invalidité et survivants ont leurs sections'
+  - >-
+    la chaîne en étapes numérotées, chacune avec son article : (1) conditions d'âge et de
+    cotisations (art. 2 a-c : 60/25 ; 55/30 ; 65/15, retiré de l'activité) ; (2) salaire de
+    référence : moyenne des N derniers mois déclarés avant la dernière cotisation, les 36 derniers
+    en nominal, les antérieurs revalorisés sur l'IPC (art. 6 b, c) ; option transitoire pour les
+    120 mois entiers (art. 6 a) ; (3) taux : 100 % ; 80 % + 4 points par année d'âge au-delà de
+    55 ans jusqu'à 59 ; 60 % pour 15 ans « proporcional al tiempo de aportes » (la règle « + 4
+    points par an » de MICROPAR n'est pas dans la loi : ne pas l'écrire) ; (4) plancher : 33 % du
+    SML, actualisé sur l'IPC (Ley 4426 art. 1) ; plafond : aucun article trouvé, ne pas en parler
+    au premier plan
+  - >-
+    formule : P = τ(âge, années) · (1/N) Σ_{m=1..N} W_m · I_m, I_m = 1 pour les 36 derniers mois,
+    IPC_t / IPC_m au-delà ; P ≥ 0,33 · SML ; N(t) = min(120, 36 + mois écoulés depuis la vigueur)
+    — la règle de comptage (un mois par mois de vigueur) est V, son point de départ ne l'est pas :
+    l'écrire comme lecture du dépôt
+  - >-
+    deux à quatre points : (1) la base de 120 mois existait déjà pour les volontaires depuis 2013
+    (Ley 4933, renvoi #sec-ipsa-voluntarios) ; (2) pas de taux de remplacement qui croisse avec la
+    durée au-delà de 25 ans ; (3) imposition des pensions contributives à l'IRP : non tranchée
+    (art. 56 n° 8 ne vise que les pensions non contributives) — renvoi, sans affirmer ;
+    (4) revalorisation des pensions en cours : texte non lu (TODO)
+  blocs:
+  - type: tableau_valeurs
+    ids: [ips_edad_ordinaria, ips_anios_ordinaria, ips_tasa_ordinaria, ips_tasa_anticipada, ips_meses_base_objetivo]
+    legende: 'Jubilación ordinaria del IPS: principales parámetros (Ley 98/1992 y Ley 7446/2024)'
+    label: tbl-ipsj-parametros
+    libelles: {ips_edad_ordinaria: 'Jubilación ordinaria: edad', ips_anios_ordinaria: 'Jubilación ordinaria: años de aportes', ips_tasa_ordinaria: 'Jubilación ordinaria: tasa de reemplazo', ips_tasa_anticipada: 'Jubilación anticipada a los 55: tasa de reemplazo', ips_meses_base_objetivo: 'Salario de referencia: meses promediados (una vez vigente)'}
+    orientation: parametres_en_lignes
+    entete: Parámetro
+    dates: ['1992-12-22', '2024-12-31']
+  todo:
+  - (documentaliste) Ley 4290/2011 (retraite proportionnelle, art. 59) ; plafond « 300 jornales » (article ?) ; revalorisation des pensions en cours ; lecture IPS du comptage des 120 mois (portail c=466)
+  - (rédacteur) la montée 36 → 120 se dit en prose et en formule, pas en 84 lignes de tableau ; la valeur de 2026 (48 à 59 mois) est une arithmétique du dépôt
+- id: reformes
+  type: reformes
+  titre: 'The 2024 reform: from the last three years to the last ten'
+  etablit: >-
+    la Ley 7446/2024 (vigueur 31-12-2024, art. 12) allonge la période de référence de 36 à 120
+    mois, refond l'invalidité et resserre la retraite proportionnelle ; seule grande réforme depuis
+    1992
+  prose:
+  - 'objet : la réforme de 2024 ; date en lien vers son ancre de registre'
+  - >-
+    ce que la loi cherche : son intitulé (« sustituyen, modifican e incorporan varias
+    disposiciones del régimen legal del IPS ») ; exposé des motifs non lu, sinon « objet non
+    relevé » ; contexte : presse de l'époque (NV) seulement comme indice, à remplacer par une
+    source primaire (TODO) ; avant → après : 36 → 120 mois (art. 6) ; invalidité 50 % + 1,5 point
+    par 50 semaines au-delà de 150 → + 1,5 point par année au-delà de 3 ans, sur 120 mois (art. 3) ;
+    proportionnelle 65 ans et 15 ans, 60 % (art. 2 c ; texte antérieur NV) ; ANDE, 42,5 % à 15 ans
+    et 60 ans (art. 4) en une incise
+  - >-
+    entre-temps 1992-2024, une phrase et renvoi au registre : pension minimum (2011) et affiliation
+    volontaire (2013) dans leurs sections ; Ley 4290/2011 en ligne signalée (texte non lu)
+  blocs:
+  - type: registre
+    titre: 'Jubilaciones del IPS: textos fecha por fecha, con su alcance, 1943-2026'
+    ancres: true
+  todo:
+  - '(documentaliste) Mensaje 180/2024 et sources primaires de l''époque (IPS, MEF : situation du fonds de pensions)'
+- id: etat-du-droit
+  type: etat_du_droit
+  titre: IPS pensions on 1 January 2026
+  etablit: >-
+    conditions, taux et base en vigueur au 1-1-2026 (période de référence en cours d'allongement) ;
+    pension minimum en guaraníes à dériver du SML seulement quand le décret est lu ; retraités non
+    comptés
+  prose:
+  - l'état du droit, dit par sa date
+  - 'population couverte : retraités et pensionnés de l''IPS par type, non relevés (TODO) ; complément (personnes âgées sans pension contributive) → renvoi à la pension universelle des personnes âgées (#sec-pension-universal, volume Social benefits)'
+  blocs:
+  - type: etat_du_droit
+  - type: valeurs
+    ids: [ips_edad_ordinaria, ips_anios_ordinaria, ips_tasa_ordinaria, ips_tasa_anticipada, ips_tasa_invalidez_base, ips_tasa_reversion, ips_haber_minimo_sml]
+  todo:
+  - '(documentaliste) annuaire statistique IPS : retraités et pensionnés par type, pension moyenne'
+- id: invalidez
+  type: secondaire
+  titre: Disability pensions
+  etablit: >-
+    deux pensions d'invalidité : maladie commune ou accident non professionnel, 50 % + 1,5 point
+    par année au-delà de 3 ans (Ley 7446 art. 3 a) ; accident du travail ou maladie professionnelle,
+    grille par perte de capacité et ancienneté (art. 3 b)
+  prose:
+  - 'née de la Ley 98/1992 (art. 61), refondue en 2024 (renvoi #sec-ipsj-reformes)'
+  - >-
+    le mécanisme : moyenne des 120 mois précédant la déclaration (moins si la carrière est plus
+    courte) ; plafond 100 % ; conditions d'ouverture (art. 54 du DL 1860/50) non lues : ne pas les
+    dire ; grille art. 3 b) en tableau court d'après la loi (perte 30-100 % × ancienneté 3-5 … 20+ ;
+    à 100 % : 75 ; 79,5 ; 85,5 ; 93 ; 100 %)
+  - 'son évolution propre : 1992 → 2024 (deux états, dits dans l''avant → après)'
+  blocs:
+  - type: registre
+    titre: 'Pensiones por invalidez: textos y tasas, 1992-2026'
+    regime: invalidez
+  todo:
+  - (documentaliste) art. 54 du DL 1860/50 (conditions) ; (données) saisir la grille art. 3 b) comme paramètre barème pour un bloc tableau_valeurs
+- id: sobrevivientes
+  type: secondaire
+  titre: Survivors' pensions
+  etablit: >-
+    60 % de la pension du défunt, dans un ordre exclusif d'ayants droit, si le défunt était
+    retraité, avait droit à la retraite ou comptait 750 semaines (Ley 98/1992 art. 2, art. 62 du
+    DL 1860/50 ; non modifié en 2024)
+  prose:
+  - née de la Ley 98/1992 (antécédent non lu)
+  - 'le mécanisme : taux, ayants droit, conditions — ceux de l''article lu ; âges et paiement unique au conjoint de moins de 40 ans (MICROPAR) : NV, ne pas les écrire'
+  - 'son évolution propre : aucune modification lue'
+  blocs:
+  - type: registre
+    titre: 'Pensiones de sobrevivencia: textos, 1992-2026'
+    regime: sobrevivientes
+  todo:
+  - (documentaliste) règles d'âge et de durée pour le conjoint survivant (texte en vigueur)
+- id: minimo
+  type: secondaire
+  titre: The minimum pension
+  etablit: >-
+    depuis la Ley 4426/2011 (Gaceta 14-09-2011), aucune pension IPS n'est inférieure à 33 % du
+    salaire minimum légal, actualisé chaque année sur l'IPC ; s'applique aux pensions anciennes et
+    nouvelles, sans cumul avec d'autres prestations IPS dépassant le minimum (arts. 1-3)
+  prose:
+  - 'née de la Ley 4426/2011 (#g-haber-minimo) : rupture propre (nouvel objectif, plancher), hors grande réforme ; ses mots : l''intitulé'
+  - 'le mécanisme : 33 % du SML « actividades diversas » ; actualisation IPC (BCP) ; non-cumul (art. 3)'
+  - 'son évolution propre : aucune modification lue'
+  blocs:
+  - type: registre
+    titre: 'Jubilación mínima del IPS: textos y tasa, 2011-2026'
+    regime: minimo
+  todo:
+  - (documentaliste) nombre de pensions portées au minimum (IPS)
+- id: rendement
+  type: rendement
+  titre: Expenditure
+  etablit: >-
+    ce que coûtent les pensions de l'IPS et l'équilibre du fonds commun — aucune série relevée :
+    constat et TODO
+  prose:
+  - 'constat sans récit de recherche : pas de série de dépense de pensions IPS dans cette édition ; aucun chiffre de presse'
+  todo:
+  - >-
+    (documentaliste) états financiers IPS (fonds commun de jubilaciones : cotisations, prestations,
+    réserves), étude actuarielle si publiée → séries py-ips-jubilaciones-gasto, py-ips-jubilados ;
+    monnaie constante ; bloc serie (fig-ipsj-gasto, réforme 2024 marquée)
+base_legislative: true

@@ -1,0 +1,72 @@
+# En resumen {#sec-prestations-sociales-presentation}
+
+Este volumen trata las dos principales prestaciones monetarias no contributivas del Paraguay, ambas
+administradas por el Ministerio de Desarrollo Social ([MDS](#g-mds)). La primera es la
+[pensión universal](#g-pension-universal) para personas mayores de 65 años, establecida por la Ley
+7322/2024, cuyo monto mensual no puede ser inferior a un cuarto del
+[salario mínimo legal](#g-sml) [@ley7322_2024, art. 3]. La segunda es Tekoporã, la
+[transferencia monetaria condicionada](#g-tmc) a familias en situación de pobreza y pobreza
+extrema, regulada por la Ley 4087/2011 [@ley4087_2011, arts. 1 y 4]. Ninguna se financia con
+aportes: la pensión se sostiene con un fondo propio alimentado por ingresos tributarios
+[@ley7322_2024, arts. 7-8], y Tekoporã es un subsidio en efectivo condicionado a los compromisos de
+la familia en materia de escolaridad y salud [@ley4087_2011, art. 4].
+
+| Prestación | Quién la recibe | Qué paga | Texto fundacional |
+|---|---|---|---|
+| Pensión universal para personas adultas mayores (@sec-pension-universal) | Personas mayores de 65 años (60 con discapacidad severa, 55 en comunidades indígenas) sin salario, jubilación, aporte a la seguridad social ni impuesto a la renta | Una asignación mensual de al menos el 25 % del salario mínimo legal | Ley 7322/2024 [@ley7322_2024] |
+| Tekoporã (@sec-tekopora) | Familias en situación de pobreza y pobreza extrema que cumplen condiciones de escolaridad, vacunación y controles de salud | Un bono alimentario por familia y un monto por integrante elegible, pagado cada dos meses [@mds_tekopora] | Ley 4087/2011 [@ley4087_2011] |
+
+: Prestaciones monetarias no contributivas que cubre este volumen, Paraguay, 1 de enero de 2026 {#tbl-prestations-carte .striped}
+
+En 2025, las dos prestaciones representaron el 5,6 % y el 1,9 % del ingreso del quinto más pobre de
+los hogares, frente al 1,5 % y el 0,2 % del ingreso de la totalidad de los hogares
+(@tbl-prestations-poids) [@ine_pobreza_monetaria_2025, p. 20].
+
+| Prestación | Todos los hogares<br>(% del ingreso total) | Quinto más pobre<br>(% del ingreso total) |
+|---|---:|---:|
+| Pensión para personas mayores ("Adulto Mayor") | 1,5 | 5,6 |
+| Tekoporã | 0,2 | 1,9 |
+
+: Lo que representan las dos prestaciones en el ingreso de los hogares, Paraguay, 2025 (%) {#tbl-prestations-poids .striped}
+
+Fuente: Instituto Nacional de Estadística, *Principales Resultados de Pobreza Monetaria y
+Distribución de Ingresos – 2025*, cuadro 4 [@ine_pobreza_monetaria_2025, p. 20].
+
+Nota: encuesta estadística oficial (EPHC 2025), ingreso declarado por los hogares. Población de
+referencia: excluidos Boquerón, Alto Paraguay, comunidades indígenas, viviendas colectivas y
+empleados domésticos que residen en el hogar [@ine_pobreza_monetaria_2025, pp. 15-17].
+
+El volumen tiene dos capítulos.
+
+- **Pensión universal para personas adultas mayores** (@sec-pension-universal). El capítulo expone
+  la ley de 2024 que reemplazó la *pensión alimentaria* creada en 2009, las condiciones de ingreso y
+  las exclusiones, el piso vinculado al salario mínimo y la incorporación gradual de beneficiarios
+  de mayor a menor edad, y el acceso anticipado otorgado a las personas con discapacidad severa y a
+  las comunidades indígenas.
+- **Tekoporã** (@sec-tekopora). El capítulo traza el programa desde su inicio en 2005 hasta su ley de
+  2011, explica las condiciones y la escala de la transferencia tal como las publica el MDS, y
+  describe el monto único pagado a las familias indígenas.
+
+::: {.callout-note title="Convenciones de lectura"}
+
+- **Fecha del derecho.** Cada capítulo expone el derecho al 1 de enero de 2026; los textos
+  posteriores se mencionan cuando están identificados.
+- **Montos.** Los montos están en guaraníes corrientes (G). Los montos de Tekoporã son los que
+  publica el MDS en su página del programa, consultada el 18 de diciembre de 2026; la fecha desde
+  la cual se aplican no está establecida.
+- **Familias de cifras.** Las cifras presupuestarias, administrativas y de encuesta se mantienen
+  separadas. Las participaciones en el ingreso de los hogares provienen de la encuesta de hogares
+  del Instituto Nacional de Estadística (INE) y no son razones presupuestarias.
+- **Términos en español.** Los términos jurídicos se mantienen en español, en cursiva, con un enlace
+  al glosario en su primera aparición.
+
+:::
+
+| Tema relacionado | Dónde se trata |
+|---|---|
+| Jubilaciones contributivas (IPS, Caja Fiscal) | Volumen de Jubilaciones |
+| Pobreza monetaria (encuesta de hogares del INE) | Volumen de Marco general |
+| Alimentación escolar ([Hambre Cero](#g-hambre-cero)) | Futuro capítulo de este volumen |
+| Tarifa social de electricidad (ANDE) | Futuro capítulo de este volumen |
+
+: Temas relacionados con este volumen y dónde se tratan {#tbl-prestations-limitrophes .striped}

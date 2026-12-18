@@ -1,0 +1,37 @@
+---
+title: Guía de políticas públicas — Paraguay
+subtitle: Historia, textos, datos y análisis de las políticas públicas
+format:
+  html:
+    include-in-header: _socle_accueil.html
+---
+
+::: {.lien-langue}
+[English](../en/index.html){lang="en"}
+:::
+
+## Partes
+
+::: {.sommaire-parties}
+
+### I. El marco {#partie-1}
+
+- [El marco](./cadre/)
+
+### II. Los ingresos del trabajo y de la actividad {#partie-2}
+
+- [El mercado de trabajo](./marche_travail/)
+
+### III. Impuestos, cotizaciones y prestaciones {#partie-3}
+
+- [La tributación](./fiscalite/)
+
+  El impuesto a la renta personal (IRP) y el impuesto al valor agregado (IVA) desde la reforma de 2019 (Ley 6380/2019), con su historia desde 1991, sus tasas y umbrales, y el peso del IVA en la recaudación tributaria.
+
+- [Las cotizaciones sociales](./cotisations_sociales/)
+
+- [Las jubilaciones y pensiones](./retraites/)
+
+- [Las prestaciones sociales](./prestations_sociales/)
+
+:::

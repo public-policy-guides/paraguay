@@ -1,0 +1,217 @@
+# Variante es (engendrée de retraites-caja_fiscal-plan.yml : chemin site/es, légendes des blocs en
+# espagnol ; le reste du plan suit la version en — la tenir à jour avec elle).
+# Plan de l'architecte — « Public-sector pensions (Caja Fiscal) » (site/es/retraites/_caja_fiscal.qmd).
+# Fiche : docs/notes/cotisations-retraites-plan.md. Matière : docs/notes/cotisations-retraites-note.md
+# §4 (V / V-sec / NV). Le chapitre porte cotisations ET pensions de la Caja Fiscal (arbitrage n° 1
+# de la fiche) ; le volume Social contributions y renvoie.
+# Le dispositif dispositifs/caja-fiscal.yml n'existe pas encore : à créer d'après la fiche (§ 5).
+# Régimes : (aucun) programme civil, administration publique ; « docentes » (Magisterio,
+# docentes universitarios, Institutos de Educación Superior, magistrats) ; « fuerzas » (Police,
+# Forces armées).
+chapitre:
+  titre: Public-sector pensions (Caja Fiscal)
+  ancre: sec-caja-fiscal
+  prefixe: cf
+dispositif: dispositifs/caja-fiscal.yml
+qmd: site/es/retraites/_caja_fiscal.qmd
+date_etat: '2026-03-18'
+sections:
+- id: vue-ensemble
+  type: en_bref
+  titre: Overview
+  etablit: >-
+    la Caja Fiscal verse les retraites des agents publics civils, enseignants, magistrats,
+    militaires et policiers, gérée par la DGJP du MEF ; financée jusqu'en 2026 par une cotisation
+    unique de 16 % des affiliés (Ley 2345/2003 art. 1) et par le budget, elle reçoit depuis la
+    Ley 7633/2026 une cotisation de 16 % ou 19 % selon le résultat du secteur et 10 % de l'État
+    employeur (art. 4) ; déficit cumulé 2021-2025 : USD 1 380 M (MEF, V-sec)
+  prose:
+  - >-
+    l'essentiel en une phrase : régime de retraite par répartition des agents publics (#g-caja-fiscal,
+    #g-dgjp), distinct de l'IPS (renvoi #sec-ips-jubilaciones), programmes contributifs civil et
+    non civil ; les programmes non contributifs (vétérans, pensions de grâce, Ley 2345 art. 3)
+    hors champ, une ligne
+  - >-
+    tableau des ruptures à quatre colonnes : 2003, Ley 2345/2003 arts. 1, 5, 8-10 (« reforma y
+    sostenibilidad ») ; 18-03-2026, Ley 7633/2026 arts. 3-6, 12, 17-18 (« reforma del sistema de
+    jubilaciones y pensiones del sector público ») ; antécédents de 1909 et 1937-1954 en lignes
+    signalées « text not read »
+  - >-
+    deux à quatre points, l'économique d'abord : (1) le déficit, USD 380 M en 2025, couvert par
+    l'impôt pour les forces publiques et par l'excédent du programme civil pour le Magistère
+    (MEF, janvier 2026, famille budgétaire, dollars courants tels que publiés) ; (2) 237 853
+    cotisants pour 83 437 retraités et pensionnés, ratio 2,9 (déc. 2025, même source) ; (3) départs
+    précoces : 57 ans en moyenne, 52 ans au Magistère et dans les forces ; (4) la réforme de 2026
+    porte sur le financement et sur les âges, pas sur l'administration publique générale (62 ans
+    inchangé)
+  - plan du chapitre en une phrase
+  blocs:
+  - type: reformes
+    legende: 'Caja Fiscal: rupturas, 2003-2026'
+- id: mise-en-place
+  type: mise_en_place
+  titre: 'Origins: the 2003 sustainability reform'
+  etablit: >-
+    le régime antérieur (Ley de Organización Administrativa de 1909, décrets-lois 1937-1954, connus
+    par leurs abrogations) ; la Ley 2345/2003 fixe un taux unique de 16 % « hasta tanto se logre el
+    equilibrio financiero » (art. 1), une base de 5 ans (art. 5), une retraite obligatoire à 62 ans
+    avec 10 ans de service (art. 9) et une revalorisation sur les salaires publics plafonnée par
+    l'IPC (art. 8)
+  prose:
+  - >-
+    l'antécédent : Ley de Organización Administrativa du 22-06-1909 (arts. 241-264), DL 11308/37,
+    7648/45, 11071/45, 23/1954 — cités par les abrogations des lois 2345 et 7633, non lus : constat,
+    ancre RECHERCHE
+  - >-
+    la Ley 2345/2003 (Gaceta 30-12-2003) : ses mots (intitulé, art. 1) ; architecture : séparation
+    comptable des programmes (art. 3) ; taux de remplacement 20 % à 10 ans + 2,7 points par année
+    jusqu'à 100 % (art. 9) ; départ possible à 50 ans et 20 ans avec coefficient âge/62 (art. 10) ;
+    Magistère 25 ans à 83 %, 28 ans à 87 % (art. 13) ; réversion (art. 6) en une incise
+  todo:
+  - (documentaliste) date d'effet de la Ley 2345 (promulgation 24-12-2003, publication 30-12-2003, vigueur ?) ; Ley 2527/2004 ; contexte de 2003 (sources primaires)
+- id: calcul
+  type: calcul
+  titre: 'How the Caja Fiscal is financed, and how pensions are calculated'
+  etablit: >-
+    au 18-03-2026 : cotisation de l'affilié 16 % (secteurs excédentaires) ou 19 % (déficitaires),
+    définis par le résultat de l'exercice précédent (art. 3 f, 4 a) ; État 10 %, ou davantage selon
+    les crédits budgétaires (art. 4 b) ; assiette plafonnée au traitement du Contralor General
+    (art. 5) ; pension de l'administration publique : 62 ans, 20 % + 2,7 points par année au-delà
+    de 10, base 5 ans (Ley 2345 arts. 5, 9)
+  prose:
+  - 'objet : le financement (cotisations) et la pension de l''administration publique ; enseignants, magistrats et forces ont leurs sections'
+  - >-
+    la chaîne en étapes numérotées, chacune avec son article : (1) assiette, rémunération imposable
+    plafonnée (art. 5) ; (2) cotisation de l'affilié selon la classe du secteur (art. 3 f, 4 a) —
+    la liste des secteurs n'est pas dans la loi : ne pas l'écrire (inférence 16 % administration
+    publique / 19 % ailleurs = NV) ; (3) part de l'État (art. 4 b) : 10 %, et le MEF publie chaque
+    année l'équivalent des crédits en % de la masse salariale ; (4) pension : base, moyenne des
+    5 dernières années (Ley 2345 art. 5), taux (art. 9) ; (5) revalorisation sur la variation du
+    SML, plafonnée à 25 % du SML par bénéficiaire (Ley 7633 art. 6) ; enseignants : 5,5 % à l'IPS
+    pour la santé (art. 16, renvoi #sec-ipsa-jubilados)
+  - >-
+    formule : C = c_s · min(W, W_max) + 0,10 · W, c_s ∈ {16 %, 19 %} ; P = min(1 ; 0,20 + 0,027 ·
+    (n − 10)) · W̄_5 ; valeurs en égalités datées
+  - >-
+    deux à quatre points : (1) sans cotisation employeur jusqu'en 2026, le déficit passait par le
+    budget (Ley 2345 art. 1 : « partida presupuestaria ») ; (2) la proposition MEF de janvier 2026
+    (19 % + 3 %) et la loi adoptée (19 % + 10 %) diffèrent : le dire, source citée ; (3) date
+    d'application des nouveaux taux dans la paie : la loi dit le 18-03-2026, « avril 2026 » est NV
+  blocs:
+  - type: tableau_valeurs
+    ids: [cf_aporte_afiliado, cf_aporte_afiliado_deficitario, cf_aporte_estado]
+    legende: 'Caja Fiscal: tasas de cotización (porcentaje de la remuneración imponible)'
+    label: tbl-cf-aportes
+    libelles: {cf_aporte_afiliado: 'Afiliado, sectores superavitarios (todos los afiliados antes de 2026)', cf_aporte_afiliado_deficitario: 'Afiliado, sectores deficitarios', cf_aporte_estado: Estado como empleador (mínimo)}
+    unite: "% de la remuneración imponible"
+  - type: registre
+    titre: 'Caja Fiscal: reembolso, sobrevivencia, acumulación y reglas de transición (Ley 2345/2003 arts. 6, 10; Ley 7633/2026 arts. 7-8, 11, 19-20)'
+  todo:
+  - (documentaliste) décret réglementaire de la Ley 7633 (art. 23) et liste officielle des secteurs déficitaires 2026 ; circulaire DGJP sur la date d'application
+  - (documentaliste) Ley 2345 arts. 2, 4, 11, 12 (invalidité, réversion détaillée) non lus
+- id: reformes
+  type: reformes
+  titre: 'The 2026 reform: State contribution, differentiated rates and minimum ages'
+  etablit: >-
+    la Ley 7633/2026, en vigueur le 18-03-2026 (art. 24), différencie la cotisation selon le
+    résultat du secteur, crée une contribution de l'État employeur, indexe les pensions sur le SML,
+    introduit des âges minimaux pour enseignants, magistrats et forces et met fin à
+    l'« equiparación » des forces avec les actifs
+  prose:
+  - 'objet : la réforme de 2026, seule depuis 2003 ; date en lien vers son ancre de registre'
+  - >-
+    ce que la loi cherche : ses mots (intitulé « De la reforma de la Caja Fiscal ») ; contexte :
+    présentation MEF de janvier 2026 (V-sec, citée comme telle : déficits par secteur, projection
+    « en 2028 le programme civil couvert par l'impôt ») ; avant → après : 16 % pour tous (Ley 2345
+    art. 1, abrogé) → 16/19 % ; pas de contribution employeur → 10 % ; revalorisation sur salaires
+    publics plafonnée par l'IPC → SML plafonné à 25 % du SML ; Magistère sans âge → 53 ans ;
+    forces : âge libre, « equiparado al activo » → 55 ans et 25 ans ; options de transition
+    (arts. 13-14, 19-20)
+  - >-
+    entre-temps 2003-2026, une phrase et renvoi au registre : Ley 2527/2004, Ley 4493/2011,
+    Ley 7280/2024 (police) — lignes signalées, non lues
+  - >-
+    l'action d'inconstitutionnalité de mai 2026 (presse seule, NV) : rien au premier plan ; TODO
+  blocs:
+  - type: registre
+    titre: 'Caja Fiscal: textos fecha por fecha, con su alcance, 1909-2026'
+    ancres: true
+  todo:
+  - (documentaliste) décision de la CSJ sur l'action contre la Ley 7633 ; exposé des motifs (SILpy)
+- id: etat-du-droit
+  type: etat_du_droit
+  titre: The Caja Fiscal on 18 March 2026
+  etablit: >-
+    taux, âges et bases par programme au 18-03-2026 ; cotisants et retraités par secteur à
+    décembre 2025 (MEF, V-sec)
+  prose:
+  - l'état du droit, dit par sa date (entrée en vigueur de la Ley 7633) ; la date de 1-1-2026 des autres chapitres ne convient pas ici (la réforme est postérieure) — le dire
+  - >-
+    population couverte : tableau court cotisants / retraités par secteur (Administration publique
+    83 697 / 20 669 ; Magistrats 3 007 / 954 ; Magistère 82 292 / 40 344 ; Docents universitaires
+    13 176 / 2 051 ; Forces armées 17 315 / 8 649 ; Police 38 366 / 10 770), MEF déc. 2025, famille
+    administrative ; complément : agents publics affiliés à l'IPS ou à d'autres caisses — non mesuré
+  blocs:
+  - type: etat_du_droit
+  - type: valeurs
+    ids: [cf_aporte_afiliado, cf_aporte_afiliado_deficitario, cf_aporte_estado, cf_edad_obligatoria, cf_tasa_10_anios, cf_tasa_por_anio, cf_anios_base]
+  todo:
+  - (données) verser les effectifs MEF déc. 2025 au cache (py-mef-caja-fiscal-afiliados) et remplacer le tableau fait main par un bloc tableau_series
+- id: docentes
+  type: secondaire
+  titre: Teachers, university staff and judges
+  etablit: >-
+    retraite ordinaire à partir de 53 ans et 25 ans de cotisations, 78 % à 85 % selon l'âge,
+    jusqu'à 90 % à 30 ans (Ley 7633 art. 12) ; base 5 ans, 10 ans pour le Magistère si les heures
+    ont augmenté (art. 15) ; options transitoires (arts. 13-14)
+  prose:
+  - 'née de la Ley 2345 (art. 13, Magistère) ; refondue en 2026 (renvoi #sec-cf-reformes)'
+  - >-
+    le mécanisme : grille art. 12 en tableau court d'après la loi (deux lignes, 25 et 30 ans ; six
+    colonnes d'âge 53 à ≥ 58) ; année de service en plus par enfant pour les enseignantes (max. 2) ;
+    transition enseignants ≥ 20 ans (art. 13) ; magistrats ≥ 20 ans et 58 ans, option dans les
+    6 mois (art. 14)
+  - 'son évolution propre : 2003 → 2026, dit dans l''avant → après'
+  blocs:
+  - type: registre
+    titre: 'Docentes, docentes universitarios y magistrados: reglas de jubilación y transición, 2003-2026'
+    regime: docentes
+  todo:
+  - (données) saisir la grille art. 12 comme paramètre barème (cf_docentes_tasas) pour un bloc tableau_valeurs
+- id: fuerzas
+  type: secondaire
+  titre: Police and armed forces
+  etablit: >-
+    depuis la Ley 7633 (arts. 17-18) : 55 ans et 25 ans de cotisations, 75 % à 90 % selon l'âge et
+    la durée, base 5 ans ; fin de l'alignement des pensions sur la solde des actifs ; transition
+    pour les entrés sous la Ley 1115/1997
+  prose:
+  - 'née de la Ley 7633 (renvoi #sec-cf-reformes) ; régimes antérieurs (Ley 222/1993, Ley 1115/1997, Ley 4493/2011) connus par le résumé MEF seulement : une phrase, source dite'
+  - 'le mécanisme : grille art. 17 (nouvel art. 93 de la Ley 7280/2024), reprise à l''art. 18 ; transition art. 18'
+  - 'son évolution propre : une rupture lue (2026)'
+  blocs:
+  - type: registre
+    titre: 'Policía y fuerzas armadas: reglas de jubilación, 2026'
+    regime: fuerzas
+  todo:
+  - (documentaliste) Ley 1115/1997, Ley 222/1993, Ley 4493/2011, Ley 7280/2024 (régimes antérieurs)
+- id: rendement
+  type: rendement
+  titre: Financing and deficit
+  etablit: >-
+    résultat de la Caja Fiscal par programme et secteur, 2021-2025 (MEF, janvier 2026, famille
+    budgétaire, USD courants tels que publiés) : déficit cumulé USD 1 380 M, dont 801 M pour les
+    forces publiques ; −380 M en 2025
+  prose:
+  - >-
+    famille budgétaire seule (DGJP, SINARH, JUPE) ; dollars tels que publiés, sans conversion
+    maison ; tableau du déficit 2025 par secteur (Administration publique + 17 ; Magistrats − 6 ;
+    Magistère − 174 ; Docents − 7 ; FFAA − 102 ; Police − 108) ; la projection « 2028 » citée comme
+    projection du MEF, non comme fait
+  todo:
+  - >-
+    (données) verser au cache py-mef-caja-fiscal-resultado (USD M, par secteur, 2021-2025) et, si
+    disponible, en guaraníes (budget, MEF) ; monnaie constante ; puis bloc tableau_series
+    (tbl-cf-deficit) et bloc serie (fig-cf-deficit, réformes 2026 marquées) quand la série s'allonge
+  - (documentaliste) série longue DGJP (rapports annuels) et étude actuarielle MEF 2024
+base_legislative: true

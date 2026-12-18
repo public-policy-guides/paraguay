@@ -1,0 +1,13 @@
+```{=comment}
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
+```
+
+| Parámetro | Valor | Desde | Texto |
+|---|---|---|---|
+| Afiliado, sectores superavitarios (todos los afiliados antes de 2026) | **16 %** | 2003 `traduction manquante : periode`{=comment} | Ley N° 2345 de reforma y sostenibilidad de la Caja Fiscal. Sistema de jubilaciones y pensiones del sector público, arts. 1, 3, 5, 8-10, 13-15 [@ley2345_2003] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment} |
+| Afiliado, sectores deficitarios | **19 %** | 2026 `traduction manquante : periode`{=comment} | Ley N° 7633 que establece medidas para la reforma del sistema de jubilaciones y pensiones del sector público (de la reforma de la Caja Fiscal), arts. 1-11, 19-24 [@ley7633_2026] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment} |
+| Estado como empleador (mínimo) | **10 %** | 2026 `traduction manquante : periode`{=comment} | Ley N° 7633 que establece medidas para la reforma del sistema de jubilaciones y pensiones del sector público (de la reforma de la Caja Fiscal), arts. 1-11, 19-24 [@ley7633_2026] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment} |
+| Edad obligatoria de jubilación (administración pública) | **62 years** | 2003 `traduction manquante : periode`{=comment} | Ley N° 2345 de reforma y sostenibilidad de la Caja Fiscal. Sistema de jubilaciones y pensiones del sector público, arts. 1, 3, 5, 8-10, 13-15 [@ley2345_2003] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment} |
+| Tasa de reemplazo a los 10 años (administración pública) | **20 %** | 2003 `traduction manquante : periode`{=comment} | Ley N° 2345 de reforma y sostenibilidad de la Caja Fiscal. Sistema de jubilaciones y pensiones del sector público, arts. 1, 3, 5, 8-10, 13-15 [@ley2345_2003] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment} |
+| Tasa adicional por año más allá de 10 (administración pública) | **2,7 %** | 2003 `traduction manquante : periode`{=comment} | Ley N° 2345 de reforma y sostenibilidad de la Caja Fiscal. Sistema de jubilaciones y pensiones del sector público, arts. 1, 3, 5, 8-10, 13-15 [@ley2345_2003] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment} |
+| Años base (salario de referencia) | **5 years** | 2003 `traduction manquante : periode`{=comment} | Ley N° 2345 de reforma y sostenibilidad de la Caja Fiscal. Sistema de jubilaciones y pensiones del sector público, arts. 1, 3, 5, 8-10, 13-15 [@ley2345_2003] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment} |

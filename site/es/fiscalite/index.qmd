@@ -1,0 +1,22 @@
+# Presentación {#sec-fiscalite-presentation}
+
+Este volumen abarca los dos impuestos que la reforma de 2019 — la Ley N° 6380/2019 de modernización
+y simplificación del sistema tributario nacional, vigente desde el 1 de enero de 2020 [@ley6380_2019] —
+sitúa en el centro de la tributación de los hogares paraguayos: el impuesto a la renta personal
+([*Impuesto a la Renta Personal*, IRP](#g-irp)) y el impuesto al valor agregado
+([*Impuesto al Valor Agregado*, IVA](#g-iva)).
+
+Los dos impuestos pesan de manera muy distinta. El IVA aportó entre el 50,6 % y el 53,8 % de los
+impuestos recaudados por la administración tributaria cada año entre 2022 y 2025
+[@mef_ifp_2024; @mef_ifp_2025]; el IRP, entre el 1,3 % y el 1,4 % [@mef_ifp_2024; @mef_ifp_2025]. El
+IRP sobre las rentas de servicios personales solo se aplica una vez que el ingreso bruto anual de
+una persona por ese concepto supera G 80.000.000 [@ley6380_2019, art. 62].
+
+- [Impuesto a la renta personal (IRP)](_irp.qmd): sus dos categorías — rentas de servicios personales
+  y rentas y ganancias del capital —, las reformas de 2012 y 2020, el baremo y el umbral.
+- [Impuesto al valor agregado (IVA)](_iva.qmd): desde su creación por la reforma tributaria de 1991
+  hasta la ley de 2019, las tasas del 10 % y del 5 %, las exoneraciones y las reglas aplicables a los
+  prestadores de servicios personales independientes.
+
+El impuesto a la renta empresarial (IRE), el impuesto a los dividendos (IDU), los impuestos
+selectivos (ISC) y los impuestos locales tendrán sus propios capítulos.

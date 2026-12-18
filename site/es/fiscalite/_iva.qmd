@@ -1,0 +1,514 @@
+# Impuesto al valor agregado (IVA) {#sec-iva}
+
+<!-- Squelette engendré par socle-squelette depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par socle-engendrer. -->
+
+## En resumen {#sec-iva-vue-ensemble}
+
+El impuesto al valor agregado, el *[Impuesto al Valor Agregado](#g-iva)* (IVA), es el impuesto
+general del Paraguay sobre el consumo. Se aplica a la enajenación de bienes, a la prestación de
+servicios distintos de los realizados en relación de dependencia, y a la importación de bienes
+[@ley6380_2019, art. 80]. Las empresas, los profesionales independientes y los importadores lo pagan
+al Fisco, a través de la administración tributaria ([DNIT](#g-dnit), que sucedió a la SET conforme a
+la Ley 7143/2023 [@ley7143_2023, art. 23]); como cada uno de ellos recupera el impuesto cargado sobre
+sus propias compras, su carga recae sobre el consumidor final. Cada mes, el contribuyente calcula el
+impuesto correspondiente a sus ventas, el *[IVA Débito](#g-iva-debito)*, y le deduce el impuesto
+pagado en sus compras e importaciones, el *[IVA Crédito](#g-iva-credito)* [@ley6380_2019, arts.
+86-89]. La tasa general es del 10 %; una tasa reducida del 5 % se aplica a una lista cerrada de
+bienes y operaciones — alquiler de vivienda, inmuebles, alimentos básicos, productos agropecuarios,
+medicamentos [@ley6380_2019, art. 90].
+
+El IVA es el mayor de los impuestos recaudados por la administración tributaria: aportó entre el
+50,6 % (2022) y el 53,8 % (2023) de los impuestos recaudados por la administración tributaria entre
+2022 y 2025 [@mef_ifp_2024, p. 22; @mef_ifp_2025, p. 26]. Su historia está marcada por tres rupturas:
+su creación por la reforma tributaria de 1991, aplicada desde [1992](#r-iva-1992); la introducción de
+la tasa reducida del 5 % en [2004](#r-iva-2004); y su reinstauración, con la misma arquitectura de dos
+tasas, en la ley de modernización tributaria vigente desde el [1 de enero de 2020](#r-iva-2020).
+
+::: {.callout-note title="Cómo se leen las fechas en este capítulo"}
+Cada ruptura se data en el momento en que su texto entra en vigencia, cuando ese momento es
+conocido. Para [1992](#r-iva-1992), la fecha es la de la entrada en vigencia general de la reforma
+tributaria de 1991 (11 de enero de 1992), no la del primer cobro efectivo del IVA, que no está
+establecida. Para [2004](#r-iva-2004), el año es el de la Ley 2421/2004; su fecha exacta de
+promulgación queda por confirmar. Para [2020](#r-iva-2020), la fecha es el 1 de enero de 2020,
+fijada por el decreto reglamentario [@decreto3107_2019, art. 4].
+:::
+
+{{< include _gen/iva-vue-ensemble-reformes.md >}}
+
+El cuadro anterior expone las tres rupturas una junto a otra. En 1991, el Congreso crea el impuesto
+en una ley cuyo título anuncia una reforma completa, *Que establece el nuevo régimen tributario*: su
+artículo 77 se abre con las palabras «Créase un impuesto que se denominará Impuesto al Valor
+Agregado» [@ley125_1991, art. 77]. En 2004, una ley de *reordenamiento administrativo y de
+adecuación fiscal* reescribe los artículos del IVA de la ley de 1991; su artículo 6 da una nueva
+redacción al artículo 91, que mantiene el 10 % «para todos los demás casos» y crea una tasa del 5 %
+[@ley2421_2004, art. 6]. En 2019, la ley *De modernización y simplificación del sistema tributario
+nacional* deroga el IVA de 1991 y lo reinstaura en su Libro II, artículos 80 a 106, vigente desde el
+1 de enero de 2020 [@ley6380_2019, arts. 80-106, 153; @decreto3107_2019, art. 4].
+
+<!-- TODO (documentaliste) : exposés des motifs des Leyes 125/1991, 2421/2004 et 6380/2019 (SILpy, MEF/SET) pour le contexte et « ce que la loi cherche » au-delà des intitulés -->
+
+Cuatro características resumen el impuesto:
+
+- **Cerca de la mitad de los impuestos recaudados.** El IVA recaudó PYG 21.587 mil millones en 2025,
+  el 52,0 % de los impuestos recaudados por la administración tributaria ese año (@sec-iva-rendement)
+  [@mef_ifp_2025, p. 26].
+- **Dos tasas, 10 % y 5 %.** La estructura creada en 2004 no ha cambiado en principio desde entonces;
+  la ley de 2020 redefinió la lista de bienes y operaciones gravados al 5 %, pero mantuvo ambas tasas
+  [@ley2421_2004, art. 6; @ley6380_2019, art. 90].
+- **Sin devolución fuera de las exportaciones.** Cuando el *IVA Crédito* de un mes supera al *IVA
+  Débito*, el excedente se traslada a los meses siguientes; solo los exportadores pueden obtener su
+  devolución [@ley6380_2019, arts. 88, 101].
+- **Operaciones exoneradas.** Algunas ventas y servicios quedan enteramente fuera del impuesto, entre
+  ellos los combustibles derivados del petróleo, los servicios educativos y el transporte público de
+  pasajeros [@ley6380_2019, art. 100].
+
+El capítulo vuelve primero a la creación del impuesto por la reforma de 1991 (@sec-iva-mise-en-place),
+expone luego el cálculo mensual común a todas las tasas (@sec-iva-calcul) y las dos reformas de 2004
+y 2020 (@sec-iva-reformes), antes de exponer el estado del derecho vigente al 1 de enero de 2026
+(@sec-iva-etat-du-droit); cuatro secciones siguen luego las reglas que pueden cambiar sin tocar el
+mecanismo de débito-crédito — la tasa reducida (@sec-iva-tasa-reducida), las exoneraciones y el
+crédito de los exportadores (@sec-iva-exoneraciones), las reglas de crédito de los profesionales
+independientes (@sec-iva-servicios-personales) y los servicios digitales prestados desde el exterior
+(@sec-iva-digitales) —, y el capítulo cierra con lo que recauda el impuesto (@sec-iva-rendement).
+
+## Orígenes: la reforma tributaria de 1991 {#sec-iva-mise-en-place}
+
+El IVA nació de la reforma tributaria general de 1991, la Ley 125 *Que establece el nuevo régimen
+tributario*, promulgada el [18 de diciembre de 1991]{.insecable} y publicada el [7 de enero de
+1992]{.insecable} [@ley125_1991]. Su Libro III, Título 1 (artículos 77 a 96) crea el impuesto. La
+reforma sustituyó un conjunto anterior de tributación indirecta: su artículo 254 deroga el
+Decreto-Ley N° 5 del [12 de enero de 1952]{.insecable} «y sus modificaciones», que el artículo
+transitorio 118 de la misma ley asocia con un impuesto a la producción, junto con otros
+decretos-leyes [@ley125_1991, arts. 118, 254]. El contenido de estos impuestos anteriores — su base,
+sus tasas, los bienes que cubrían — no está establecido por los textos aquí identificados.
+
+<!-- RECHERCHE iva-decreto-ley-5-1952 : objet et taux des impôts du Decreto-Ley 5/1952 remplacés par la Ley 125 (voir docs/notes/fiscalite-iva-note.md §1.5 et §4 ; fiche à créer au §5) -->
+
+El artículo 77 de la Ley 125 crea «un impuesto que se denominará Impuesto al Valor Agregado»
+[@ley125_1991, art. 77]. Su artículo 91 original fijaba la tasa en dos etapas: «La tasa del impuesto
+será del 8 % (ocho por ciento). A partir de la derogación legal del impuesto a los Actos y Documentos
+prevista en el último párrafo del Art. 128 de la presente Ley, la tasa quedará establecida en el
+10 %» [@ley125_1991, art. 91]. La tasa del 8 % era así una tasa transitoria, vinculada a la vigencia
+de un impuesto a los actos y documentos; la ley ya designaba el 10 % como la tasa del impuesto una
+vez derogado ese otro impuesto. Las disposiciones tributarias de la reforma entraron en vigencia el
+[11 de enero de 1992]{.insecable}, y la ley facultaba al Poder Ejecutivo a suspenderlas durante 1992
+[@ley125_1991, art. 253]. La fecha a partir de la cual el IVA se cobró efectivamente, y la fecha en
+que la tasa pasó del 8 % al 10 %, no están establecidas en los textos identificados. La tasa del 10 %
+se data aquí, por tanto, solo desde 2004, cuando la Ley 2421 la confirma como tasa general
+(@sec-iva-reforme-2004).
+
+<!-- RECHERCHE iva-ley125-vigencia-taux : date effective d'application de l'IVA en 1992 et du passage 8 % → 10 % (voir docs/notes/fiscalite-iva-note.md §5) -->
+
+<!-- TODO (documentaliste) date effective d'application de l'IVA (1992 ?) et du passage 8 % → 10 % (abrogation de l'impuesto a los actos y documentos, art. 128 de la Ley 125) -->
+
+<!-- TODO (documentaliste) Ley 125 : contribuables et exonérations d'origine ; contexte (exposé des motifs, presse 1991) -->
+
+<!-- TODO (documentaliste) Decreto-Ley 5/1952 : objet des impôts remplacés (Gaceta / Registro Oficial) -->
+
+## Cómo se calcula el IVA {#sec-iva-calcul}
+
+Esta sección describe el mecanismo común a todas las tasas, tal como se presenta al 1 de enero de
+2026: qué operaciones están gravadas y quién las paga, cuándo se devenga el impuesto, sobre qué base,
+y cómo el monto mensual a pagar resulta de la diferencia entre el impuesto correspondiente a las
+ventas y el impuesto pagado en las compras. La tasa misma es un único parámetro de esta cadena
+(@tbl-iva-tasas).
+
+{{< include _gen/iva-calcul-tableau-valeurs.md >}}
+
+El cálculo sigue seis pasos.
+
+1. **Operaciones gravadas.** El impuesto se aplica a tres tipos de operaciones: la transferencia de
+   bienes (*enajenación*, a título oneroso o gratuito, incluido el arrendamiento, la venta de
+   acciones o participaciones y el uso personal de bienes por el propietario), la prestación de
+   servicios distintos de los servicios personales realizados en relación de dependencia, y la
+   importación de bienes [@ley6380_2019, arts. 80-81].
+2. **Contribuyentes.** El impuesto lo deben las personas físicas que prestan servicios personales o
+   profesionales fuera de una relación de dependencia o que alquilan inmuebles, y quienes explotan
+   una empresa unipersonal; las entidades privadas, las sucursales y los establecimientos permanentes;
+   las entidades públicas con actividad comercial; los importadores habituales y ocasionales; las
+   estructuras jurídicas transparentes; los contribuyentes del impuesto a la renta de no residentes; y
+   las sucesiones indivisas [@ley6380_2019, art. 82].
+3. **Cuándo se devenga el impuesto.** La obligación nace en el primero de tres momentos: la entrega
+   de los bienes, la percepción del precio o su vencimiento. Para las importaciones, nace al
+   numerarse la declaración aduanera; para los servicios prestados desde el exterior, al pago o al
+   vencimiento [@ley6380_2019, art. 83].
+4. **Base.** La base es el precio de la operación. Para las importaciones, es el valor aduanero más
+   los derechos y demás impuestos que gravan la importación, excluido el propio IVA [@ley6380_2019,
+   art. 85].
+5. **Débito y crédito.** El *IVA Débito* es la tasa aplicada a la base de cada venta. El *IVA
+   Crédito* es el impuesto facturado en las compras y pagado en las importaciones, junto con los
+   montos retenidos al contribuyente, siempre que esas compras se destinen a operaciones gravadas,
+   correspondan a un gasto real y estén respaldadas por un comprobante conforme. Un contribuyente que
+   realiza a la vez operaciones gravadas y no gravadas deduce el crédito en proporción a sus
+   operaciones gravadas [@ley6380_2019, arts. 88-89].
+6. **Impuesto del mes.** El impuesto a pagar del mes es el *IVA Débito* menos el *IVA Crédito*
+   [@ley6380_2019, arts. 86-88]. Si el crédito es mayor, el excedente se traslada a los meses
+   siguientes, sin derecho a devolución salvo para los exportadores [@ley6380_2019, arts. 88, 101]; el
+   decreto reglamentario llama a ese excedente el *[saldo técnico](#g-saldo-tecnico)*
+   [@decreto3107_2019, Anexo, art. 20].
+
+::: {.callout-note title="Recuadro: la liquidación mensual del IVA"}
+Para un contribuyente y un mes $m$, sea $b_i$ la base de cada operación gravada $i$ y $t_i$ la tasa
+que se le aplica. El *IVA Débito* es
+
+$$D_m = \sum_i t_i \, b_i .$$
+
+Sea $C_m$ el *IVA Crédito* deducible en el mes (tras la regla de proporcionalidad para las
+operaciones mixtas) y $S_{m-1}$ el *saldo técnico* trasladado del mes anterior. El impuesto a pagar
+$I_m$ y el saldo trasladado $S_m$ son
+
+$$I_m = \max\left(0,\; D_m - C_m - S_{m-1}\right), \qquad S_m = \max\left(0,\; C_m + S_{m-1} - D_m\right).$$
+
+Al 1 de enero de 2020: $t_i = 10\,\%$ en el caso general y $t_i = 5\,\%$ para los bienes y
+operaciones enumerados en el artículo 90, incisos a) a f) [@ley6380_2019, art. 90]. Estos valores
+siguen siendo los vigentes al 1 de enero de 2026; la lista de operaciones gravadas al 5 % ha cambiado
+con el tiempo (@sec-iva-tasa-reducida).
+:::
+
+Como cada empresa deduce el impuesto que ha pagado en sus insumos, el IVA es neutro para la empresa
+y recae sobre el consumo final. Tres reglas matizan este cuadro. Un importador ocasional paga el
+impuesto sobre una base incrementada en un 30 %, y este pago es definitivo [@ley6380_2019, art. 85].
+Fuera de las exportaciones, un excedente de crédito no se devuelve sino que se traslada hasta que lo
+absorban débitos posteriores (@sec-iva-exoneraciones). Y a partir del cuarto año de vigencia de la
+ley, los montos retenidos a cuenta del IVA no pueden superar el 10 % del impuesto facturado
+[@ley6380_2019, art. 136].
+
+<!-- TODO (rédacteur) le tableau des taux ne porte que des dates sourcées (2004 ; 2020) ; la ligne 1992 (8 %) entre seulement si la date d'effet est établie -->
+
+## Reformas principales, 2004 y 2020 {#sec-iva-reformes}
+
+Desde su creación, el IVA ha sufrido dos reformas principales. En [2004](#r-iva-2004), la Ley 2421
+reescribió los artículos del IVA de la ley de 1991 y creó la tasa reducida del 5 % [@ley2421_2004,
+art. 6]. En [2020](#r-iva-2020), la Ley 6380/2019 derogó el Libro III de la ley de 1991 y reinstauró
+el impuesto en su totalidad [@ley6380_2019, art. 153]. Cada reforma se expone a continuación con lo
+que cambia, antes y después.
+
+**Entre 1992 y 2004**, no se identifica aquí ningún texto que modifique el IVA: la estructura de la
+ley de 1991, con su tasa única, es la que reescribe la reforma de 2004. **Entre 2004 y 2020**, el IVA
+mantuvo la estructura de 2004; el decreto reglamentario de 2019 derogó el anterior Decreto 1030/2013
+[@decreto3107_2019, art. 2]. Ningún texto aquí identificado muestra al Poder Ejecutivo haciendo uso de
+la facultad, otorgada en 2004, de elevar algunas tasas del 5 % (@sec-iva-reforme-2004).
+
+<!-- TODO (documentaliste) textes modifiant l'IVA entre 1992 et 2004 ; décrets d'application de la Ley 2421 (2004-2019) -->
+
+**Entre 2020 y 2026**, el impuesto se ajustó por decreto y por una ley, cada uno expuesto en su
+propia sección: el Decreto 8175/2022 reescribió la lista de compras sobre las cuales los
+profesionales independientes pueden deducir crédito (@sec-iva-servicios-personales); la Ley 7067/2023
+amplió la exoneración del transporte público de pasajeros (@sec-iva-exoneraciones); los Decretos
+5584/2021 y 6738/2022 modificaron las reglas de retención aplicables a los exportadores
+(@sec-iva-exoneraciones). No se identifica ninguna ley de 2024 o 2025 que modifique el IVA; la ley
+vigente al 1 de enero de 2026 es por tanto la Ley 6380/2019 modificada por la Ley 7067/2023.
+
+<!-- RECHERCHE iva-ley-6494-2024 : loi de 2024-2025 modifiant l'IVA (voir docs/notes/fiscalite-iva-note.md §5) -->
+
+{{< include _gen/iva-reformes-registre.md >}}
+
+### 2004: una tasa reducida del 5 % {#sec-iva-reforme-2004}
+
+En [2004](#r-iva-2004), el Congreso sancionó la Ley 2421 *De reordenamiento administrativo y de
+adecuación fiscal*, cuyo título es la única enunciación de su propósito aquí citada [@ley2421_2004].
+Su artículo 6 da una nueva redacción a los artículos 78 a 91 de la Ley 125/1991, es decir, a la mayor
+parte de las disposiciones del IVA [@ley2421_2004, art. 6; @mef_comparacion_ley125_ley2421].
+
+<!-- TODO (documentaliste) contexte de la Ley 2421/2004 (exposé des motifs, programme économique, presse de l'époque) -->
+
+El nuevo artículo 91 sustituye la tasa única por dos tasas. La tasa del 10 % se mantiene «para todos
+los demás casos». Una tasa del 5 % se aplica a cuatro categorías: el alquiler y la venta de
+inmuebles; una lista de alimentos básicos — arroz, fideos, yerba mate, aceites vegetales, leche,
+huevos, carne sin cocción, harina y sal yodada — sobre los cuales la tasa es «hasta 5 %»; los
+intereses y comisiones de préstamos; y los productos farmacéuticos. La ley también faculta al Poder
+Ejecutivo, transcurridos dos años, a elevar las tasas sobre los intereses y los productos
+farmacéuticos en un punto porcentual por año, hasta el 10 % [@ley2421_2004, art. 6].
+
+| | Antes (Ley 125/1991, art. 91) | Después (Ley 2421/2004, art. 6, nuevo art. 91) |
+|---|---|---|
+| Tasa general | 8 %, luego 10 % una vez derogado el impuesto a los actos y documentos | 10 % «para todos los demás casos» |
+| Tasa reducida | ninguna | 5 %: inmuebles (alquiler y venta); hasta 5 % sobre alimentos básicos; intereses y comisiones de préstamos; productos farmacéuticos |
+| Facultad del Poder Ejecutivo | — | transcurridos dos años, elevar las tasas sobre intereses y farmacéuticos en un punto por año, hasta el 10 % |
+
+: Tasas del IVA antes y después de la reforma de 2004 {#tbl-iva-2004 .striped}
+
+Fuente: [@ley125_1991, art. 91; @ley2421_2004, art. 6].
+
+<!-- TODO (documentaliste) : arts. 78-88 et 90 réécrits par l'art. 6 de la Ley 2421/2004 — contenu non analysé dans la note -->
+
+<!-- TODO (documentaliste) Ley 2421/2004 sur BACN (édition officielle) : date de promulgation, arts. 78-90 nouveaux ; exposé des motifs -->
+
+<!-- TODO (documentaliste) décrets de l'Exécutif ayant relevé ou différencié les taux de 5 % entre 2006 et 2019 -->
+
+### 2020: el IVA reinstaurado en la Ley 6380/2019 {#sec-iva-reforme-2020}
+
+En 2019, el IVA fue reinstaurado dentro de una reforma más amplia del sistema tributario, la Ley
+6380 *De modernización y simplificación del sistema tributario nacional*, sancionada por la Cámara
+de Diputados el [10 de julio de 2019]{.insecable} y por la Cámara de Senadores el [12 de septiembre
+de 2019]{.insecable}, y promulgada y publicada el [25 de septiembre de 2019]{.insecable}
+[@ley6380_2019]. Su Libro II, Título I (artículos 80 a 106) contiene el nuevo IVA; su artículo 153
+deroga el Libro III de la Ley 125/1991 y el Capítulo III de la Ley 2421/2004 [@ley6380_2019,
+art. 153]. La ley dejó la fecha de su entrada en vigencia al Poder Ejecutivo, dentro de los noventa
+días de su promulgación [@ley6380_2019, art. 154]; el decreto reglamentario la fijó el [1 de enero de
+2020](#r-iva-2020) para el IVA [@decreto3107_2019, art. 4].
+
+<!-- TODO (documentaliste) contexte de la Ley 6380/2019 (exposé des motifs, rapports des commissions du Congrès, SILpy) -->
+
+La ley de 2020 mantiene la arquitectura de 2004 — una tasa general del 10 % y una tasa reducida del
+5 % — pero cambia su contenido en cinco puntos [@ley6380_2019, arts. 81, 84, 85, 90, 97]:
+
+| | Antes (redacción de 2004) | Después (Ley 6380/2019, desde el 1 de enero de 2020) |
+|---|---|---|
+| Lista de la tasa del 5 % | inmuebles, alimentos básicos, intereses y comisiones de préstamos, productos farmacéuticos | alquiler de vivienda, venta de inmuebles, alimentos básicos, productos agrícolas, hortícolas y frutícolas, productos pecuarios, medicamentos (art. 90 a-f) |
+| Intereses y comisiones de préstamos | 5 % | ya no figuran en la lista del 5 % |
+| Venta de inmuebles | 5 % | 5 %, sobre el 30 % del valor de la operación (art. 85) |
+| Servicios digitales prestados desde el exterior | — | gravados cuando se utilizan en el Paraguay (arts. 81, 84, 97) |
+| Facultad del Poder Ejecutivo | elevar las tasas de intereses y farmacéuticos hasta el 10 % | fijar tasas entre el 5 % y el 10 % para los incisos a), b), c), e) y f) del art. 90 |
+
+: El IVA antes y después de la reforma de 2020 {#tbl-iva-2020 .striped}
+
+Fuente: [@ley2421_2004, art. 6; @ley6380_2019, arts. 81, 84, 85, 90, 97].
+
+<!-- TODO (documentaliste) : base imposable de la vente d'immeubles sous la Ley 2421/2004 (arts. 78-90 nouveaux) -->
+
+Dos reglas nacieron con la ley de 2020 y se exponen en sus propias secciones: la tributación de los
+servicios digitales prestados desde el exterior (@sec-iva-digitales), y el límite del 30 % sobre el
+crédito que los profesionales independientes pueden deducir en la compra de vehículos automotores
+(@sec-iva-servicios-personales) [@ley6380_2019, art. 88].
+
+## El IVA al 1 de enero de 2026 {#sec-iva-etat-du-droit}
+
+Al 1 de enero de 2026, el IVA es el impuesto de la Ley 6380/2019, Libro II, modificada por la Ley
+7067/2023, y reglamentada por el Decreto 3107/2019 y sus decretos modificatorios (@sec-iva-reformes).
+La tasa general es del 10 % y la tasa reducida del 5 %; el excedente de crédito se traslada sin
+devolución salvo para los exportadores; las operaciones enumeradas en el artículo 100 están
+exoneradas; los profesionales independientes deducen su crédito dentro de los límites establecidos
+por ley y por decreto.
+
+{{< include _gen/iva-etat-du-droit-etat-du-droit.md >}}
+
+{{< include _gen/iva-etat-du-droit-valeurs.md >}}
+
+En esa fecha, la tasa del 5 % se aplica a seis categorías de bienes y operaciones; todos los demás
+casos se gravan al 10 % [@ley6380_2019, art. 90]. Los alimentos básicos del inciso c) conforman la
+*[canasta familiar](#g-canasta-familiar)*, cuyo contenido el decreto reglamentario especifica
+producto por producto [@decreto3107_2019, Anexo, art. 23].
+
+| Inciso del art. 90 | Bien u operación | Tasa |
+|---|---|---:|
+| a) | Alquiler de inmuebles destinados exclusivamente a vivienda | 5 % |
+| b) | Venta de inmuebles | 5 % |
+| c) | *Canasta familiar*: arroz sin aditivos, fideos, aceites vegetales, yerba mate, leche fluida, huevos con cáscara, harina de trigo, maíz y mandioca, sal yodada | 5 % |
+| d) | Productos agrícolas, hortícolas y frutícolas (listas nominativas) | 5 % |
+| e) | Productos pecuarios sin elaborar: ganado en pie, carne y menudencias, lana, cueros | 5 % |
+| f) | Medicamentos de uso humano registrados ante el Ministerio de Salud | 5 % |
+| — | Pescado | 5 % |
+| — | Mariscos | 10 % |
+| g) | Todos los demás casos | 10 % |
+
+: Bienes y operaciones gravados al 5 %, 1 de enero de 2026 {#tbl-iva-lista-5 .striped}
+
+Fuente: [@ley6380_2019, art. 90]; contenido de la *canasta familiar*, pescado y mariscos:
+[@decreto3107_2019, Anexo, arts. 23-24].
+
+Nota: la venta de inmuebles se grava sobre el 30 % del valor de la operación [@ley6380_2019,
+art. 85]. El decreto reglamentario trata las fórmulas magistrales como medicamentos [@decreto3107_2019,
+Anexo, art. 25].
+
+El número de contribuyentes inscriptos en el IVA, y por tanto la población que el impuesto cubre
+directamente, no se informa en esta edición.
+
+<!-- TODO (documentaliste) nombre de contribuyentes inscrits à l'IVA (DNIT), 2020-2025 -->
+
+## La tasa reducida del 5 % {#sec-iva-tasa-reducida}
+
+La tasa reducida nació en [2004](#r-iva-2004) (@sec-iva-reforme-2004). Alivia el impuesto sobre los
+bienes de consumo cotidiano, sobre la vivienda, sobre los productos agropecuarios y sobre los
+medicamentos, y se amplió a otros productos agrícolas en 2020 (@sec-iva-reforme-2020).
+
+La tasa se aplica a las seis categorías del artículo 90, incisos a) a f), enumeradas al 1 de enero de
+2026 en @tbl-iva-lista-5 [@ley6380_2019, art. 90]. Para la venta de inmuebles, la tasa del 5 % se
+aplica no sobre el precio sino sobre el 30 % del valor de la operación [@ley6380_2019, art. 85]. La
+lista no está enteramente fijada por la ley: el Poder Ejecutivo puede «incrementar, así como fijar
+tasas diferenciales, inclusive dentro de cada inciso, entre el 5 % y el 10 %» para el alquiler de
+vivienda, los inmuebles, la *canasta familiar*, los productos pecuarios y los medicamentos — incisos
+a), b), c), e) y f) —, pero no para los productos agrícolas, hortícolas y frutícolas del inciso d)
+[@ley6380_2019, art. 90].
+
+La tasa reducida ha conocido dos estados. En 2004, abarcaba los inmuebles, una lista de alimentos
+básicos que incluía la carne sin cocción, los intereses y comisiones de préstamos, y los productos
+farmacéuticos [@ley2421_2004, art. 6]. Desde 2020, los intereses y comisiones de préstamos ya no
+figuran en la lista, y quedan por tanto sujetos al caso general del inciso g) — el artículo 100
+exonera solo los intereses de títulos valores y de depósitos [@ley6380_2019, art. 100 n° 3] —,
+mientras que los productos agrícolas, hortícolas, frutícolas y pecuarios entran en la lista y el
+alquiler de vivienda pasa a ser una categoría propia [@ley6380_2019, art. 90].
+
+<!-- TODO (documentaliste) projets de loi sur la canasta familiar (art. 90 c, panificados ; SILpy, expedientes 147187, dictámenes 431577, 420450) : statut d'adoption -->
+
+{{< include _gen/iva-tasa-reducida-registre.md >}}
+
+## Operaciones exoneradas y el crédito de los exportadores {#sec-iva-exoneraciones}
+
+Las operaciones exoneradas son aquellas sobre las que no se cobra IVA. La lista vigente fue fijada
+por la ley de 2020 [@ley6380_2019, arts. 100-103].
+
+<!-- TODO (documentaliste) : exonérations d'origine de la Ley 125/1991 et de la Ley 2421/2004 -->
+
+El artículo 100 exonera una serie de ventas, servicios e importaciones, entre ellos la moneda
+extranjera, los libros, los combustibles derivados del petróleo, los servicios educativos y el
+transporte público de pasajeros. Las exportaciones también están exoneradas, y los exportadores son
+los únicos contribuyentes que pueden obtener una devolución de su crédito, salvo para los productos
+agropecuarios en estado natural [@ley6380_2019, arts. 100-101]. En 2023, la Ley 7067 amplió la
+exoneración del transporte público a todo el transporte nacional de pasajeros [@ley7067_2023].
+
+El artículo 100 agrupa las exoneraciones en siete familias [@ley6380_2019, art. 100]:
+
+1. **Ventas**: moneda extranjera y títulos valores; la cesión de créditos; bienes de capital de
+   producción nacional amparados por la Ley 60/1990; libros y diarios, revistas culturales; laptops
+   de programas educativos; donaciones a fundaciones educativas y deportivas; juegos de azar regidos
+   por la Ley 1016/1997; combustibles derivados del petróleo; reorganizaciones de empresas y aportes
+   de capital.
+2. **Exportaciones.**
+3. **Servicios**: intereses de títulos valores; derivados financieros; fletes internacionales de
+   exportación; depósitos en bancos y cooperativas; servicios de los funcionarios de embajadas;
+   servicios educativos; transporte público de pasajeros.
+4. **Importaciones** de los bienes cuya venta está exonerada, equipaje de viajeros, importaciones del
+   cuerpo diplomático y ómnibus importados bajo el plan de renovación de flota.
+5. **Asociaciones sin fines de lucro, entidades religiosas y partidos políticos**, salvo las
+   actividades que la ley excluye.
+6. **Equipamiento de establecimientos educativos.**
+7. **Cooperativas y sociedades mutuales.**
+
+Los exportadores pueden recuperar el *IVA Crédito* vinculado a sus exportaciones. La devolución no
+puede superar la tasa máxima aplicada al valor aduanero de los bienes exportados, y debe concederse
+dentro de los 90 días hábiles. Los exportadores de productos agropecuarios en estado natural y de sus
+derivados primarios no tienen derecho a ella [@ley6380_2019, arts. 101-103].
+
+La exoneración del transporte público de pasajeros se ha ampliado una vez. En su redacción de 2019,
+cubría solo los trayectos de hasta 100 km, ida y vuelta incluidos [@ley6380_2019, art. 100]. La Ley
+7067 la amplía a todos los «servicios de transporte público de pasajeros nacionales, ya sean
+urbanos, metropolitanos o de corta, media y larga distancia» [@ley7067_2023]. La ley fue sancionada
+por la Cámara de Diputados el [5 de octubre de 2022]{.insecable} y por la Cámara de Senadores el [23
+de marzo de 2023]{.insecable}; el Poder Ejecutivo la vetó totalmente mediante el Decreto 9153 del
+[18 de abril de 2023]{.insecable}; la Cámara de Diputados ([24 de mayo de 2023]{.insecable}) y la
+Cámara de Senadores ([22 de junio de 2023]{.insecable}) rechazaron el veto, y la ley fue promulgada
+el 10 de julio de 2023 y publicada el [13 de julio de 2023](#r-iva-2023-exoneraciones) [@ley7067_2023].
+
+Dos decretos han modificado también el artículo 37 del anexo del decreto reglamentario, que regula
+la retención del IVA sobre las compras de los contribuyentes inscriptos como exportadores y sobre el
+transporte de productos agropecuarios: el Decreto 5584 del [30 de junio de 2021]{.insecable} y el
+Decreto 6738 del [9 de marzo de 2022]{.insecable} [@decreto5584_2021; @decreto6738_2022].
+
+<!-- TODO (documentaliste) Decretos 5584/2021 et 6738/2022 : contenu de l'art. 37 de l'Anexo avant et après (édition officielle) -->
+
+{{< include _gen/iva-exoneraciones-registre.md >}}
+
+## Profesionales independientes y las reglas de crédito de las compras {#sec-iva-servicios-personales}
+
+Las personas físicas que prestan servicios personales o profesionales fuera de una relación de
+dependencia son contribuyentes del IVA [@ley6380_2019, art. 82]. Su *IVA Crédito* está enmarcado por
+dos capas de reglas. La ley fija solo una de ellas: estos contribuyentes pueden deducir «hasta el
+30 % del IVA Crédito correspondiente a la adquisición de autovehículos» [@ley6380_2019, art. 88]. La
+lista de los demás gastos sobre los que pueden deducir crédito la fija el decreto, en el artículo 19
+del anexo del Decreto 3107/2019, reescrito por el Decreto 8175/2022 [@decreto3107_2019, Anexo,
+art. 19; @decreto8175_2022, art. 1].
+
+<!-- TODO (documentaliste) régime des prestataires de services personnels au titre de l'IVA avant 2020 (Ley 2421/2004, Decreto 1030/2013) -->
+
+Desde el Decreto 8175/2022, los gastos deducibles de una «persona física prestadora de servicios
+personales y profesionales que no esté en relación de dependencia» se agrupan en once categorías:
+salud personal (medicamentos, medicina prepaga); alimentación, incluidas las bebidas sin alcohol;
+electricidad, agua y telecomunicaciones; alquiler de oficina; mantenimiento y refacción de la
+oficina; materiales, servidores y equipos informáticos; vestimenta profesional; publicidad y
+marketing; subcontratación; repuestos y seguro del vehículo [@decreto8175_2022, art. 1]. Tres de
+estas categorías llevan un límite. La alimentación da derecho a crédito «hasta el treinta por ciento
+(30 %) del IVA Crédito incluido en los comprobantes». La electricidad, el agua y las
+telecomunicaciones son deducibles hasta el 50 % cuando sirven tanto a la actividad como al uso
+particular. El alquiler de oficina es deducible, y cuando el contribuyente «además arriende el
+inmueble para uso particular», la deducción se limita a «hasta el cincuenta por ciento (50 %)»
+[@decreto8175_2022, art. 1]. Las deducciones deben vincularse a la renta del contribuyente
+[@decreto8175_2022, art. 2]. De todos estos límites, solo el de los vehículos automotores lo fija la
+ley; los demás provienen del decreto, que el Poder Ejecutivo puede modificar.
+
+La lista del decreto ha conocido dos estados. En su versión original, vigente desde el 1 de enero de
+2020, el artículo 19 del anexo enumeraba ocho gastos deducibles, entre los cuales no figuraba la
+alimentación [@decreto3107_2019, Anexo, art. 19]. El Decreto 8175 del [7 de noviembre de
+2022]{.insecable} la reescribió «con el objetivo de aclarar dudas y controversias en cuanto a su
+alcance», en palabras de su preámbulo; entra en vigencia al día siguiente de su publicación en la
+*Gaceta Oficial* [@decreto8175_2022, art. 3]. No se identifica ningún texto posterior que modifique
+estas reglas.
+
+<!-- RECHERCHE iva-alquiler-100-2025 : décret ou loi de 2025 sur le crédit IVA des loyers des prestataires (voir docs/notes/fiscalite-iva-note.md §5) -->
+
+{{< include _gen/iva-servicios-personales-registre.md >}}
+
+<!-- TODO (documentaliste) édition officielle (Gaceta Oficial) des Decretos 3107/2019 et 8175/2022 ; date de publication du 8175 (vigueur au lendemain) -->
+
+## Servicios digitales prestados desde el exterior {#sec-iva-digitales}
+
+Desde la ley de 2020 (@sec-iva-reforme-2020), los servicios digitales prestados por proveedores
+establecidos en el exterior están gravados cuando se utilizan en el Paraguay: la ley los considera
+«prestados en territorio nacional» [@ley6380_2019, arts. 81, 84]. El impuesto lo recaudan los bancos
+y procesadores de pago a través de los cuales el cliente paga [@ley6380_2019, art. 97].
+
+La ley define los servicios digitales como una categoría de servicios [@ley6380_2019, art. 81] y
+enumera los criterios con los que se establece su utilización en el Paraguay: la dirección IP, la
+tarjeta SIM, el domicilio de facturación del cliente, y la cuenta bancaria o el banco emisor
+utilizado para el pago [@ley6380_2019, art. 84]. Los bancos, procesadores de pago y demás
+intermediarios actúan como *agentes de percepción*: recaudan el impuesto sobre los pagos que
+procesan. El mismo artículo prevé una retención definitiva cuando el beneficiario es un contribuyente
+del impuesto a la renta de no residentes [@ley6380_2019, art. 97].
+
+La recaudación del impuesto sobre estos servicios debía comenzar el [1 de julio de
+2020](#r-iva-2020-digitales), seis meses después que el resto de la ley [@decreto3107_2019, art. 4].
+La fecha a partir de la cual se aplicó efectivamente no está establecida en los textos identificados.
+
+<!-- TODO (documentaliste) le report au 1-01-2021 par le Decreto 3667/2020, art. 3, n'est connu que par une annotation du relais ; lire le décret (clé decreto3667_2020) avant de l'écrire -->
+
+{{< include _gen/iva-digitales-registre.md >}}
+
+<!-- TODO (documentaliste) Decreto 3667/2020 art. 3 (report au 1-1-2021) et R.G. d'application (R.G. 39/2020 ?) -->
+
+## Recaudación {#sec-iva-rendement}
+
+Las cifras a continuación son cifras presupuestarias: provienen de los registros de recaudación de la
+administración tributaria, publicados por el Ministerio de Economía y Finanzas en su informe anual de
+finanzas públicas (*Informe de las Finanzas Públicas*). Entre 2022 y 2025, el IVA aportó entre el
+50,6 % y el 53,8 % de los impuestos recaudados por la administración tributaria, y su recaudación
+pasó de PYG 15.178 mil millones en 2022 a PYG 21.587 mil millones en 2025, en guaraníes corrientes
+(@tbl-iva-recaudacion-ifp).
+
+| Año | IVA<br>(PYG mil millones, corrientes) | Total de impuestos recaudados<br>(PYG mil millones, corrientes) | Participación del IVA<br>(%) |
+|---|---:|---:|---:|
+| 2022 | 15.178 | 29.976 | 50,6 |
+| 2023 | 17.077 | 31.723 | 53,8 |
+| 2024 | 19.598 | 38.273 | 51,2 |
+| 2025 | 21.587 | 41.483 | 52,0 |
+
+: Recaudación del IVA y su participación en los impuestos recaudados por la administración
+tributaria, Paraguay, 2022-2025 (PYG mil millones, corrientes, y %) {#tbl-iva-recaudacion-ifp .striped}
+
+Fuente: Ministerio de Economía y Finanzas, *Informe de las Finanzas Públicas*, cuadro «Ingresos
+tributarios directos e indirectos conforme a clasificación de la DNIT» (Tabla 2): 2022-2023
+[@mef_ifp_2024, p. 22]; 2024-2025 [@mef_ifp_2025, p. 26].
+
+Nota: familia presupuestaria. Ámbito: impuestos recaudados por la administración tributaria (DNIT)
+para la administración central, según se registran a partir de las declaraciones juradas de los
+contribuyentes; el total incluye los impuestos al comercio exterior, el impuesto selectivo al
+consumo (ISC), las multas y los recargos. La participación es la razón entre los dos montos
+publicados. PYG mil millones: mil millones de guaraníes. Montos en guaraníes corrientes; la serie en
+guaraníes constantes queda por calcular. Las cifras en base caja del mismo informe (*Administración
+Central*, Tabla 1) difieren ligeramente y no se combinan con estas. No se produce ningún cambio de
+definición durante el período. Las dos ediciones empalman sin revisión: las tasas de crecimiento de
+2024 publicadas en el informe de 2025 (total +20,6 %, IVA +14,8 %) coinciden con los montos de 2023
+del informe de 2024 [@mef_ifp_2025, p. 26].
+
+<!-- TODO (rédacteur) : montants en guaraníes constants (module du dépôt, déflateur IPC, « valeurs calculées, non observées ») à ajouter dès le versement du déflateur -->
+
+<!-- TODO (documentaliste) : IVA en % du PIB tel que publié par le MEF (IFP 2024-2025 : 5,2 ; 5,4 ; 5,8 ; 5,8) — base du PIB à identifier avant toute mention ; pas de calcul maison -->
+
+<!-- TODO (données) verser au cache les séries py-dnit-iva et py-dnit-impuestos-total (Mm PYG courants, 2022-2025, IFP 2024 et 2025, Tabla 2), la part calculée en amont (py-dnit-iva-part) et le déflateur IPC ; puis ajouter à cette section un bloc tableau_series (label tbl-iva-recaudacion) et, si la série s'allonge (IFP 2019-2023), un bloc serie (fig-iva-part) -->
+
+<!-- RECHERCHE iva-recaudacion-longue : série des recettes de l'IVA avant 2022, IVA intérieur et douane (voir docs/notes/fiscalite-iva-note.md §5) -->
+
+<!-- TODO (documentaliste) IFP antérieurs (2015-2021) pour la série longue ; base du PIB des ratios MEF ; IVA intérieur / douane -->
+
+## Base legislativa {.unnumbered}
+
+{{< include _gen/iva-base-legislative.md >}}

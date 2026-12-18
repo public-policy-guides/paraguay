@@ -1,0 +1,266 @@
+# Dispositif « Tekoporã » (Paraguay, transferts monétaires conditionnés) — étapes datées et textes.
+# Validé par socle.dispositif ; alimente la chronologie ET la base législative du chapitre.
+# Régimes : general (barème par composition familiale, Ley 4087/2011 arts. 1-7) ;
+#           indigena (montant unique des familles indigènes enregistrées).
+# statut : verifie | annonce | a_reconstituer, d'après docs/notes/prestations-note.md (V/V-off/NV).
+# Plan du chapitre : docs/notes/prestations-tekopora-plan.yml. Classement des textes :
+# docs/notes/prestations-plan.md § 4. Ids repris de la maquette hors dépôt
+# /tmp/plantest-prest/dispositifs/tekopora.yml, complétés par deux ids (tek-mds-2026,
+# tek-mds-2026-indigena) pour les montants actuellement affichés par le MDS.
+#
+# Point d'attention de l'architecte (§ 4, § 10) : la maquette datait les montants actuels de
+# 2023-09-01 sans aucun texte qui fixe cette date (la hausse de 25 % de 2023 n'est qu'une annonce
+# de l'Exécutif, NV ; le manuel opératoire, Res. MDS 433/2024, n'a pas été lu). Ce fichier ne reprend
+# pas cette date : pour que le bloc « valeurs » (section calcul) affiche ces montants à la date
+# d'état du chapitre (2026-01-01, le plan fixe date_etat), ce fichier utilise CETTE date comme clé,
+# pas le jour exact de consultation de la page MDS (2026-12-18, note § 2.2) ; chaque étape dit en
+# clair, dans sa « nature » et son statut (a_reconstituer), que la date est « constatée » à la date
+# d'état du chapitre, pas une entrée en vigueur établie par un texte. La hausse de 2023 et le
+# manuel opératoire de 2024 restent au registre comme lignes signalées, sans paramètre daté.
+# Les Leyes 5189/2014, 5282/2014 et 7089/2023 (citées par le MDS comme « normativa ») ne sont pas
+# reprises ici : leur objet n'a pas été lu (note § 2.1, plan § reformes : « pas de mention avant
+# lecture »).
+
+langue_origine: en  # champs saisis en anglais (socle gen-es) ; es par traductions
+id: tekopora
+titre: Tekoporã
+etapes:
+  - periode: "2005-2009 (antecedent)"
+    nature: >
+      The CEPAL non-contributory social-protection database records Tekoporã as a programme
+      running since 2005, ahead of its governing law; a Decreto 1928/2009 is cited by CEPAL and
+      by secondary literature as its regulatory basis, but has not been opened in this pass.
+    statut: a_reconstituer
+    regime: general
+    traductions:
+      es:
+        periode: "2005-2009 (antecedente)"
+        nature: >
+          La base de datos de protección social no contributiva de la CEPAL registra a Tekoporã
+          como un programa en funcionamiento desde 2005, previo a su ley reguladora; un Decreto
+          N° 1928/2009 es citado por la CEPAL y por literatura secundaria como su base
+          reglamentaria, pero no ha sido abierto en esta pasada.
+    textes:
+      - titre: 'CEPAL, Tekoporã (2005-) – Programas de transferencias condicionadas (base de datos bpsnc)'
+        article: "ficha del programa (fecha de inicio únicamente)"
+        cle: cepal_bpsnc_tekopora
+        lecture: page officielle consultée le 2026-12-18 (V-off) ; coquille de la base pour la loi, citée « Ley N° 4.078/11 »
+      - titre: Decreto N° 1928/2009
+        article: texto no leído
+
+  - periode: "2011"
+    id: tek-2011
+    nature: >
+      Legal framework for conditional cash transfers: direct cash subsidies to poor and extremely
+      poor households (art. 1), conditioned on co-responsibilities such as school attendance,
+      vaccination of children under 15, prenatal checks and annual health examinations, and a
+      signed commitment (art. 4); transfers earmarked for food and clothing (art. 6); a register
+      of beneficiaries (art. 7). Articles beyond art. 7 have not been read in this pass.
+    date_effet: "2011-05-23"
+    portee: rupture
+    statut: verifie
+    regime: general
+    ce_que_cherche: "De regulación de transferencias monetarias condicionadas"
+    avant: "a programme run under decree since at least 2009 (content not read in this pass)"
+    apres: "cash transfers to poor and extremely poor households regulated by law, conditioned on co-responsibilities and recorded in a beneficiary register"
+    traductions:
+      es:
+        periode: "2011"
+        nature: >
+          Marco legal de las transferencias monetarias condicionadas: subsidios directos en
+          efectivo a hogares pobres y en pobreza extrema (art. 1), condicionados a
+          corresponsabilidades como la asistencia escolar, la vacunación de menores de 15 años,
+          controles prenatales y exámenes de salud anuales, y un acta de compromiso (art. 4);
+          transferencias destinadas a la alimentación y el vestuario (art. 6); registro de
+          beneficiarios (art. 7). Los artículos posteriores al art. 7 no han sido leídos en esta
+          pasada.
+        avant: >-
+          un programa gestionado por decreto desde al menos 2009 (contenido no leído en esta
+          pasada)
+        apres: >-
+          transferencias monetarias a hogares pobres y en pobreza extrema reguladas por ley,
+          condicionadas a corresponsabilidades y registradas en un padrón de beneficiarios
+    textes:
+      - titre: Ley N° 4087/2011 de regulación de transferencias monetarias condicionadas
+        article: arts. 1-7
+        jo: Gaceta Oficial N° 97 del 23-05-2011
+        cle: ley4087_2011
+
+  - periode: "2018 (transfer to the MDS)"
+    nature: >
+      Institutional change only: the Secretaría de Acción Social (SAS), which ran Tekoporã, is
+      elevated to ministerial rank and renamed Ministerio de Desarrollo Social (MDS). Known only
+      by its title; content not read in this pass.
+    date_effet: "2018-08-14"
+    statut: annonce
+    regime: general
+    traductions:
+      es:
+        periode: "2018 (traslado al MDS)"
+        nature: >
+          Cambio solo institucional: la Secretaría de Acción Social (SAS), que administraba
+          Tekoporã, se eleva a rango ministerial y pasa a llamarse Ministerio de Desarrollo Social
+          (MDS). Conocida solo por su título; contenido no leído en esta pasada.
+    textes:
+      - titre: Ley N° 6137/2018 que eleva al rango de Ministerio a la Secretaría de Acción Social y pasa a denominarse Ministerio de Desarrollo Social
+        article: texto no leído
+        jo: Gaceta Oficial N° 153 del 14-08-2018
+        cle: ley6137_2018
+
+  - periode: "2023 (announced 25 % increase, Tekoporã Mbarete)"
+    nature: >
+      Executive-branch announcement (relayed by the state news agency) of a 25 % increase in
+      Tekoporã payments ("Tekoporã Mbarete"), from August 2023, with payments reported from
+      September 2023. No decree or resolution has been identified that fixes this increase or its
+      effective date; this line is kept as an announcement only, not a dated parameter.
+    portee: ajustement
+    statut: a_reconstituer
+    regime: general
+    traductions:
+      es:
+        periode: "2023 (anuncio del alza del 25 %, Tekoporã Mbarete)"
+        nature: >
+          Anuncio del Poder Ejecutivo (difundido por la agencia estatal de noticias) de un alza
+          del 25 % en los montos de Tekoporã ("Tekoporã Mbarete"), desde agosto de 2023, con pagos
+          reportados desde septiembre de 2023. No se ha identificado ningún decreto o resolución
+          que fije este aumento ni su fecha de vigencia; esta línea se mantiene solo como anuncio,
+          no como parámetro fechado.
+    textes:
+      - titre: Anuncio del alza del 25 % en los montos de Tekoporã Mbarete
+        article: "texto no identificado (decreto o resolución)"
+        lecture: extrait de presse officielle (Agencia IP, 30-08-2023, ip.gov.py) ; texte intégral non trouvé
+
+  - periode: "2024 (operating manual)"
+    nature: >
+      Operating manual of the Tekoporã programme, approved by MDS resolution (repealing the
+      2016 resolution it replaces). Known only by its title and the fact of its approval; its
+      content (family ceiling, duration of permanence, payment periodicity, targeting method)
+      has not been read in this pass (OCR not completed).
+    portee: etape
+    rupture_de: tek-2011
+    statut: annonce
+    regime: general
+    traductions:
+      es:
+        periode: "2024 (manual operativo)"
+        nature: >
+          Manual operativo del programa Tekoporã, aprobado por resolución del MDS (que deroga la
+          resolución de 2016 que reemplaza). Conocido solo por su título y el hecho de su
+          aprobación; su contenido (tope por familia, duración de la permanencia, periodicidad de
+          pago, método de focalización) no ha sido leído en esta pasada (OCR no terminado).
+    textes:
+      - titre: Resolución MDS N° 433/2024 que abroga la Res. N° 563/2016 y aprueba el Manual Operativo del Programa Tekoporã
+        article: "manual operativo (no leído; OCR no terminado)"
+        cle: mds_res433_2024
+
+  - periode: "Amounts published by the MDS (page consulted on 18-12-2026)"
+    id: tek-mds-2026
+    nature: >
+      Amounts shown on the official MDS programme page as consulted on 2026-12-18 (not a law or
+      decree): a food allowance of G. 112,500 per family, G. 50,000 per participant (up to four
+      children aged 0-18, one pregnant woman, one older adult, one person with a mild disability),
+      and G. 187,500 per person with a severe disability (up to two per family); payments reported
+      as bimonthly. Presented here as the state constated at the chapter's reference date
+      (1 January 2026), not as a legal effective date: no text fixing the date of the underlying
+      25 % rise has been found (see the 2023 announcement line above), and the only indication
+      that nothing changed during 2026 is a press statement by a MDS vice-minister (Hoy,
+      06-01-2026, not read on a primary text). Compared with the amounts CEPAL records for 2020
+      (90,000; 40,000; 150,000), this is a uniform 25 % rise. A "500,000" family ceiling reported
+      by the press and by the same vice-minister does not appear on the MDS page itself and is not
+      recorded here; the arithmetic ceiling of the published scale is G. 887,500.
+    date_effet: "2026-01-01"
+    portee: ajustement
+    statut: a_reconstituer
+    regime: general
+    traductions:
+      es:
+        periode: "Montos publicados por el MDS (página consultada el 18-12-2026)"
+        nature: >
+          Montos que muestra la página oficial del programa Tekoporã del MDS, consultada el
+          18-12-2026 (no es una ley ni un decreto): bono alimentario de G. 112.500 por familia,
+          G. 50.000 por participante (hasta cuatro niños de 0 a 18 años, una mujer embarazada, una
+          persona adulta mayor, una persona con discapacidad leve), y G. 187.500 por persona con
+          discapacidad severa (hasta dos por familia); pagos reportados como bimensuales.
+          Presentado aquí como el estado constatado en la fecha de referencia del capítulo (1 de
+          enero de 2026), no como una fecha de vigencia legal: no se ha hallado ningún texto que
+          fije la fecha del alza del 25 % subyacente (ver la línea del anuncio de 2023 arriba), y
+          la única indicación de que nada cambió durante 2026 es una declaración de prensa de una
+          viceministra del MDS (Hoy, 06-01-2026, no leída en un texto primario). Comparado con los
+          montos que la CEPAL registra para 2020 (90.000; 40.000; 150.000), esto representa un
+          alza uniforme del 25 %. Un tope por familia de «500.000» reportado por la prensa y por
+          la misma viceministra no figura en la propia página del MDS y no se recoge aquí; el tope
+          aritmético del barème publicado es G. 887.500.
+    textes:
+      - titre: 'Tekoporã – Programas (Ministerio de Desarrollo Social)'
+        article: "bono alimentario, montos por participante y por discapacidad severa, periodicidad bimensual"
+        cle: mds_tekopora
+        lecture: page officielle consultée le 2026-12-18 (V-off)
+
+  - periode: "Indigenous families: amounts published by the MDS (page consulted on 18-12-2026)"
+    id: tek-mds-2026-indigena
+    nature: >
+      Registered Indigenous families receive a single amount of G. 281,250 instead of the
+      per-participant scale, according to the same MDS page (consulted 2026-12-18), presented
+      here as the state constated at the chapter's reference date (1 January 2026), not as a
+      legal effective date (see tek-mds-2026 above). CEPAL records G. 225,000 for 2020, the same
+      25 % ratio as the general scheme; the text and date of this rise have not been found.
+    date_effet: "2026-01-01"
+    portee: ajustement
+    statut: a_reconstituer
+    regime: indigena
+    traductions:
+      es:
+        periode: "Familias indígenas: montos publicados por el MDS (página consultada el 18-12-2026)"
+        nature: >
+          Las familias indígenas registradas reciben un monto único de G. 281.250 en lugar del
+          barème por participante, según la misma página del MDS (consultada el 18-12-2026),
+          presentado aquí como el estado constatado en la fecha de referencia del capítulo (1 de
+          enero de 2026), no como una fecha de vigencia legal (ver tek-mds-2026 arriba). La CEPAL
+          registra G. 225.000 para 2020, la misma proporción de alza del 25 % que el régimen
+          general; no se ha hallado el texto ni la fecha de esta alza.
+    textes:
+      - titre: 'Tekoporã – Programas (Ministerio de Desarrollo Social)'
+        article: "monto único, familias indígenas"
+        cle: mds_tekopora
+        lecture: page officielle consultée le 2026-12-18 (V-off)
+
+parametres:
+  - id: tek_bono_alimentario
+    libelle: Food allowance, per family
+    regime: general
+    unite: guaraníes
+    valeurs: {"2026-01-01": 112500}
+    etapes: {"2026-01-01": "tek-mds-2026"}
+    traductions:
+      es:
+        libelle: Bono alimentario, por familia
+
+  - id: tek_participante
+    libelle: Amount per participant (children, pregnant woman, older adult, mild disability)
+    regime: general
+    unite: guaraníes
+    valeurs: {"2026-01-01": 50000}
+    etapes: {"2026-01-01": "tek-mds-2026"}
+    traductions:
+      es:
+        libelle: Monto por participante (niños, embarazada, adulto mayor, discapacidad leve)
+
+  - id: tek_discapacidad_severa
+    libelle: Amount per person with a severe disability (up to two)
+    regime: general
+    unite: guaraníes
+    valeurs: {"2026-01-01": 187500}
+    etapes: {"2026-01-01": "tek-mds-2026"}
+    traductions:
+      es:
+        libelle: Monto por persona con discapacidad severa (hasta dos)
+
+  - id: tek_indigena
+    libelle: Single amount, Indigenous family
+    regime: indigena
+    unite: guaraníes
+    valeurs: {"2026-01-01": 281250}
+    etapes: {"2026-01-01": "tek-mds-2026-indigena"}
+    traductions:
+      es:
+        libelle: Monto único, familia indígena

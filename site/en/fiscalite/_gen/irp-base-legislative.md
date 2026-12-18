@@ -1,0 +1,14 @@
+```{=comment}
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
+```
+
+- Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal, Capítulo III (texto no leído)
+- [Ley N° 4673 Que modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio de Carácter Personal, art. 1 (nuevos arts. 10-19 de la Ley 2421/2004)](https://www.bacn.gov.py/leyes-paraguayas/1235/ley-n-4673-modifica-y-amplia-disposiciones-de-la-creacion-del-impuesto-a-la-renta-del-servicio-de-caracter-personal)
+- Decreto N° 9371/2012 reglamentario del Impuesto a la Renta del Servicio de Carácter Personal, texto no leído
+- Decreto N° 6560/2016 modificatorio del Decreto N° 9371/2012, texto no leído
+- [Ley N° 6380 De modernización y simplificación del sistema tributario nacional, Libro I, Título III, arts. 47-70 y 153 (Impuesto a la Renta Personal)](https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional) (Gaceta Oficial N° 186 del 25-09-2019)
+- [Decreto N° 2787/2019 por el cual se establece la vigencia de las disposiciones contenidas en la Ley N° 6380/2019, art. 1 n° 4 (vigencia del IRP al 1-1-2020)](https://impuestospy.com/impuestos/decreto-n-2-787-2019) (Gaceta Oficial N° 214 del 04-11-2019)
+- [Decreto N° 3184/2019 por el cual se reglamenta el Impuesto a la Renta Personal (IRP) establecido en la Ley N° 6380/2019, Anexo (64 artículos)](https://impuestospy.com/impuestos/decreto-n-3-184-2019) (Gaceta Oficial N° 253 del 30-12-2019)
+- [Ley N° 6380 De modernización y simplificación del sistema tributario nacional, arts. 57-61 (IRP-RGC)](https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional) (Gaceta Oficial N° 186 del 25-09-2019)
+- Decreto N° 3667/2020 modificatorio del Decreto N° 3184/2019, art. 1 (postergación de la retención sobre premios de juegos al 1-1-2021)
+- Resolución General N° 69/2020 (SET) por la cual se reglamentan las disposiciones relativas al IRP y se aprueban los formularios de declaraciones juradas, encabezado y art. 1 (contenido ulterior no leído)

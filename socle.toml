@@ -1,0 +1,26 @@
+# Déclaration des socles suivis par ce dépôt (lue par `socle-agents --configurer`).
+# Convention : socle-socio-fiscal/docs/conventions/socle-et-surcharges.md.
+[agents]
+socles = ["../../socle-socio-fiscal"]
+ecartes = []
+
+# Démarrage de session (lu par `socle-session demarrer`).
+[session]
+voisins = ["../../socle-socio-fiscal", "../../openfisca-paraguay", "${POLICY_GUIDES_SOURCES}/paraguay"]
+relais = "docs/notes/backlog*.md"
+nb_relais = 2
+nb_fichiers = 10
+
+# Langue de l'édition principale (lue par `socle-rendre`).
+[rendu]
+langue = "en"
+
+# Dépôt GitHub du repère (lu par `socle-deployer publier`).
+[publication]
+depot = "public-policy-guides/paraguay"
+
+# Traduction (lue par `socle-traduire`) ; clé du modèle dans l'environnement, jamais ici.
+[traduction]
+source = "en"
+cible = "es"
+terminologie = ["glossaire.yml"]

@@ -1,0 +1,268 @@
+# Dispositif « IRP — Impuesto a la Renta Personal » (Paraguay) — étapes datées et textes.
+# Validé par socle.dispositif ; alimente la chronologie ET la base législative du chapitre IRP.
+# Régimes : rsp (Rentas derivadas de la prestación de Servicios Personales) ;
+#           rgc (Rentas y Ganancias del Capital, née en 2020).
+# statut : verifie | annonce | a_reconstituer, d'après docs/notes/fiscalite-irp-note.md (V/NV).
+# Plan du chapitre : docs/notes/fiscalite-irp-plan.yml. Ids repris de la maquette /tmp/plantest/dispositifs/irp.yml.
+
+langue_origine: en  # champs saisis en anglais (socle gen-es) ; es par traductions
+id: irp
+titre: Impuesto a la Renta Personal (IRP)
+etapes:
+  - periode: "2004"
+    id: irp-2004
+    nature: >
+      Creation of the personal-service income tax (Capítulo III, "De la creación del Impuesto a
+      la Renta del Servicio de Carácter Personal") within the broader tax-administration reform
+      law. Text not read in this pass; known only through the title cited by Ley 4673/2012 and
+      through its repeal in 2020 (Ley 6380/2019 art. 153).
+    date_effet: "2004-07-05"
+    statut: annonce
+    regime: rsp
+    traductions:
+      es:
+        periode: "2004"
+        nature: >
+          Creación del impuesto sobre la renta de los servicios personales (Capítulo III, «De la
+          creación del Impuesto a la Renta del Servicio de Carácter Personal») dentro de la ley
+          más amplia de reordenamiento administrativo y de adecuación fiscal. Texto no leído en
+          esta pasada; conocido solo por el título citado por la Ley 4673/2012 y por su
+          derogación en 2020 (Ley 6380/2019 art. 153).
+    textes:
+      - titre: Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal
+        article: Capítulo III (texto no leído)
+
+  - periode: "2012"
+    id: irp-2012
+    nature: >
+      First tax actually applied on personal-service income: an "untaxed range" (rango no
+      incidido) of 10 minimum monthly wages the first year, decreasing by one wage per year down
+      to 3 (art. 15.2); a tax rate of 10 % above 10 minimum wages, 8 % otherwise (art. 16.3); 50 %
+      of dividends from IRACIS/IMAGRO-taxed entities included in the base (art. 10); deductions for
+      social-security contributions, personal and family expenses (art. 13).
+    date_effet: "2012-07-23"
+    portee: rupture
+    statut: verifie
+    regime: rsp
+    ce_que_cherche: "Que modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio de Carácter Personal"
+    avant: "tax created in 2004 (Ley 2421, Cap. III) with no primary text read and no confirmed entry into force"
+    apres: "tax actually applied from 2012 on personal-service income, with a wage-indexed untaxed range and a two-rate scale (8 %/10 %)"
+    traductions:
+      es:
+        periode: "2012"
+        nature: >
+          Primer impuesto efectivamente aplicado sobre la renta de los servicios personales: un
+          «rango no incidido» de 10 salarios mínimos mensuales el primer año, decreciendo en un
+          salario por año hasta 3 (art. 15.2); una tasa del 10 % por encima de 10 salarios
+          mínimos, 8 % en los demás casos (art. 16.3); 50 % de los dividendos de entidades
+          gravadas por el IRACIS/IMAGRO incluidos en la base (art. 10); deducciones por aportes a
+          la seguridad social, gastos personales y familiares (art. 13).
+        avant: >-
+          impuesto creado en 2004 (Ley 2421, Cap. III) sin texto primario leído ni entrada en
+          vigencia confirmada
+        apres: >-
+          impuesto efectivamente aplicado a partir de 2012 sobre la renta de los servicios
+          personales, con un rango no incidido indexado al salario y una escala de dos tasas
+          (8 %/10 %)
+    textes:
+      - titre: Ley N° 4673 Que modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio de Carácter Personal
+        article: art. 1 (nuevos arts. 10-19 de la Ley 2421/2004)
+        url: https://www.bacn.gov.py/leyes-paraguayas/1235/ley-n-4673-modifica-y-amplia-disposiciones-de-la-creacion-del-impuesto-a-la-renta-del-servicio-de-caracter-personal
+
+  - periode: "2012-2019 (règlement et ajustements)"
+    nature: >
+      Implementing decree of the 2012 regime and a later amending decree; dates and precise scope
+      not read in this pass (Decreto 9371/2012; entry into force commonly cited as 1 August 2012
+      in secondary literature, not confirmed against the decree itself; Decreto 6560/2016 amends
+      several articles).
+    portee: ajustement
+    statut: a_reconstituer
+    regime: rsp
+    traductions:
+      es:
+        periode: "2012-2019 (reglamento y ajustes)"
+        nature: >
+          Decreto reglamentario del régimen de 2012 y un decreto modificatorio posterior; fechas
+          y alcance preciso no leídos en esta pasada (Decreto 9371/2012; entrada en vigencia
+          comúnmente citada como el 1 de agosto de 2012 en literatura secundaria, no confirmada
+          contra el propio decreto; el Decreto 6560/2016 modifica varios artículos).
+    textes:
+      - titre: Decreto N° 9371/2012 reglamentario del Impuesto a la Renta del Servicio de Carácter Personal
+        article: texto no leído
+      - titre: Decreto N° 6560/2016 modificatorio del Decreto N° 9371/2012
+        article: texto no leído
+
+  - periode: "2020"
+    id: irp-2020
+    nature: >
+      Full re-enactment of the personal income tax within the 2019 tax-modernisation law (Ley
+      6380/2019, Libro I, Título III, arts. 47-70), in force from 1 January 2020. Splits the tax
+      into two separately settled categories: IRP-RSP (personal-service income, arts. 62-70) and
+      IRP-RGC (capital income and gains, arts. 57-61, see the "rgc" scheme below). Replaces the
+      wage-indexed untaxed range of 2012 by a fixed threshold ("monto no alcanzado", MNA) of
+      G. 80,000,000 of gross income (art. 62) and the two-rate scale (8 %/10 %) by a three-bracket
+      marginal scale, 8/9/10 % (art. 69). Dividends from IRACIS/IMAGRO-taxed entities move out of
+      the personal income tax into the dividend and profit tax (IDU, arts. 40-46), no longer taxed
+      here.
+    date_effet: "2020-01-01"
+    portee: rupture
+    statut: verifie
+    regime: rsp
+    ce_que_cherche: "De modernización y simplificación del sistema tributario nacional"
+    avant: "2012 regime: wage-indexed untaxed range (10 to 3 minimum monthly wages), tax rate 8 % or 10 % depending on the threshold, 50 % of dividends from IRACIS/IMAGRO entities included"
+    apres: "fixed threshold of G. 80,000,000 gross income per year (art. 62); marginal scale 8/9/10 % on net income (art. 69); dividends moved out to the IDU; personal and family deductions enumerated by law (art. 64) rather than left general"
+    traductions:
+      es:
+        periode: "2020"
+        nature: >
+          Nueva promulgación integral del impuesto a la renta personal dentro de la ley de
+          modernización tributaria de 2019 (Ley 6380/2019, Libro I, Título III, arts. 47-70), en
+          vigencia desde el 1 de enero de 2020. Divide el impuesto en dos categorías liquidadas
+          por separado: IRP-RSP (renta de los servicios personales, arts. 62-70) e IRP-RGC (renta
+          y ganancias del capital, arts. 57-61, ver el régimen «rgc» abajo). Reemplaza el rango no
+          incidido indexado al salario de 2012 por un umbral fijo («monto no alcanzado», MNA) de
+          G. 80.000.000 de renta bruta (art. 62) y la escala de dos tasas (8 %/10 %) por una
+          escala marginal de tres tramos, 8/9/10 % (art. 69). Los dividendos de entidades gravadas
+          por el IRACIS/IMAGRO salen del impuesto a la renta personal hacia el impuesto a los
+          dividendos y utilidades (IDU, arts. 40-46), dejando de estar gravados aquí.
+        avant: >-
+          régimen de 2012: rango no incidido indexado al salario (de 10 a 3 salarios mínimos
+          mensuales), tasa del impuesto de 8 % o 10 % según el umbral, 50 % de los dividendos de
+          entidades IRACIS/IMAGRO incluidos
+        apres: >-
+          umbral fijo de G. 80.000.000 de renta bruta anual (art. 62); escala marginal 8/9/10 %
+          sobre la renta neta (art. 69); dividendos trasladados al IDU; deducciones personales y
+          familiares enumeradas por la ley (art. 64) en lugar de dejarse en términos generales
+    textes:
+      - titre: Ley N° 6380 De modernización y simplificación del sistema tributario nacional
+        article: Libro I, Título III, arts. 47-70 y 153 (Impuesto a la Renta Personal)
+        jo: Gaceta Oficial N° 186 del 25-09-2019
+        url: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+      - titre: Decreto N° 2787/2019 por el cual se establece la vigencia de las disposiciones contenidas en la Ley N° 6380/2019
+        article: art. 1 n° 4 (vigencia del IRP al 1-1-2020)
+        jo: Gaceta Oficial N° 214 del 04-11-2019
+        url: https://impuestospy.com/impuestos/decreto-n-2-787-2019
+        lecture: texte lu sur relais non officiel (impuestospy.com)
+
+  - periode: "2020 (règlement)"
+    nature: >
+      Implementing decree of the new IRP (both categories): registration (Anexo art. 60),
+      cessation of the filing obligation after two consecutive years below the threshold (Anexo
+      art. 62), cap on deductible donations at 5 % of taxable gross income (Anexo art. 57),
+      special regime for diplomatic and military personnel abroad (arts. 63-64), transitional rule
+      bringing former IRP taxpayers automatically into the new regime (art. 3).
+    date_effet: "2020-01-01"
+    portee: etape
+    rupture_de: irp-2020
+    statut: verifie
+    regime: rsp
+    traductions:
+      es:
+        periode: "2020 (reglamento)"
+        nature: >
+          Decreto reglamentario del nuevo IRP (ambas categorías): inscripción (Anexo art. 60),
+          cese de la obligación de declarar tras dos años consecutivos por debajo del umbral
+          (Anexo art. 62), tope a las donaciones deducibles del 5 % de la renta bruta imponible
+          (Anexo art. 57), régimen especial para el personal diplomático y militar en el exterior
+          (arts. 63-64), regla transitoria que incorpora automáticamente a los antiguos
+          contribuyentes del IRP al nuevo régimen (art. 3).
+    textes:
+      - titre: Decreto N° 3184/2019 por el cual se reglamenta el Impuesto a la Renta Personal (IRP) establecido en la Ley N° 6380/2019
+        article: Anexo (64 artículos)
+        jo: Gaceta Oficial N° 253 del 30-12-2019
+        url: https://impuestospy.com/impuestos/decreto-n-3-184-2019
+        lecture: texte lu sur relais non officiel (impuestospy.com)
+
+  - periode: "2020 rgc"
+    id: irp-2020-rgc
+    nature: >
+      Creation, within the 2020 reform, of the separate category IRP-RGC (Rentas y Ganancias del
+      Capital): dividends excluded from the dividend tax (simple companies, cooperatives,
+      mutuals), interest, royalties, capital gains on securities and real property, rents. Taxed
+      at a flat 8 % rate on presumed bases (lesser of 30 % of the sale price or the documented
+      real gain; rents at 50 % of the gross rent or net of documented expenses), often as a single
+      and final payment.
+    date_effet: "2020-01-01"
+    portee: etape
+    rupture_de: irp-2020
+    statut: verifie
+    regime: rgc
+    traductions:
+      es:
+        periode: "2020 rgc"
+        nature: >
+          Creación, dentro de la reforma de 2020, de la categoría separada IRP-RGC (Rentas y
+          Ganancias del Capital): dividendos excluidos del impuesto a los dividendos (sociedades
+          simples, cooperativas, mutuales), intereses, regalías, ganancias de capital sobre
+          valores e inmuebles, alquileres. Gravados a una tasa fija del 8 % sobre bases presuntas
+          (el menor entre el 30 % del precio de venta o la ganancia real documentada; alquileres
+          al 50 % de la renta bruta o neto de gastos documentados), a menudo como pago único y
+          definitivo.
+    textes:
+      - titre: Ley N° 6380 De modernización y simplificación del sistema tributario nacional
+        article: arts. 57-61 (IRP-RGC)
+        jo: Gaceta Oficial N° 186 del 25-09-2019
+        url: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+
+  - periode: "2020-2026"
+    nature: >
+      Minor adjustments after the 2020 reform: postponement of the withholding on game winnings
+      (art. 4 of Decreto 3184/2019) from 30 June 2020 to 1 January 2021; regulatory resolution on
+      filing forms. No law amending arts. 47-70 of Ley 6380/2019, and no updating decree of the
+      amounts under art. 139 (indexation above 10 % cumulative CPI change), has been found in this
+      pass.
+    date_effet: "2020-06-30"
+    portee: ajustement
+    statut: annonce
+    regime: rsp
+    traductions:
+      es:
+        periode: "2020-2026"
+        nature: >
+          Ajustes menores tras la reforma de 2020: postergación de la retención sobre premios de
+          juegos (art. 4 del Decreto 3184/2019) del 30 de junio de 2020 al 1 de enero de 2021;
+          resolución reglamentaria sobre los formularios de declaración. No se ha encontrado en
+          esta pasada ninguna ley que modifique los arts. 47-70 de la Ley 6380/2019, ni ningún
+          decreto de actualización de los montos previstos en el art. 139 (indexación por encima
+          del 10 % de variación acumulada del IPC).
+    textes:
+      - titre: Decreto N° 3667/2020 modificatorio del Decreto N° 3184/2019
+        article: art. 1 (postergación de la retención sobre premios de juegos al 1-1-2021)
+        lecture: annotation consolidée (décret lui-même non ouvert)
+      - titre: Resolución General N° 69/2020 (SET) por la cual se reglamentan las disposiciones relativas al IRP y se aprueban los formularios de declaraciones juradas
+        article: encabezado y art. 1 (contenido ulterior no leído)
+        lecture: texte lu sur relais non officiel (baselegal.com.py) jusqu'à l'art. 1 seulement
+
+parametres:
+  - id: irp_rsp_bareme
+    type: bareme
+    libelle: Barème IRP-RSP (revenu net annuel, taux marginal)
+    unite: "%"
+    glossaire: irp-rsp
+    valeurs:
+      "2020-01-01": [[0, 0.08], [50000000, 0.09], [150000000, 0.10]]
+    etapes: {"2020-01-01": "irp-2020"}
+    traductions:
+      es:
+        libelle: Escala IRP-RSP (renta neta anual, tasa marginal)
+
+  - id: irp_rsp_mna
+    libelle: Monto no alcanzado (seuil d'assujettissement, revenu brut annuel)
+    unite: guaraníes
+    glossaire: monto-no-alcanzado
+    valeurs:
+      "2020-01-01": 80000000
+    etapes: {"2020-01-01": "irp-2020"}
+    traductions:
+      es:
+        libelle: Monto no alcanzado (umbral de sujeción, renta bruta anual)
+
+  - id: irp_rgc_tasa
+    libelle: Taux IRP-RGC
+    unite: "%"
+    valeurs:
+      "2020-01-01": 0.08
+    etapes: {"2020-01-01": "irp-2020-rgc"}
+    traductions:
+      es:
+        libelle: Tasa IRP-RGC

@@ -1,0 +1,414 @@
+# Aportes a la seguridad social (IPS) {#sec-ips-aportes}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
+
+## En resumen {#sec-ipsa-vue-ensemble}
+
+Los empleados del sector privado del Paraguay y sus empleadores pagan [aportes a la seguridad
+social](#g-aportes) (*aportes*) obligatorios al Instituto de Previsión Social ([IPS](#g-ips)). Estos
+aportes se calculan sobre el salario y financian la totalidad del régimen general: una caja común de
+jubilaciones, una caja de enfermedad y maternidad, y la administración del instituto. En el régimen
+general el empleado paga el 9 % del salario y el empleador el 14 % [@ley98_1992, art. 2 (art. 17 a y
+b del Decreto-Ley 1860/50)]; el empleador paga también un adicional del 2,5 %, que el IPS cobró
+durante mucho tiempo por cuenta de otros organismos públicos [@ley7446_2024, art. 7]. Los
+funcionarios públicos, los docentes, los jueces, la policía y las fuerzas armadas pertenecen a una
+caja separada, la [Caja Fiscal](#g-caja-fiscal), cuyos aportes se presentan junto con sus
+jubilaciones en el volumen de Jubilaciones ([Jubilaciones del sector
+público](../retraites/_caja_fiscal.html#sec-caja-fiscal)).
+
+Las tasas del régimen general no han cambiado desde el régimen unificado de
+[1992](#r-ips-1992). Lo que ha cambiado es quién se beneficia de ellas. En [2015](#r-ips-2015), los
+trabajadores domésticos ingresaron al régimen general con las tasas comunes [@ley5407_2015,
+arts. 18-20]. En [2024](#r-ips-2024), el Estado convirtió el adicional del 2,5 % en un recurso
+propio del IPS, con una gradualidad de cinco ejercicios fiscales, y elevó la participación de los
+aportes asignada a salud [@ley7446_2024, arts. 7-9].
+
+{{< include _gen/ipsa-vue-ensemble-reformes.md >}}
+
+El cuadro enumera cinco textos. Tres de ellos son rupturas para el régimen general: el régimen
+unificado de 1992, el ingreso de los trabajadores domésticos en 2015 y la reasignación de 2024. Las
+leyes de [2007](#r-ips-2007) y [2013](#r-ips-2013) abrieron cada una la caja de jubilaciones a un
+nuevo público — ex empleados que continúan aportando, y trabajadores independientes, empleadores y
+personas que trabajan en el hogar que se afilian voluntariamente; se presentan en
+@sec-ipsa-voluntarios. Dos textos más antiguos preceden al cuadro sin estar incluidos en él: el
+decreto-ley de [1943](#r-ips-1943) que creó el IPS, y el Decreto-Ley 1860 de 1950, la carta orgánica
+del instituto, aprobado por la Ley 375/1956 [@ley98_1992, art. 2; @ley7446_2024, art. 1]. Ambos se
+conocen solo a través de las leyes que los citan; sus textos no están identificados aquí, y figuran,
+señalados como tales, en el registro de @sec-ipsa-reformes. Para cada texto del cuadro, la columna
+«qué busca la ley» solo puede citar el título de la ley, ya que las exposiciones de motivos no están
+identificadas aquí.
+
+Cuatro puntos resumen los aportes al 1 de enero de 2026.
+
+- **Un cuarto del salario.** Los aportes al IPS en el régimen general ascienden al 25,5 % del
+  salario: 9 % pagado por el empleado y 16,5 % por el empleador, es decir, 14 % más el adicional
+  del 2,5 % [@ley98_1992, art. 2; @ley7446_2024, art. 7].
+- **Tasas fijadas desde 1992.** Ningún texto aquí identificado ha modificado el 9 % y el 14 % desde
+  1992 [@ley98_1992, art. 2]. La reforma de 2024 cambia la asignación de los aportes, no el costo
+  laboral: el empleador sigue pagando el 16,5 % [@ley7446_2024, arts. 7-9].
+- **El 2,5 % se traslada a salud.** En la lectura literal de la ley, el IPS retiene un punto
+  adicional de 0,5 del 2,5 % en cada ejercicio fiscal a partir de 2025 y la totalidad en 2029; para
+  entonces la caja de enfermedad y maternidad recibe el 12 % del salario, y la distribución entre
+  cajas — 12,5 % para jubilaciones, 12 % para salud y 1 % para administración — suma el 25,5 %
+  completo [@ley7446_2024, arts. 8-9].
+- **Cobertura y recaudación no medidas.** El número de asegurados cotizantes, la masa salarial
+  sobre la que se aportan las cotizaciones, y los ingresos que generan para el IPS no se miden en
+  esta edición (@sec-ipsa-rendement).
+
+El capítulo traza primero los orígenes de los aportes, desde la creación del IPS hasta el régimen
+unificado de 1992 (@sec-ipsa-mise-en-place), explica luego cómo se calculan y se reparten entre
+cajas (@sec-ipsa-calcul), presenta las dos grandes reformas de 2015 y 2024 (@sec-ipsa-reformes) y
+expone el estado del derecho al 1 de enero de 2026 (@sec-ipsa-etat-du-droit). Describe luego tres
+aportes secundarios — el aporte patronal adicional del 2,5 % (@sec-ipsa-adicional), el aporte de
+salud de los jubilados (@sec-ipsa-jubilados) y la afiliación voluntaria (@sec-ipsa-voluntarios) — y
+cierra con la recaudación (@sec-ipsa-rendement).
+
+<!-- TODO (documentaliste) ce que la Ley 7446 cherche au-delà de son intitulé : exposé des motifs (Mensaje del Poder Ejecutivo N° 180/2024, SILpy 145203, injoignable le 2026-12-18) ; sinon « objet non relevé » -->
+
+## Orígenes: del instituto de 1943 al régimen unificado de 1992 {#sec-ipsa-mise-en-place}
+
+El Instituto de Previsión Social fue creado por el Decreto-Ley N° 17.071 del [18 de febrero de
+1943]{.insecable}, que una ley de 2024 todavía cita como el decreto-ley «de creación del Instituto
+de Previsión Social» [@ley7446_2024, art. 1]. El instituto recibió su carta orgánica del Decreto-Ley
+N° 1860 del [1 de diciembre de 1950]{.insecable}, que modificó el decreto de 1943 y fue aprobado por
+la Ley N° 375/1956 [@ley98_1992, art. 2]. Tres leyes posteriores complementaron esa carta orgánica —
+las Leyes 537/1958, 430/1973 y 1286/1987 — y se conocen a través del título de la ley de 1992 que
+las modificó [@ley98_1992]. Ninguno de estos textos está identificado aquí en su redacción
+original. Las tasas de aporte vigentes antes de 1992, y cómo evolucionaron, no están por tanto
+establecidas por los textos aquí identificados; la historia de los aportes comienza, en este
+capítulo, con la ley de 1992.
+
+<!-- RECHERCHE ips-textos-1943-1987 : DL 17.071/1943, DL 1860/50, Ley 375/1956 et lois 537/1958, 430/1973, 1286/1987, texte original et taux antérieurs à 1992 (voir docs/notes/cotisations-retraites-note.md, § 1 et § 9) -->
+
+La Ley N° 98, publicada el [22 de diciembre de 1992]{.insecable}, establece en sus propios términos
+un «régimen unificado de jubilaciones y pensiones» y modifica las disposiciones del Decreto-Ley
+1860/50 [@ley98_1992]. Su artículo 2 reescribe, entre otros, el artículo 17 de la carta orgánica,
+que enumera los recursos del instituto, y los artículos 23 y 24, que los asignan entre cajas. En el
+régimen general, los recursos son el 9 % del salario pagado por el trabajador, el 14 % pagado por
+el empleador y el 1,5 % pagado por el Estado sobre los salarios gravados [@ley98_1992, art. 2
+(art. 17 a, b y c del Decreto-Ley 1860/50)]. El mismo artículo fija las tasas de los regímenes
+particulares: la empresa nacional de electricidad (ANDE), los docentes, los jubilados y el
+reconocimiento de servicios anteriores (@sec-ipsa-etat-du-droit). Los aportes de los trabajadores y
+empleadores se reparten luego así: 12,5 % de los salarios gravados van a la [caja común de
+jubilaciones](#g-fondo-comun-jubilaciones), 9 % a la [caja de enfermedad y
+maternidad](#g-fondo-enfermedad-maternidad) y 1,5 % a la administración [@ley98_1992, art. 2
+(arts. 23-24 del Decreto-Ley 1860/50)]. Las tres cuotas agotan los dos aportes: 12,5 + 9 + 1,5 = 23
+= 9 + 14.
+
+<!-- RECHERCHE ley98-1992-gaceta : Gaceta de la Ley 98/1992, date de promulgation (voir docs/notes/cotisations-retraites-note.md, § 10) -->
+
+Los trabajadores domésticos quedaban entonces fuera del régimen general. Los incisos e) y h) del
+artículo 17 les daban un régimen propio, con aportes del 2,5 % y del 5,5 % calculados no sobre la
+remuneración efectiva sino sobre el salario mínimo de la categoría A; ese régimen se conoce a través
+de su derogación en 2015 [@ley5407_2015, art. 25 d)], descrita en @sec-ipsa-reformes.
+
+<!-- TODO (documentaliste) DL 17.071/1943, DL 1860/50 et Ley 375/1956 (texte, édition officielle) ; taux antérieurs à 1992 -->
+
+<!-- TODO (documentaliste) Gaceta de la Ley 98/1992 (date de promulgation) -->
+
+## Cómo se calculan y se reparten los aportes entre cajas {#sec-ipsa-calcul}
+
+Esta sección describe el régimen general, que cubre a los empleados del sector privado y, desde
+2015, a los trabajadores domésticos, tal como se presenta al 1 de enero de 2026. El aporte es un
+porcentaje fijo del salario, pagado en parte por el empleado y en parte por el empleador, y
+repartido por el IPS entre tres cajas; parte del aporte patronal adicional se transfiere a dos
+ministerios. Los demás afiliados tienen sus propias secciones: jubilados (@sec-ipsa-jubilados),
+afiliados voluntarios y ex empleados que continúan aportando (@sec-ipsa-voluntarios), y los
+regímenes especiales, cuyas tasas se enumeran en @sec-ipsa-etat-du-droit. Las tasas por quien paga y
+su asignación entre cajas son las siguientes.
+
+{{< include _gen/ipsa-calcul-tableau-valeurs.md >}}
+
+{{< include _gen/ipsa-calcul-tableau-valeurs-2.md >}}
+
+Nota de lectura: en @tbl-ipsa-fondos, la fila «2024» se aplica desde el 31 de diciembre de 2024, el
+día en que entró en vigencia la Ley 7446/2024 [@ley7446_2024, art. 12]. Las filas de 2025 a 2029
+siguen la redacción literal de la ley: la gradualidad comienza con el ejercicio fiscal siguiente a
+la promulgación, que tuvo lugar el 30 de diciembre de 2024, y el primer año es por tanto 2025
+[@ley7446_2024, arts. 8-9]. El adicional del 2,5 % no aparece en @tbl-ipsa-tasas: el texto que lo
+creó no está identificado aquí, de modo que la fecha desde la cual se aplica no está establecida
+(@sec-ipsa-adicional).
+
+El aporte debido resulta de cinco pasos.
+
+1. **Ámbito.** El régimen general cubre a los trabajadores en relación de dependencia, es decir, a
+   las personas que trabajan para un empleador [@ley98_1992, art. 2]. Desde 2015, los trabajadores
+   domésticos están afiliados obligatoriamente a él [@ley5407_2015, art. 18].
+2. **Base.** El aporte se calcula sobre el salario pagado [@ley98_1992, art. 2 (art. 17 a y b)].
+   Para los trabajadores domésticos, la base es la remuneración total percibida, incluida la de
+   varios empleadores [@ley5407_2015, art. 19]. Ningún texto aquí identificado fija un tope ni un
+   piso para la base de los empleados.
+3. **Tasas.** El empleado paga el 9 % y el empleador el 14 % del salario [@ley98_1992, art. 2
+   (art. 17 a y b)]; los trabajadores domésticos y sus empleadores pagan las mismas tasas
+   [@ley5407_2015, art. 20]. El empleador paga también el adicional del 2,5 % que el IPS cobra
+   junto con los aportes [@ley7446_2024, art. 7]. Ese aporte adicional existía antes de 2024 — la
+   ley de 2024 lo menciona como «previsto en las normativas» que hacen del IPS un agente
+   recaudador —, pero la fecha de su creación no está establecida (@sec-ipsa-adicional).
+4. **Asignación entre cajas.** El IPS asigna el 12,5 % del salario a la caja común de jubilaciones
+   [@ley98_1992, art. 2 (art. 23)]. Desde la reforma de 2024, la caja de enfermedad y maternidad
+   debe recibir el 12 % y la administración el 1 % [@ley7446_2024, art. 8 (nuevo art. 24)]. El 12 %
+   para salud se alcanza de manera gradual: 10 % en el primer ejercicio fiscal posterior a la
+   promulgación, luego 0,5 punto más en cada uno de los cuatro años siguientes, es decir, 10,5 %
+   en 2026 [@ley7446_2024, art. 8].
+5. **Transferencia del saldo.** El IPS sigue siendo el [agente recaudador](#g-agente-recaudador) del
+   adicional del 2,5 % y transfiere cada mes al Ministerio de Salud Pública y Bienestar Social
+   (MSPyBS) y al Ministerio de Trabajo, Empleo y Seguridad Social (MTESS) la diferencia entre el
+   2,5 % y la cuota asignada al IPS [@ley7446_2024, art. 9].
+
+::: {.callout-note title="Fórmula: los aportes al IPS en el régimen general"}
+
+Sea $W$ el salario mensual, $c_s$ la tasa del empleado, $c_e$ la tasa del empleador, $a$ la tasa
+patronal adicional, y $a_{IPS}(t)$ la parte de $a$ que retiene el IPS en el ejercicio fiscal $t$. El
+aporte total $C$, la parte $C_{IPS}$ que retiene el IPS y la parte $C_{M}$ que transfiere a los dos
+ministerios son
+
+$$
+C = (c_s + c_e + a) \cdot W, \qquad
+C_{IPS}(t) = \bigl(c_s + c_e + a_{IPS}(t)\bigr) \cdot W, \qquad
+C_{M}(t) = \bigl(a - a_{IPS}(t)\bigr) \cdot W .
+$$
+
+Valores desde el 22 de diciembre de 1992: $c_s$ = 9 %, $c_e$ = 14 % [@ley98_1992, art. 2]. Valor de
+$a$ al 31 de diciembre de 2024: $a$ = 2,5 % [@ley7446_2024, art. 7]. A partir de 2025, $a_{IPS}$
+sube 0,5 punto por ejercicio fiscal: $a_{IPS}(2025)$ = 0,5 %, $a_{IPS}(2026)$ = 1 %,
+$a_{IPS}(2027)$ = 1,5 %, $a_{IPS}(2028)$ = 2 %, $a_{IPS}(2029)$ = 2,5 % [@ley7446_2024, art. 9]. En
+2026, $C$ = 25,5 % de $W$, de los cuales $C_{IPS}$ = 24 % y $C_M$ = 1,5 %. Varios de estos valores
+cambian cada año hasta 2029 (@tbl-ipsa-fondos).
+
+:::
+
+Tres puntos más sitúan el aporte en su marco legal.
+
+- **El vínculo con el impuesto a la renta.** El aporte del empleado se excluye del ingreso bruto
+  sobre el que se calcula el impuesto a la renta personal ([IRP](#g-irp)), ya que la ley excluye «los aportes
+  del trabajador al régimen de jubilaciones y pensiones, o al sistema de seguridad social»
+  [@ley6380_2019, art. 63]. El aporte patronal, por su parte, es un gasto deducible del empleador
+  [@ley6380_2019, art. 64 n° 5]. El cálculo del impuesto a la renta se expone en el volumen de
+  Fiscalidad ([Cómo se calcula el impuesto sobre las rentas de servicios
+  personales](../fiscalite/_irp.html#sec-irp-calcul)).
+- **El aporte del Estado.** El 1,5 % de los salarios gravados que el Estado pagaba según la
+  redacción de 1992 [@ley98_1992, art. 2 (art. 17 c)] no se menciona en la reforma de 2024. Su
+  nuevo artículo 24 remite a un artículo 17 «modificado por esta ley», aunque ningún artículo de
+  esa ley modifica el artículo 17 [@ley7446_2024, art. 8]. Si el aporte del Estado sigue vigente al
+  1 de enero de 2026 no está por tanto establecido por los textos aquí identificados.
+- **El salario mínimo.** El [salario mínimo legal](#g-sml) — G 3.044.000 al mes desde el 1 de julio
+  de 2026, según el Ministerio de Trabajo [@decreto6225_2026] — no cumple ningún papel en los
+  aportes de los empleados del régimen general. Sirve de piso para los afiliados voluntarios y para
+  los ex empleados que continúan aportando (@sec-ipsa-voluntarios).
+
+<!-- RECHERCHE ips-aporte-estado-1-5 : vigueur actuelle de la contribution de l'État de 1,5 % (art. 17 c) et du fonds d'imprévus (voir docs/notes/cotisations-retraites-note.md, § 2.4 et § 9 n° 3) -->
+
+<!-- RECHERCHE ips-tabla-aportes-2025 : tabla de aportes de l'IPS — base, plafond, plancher, aguinaldo (voir docs/notes/cotisations-retraites-note.md, § 10) -->
+
+<!-- TODO (documentaliste) tabla de aportes de l'IPS (portail injoignable le 2026-12-18) : base, plafond, plancher, aguinaldo ; contribution de l'État de 1,5 % et fonds d'imprévus (texte consolidé de la carte organique) -->
+
+## Grandes reformas: trabajadores domésticos (2015) y el 2,5 % de vuelta al IPS (2024) {#sec-ipsa-reformes}
+
+Desde el régimen unificado de 1992, dos reformas han cambiado el régimen general, y ninguna de ellas
+tocó sus tasas. La reforma de [2015](#r-ips-2015) incorporó a los trabajadores domésticos al
+régimen general con las tasas comunes. La reforma de [2024](#r-ips-2024) cambió quién financia la
+caja de enfermedad y maternidad: el adicional del 2,5 % que el IPS cobraba para otros organismos
+vuelve a él, paso a paso.
+
+### 2015: los trabajadores domésticos ingresan al régimen general {#sec-ipsa-reforme-2015}
+
+La Ley N° 5407, «del trabajo doméstico», publicada en la Gaceta Oficial el [13 de octubre de
+2015]{.insecable}, es una ley general sobre el trabajo doméstico, cuyo objeto se enuncia únicamente
+en su título [@ley5407_2015]. Entre otras cosas, garantiza a los trabajadores domésticos un salario
+mínimo de al menos el 60 % del salario mínimo legal general [@ley5407_2015, art. 10].
+
+En materia de seguridad social, la ley reemplaza un régimen separado por el régimen común. Antes de
+2015, los trabajadores domésticos aportaban según los incisos e) y h) del artículo 17 de la carta
+orgánica, al 2,5 % y al 5,5 % del salario mínimo de la categoría A [@ley5407_2015, art. 25 d)].
+Desde 2015, están afiliados obligatoriamente al régimen general del IPS [@ley5407_2015, art. 18]; su
+base de aporte es la remuneración total que perciben efectivamente, incluida la de varios
+empleadores [@ley5407_2015, art. 19]; y pagan el 9 % mientras sus empleadores pagan el 14 %
+[@ley5407_2015, art. 20]. La misma ley deroga los incisos del régimen anterior y excluye a los
+trabajadores domésticos de la ley de afiliación voluntaria de 2013 [@ley5407_2015, art. 25 d)].
+
+<!-- TODO (documentaliste) contexte de la Ley 5407/2015 (sources de l'époque, primaires de préférence) -->
+
+**Entre 2015 y 2024**, no se identifica aquí ninguna ley que modifique las tasas del régimen
+general.
+
+### 2024: el adicional del 2,5 % se convierte en recurso propio del IPS {#sec-ipsa-reforme-2024}
+
+La Ley N° 7446, publicada en la Gaceta Oficial N° 269 del [30 de diciembre de 2024]{.insecable} y
+en vigencia desde el día siguiente [@ley7446_2024, art. 12], enuncia su objeto en el título: «sustituyen,
+modifican e incorporan varias disposiciones del régimen legal del Instituto de Previsión Social»
+[@ley7446_2024]. Más allá de ese título, su propósito y el contexto de su adopción no están
+documentados en esta edición.
+
+Antes de la reforma, el adicional patronal del 2,5 % era cobrado por el IPS por cuenta del MSPyBS y
+del MTESS, actuando el IPS como [agente recaudador](#g-agente-recaudador) de ellos [@ley7446_2024,
+art. 7]; la caja de enfermedad y maternidad recibía el 9 % del salario y la administración el 1,5 %
+[@ley98_1992, art. 2]. La reforma convierte el 2,5 % en recurso propio del IPS, con una gradualidad
+de cinco ejercicios fiscales a razón de 0,5 punto por año a partir del ejercicio siguiente a la
+promulgación; el IPS transfiere cada mes a los dos ministerios la parte que aún no retiene
+[@ley7446_2024, arts. 7 y 9]. Al compás de esa gradualidad, la caja de enfermedad y maternidad sube
+al 12 % del salario — 10 % en el primer año, luego 0,5 punto por año — mientras la cuota de
+administración baja del 1,5 % al 1 % [@ley7446_2024, art. 8 (nuevo art. 24)]. La ley exige que se
+mantengan las asignaciones presupuestarias de los dos ministerios, a fin de «garantizar la
+continuidad de los programas», y deja la reglamentación de la transferencia al Ministerio de
+Economía y Finanzas [@ley7446_2024, art. 9]. En la lectura literal de la ley, la gradualidad termina
+en 2029 (@sec-ipsa-adicional).
+
+La misma ley reforma las jubilaciones del IPS, alargando el período de referencia sobre el que se
+calculan; esa reforma se presenta en el volumen de Jubilaciones ([Jubilaciones del
+IPS](../retraites/_ips.html#sec-ips-jubilaciones)). Ajusta también la indexación de la continuidad
+voluntaria del seguro [@ley7446_2024, art. 5], descrita en @sec-ipsa-voluntarios.
+
+<!-- RECHERCHE reglamentacion-ley7446-art9 : règlement MEF prévu par l'art. 9 de la Ley 7446 (voir docs/notes/cotisations-retraites-note.md, § 10) -->
+
+Entre 1992 y 2024, el IPS también abrió su caja de jubilaciones a dos nuevos públicos, fuera del
+régimen general: los ex empleados que continúan aportando, en [2007](#r-ips-2007) [@ley3404_2007,
+art. 1], y los trabajadores independientes, empleadores y personas que trabajan en el hogar, en
+[2013](#r-ips-2013) [@ley4933_2013, arts. 1 y 5]. Estos regímenes se presentan en
+@sec-ipsa-voluntarios. No se identifica aquí ninguna ley que modifique las tasas del régimen general
+entre 1992 y 2015. El registro a continuación enumera todos los textos fecha por fecha.
+
+{{< include _gen/ipsa-reformes-registre.md >}}
+
+<!-- TODO (documentaliste) contexte des deux réformes (sources de l'époque, primaires de préférence) ; Mensaje 180/2024 -->
+
+<!-- TODO (documentaliste) décret ou règlement MEF prévu par l'art. 9 de la Ley 7446 (fiche reglamentacion-ley7446-art9) -->
+
+## Los aportes al IPS al 1 de enero de 2026 {#sec-ipsa-etat-du-droit}
+
+Al 1 de enero de 2026, el régimen general del IPS se financia con las tasas de 1992: 9 % del
+salario pagado por el empleado y 14 % por el empleador [@ley98_1992, art. 2], a lo que el empleador
+suma el adicional del 2,5 % [@ley7446_2024, art. 7]. En 2026, segundo ejercicio fiscal de la
+gradualidad, el IPS retiene 1 punto de ese 2,5 % y transfiere los 1,5 puntos restantes a los dos
+ministerios; la caja de enfermedad y maternidad recibe el 10,5 % del salario [@ley7446_2024,
+arts. 8-9]. Los jubilados pagan el 6 % de su jubilación para salud (@sec-ipsa-jubilados); los
+afiliados voluntarios pagan el 13 % y los ex empleados que continúan aportando el 12,5 %
+(@sec-ipsa-voluntarios). Las tasas de los regímenes especiales — ANDE, docentes, reconocimiento de
+servicios anteriores — son las fijadas en 1992, tal como se enumeran en el registro replegado al
+final de esta sección; si fueron modificadas desde entonces no está establecido por los textos aquí
+identificados.
+
+{{< include _gen/ipsa-etat-du-droit-etat-du-droit.md >}}
+
+{{< include _gen/ipsa-etat-du-droit-valeurs.md >}}
+
+La población cubierta por estos aportes — el número de asegurados cotizantes y de empleadores, y la
+masa salarial sobre la que se aportan las cotizaciones — no se mide en esta edición. Tampoco se
+miden las personas que escapan a ellos, los empleados no declarados al IPS y los trabajadores
+independientes que no se han afiliado voluntariamente.
+
+<!-- TODO (rédacteur) renvoi au volume Labour market (salariés non déclarés, indépendants non affiliés) quand ce volume mesurera l'informalité -->
+
+{{< include _gen/ipsa-etat-du-droit-registre.md >}}
+
+<!-- TODO (documentaliste) taux ANDE et enseignants postérieurs à 1992 (modifications non cherchées) -->
+
+<!-- TODO (documentaliste) annuaire statistique IPS : assurés cotisants, employeurs, masse salariale, par année -->
+
+## El aporte patronal adicional del 2,5 % {#sec-ipsa-adicional}
+
+El adicional del 2,5 % es un aporte del empleador, calculado sobre el salario y cobrado por el IPS
+junto con los demás aportes, que hasta 2024 financiaba a otros organismos públicos. La ley de 2024
+lo describe como el «aporte adicional del empleador del 2,5 %» previsto en las normas que obligan al
+IPS a actuar como agente recaudador del MSPyBS y del MTESS [@ley7446_2024, art. 7]. El texto que lo
+creó, y la fecha desde la cual se aplica, no están identificados aquí; tampoco la forma en que el
+2,5 % se repartía entre los organismos que financiaba. Su historia comienza, por tanto, en este
+capítulo, con la reforma de 2024.
+
+<!-- RECHERCHE ips-adicional-2-5-origen : fondement légal initial du 2,5 % et répartition entre bénéficiaires (voir docs/notes/cotisations-retraites-note.md, § 2.3 et § 9 n° 4) -->
+
+El mecanismo es el siguiente. El empleador paga el 2,5 % del salario sobre el 14 % del régimen
+general [@ley7446_2024, art. 7]. Desde 2025, el IPS retiene para sí un punto adicional de 0,5 de ese
+2,5 % en cada ejercicio fiscal, durante cinco ejercicios, y transfiere la diferencia cada mes a los
+dos ministerios [@ley7446_2024, art. 9]. La ley cuenta los cinco años desde el ejercicio fiscal
+siguiente a la promulgación; la promulgación tuvo lugar el 30 de diciembre de 2024, de modo que el
+primer año es 2025 y, en la lectura literal de la ley, el IPS retiene la totalidad del 2,5 % en 2029
+[@ley7446_2024, arts. 9 y 12]. El nuevo artículo 24 confirma ese horizonte: la caja de enfermedad y
+maternidad, en 10 % en 2025, alcanza el 12 % después de cuatro escalones anuales más, es decir, en
+2029 [@ley7446_2024, art. 8].
+
+El aporte adicional no tiene ningún otro cambio en su propia historia identificado aquí: la reforma
+de 2024, presentada en @sec-ipsa-reforme-2024, es la única. El registro a continuación expone la
+gradualidad año por año.
+
+{{< include _gen/ipsa-adicional-registre.md >}}
+
+<!-- TODO (documentaliste) fondement du 2,5 % (Ley 430/73 art. 14 ? lois du SNPP, de Sinafocal, du SENEPA) et répartition entre bénéficiaires -->
+
+<!-- TODO (documentaliste) lecture IPS ou MEF du calendrier (2029 d'après la loi ; « 2028 » dans la presse et MICROPAR, écart à signaler au modèle) -->
+
+## El aporte de salud de los jubilados (6 %) {#sec-ipsa-jubilados}
+
+Los jubilados del IPS aportan a su propia cobertura de salud. La redacción del artículo 17 adoptada
+en 1992 enumera entre los recursos del instituto la «cuota del beneficiario de Jubilaciones y
+Pensiones, 6 % del monto de los respectivos beneficios» [@ley98_1992, art. 2 (art. 17 i del
+Decreto-Ley 1860/50)]. El aporte data así, en los textos aquí identificados, del régimen unificado
+de 1992 (@sec-ipsa-mise-en-place); si existía antes no está establecido.
+
+El mecanismo es simple: el aporte es el 6 % del monto de la jubilación o de la pensión de
+sobreviviente. El artículo lo incluye entre los recursos para salud, sin asignarlo a una caja
+determinada [@ley98_1992, art. 2 (art. 17 i)]. Un aporte comparable existe para los docentes fuera
+del régimen de jubilaciones del IPS: desde 2026, los docentes cuyas jubilaciones paga la Caja
+Fiscal pagan el 5,5 % de su remuneración o jubilación al IPS para su seguro de salud,
+obligatoriamente para el Magisterio Nacional y voluntariamente para los docentes universitarios y
+los institutos de educación superior [@ley7633_2026, art. 16].
+
+No se identifica aquí ninguna modificación del aporte del 6 % desde 1992; al 1 de enero de 2026, la
+tasa es por tanto la tasa de 1992.
+
+<!-- RECHERCHE ips-17i-actualidad : modification éventuelle de l'art. 17 i depuis 1992 (voir docs/notes/cotisations-retraites-note.md, § 9 n° 8) -->
+
+{{< include _gen/ipsa-jubilados-registre.md >}}
+
+<!-- TODO (documentaliste) vérifier que l'art. 17 i n'a pas été modifié depuis 1992 (carte organique consolidée) -->
+
+## Afiliación voluntaria: trabajadores independientes y continuidad del seguro {#sec-ipsa-voluntarios}
+
+Dos leyes abren la caja de jubilaciones del IPS a personas que no son, o que ya no son,
+trabajadores en relación de dependencia. Cada una incorpora un nuevo público y aporta solo a la caja
+de jubilaciones. La Ley N° 3404 del 7 de diciembre de 2007, publicada en la Gaceta Oficial N° 84 del
+30 de abril de 2008, reescribe el artículo 25 de la Ley 430/1973 y organiza la [continuidad
+voluntaria del seguro](#g-continuidad-seguro) de los ex empleados [@ley3404_2007, art. 1]. La Ley
+N° 4933/2013 «autoriza la incorporación voluntaria de trabajadores independientes, empleadores,
+amas de casa y trabajadores domésticos al seguro social» — es decir, de los trabajadores
+independientes, empleadores, personas que trabajan en el hogar y, hasta 2015, de los trabajadores
+domésticos [@ley4933_2013, art. 1].
+
+**Continuidad del seguro.** Un ex empleado que deja el régimen general puede seguir aportando a la
+caja de jubilaciones al 12,5 % del promedio de los últimos 36 salarios sobre los que aportó, una
+base que nunca puede ser inferior al salario mínimo legal; cuando han transcurrido más de 24 meses
+desde que dejó de aportar, ese promedio se actualiza [@ley3404_2007, art. 1]. Desde la reforma de
+2024, la actualización sigue únicamente el índice de precios al consumidor [@ley7446_2024, art. 5].
+
+**[Afiliación voluntaria](#g-afiliacion-voluntaria).** Los trabajadores independientes, los empleadores y las personas que
+trabajan en el hogar pagan el 13 % de una base que no puede ser inferior a un salario mínimo legal
+para «actividades diversas no especificadas»; el 12,5 % va a la caja de jubilaciones y el 0,5 % a la
+administración [@ley4933_2013, art. 5]. Tienen derecho únicamente a las prestaciones de largo plazo,
+sin cobertura de salud [@ley4933_2013, art. 1]. Las jubilaciones que generan se presentan en el
+volumen de Jubilaciones ([Jubilaciones del IPS](../retraites/_ips.html#sec-ips-jubilaciones)). Los
+trabajadores domésticos dejaron este régimen en 2015, cuando se incorporaron al régimen general
+(@sec-ipsa-reforme-2015) [@ley5407_2015, art. 25 d)].
+
+Los dos regímenes tienen su propia historia: la continuidad del seguro desde [2007](#r-ips-2007), la
+afiliación voluntaria desde [2013](#r-ips-2013), la salida de los trabajadores domésticos en
+[2015](#r-ips-2015), y el cambio de indexación de la continuidad en [2024](#r-ips-2024). El registro
+a continuación los expone.
+
+{{< include _gen/ipsa-voluntarios-registre.md >}}
+
+<!-- TODO (documentaliste) nombre d'affiliés volontaires (IPS) ; Ley 3404 alinéa a) non lu -->
+
+## Recaudación {#sec-ipsa-rendement}
+
+Lo que los aportes generan para el IPS — en total, por caja y por aportante — no se mide en esta
+edición: no se establece aquí ninguna serie de ingresos por aportes tomada de los estados
+financieros del instituto. El capítulo no da por tanto ninguna cifra sobre la recaudación de los
+aportes. El gasto que estos aportes financian, las jubilaciones del IPS, se presenta en el volumen
+de Jubilaciones ([Jubilaciones del IPS](../retraites/_ips.html#sec-ips-jubilaciones)).
+
+<!-- TODO (documentaliste) états financiers et annuaire statistique IPS : recettes de cotisations par fonds, assurés cotisants, 2010-2025 → séries py-ips-aportes (Mm PYG courants), py-ips-cotizantes ; puis monnaie constante (déflateur IPC du dépôt) et bloc serie (fig-ipsa-recettes, réformes 2015 et 2024 marquées) -->
+
+<!-- TODO (documentaliste) cotisations sociales dans les comptes nationaux (BCP) : base, opération — pour une éventuelle section « In the national accounts », pas avant -->
+
+## Base legislativa {.unnumbered}
+
+{{< include _gen/ipsa-base-legislative.md >}}

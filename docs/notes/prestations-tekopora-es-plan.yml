@@ -1,0 +1,191 @@
+# Variante es (engendrée de prestations-tekopora-plan.yml : chemin site/es, légendes des blocs en
+# espagnol ; le reste du plan suit la version en — la tenir à jour avec elle).
+# Plan de l'architecte — « Tekoporã: conditional cash transfers » (site/es/prestations_sociales/_tekopora.qmd).
+# Fiche : docs/notes/prestations-plan.md. Matière : docs/notes/prestations-note.md (V / V-off / NV).
+# Seuls les faits V entrent au premier plan ; les montants de la page MDS (V-off) sont dits comme
+# tels, datés de la consultation ; le NV reste en TODO. Le dispositif dispositifs/tekopora.yml
+# n'existe pas encore : à créer d'après la fiche (§ 4) avant socle-squelette.
+# Régimes : « general » ; « indigena » (montant unique des familles indigènes).
+chapitre:
+  titre: 'Tekoporã: conditional cash transfers'
+  ancre: sec-tekopora
+  prefixe: tek
+dispositif: dispositifs/tekopora.yml
+qmd: site/es/prestations_sociales/_tekopora.qmd
+date_etat: '2026-01-01'
+sections:
+- id: vue-ensemble
+  type: en_bref
+  titre: Overview
+  etablit: >-
+    Tekoporã verse aux familles pauvres et extrêmement pauvres des transferts monétaires sous
+    conditions de scolarité, de vaccination et de suivi de santé (Ley 4087/2011, arts. 1 et 4),
+    gérés par le MDS ; un bon alimentaire par famille et un montant par participant, plafonnés en
+    nombre (page MDS, V-off) ; payés tous les deux mois (page MDS)
+  prose:
+  - >-
+    l'essentiel en une phrase : transfert monétaire conditionné (#g-tmc), pour qui (familles en
+    pauvreté et pauvreté extrême, art. 1), sous quelles conditions (corresponsabilidades,
+    #g-corresponsabilidades, art. 4), financé par le budget de l'État et géré par le MDS ; nom
+    guarani conservé, « Tekoporã Mbarete » nommé comme l'appellation actuelle du programme (NV
+    pour sa date : pas de date dans la prose)
+  - >-
+    tableau « loi fondatrice et principales étapes » (r. 15 : une seule rupture lue) : Ley 4087/2011
+    (promulgation 20-05-2011, publication 23-05-2011) ; le programme d'avant la loi (CEPAL :
+    « 2005- », V-off ; Decreto 1928/2009, non lu), le passage de la SAS au MDS (Ley 6137/2018,
+    intitulé) et le manuel opératoire (Res. MDS 433/2024, intitulé) en lignes signalées
+  - >-
+    deux à quatre points, l'économique d'abord : (1) le montant d'une famille dépend de sa
+    composition (bon alimentaire + jusqu'à quatre enfants, une femme enceinte, une personne âgée,
+    une personne en handicap léger, deux en handicap sévère) ; (2) ordre de grandeur de ce que les
+    ménages déclarent recevoir : G 226 000 par mois en moyenne, 1,9 % du revenu du premier quintile
+    (INE, EPHC 2025, cuadros 4-5, V ; famille étude statistique) ; (3) familles couvertes et coût
+    budgétaire : pas de source primaire (TODO, renvoi)
+  - plan du chapitre en une phrase
+  blocs:
+  - type: reformes
+    legende: 'Tekoporã: ley fundacional y principales etapas, 2011-2024'
+- id: mise-en-place
+  type: mise_en_place
+  titre: 'Origins: a programme before its law, 2005-2011'
+  etablit: >-
+    Tekoporã existe comme programme avant d'avoir une loi (CEPAL, V-off : « 2005- ») ; la
+    Ley 4087/2011 donne un cadre légal aux transferts monétaires conditionnés ; les textes
+    d'avant 2011 ne sont pas lus
+  prose:
+  - >-
+    l'antécédent, dit par ce qui est établi : programme recensé par la CEPAL depuis 2005, rattaché à
+    un Decreto 1928/2009 (NV) — constat sans récit, ancre RECHERCHE
+  - >-
+    la Ley 4087/2011 « De regulación de transferencias monetarias condicionadas », arts. 1-7 lus :
+    subsides directs en argent aux pauvres et extrêmement pauvres (art. 1) ; conditions (art. 4 :
+    scolarité, vaccination des moins de 15 ans, contrôle prénatal, examens annuels, acte
+    d'engagement) ; destination alimentation et habillement (art. 6) ; registre des bénéficiaires
+    (art. 7) ; la CEPAL cite « Ley 4.078/11 » (coquille) : citer la loi par le texte BACN
+  todo:
+  - (documentaliste) Decreto 1928/2009 et date de création du programme (2005 ?) ; Ley 4087 arts. 8 et suivants
+  - (rédacteur) le passage SAS → MDS (2018) est au registre ; une demi-phrase, pas de récit
+- id: calcul
+  type: calcul
+  titre: Who receives Tekoporã, and how much
+  etablit: >-
+    la composition du transfert selon la page officielle du MDS (V-off, consultée le 18-12-2026) :
+    bon alimentaire de G 112 500 par famille ; G 50 000 par participant (jusqu'à quatre enfants de
+    0 à 18 ans, une femme enceinte, une personne âgée, une personne en handicap léger) ; G 187 500
+    par personne en handicap sévère (jusqu'à deux) ; paiement bimestriel
+  prose:
+  - 'objet : qui reçoit, sous quelles conditions, combien ; les familles indigènes ont leur section (renvoi)'
+  - >-
+    la chaîne en étapes numérotées : (1) éligibilité : pauvreté ou pauvreté extrême (art. 1 ;
+    instrument de ciblage — Índice de Calidad de Vida, #g-icv — NV, à lire dans le manuel) ;
+    (2) engagement et conditions (art. 4) ; (3) montant = bon alimentaire + somme des montants par
+    participant, dans les limites de nombre ; (4) paiement tous les deux mois (page MDS ; MICROPAR
+    dit mensuel : écart à ne pas reprendre)
+  - >-
+    formule en symboles : T = B + a · n_p + h · n_h, avec n_p ≤ 4 enfants + 1 + 1 + 1, n_h ≤ 2 ;
+    valeurs en égalités datées de la consultation de la page MDS, pas d'une date d'effet (non
+    établie) ; préciser si les montants sont mensuels ou par paiement (question ouverte : TODO, ne
+    pas trancher)
+  - >-
+    deux à quatre points : la comparaison avec 2020 (CEPAL : 90 000, 40 000, 150 000, 225 000 ; V-off)
+    montre un relèvement uniforme de 25 %, sans texte lu qui le porte ; le plafond par famille
+    (« 500 000 » de la presse et de MICROPAR) n'est pas sur la page MDS : ne pas l'écrire ; durée de
+    permanence (CEPAL : 6 ans, jusqu'à 10 ; MICROPAR : 72 mensualités) non tranchée : TODO
+  blocs:
+  - type: valeurs
+    ids: [tek_bono_alimentario, tek_participante, tek_discapacidad_severa]
+  - type: registre
+    titre: 'Elegibilidad, corresponsabilidades y registro: artículos 1-7 de la Ley 4087/2011 y el manual operativo del MDS'
+    regime: general
+  todo:
+  - >-
+    (documentaliste) Res. MDS 433/2024 (manuel opératoire, OCR) : plafond par famille, durée,
+    périodicité, ciblage ; texte de la hausse de 25 % de 2023 (décret ou résolution) — sans lui,
+    aucune date d'effet au dispositif ; fiche PREST-TEK-MANUAL
+  - >-
+    (rédacteur) tableau des montants : quand le texte de 2023 sera lu, remplacer le bloc
+    « valeurs » par un tableau_valeurs (2020 → 2023) engendré du dispositif ; jusque-là, le
+    tableau 2020 / actuel de la note n'entre pas en tableau fait main
+- id: reformes
+  type: reformes
+  titre: Main steps since 2011
+  etablit: >-
+    depuis 2011, aucune réforme lue ne change la loi : un changement de ministère (2018, intitulé),
+    un relèvement des montants (2023, annonce de l'Exécutif, NV) et un nouveau manuel opératoire
+    (2024, intitulé)
+  prose:
+  - 'objet : la loi de 2011 et ce qui l''a suivie ; dates en lien vers leurs ancres de registre'
+  - >-
+    ce que la loi cherche (intitulé de la Ley 4087) ; contexte de 2011 non réuni (TODO) ;
+    avant → après : programme sous décret → transferts réglés par la loi (conditions, registre) ;
+    l'« avant » détaillé attend le Decreto 1928/2009
+  - >-
+    entre-temps 2011-2026, une phrase et renvoi au registre : Ley 6137/2018 ; relèvement de 2023 ;
+    Res. MDS 433/2024 ; Leyes 5189/2014, 5282/2014 et 7089/2023 citées par le MDS comme
+    « normativa », objets non lus : pas de mention avant lecture
+  blocs:
+  - type: registre
+    titre: 'Tekoporã: textos fecha por fecha, con su alcance, 2005-2026'
+    ancres: true
+  todo:
+  - (documentaliste) Leyes 5189/2014, 5282/2014, 7089/2023 (objet, lien avec Tekoporã)
+- id: etat-du-droit
+  type: etat_du_droit
+  titre: Tekoporã on 1 January 2026
+  etablit: >-
+    l'état du droit au 1-1-2026 (Ley 4087/2011 ; montants de la page MDS, aucun ajustement annoncé
+    pour 2026 — presse, NV : ne pas l'écrire) ; familles couvertes non publiées faute de source
+    primaire
+  prose:
+  - l'état du droit, dit par sa date
+  - >-
+    population couverte : chiffres de l'Agencia IP (≈ 197 000 familles, mars 2025, « selon les
+    données officielles du MDS », V-secondaire) seulement si la revue admet ce média public comme
+    relais daté ; sinon TODO ; complément : population pauvre (renvoi au chapitre « Monetary
+    poverty »), sans rapport calculé maison
+  blocs:
+  - type: etat_du_droit
+  todo:
+  - (documentaliste) familles et personnes couvertes, MDS primaire (transparence) ou CEPAL bpsnc (Excel), série longue
+- id: indigena
+  type: secondaire
+  titre: Indigenous families
+  etablit: >-
+    les familles indigènes reçoivent un montant unique de G 281 250 (page MDS, V-off) au lieu du
+    barème par participant
+  prose:
+  - 'née de… : texte non identifié (date et texte du régime indigène à établir) ; une phrase'
+  - 'le mécanisme : montant unique par famille ; conditions propres non lues (manuel)'
+  - 'son évolution propre : 225 000 en 2020 (CEPAL, V-off) → 281 250'
+  blocs:
+  - type: registre
+    titre: 'Familias indígenas: monto único y reglas, 2020-2026'
+    regime: indigena
+- id: chiffres
+  type: rendement
+  titre: Cost, families covered and weight in household income
+  etablit: >-
+    seule l'étude statistique officielle est lue : Tekoporã pèse 0,2 % du revenu total des ménages
+    et 1,9 % de celui du premier quintile ; G 226 000 par mois en moyenne déclarés (INE, EPHC 2025,
+    cuadros 4-5) ; coût budgétaire et familles couvertes : TODO
+  prose:
+  - >-
+    ordre des familles (règle 10) : budgétaire (TODO), administrative (TODO), étude statistique (V) ;
+    le montant déclaré dans l'enquête ne se compare pas au barème administratif (périodicité,
+    déclaration) : dire la différence de méthode, ne pas calculer d'écart
+  sous_sections:
+  - id: chiffres-budget
+    type: rendement
+    titre: En el presupuesto
+    etablit: coût de Tekoporã (famille budgétaire) — aucune source primaire lue
+    prose:
+    - constat sans récit ; aucun chiffre de presse ni MICROPAR (Gs 553 891 M)
+    todo:
+    - '(documentaliste) MEF (PGN, IFP) et CEPAL bpsnc : dépense annuelle Tekoporã, série longue, monnaie courante et constante'
+  - id: chiffres-ephc
+    type: rendement
+    titre: En el ingreso de los hogares (encuesta de hogares INE)
+    etablit: part de Tekoporã dans le revenu des ménages, total et premier quintile, et revenu moyen déclaré, 2025
+    prose:
+    - note de champ (population de référence de l'EPHC) ; renvoi au chapitre « Monetary poverty »
+base_legislative: true

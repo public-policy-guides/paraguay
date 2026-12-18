@@ -1,0 +1,300 @@
+# Dispositif « Pensión universal para las personas adultas mayores » (Paraguay) — étapes datées et textes.
+# Validé par socle.dispositif ; alimente la chronologie ET la base législative du chapitre.
+# Régimes : general (pension mensuelle, art. 3 et 12-15 de la Ley 7322/2024) ;
+#           acceso_anticipado (60 ans handicap sévère SENADIS, 55 ans communautés indigènes INDI,
+#           art. 3 et 6, Decreto 3139/2024 art. 2 c) ; beneficios (demi-tarif et accès préférentiel,
+#           art. 16, indépendants de la pension).
+# statut : verifie | annonce | a_reconstituer, d'après docs/notes/prestations-note.md (V/V-off/NV).
+# Plan du chapitre : docs/notes/prestations-pension_universal-plan.yml. Classement des textes :
+# docs/notes/prestations-plan.md § 4. Ids repris de la maquette hors dépôt
+# /tmp/plantest-prest/dispositifs/pension_universal.yml, complétés par deux ids (pu-2024-acceso,
+# pu-2024-beneficios) pour rattacher les paramètres aux trois étapes qui commencent toutes le
+# 28-10-2024 (sinon la colonne Source citerait l'art. 16 pour un paramètre de l'art. 3).
+#
+# Report (gaps laissées hors de ce fichier, faute de texte lu, note § 10 et TODO PREST-PAM-MONTANT) :
+# aucun montant en guaraníes (le plancher légal n'est qu'une fraction du salaire minimum légal en
+# vigueur, « réajusté automatiquement », art. 3 ; aucune résolution fixant le montant payé n'a été
+# lue) ; pas de paramètre pour la règle de pratique « 25 % du SML de juillet de l'année précédente »
+# (Paraguay TV, V-secondaire) : c'est une pratique administrative, pas une norme (note § 0.1, § 5.1) —
+# à ne pas écrire comme règle du dispositif.
+
+langue_origine: en  # champs saisis en anglais (socle gen-es) ; es par traductions
+id: pension_universal
+titre: Pensión universal para las personas adultas mayores
+etapes:
+  - periode: "2009"
+    id: pu-2009
+    nature: >
+      Non-contributory pension for older persons in poverty ("pensión alimentaria"). Title and
+      subject known only from a secondary extract (vLex); the primary text (MEF, BACN) has not
+      been opened in this pass, and its promulgation date is not established. Repealed by Ley
+      7322/2024 (art. 19).
+    statut: annonce
+    regime: general
+    traductions:
+      es:
+        periode: "2009"
+        nature: >
+          Pensión no contributiva para personas adultas mayores en situación de pobreza
+          («pensión alimentaria»). Título y objeto conocidos solo por un extracto secundario
+          (vLex); el texto primario (MEF, BACN) no se ha abierto en esta pasada, y su fecha de
+          promulgación no está establecida. Derogada por la Ley 7322/2024 (art. 19).
+    textes:
+      - titre: Ley N° 3728/2009 que establece el derecho a la pensión alimentaria para las personas adultas mayores en situación de pobreza
+        article: texto no leído (MEF, BACN); fecha de promulgación no establecida
+        lecture: extracto secundario (vLex) ; texte MEF/BACN non ouvert dans cette passe
+
+  - periode: "2014-2021 (amendments)"
+    nature: >
+      Successive amendments to Ley 3728/2009, listed and repealed by art. 19 of Ley 7322/2024:
+      their existence and dates are established by that article; their content has not been read.
+      Ley 6381/2020 (Gaceta n° 10, 15-01-2020) is known a little further through a secondary
+      extract (BACN): its art. 3 reportedly provides automatic registration at age 65, but the
+      text itself has not been opened.
+    portee: ajustement
+    statut: a_reconstituer
+    regime: general
+    traductions:
+      es:
+        periode: "2014-2021 (modificaciones)"
+        nature: >
+          Modificaciones sucesivas a la Ley 3728/2009, listadas y derogadas por el art. 19 de la
+          Ley 7322/2024: su existencia y fechas están establecidas por ese artículo; su contenido
+          no ha sido leído. La Ley 6381/2020 (Gaceta n° 10, 15-01-2020) se conoce un poco más por
+          un extracto secundario (BACN): su art. 3 dispondría la inscripción automática a los 65
+          años, pero el texto mismo no ha sido abierto.
+    textes:
+      - titre: Ley N° 5371/2014 que modifica el artículo 3 de la Ley N° 3728/2009
+        article: texto no leído
+      - titre: Ley N° 5483/2015 que modifica el artículo 8 de la Ley N° 3728/2009
+        article: texto no leído
+      - titre: Ley N° 6381/2020 que modifica y amplía la Ley N° 3728/2009
+        article: "art. 3 (inscripción automática a los 65 años, según extracto)"
+        jo: Gaceta Oficial N° 10 del 15-01-2020
+        cle: ley6381_2020
+        lecture: extracto secundario (BACN) ; texte intégral non ouvert
+      - titre: Ley N° 6795/2021 (condiciones de suspensión y exclusión)
+        article: texto no leído
+
+  - periode: "2024 (transfer to the MDS)"
+    nature: >
+      Institutional change only: the non-contributory pension programme is transferred from the
+      Ministry of Economy and Finance (Dirección de Pensiones No Contributivas) to the Ministry of
+      Social Development (MDS). Known only by its title; its implementing decree (1675/2024) was
+      later repealed by Decreto 3139/2024 (art. 16).
+    date_effet: "2024-01-15"
+    statut: annonce
+    regime: general
+    traductions:
+      es:
+        periode: "2024 (traslado al MDS)"
+        nature: >
+          Cambio solo institucional: el programa de pensión no contributiva se traslada del
+          Ministerio de Economía y Finanzas (Dirección de Pensiones No Contributivas) al
+          Ministerio de Desarrollo Social (MDS). Conocido solo por su título; su decreto
+          reglamentario (1675/2024) fue luego derogado por el Decreto 3139/2024 (art. 16).
+    textes:
+      - titre: Ley N° 7232/2024 que transfiere el programa de pensión alimentaria para adultos mayores al Ministerio de Desarrollo Social
+        article: texto no leído
+        jo: Gaceta Oficial N° 11 del 16-01-2024
+        cle: ley7232_2024
+      - titre: Decreto N° 1675/2024 reglamentario de la Ley N° 7232/2024
+        article: "texto no leído; derogado por el Decreto N° 3139/2024 (art. 16)"
+        jo: Gaceta Oficial N° 92 del 13-05-2024
+
+  - periode: "2024"
+    id: pu-2024
+    nature: >
+      Universal pension for persons over 65, replacing the former pension for older persons in
+      poverty: monthly amount not lower than 25 % of the legal minimum wage, automatically
+      adjusted to its variation (art. 3); eligibility by Paraguayan nationality or naturalisation
+      with at least 5 years of residence, or foreign nationality with at least 30 years of
+      permanent residence (art. 3); exclusions for public or private remuneration (including a
+      retirement pension or social-security contribution), income-tax liability "under any of its
+      modalities", or ownership of more than 30 head of cattle (art. 12); non-automatic,
+      budget-dependent gradual incorporation from the oldest to the youngest, with at least 30,000
+      new beneficiaries a year (arts. 6 and 9); a dedicated Fondo de Pensión Universal funded by
+      DNIT revenue (arts. 7-8); suspension only for the causes of art. 12 or death, with
+      retroactive reinstatement (arts. 13-15). Repeals Leyes 3728/2009, 5371/2014, 5483/2015,
+      6381/2020, 6795/2021 and 7232/2024 (art. 19).
+    date_effet: "2024-10-28"
+    portee: rupture
+    statut: verifie
+    regime: general
+    ce_que_cherche: "establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión"
+    avant: "pension under Ley 3728/2009 and its 2014-2021 amendments (content not read in this pass)"
+    apres: "universal, non-contributory monthly pension of no less than 25 % of the legal minimum wage for persons over 65 under the exclusions of art. 12, with a dedicated fund and a minimum pace of incorporation"
+    traductions:
+      es:
+        periode: "2024"
+        nature: >
+          Pensión universal para las personas mayores de 65 años, en reemplazo de la antigua
+          pensión alimentaria: monto mensual no inferior al 25 % del salario mínimo legal,
+          reajustado automáticamente según su variación (art. 3); elegibilidad por nacionalidad
+          paraguaya o naturalización con al menos 5 años de residencia, o nacionalidad extranjera
+          con al menos 30 años de residencia permanente (art. 3); exclusiones por remuneración
+          pública o privada (incluida una jubilación, pensión o aporte a la seguridad social),
+          sujeción al impuesto a la renta "bajo cualquiera de sus modalidades", o posesión de más
+          de 30 cabezas de ganado (art. 12); incorporación gradual no automática, según
+          disponibilidad presupuestaria, del más anciano al más joven, con al menos 30.000 nuevos
+          beneficiarios por año (arts. 6 y 9); Fondo de Pensión Universal propio, financiado con
+          ingresos de la DNIT (arts. 7-8); suspensión solo por las causas del art. 12 o
+          fallecimiento, con reintegro retroactivo (arts. 13-15). Deroga las Leyes 3728/2009,
+          5371/2014, 5483/2015, 6381/2020, 6795/2021 y 7232/2024 (art. 19).
+        avant: >-
+          pensión bajo la Ley 3728/2009 y sus modificaciones de 2014-2021 (contenido no leído en
+          esta pasada)
+        apres: >-
+          pensión mensual universal y no contributiva, no inferior al 25 % del salario mínimo
+          legal, para las personas mayores de 65 años bajo las exclusiones del art. 12, con fondo
+          propio y un ritmo mínimo de incorporación
+    textes:
+      - titre: Ley N° 7322/2024 que establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión
+        article: arts. 3-19
+        jo: Gaceta Oficial N° 215 del 28-10-2024
+        cle: ley7322_2024
+      - titre: Decreto N° 2519/2024 por el cual el Poder Ejecutivo observa parcialmente el proyecto de ley que establece la pensión universal
+        article: "contenido no leído; la parte observada no está establecida"
+        lecture: texte non ouvert dans cette passe ; procédure attestée par les résolutions du Congrès (Sénat n° 816 et Diputados n° 2351, 2024)
+
+  - periode: "2024 (reglamento)"
+    nature: >
+      Implementing decree of Ley 7322/2024, read from an OCR copy (MDS): age (art. 2, repeating
+      "mayor de 65"), Indigenous-community requirement of registration with INDI (art. 2 c),
+      exclusions (art. 3). Articles 4-8, 11-12 and 14 have not been re-read in this pass (the
+      scanned Gaceta n° 265 fascicle lacks a usable text layer for the decree's page). Repeals
+      Decreto 1675/2024 (art. 16).
+    date_effet: "2024-12-23"
+    portee: etape
+    rupture_de: pu-2024
+    statut: verifie
+    regime: general
+    traductions:
+      es:
+        periode: "2024 (reglamento)"
+        nature: >
+          Decreto reglamentario de la Ley N° 7322/2024, leído a partir de una copia OCR (MDS):
+          edad (art. 2, repitiendo "mayor de 65"), requisito de inscripción en el INDI para las
+          comunidades indígenas (art. 2 c), exclusiones (art. 3). Los artículos 4-8, 11-12 y 14 no
+          se han vuelto a leer en esta pasada (el fascículo escaneado de la Gaceta n° 265 carece
+          de una capa de texto utilizable para la página del decreto). Deroga el Decreto
+          N° 1675/2024 (art. 16).
+    textes:
+      - titre: Decreto N° 3139/2024 por el cual se reglamenta la Ley N° 7322/2024
+        article: "arts. 2-3, 9-10, 13, 15-16 (OCR); arts. 4-8, 11-12, 14 no releídos"
+        jo: Gaceta Oficial N° 265 del 26-12-2024
+        lecture: copie MDS (adultosmayores.mds.gov.py/normativas/decreto.pdf), OCR ; page du décret non repérée dans le fascicule de 146 p. de la Gaceta n° 265 (scan sans couche texte)
+
+  - periode: "2024 (earlier access)"
+    id: pu-2024-acceso
+    nature: >
+      Two exceptions to the age-descending incorporation order: access from age 60 for persons
+      with a severe disability certified by SENADIS, and from age 55 for members of a
+      Indigenous community (registered with INDI under the implementing decree).
+    date_effet: "2024-10-28"
+    portee: etape
+    rupture_de: pu-2024
+    statut: verifie
+    regime: acceso_anticipado
+    traductions:
+      es:
+        periode: "2024 (acceso anticipado)"
+        nature: >
+          Dos excepciones al orden decreciente de incorporación por edad: acceso desde los 60
+          años para personas con discapacidad severa certificada por la SENADIS, y desde los 55
+          años para integrantes de una comunidad indígena (inscrita en el INDI según el decreto
+          reglamentario).
+    textes:
+      - titre: Ley N° 7322/2024 que establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión
+        article: arts. 3 y 6
+        jo: Gaceta Oficial N° 215 del 28-10-2024
+        cle: ley7322_2024
+      - titre: Decreto N° 3139/2024 por el cual se reglamenta la Ley N° 7322/2024
+        article: "art. 2 c (comunidad indígena inscrita en el INDI)"
+        jo: Gaceta Oficial N° 265 del 26-12-2024
+        lecture: copie MDS, OCR
+
+  - periode: "2024 (other benefits)"
+    id: pu-2024-beneficios
+    nature: >
+      Persons over 65 (whether or not they draw the pension) are entitled to half fare on public
+      transport and preferential access to culture and leisure activities, independently of the
+      pension itself.
+    date_effet: "2024-10-28"
+    portee: etape
+    rupture_de: pu-2024
+    statut: verifie
+    regime: beneficios
+    traductions:
+      es:
+        periode: "2024 (otros beneficios)"
+        nature: >
+          Las personas mayores de 65 años (perciban o no la pensión) tienen derecho a media tarifa
+          en el transporte público y acceso preferencial a actividades culturales y de
+          esparcimiento, independientemente de la pensión misma.
+    textes:
+      - titre: Ley N° 7322/2024 que establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión
+        article: art. 16
+        jo: Gaceta Oficial N° 215 del 28-10-2024
+        cle: ley7322_2024
+
+parametres:
+  - id: pu_edad
+    libelle: Age, general eligibility
+    regime: general
+    unite: years
+    valeurs: {"2024-10-28": 65}
+    etapes: {"2024-10-28": "pu-2024"}
+    traductions:
+      es:
+        libelle: Edad, elegibilidad general
+
+  - id: pu_edad_discapacidad
+    libelle: Age, severe disability (SENADIS)
+    regime: acceso_anticipado
+    unite: years
+    valeurs: {"2024-10-28": 60}
+    etapes: {"2024-10-28": "pu-2024-acceso"}
+    traductions:
+      es:
+        libelle: Edad, discapacidad severa (SENADIS)
+
+  - id: pu_edad_indigena
+    libelle: Age, Indigenous communities (INDI)
+    regime: acceso_anticipado
+    unite: years
+    valeurs: {"2024-10-28": 55}
+    etapes: {"2024-10-28": "pu-2024-acceso"}
+    traductions:
+      es:
+        libelle: Edad, comunidades indígenas (INDI)
+
+  - id: pu_monto_minimo_sml
+    libelle: Minimum amount, share of the legal minimum wage
+    regime: general
+    unite: "%"
+    valeurs: {"2024-10-28": 0.25}
+    etapes: {"2024-10-28": "pu-2024"}
+    traductions:
+      es:
+        libelle: Monto mínimo, fracción del salario mínimo legal
+
+  - id: pu_incorporacion_minima
+    libelle: Minimum new beneficiaries per year
+    regime: general
+    unite: persons
+    valeurs: {"2024-10-28": 30000}
+    etapes: {"2024-10-28": "pu-2024"}
+    traductions:
+      es:
+        libelle: Mínimo de nuevos beneficiarios por año
+
+  - id: pu_ganado_max
+    libelle: Livestock ceiling (exclusion threshold)
+    regime: general
+    unite: head of cattle
+    valeurs: {"2024-10-28": 30}
+    etapes: {"2024-10-28": "pu-2024"}
+    traductions:
+      es:
+        libelle: Tope de ganado (umbral de exclusión)

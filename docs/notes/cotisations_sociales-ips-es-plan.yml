@@ -1,0 +1,268 @@
+# Variante es (engendrée de cotisations_sociales-ips-plan.yml : chemin site/es, légendes des blocs en
+# espagnol ; le reste du plan suit la version en — la tenir à jour avec elle).
+# Plan de l'architecte — « Social insurance contributions (IPS) » (site/es/cotisations_sociales/_ips.qmd).
+# Fiche : docs/notes/cotisations-retraites-plan.md. Matière : docs/notes/cotisations-retraites-note.md
+# (V / V-sec / NV) et docs/notes/arbitrage-irp-ips.md. Seuls les faits V entrent au premier plan ;
+# le NV reste en TODO ou au backlog.
+# Le dispositif dispositifs/ips-aportes.yml n'existe pas encore : à créer d'après la fiche (§ 5,
+# étapes, ids et paramètres) avant socle-squelette. Régimes du dispositif : (aucun) régime général ;
+# « adicional » (2,5 % patronal additionnel) ; « jubilados » (6 % des retraités) ; « voluntarios »
+# (affiliation volontaire, continuité) ; « especiales » (ANDE, enseignants, rachat).
+chapitre:
+  titre: Social insurance contributions (IPS)
+  ancre: sec-ips-aportes
+  prefixe: ipsa
+dispositif: dispositifs/ips-aportes.yml
+qmd: site/es/cotisations_sociales/_ips.qmd
+date_etat: '2026-01-01'
+sections:
+- id: vue-ensemble
+  type: en_bref
+  titre: Overview
+  etablit: >-
+    les salariés du secteur privé et leurs employeurs versent à l'Instituto de Previsión Social
+    (IPS) 9 % et 14 % du salaire (DL 1860/50 art. 17 a, b, rédaction Ley 98/1992 art. 2), plus
+    2,5 % patronal additionnel ; ces taux n'ont pas changé depuis 1992 ; ce qui change en 2024 est
+    l'affectation du 2,5 % et le partage entre fonds (Ley 7446/2024 arts. 7-9)
+  prose:
+  - >-
+    l'essentiel en une phrase : cotisations obligatoires du régime général de l'IPS (#g-ips,
+    #g-aportes), assises sur le salaire, partagées entre un fonds de pensions, un fonds
+    maladie-maternité et l'administration ; le secteur public a sa propre caisse (Caja Fiscal,
+    renvoi au chapitre du volume Pensions)
+  - >-
+    tableau des ruptures à quatre colonnes (date d'effet ; texte et article ; ce que la loi
+    cherche, ses mots ; avant → après) : 1992, Ley 98/1992 art. 2 (« régimen unificado ») ; 2015,
+    Ley 5407/2015 arts. 18-20 et 25 d) (domestiques au régime général) ; 31-12-2024, Ley 7446/2024
+    arts. 7-9 (2,5 % rendu à l'IPS, fonds de santé porté à 12 %). Création de l'IPS (DL 17.071/1943)
+    et DL 1860/50 en lignes signalées « text not read », sans colonne « ce que la loi cherche »
+  - >-
+    deux à quatre points, l'économique d'abord : (1) 25,5 % du salaire au total, dont 16,5 % à la
+    charge de l'employeur ; (2) taux fixes depuis 1992, la réforme de 2024 jouant sur l'affectation,
+    pas sur le coût du travail ; (3) au plein effet (2029, lecture littérale de l'art. 9), le 2,5 %
+    finance le fonds de santé de l'IPS (12,5 + 12 + 1 = 25,5) ; (4) assurés, cotisants et masse
+    cotisée : non mesurés ici (TODO, renvoi à Revenue)
+  - plan du chapitre en une phrase
+  todo:
+  - >-
+    (documentaliste) ce que la Ley 7446 cherche au-delà de son intitulé : exposé des motifs
+    (Mensaje del Poder Ejecutivo N° 180/2024, SILpy 145203, injoignable le 2026-12-18) ; sinon
+    « objet non relevé »
+  blocs:
+  - type: reformes
+    legende: 'Cotizaciones al IPS: rupturas, 1992-2024'
+- id: mise-en-place
+  type: mise_en_place
+  titre: 'Origins: from the 1943 institute to the unified scheme of 1992'
+  etablit: >-
+    l'IPS est créé en 1943 (DL 17.071) et reçoit sa charte en 1950 (DL 1860/50, approuvé en 1956) —
+    deux textes connus par citation ; le premier texte lu est la Ley 98/1992, qui réécrit l'art. 17
+    (ressources : 9 % salarié, 14 % employeur, 1,5 % État) et les arts. 23-24 (fonds)
+  prose:
+  - >-
+    l'antécédent : DL 17.071 du 18-02-1943 (création, cité par la Ley 7446 art. 1) ; DL 1860 du
+    1-12-1950 approuvé par la Ley 375/1956 ; lois complémentaires 537/1958, 430/1973, 1286/1987
+    (citées par l'intitulé de la Ley 98) — aucun texte lu : constat sans récit, ancre RECHERCHE ;
+    taux d'avant 1992 inconnus, ne pas en dire l'évolution
+  - >-
+    la Ley 98/1992 (« régimen unificado de jubilaciones y pensiones », BACN ; publication
+    22-12-1992 ; date de promulgation incohérente sur la fiche BACN : ne citer que la publication),
+    art. 2 : art. 17 réécrit, ressources du régime général (9 % du salaire du travailleur, 14 % de
+    l'employeur, 1,5 % de l'État sur les salaires imposables) et taux des régimes particuliers ;
+    arts. 23-24 : fonds commun de pensions 12,5 %, fonds maladie-maternité 9 %, administration
+    1,5 % ; contrôle 12,5 + 9 + 1,5 = 23 = 9 + 14
+  - >-
+    les domestiques avant 2015 : régime propre (art. 17 e et h, 2,5 % + 5,5 % du salaire minimum
+    de la catégorie A), connu par son abrogation (Ley 5407 art. 25 d) : une phrase
+  todo:
+  - (documentaliste) DL 17.071/1943, DL 1860/50 et Ley 375/1956 (texte, édition officielle) ; taux antérieurs à 1992
+  - (documentaliste) Gaceta de la Ley 98/1992 (date de promulgation)
+- id: calcul
+  type: calcul
+  titre: How contributions are calculated and shared between funds
+  etablit: >-
+    au 1-1-2026 : base = salaire (Ley 98, art. 17 a, b ; plafond et plancher non trouvés) ; 9 %
+    salarié, 14 % + 2,5 % employeur ; répartition entre fonds de pensions (12,5 %), de santé
+    (10,5 % en 2026) et d'administration (1 %), le reliquat du 2,5 % étant reversé au MSPyBS et au
+    MTESS (Ley 7446 arts. 8-9)
+  prose:
+  - 'objet : le régime général des salariés du secteur privé ; les autres affiliés ont leurs sections (renvoi)'
+  - >-
+    la chaîne en étapes numérotées, chacune avec son article : (1) champ, travailleurs dépendants
+    (DL 1860/50 ; domestiques depuis 2015, Ley 5407 art. 18) ; (2) base, salaire versé (art. 17 ;
+    domestiques : total des rémunérations, pluriemploi compris, Ley 5407 art. 19) — ni plafond ni
+    plancher dans les textes lus : le dire, sans affirmer leur absence (MICROPAR non cité) ;
+    (3) taux 9 % + 14 % + 2,5 % (art. 17 a, b ; Ley 7446 art. 7) ; (4) partage entre fonds
+    (art. 23 ; art. 24 nouveau, Ley 7446 art. 8) ; (5) reversement mensuel de la différence au
+    MSPyBS et au MTESS (art. 9)
+  - >-
+    formule en symboles, notation unique du chapitre : W salaire, c_s = 9 %, c_e = 14 %, a = 2,5 % ;
+    cotisation totale C = (c_s + c_e + a) · W ; part de l'IPS = (c_s + c_e + a_IPS(t)) · W, a_IPS(t)
+    = 0,5 point par exercice de 2025 à 2029 ; valeurs en égalités datées
+  - >-
+    deux à quatre points : (1) le lien avec l'impôt — la cotisation du salarié est exclue du revenu
+    brut de l'IRP (Ley 6380/2019 art. 63, al. 2) ; la cotisation patronale est un « egreso »
+    déductible de l'employeur (art. 64 n° 5) ; renvoi #sec-irp-calcul ; ne rien dire du seuil de
+    G 80 M (certitude moyenne, arbitrage-irp-ips.md) ; (2) la contribution de l'État de 1,5 %
+    (art. 17 c) : vigueur actuelle non établie, la Ley 7446 renvoyant à un art. 17 « modificado
+    por esta ley » qu'elle ne modifie pas — le dire en une phrase ; (3) le salaire minimum
+    (G 3 044 000 depuis le 1-07-2026, Decreto 6225, V-sec) n'intervient que pour les volontaires
+    (renvoi)
+  blocs:
+  - type: tableau_valeurs
+    ids: [ips_aporte_obrero, ips_aporte_patronal]
+    legende: 'Régimen general del IPS: tasas de cotización por sujeto obligado'
+    label: tbl-ipsa-tasas
+    libelles: {ips_aporte_obrero: Trabajador, ips_aporte_patronal: Empleador}
+    unite: "% del salario"
+  - type: tableau_valeurs
+    ids: [ips_fondo_jubilaciones, ips_fondo_salud, ips_fondo_administracion, ips_adicional_parte_ips]
+    legende: 'Régimen general del IPS: distribución de las cotizaciones entre fondos, 1992-2029'
+    label: tbl-ipsa-fondos
+    libelles: {ips_fondo_jubilaciones: Fondo de jubilaciones, ips_fondo_salud: Fondo de enfermedad y maternidad, ips_fondo_administracion: Administración, ips_adicional_parte_ips: 'Del 2,5 %, retenido por el IPS'}
+    unite: "% del salario"
+    format_date: annee
+  todo:
+  - >-
+    (documentaliste) tabla de aportes de l'IPS (portail injoignable le 2026-12-18) : base,
+    plafond, plancher, aguinaldo ; contribution de l'État de 1,5 % et fonds d'imprévus (texte
+    consolidé de la carte organique)
+  - '(rédacteur) le 2,5 % additionnel reste hors du tableau des taux tant que sa date d''origine n''est pas établie : une colonne « — » avant 2024 ferait croire qu''il est né en 2024 ; le dire en prose (étape 3)'
+  - (rédacteur) les années 2025-2029 du tableau des fonds sont la lecture littérale de l'art. 9 et de l'art. 24 nouveau (exercice suivant la promulgation = 2025) ; le dire sous le tableau
+- id: reformes
+  type: reformes
+  titre: 'Major reforms: domestic workers (2015) and the 2.5 % returned to the IPS (2024)'
+  etablit: >-
+    deux réformes depuis 1992, aucune ne touche les taux du régime général : 2015 y fait entrer
+    les domestiques au taux commun ; 2024 change le financeur du fonds de santé (le 2,5 % collecté
+    pour d'autres entités revient progressivement à l'IPS)
+  prose:
+  - 'objet : les deux grandes réformes, par ordre de date ; dates en lien vers leur ancre de registre (#r-…)'
+  - >-
+    2015, Ley 5407 « del trabajo doméstico » (Gaceta 13-10-2015) : ce que la loi cherche, ses mots
+    (intitulé) ; avant → après : régime propre sur le salaire minimum de la catégorie A (art. 17 e,
+    h, abrogés art. 25 d) → affiliation obligatoire au régime général (art. 18), base = rémunération
+    réelle (art. 19), 9 % + 14 % (art. 20) ; salaire minimum domestique ≥ 60 % du SML (art. 10) en
+    une incise ; contexte : non réuni (TODO)
+  - >-
+    31-12-2024, Ley 7446 (Gaceta N° 269 du 30-12-2024, vigueur au lendemain, art. 12) : ses mots
+    (intitulé ; exposé des motifs non lu) ; avant → après : 2,5 % collecté pour le MSPyBS et le
+    MTESS (« agente recaudador », #g-agente-recaudador, art. 7) → part IPS + 0,5 point par exercice
+    sur cinq ans (art. 9) ; fonds de santé 9 % → 12 % (10 % en 2025, + 0,5 point par an, art. 8) ;
+    administration 1,5 % → 1 % ; maintien des crédits budgétaires des deux ministères (art. 9) ;
+    contexte : presse de l'époque NV (TODO) ; la même loi réforme les pensions (renvoi au volume
+    Pensions, #sec-ips-jubilaciones) et la continuité volontaire (art. 5, renvoi section volontaires)
+  - >-
+    entre-temps 1992-2015 et 2015-2024, une phrase et renvoi au registre : continuité volontaire
+    (Ley 3404/2007), affiliation volontaire (Ley 4933/2013) — sections propres ; aucune loi
+    modifiant les taux du régime général trouvée
+  blocs:
+  - type: registre
+    titre: 'Cotizaciones al IPS: textos fecha por fecha, con su alcance, 1943-2026'
+    ancres: true
+  todo:
+  - (documentaliste) contexte des deux réformes (sources de l'époque, primaires de préférence) ; Mensaje 180/2024
+  - (documentaliste) décret ou règlement MEF prévu par l'art. 9 de la Ley 7446 (fiche reglamentacion-ley7446-art9)
+- id: etat-du-droit
+  type: etat_du_droit
+  titre: IPS contributions on 1 January 2026
+  etablit: >-
+    taux par régime en vigueur au 1-1-2026 (général, domestiques, ANDE, enseignants, volontaires,
+    continuité, retraités) ; part du 2,5 % gardée par l'IPS en 2026 : 1 point (lecture littérale) ;
+    population couverte non mesurée
+  prose:
+  - l'état du droit, dit par sa date ; ce qui est inchangé depuis 1992
+  - >-
+    population couverte : assurés cotisants, employeurs, masse salariale — non relevés (annuaire
+    statistique IPS non ouvert) ; complément : salariés non déclarés et indépendants non affiliés,
+    renvoi au volume Labour market s'il le mesure ; aucun chiffre de presse
+  blocs:
+  - type: etat_du_droit
+  - type: valeurs
+    ids: [ips_aporte_obrero, ips_aporte_patronal, ips_aporte_adicional, ips_adicional_parte_ips, ips_aporte_jubilados, ips_aporte_voluntario, ips_aporte_continuidad]
+  - type: registre
+    titre: 'Tasas de cotización de los regímenes especiales del IPS: ANDE, docentes, rescate de servicios anteriores (Ley 98/1992 art. 2; Ley 7633/2026 art. 16)'
+    regime: especiales
+  todo:
+  - (documentaliste) taux ANDE et enseignants postérieurs à 1992 (modifications non cherchées)
+  - '(documentaliste) annuaire statistique IPS : assurés cotisants, employeurs, masse salariale, par année'
+- id: adicional
+  type: secondaire
+  titre: The additional 2.5 % employer contribution
+  etablit: >-
+    un prélèvement patronal de 2,5 % collecté par l'IPS pour d'autres entités, dont la Ley 7446
+    (arts. 7, 9) fait une ressource de l'IPS en cinq exercices ; son fondement initial et ses
+    bénéficiaires ne sont pas établis sur pièce
+  prose:
+  - 'né de… : base légale initiale non lue (la Ley 7446 renvoie aux « normativas » qui font de l''IPS l''agent de collecte du MSPyBS et du MTESS) — ancre RECHERCHE'
+  - >-
+    le mécanisme : 2,5 % du salaire, à la charge de l'employeur, collecté avec les cotisations ;
+    depuis 2025, l'IPS en garde 0,5 point de plus par exercice et reverse la différence chaque mois
+    (art. 9) ; plein effet en 2029 selon la lecture littérale (promulgation 30-12-2024, « exercice
+    suivant ») ; la répartition SENEPA / SNPP / Sinafocal (presse, document IPS non ouvert) ne
+    se publie pas
+  - 'son évolution propre : la seule rupture lue est 2024 (renvoi #sec-ipsa-reformes)'
+  blocs:
+  - type: registre
+    titre: 'Aporte patronal adicional del 2,5 %: textos y cronograma de recuperación, 2024-2029'
+    regime: adicional
+  todo:
+  - (documentaliste) fondement du 2,5 % (Ley 430/73 art. 14 ? lois du SNPP, de Sinafocal, du SENEPA) et répartition entre bénéficiaires
+  - (documentaliste) lecture IPS ou MEF du calendrier (2029 d'après la loi ; « 2028 » dans la presse et MICROPAR, écart à signaler au modèle)
+- id: jubilados
+  type: secondaire
+  titre: The health contribution of pensioners (6 %)
+  etablit: >-
+    les retraités et pensionnés de l'IPS versent 6 % de leur prestation (DL 1860/50 art. 17 i,
+    rédaction Ley 98/1992 art. 2) ; les enseignants de la Caja Fiscal versent 5,5 % à l'IPS pour
+    leur assurance santé (Ley 7633/2026 art. 16)
+  prose:
+  - 'né de la Ley 98/1992 (renvoi #sec-ipsa-mise-en-place) ; antécédent non lu'
+  - 'le mécanisme : 6 % du montant de la pension, retenu à la source (mode de retenue non lu : ne pas le dire) ; il finance la santé (fonds non nommé par l''article : ne pas l''affecter)'
+  - 'son évolution propre : aucune modification lue depuis 1992 (actualité NV) — constat, TODO'
+  blocs:
+  - type: registre
+    titre: 'Aporte de salud de los jubilados: textos, 1992-2026'
+    regime: jubilados
+  todo:
+  - (documentaliste) vérifier que l'art. 17 i n'a pas été modifié depuis 1992 (carte organique consolidée)
+- id: voluntarios
+  type: secondaire
+  titre: 'Voluntary affiliation: independent workers and continuation of insurance'
+  etablit: >-
+    deux portes d'entrée volontaires dans le seul fonds de pensions : la continuité des anciens
+    salariés à 12,5 % (Ley 3404/2007 art. 1, rédaction Ley 7446 art. 5) et l'affiliation des
+    indépendants, employeurs et personnes au foyer à 13 % sur au moins un SML (Ley 4933/2013 art. 5)
+  prose:
+  - 'née de… : continuité, Ley 3404/2007 (réécrit l''art. 25 de la Ley 430/73) ; affiliation volontaire, Ley 4933/2013 ; un nouveau public chacune — ruptures propres, hors grande réforme'
+  - >-
+    le mécanisme : continuité, 12,5 % de la moyenne des 36 derniers salaires cotisés, jamais moins
+    que le SML, actualisée si plus de 24 mois depuis la cessation (IPC seul depuis la Ley 7446
+    art. 5) ; volontaires, 13 % = 12,5 % pensions + 0,5 % administration, base ≥ 1 SML « actividades
+    diversas », prestations de longue durée seulement, pas de santé (arts. 1, 5) ; domestiques
+    retirés de la Ley 4933 en 2015 (renvoi)
+  - 'son évolution propre : 2007, 2013, 2015 (domestiques retirés), 2024 (indexation) — une phrase et le registre'
+  blocs:
+  - type: registre
+    titre: 'Afiliación voluntaria y continuación del seguro: textos y tasas, 2007-2026'
+    regime: voluntarios
+  todo:
+  - (documentaliste) nombre d'affiliés volontaires (IPS) ; Ley 3404 alinéa a) non lu
+- id: rendement
+  type: rendement
+  titre: Revenue
+  etablit: >-
+    ce que rapportent les cotisations de l'IPS, famille budgétaire (états financiers de l'IPS)
+    d'abord — aucune série relevée : constat et TODO
+  prose:
+  - >-
+    constat sans récit de recherche : pas de série des cotisations IPS dans cette édition ; aucun
+    chiffre isolé ni de presse ; renvoi au volume Pensions pour les dépenses
+  todo:
+  - >-
+    (documentaliste) états financiers et annuaire statistique IPS : recettes de cotisations par
+    fonds, assurés cotisants, 2010-2025 → séries py-ips-aportes (Mm PYG courants), py-ips-cotizantes ;
+    puis monnaie constante (déflateur IPC du dépôt) et bloc serie (fig-ipsa-recettes, réformes
+    2015 et 2024 marquées)
+  - '(documentaliste) cotisations sociales dans les comptes nationaux (BCP) : base, opération — pour une éventuelle section « In the national accounts », pas avant'
+base_legislative: true

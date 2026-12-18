@@ -1,0 +1,267 @@
+# Tekoporã: transferencias monetarias condicionadas {#sec-tekopora}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
+
+## En resumen {#sec-tek-vue-ensemble}
+
+[Tekoporã](#g-tekopora), conocido en su forma actual como Tekoporã Mbarete, es el programa de
+[transferencias monetarias condicionadas](#g-tmc) (*transferencias monetarias condicionadas*, TMC)
+del Paraguay para familias en situación de pobreza y pobreza extrema. Su base legal es la Ley
+4087/2011, que regula los subsidios directos en efectivo a personas pobres y en situación de
+pobreza extrema [@ley4087_2011, art. 1] y los condiciona a las
+[*corresponsabilidades*](#g-corresponsabilidades), compromisos de la familia en materia de
+escolaridad, vacunación y controles de salud [@ley4087_2011, art. 4]. El programa lo administra el
+Ministerio de Desarrollo Social ([MDS](#g-mds)). Según la página del programa del MDS, una familia
+recibe un [*bono alimentario*](#g-bono-alimentario), una asignación fija por alimentación, y un
+monto por cada integrante elegible, dentro de límites sobre su número, pagados cada dos meses
+[@mds_tekopora].
+
+{{< include _gen/tek-vue-ensemble-reformes.md >}}
+
+El cuadro tiene una sola fila, porque la ley de [2011](#r-tek-2011) es el único texto de la línea
+de continuidad leído aquí. El programa es anterior a su ley: la base de datos de programas de
+protección social no contributiva de la Comisión Económica para América Latina y el Caribe (CEPAL)
+lo registra en funcionamiento desde 2005 [@cepal_bpsnc_tekopora]. Los textos que lo rigieron antes
+de 2011, el cambio de ministerio de 2018 y el manual operativo de 2024 figuran, señalados como
+tales, en el registro de textos de @sec-tek-reformes. La columna «qué busca la ley» cita el título
+de la ley; su exposición de motivos no está identificada aquí.
+
+Tres puntos resumen el programa al 1 de enero de 2026.
+
+- **El monto depende de la composición de la familia.** Al bono alimentario se suman [G 50.000 por
+  cada niño](#g-bono-familiar), niña o adolescente hasta cuatro, por una mujer embarazada, un adulto mayor y una
+  persona con discapacidad leve, y G 187.500 por cada persona con discapacidad severa, hasta dos,
+  según el MDS [@mds_tekopora] (@sec-tek-calcul).
+- **Lo que los hogares declaran recibir.** En 2025, los hogares que reciben Tekoporã declararon
+  G 226.000 al mes en promedio por este concepto, y el programa representó el 1,9 % del ingreso del
+  quinto más pobre de los hogares, según la encuesta nacional de hogares (@sec-tek-chiffres-ephc)
+  [@ine_pobreza_monetaria_2025, pp. 20-21].
+- **Familias cubiertas y costo.** Ninguna serie administrativa o presupuestaria primaria se publica
+  en esta edición (@sec-tek-chiffres).
+
+El capítulo expone primero cómo el programa pasó a regirse por una ley en 2011
+(@sec-tek-mise-en-place), explica luego quién recibe la transferencia y cuánto (@sec-tek-calcul),
+presenta los pasos desde 2011 (@sec-tek-reformes), expone el programa al 1 de enero de 2026
+(@sec-tek-etat-du-droit), describe el monto único pagado a las familias indígenas
+(@sec-tek-indigena), y cierra con lo que la transferencia representa en el ingreso de los hogares
+(@sec-tek-chiffres).
+
+## Orígenes: un programa antes de su ley, 2005-2011 {#sec-tek-mise-en-place}
+
+Tekoporã existía como programa antes de tener una ley. La CEPAL data su inicio en 2005
+[@cepal_bpsnc_tekopora], y la CEPAL cita un Decreto 1928/2009 como su base reglamentaria antes de
+2011 [@cepal_bpsnc_tekopora]. Ese decreto, y cualquier texto anterior que haya creado el programa,
+no están identificados aquí; el capítulo no describe por tanto el programa tal como funcionaba antes
+de 2011.
+
+<!-- TODO (documentaliste) Decreto 1928/2009 et date de création du programme (2005 ?) ; Ley 4087 arts. 8 et suivants -->
+
+La Ley 4087/2011, «De regulación de transferencias monetarias condicionadas», promulgada el 20 de
+mayo de 2011 y publicada en la Gaceta Oficial n° 97 del [23 de mayo de 2011]{.insecable}, da a estas
+transferencias un marco legal [@ley4087_2011]. Sus primeros artículos definen el instrumento y sus
+condiciones.
+
+- **Objeto.** El Estado otorga subsidios directos en efectivo a las personas en situación de
+  pobreza y pobreza extrema [@ley4087_2011, art. 1].
+- **Condiciones.** La familia beneficiaria se compromete a la asistencia escolar de sus hijos, a la
+  vacunación de los menores de 15 años, al control prenatal, y a los controles médicos anuales, y
+  firma un acta de compromiso [@ley4087_2011, art. 4].
+- **Destino del dinero.** Las transferencias están destinadas a la alimentación y el vestuario
+  [@ley4087_2011, art. 6].
+- **Registro.** La ley prevé un registro de beneficiarios [@ley4087_2011, art. 7].
+
+El programa ha cambiado de ministerio desde entonces: en 2018 la Secretaría de Acción Social (SAS),
+que lo administraba, fue elevada a rango ministerial como Ministerio de Desarrollo Social
+[@ley6137_2018].
+
+## Quién recibe Tekoporã, y cuánto {#sec-tek-calcul}
+
+Esta sección describe la escala general de Tekoporã, tal como la publica el MDS. Las familias
+indígenas reciben un monto único, descrito en @sec-tek-indigena. Los montos son los siguientes.
+
+{{< include _gen/tek-calcul-valeurs.md >}}
+
+Nota: montos tal como los publica el MDS, consultados el 18 de diciembre de 2026; la fecha desde la
+cual se aplican no está establecida. La columna «Desde» da la fecha de referencia del capítulo, no
+una fecha legal de entrada en vigencia [@mds_tekopora].
+
+<!-- RECHERCHE PREST-TEK-MANUAL : Manual Operativo (Res. MDS 433/2024) et texte du relèvement des montants (date d'effet, plafond par famille, durée, périodicité, ciblage) (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
+
+La transferencia que recibe una familia resulta de cuatro pasos.
+
+1. **Elegibilidad.** La familia debe estar en situación de pobreza o pobreza extrema
+   [@ley4087_2011, art. 1]. El instrumento con que el MDS identifica a estas familias se establece
+   en el manual operativo del programa, aprobado por la Resolución MDS 433/2024
+   [@mds_res433_2024], cuyo contenido no está identificado aquí.
+2. **Compromiso y condiciones.** La familia firma un acta de compromiso y cumple las condiciones de
+   escolaridad, vacunación, control prenatal y controles anuales [@ley4087_2011, art. 4].
+3. **Monto.** La transferencia es el bono alimentario más la suma de los montos por cada
+   integrante elegible, dentro de los límites sobre su número [@mds_tekopora].
+4. **Pago.** El MDS declara que la transferencia se paga cada dos meses («forma bimensual»)
+   [@mds_tekopora].
+
+::: {.callout-note title="Fórmula: la transferencia de Tekoporã (escala general)"}
+
+Sea $T$ la transferencia de una familia, $B$ el bono alimentario, $a$ el monto por participante,
+$n_p$ el número de participantes, $h$ el monto por persona con discapacidad severa y $n_h$ el
+número de esas personas. Entonces
+
+$$
+T = B + a \cdot n_p + h \cdot n_h,
+$$
+
+donde $n_p$ cuenta como máximo cuatro niños, niñas o adolescentes de 0 a 18 años, una mujer
+embarazada, un adulto mayor y una persona con discapacidad leve ($n_p \leq 7$), y $n_h \leq 2$.
+
+Valores tal como los publica el MDS, consultados el 18 de diciembre de 2026: $B$ = G 112.500,
+$a$ = G 50.000, $h$ = G 187.500 [@mds_tekopora]. La fecha desde la cual se aplican estos valores no
+está establecida. Con esta escala, la transferencia más alta es
+$112{.}500 + 7 \times 50{.}000 + 2 \times 187{.}500$ = G 887.500. Si estos montos son montos
+mensuales o montos por pago bimestral, y si se aplica un tope por familia, no está establecido por
+los textos aquí identificados.
+
+:::
+
+<!-- TODO (documentaliste) mensuel ou par paiement bimestriel ; plafond par famille (« 500 000 » cité par la presse, absent de la page MDS : ne pas l'écrire avant lecture du manuel) -->
+
+Tres rasgos se desprenden de esta escala.
+
+- **Un aumento uniforme del 25 %.** La CEPAL registra, para 2020, G 90.000 para el bono
+  alimentario, G 40.000 por participante, G 150.000 por persona con discapacidad severa y
+  G 225.000 para las familias indígenas [@cepal_bpsnc_tekopora]. Cada monto publicado por el MDS es
+  1,25 veces su valor de 2020 [@mds_tekopora]. El texto que fijó este aumento, y su fecha, no están
+  identificados aquí.
+- **Una transferencia que crece con la familia, dentro de límites.** Más allá de cuatro niños, un
+  hijo adicional no agrega nada; un segundo integrante con discapacidad severa sí, un tercero no
+  [@mds_tekopora].
+- **Una permanencia limitada.** La CEPAL registra una permanencia máxima en el programa de seis
+  años, ampliable a diez, y un límite de cuatro participantes por hogar [@cepal_bpsnc_tekopora]; el
+  manual operativo que fijaría estas reglas al 1 de enero de 2026 no se lee aquí.
+
+<!-- TODO (documentaliste) durée de permanence (CEPAL : 6 ans, jusqu'à 10) et nombre de participants à confirmer dans le manuel (Res. MDS 433/2024) ; Índice de Calidad de Vida (ancre icv) à n'écrire qu'après lecture -->
+
+{{< include _gen/tek-calcul-registre.md >}}
+
+<!-- TODO (documentaliste) Res. MDS 433/2024 (manuel opératoire, OCR) : plafond par famille, durée, périodicité, ciblage ; texte de la hausse de 25 % de 2023 (décret ou résolution) — sans lui, aucune date d'effet au dispositif ; fiche PREST-TEK-MANUAL -->
+
+<!-- TODO (rédacteur) tableau des montants : quand le texte de 2023 sera lu, remplacer le bloc « valeurs » par un tableau_valeurs (2020 → 2023) engendré du dispositif ; jusque-là, le tableau 2020 / actuel de la note n'entre pas en tableau fait main -->
+
+## Principales pasos desde 2011 {#sec-tek-reformes}
+
+Tekoporã se rige por la misma ley desde [2011](#r-tek-2011). Ningún texto aquí identificado modifica
+la Ley 4087/2011; los pasos desde entonces conciernen al ministerio a cargo, los montos y las
+reglas operativas.
+
+Lo que la ley de 2011 busca está enunciado, en sus propios términos, por su título: «De regulación
+de transferencias monetarias condicionadas». Más allá del título, su propósito no está enunciado en
+los textos aquí identificados, y el contexto de su adopción no está documentado en esta edición. Con
+ella, un programa que había funcionado sin ley desde 2005 [@cepal_bpsnc_tekopora] pasó a ser un
+conjunto de transferencias en efectivo reguladas por ley, con condiciones [@ley4087_2011, art. 4] y
+un registro de beneficiarios [@ley4087_2011, art. 7]. Las reglas vigentes antes de 2011 no se
+describen aquí (@sec-tek-mise-en-place).
+
+<!-- TODO (documentaliste) contexte de 2011 : sources de l'époque (presse, SAS, exposé des motifs de la Ley 4087) ; Decreto 1928/2009 pour l'« avant » -->
+
+**Entre 2011 y 2026**, se establecen tres pasos. En 2018, la Ley 6137/2018 elevó la Secretaría de
+Acción Social a rango ministerial como Ministerio de Desarrollo Social, que administra el programa
+desde entonces [@ley6137_2018]. En una fecha no establecida aquí, los montos se elevaron de manera
+uniforme en un 25 % sobre su nivel de 2020 (@sec-tek-calcul), hasta alcanzar los
+[montos publicados por el MDS](#r-tek-mds-2026) [@mds_tekopora; @cepal_bpsnc_tekopora]. En 2024, la
+Resolución MDS 433/2024 aprobó un nuevo manual operativo del programa, derogando la resolución de
+2016 [@mds_res433_2024]. El registro a continuación enumera estos textos fecha por fecha.
+
+<!-- TODO (documentaliste) Leyes 5189/2014, 5282/2014, 7089/2023 (objet, lien avec Tekoporã) — citées par le MDS comme « normativa » -->
+
+{{< include _gen/tek-reformes-registre.md >}}
+
+## Tekoporã al 1 de enero de 2026 {#sec-tek-etat-du-droit}
+
+Al 1 de enero de 2026, Tekoporã se apoya en la Ley 4087/2011, que fija su objeto y sus condiciones
+[@ley4087_2011, arts. 1-7], y en el manual operativo aprobado en 2024 [@mds_res433_2024]. Los montos
+que publica el MDS — consultados el 18 de diciembre de 2026, sin fecha de entrada en vigencia
+establecida — son un bono alimentario de G 112.500 por familia, G 50.000 por participante y
+G 187.500 por persona con discapacidad severa, y un monto único de G 281.250 para las familias
+indígenas [@mds_tekopora].
+
+{{< include _gen/tek-etat-du-droit-etat-du-droit.md >}}
+
+El número de familias cubiertas al 1 de enero de 2026 no se publica en esta edición: ninguna serie
+administrativa primaria del MDS se lee aquí. La población en situación de pobreza, a la que apunta
+el programa, se mide con la encuesta de hogares del Instituto Nacional de Estadística y es el tema
+de un capítulo del volumen de Marco general.
+
+<!-- TODO (documentaliste) familles et personnes couvertes, MDS primaire (transparence) ou CEPAL bpsnc (Excel), série longue ; Agencia IP (≈ 197 000 familles, mars 2025, « selon les données officielles du MDS », V-secondaire) : clé absente, à n'écrire que si la revue admet ce relais -->
+
+## Familias indígenas {#sec-tek-indigena}
+
+Las familias indígenas reciben, en lugar de la escala por integrante, un
+[monto único](#r-tek-mds-2026-indigena) de G 281.250, según la página del programa del MDS
+consultada el 18 de diciembre de 2026 [@mds_tekopora]. El texto que creó este régimen, y su fecha,
+no están identificados aquí.
+
+El mecanismo es un monto fijo por familia: no varía con el número de niños, adultos mayores o
+personas con discapacidad [@mds_tekopora]. Las condiciones propias de las familias indígenas se
+establecen en el manual operativo [@mds_res433_2024], cuyo contenido no está identificado aquí.
+
+El monto ha seguido la escala general. La CEPAL registra G 225.000 para 2020
+[@cepal_bpsnc_tekopora]; el monto publicado por el MDS es 1,25 veces ese valor, la misma razón que
+los demás componentes (@sec-tek-calcul).
+
+{{< include _gen/tek-indigena-registre.md >}}
+
+## Costo, familias cubiertas y participación en el ingreso de los hogares {#sec-tek-chiffres}
+
+Tres familias de cifras podrían medir Tekoporã: el presupuesto, que dice cuánto cuesta; los
+registros administrativos del MDS, que dicen a cuántas familias se les paga; y la encuesta de
+hogares del INE, que dice qué representa la transferencia en el ingreso de los hogares. Solo la
+última se publica en esta edición: en 2025, Tekoporã representó el 0,2 % del ingreso total de los
+hogares y el 1,9 % del ingreso del quinto más pobre, y los hogares que lo reciben declararon
+G 226.000 al mes en promedio por este concepto [@ine_pobreza_monetaria_2025, pp. 20-21]. Estas
+familias no se mezclan. En particular, el monto declarado en la encuesta no es comparable con la
+escala administrativa: es un monto mensual declarado por los hogares, mientras que el MDS paga cada
+dos meses montos que dependen de la composición de cada familia.
+
+### En el presupuesto {#sec-tek-chiffres-budget}
+
+El costo de Tekoporã no se publica en esta edición: ninguna serie presupuestaria del Ministerio de
+Economía y Finanzas, ni ninguna serie de gasto de la CEPAL, se lee aquí.
+
+<!-- RECHERCHE PREST-MEF-1 : dépenses de la pension (PAM) et de Tekoporã dans le PGN 2024-2026, famille budgétaire (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
+<!-- TODO (documentaliste) MEF (PGN, IFP) et CEPAL bpsnc : dépense annuelle Tekoporã, série longue, monnaie courante et constante -->
+
+### En el ingreso de los hogares (encuesta de hogares del INE) {#sec-tek-chiffres-ephc}
+
+Las cifras siguientes provienen de la Encuesta Permanente de Hogares (EPHC) anual del INE, una
+encuesta estadística oficial. Su población de referencia excluye los departamentos de Boquerón y
+Alto Paraguay, las comunidades indígenas, las viviendas colectivas y los empleados domésticos que
+residen en el hogar [@ine_pobreza_monetaria_2025, pp. 15-17]; los hogares de las comunidades
+indígenas, a los que se aplica un monto específico (@sec-tek-indigena), quedan por tanto fuera de su
+ámbito.
+
+En 2025, el ingreso que los hogares declaran de Tekoporã representó el 0,2 % del ingreso total de
+los hogares y el 1,9 % del ingreso del quinto más pobre; los hogares que lo reciben declararon
+G 226.000 al mes en promedio (@tbl-tek-ingreso-ephc) [@ine_pobreza_monetaria_2025, pp. 20-21]. La
+transferencia está dirigida a los pobres: su peso en el ingreso del quinto más pobre es de nueve a
+diez veces su peso en el ingreso de la totalidad de los hogares.
+
+| Indicador | Valor |
+|---|---:|
+| Participación de Tekoporã en el ingreso total de todos los hogares<br>(%) | 0,2 |
+| Participación de Tekoporã en el ingreso total del quinto más pobre<br>(%) | 1,9 |
+| Monto promedio declarado por los hogares receptores<br>(guaraníes al mes) | 226.000 |
+
+: Tekoporã en el ingreso de los hogares, Paraguay, 2025 {#tbl-tek-ingreso-ephc .striped}
+
+Fuente: Instituto Nacional de Estadística, *Principales Resultados de Pobreza Monetaria y
+Distribución de Ingresos – 2025*, cuadros 4 y 5 [@ine_pobreza_monetaria_2025, pp. 20-21].
+
+Nota: encuesta estadística oficial (EPHC 2025), ingreso declarado por los hogares, guaraníes
+corrientes. Población de referencia: excluidos Boquerón, Alto Paraguay, comunidades indígenas,
+viviendas colectivas y empleados domésticos que residen en el hogar. El monto promedio no es
+comparable con la escala administrativa de @sec-tek-calcul.
+
+<!-- TODO (données) série des parts de Tekoporã (total, Q1) 2022-2025 si l'INE publie les années antérieures de la nouvelle série ; renvoi au chapitre « Monetary poverty » du volume cadre une fois créé (arbitrage B, fiche prestations § 7) -->
+
+## Base legislativa {.unnumbered}
+
+{{< include _gen/tek-base-legislative.md >}}

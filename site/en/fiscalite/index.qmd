@@ -1,0 +1,21 @@
+# Overview {#sec-fiscalite-presentation}
+
+This volume covers the two taxes that the 2019 reform — Ley N° 6380/2019 on the modernisation and
+simplification of the national tax system, in force on 1 January 2020 [@ley6380_2019] — places at
+the centre of the taxation of Paraguayan households: the personal income tax
+([*Impuesto a la Renta Personal*, IRP](#g-irp)) and the value added tax
+([*Impuesto al Valor Agregado*, IVA](#g-iva)).
+
+The two taxes weigh very differently. The IVA yielded between 50.6 % and 53.8 % of the taxes
+collected by the tax administration each year from 2022 to 2025 [@mef_ifp_2024; @mef_ifp_2025];
+the IRP, between 1.3 % and 1.4 % [@mef_ifp_2024; @mef_ifp_2025]. The IRP on income from personal
+services only applies once a person's gross annual income from that source exceeds G 80,000,000
+[@ley6380_2019, art. 62].
+
+- [Personal income tax (IRP)](_irp.qmd): its two categories — income from personal services and
+  income and gains from capital —, the 2012 and 2020 reforms, the schedule and the threshold.
+- [Value added tax (IVA)](_iva.qmd): from its creation by the 1991 tax reform to the 2019 law, the
+  10 % and 5 % rates, exemptions, and the rules for self-employed service providers.
+
+The business income tax (IRE), the dividend tax (IDU), excise taxes (ISC) and local taxes will
+have their own chapters.

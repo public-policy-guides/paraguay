@@ -1,0 +1,61 @@
+# En resumen {#sec-retraites-presentation}
+
+Este volumen trata los dos principales regímenes contributivos de jubilación del Paraguay. El
+primero es el del Instituto de Previsión Social ([IPS](#g-ips)), que asegura a los empleados del
+sector privado y les paga una jubilación ordinaria a los 60 años con 25 años de aportes, igual al
+100 % de su salario promedio; su reforma de 2024 alarga el período sobre el que se toma ese
+promedio de los últimos 36 meses a los últimos 120 [@ley7446_2024, arts. 2 y 6]. El segundo es la
+[Caja Fiscal](#g-caja-fiscal), el régimen de los funcionarios públicos, docentes, personal
+universitario, jueces, policía y fuerzas armadas, reformado en marzo de 2026 [@ley7633_2026]. Otras
+cajas gremiales — bancaria, municipal, ANDE, Itaipú, parlamentaria, ferroviaria — se tratarán más
+adelante. La pensión no contributiva para personas mayores se describe en el volumen de Prestaciones
+sociales.
+
+| Régimen | A quién cubre | Administrador | Textos fundacionales vigentes | Capítulo |
+|---|---|---|---|---|
+| Jubilaciones del IPS | Empleados del sector privado, trabajadores domésticos, afiliados voluntarios | Instituto de Previsión Social | Ley 98/1992; Ley 4426/2011; Ley 7446/2024 | @sec-ips-jubilaciones |
+| Caja Fiscal | Administración civil, docentes, personal universitario, jueces, policía, fuerzas armadas | DGJP, Ministerio de Economía y Finanzas | Ley 2345/2003; Ley 7633/2026 | @sec-caja-fiscal |
+
+: Los regímenes de jubilación que cubre el volumen {#tbl-retraites-carte .striped}
+
+Fuente: [@ley98_1992; @ley4426_2011; @ley4933_2013; @ley5407_2015; @ley7446_2024; @ley2345_2003;
+@ley7633_2026].
+
+Lo que pesan estos regímenes se conoce solo en parte. En diciembre de 2025, la Caja Fiscal contaba
+con 237.853 aportantes y 83.437 jubilados y sobrevivientes, y su déficit alcanzó USD 380 millones en
+2025 [@mef_caja_fiscal_2026]. No se establece aquí ninguna cifra comparable para el IPS.
+
+<!-- TODO (documentaliste) figure « What pensions weigh » : dépense des pensions IPS et Caja Fiscal en part des dépenses de l'État (périmètre dit), puis du PIB par segments de base ; séries à constituer (états financiers IPS, DGJP) -->
+
+El volumen tiene dos capítulos.
+
+- **Jubilaciones del IPS** (@sec-ips-jubilaciones). El régimen unificado de 1992, el cálculo de las
+  jubilaciones ordinaria, anticipada y proporcional, la reforma de 2024 que alarga el salario de
+  referencia, y las jubilaciones por invalidez, sobrevivientes y la jubilación mínima.
+- **Jubilaciones del sector público (Caja Fiscal)** (@sec-caja-fiscal). La reforma de sostenibilidad
+  de 2003, el financiamiento del régimen por los afiliados y, desde 2026, por el Estado como
+  empleador, la reforma de 2026, las reglas de los docentes, jueces y fuerzas uniformadas, y el
+  déficit por sector.
+
+::: {.callout-note title="Convenciones de lectura"}
+
+- **Fecha del derecho.** El capítulo del IPS expone el derecho al 1 de enero de 2026. El capítulo
+  de la Caja Fiscal lo expone al 18 de marzo de 2026, el día en que entró en vigencia su reforma.
+- **Palabras de la ley.** Los términos en español se mantienen, en cursiva, cuando nombran una
+  regla del derecho paraguayo (*haber jubilatorio*, *jubilación ordinaria*); cada uno se define en
+  su primera aparición y en el glosario.
+- **Cifras.** Los montos se dan tal como los publica su fuente, con la fuente, el año y la moneda;
+  las cifras presupuestarias del Ministerio de Economía y Finanzas no son cifras de cuentas
+  nacionales.
+- **Lagunas.** Lo que los textos aquí identificados no establecen se señala como tal, sin
+  estimación.
+
+:::
+
+| Tema relacionado | Dónde se trata |
+|---|---|
+| Aportes al IPS de empleados, empleadores, jubilados y afiliados voluntarios | Volumen de aportes a la seguridad social, [Aportes al IPS](../cotisations_sociales/_ips.html#sec-ips-aportes) |
+| Pensión no contributiva para personas mayores | Volumen de Prestaciones sociales, [Pensión universal para personas adultas mayores](../prestations_sociales/_pension_universal.html#sec-pension-universal) |
+| Impuesto a la renta personal y aportes a la seguridad social | Volumen de Fiscalidad, [Impuesto a la renta personal (IRP)](../fiscalite/_irp.html#sec-irp) |
+
+: Temas limítrofes con el volumen {#tbl-retraites-limitrophes .striped}

@@ -1,0 +1,204 @@
+# Public-sector pensions (Caja Fiscal) {#sec-caja-fiscal}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
+
+## Overview {#sec-cf-vue-ensemble}
+
+The [Caja Fiscal](#g-caja-fiscal) is the pension scheme of Paraguay's public servants. Distinct from the social insurance of private-sector employees, managed by the IPS (@sec-ips-jubilaciones), it pays the pensions of the civil administration, teachers, university teaching staff, judges, the armed forces and the police, and it is administered by the Directorate General of Pensions ([DGJP](#g-dgjp)) of the Ministry of Economy and Finance (MEF) [@ley7633_2026, arts. 1-2]. It is organised in contributory programmes, a civil and a non-civil one, which this chapter describes; the non-contributory programmes that the same directorate manages — pensions of the veterans of the Chaco War and their heirs, and *pensiones graciables* granted by law — are kept in separate accounts and fall outside the chapter [@ley2345_2003, art. 3].
+
+Until March 2026, the scheme was financed by a single contribution of 16 % of the members' taxable pay, set "hasta tanto se logre el equilibrio financiero", and by the budget [@ley2345_2003, art. 1]. Since Ley 7633/2026, in force on [18 March 2026](#r-cf-2026), members pay 16 % or 19 % depending on the financial result of their sector, and the State pays, as employer, at least 10 % of taxable pay [@ley7633_2026, arts. 3-4]. According to the MEF, the scheme ran a cumulative deficit of USD 1,380 million over 2021-2025 [@mef_caja_fiscal_2026].
+
+{{< include _gen/cf-vue-ensemble-reformes.md >}}
+
+The table sets out the two breaks of the Caja Fiscal as far as the texts identified here establish it. In [2003](#r-cf-2003), Ley 2345/2003 "de reforma y sostenibilidad de la Caja Fiscal" set a single contribution rate for all programmes, a compulsory retirement age of 62 for the civil administration and a pension base of five years [@ley2345_2003, arts. 1, 5 and 8-10]. In [2026](#r-cf-2026), Ley 7633/2026 differentiated contributions by sector, created a contribution of the State as employer, indexed pensions on the minimum wage, introduced minimum ages for teachers, judges and the uniformed forces and ended the alignment of the forces' pensions on serving pay [@ley7633_2026, arts. 3-6, 12 and 17-18]. Earlier texts — the Ley de Organización Administrativa of 22 June 1909 and decrees-laws of 1937 to 1954 — are known only through their repeal by these two laws; they appear, flagged as such, in the register of @sec-cf-reformes.
+
+Four points summarise the Caja Fiscal in March 2026.
+
+- **A deficit covered by taxation and by the civil programme.** According to the MEF, the scheme's deficit was USD 380 million in 2025. Over 2021-2025, the USD 801 million deficit of the armed forces and the police was covered by taxation, and the USD 579 million deficit of the teachers' programme by the surplus of the civil programme (budget figures, current dollars as published) [@mef_caja_fiscal_2026].
+- **2.9 contributors per pensioner.** In December 2025, the scheme counted 237,853 contributors and 83,437 pensioners and survivors [@mef_caja_fiscal_2026].
+- **Early departures.** The MEF puts the average retirement age at 57, and at 52 for teachers, the armed forces and the police [@mef_caja_fiscal_2026].
+- **A reform of financing and ages.** The 2026 reform changes contributions, revaluation and the ages of the special sectors; for the civil administration, the compulsory retirement age of 62 set in 2003 remains [@ley2345_2003, art. 9; @ley7633_2026, art. 12].
+
+The chapter first presents the 2003 reform that gave the Caja Fiscal its present architecture (@sec-cf-mise-en-place), then explains how the scheme is financed and how the pensions of the civil administration are calculated (@sec-cf-calcul), describes the 2026 reform (@sec-cf-reformes) and states the law on 18 March 2026, with the number of contributors and pensioners by sector (@sec-cf-etat-du-droit). Two sections follow on teachers, university staff and judges (@sec-cf-docentes) and on the police and the armed forces (@sec-cf-fuerzas); the last section concerns financing and the deficit (@sec-cf-rendement).
+
+## Origins: the 2003 sustainability reform {#sec-cf-mise-en-place}
+
+Public-sector pensions in Paraguay predate the 2003 law by almost a century. The Ley de Organización Administrativa of 22 June 1909 contained pension provisions (arts. 241, 248, 260-262 and 264), repealed by Ley 2345/2003, and a further provision (art. 246 n° 5) repealed by Ley 7633/2026; decrees-laws of 1937 (11.308), 1945 (7.648 and 11.071) and 1954 (23/1954, on military retirement) are cited in the same repeals [@ley2345_2003; @ley7633_2026, art. 21]. Their content is not identified here: what the 2003 reform took over from the earlier regime, and what it set aside, cannot therefore be stated.
+
+<!-- TODO (documentaliste) Ley de Organización Administrativa (1909) et décrets-lois 11.308/1937, 7.648/1945, 11.071/1945, 23/1954 : textes non lus ; contexte de 2003 (sources primaires) -->
+
+Ley 2345/2003, passed by the Chamber of Deputies on 9 December 2003 and by the Senate on 17 December, was promulgated by President Nicanor Duarte Frutos on 24 December 2003 and published on [30 December 2003]{.insecable} in the Gaceta Oficial (N° 250 bis) [@ley2345_2003]. Its title states its aim: the "reforma y sostenibilidad de la Caja Fiscal". Its first article set a contribution rate of 16 % for all the programmes administered by the pensions directorate, "hasta tanto se logre el equilibrio financiero" [@ley2345_2003, art. 1].
+
+The law organised the scheme in programmes kept in separate accounts: contributory programmes for the civil administration, teachers (the *Magisterio*), teaching staff of national universities, judges, the State's printing staff, the armed forces and the police; and non-contributory programmes for the Chaco War veterans, their heirs and *pensiones graciables* [@ley2345_2003, art. 3]. For the civil administration, it set a pension base equal to the average taxable pay of the last five years [@ley2345_2003, art. 5]; compulsory retirement at 62 with at least 10 years of service, at a replacement rate of 20 % for 10 years, increased by 2.7 points per additional year up to 100 % [@ley2345_2003, art. 9]; and an optional retirement at 50 with 20 years of service, the rate being multiplied by the ratio of age to 62 [@ley2345_2003, art. 10]. Pensions were to be revalued each year on the average increase in public-sector pay, without exceeding the consumer price index [@ley2345_2003, art. 8]. Teachers retired with 25 years of service at 83 % and with 28 years at 87 % [@ley2345_2003, art. 13]; the survivors' pension was 65 % for a spouse without children, 45 % plus 20 % shared among the children, and 25 % for each ascendant [@ley2345_2003, art. 6].
+
+<!-- TODO (documentaliste) date d'effet de la Ley 2345 (promulgation 24-12-2003, publication 30-12-2003, vigueur ?) ; Ley 2527/2004 ; contexte de 2003 (sources primaires) -->
+
+## How the Caja Fiscal is financed, and how pensions are calculated {#sec-cf-calcul}
+
+This section describes the financing of the scheme — the contributions of members and of the State — and the pension of the civil administration, as they stand on 18 March 2026. Teachers, university staff and judges (@sec-cf-docentes) and the police and the armed forces (@sec-cf-fuerzas) have their own retirement rules. The contribution rates are the following.
+
+{{< include _gen/cf-calcul-tableau-valeurs.md >}}
+
+Contributions and pensions result from five steps.
+
+1. **Contribution base.** Contributions are levied on the [*remuneración imponible*](#g-remuneracion-imponible), the member's taxable pay, capped at the pay of the Comptroller General of the Republic (expenditure items 111 and 113) [@ley7633_2026, art. 5].
+2. **Member's contribution.** The member pays 16 % in sectors that are in surplus and 19 % in sectors in deficit [@ley7633_2026, art. 4 a)]. The law does not list the [*sectores deficitarios*](#g-sectores-deficitarios): it defines them by the financial result of the sector in the previous financial year [@ley7633_2026, art. 3 f)]. The official list of deficit sectors for 2026 is not identified here.
+3. **State's contribution.** The State pays, "en carácter de contribución patronal", 10 % of the taxable pay of all members — the [*aporte del Estado*](#g-aporte-del-estado). All the annual budget appropriations made to the scheme (health cover of active members, the special annual bonus, coverage of the deficit), divided by the number of members, count as the State's share, even when their total exceeds 10 %; the MEF publishes each year their amount and its equivalent as a share of the wage bill [@ley7633_2026, art. 4 b)].
+4. **Pension of the civil administration.** The reference wage is the average taxable pay of the last five years [@ley2345_2003, art. 5]. Retirement is compulsory at 62 with at least 10 years of service; the rate is 20 % at 10 years, plus 2.7 points per additional year, up to 100 %, reached after 40 years [@ley2345_2003, art. 9].
+5. **[Revaluation](#g-revalorizacion).** The DGJP revalues pensions each year, of its own motion, on the variation of the legal minimum wage; the increase granted to each beneficiary cannot exceed 25 % of the minimum wage [@ley7633_2026, art. 6].
+
+Teachers also pay 5.5 % of their pay or pension to the IPS for health cover, compulsorily in the *Magisterio* and voluntarily for university staff and higher-education institutes [@ley7633_2026, art. 16]; this contribution is described with the IPS contributions in the Social contributions volume ([IPS contributions](../cotisations_sociales/_ips.html#sec-ips-aportes)).
+
+::: {.callout-note title="Formula: Caja Fiscal contributions and the civil-administration pension"}
+
+Let $W$ be the member's pay, $W_{\max}$ the pay of the Comptroller General, $B = \min(W, W_{\max})$ the taxable pay, $c_s$ the member's rate in sector $s$, $n$ the years of service and $\bar{W}_5$ the average taxable pay of the last five years. The member's contribution $C_a$, the State's minimum contribution $C_e$ and the pension $P$ are
+
+$$
+C_a = c_s \cdot B, \qquad C_e \ge 0.10 \cdot B, \qquad
+P = \min\bigl(1,\ 0.20 + 0.027 \cdot (n - 10)\bigr) \cdot \bar{W}_5 \quad (n \ge 10),
+$$
+
+with $c_s = 16\,\%$ in a surplus sector and $c_s = 19\,\%$ in a deficit sector since 18 March 2026; before that date, $c_s = 16\,\%$ for all and $C_e$ did not exist [@ley2345_2003, arts. 1, 5 and 9; @ley7633_2026, arts. 4-5]. Retirement is compulsory at 62; from 50 with 20 years of service, $P$ is multiplied by $a/62$, where $a$ is the age at retirement [@ley2345_2003, art. 10].
+
+:::
+
+Three points complete the picture.
+
+- **Before 2026, the deficit went through the budget.** Ley 2345/2003 provided no employer contribution; whatever the members' contributions did not cover was financed by a budget appropriation ("partida presupuestaria") [@ley2345_2003, art. 1].
+- **The rates adopted differ from those the MEF proposed.** In January 2026, the MEF presented a total rate of 22 %, made of 19 % paid by members and 3 % paid by the employer [@mef_caja_fiscal_2026]. The law adopted in March retains 16 % or 19 % for members and at least 10 % for the State [@ley7633_2026, art. 4].
+- **Application date.** The law took effect on its promulgation and publication, on 18 March 2026 [@ley7633_2026, art. 24]. The month from which the new rates were applied in payroll is not established by the texts identified here.
+
+{{< include _gen/cf-calcul-registre.md >}}
+
+<!-- RECHERCHE reglamentacion-ley7633 : décret réglementaire de la Ley 7633 (art. 23) et textes d'application (voir docs/notes/cotisations-retraites-note.md, § 10) -->
+
+<!-- TODO (documentaliste) décret réglementaire de la Ley 7633 (art. 23) et liste officielle des secteurs déficitaires 2026 ; circulaire DGJP sur la date d'application -->
+
+<!-- TODO (documentaliste) Ley 2345 arts. 2, 4, 11, 12 (invalidité, réversion détaillée) non lus -->
+
+## The 2026 reform: State contribution, differentiated rates and minimum ages {#sec-cf-reformes}
+
+The reform of [18 March 2026](#r-cf-2026) is the only general reform of the Caja Fiscal since 2003. Ley 7633/2026 was passed by the Senate on 11 March 2026 and by the Chamber of Deputies on 17 March, and promulgated and published on [18 March 2026]{.insecable} in the Gaceta Oficial (N° 67), the date on which it came into force [@ley7633_2026, art. 24]. It differentiates the member's contribution by the result of the sector, creates a contribution of the State as employer, indexes pensions on the minimum wage, introduces minimum ages for teachers, judges and the uniformed forces, and ends the "equiparación" — the alignment of the pensions of the armed forces and the police on the pay of serving members.
+
+The law states its aim in its title: it "establece medidas para la reforma del sistema de jubilaciones y pensiones del sector público (De la reforma de la Caja Fiscal)" [@ley7633_2026]. Its context is set out in a presentation by the MEF of January 2026, based on DGJP data to December 2025 and on an actuarial study of 2024. The ministry's summary of the situation before the reform is "todos aportan el 16 %"; it reports a deficit in every sector except the civil administration, and projects that "en 2028" the deficit of the civil programme would begin to be covered by taxation if nothing changed [@mef_caja_fiscal_2026]. That date is a projection of the ministry, not an observed fact.
+
+<!-- TODO (documentaliste) exposé des motifs de la Ley 7633 (SILpy) pour « ce que la loi cherche » au-delà de l'intitulé -->
+
+The reform changes six rules.
+
+- **Member's contribution.** A single 16 % for all programmes [@ley2345_2003, art. 1], repealed, gives way to 16 % in surplus sectors and 19 % in deficit sectors [@ley7633_2026, arts. 4 a) and 21 a)].
+- **State's contribution.** The scheme had no employer contribution; the State now contributes at least 10 % of taxable pay [@ley7633_2026, art. 4 b)].
+- **Revaluation.** Revaluation on the average increase in public-sector pay, capped by the consumer price index [@ley2345_2003, art. 8], gives way to revaluation on the variation of the minimum wage, capped at 25 % of the minimum wage per beneficiary [@ley7633_2026, art. 6].
+- **Teachers.** According to the MEF, teachers could retire at any age after 25 to 28 years of service [@mef_caja_fiscal_2026]; they may now retire from 53 (@sec-cf-docentes) [@ley7633_2026, art. 12].
+- **Armed forces and police.** According to the same source, they could retire at any age, with pensions ["equiparado al activo"](#g-haber-de-retiro) [@mef_caja_fiscal_2026]; they now retire at 55 with 25 years of contributions, and the alignment ends (@sec-cf-fuerzas) [@ley7633_2026, arts. 17-18 and 21].
+- **Survivors and reimbursement.** A spouse under 57, or whose union lasted less than 10 years, receives a temporary survivors' pension of at most three years [@ley7633_2026, art. 7]; a person entitled both to a retirement pension and to a survivors' pension must choose the more favourable [@ley7633_2026, art. 8]; a member who leaves without a pension is reimbursed 90 % of contributions, adjusted on the minimum wage, except in deficit sectors [@ley7633_2026, art. 11].
+
+The reform protects rights already consolidated: those who acquired a right under the former regime keep it, with an irrevocable option for the new law, while new members and those with mere expectations — the [*derecho adquirido*](#g-derecho-adquirido) as against the *mera expectativa* — fall under the new law [@ley7633_2026, arts. 19-20]. Transitional options apply to teachers and judges (@sec-cf-docentes) and to the armed forces (@sec-cf-fuerzas).
+
+**Between 2003 and 2026**, the Caja Fiscal was amended by several laws — Ley 2527/2004, Ley 3856/2009, Ley 4493/2011 — and the police regime was rewritten by Ley 7280/2024 on the reform and modernisation of the National Police, whose articles 87, 93 and 94 the 2026 law rewrites in turn [@ley7633_2026, art. 17]. The texts of these laws are not identified here; the register lists them with that reservation.
+
+{{< include _gen/cf-reformes-registre.md >}}
+
+<!-- TODO (documentaliste) action d'inconstitutionnalité contre la Ley 7633 (presse de mai 2026, NV) : rien au premier plan avant décision de la CSJ -->
+<!-- RECHERCHE csj-inconstitucionalidad-ley7633 : issue de l'action devant la CSJ (voir docs/notes/cotisations-retraites-note.md, § 10) -->
+
+<!-- TODO (documentaliste) décision de la CSJ sur l'action contre la Ley 7633 ; exposé des motifs (SILpy) -->
+
+## The Caja Fiscal on 18 March 2026 {#sec-cf-etat-du-droit}
+
+The law of the Caja Fiscal is stated here on 18 March 2026, the day Ley 7633/2026 came into force [@ley7633_2026, art. 24]. The date of 1 January 2026 used in the other chapters of the guide would describe a regime replaced less than three months later. On 18 March 2026, members pay 16 % or 19 % of taxable pay depending on the result of their sector, and the State at least 10 %; pensions are revalued on the minimum wage; the civil administration retires at 62, teachers, university staff and judges from 53, and the police and the armed forces at 55 [@ley2345_2003, art. 9; @ley7633_2026, arts. 4, 6, 12 and 17-18]. No text amending these rules after Ley 7633/2026 is identified here.
+
+{{< include _gen/cf-etat-du-droit-etat-du-droit.md >}}
+
+{{< include _gen/cf-etat-du-droit-valeurs.md >}}
+
+In December 2025, on the eve of the reform, the Caja Fiscal counted 237,853 contributors and 83,437 pensioners and survivors, 2.9 contributors per pensioner. The civil programme accounted for 182,172 contributors and 64,018 pensioners, the non-civil programme for 55,681 and 19,419 (@tbl-cf-afiliados) [@mef_caja_fiscal_2026].
+
+| Sector | Contributors | Pensioners and survivors |
+|---|---:|---:|
+| Civil administration | 83,697 | 20,669 |
+| Judges | 3,007 | 954 |
+| Teachers (*Magisterio*) | 82,292 | 40,344 |
+| University teaching staff | 13,176 | 2,051 |
+| Armed forces | 17,315 | 8,649 |
+| Police | 38,366 | 10,770 |
+| **Total** | **237,853** | **83,437** |
+
+: Caja Fiscal — contributors and pensioners by sector, December 2025 (persons) {#tbl-cf-afiliados .striped}
+
+Source: [@mef_caja_fiscal_2026]. Administrative records of the DGJP (SINARH and JUPE systems). The civil programme groups the first four sectors, the non-civil programme the last two.
+
+How many public employees are affiliated to the IPS or to other funds rather than to the Caja Fiscal is not established here.
+
+<!-- TODO (données) verser les effectifs MEF déc. 2025 au cache (py-mef-caja-fiscal-afiliados) et remplacer le tableau fait main par un bloc tableau_series -->
+
+## Teachers, university staff and judges {#sec-cf-docentes}
+
+Teachers of the *Magisterio*, the teaching staff of national universities and higher-education institutes, and judges have their own retirement rules within the Caja Fiscal. For teachers, these rules date from Ley 2345/2003 [@ley2345_2003, art. 13]; the 2026 reform (@sec-cf-reformes) replaced them with a common scale that introduces a minimum age.
+
+Since 18 March 2026, these members may take the ordinary pension from 53 years of age with 25 years of contributions. The rate depends on age at retirement and rises by one point per additional year of contributions up to 30 years [@ley7633_2026, art. 12].
+
+| Years of contributions | 53 | 54 | 55 | 56 | 57 | 58 or more |
+|---|---:|---:|---:|---:|---:|---:|
+| 25 | 78.0 | 79.0 | 80.8 | 82.2 | 83.6 | 85.0 |
+| 30 | 83.0 | 84.0 | 85.8 | 87.2 | 88.6 | 90.0 |
+
+: Caja Fiscal — replacement rate of teachers, university staff and judges by age at retirement, from 18 March 2026 (% of the reference wage) {#tbl-cf-docentes-tasas .striped}
+
+Source: [@ley7633_2026, art. 12]. Between 25 and 30 years of contributions, the rate rises by one point per year.
+
+Women teachers are credited with one additional year of service for each child born while they were teaching, up to two children [@ley7633_2026, art. 12]. The reference wage is the average of the last five years; for the *Magisterio*, it is the average of the last ten years when the number of shifts or teaching hours increased during that period [@ley7633_2026, art. 15]. For university staff, higher-education institutes and judges, it is the five-year average of Ley 2345/2003 [@ley2345_2003, art. 5; @ley7633_2026, art. 15].
+
+Transitional options protect careers already advanced. A teacher with 20 or more years of contributions on 18 March 2026 may choose between the new rules and those of Ley 2345/2003 [@ley7633_2026, art. 13]. A judge with 20 years of contributions and 58 years of age on that date may choose between the new law and the regime of Decreto-Ley 23/1954; the option lapses if it is not exercised within six months [@ley7633_2026, art. 14].
+
+These rules have had two states. From 2003 to 2026, teachers retired with 25 years of service at 83 % and with 28 years at 87 % [@ley2345_2003, art. 13], with no minimum age according to the MEF; according to the MEF, judges retired at 50 with 24 years at 94 % [@mef_caja_fiscal_2026]. Since [18 March 2026](#r-cf-2026), the scale of the 2026 law applies to all four groups.
+
+{{< include _gen/cf-docentes-registre.md >}}
+
+<!-- TODO (données) saisir la grille art. 12 comme paramètre barème (cf_docentes_tasas) pour un bloc tableau_valeurs -->
+
+## Police and armed forces {#sec-cf-fuerzas}
+
+Members of the National Police and of the armed forces form the non-civil programme of the Caja Fiscal. Their pension rules before 2026 are set by Ley 222/1993, Ley 1115/1997 and Ley 4493/2011, whose texts are not identified here; according to the MEF, the military could retire at any age after 15 to 30 years of service at 50 % to 100 %, and the police after 10 to 30 years at 30 % to 100 %, in both cases with a pension "equiparado al activo" — aligned on the pay of serving members [@mef_caja_fiscal_2026]. The 2026 reform (@sec-cf-reformes) replaced these rules.
+
+Since 18 March 2026, police officers retire at 55 with 25 years of contributions, at a rate ranging from 75 % (25 years of contributions, age 55) to 90 % (30 years, age 60 or more), on a reference wage equal to the average of the last five years [@ley7633_2026, art. 17 (new art. 93 of Ley 7280/2024)]. The same rules apply to the armed forces [@ley7633_2026, art. 18]. The alignment of pensions on serving pay is repealed [@ley7633_2026, art. 21]. Members of the armed forces who entered under Ley 1115/1997 may keep the benefit from 15 years of service [@ley7633_2026, art. 18].
+
+<!-- TODO (données) saisir la grille art. 17 (nouvel art. 93 de la Ley 7280/2024) comme paramètre barème (cf_fuerzas_tasas) : seules les bornes 75 % et 90 % sont reprises ici -->
+
+The only change read in the texts identified here is that of [18 March 2026](#r-cf-2026).
+
+{{< include _gen/cf-fuerzas-registre.md >}}
+
+<!-- TODO (documentaliste) Ley 1115/1997, Ley 222/1993, Ley 4493/2011, Ley 7280/2024 (régimes antérieurs) -->
+
+## Financing and deficit {#sec-cf-rendement}
+
+The financial result of the Caja Fiscal is known here through the MEF presentation of January 2026, which draws on the budget and payroll systems of the State (DGJP, SINARH and JUPE) and gives amounts in millions of current US dollars as published, without a series in guaraníes [@mef_caja_fiscal_2026]. These are budget figures; they do not come from the national accounts.
+
+**The deficit is concentrated in the teachers' programme and the uniformed forces.** In 2025, the civil administration ran a surplus of USD 17 million, while every other sector was in deficit: teachers USD 174 million, the police USD 108 million and the armed forces USD 102 million. The total deficit was USD 380 million: USD 170 million for the civil programme and USD 210 million for the non-civil programme (@tbl-cf-deficit) [@mef_caja_fiscal_2026]. Over 2021-2025, the cumulative deficit reached USD 1,380 million, of which USD 801 million for the armed forces and the police, covered by taxation, and USD 579 million for the teachers' programme, covered by the surplus of the civil programme [@mef_caja_fiscal_2026]. The ministry projects that, without reform, the deficit of the civil programme would begin to be covered by taxation in 2028 [@mef_caja_fiscal_2026].
+
+| Programme and sector | Result 2025<br>(USD million) |
+|---|---:|
+| Civil administration | +17 |
+| Judges | −6 |
+| Teachers (*Magisterio*) | −174 |
+| University teaching staff | −7 |
+| *Civil programme* | *−170* |
+| Armed forces | −102 |
+| Police | −108 |
+| *Non-civil programme* | *−210* |
+| **Caja Fiscal** | **−380** |
+
+: Caja Fiscal — financial result by programme and sector, 2025 (millions of current US dollars) {#tbl-cf-deficit .striped}
+
+Source: [@mef_caja_fiscal_2026]. Budget data (DGJP, SINARH, JUPE), in current US dollars as published by the MEF; a negative sign is a deficit.
+
+A longer series, in guaraníes and at constant prices, would allow these figures to be set against the 2003 reform; it is not available in this edition.
+
+<!-- TODO (données) verser au cache py-mef-caja-fiscal-resultado (USD M, par secteur, 2021-2025) et, si disponible, en guaraníes (budget, MEF) ; monnaie constante ; puis bloc tableau_series (tbl-cf-deficit) et bloc serie (fig-cf-deficit, réformes 2026 marquées) quand la série s'allonge -->
+
+<!-- TODO (documentaliste) série longue DGJP (rapports annuels) et étude actuarielle MEF 2024 -->
+
+## Base législative {.unnumbered}
+
+{{< include _gen/cf-base-legislative.md >}}

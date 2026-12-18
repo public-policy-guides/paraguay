@@ -1,0 +1,278 @@
+# Backlog — repères socio-fiscaux : Paraguay
+
+## Ouverture du dépôt (socle-amorcer)
+
+- [ ] Relire les titres et chapôs génériques des volumes et des parties ; écrire l'objet de l'accueil (`site.objet`).
+- [ ] Premières pages : n'y porter que des chiffres de source vérifiée.
+- [ ] Relire les titres en es (propositions du socle) pour le vocabulaire du pays, sur pièce (textes officiels dans la langue).
+- [ ] Dépôt distant : à créer avec l'accord de l'humain.
+- [ ] Édition espagnole complète : volumes propres dans `structure-es.yml` (ajout manuel après
+      `socle-amorcer`, qui ne crée les volumes que dans la langue principale). Les deux éditions sont
+      à tenir en parallèle (traduction : `[traduction]` du `socle.toml`, en → es).
+- [ ] Vocabulaire paraguayen à substituer aux formes génériques du socle (ex. « aportes » plutôt que
+      « cotizaciones » pour l'IPS ; « jubilaciones » ; « Impuesto a la Renta Personal »), sur pièce.
+- [ ] Rendu dépendant du socle local : l'espagnol n'est dans le socle qu'en copie de travail
+      (non commité au 2026-12-18). D'ici le commit/push du socle, lancer les commandes avec
+      `uv run --with-editable ../../socle-socio-fiscal …` ; la CI échouera sur l'édition `es`.
+
+## Matière première (pistes pour le documentaliste)
+
+- [ ] Rapport « The tax and social benefits system in Paraguay » (07-01-2026), EN et ES (docx/pdf),
+      dans `../../openfisca-paraguay/drive-download-20260117T220600Z-3-001/` : plan et sources à
+      reprendre (vérifier chaque chiffre sur le texte primaire avant de le porter).
+- [ ] EPHC (Encuesta Permanente de Hogares Continua, INE) : questionnaire T3 2025, définitions des
+      variables, tableur 22-I à 25-III (même dossier) → volume `marche_travail`.
+- [ ] Modèle OpenFisca (`../../openfisca-paraguay`) : IRP (servicios, capital), IVA, IPS, salario
+      mínimo, Tekoporã, pensión adultos mayores, Hambre Cero → `dispositifs/*.yml` +
+      `data/instantanes.yml` (`socle-instantanes`, recette dans `pyproject.toml`).
+- [x] Dépôt de sources : `~/data/policy-guides-sources/paraguay` (option B, 2026-12-18) — registre, catalogue
+      Gaceta, copies (`corpus/`, hors git) ; `~/data/policy-guides-sources/official-gazettes/paraguay` et lui ajoutés à la sauvegarde
+      restic (`tunisia-data/scripts/sauvegarde/inclusions-A.txt`, non commité).
+- [x] Déménagement vers `~/data/policy-guides-sources` (pilote, 2026-12-18) : corpus.yml en
+      `${POLICY_GUIDES_SOURCES}/official-gazettes/paraguay`, `voisins` et `gaceta.py` sur la racine.
+- [ ] Retirer les liens temporaires `~/projets/{jo,sources}-paraguay` vers le 2026-12-25.
+- [ ] Doublon `~/data/paraguay/ephc` (sha256 identique à `paraguay/corpus/ephc`, non sauvegardé) :
+      suppression — accord humain.
+- [ ] `sources-paraguay` : premier commit et dépôt distant (`benjello/sources-paraguay`, privé) —
+      accord humain.
+- [ ] Glossaire (`glossaire.yml`) : entrées `en` + `es` ; références (`references.json`).
+
+## Volume fiscalité (IRP, IVA) — chantier du 2026-12-18
+
+- [x] Notes documentaires : `docs/notes/fiscalite-irp-note.md`, `docs/notes/fiscalite-iva-note.md`
+      (leurs §« Reports et lacunes » font foi pour le détail ; points saillants ci-dessous).
+- [x] Plans (architecte) `docs/notes/fiscalite-{irp,iva}-plan.yml` + `fiscalite-plan.md` ;
+      dispositifs `dispositifs/{irp,iva}.yml` ; squelettes ; rédaction en `site/en/fiscalite/_irp.qmd`,
+      `_iva.qmd`, index du volume ; glossaire (16 entrées en+es, provisoires) ; `references.json`
+      (19 réf., table des clés : `docs/notes/fiscalite-cles.md`). `socle-verifier-tout` : OK.
+- [ ] Revue humaine des deux chapitres en ; puis traduction es (`socle-traduire`, en → es) et
+      ajout à `structure-es.yml`.
+- [x] IVA : raccord des deux éditions des IFP vérifié (2026-12-18) : les taux 2024 de l'IFP 2025
+      (total +20,6 %, IVA +14,8 %, IRP +10,8 %) retrouvent les montants 2023 de l'IFP 2024 ; pas de
+      révision, le saut du total est réel (IRE +33 %, ISC +22 %, commerce extérieur +24 %). Noté sous
+      le tableau de l'IVA.
+- [ ] Montants en guaraníes constants (IRP : seuil 80 M ; IVA : recettes) : déflateur IPC (BCP) au
+      cache + module du dépôt ; salaire minimum daté pour situer le seuil de l'IRP.
+- [ ] Fiches de recherche à ouvrir : Ley 125/1991, Ley 2421/2004 (texte), Decreto-Ley 5/1952
+      (`iva-decreto-ley-5-1952`) ; exposés des motifs 1991, 2004, 2019 (Mensaje 188) ; Decreto
+      3667/2020 ; IFP 2015-2021 (série longue) ; ligne IRP de la Tabla 2 des IFP.
+- [ ] Glossaire : DNIT sans loi de création sourcée (TODO en commentaire) ; entrées `provisoire`
+      → passe « définitions » du terminologue après revue.
+- [x] Clés de référence unifiées (`ley6380_2019`…) : `docs/notes/fiscalite-cles.md`.
+- [ ] R.G. 69/2020 (IRP) : texte complet non lu ; décrets modificatifs du Decreto 3184/2019 à
+      identifier (Gaceta).
+- [x] Recettes de l'IRP 2022-2025 : ligne « Impuesto a la renta personal » de la Tabla 2 (433, 455,
+      504, 555 Mm PYG ; 1,3-1,4 % du total) → tableau `tbl-irp-recaudacion-ifp`, point clé et index.
+- [ ] Recettes IRP 2020-2021 et série IVA avant 2022 (IFP antérieurs) ; ligne IRP non ventilée
+      entre RSP et RGC (source à trouver : DNIT).
+- [ ] IVA : date effective du passage de 8 % à 10 % (Ley 125/1991) à établir.
+- [ ] Corrections du modèle `openfisca-paraguay` (modéliste) : IPS déduit à tort comme dépense de
+      l'IRP-RSP (la loi l'exclut du revenu brut) ; IRP-RGC sans bases présumées (30 % ventes,
+      50 % loyers), sans exonérations ni articulation avec l'IDU ; IVA : un seul taux réduit
+      alors que l'art. 90 en distingue plusieurs assiettes ; dates 2020-01-01 = loi actuelle, non
+      les taux ; URL bacn du paramètre MNA erronée (9580 au lieu de 9332).
+- [ ] Erreurs du rapport de 2026 à signaler à ses auteurs : « Ley 6535/2022 », « Ley 6494/2024 »,
+      origine de la règle des 30 % (Decreto 8175/2022), Decreto 3182 = IRE.
+
+## MICROPAR (courriel du 30-10-2026) — 2026-12-18
+
+- [x] Pièces récupérées (4 PDF, .eml, ZIP), texte et liens extraits, registre des sources mis à jour ;
+      inventaire et pistes : `docs/notes/micropar-2026-10-30.md` (source secondaire, rien de citable tel quel).
+- [ ] Vérifier sur pièce les pistes F1 (Ley 7143/2023 DNIT), F2 (arts. 48-51), F3 (IPS : art. 63 ou
+      64 n° 5, divergence avec notre note), F4-F5 (art. 139, Decreto 6225/2026 SML), F9 (arts. 90 et 100),
+      F11 (Ley 4673/2012).
+- [x] F3 tranché : lecture A, la cotisation IPS du salarié est exclue de la renta bruta (art. 63 al. 2,
+      vérifié sur BACN 9332 le 2026-12-18) ; seuil de 80 M testé après exclusion (certitude moyenne).
+      Voir `docs/notes/arbitrage-irp-ips.md`. Le modèle est en cours de correction (branche
+      tbs/irp-rsp-ips-renta-bruta) ; le point figure dans le brouillon de réponse.
+- [ ] Ensemble à proposer à Ernesto (guide + modèle + données + app) : `docs/notes/plan-paraguay-ernesto.md`
+      (§7 : décisions attendues) ; brouillon de courriel `docs/notes/micropar-reponse-brouillon.md`.
+- [ ] Autres volumes (cotisations, retraites, prestations, pauvreté) : notes documentaires à partir du §3
+      - [x] `docs/notes/sources-macro-note.md` et `docs/notes/ephc-annuelle-note.md` rendues ; leurs entrées sont
+      versées au registre des sources (17 entrées ; registre réparé, il n'était pas un YAML valide).
+      Téléchargés : MEF (SITUFIN 1980-2022, MEFP 2001 2003-2025, SITUFIN déc. 2025 et nov. 2026, étude
+      actuarielle de la Caja Fiscal de janvier 2026), MTESS (Boletín de Seguridad Social 2024 et 2025),
+      DNIT (presión 2009-2020 et contribuyentes 2019, via Wayback), OCDE, EIGCV 2011-12 (.dta, via
+      Wayback) et publication pauvreté INE 2025.
+      PIB nominal (BCP, base 2014, relayé par le MEF, onglet Aux de situfin-2025-12) : 292 167 ;
+      314 445 ; 338 237 ; 371 033 (miles de millones). J'ai vérifié ces quatre valeurs.
+      Bloqués depuis ce poste : BCP (Cloudflare), DNIT, IPS, INE. Microdonnées annuelles EPHC 2024-2025
+      non obtenues : demande ajoutée au courriel à Ernesto (secours) ; essayer d'abord un navigateur.
+- [x] `docs/notes/cotisations-retraites-note.md` rendue. Vérifié sur la loi (Gaceta, BACN) :
+      - IPS : 9 % salarié et 14 % employeur (Ley 98/1992, art. 2), plus 2,5 % employeur ;
+      - base de la pension portée de 36 à 120 mois (Ley 7446, art. 6) ;
+      - Caja Fiscal : 16 % ou 19 % pour l'affilié et 10 % pour l'État (Ley 7633, art. 4).
+      Écarts avec MICROPAR : les 2,5 points sont complets en 2029 (art. 9) ; la Ley 7633 s'applique dès
+      le 18-03-2026. Lacunes : table de l'IPS (portail injoignable), décrets d'application des Leyes 7446
+      et 7633, recours contre la Ley 7633, aguinaldo et bonificación. **Le modèle met 9,5 % pour le salarié
+      en 2025 : contraire à la loi lue, à corriger (branche à ouvrir).**
+- [x] `docs/notes/prestations-note.md` rendue. Vérifié :
+      - Ley 7322/2024 lue en entier ;
+      - montants de Tekoporã (page du MDS) ;
+      - pauvreté INE de 16,0 % (2025) et 19,6 % (2024), lue via Wayback, ine.gov.py étant injoignable.
+      Écarts avec MICROPAR : la règle « SML de juillet de l'année précédente » n'est que la pratique ;
+      Tekoporã est versé tous les deux mois ; le plafond de 500 000 n'est pas trouvé.
+      Lacunes : Hambre Cero, ANDE, Decreto 2519/2024, Ley 3728/2009, manuel de Tekoporã (Res. MDS 433/2024).
+- [x] Pistes fiscales vérifiées (`docs/notes/micropar-verif-fiscal.md`) : F1 Ley 7143/2023 (Gaceta 149,
+      4-8-2023 ; vigencia Decreto 82/2023, date à trancher) ; F5 Decreto 6225 du 17-6-2026 (Gaceta 156)
+      3 044 000 Gs ; F9 art. 90 : cinq assiettes au 5 % plus les médicaments ; F4 art. 139 facultatif (IPC,
+      10 %), « non réajusté » indécidable ; F10 Decreto 3107 hors Gaceta ; F11 Ley 4673 du 23-7-2012.
+      Reporté le 2026-12-18 (en) : DNIT (Ley 7143, Decreto 82) dans les deux chapitres et le glossaire ;
+      IPS 9 % exclu de la renta bruta (art. 63, Ley 98 art. 2), seuil ≈ 87,9 M de salaire (lecture du
+      guide, signalée comme telle) ; art. 51 (titularité, condominium) ; SML au 1-1-2026 = 2 899 048
+      (Decreto 4122/2025 art. 2, **lu sur la Gaceta 144 p. 20**, OCR) → seuil = 27,6 SML ; 3 044 000 dès
+      le 1-7-2026 (26,3) ; IVA : intérêts de prêts au cas général g). 5 clés ajoutées à `references.json`
+      (copié dans `site/en` et `site/es`). Reste : version es ; SML 2020-2024 ; date de vigencia de la
+      DNIT (19 ou 22-8-2023) ; décret d'actualisation art. 139 (indécidable).
+- [ ] Modèle (2026-12-18, 4e session) : `tbs/periodicite-irp-add` FUSIONNÉE en amont (PR #5, puis #6 : origin/main 0.2.3) ;
+      branche et worktree locaux supprimés, `main` local avancé (ff). Pile LINÉAIRE de branches locales sur origin/main
+      (commits locaux, worktrees `~/projets/openfisca-paraguay-tbs/<nom>`, 16 tests et lint OK au sommet) — à pousser
+      et fusionner DANS CET ORDRE (accord humain) :
+      1. `tbs/ips-tasas-ley98` 00f5ca0 (0.2.4) : IPS 9 % / 16,5 % sans palier 2025 ;
+      2. `tbs/irp-rsp-ips-renta-bruta` f1f55c8 (0.3.0) : aporte exclu de la renta bruta (art. 63), 3 tests ;
+      3. `tbs/references-bacn` af4ab30 (0.3.1) : références BACN 9332 (art. 60, 62, 69, 90), URL du MNA corrigée,
+         `documentation` réécrite en anglais (les mentions « d'après la note du guide » retirées) ;
+      4. `tbs/irp-rgc-art59` c48407a (0.4.0) : loyers = min(50 %, loyer − frais documentés) (art. 59), nouvelles
+         entrées `gastos_alquileres_documentados`, `ingreso_dividendos_no_idu` ; dividendes de sociétés → nouvelle
+         `idu_dividendos_monto` (8 %, art. 40-43) ; 3 tests ;
+      5. `tbs/ips-sin-tope` f4eb091 (0.5.0) : plafond de 12 SML retiré (sans référence ; le guide : « no ceiling …
+         set by the texts identified ») ; supprime aussi la dépendance à `salario_minimo.mensual`.
+      Restent : IVA (variable d'entrée sans formule : rien à corriger ; la modéliser = décision, il faudrait la
+      consommation par taux) ; intérêts exonérés (art. 56) non modélisés ; plafond des dons (5 %) ;
+      `salario_minimo.mensual` absent avant 2024-07 ; IDU non-résidents (15 %) non modélisé.
+- [ ] App : `~/projets/public-policy-labs/paraguay` (local, git init, rien commité). Lancement :
+      `POLICY_APP_COUNTRY=paraguay POLICY_APP_GENERIC_TABS=0 [POLICY_APP_LANGUAGE=es] uv run python -m
+      openfisca_policy_app.shiny --port 8767`.
+      - [x] IVA par convention retirée (2026-12-18) : la cascade s'arrête au revenu disponible.
+      - [x] (4e session) Rebranchée sur le sommet de la pile (`ips-sin-tope`) : IPS 9 %, test 8 M mis à jour
+        (IRP sur renta bruta 87,36 M) ; version du modèle lue dans les métadonnées ; avertissements à jour ;
+        catalogue en complet, catalogue es pour les textes du pays ; 7 tests OK ; lancement es contrôlé.
+      - [ ] es du MOTEUR (`openfisca-policy-app`, ENGINE_CATALOG et shiny/texts.py n'ont que fr/en) : à faire au
+        socle de l'app ; d'ici là les en-têtes génériques restent en français en es.
+      - [ ] paramètres éditables non affichés dans l'onglet Cas types (socle v0.9.1) ;
+      - [ ] pas de Hambre Cero ; le SML au 1er janvier ; langue par défaut fr (le guide est en en).
+- [x] Fiscalité en es (2026-12-18, 3e session) : `site/es/fiscalite/{index,_irp,_iva}.qmd` traduits de l'en
+      (clés, ancres, renvois, includes identiques, contrôlé par script) ; `structure-es.yml` (résumé, chapitres) ;
+      plans `docs/notes/fiscalite-{irp,iva}-es-plan.yml` (variantes es : chemin site/es, légendes des blocs ;
+      **à tenir à jour avec les plans en**) ; `traductions: {es: …}` dans `dispositifs/{irp,iva}.yml` (21 objets)
+      et `langue_origine: en` ; `socle-verifier-tout` OK pour la fiscalité (assemblage en et es).
+      - [ ] **Dépend du socle non poussé** : branche `gen-es` (9d167e5, worktree `~/projets/wt-socle-gen-es`) :
+        générateurs de blocs en es (dates, nombres, tranches, libellés) et clé `langue_origine` des dispositifs.
+        Sans elle, le socle de `main` refuse ou ignore `langue_origine` → engendrer avec
+        `uv run --with-editable ~/projets/wt-socle-gen-es` jusqu'au push (accord humain).
+        Lacunes socle : `bareme.tranches_markdown` reste en français ; séparateur « . » aussi sur 4 chiffres (RAE).
+      - [ ] Relecture par un locuteur paraguayen : « entrada en vigencia », « agentes de percepción »,
+        « renta neta/bruta », « tercerización », intitulés de lois laissés en espagnol d'origine.
+- [ ] Volumes cotisations, retraites, prestations (ouverts le 2026-12-18, 3e session) :
+      - [x] Plans de l'architecte : `cotisations-retraites-plan.md` (+ `cotisations_sociales-ips`,
+        `retraites-ips`, `retraites-caja_fiscal`-plan.yml) et `prestations-plan.md` (+ `prestations-pension_universal`,
+        `prestations-tekopora`-plan.yml) ; socle-squelette passe sur maquettes hors dépôt.
+      - [x] Dispositifs `ips-aportes`, `ips-jubilaciones`, `caja-fiscal`, `pension_universal`, `tekopora` (NV omis
+        ou `annonce`/`a_reconstituer` ; 2029 pour le 2,5 %) ; glossaire passe « termes » : 41 entrées `provisoire`.
+      - [x] references.json : 20 clés (44 entrées ; copié à la main dans site/en et site/es, `socle-structurer`
+        ne le fait pas) ; `cle:` dans les dispositifs ; 21 `source_definition` au glossaire.
+      - [x] Squelettes en (`cotisations_sociales/_ips`, `retraites/_ips`, `retraites/_caja_fiscal`,
+        `prestations_sociales/_pension_universal`, `_tekopora`) ; chapitres ajoutés à `structure-en.yml`.
+      - [x] Rédaction en des 5 chapitres et 3 index ; dispositifs corrigés (MICROPAR retiré du texte rendu,
+        périodes en anglais, libellé du 2,5 % « in force on 31-12-2024; date of origin not established »).
+      - [x] Terminologue « définitions » : 27 entrées validées ; 5 nouvelles provisoires (afiliacion-voluntaria,
+        pension-sobrevivientes, ipc, revalorizacion, fondo-pension-universal) ; seguro-social-obligatorio supprimée.
+      - [x] Traduction es : 8 fichiers (clés/ancres identiques), 5 plans `-es-plan.yml`, `traductions.es` dans les
+        5 dispositifs, `structure-es.yml`. **`socle-verifier-tout` : BILAN OK** (en et es, 14 plans).
+      - [x] (2026-12-18, 4e session) Ancres posées en ET es (17 liens) ; `socle-verifier-tout` BILAN OK. Reste : passer
+        les 5 provisoires (afiliacion-voluntaria, pension-sobrevivientes, ipc, revalorizacion, fondo-pension-universal)
+        en validées après relecture (terminologue). Liste d'origine : cotisations `_ips` « Voluntary affiliation »→g-afiliacion-voluntaria,
+        renvoi IRP→g-irp ; retraites `_ips` « Survivors' pensions »→g-pension-sobrevivientes, « consumer price index »→g-ipc ;
+        `_caja_fiscal` « Revaluation »→g-revalorizacion, « equiparado al activo »→g-haber-de-retiro ; `_pension_universal`
+        « A fund of its own »→g-fondo-pension-universal, « DNIT »→g-dnit ; `_tekopora` « G 50,000 for each child »→g-bono-familiar.
+        Entrées inutilisées : icv, pobreza-monetaria, linea-de-pobreza, canasta-basica, fonae (garder pour le volume cadre ?).
+      - [x] (5e session) Terminologue : afiliacion-voluntaria, ipc, fondo-pension-universal → `valide` (23 valides) ;
+        glossaires régénérés (`socle-assembler --sans-rendu`, en+es) ; BILAN OK.
+      - [ ] Glossaire, restées `provisoire` : `pension-sobrevivientes` (lire l'art. 62, Ley 98/1992 ; terme es pris du
+        dispositif, non du texte) ; `revalorizacion` (art. 6, Ley 7633 : « Reajuste de haberes » du glossaire non
+        attesté, le chapitre es dit « Revalorización » — trancher après lecture). `afiliacion-voluntaria` : glossaire es
+        « Incorporación voluntaria » (titre Ley 4933/2013) vs titre du chapitre es « Afiliación voluntaria » — aligner ou
+        synonyme. `ipc` : la forme es développée est le nom BCP de l'indice, la loi dit « IPC (BCP) ».
+        Note : `socle-structurer` ne régénère pas les `_glossaire.qmd` ; c'est `socle-assembler` (`--sans-rendu` suffit).
+      - [x] (5e session) Fiches RECHERCHE créées : `docs/notes/recherches.md` (21 ids ancrés + 2 sans ancre,
+        trace rejouable, prochaine requête). Reste : mener les recherches (fiche par fiche) et retirer les ancres closes.
+      - [ ] Données : statistiques IPS (pensionnés, dépenses), série DGJP, saisie des barèmes art. 3 b), 12, 17 de la
+        Ley 7633, effectifs et résultats MEF de la Caja Fiscal au cache ; figures d'index « What IPS contributions
+        weigh », « What pensions weigh ».
+      - [ ] Tekoporã : la CEPAL dit 4 participants par ménage, le barème MDS en compte jusqu'à 7 — à trancher au manuel.
+      - [ ] Relecture es par un locuteur : incorporación gradual, acceso anticipado, sectores deficitarios/superavitarios,
+        equiparación, titres de section (En resumen, Recaudación, Gasto, Base legislativa).
+      - [ ] À reporter au socle (session socle) : `socle-structurer` ne recopie pas `references.json` dans site/<l>/ ;
+        `ppg-check-references` absent ; champ « constaté au » (montants Tekoporã) ; `bareme.tranches_markdown` en es ;
+        les blocs es marquent `traduction manquante : periode` sur des années nues (« 1992 ») — ne pas marquer un
+        champ purement numérique.
+      - [ ] **À trancher** : montants Tekoporã (page MDS consultée le 2026-12-18) datés au 1-1-2026 (date d'état)
+        faute de champ « constaté au » dans le schéma : le tableau dira « depuis le 1-1-2026 », ce qui n'est
+        pas établi. Options : (A) garder, avec note sous le tableau ; (B) ajouter au socle un champ
+        `constate_au` / statut « constaté » rendu « en vigueur au … (constaté) » — recommandé ; (C) sortir les
+        montants du bloc valeurs et les donner en prose datée. Glossaire : termes es douteux `base-reguladora`,
+        `tasa-de-sustitucion`, `pobreza-monetaria` ; définitions à confirmer `icv`, `haber-de-retiro`, `bono-*`.
+      - [ ] Arbitrages à trancher (options et recommandations dans les fiches) : Caja Fiscal entière dans
+        Pensions (reco) ; 2015 au cœur ; 2,5 % en secondaire ; 2029 (loi) et non 2028 ; date d'état 18-03-2026
+        pour la Caja Fiscal ; pauvreté INE dans le volume cadre (reco B, fiche prestations § 7) ; pension
+        universelle dans Prestations (renvoi depuis Pensions) ; Ley 3728/2009 fondatrice ou non.
+      - [ ] NV bloquants : fondement du 2,5 % ; contribution de l'État 1,5 % ; secteurs déficitaires Caja Fiscal ;
+        point de départ 36→120 mois ; plafonds d'assiette et de pension ; Ley 4290/2011 ; Ley 3728/2009 ;
+        texte fixant le montant payé de la PAM ; Decreto 2519/2024 ; Res. MDS 433/2024 et date des montants
+        Tekoporã ; bénéficiaires et dépenses (MDS, MEF, IPS) ; fiches PREST-MEF-1, PREST-PAM-MONTANT, PREST-TEK-MANUAL.
+      - [ ] Futurs : autres caisses de retraite ; Hambre Cero ; tarif social ANDE ; chapitre pauvreté.
+- [ ] Courriel à Ernesto : brouillon `~/[privé]/brouillons/2026-12-18-1-ernesto-rodriguez-micropar.txt`
+      ([retiré] créée) ; [À COMPLÉTER] liens guide, modèle, app, données ; envoi = humain.
+- [ ] Microdonnées : le tableur EPHC trimestriel (personnes, 22-I à 25-III, 157 variables, FEX.2022,
+      revenus E01 dont jubilación, Tekoporã, pensión, adulto mayor ; E01 absents en 25-III) est référencé
+      par `~/.config/openfisca-survey-manager/raw_data.ini` à l'emplacement `~/data/paraguay/ephc` :
+      le « doublon » n'est pas à supprimer tant que la configuration n'est pas repointée. Manquent pour
+      la pauvreté officielle : fichiers annuels INE (REG01, REG02, INGREFAM, lignes de pauvreté) et l'EIGCV.
+
+## Journal officiel (Gaceta Oficial) — 2026-12-18
+
+- [x] Accès trouvé : www.gacetaoficial.gov.py (recherche par type/n°/année ; documents en ZIP ;
+      scans sans texte en 2019 → OCR spa). DNIT et SILpy injoignables depuis ce poste.
+- [x] Outillage : `reperes-py-gaceta` (catalogue/trouver/telecharger, `src/reperes_paraguay/gaceta.py`,
+      8 tests), `corpus.yml` (langue_ocr spa), catalogue Ley+Decreto 2019 (`~/data/policy-guides-sources/paraguay/sources/gaceta-textes.csv`,
+      2 055 lignes), gacetas 186 et 253/2019 océrisées dans `~/data/policy-guides-sources/official-gazettes/paraguay`. Socle (non
+      commité) : PDF en ZIP (collecte), `langue_ocr` / `ocr --langue`, scans à en-tête texte requalifiés
+      `scan_sans_texte` (couche_texte) — à signaler aux autres pays (`indexer --requalifier`).
+- [ ] Suite : `~/data/policy-guides-sources/paraguay/docs/notes/backlog.md` (Decreto 3107/2019 absent de l'index, couverture
+      1990-1999, Resolución, verifier N/AAAA). Catalogue des autres années : décision humaine.
+- [x] Surcharges d'agents : `.pi/agents/herites/{documentaliste,juriste}.md`.
+
+## Volume fiscalité — plans IRP et IVA (architecte, voir docs/notes/fiscalite-plan.md)
+
+- [x] Créer `dispositifs/irp.yml` et `dispositifs/iva.yml` d'après la fiche (§ 4 : ids `irp-2012`,
+      `irp-2020`, `iva-1992`, `iva-2004`, `iva-2020` ; régimes ; paramètres `irp_rsp_bareme`,
+      `irp_rsp_mna`, `irp_rgc_tasa`, `iva_tasa_general`, `iva_tasa_reducida`), puis `socle-squelette`.
+- [ ] Instantané : la clé `irp_rsp_bareme_2026` ne répond pas à la clé attendue `irp.irp_rsp_bareme`
+      (`socle.instantanes.cle_parametre`) ; saisir le barème art. 69 dans le dispositif ou renommer.
+- [ ] Données : séries `py-dnit-iva`, `py-dnit-impuestos-total`, `py-dnit-iva-part` (IFP 2024 p. 22,
+      IFP 2025 p. 26), ligne IRP de la même Tabla 2, déflateur IPC ; IFP 2015-2021 pour la série longue.
+- [ ] Documentaliste : Ley 2421/2004 (IRP Cap. III et IVA art. 6, édition BACN) ; date d'effet IRP
+      2012 ; R.G. 69/2020 ; date d'application de l'IVA 1992 et passage 8 → 10 % ; exposés des motifs
+      1991, 2004, 2019 ; loi de création de la DNIT ; actualisation art. 139.
+
+## Emplacement des sources (2026-12-18)
+
+- [x] Pilote du regroupement `~/data/policy-guides-sources` (plan :
+      `../../socle-socio-fiscal/docs/notes/plan-policy-guides-sources.md`, §3.2, fait le 2026-12-18 par la
+      session du socle) : jo-paraguay → `official-gazettes/paraguay`, sources-paraguay → `paraguay/`.
+- [x] Nettoyé le 2026-12-18 à 07:51 : dossier au nom littéral `${POLICY_GUIDES_SOURCES}/…/cache-gaceta`
+      créé dans le guide (07:25-07:31). 14 pages déplacées vers le vrai cache. 1 page en double, de même
+      taille que celle du cache, mise à part dans `/tmp/gaceta-litteral/`.
+- [ ] **Règle tant que le socle n'est pas commité** : lancer `reperes-py-gaceta` et `socle-corpus`
+      **avec** `--with-editable ../../socle-socio-fiscal`. Le socle `main` ne développe pas
+      `${POLICY_GUIDES_SOURCES}` dans `corpus.yml` : c'est la cause de l'incident. Point fermé au commit
+      du §3.1 du socle.
+
+## Prestations sociales — rédaction des chapitres (2026-12-18)
+
+- [ ] Clé de citation pour Paraguay TV (27-07-2026, montant 2026 de la pension, pratique « SML jusqu'au 30 juin ») et Agencia IP (25-03-2025, ≈ 197 000 familles Tekoporã) si la revue admet ces relais (bibliographe) ; sinon rester en TODO.
+- [ ] Titre de section « Origins: a pension for older persons in poverty, 2009-2024 » : « in poverty » ne repose que sur l'intitulé NV de la Ley 3728/2009 ; à confirmer à la lecture ou à retitrer (plan).
+- [ ] Decreto 3139/2024 art. 6 (inscription sans paiement automatique) cité d'après la copie MDS : à relire sur la Gaceta n° 265.
+- [ ] Renvoi « Monetary poverty » (volume cadre, arbitrage B) écrit en clair, sans lien : poser le `@sec-…` quand le chapitre existera.
+- [ ] Tableau des montants Tekoporã 2020 → actuel et date d'effet : après le texte du relèvement de 25 % (PREST-TEK-MANUAL).
+- [ ] Plancher de la pension en guaraníes courants et constants, 2024-2026 (SML × 0,25) : figure à construire après la série `py-sml`.

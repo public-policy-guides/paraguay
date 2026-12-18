@@ -1,0 +1,176 @@
+# Universal pension for older persons {#sec-pension-universal}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
+
+## Overview {#sec-pu-vue-ensemble}
+
+The [*pensión universal para las personas adultas mayores*](#g-pension-universal), the universal pension for older persons, is a non-contributory monthly allowance paid by the State to persons over 65 who have no other income from work or from a pension. It is governed by Ley 7322/2024, promulgated and published on [28 October 2024]{.insecable} [@ley7322_2024]. The law entrusts it to the Ministry of Social Development ([MDS](#g-mds)) [@ley7322_2024, art. 2] and opens it to Paraguayans by birth, to naturalised Paraguayans with at least five years of residence and to foreigners with at least thirty years of permanent residence [@ley7322_2024, art. 3]. Its amount, the [*asignación mensual*](#g-asignacion-mensual), may not be lower than 25 % of the legal minimum wage in force, and follows that wage automatically [@ley7322_2024, art. 3]. The pension is financed by a dedicated fund, the Fondo de Pensión Universal, fed by "ingresos genuinos" collected by the tax administration (DNIT) [@ley7322_2024, arts. 7-8].
+
+The word "universal" has a precise legal meaning. The pension is not paid to every person over 65: the law excludes anyone who receives a salary, a retirement or other pension, or who contributes to social security, anyone liable to income tax in any of its forms, and anyone who owns more than thirty head of cattle [@ley7322_2024, art. 12]. And the right opened at 65 does not mean payment at 65: entry into the pension is gradual, from the oldest to the youngest, according to the budget available [@ley7322_2024, art. 6].
+
+{{< include _gen/pu-vue-ensemble-reformes.md >}}
+
+The table has a single line, because the law of [2024](#r-pu-2024) is the only text of the lineage that is read here. It is preceded by a pension for older persons created in [2009](#r-pu-2009) by Ley 3728/2009 and amended four times between 2014 and 2021; these texts are known through their repeal by article 19 of Ley 7322/2024, which lists them, not through their content [@ley7322_2024, art. 19]. They appear, flagged as such, in the register of texts in @sec-pu-reformes, together with the 2024 transfer of the programme to the MDS. The column "what the law seeks" quotes the title of the law; its explanatory memorandum is not identified here.
+
+<!-- TODO (documentaliste) exposé des motifs de la Ley 7322 (Diputados, 2024) et Decreto 2519/2024 (objection partielle de l'Exécutif) : sans eux, « ce que la loi cherche » s'en tient à l'intitulé -->
+
+Four points summarise the pension on 1 January 2026.
+
+- **Two rules drive the cost.** The amount has a floor, 25 % of the legal minimum wage [@ley7322_2024, art. 3], and the number of persons paid grows at a pace set by the budget, with at least 30,000 new beneficiaries a year [@ley7322_2024, arts. 6 and 9].
+- **"Universal" within exclusions.** No salary, no retirement or other pension, no social-security contribution, no income tax, and no more than thirty head of cattle [@ley7322_2024, art. 12]: the pension is the State's allowance for older persons outside both the labour market and the contributory pension schemes.
+- **A large share of the income of the poorest households.** In 2025, income declared under "Adulto Mayor" made up 1.5 % of the total income of households and 5.6 % of the income of the poorest fifth, according to the national household survey (@sec-pu-chiffres-ephc) [@ine_pobreza_monetaria_2025, p. 20].
+- **Cost and number of beneficiaries.** No primary budgetary or administrative series is published in this edition (@sec-pu-chiffres).
+
+The chapter first sets out the antecedents of the pension, from 2009 to 2024 (@sec-pu-mise-en-place), then explains who receives it and how much (@sec-pu-calcul), presents the 2024 law that gave it its present form (@sec-pu-reformes), states the law on 1 January 2026 (@sec-pu-etat-du-droit), describes the earlier access granted to two groups (@sec-pu-acceso-anticipado) and the other entitlements granted from age 65 (@sec-pu-beneficios), and closes on what the pension weighs in household income (@sec-pu-chiffres).
+
+## Origins: a pension for older persons in poverty, 2009-2024 {#sec-pu-mise-en-place}
+
+The universal pension replaces an earlier scheme, the [*pensión alimentaria*](#g-pension-alimentaria) for older persons. What is established of that scheme comes from the 2024 law that ended it. Article 19 of Ley 7322/2024 repeals Ley 3728/2009 and the five laws that had amended it or moved it: Leyes 5371/2014, 5483/2015, 6381/2020, 6795/2021 and 7232/2024 [@ley7322_2024, art. 19]. Article 17 transfers to the new Fondo de Pensión Universal the balances of the former Fondo de Pensión Alimentaria [@ley7322_2024, art. 17]. The earlier pension thus had its own fund, and the 2024 law carries its resources over to the new one.
+
+The content of Ley 3728/2009 — its conditions of entry, its amount and its date of promulgation — is not identified here, nor is that of the amendments of 2014 to 2021. Ley 6381/2020, published in the Gaceta Oficial of 15 January 2020, is known by its title, which states that it "modifica y amplía" Ley 3728/2009 [@ley6381_2020]. The chapter therefore does not describe the pension as it stood before 2024; the register in @sec-pu-reformes lists these texts with that reservation.
+
+<!-- TODO (documentaliste) Ley 3728/2009 (texte, date de promulgation, art. 3) — MEF ou BACN ; l'intitulé (« en situación de pobreza ») et la règle du quart du salaire minimum en 2009 ne sont connus que par un extrait vLex (NV) : rien au premier plan avant lecture -->
+
+<!-- TODO (documentaliste) contenu des Leyes 5371/2014, 5483/2015, 6381/2020 (inscription automatique à 65 ans ?), 6795/2021 -->
+
+In January 2024, the State changed the body in charge of the pension. Ley 7232/2024, published in the Gaceta Oficial of 16 January 2024, transfers the programme of the *pensión alimentaria* for older persons to the Ministry of Social Development [@ley7232_2024]; until then, it was run by the Directorate of Non-Contributory Pensions (Dirección de Pensiones No Contributivas) of the Ministry of Economy and Finance. Its implementing decree, Decreto 1675/2024, was repealed in December 2024 by the decree that regulates the universal pension [@decreto3139_2024, art. 16]. The transfer is known by its title: it changes the body in charge of the programme, not, as far as the texts identified here establish, its rules.
+
+## Who receives the pension, and how much {#sec-pu-calcul}
+
+This section describes the general regime of the universal pension on 1 January 2026: who is entitled to it, who is actually paid, and how much. Persons with a severe disability and members of Indigenous communities may enter earlier and outside the order by age; their regime is described in @sec-pu-acceso-anticipado. The rules set by the law are the following.
+
+{{< include _gen/pu-calcul-tableau-valeurs.md >}}
+
+A person receives the pension at the end of six steps.
+
+1. **Age and nationality or residence.** The person must be over 65 and be Paraguayan by birth, naturalised with at least five years of residence, or a foreigner with at least thirty years of permanent residence [@ley7322_2024, art. 3]. The implementing decree repeats the condition of being "mayor de 65" [@decreto3139_2024, art. 2].
+2. **Exclusions.** The person must not receive any public or private remuneration — salary, retirement pension or other pension — nor contribute to social security; must not be liable to income tax "in any of its forms"; and must not own more than thirty head of cattle [@ley7322_2024, art. 12; @decreto3139_2024, art. 3].
+3. **Registration.** Persons who meet the conditions are entered automatically on a list of potential beneficiaries, which the MDS verifies within sixty days [@ley7322_2024, art. 5]. Being on the list does not mean being paid: the implementing decree specifies that registration does not entail automatic payment [@mds_pension_adultos_mayores, art. 6].
+4. **Gradual incorporation.** Persons on the list enter the pension according to the budget available, from the oldest to the youngest, with a quarterly verification [@ley7322_2024, art. 6]. This [*incorporación gradual*](#g-incorporacion-gradual) has a legal floor: at least 30,000 new beneficiaries a year [@ley7322_2024, art. 9].
+5. **Amount.** The monthly allowance may not be lower than 25 % of the legal minimum wage in force, and is adjusted automatically according to the changes in that wage [@ley7322_2024, art. 3]. It is non-refundable, cannot be assigned and cannot be seized [@ley7322_2024, art. 4].
+6. **Suspension and reinstatement.** The pension may be suspended or withdrawn only for one of the causes of article 12 or on the death of the beneficiary. The official who suspends it without cause is liable to a criminal penalty of up to three years, and the person wrongly excluded is reinstated with the arrears due [@ley7322_2024, arts. 13-15].
+
+<!-- TODO (documentaliste) Decreto 3139/2024 arts. 4-8, 11-12, 14 non relus sur la Gaceta n° 265 : vérifier l'art. 6 (inscription sans paiement automatique), cité ici d'après la copie MDS -->
+
+::: {.callout-note title="Formula: the floor of the universal pension"}
+
+Let $P$ be the monthly allowance of the universal pension and $S$ the legal minimum monthly wage in force. The law sets
+
+$$
+P \geq 0.25 \cdot S
+$$
+
+[@ley7322_2024, art. 3]. On 1 January 2026, the legal minimum wage for "actividades diversas no especificadas" is $S$ = G 2,899,048 a month, in force since 1 July 2025 [@decreto4122_2025, art. 2]; the floor is therefore $0.25 \times 2{,}899{,}048$ = G 724,762 a month. This value is computed here from the amount of the decree; it is not the amount of a text that sets the pension paid. The minimum wage, and with it the floor, changes with each wage decree (@sec-pu-etat-du-droit).
+
+:::
+
+The [legal minimum wage](#g-sml) is set by decree for private-sector workers. The law fixes a floor and an indexation rule, but no text fixing the amount actually paid in guaraníes, nor the date at which a change in the minimum wage passes into the pension, is identified here.
+
+<!-- RECHERCHE PREST-PAM-MONTANT : texte fixant le montant payé de la pension universelle et date de passage d'un nouveau salaire minimum dans la pension (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
+<!-- TODO (documentaliste) pratique administrative : la presse (Paraguay TV, chaîne publique, 27-07-2026) rapporte un montant de G 724 762 en 2026, « 25 % du salaire minimum en vigueur jusqu'au 30 juin » ; règle non écrite dans la loi ni dans le décret (NV comme norme) ; clé de citation absente (bibliographe) ; à ne dire qu'en tant que pratique, après lecture d'une source MDS -->
+
+Three features follow from this chain.
+
+- **65 is the age of the right, not the age of entry.** Because incorporation proceeds from the oldest down and depends on the budget, the age at which a person is actually paid depends on the cohort reached in a given year [@ley7322_2024, arts. 6 and 9]. The cohort reached on 1 January 2026 is not established by the texts identified here.
+- **The amount is a floor indexed on wages.** The law says "no menor al 25 %": the State may pay more, not less, and the floor follows the legal minimum wage, not consumer prices [@ley7322_2024, art. 3].
+- **A complement to contributory pensions.** By excluding anyone who draws a retirement pension or contributes to social security [@ley7322_2024, art. 12], the universal pension covers older persons outside the contributory schemes described in the Pensions volume.
+
+{{< include _gen/pu-calcul-registre.md >}}
+
+<!-- TODO (documentaliste) texte fixant le montant payé (résolution MDS ou planilla) et SML 2024-2025 sur texte (décrets de salaire minimum) : sans eux, aucun montant en guaraníes n'entre au dispositif ni au tableau ; fiche PREST-PAM-MONTANT -->
+
+<!-- TODO (documentaliste) Decreto 3139/2024 arts. 4-8, 11-12, 14 non relus (OCR de la Gaceta n° 265) -->
+
+## The 2024 law: from a pension for the poor to a universal pension {#sec-pu-reformes}
+
+The universal pension dates from the [2024](#r-pu-2024) reform, the only text of the lineage read here. Ley 7322/2024 makes the pension a right of every person over 65 who falls under none of the exclusions of article 12, gives it a fund of its own and sets a minimum pace for bringing new beneficiaries in [@ley7322_2024, arts. 3, 7-9 and 12].
+
+Its passage went through a partial veto. The Chamber of Deputies approved the bill on 7 August 2024 and the Senate passed it on 14 August 2024. By Decreto 2519 of 12 September 2024, the Executive objected to part of it; the objection was accepted, and the part not objected to was passed again by the Senate on 25 September 2024 and by the Chamber of Deputies on 15 October 2024. The law was promulgated and published on [28 October 2024]{.insecable}, in the Gaceta Oficial n° 215 [@ley7322_2024]. Which provisions the Executive objected to is not established by the texts identified here.
+
+<!-- TODO (documentaliste) Decreto 2519/2024 : quelle partie de la loi a été objetée -->
+
+What the law seeks is stated, in its own words, by its title: it "establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión". Beyond the title, its purpose is not stated in the texts identified here, and the economic and political context of its adoption is not documented in this edition.
+
+<!-- TODO (documentaliste) contexte 2024 : sources de l'époque (presse, MDS, MEF) -->
+
+The earlier regime, created in 2009 and repealed by article 19, is not described here (@sec-pu-mise-en-place). What the 2024 law establishes is the following [@ley7322_2024].
+
+- **A right for all older persons under exclusions.** Every Paraguayan over 65, and every foreigner with thirty years of permanent residence, is entitled to the pension, unless one of the exclusions of article 12 applies [@ley7322_2024, arts. 3 and 12].
+- **A floor tied to the minimum wage.** The monthly allowance may not be lower than 25 % of the legal minimum wage and follows it automatically [@ley7322_2024, art. 3].
+- **[A fund of its own](#g-fondo-pension-universal).** The Fondo de Pensión Universal is financed by "ingresos genuinos" of the [DNIT](#g-dnit), is entered in the budget under a dedicated expenditure item and may not be reduced [@ley7322_2024, arts. 7-8].
+- **A minimum pace of incorporation.** At least 30,000 new beneficiaries a year, in order of age [@ley7322_2024, arts. 6 and 9].
+- **Guarantees for the beneficiary.** Suspension only for a cause listed by the law, a criminal penalty for the official who suspends without cause, and reinstatement with arrears [@ley7322_2024, arts. 13-15].
+
+The same law creates two regimes that have their own sections: [earlier access](#r-pu-2024-acceso) at 60 for persons with a severe disability and at 55 for members of Indigenous communities (@sec-pu-acceso-anticipado), and [other entitlements](#r-pu-2024-beneficios) for all persons over 65, such as half fare on public transport (@sec-pu-beneficios). The Fondo de Pensión Universal is taken up in @sec-pu-chiffres.
+
+**Between 2024 and 2026**, the pension has been adjusted by regulation only. Decreto 3139/2024 of 23 December 2024, published in the Gaceta Oficial n° 265 of 26 December 2024, regulates the law and repeals Decreto 1675/2024 [@decreto3139_2024, arts. 2-3 and 16]. No law amending Ley 7322/2024 is identified here; on 1 January 2026, its provisions therefore stand as enacted in 2024. The register below lists the texts date by date.
+
+{{< include _gen/pu-reformes-registre.md >}}
+
+## The universal pension on 1 January 2026 {#sec-pu-etat-du-droit}
+
+On 1 January 2026, the universal pension is governed by Ley 7322/2024 and its implementing decree, Decreto 3139/2024, both unchanged since their publication [@ley7322_2024; @decreto3139_2024]. A person is entitled from 65, or from 60 with a severe disability and from 55 as a member of an Indigenous community, under the exclusions of article 12; the monthly allowance may not be lower than 25 % of the legal minimum wage in force, G 2,899,048 a month on that date [@ley7322_2024, arts. 3 and 12; @decreto4122_2025, art. 2]; and at least 30,000 new beneficiaries must be brought in each year [@ley7322_2024, art. 9].
+
+{{< include _gen/pu-etat-du-droit-etat-du-droit.md >}}
+
+{{< include _gen/pu-etat-du-droit-valeurs.md >}}
+
+From 1 July 2026, the legal minimum wage rises to G 3,044,000 a month [@decreto6225_2026, arts. 1-2]. The law ties the floor of the pension to the minimum wage "vigente" [@ley7322_2024, art. 3]; the date from which the new wage passes into the amount paid is not established by the texts identified here.
+
+The number of persons receiving the pension on 1 January 2026 is not published in this edition: no primary administrative series of the MDS is read here. For the same reason, the number of persons over 65 who are not covered — because they fall under an exclusion or have not yet been incorporated — is not measured.
+
+<!-- TODO (documentaliste) bénéficiaires par mois, MDS primaire (listadoam.mds.gov.py, transparence), 2024-2026 ; les chiffres de presse (356 203 en février 2026, 378 204 annoncés en octobre 2026) ne se publient pas avant ; complément (plus de 65 ans non couverts) avec une population de référence datée -->
+
+## Earlier access: severe disability and Indigenous communities {#sec-pu-acceso-anticipado}
+
+This regime was born of the [2024](#r-pu-2024-acceso) law (@sec-pu-reformes). Two groups enter the universal pension before 65 and outside the order by age: persons with a severe disability, from age 60, and members of Indigenous communities, from age 55 [@ley7322_2024, arts. 3 and 6].
+
+The mechanism rests on a certification and on an exception to the order of incorporation. The severe disability must be established and certified by the SENADIS, the public body that certifies disability [@ley7322_2024, art. 3]. For Indigenous communities, the law grants the pension, in its own words, as "universal" from 55 [@ley7322_2024, art. 3]; the implementing decree requires that the community be registered with the INDI [@decreto3139_2024, art. 2 c]. Both groups are exceptions to the rule by which beneficiaries enter from the oldest to the youngest according to the budget [@ley7322_2024, art. 6]. The other conditions — nationality or residence, exclusions of article 12 — and the amount are those of the general regime (@sec-pu-calcul).
+
+No amendment to these provisions is identified since the law of 2024.
+
+{{< include _gen/pu-acceso-anticipado-registre.md >}}
+
+## Other entitlements from age 65 {#sec-pu-beneficios}
+
+These entitlements were born of the [2024](#r-pu-2024-beneficios) law (@sec-pu-reformes). Article 16 of Ley 7322/2024 grants persons over 65 half fare on public transport and preferential access to cultural and leisure activities [@ley7322_2024, art. 16].
+
+They do not depend on the pension. A person over 65 who draws a contributory pension, and is therefore excluded from the universal pension, still benefits from them [@ley7322_2024, arts. 12 and 16]. The law does not attach a fund or a cost estimate to them, and the number of persons who use them is not measured in this edition.
+
+{{< include _gen/pu-beneficios-registre.md >}}
+
+## Cost, beneficiaries and weight in household income {#sec-pu-chiffres}
+
+Three families of figures could measure the universal pension: the budget, which says what it costs; the administrative records of the MDS, which say how many persons are paid; and the household survey of the National Institute of Statistics (INE), which says what the pension weighs in the income of households. Only the last is published in this edition: income declared under "Adulto Mayor" made up 1.5 % of the total income of households in 2025, and 5.6 % of the income of the poorest fifth [@ine_pobreza_monetaria_2025, p. 20]. These families are not mixed: a survey share is not a budget ratio.
+
+### In the budget {#sec-pu-chiffres-budget}
+
+The cost of the universal pension — the appropriation and execution of the Fondo de Pensión Universal in the general budget — is not published in this edition: no budgetary series of the Ministry of Economy and Finance is read here.
+
+<!-- RECHERCHE PREST-MEF-1 : dépenses de la pension (PAM) et de Tekoporã dans le PGN 2024-2026, famille budgétaire (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
+<!-- TODO (documentaliste) MEF : crédit et exécution du Fondo de Pensión Universal (PGN, IFP), 2024-2026, et série longue de la pension alimentaire 2010-2023 ; fiche PREST-MEF-1 ; puis séries au cache en monnaie courante et constante (déflateur IPC du module unique) -->
+
+### In household income (INE household survey) {#sec-pu-chiffres-ephc}
+
+The figures below come from the annual Permanent Household Survey (EPHC) of the INE, an official statistical survey; they are neither budgetary nor administrative figures. The survey does not cover the whole population: its reference population excludes the departments of Boquerón and Alto Paraguay, Indigenous communities, collective dwellings and live-in domestic employees [@ine_pobreza_monetaria_2025, pp. 15-17]. Its series for 2022-2025 is weighted on the population projections revised after the 2022 census [@ine_pobreza_monetaria_2025, pp. 3-5].
+
+In 2025, the income that households declare under "Adulto Mayor" — the pension for older persons — made up 1.5 % of the total income of households and 5.6 % of the income of the poorest fifth (@tbl-pu-ingreso-ephc) [@ine_pobreza_monetaria_2025, p. 20]. For the poorest households, the pension thus weighs almost four times as much as for households as a whole.
+
+| Income source | All households<br>(% of total income) | Poorest fifth<br>(% of total income) |
+|---|---:|---:|
+| Pension for older persons ("Adulto Mayor") | 1.5 | 5.6 |
+
+: Share of the pension for older persons in household income, Paraguay, 2025 (%) {#tbl-pu-ingreso-ephc .striped}
+
+Source: Instituto Nacional de Estadística, *Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025*, cuadro 4 [@ine_pobreza_monetaria_2025, p. 20].
+
+Note: official statistical survey (EPHC 2025), income declared by households. Reference population: excluding Boquerón, Alto Paraguay, Indigenous communities, collective dwellings and live-in domestic employees. Quintiles of the distribution of household income as defined by the INE.
+
+Monetary poverty, measured by the same survey, is the subject of a chapter of the volume on the framework.
+
+<!-- TODO (données) série py-ine-ingreso-adulto-mayor-part (total, Q1), 2022-2025, si l'INE publie les années antérieures de la nouvelle série -->
+<!-- TODO (documentaliste) quintiles : vérifier dans l'INE (cuadro 4) s'il s'agit de quintiles de revenu par habitant des ménages ; renvoi au chapitre « Monetary poverty » du volume cadre une fois créé (arbitrage B, fiche prestations § 7) -->
+
+## Base législative {.unnumbered}
+
+{{< include _gen/pu-base-legislative.md >}}

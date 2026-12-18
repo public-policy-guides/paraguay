@@ -1,0 +1,192 @@
+# Personal income tax (IRP) {#sec-irp}
+
+<!-- Squelette engendré par socle-squelette depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par socle-engendrer. -->
+
+## Overview {#sec-irp-vue-ensemble}
+
+The personal income tax ([*Impuesto a la Renta Personal*, IRP](#g-irp)) is Paraguay's annual tax on the income of individuals. It falls on residents, on undivided estates and on Paraguayans serving abroad in diplomatic, consular or official missions [@ley6380_2019, arts. 47 and 49], and it is administered by the National Directorate of Tax Revenue ([DNIT](#g-dnit)), created by Ley 7143/2023 to bring together the former tax subsecretariat (SET) and the customs directorate [@ley7143_2023, arts. 1, 5 and 23; @decreto82_2023]. Since 1 January 2020 it has been organised in two categories that are settled separately, with no offsetting from one to the other [@ley6380_2019, arts. 47 and 53]: income from personal services, salaried or not ([*IRP-RSP*](#g-irp-rsp)), and income and gains from capital that do not fall under the dividend tax ([*IRP-RGC*](#g-irp-rgc)). The tax reaches income from work only once a person's gross income of that category exceeds G 80,000,000 in the calendar year [@ley6380_2019, art. 62].
+
+Its history, as far as the texts identified here establish it, comes down to two breaks. In [2012](#r-irp-2012), Ley 4673/2012 rewrote a tax on personal-service income that a law of [2004](#r-irp-2004) had created and that is known only by its title [@ley4673_2012, art. 1]. In [2020](#r-irp-2020), Ley 6380/2019 replaced that tax with the present two-category IRP [@ley6380_2019, arts. 47-70; @decreto2787_2019, art. 1 n° 4].
+
+{{< include _gen/irp-vue-ensemble-reformes.md >}}
+
+The table sets out these two breaks. The creation of the tax in 2004, by Chapter III of Ley 2421/2004, precedes them, but it is not entered as a break: the text of 2004 is not identified here, and the tax is known only through the title that Ley 4673/2012 gives it and through its repeal in 2020 [@ley4673_2012; @ley6380_2019, art. 153]. It appears, flagged as such, in the register of texts in @sec-irp-reformes. For both breaks, the column "what the law seeks" can only quote the title of the law; the explanatory memoranda are not identified here.
+
+Four points summarise the tax on 1 January 2026.
+
+- **A tax on labour income above a high threshold.** The tax on personal-service income is due only from the person whose gross income of that category, counted from 1 January, exceeds G 80,000,000; below that amount, known in administrative usage as the [*monto no alcanzado*](#g-monto-no-alcanzado), the person has formal obligations but pays nothing [@ley6380_2019, arts. 62 and 69].
+- **A short marginal schedule.** Net income is taxed at 8 % up to G 50,000,000, 9 % from G 50,000,001 to G 150,000,000, and 10 % above [@ley6380_2019, art. 69].
+- **Company dividends have left the IRP.** Since 2020, dividends distributed by companies fall under the dividend and profit tax ([*Impuesto a los Dividendos y a las Utilidades*, IDU](#g-idu)); the IRP on capital income reaches only the distributions that escape it [@ley6380_2019, arts. 40-43 and 57].
+- **A small yield.** The IRP brought in PYG 555 billion in 2025, 1.3 % of the taxes collected by the tax administration that year (@sec-irp-rendement) [@mef_ifp_2025, p. 26].
+
+The chapter first traces the origins of the tax, from its creation in 2004 to the regime of 2012 (@sec-irp-mise-en-place), then explains how the tax on personal-service income is calculated (@sec-irp-calcul), presents the 2020 reform that gave the tax its present form (@sec-irp-reformes), states the law on 1 January 2026 (@sec-irp-etat-du-droit), describes the separate category of capital income and gains (@sec-irp-rgc), and closes on revenue (@sec-irp-rendement).
+
+<!-- TODO (documentaliste) ce que la Ley 6380 cherche : son intitulé (« modernización y simplificación ») est V ; l'exposé des motifs (Mensaje n° 188 du 9-05-2019, SILpy) est NV — à lire pour la colonne « ce que la loi cherche » au-delà de l'intitulé -->
+
+## Origins: the personal-service income tax, 2004-2019 {#sec-irp-mise-en-place}
+
+Before 2020, Paraguay's tax system rested on Ley 125/1991, the "Nuevo Régimen Tributario", whose Books I, III and IV the 2019 reform repealed [@ley6380_2019, art. 153; @ley125_1991]. That system taxed business income: the 2012 regime refers to dividends distributed by entities subject to the business income taxes IRACIS and IMAGRO [@ley4673_2012, art. 1 (new art. 10 of Ley 2421)]. Whether it also reached the wages and fees of individuals is not established by the texts identified here.
+
+<!-- TODO (documentaliste) : Ley 125/1991, livre I — confirmer l'absence d'impôt personnel sur le salaire avant 2004 ; fiche de recherche à ouvrir (aucune fiche FR-IRP ne couvre cet objet). -->
+
+A tax on personal income first appears in Ley 2421/2004, whose Chapter III bears the heading "De la creación del Impuesto a la Renta del Servicio de Carácter Personal" — the [*Impuesto a la Renta del Servicio de Carácter Personal*](#g-renta-servicio-personal), a tax on income from personal services [@ley2421_2004; @ley4673_2012]. The chapter was repealed with effect from 2020 [@ley6380_2019, art. 153]. Its original content, and the date from which the tax of 2004 was actually levied, are not identified here; the chapter therefore describes the tax only in the form that Ley 4673/2012 gave it. An intermediate amendment, Ley 4064/2010, was itself repealed by the 2012 law [@ley4673_2012, art. 4].
+
+<!-- TODO (documentaliste) : texte original du chapitre III de la Ley 2421/2004, date d'application, contenu de la Ley 4064/2010 ; fiche de recherche à ouvrir (aucune fiche FR-IRP ne couvre cet objet). -->
+
+Ley 4673/2012, passed by the Chamber of Deputies on 3 May 2012 and by the Senate on 5 July 2012, promulgated and published on [23 July 2012]{.insecable}, rewrote the whole chapter as new articles 10 to 19 of Ley 2421/2004 [@ley4673_2012, art. 1]. Its title states its aim in its own words: it "modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio de Carácter Personal".
+
+The tax of [2012](#r-irp-2012) was already a broad personal income tax. It reached the Paraguayan-source income of individuals and of simple partnerships (*sociedades simples*) from personal services, but also 50 % of the dividends paid by entities subject to IRACIS or IMAGRO, capital gains on the occasional sale of real property, on the assignment of rights, securities and shares, interest and commissions, and any other income above 30 minimum monthly wages [@ley4673_2012, art. 1 (new art. 10)]. From gross income, the taxpayer deducted contributions to the social-security institute (IPS) or to pension funds, donations, the expenses of the activity, and personal and family expenses — food, education, health, clothing, housing and leisure, the latter only when spent in Paraguay; a person who did not contribute to a pension scheme could also deduct up to 15 % of gross income placed in long-term savings [@ley4673_2012, art. 1 (new art. 13)]. Retirement pensions were exempt provided the compulsory contributions had been paid [@ley4673_2012, art. 1 (new art. 15)].
+
+The threshold took the form of a [*rango no incidido*](#g-rango-no-incidido), an untaxed range expressed by the law itself in minimum monthly wages: ten minimum wages a month (120 a year) in the first year, falling by one minimum wage each year down to three (36 a year), with indexation on consumer prices should wages be liberalised [@ley4673_2012, art. 1 (new art. 15.2)]. The rate was 10 % for a person whose income exceeded ten minimum monthly wages and 8 % otherwise [@ley4673_2012, art. 1 (new art. 16.3)]. Persons not domiciled in Paraguay paid 20 % on 50 % of their income [@ley4673_2012, art. 1 (new art. 17)].
+
+The law left the date of entry into force to the Executive, which was to set it within 90 days, under article 38 of Ley 2421/2004 in its 2012 wording [@ley4673_2012]. The implementing decree and the date from which the tax of 2012 was actually levied are not identified here; the register in @sec-irp-reformes lists the texts of 2012-2019 with that reservation.
+
+<!-- TODO (rédacteur) rien de replié ici : les textes 2004-2019 sont au registre de la section des réformes (renvoi), un fait raconté une fois -->
+
+<!-- TODO (documentaliste) texte original du chapitre III de la Ley 2421/2004 et sa date de promulgation (bacn) -->
+
+<!-- TODO (documentaliste) Decreto 9371/2012 et le texte fixant l'entrée en vigueur (1-08-2012 selon une source secondaire) -->
+
+<!-- TODO (documentaliste) Ley 4064/2010 (contenu) et Decreto 6560/2016 ; seuils annuels 2012-2017 en guaraníes (SET, primaire) -->
+
+<!-- TODO (documentaliste) Ley 125/1991 : confirmer l'absence d'impôt personnel sur le salaire (livre I) -->
+
+## How the tax on personal-service income is calculated {#sec-irp-calcul}
+
+This section describes the category that carries the lineage of the tax since 2012: the IRP on personal-service income ([*IRP-RSP*](#g-irp-rsp)), as it stands on 1 January 2026. The chain runs from gross income [@ley6380_2019, art. 63] to the threshold [@ley6380_2019, art. 62], deductible expenditure [@ley6380_2019, arts. 64-68] and the marginal schedule [@ley6380_2019, art. 69], and ends with an annual return [@decreto3184_2019, Anexo art. 61]. The category of capital income and gains is settled separately and has its own section (@sec-irp-rgc). The schedule is the following.
+
+{{< include _gen/irp-calcul-tableau-valeurs.md >}}
+
+The tax due results from six steps.
+
+1. **Scope.** The category covers Paraguayan-source income from personal work, professional or not, salaried or not, in six groups: the income of independent workers; wages, bonuses and travel allowances not supported by receipts; the pay of crews; the fees of directors and board members; the incentive retirement schemes of public servants; and any other remuneration [@ley6380_2019, art. 62].
+2. **Gross income.** Gross income excludes the worker's own contributions to a pension or social-security scheme and the benefits that the employer pays directly to medical providers [@ley6380_2019, art. 63], including medical insurance paid by the employer [@decreto3184_2019, Anexo art. 53]. Vouchers, food cards and school fees paid by the employer, by contrast, are taxable income [@decreto3184_2019, Anexo art. 54]. For an employee of the private sector, the excluded contribution is the 9 % of wages paid to the social-security institute (IPS) [@ley98_1992, art. 2]. The [*aguinaldo*](#g-aguinaldo), the thirteenth-month pay of the Labour Code, is exempt [@ley6380_2019, art. 56 n° 5].
+3. **Threshold.** A person becomes liable when gross income of the category, counted from 1 January, exceeds G 80,000,000. In that first year, the tax falls on the whole gross income of the year, but only the deductible expenditure incurred from the day after the threshold is crossed may be subtracted; in the following years, the whole calendar year counts [@ley6380_2019, art. 62]. The person must register within 30 working days [@decreto3184_2019, Anexo art. 60], and the obligation to file ends after two consecutive years below the threshold [@decreto3184_2019, Anexo art. 62]. Because the threshold counts *taxable* gross income [@ley6380_2019, art. 62] and the worker's contribution is excluded from it [@ley6380_2019, art. 63], an employee who pays the 9 % IPS contribution crosses it only when wages exceed about G 87.9 million a year (G 80,000,000 / 0.91 = G 87,912,088). No text identified here states this explicitly: it is the reading of articles 62 and 63 adopted in this guide.
+4. **Net income.** Net income is gross income minus the expenses of the activity and the personal expenses of the taxpayer and of the [*familiares a cargo*](#g-familiares-a-cargo), the dependants listed by the law [@ley6380_2019, arts. 64-66]. Expenses must be documented, real and at market prices; health and education count whether incurred in Paraguay or abroad, other personal expenses only in Paraguay. The employer's social-security contribution is deductible [@ley6380_2019, art. 64 n° 5]; the provision names only the employer's contribution (and, for independent workers, contributions to a private scheme approved by law), so the worker's own contribution is not a deduction at this step but an exclusion from gross income (step 2); and donations are deductible up to 5 % of taxable gross income [@decreto3184_2019, Anexo art. 57]. The detailed list — vehicle, dwelling, dependants, items deductible only on sale, non-deductible items — is given in the folded register at the end of the section.
+5. **Schedule.** Net income is taxed at 8 % up to G 50,000,000, 9 % on the slice from G 50,000,001 to G 150,000,000 and 10 % above (@tbl-irp-bareme) [@ley6380_2019, art. 69].
+6. **Return and payment.** The tax year is the calendar year; income counts when received, expenditure when actually made [@ley6380_2019, art. 52]. The return is filed and the tax paid in the third month after the end of the year [@decreto3184_2019, Anexo art. 61]. The law does not organise a general withholding on wages: it allows the tax administration to designate withholding agents [@ley6380_2019, art. 54]. A special regime applies to diplomatic and military personnel abroad, taxed by a single and final withholding on a presumed base [@decreto3184_2019, Anexo arts. 63-64].
+
+<!-- TODO (documentaliste) : R.G. 69/2020 — désignation éventuelle d'agents de retenue sur salaires ; ne rien affirmer sur la pratique avant lecture. -->
+
+::: {.callout-note title="Formula: the tax on personal-service income"}
+
+Let $B$ be the gross income of the category in the calendar year, $D$ the deductible expenditure, $R = B - D$ the net income, $M$ the threshold (*monto no alcanzado*), $s_k$ the lower bound of bracket $k$ and $t_k$ its rate, with $s_0 = 0$ and $s_3 = +\infty$. The tax $T$ is
+
+$$
+T = \begin{cases}
+\displaystyle\sum_{k=0}^{2} t_k \cdot \max\bigl(0,\ \min(R, s_{k+1}) - s_k\bigr) & \text{if } B > M,\\
+0 & \text{otherwise.}
+\end{cases}
+$$
+
+Values on 1 January 2020: $M$ = G 80,000,000 [@ley6380_2019, art. 62]; $s_1$ = G 50,000,000, $s_2$ = G 150,000,000; $t_0$ = 8 %, $t_1$ = 9 %, $t_2$ = 10 % [@ley6380_2019, art. 69]. In the first year of liability, $D$ counts only expenditure made from the day after $B$ exceeds $M$ [@ley6380_2019, art. 62]. These values are unchanged on 1 January 2026 (@sec-irp-etat-du-droit).
+
+:::
+
+Four features follow from this chain.
+
+- **The threshold applies to gross income, the schedule to net income.** A person with gross income just above G 80,000,000 may thus owe tax on a net income well below that amount [@ley6380_2019, arts. 62 and 69].
+- **Amounts are fixed in current guaraníes.** The threshold, the brackets and the income limit for dependants may be updated by the Executive on the consumer price index once the cumulative change exceeds 10 %, the updated amounts being published before the end of January [@ley6380_2019, art. 139].
+- **Each spouse is taxed separately.** In a marital partnership (*sociedad conyugal*), each spouse is a taxpayer in his or her own right and declares 100 % of the income from his or her own work and own property, and of the income from community property of which he or she is the holder; income from property held in co-ownership is shared in proportion to each one's part [@ley6380_2019, art. 51].
+- **Losses are not carried forward**, except those arising from the purchase of a dwelling, which may be offset up to 20 % of net income over five years [@ley6380_2019, arts. 64 and 66].
+
+{{< include _gen/irp-calcul-registre.md >}}
+
+<!-- TODO (documentaliste) R.G. 69/2020 : retenues sur salaires éventuelles, retraites contributives (IPS) imposables ou non (art. 56 n° 8 ne vise que les pensions « graciables o no contributivas »), plafonds et formulaires — rien de cela au premier plan avant lecture -->
+
+<!-- TODO (rédacteur) le barème est un tableau court non replié ; la liste des dépenses (arts. 64-68) va dans le registre replié -->
+
+## The 2020 reform: one personal income tax, two categories {#sec-irp-reformes}
+
+The present tax dates from the [2020](#r-irp-2020) reform, the only rewriting of the IRP since the regime of 2012. Ley 6380/2019, "De modernización y simplificación del sistema tributario nacional", was passed by the Chamber of Deputies on 10 July 2019 and by the Senate on 12 September 2019, and promulgated and published on [25 September 2019]{.insecable} [@ley6380_2019]. Its Book I, Title III (arts. 47-70) re-enacts the personal income tax. The law left the date of entry into force to the Executive, within 90 days of promulgation [@ley6380_2019, art. 154]; Decreto 2787/2019 of 31 October 2019 set it at [1 January 2020]{.insecable} for the IRP [@decreto2787_2019, art. 1 n° 4]. Article 153 of the 2019 law repealed Chapters III and IV of Ley 2421/2004 and articles 1 and 2 of Ley 4673/2012 [@ley6380_2019, art. 153].
+
+What the law seeks is stated, in its own words, by its title: the "modernisation and simplification of the national tax system". Beyond the title, its purpose for the IRP is not stated in the texts identified here, and the economic and political context of its adoption is not documented in this edition.
+
+Compared with the regime of 2012, the reform changes five things [@ley4673_2012, art. 1; @ley6380_2019].
+
+- **Threshold.** The untaxed range expressed in minimum monthly wages, falling from ten to three, gives way to a fixed threshold of G 80,000,000 of gross income a year [@ley6380_2019, art. 62].
+- **Rates.** The rate of 8 % or 10 %, depending on whether income exceeded ten minimum monthly wages, gives way to a marginal schedule of 8, 9 and 10 % by slices of net income [@ley6380_2019, art. 69].
+- **Dividends.** The 50 % of dividends from IRACIS and IMAGRO entities that entered the base of the personal tax leave it: company dividends now fall under the IDU [@ley6380_2019, arts. 40-43].
+- **Deductions.** Personal and family expenses remain deductible, but the law now lists them, with limits — one vehicle every three years, one dwelling every five years [@ley6380_2019, arts. 64-66].
+- **Pensions.** The exemption of retirement pensions on condition that contributions had been paid gives way to an exemption of pensions "graciables o no contributivas" [@ley6380_2019, art. 56 n° 8].
+
+The same text creates, or moves, three things. It creates a separate category for capital income and gains, the [IRP-RGC](#r-irp-2020-rgc) [@ley6380_2019, arts. 57-61], described in @sec-irp-rgc. It creates the dividend tax, the IDU [@ley6380_2019, arts. 40-46], which will have its own chapter. And it carries taxpayers over: the persons liable to the former tax became liable to the new IRP automatically, while those who received only dividends, now subject to the IDU, ceased to be liable [@decreto3184_2019, art. 3].
+
+**Between 2020 and 2026**, the tax has been adjusted by regulation only: Decreto 3184/2019 of 30 December 2019 regulates both categories [@decreto3184_2019]; Resolución General N° 69/2020 of the tax administration, of 5 November 2020, regulates the IRP and approves the return forms [@rg69_2020, art. 1]; Decreto 3667/2020 postponed the withholding on game winnings from 30 June 2020 to 1 January 2021 [@decreto3667_2020, art. 1]. No law amending articles 47 to 70 of Ley 6380/2019, and no decree updating the amounts under article 139, is identified here; on 1 January 2026, the legislative provisions of the IRP therefore stand as enacted in 2019. The register below lists these texts date by date.
+
+<!-- RECHERCHE FR-IRP-02 : lois 2020-2025 modifiant les arts. 47-70 de la Ley 6380/2019 (voir docs/notes/fiscalite-irp-note.md, § 11) -->
+<!-- RECHERCHE FR-IRP-01 : décrets modifiant l'Anexo du Decreto 3184/2019 (voir docs/notes/fiscalite-irp-note.md, § 11) -->
+
+{{< include _gen/irp-reformes-registre.md >}}
+
+<!-- TODO (documentaliste) exposé des motifs de la Ley 6380 (Mensaje n° 188) et sources de l'époque (presse, FMI) pour le contexte -->
+
+<!-- TODO (documentaliste) numéros et dates des décrets modifiant l'Anexo du Decreto 3184 (arts. 9, 31, 40, 54 ; 16 et 50), page IRP/Decretos de la DNIT -->
+
+## The IRP on 1 January 2026 {#sec-irp-etat-du-droit}
+
+On 1 January 2026, the IRP is the tax enacted in 2019 and in force since 1 January 2020. The threshold of the tax on personal-service income is G 80,000,000 of gross income a year [@ley6380_2019, art. 62]; the schedule taxes net income at 8 % up to G 50,000,000, 9 % up to G 150,000,000 and 10 % above [@ley6380_2019, art. 69]; capital income and gains are taxed at 8 % [@ley6380_2019, art. 60]. These amounts have not changed in current guaraníes since 2020: no decree updating them under article 139 is identified here. Their value in constant guaraníes is not computed in this edition.
+
+<!-- RECHERCHE FR-IRP-03 : décret d'actualisation des montants (art. 139 : G 80 M, 50 M, 150 M, 30 M) (voir docs/notes/fiscalite-irp-note.md, § 11) -->
+<!-- TODO (données) : seuil et tranches en guaraníes constants (déflateur IPC, module unique du dépôt), 2020-2025. -->
+
+{{< include _gen/irp-etat-du-droit-etat-du-droit.md >}}
+
+{{< include _gen/irp-etat-du-droit-valeurs.md >}}
+
+The main exemptions, common to both categories, are set out in article 56 of Ley 6380/2019. They cover the *aguinaldo* [@ley6380_2019, art. 56 n° 5]; severance pay up to the legal minimum, the excess, voluntary-retirement payments and the benefits of collective agreements remaining taxable [@ley6380_2019, art. 56 n° 6; @decreto3184_2019, Anexo art. 9]; retirement and other pensions that are "graciables o no contributivas" [@ley6380_2019, art. 56 n° 8]; interest paid by banks and by savings cooperatives [@ley6380_2019, art. 56 n° 12]; interest on public debt issued by the Treasury or by municipalities; the proceeds of regulated stock-market products; gains on expropriation; exchange-rate differences; the pay of foreign diplomats, subject to reciprocity; lottery prizes below G 500,000; scholarships abroad; and sales of movable goods up to a cumulative G 20,000,000 a year [@ley6380_2019, art. 56].
+
+The law does not name contributory retirement pensions, such as those paid by the social-security institute; their treatment is not established by the texts identified here.
+
+<!-- TODO (documentaliste) : régime des retraites contributives (IPS) — lire la R.G. 69/2020 et le Decreto 3184 Anexo art. 10. -->
+
+The number of persons liable to the IRP is not measured in this edition: no primary series of taxpayers or returns is published here.
+
+The threshold can be set against the legal minimum wage for "actividades diversas no especificadas". On 1 January 2026, that wage is G 2,899,048 a month, in force since 1 July 2025 [@decreto4122_2025, art. 2]: the threshold of G 80,000,000 is then worth 27.6 monthly minimum wages, or 2.3 years of minimum-wage earnings. From 1 July 2026, the minimum wage rises by 5 % to G 3,044,000 [@decreto6225_2026, arts. 1-2], and the unchanged threshold falls to 26.3 monthly minimum wages. These ratios are computed here from the amounts of the decrees.
+
+<!-- TODO (documentaliste) : salaire minimum légal 2020-2024 (décrets de fixation) pour suivre le seuil en salaires minimums sur toute la période. -->
+
+<!-- TODO (documentaliste) nombre de contribuables et de déclarations IRP (DNIT, primaire), 2020-2025 -->
+
+<!-- TODO (documentaliste) décret d'actualisation art. 139 (G 80 M, 50 M, 150 M, 30 M) — fiche FR-IRP-03 à lancer -->
+
+## The IRP on capital income and gains (IRP-RGC) {#sec-irp-rgc}
+
+The IRP on capital income and gains ([*IRP-RGC*](#g-irp-rgc)) was born of the [2020](#r-irp-2020-rgc) reform (@sec-irp-reformes). It taxes at a flat 8 % [@ley6380_2019, art. 60] eleven types of capital income and gains [@ley6380_2019, art. 57], usually on presumed bases [@ley6380_2019, art. 59], and often by a single and final payment [@ley6380_2019, art. 61]. It reaches dividends only when they escape the dividend tax.
+
+Its scope covers dividends not subject to the IDU — in practice those of simple partnerships, cooperatives and mutuals [@decreto3184_2019, Anexo art. 2]; interest and returns on capital; the income of transparent legal structures; royalties; gains on the assignment of rights, shares and holdings; gains on the sale or the letting of real property; gains on movable goods; lottery prizes; free additions to wealth; redemptions of shares above the capital contributed; and any unexplained increase in wealth [@ley6380_2019, art. 57].
+
+The base is presumed for the most common operations [@ley6380_2019, art. 59]. On the sale of real property, movable goods, shares or holdings, or the assignment of rights, the taxable gain is the lesser of 30 % of the sale price and the actual gain — price minus purchase cost and expenses — where the latter is supported by documents. On rents, the taxpayer chooses between 50 % of the rent received and the rent net of documented property tax, maintenance and management costs. Royalties, interest and dividends not subject to the IDU are taxed on their full amount. Sales of movable goods are exempt up to a cumulative G 20,000,000 a year [@ley6380_2019, art. 56 n° 3].
+
+Lottery prizes, the sale of real property and royalties are taxed by withholding or collection at source as a [*pago único y definitivo*](#g-pago-unico-definitivo), a single and final payment that discharges the tax [@ley6380_2019, art. 61; @decreto3184_2019, Anexo arts. 47-48]. Other capital income is declared in an annual return, filed in the third month after the end of the year [@decreto3184_2019, Anexo art. 41].
+
+The boundary with the dividend tax is drawn by articles 40 to 43 of Ley 6380/2019: the IDU taxes dividends at 8 % when the beneficiary is resident and 15 % when not [@ley6380_2019, art. 43], and for a resident individual it is a single and final payment [@ley6380_2019, art. 41]. Cooperatives, mutuals and *maquila* companies are outside the IDU [@ley6380_2019, art. 40]; the distributions of simple partnerships, cooperatives and mutuals therefore fall under the IRP-RGC [@decreto3184_2019, Anexo art. 2]. The IDU will be described in its own chapter.
+
+No amendment to articles 57 to 61 is identified since their entry into force on 1 January 2020.
+
+{{< include _gen/irp-rgc-registre.md >}}
+
+<!-- TODO (documentaliste) délai de 30 jours ouvrables (Anexo art. 44 ?) et R.G. 69 pour les loyers (Anexo art. 3) -->
+
+## Revenue {#sec-irp-rendement}
+
+The figures below are budgetary figures, taken from the same table of the Ministry of Economy and Finance as those of the IVA (@sec-iva-rendement). The IRP is a small tax: over 2022-2025 it brought in between 1.3 % and 1.4 % of the taxes collected by the tax administration, and its yield rose from PYG 433 billion in 2022 to PYG 555 billion in 2025, in current guaraníes (@tbl-irp-recaudacion-ifp). In 2025 the IVA brought in about 39 times as much.
+
+| Year | IRP<br>(PYG billion, current) | Total taxes collected<br>(PYG billion, current) | Share of the IRP<br>(%) |
+|---|---:|---:|---:|
+| 2022 | 433 | 29,976 | 1.4 |
+| 2023 | 455 | 31,723 | 1.4 |
+| 2024 | 504 | 38,273 | 1.3 |
+| 2025 | 555 | 41,483 | 1.3 |
+
+: IRP collected and its share of the taxes collected by the tax administration, Paraguay, 2022-2025 (PYG billion, current, and %) {#tbl-irp-recaudacion-ifp .striped}
+
+Source: Ministerio de Economía y Finanzas, *Informe de las Finanzas Públicas*, table “Ingresos tributarios directos e indirectos conforme a clasificación de la DNIT” (Tabla 2), line “Impuesto a la renta personal”: 2022-2023 [@mef_ifp_2024, p. 22]; 2024-2025 [@mef_ifp_2025, p. 26].
+
+Note: budgetary family. Scope: as for the IVA (@tbl-iva-recaudacion-ifp). The table gives a single line for the IRP and does not separate income from personal services from income and gains from capital; dividends taxed under the IDU are on a separate line. The share is the ratio of the two published amounts. Amounts in current guaraníes.
+
+<!-- TODO (données) séries py-dnit-irp et py-dnit-impuestos-total au cache ; série longue (IFP antérieurs) ; guaraníes constants (déflateur IPC, module unique du dépôt) -->
+
+## Base législative {.unnumbered}
+
+{{< include _gen/irp-base-legislative.md >}}

@@ -1,0 +1,48 @@
+# Généré par ppg-structure (socle.structure) — ne pas éditer à la main.
+project:
+  type: book
+  output-dir: _site
+lang: en
+book:
+  title: Pensions
+  repo-url: https://github.com/public-policy-guides/paraguay
+  repo-actions:
+  - issue
+  page-footer:
+    center: '[Public Policy Guide — Paraguay](../index.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en)
+      · [All countries](https://public-policy-guides.github.io/)'
+  chapters:
+  - index.qmd
+  - _ips.qmd
+  - _caja_fiscal.qmd
+  appendices:
+  - _glossaire.qmd
+bibliography:
+- references.json
+- ../references.json
+csl: _socle_guide-en.csl
+format:
+  html:
+    theme:
+    - cosmo
+    - _socle_theme.scss
+    include-after-body:
+    - _glossaire.infobulles.html
+    - _socle_infobulles.html
+    include-before-body:
+    - _socle_fil.html
+    fig-cap-location: top
+    tbl-cap-location: top
+    number-depth: 4
+    toc: true
+    toc-depth: 4
+crossref:
+  fig-title: Figure
+  tbl-title: Table
+  fig-prefix: figure
+  tbl-prefix: table
+  title-delim:  —
+execute:
+  echo: false
+  warning: false
+  freeze: auto

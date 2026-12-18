@@ -1,0 +1,17 @@
+```{=comment}
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
+```
+
+- Ley N° 3728/2009 que establece el derecho a la pensión alimentaria para las personas adultas mayores en situación de pobreza, texto no leído (MEF, BACN); fecha de promulgación no establecida
+- Ley N° 5371/2014 que modifica el artículo 3 de la Ley N° 3728/2009, texto no leído
+- Ley N° 5483/2015 que modifica el artículo 8 de la Ley N° 3728/2009, texto no leído
+- Ley N° 6381/2020 que modifica y amplía la Ley N° 3728/2009, art. 3 (inscripción automática a los 65 años, según extracto) [@ley6381_2020]
+- Ley N° 6795/2021 (condiciones de suspensión y exclusión), texto no leído
+- Ley N° 7232/2024 que transfiere el programa de pensión alimentaria para adultos mayores al Ministerio de Desarrollo Social, texto no leído [@ley7232_2024]
+- Decreto N° 1675/2024 reglamentario de la Ley N° 7232/2024, texto no leído; derogado por el Decreto N° 3139/2024 (art. 16) (Gaceta Oficial N° 92 del 13-05-2024)
+- Ley N° 7322/2024 que establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión, arts. 3-19 [@ley7322_2024]
+- Decreto N° 2519/2024 por el cual el Poder Ejecutivo observa parcialmente el proyecto de ley que establece la pensión universal, contenido no leído; la parte observada no está establecida
+- Decreto N° 3139/2024 por el cual se reglamenta la Ley N° 7322/2024, arts. 2-3, 9-10, 13, 15-16 (OCR); arts. 4-8, 11-12, 14 no releídos (Gaceta Oficial N° 265 del 26-12-2024)
+- Ley N° 7322/2024 que establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión, arts. 3 y 6 [@ley7322_2024]
+- Decreto N° 3139/2024 por el cual se reglamenta la Ley N° 7322/2024, art. 2 c (comunidad indígena inscrita en el INDI) (Gaceta Oficial N° 265 del 26-12-2024)
+- Ley N° 7322/2024 que establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión, art. 16 [@ley7322_2024]

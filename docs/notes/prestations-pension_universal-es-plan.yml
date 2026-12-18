@@ -1,0 +1,253 @@
+# Variante es (engendrée de prestations-pension_universal-plan.yml : chemin site/es, légendes des blocs en
+# espagnol ; le reste du plan suit la version en — la tenir à jour avec elle).
+# Plan de l'architecte — « Universal pension for older persons » (site/es/prestations_sociales/_pension_universal.qmd).
+# Fiche : docs/notes/prestations-plan.md. Matière : docs/notes/prestations-note.md (V / V-off / NV).
+# Seuls les faits V entrent au premier plan ; V-off et V-secondaire sont dits comme tels ; le NV
+# reste en TODO ou au backlog. Le dispositif dispositifs/pension_universal.yml n'existe pas
+# encore : à créer d'après la fiche (§ 4 : étapes, ids, régimes, paramètres) avant socle-squelette.
+# Régimes : « general » ; « acceso_anticipado » (60 ans handicap sévère, 55 ans communautés
+# indigènes) ; « beneficios » (art. 16).
+chapitre:
+  titre: Universal pension for older persons
+  ancre: sec-pension-universal
+  prefixe: pu
+dispositif: dispositifs/pension_universal.yml
+qmd: site/es/prestations_sociales/_pension_universal.qmd
+date_etat: '2026-01-01'
+sections:
+- id: vue-ensemble
+  type: en_bref
+  titre: Overview
+  etablit: >-
+    la pension universelle est une allocation mensuelle non contributive, versée par le Ministerio
+    de Desarrollo Social aux personnes de plus de 65 ans qui n'ont ni rémunération, ni retraite, ni
+    pension, ne paient pas l'impôt sur le revenu et ne possèdent pas plus de 30 têtes de bétail
+    (Ley 7322/2024, arts. 3 et 12) ; son montant ne peut être inférieur à 25 % du salaire minimum
+    légal (art. 3) ; le droit est ouvert à 65 ans, mais l'incorporation est graduelle selon le
+    budget, du plus âgé au plus jeune (art. 6)
+  prose:
+  - >-
+    l'essentiel en une phrase : pension mensuelle non contributive (#g-pension-universal), pour qui
+    (plus de 65 ans, conditions de nationalité ou de résidence, art. 3), financée par un fonds
+    propre alimenté par des recettes de la DNIT (arts. 7-8), versée par le MDS (art. 2) ; termes
+    espagnols conservés avec infobulle (« personas adultas mayores », « pensión universal »)
+  - >-
+    tableau « loi fondatrice et principales étapes » (r. 15 : une seule rupture lue) : Ley 7322/2024
+    (promulgation et publication 28-10-2024, Gaceta n° 215), puis Decreto 3139/2024 (règlement) ;
+    la lignée 2009-2024 (Ley 3728/2009 et ses modifications, Ley 7232/2024) y figure en lignes
+    signalées « text not yet read », sans colonne « ce que la loi cherche »
+  - >-
+    deux à quatre points, l'économique d'abord : (1) ce qui commande la dépense, ce sont deux
+    règles, le plancher de 25 % du salaire minimum (art. 3) et le rythme d'incorporation fixé par
+    le budget avec au moins 30 000 nouveaux bénéficiaires par an (arts. 6 et 9) ; (2) « universal »
+    se lit avec les exclusions de l'art. 12 : ni salaire, ni retraite ou pension, ni cotisant à la
+    sécurité sociale, ni contribuable à l'impôt sur le revenu ; (3) poids dans le revenu des ménages
+    les plus pauvres : 5,6 % du revenu du premier quintile (INE, EPHC 2025, cuadro 4, V ; famille
+    « étude statistique », renvoi à la section des chiffres) ; (4) coût budgétaire et nombre de
+    bénéficiaires : pas encore de source primaire (TODO, renvoi)
+  - plan du chapitre en une phrase
+  todo:
+  - >-
+    (documentaliste) exposé des motifs de la Ley 7322 (Diputados, 2024) et Decreto 2519/2024
+    (objection partielle de l'Exécutif) : sans eux, « ce que la loi cherche » s'en tient à
+    l'intitulé
+  blocs:
+  - type: reformes
+    legende: 'Pensión alimentaria para adultos mayores: ley fundacional y principales etapas, 2024'
+- id: mise-en-place
+  type: mise_en_place
+  titre: 'Origins: a pension for older persons in poverty, 2009-2024'
+  etablit: >-
+    l'antécédent : une pension alimentaire pour les personnes âgées en situation de pauvreté
+    (Ley 3728/2009), modifiée de 2014 à 2021 et confiée au MDS en janvier 2024 ; aucun de ces
+    textes n'est lu : la section dit ce qui est établi (leur existence, leur abrogation par
+    l'art. 19 de la Ley 7322) et ne raconte pas leur contenu
+  prose:
+  - >-
+    l'antécédent dit par ce qui est lu : l'art. 19 de la Ley 7322/2024 abroge les Leyes 3728/2009,
+    5371/2014, 5483/2015, 6381/2020, 6795/2021 et 7232/2024, et l'art. 17 fait passer les reliquats
+    du Fondo de Pensión Alimentaria (#g-pension-alimentaria) au nouveau fonds ; l'intitulé de la
+    Ley 3728 (pension « alimentaria » des personnes âgées « en situación de pobreza ») est NV
+    (extrait vLex) : à n'écrire qu'après lecture, ancre RECHERCHE
+  - >-
+    le changement de gestionnaire : Ley 7232/2024 (Gaceta n° 11, 16-01-2024), connue par son
+    intitulé : transfert du programme de la Dirección de Pensiones No Contributivas du ministère de
+    l'Économie au MDS ; Decreto 1675/2024, son règlement, abrogé par le Decreto 3139 (art. 16)
+  - >-
+    pas de montants ni de bénéficiaires d'avant 2024 dans la prose (MICROPAR seul) ; pas de règle
+    « quart du salaire minimum » attribuée à 2009 avant lecture
+  todo:
+  - (documentaliste) Ley 3728/2009 (texte, date de promulgation, art. 3) — MEF ou BACN
+  - (documentaliste) contenu des Leyes 5371/2014, 5483/2015, 6381/2020 (inscription automatique à 65 ans ?), 6795/2021
+  - '(rédacteur) rien de replié ici : les textes 2009-2024 sont au registre de la section des réformes (renvoi)'
+- id: calcul
+  type: calcul
+  titre: Who receives the pension, and how much
+  etablit: >-
+    les conditions et le montant au 1-1-2026 : âge, nationalité ou résidence (art. 3) ; exclusions
+    (art. 12) ; montant plancher de 25 % du salaire minimum légal en vigueur, réajusté
+    automatiquement (art. 3) ; incorporation sur liste, vérification en 60 jours, sans paiement
+    automatique (art. 5 ; Decreto 3139 art. 6) ; ordre d'entrée par âge décroissant (art. 6)
+  prose:
+  - 'objet : qui a droit, qui est payé et combien ; l''accès anticipé (60 et 55 ans) a sa section (renvoi)'
+  - >-
+    la chaîne en étapes numérotées, chacune avec son article : (1) âge et nationalité ou résidence
+    (paraguayen, naturalisé avec cinq ans de résidence, étranger avec trente ans de résidence
+    permanente ; art. 3) ; (2) exclusions (art. 12 ; Decreto 3139 art. 3) ; (3) inscription sur la
+    liste des bénéficiaires potentiels, vérification par le MDS en 60 jours (art. 5), sans que
+    l'inscription vaille paiement (Decreto 3139 art. 6) ; (4) incorporation graduelle selon le
+    budget, du plus âgé au plus jeune, vérification trimestrielle, au moins 30 000 nouveaux
+    bénéficiaires par an (arts. 6 et 9) ; (5) montant mensuel (#g-asignacion-mensual) non
+    inférieur à 25 % du salaire minimum légal en vigueur, réajusté selon sa variation (art. 3) ;
+    allocation non remboursable, incessible, insaisissable (art. 4) ; (6) suspension seulement
+    pour les causes de l'art. 12 ou décès, réintégration avec rétroactif (arts. 13-15)
+  - >-
+    formule en symboles : P ≥ 0,25 · SML, SML salaire minimum légal mensuel ; valeur en égalité
+    datée seulement avec un SML lu (Decreto 4122/2025 art. 2 : G 2 899 048 au 1-1-2026, lu sur la
+    Gaceta, backlog F5) ; la règle de pratique (« salaire minimum en vigueur jusqu'au 30 juin »)
+    est dite comme pratique, V-secondaire (Paraguay TV), jamais comme norme ; écart MICROPAR à ne
+    pas reprendre
+  - >-
+    deux à quatre points : 65 ans est l'âge du droit, pas l'âge d'entrée effectif, qui dépend de la
+    cohorte incorporée (la cohorte de 2026 n'est connue que par la presse : TODO) ; le montant est un
+    plancher (« no menor »), indexé sur le salaire minimum et non sur les prix ; l'exclusion des
+    retraités fait de la pension le complément du système contributif (renvoi au volume Pensions)
+  blocs:
+  - type: tableau_valeurs
+    ids: [pu_edad, pu_monto_minimo_sml, pu_incorporacion_minima, pu_ganado_max]
+    legende: 'Pensión alimentaria: condiciones y monto fijados por la Ley 7322/2024'
+    label: tbl-pu-parametros
+    orientation: parametres_en_lignes
+    entete: Regla
+  - type: registre
+    titre: 'Exclusiones, suspensión y reincorporación: artículos 12-15 de la Ley 7322 y Decreto 3139/2024'
+    regime: general
+  todo:
+  - >-
+    (documentaliste) texte fixant le montant payé (résolution MDS ou planilla) et SML 2024-2025 sur
+    texte (décrets de salaire minimum) : sans eux, aucun montant en guaraníes n'entre au dispositif
+    ni au tableau ; fiche PREST-PAM-MONTANT
+  - (documentaliste) Decreto 3139/2024 arts. 4-8, 11-12, 14 non relus (OCR de la Gaceta n° 265)
+- id: reformes
+  type: reformes
+  titre: 'The 2024 law: from a pension for the poor to a universal pension'
+  etablit: >-
+    la Ley 7322/2024 fait de la pension un droit de toute personne de plus de 65 ans sous
+    conditions d'exclusion, la dote d'un fonds propre (Fondo de Pensión Universal) et d'un rythme
+    minimal d'incorporation ; procédure : objection partielle de l'Exécutif acceptée, partie non
+    objetée sanctionnée à nouveau (formule BACN)
+  prose:
+  - 'objet : la réforme de 2024, seule rupture lue ; date en lien vers son ancre de registre (#r-…)'
+  - >-
+    ce que la loi cherche : ses mots (intitulé : « establece la pensión universal … y dispone
+    beneficios de acceso e inclusión ») ; exposé des motifs non lu : « objet non relevé » au-delà ;
+    contexte : sources de l'époque non réunies (TODO) ; procédure (V) : Diputados 07-08-2024, Sénat
+    14-08-2024, Decreto 2519 du 12-09-2024 (objection partielle, contenu non lu), nouvelles
+    sanctions 25-09 et 15-10-2024, promulgation 28-10-2024
+  - >-
+    avant → après : seul l'« après » est lu (universalité sous exclusions, fonds, plancher, rythme
+    d'incorporation, accès anticipé, avantages de l'art. 16) ; l'« avant » (régime de 2009 et ses
+    modifications) n'est dit qu'après lecture de la Ley 3728 — sinon une phrase : « the earlier
+    regime, repealed by article 19, is not described here »
+  - >-
+    naissances groupées dans la loi de 2024, une ligne chacune avec renvoi : accès anticipé à 60 et
+    55 ans (section propre) ; avantages à 65 ans (section propre) ; Fondo de Pensión Universal
+    (section des chiffres)
+  - >-
+    entre-temps 2024-2026, une phrase et renvoi au registre : Decreto 3139/2024 (règlement) ; aucune
+    loi modificative trouvée ; Ley 7453/2025 (pension d'invalidité, présumée vetada) hors chapitre,
+    non citée avant lecture
+  blocs:
+  - type: registre
+    titre: 'Pensión para adultos mayores: textos fecha por fecha, con su alcance, 2009-2026'
+    ancres: true
+  todo:
+  - '(documentaliste) Decreto 2519/2024 : quelle partie de la loi a été objetée'
+  - '(documentaliste) contexte 2024 : sources de l''époque (presse, MDS, MEF)'
+- id: etat-du-droit
+  type: etat_du_droit
+  titre: The universal pension on 1 January 2026
+  etablit: >-
+    l'état du droit au 1-1-2026 (Ley 7322 et Decreto 3139, inchangés depuis leur publication) ;
+    population couverte : seulement les chiffres administratifs que le MDS publie lui-même (aucun
+    encore) ; les chiffres de presse restent en TODO
+  prose:
+  - l'état du droit, dit par sa date (1 January 2026)
+  - >-
+    population couverte : non publiée tant que la source primaire MDS (listados, transparence)
+    n'est pas lue ; les chiffres de presse (356 203 en février 2026, 378 204 annoncés en octobre)
+    ne se publient pas (règle 2) ; le complément (plus de 65 ans non couverts : exclus et non encore
+    incorporés) ne se mesure qu'avec une population de référence datée (TODO)
+  blocs:
+  - type: etat_du_droit
+  - type: valeurs
+    ids: [pu_edad, pu_edad_discapacidad, pu_edad_indigena, pu_monto_minimo_sml, pu_incorporacion_minima]
+  todo:
+  - (documentaliste) bénéficiaires par mois, MDS primaire (listadoam.mds.gov.py, transparence), 2024-2026
+- id: acceso-anticipado
+  type: secondaire
+  titre: 'Earlier access: severe disability and Indigenous communities'
+  etablit: >-
+    deux publics entrent avant 65 ans et hors de l'ordre par âge : personnes en situation de
+    handicap sévère à partir de 60 ans, certifiées par la SENADIS ; membres des communautés
+    indigènes à partir de 55 ans (arts. 3 et 6 ; Decreto 3139 art. 2 c : communauté enregistrée à
+    l'INDI)
+  prose:
+  - née de la Ley 7322/2024 (renvoi #sec-pension-universal-reformes)
+  - 'le mécanisme : âge, certification (SENADIS ; INDI), exception à l''ordre d''incorporation (art. 6)'
+  - 'son évolution propre : aucune modification depuis 2024 ; une phrase'
+  blocs:
+  - type: registre
+    titre: 'Acceso anticipado a los 60 y 55 años: artículos 3 y 6 de la Ley 7322 y Decreto 3139/2024'
+    regime: acceso_anticipado
+- id: beneficios
+  type: secondaire
+  titre: Other entitlements from age 65
+  etablit: >-
+    l'art. 16 accorde aux plus de 65 ans le demi-tarif dans les transports publics et un accès
+    préférentiel à la culture et aux loisirs, indépendamment de la pension
+  prose:
+  - née de la Ley 7322/2024 (renvoi #sec-pension-universal-reformes)
+  - le mécanisme, en trois lignes (art. 16) ; pas de coût ni de bénéficiaires connus
+  blocs:
+  - type: registre
+    titre: 'Pasaje a mitad de precio y acceso preferencial: artículo 16 de la Ley 7322/2024'
+    regime: beneficios
+- id: chiffres
+  type: rendement
+  titre: Cost, beneficiaries and weight in household income
+  etablit: >-
+    la seule famille de chiffres lue est l'étude statistique officielle (INE, EPHC 2025) : le revenu
+    « Adulto Mayor » pèse 1,5 % du revenu total des ménages et 5,6 % de celui du premier quintile
+    (cuadro 4, p. 20) ; coût budgétaire et bénéficiaires administratifs : TODO
+  prose:
+  - >-
+    ordre des familles (règle 10) : budgétaire d'abord (TODO : crédit du Fondo de Pensión Universal,
+    PGN 2024-2026), administrative (bénéficiaires MDS, TODO), puis l'enquête de ménages (V) ; aucune
+    famille mêlée ; pas de contrefactuel de pauvreté sans la pension (MICROPAR, NV)
+  sous_sections:
+  - id: chiffres-budget
+    type: rendement
+    titre: En el presupuesto
+    etablit: ce que coûte la pension (famille budgétaire) — aucune source primaire lue
+    prose:
+    - 'constat sans récit : pas encore de série du MEF ; renvoi au backlog ; aucun chiffre MICROPAR (408 M USD)'
+    todo:
+    - >-
+      (documentaliste) MEF : crédit et exécution du Fondo de Pensión Universal (PGN, IFP), 2024-2026,
+      et série longue de la pension alimentaire 2010-2023 ; fiche PREST-MEF-1 ; puis séries au
+      cache en monnaie courante et constante (déflateur IPC du module unique)
+  - id: chiffres-ephc
+    type: rendement
+    titre: En el ingreso de los hogares (encuesta de hogares INE)
+    etablit: >-
+      part du revenu « Adulto Mayor » dans le revenu des ménages, total et premier quintile, 2025
+      (INE, EPHC 2025, cuadro 4) ; famille : étude statistique officielle ; population de référence
+      hors Boquerón, Alto Paraguay et communautés indigènes
+    prose:
+    - >-
+      la note de champ d'abord (population de référence de l'EPHC) ; renvoi au chapitre « Monetary
+      poverty » (volume cadre, si la revue retient l'option B de la fiche) pour la ligne de pauvreté
+    todo:
+    - (données) série py-ine-ingreso-adulto-mayor-part (total, Q1), 2022-2025, si l'INE publie les années antérieures de la nouvelle série
+base_legislative: true

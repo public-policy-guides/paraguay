@@ -1,0 +1,1032 @@
+# Glossaire du recueil (socle.glossaire) : source des annexes `_glossaire.qmd` et des infobulles.
+# Passe « termes » : toutes les entrées sont `provisoire` jusqu'à la passe « définitions » (après rédaction).
+# Termes espagnols = forme des textes (Ley 6380/2019 et notes docs/notes/fiscalite-*-note.md) ; en = traduction du guide.
+entries:
+- id: irp
+  acronyme: IRP
+  statut: provisoire
+  source_definition: {ref: ley6380_2019, locator: "art. 47"}
+  references: [decreto3184_2019, rg69_2020]
+  voir_aussi: [irp-rsp, irp-rgc, idu]
+  en:
+    terme: Personal income tax
+    definition: >
+      Annual tax on the income of individuals (Ley 6380/2019, art. 47), settled separately for two
+      categories: income from personal services (IRP-RSP) and income and gains from capital (IRP-RGC).
+  es:
+    terme: Impuesto a la Renta Personal
+    definition: >
+      Impuesto anual sobre las rentas de las personas físicas (Ley 6380/2019, art. 47), que se liquida
+      por separado en dos categorías: rentas de servicios personales (IRP-RSP) y rentas y ganancias
+      del capital (IRP-RGC).
+
+- id: irp-rsp
+  acronyme: IRP-RSP
+  statut: provisoire
+  source_definition: {ref: ley6380_2019, locator: "art. 62"}
+  source_traduction: {ref: rg69_2020, locator: "art. 1"}
+  references: [decreto3184_2019]
+  voir_aussi: [irp, monto-no-alcanzado, familiares-a-cargo, aguinaldo]
+  en:
+    terme: IRP on personal service income
+    definition: >
+      Category of the personal income tax on income of Paraguayan source from personal work,
+      salaried or not (art. 62). It applies once gross income of the year exceeds G. 80,000,000.
+  es:
+    terme: Rentas derivadas de la prestación de servicios personales
+    definition: >
+      Categoría del Impuesto a la Renta Personal que grava las rentas de fuente paraguaya del trabajo
+      personal, en relación de dependencia o no (art. 62); se paga cuando el ingreso bruto supera
+      G. 80.000.000.
+
+- id: irp-rgc
+  acronyme: IRP-RGC
+  statut: provisoire
+  source_definition: {ref: ley6380_2019, locator: "art. 57"}
+  source_traduction: {ref: rg69_2020, locator: "art. 1"}
+  references: [decreto3184_2019]
+  voir_aussi: [irp, idu, pago-unico-definitivo]
+  en:
+    terme: IRP on capital income and gains
+    definition: >
+      Category of the personal income tax on capital income and gains not subject to the dividend and
+      profit tax (art. 57), at 8 % (art. 60) on presumed bases (art. 59).
+  es:
+    terme: Rentas y ganancias del capital
+    definition: >
+      Categoría del Impuesto a la Renta Personal que grava las rentas y ganancias del capital no
+      alcanzadas por el impuesto a los dividendos y utilidades (art. 57), con tasa del 8 % (art. 60)
+      sobre bases presuntas (art. 59).
+
+- id: monto-no-alcanzado
+  acronyme: MNA
+  statut: provisoire
+  source_definition: {ref: ley6380_2019, locator: "art. 62"}
+  voir_aussi: [irp-rsp]
+  # TODO source : l'expression « monto no alcanzado » n'est pas dans la loi (art. 62 : « sea superior a
+  # G. 80.000.000 ») ; usage administratif à sourcer (R.G. 69/2020 ? texte non lu au-delà de l'art. 1).
+  en:
+    terme: Non-reached amount
+    definition: >
+      Gross annual income threshold of G. 80,000,000 above which a person becomes liable to the IRP on
+      personal service income (art. 62).
+  es:
+    terme: Monto No Alcanzado
+    definition: >
+      Umbral de ingresos brutos anuales de G. 80.000.000 a partir del cual una persona queda alcanzada
+      por el IRP de servicios personales (art. 62). La ley dice «sea superior a G. 80.000.000»; la
+      denominación procede del uso administrativo (fuente por precisar).
+
+- id: familiares-a-cargo
+  statut: provisoire
+  source_definition: {ref: ley6380_2019, locator: "art. 65"}
+  voir_aussi: [irp-rsp]
+  # TODO : forme exacte du terme dans l'art. 65 (la note dit « personas a cargo » dans le corps, « Familiares a cargo » au §9).
+  en:
+    terme: Dependent family members
+    definition: >
+      Persons whose personal expenses the taxpayer may deduct: spouse who is not a taxpayer, minor
+      children or siblings, adult students, ascendants and in-laws whose income does not exceed
+      G. 30,000,000 a year, and persons with a maintenance claim or a disability (art. 65).
+  es:
+    terme: Familiares a cargo
+    definition: >
+      Personas cuyos gastos personales puede deducir el contribuyente: cónyuge no contribuyente, hijos
+      o hermanos menores, hijos mayores estudiantes, ascendientes y suegros con ingresos de hasta
+      G. 30.000.000 anuales, y personas con obligación alimentaria o discapacidad (art. 65).
+
+- id: aguinaldo
+  statut: provisoire
+  source_definition: {ref: ley6380_2019, locator: "art. 56 n° 5"}
+  voir_aussi: [irp-rsp]
+  en:
+    terme: Thirteenth-month bonus (aguinaldo)
+    definition: >
+      Thirteenth-month salary provided for by the Labour Code, exempt from the personal income tax
+      (art. 56, no. 5).
+  es:
+    terme: Aguinaldo
+    definition: >
+      Pago de un duodécimo adicional previsto en el Código del Trabajo, exonerado del Impuesto a la
+      Renta Personal (art. 56, n° 5).
+
+- id: pago-unico-definitivo
+  statut: provisoire
+  source_definition: {ref: ley6380_2019, locator: "arts. 41, 61"}
+  voir_aussi: [idu, irp-rgc]
+  en:
+    terme: Single and final payment
+    definition: >
+      Payment made by withholding or collection at source that discharges the tax on the income
+      concerned: dividends of resident individuals under the IDU (art. 41), lottery prizes and some
+      other capital income under the IRP-RGC (art. 61).
+  es:
+    terme: Pago único y definitivo
+    definition: >
+      Pago por retención o percepción que cancela el impuesto sobre la renta de que se trata:
+      dividendos de personas físicas residentes en el IDU (art. 41), premios de loterías y otras
+      rentas del capital en el IRP-RGC (art. 61).
+
+- id: rango-no-incidido
+  statut: provisoire
+  source_definition: {ref: ley4673_2012, locator: "art. 1 (art. 15.2 nuevo de la Ley 2421/2004)"}
+  references: [ley2421_2004]
+  voir_aussi: [renta-servicio-personal, monto-no-alcanzado]
+  en:
+    terme: Untaxed range (before 2020)
+    definition: >
+      Band of income not taxed under the 2012 regime, set at 10 monthly minimum wages the first year
+      and reduced by one a year down to 3 (Ley 2421/2004, art. 15.2 as rewritten by Ley 4673/2012).
+  es:
+    terme: Rango no incidido
+    definition: >
+      Tramo de ingresos no gravado en el régimen de 2012: 10 salarios mínimos mensuales el primer
+      año, reducido en uno por año hasta 3 (Ley 2421/2004, art. 15.2 según Ley 4673/2012).
+
+- id: renta-servicio-personal
+  statut: provisoire
+  source_definition: {ref: ley4673_2012, locator: "art. 1"}
+  references: [ley2421_2004, ley6380_2019]
+  voir_aussi: [irp, rango-no-incidido]
+  # TODO : texte original du Cap. III de la Ley 2421/2004 non lu (note IRP : NV) ; abrogé par Ley 6380, art. 153.
+  en:
+    terme: Tax on personal-service income (before 2020)
+    definition: >
+      Former personal income tax created by chapter III of Ley 2421/2004 and rewritten by Ley 4673/2012;
+      repealed on 1 January 2020 and replaced by the IRP (Ley 6380/2019, art. 153).
+  es:
+    terme: Impuesto a la Renta del Servicio de Carácter Personal
+    definition: >
+      Antiguo impuesto personal creado por el Capítulo III de la Ley 2421/2004 y reformado por la
+      Ley 4673/2012; derogado y sustituido por el IRP de la Ley 6380/2019 (art. 153).
+
+- id: idu
+  acronyme: IDU
+  statut: provisoire
+  source_definition: {ref: ley6380_2019, locator: "arts. 40-46"}
+  voir_aussi: [irp-rgc, pago-unico-definitivo]
+  en:
+    terme: Dividend and profit tax
+    definition: >
+      Tax on dividends and profits distributed, at 8 % for resident and 15 % for non-resident
+      beneficiaries (art. 43); for resident individuals it is a single and final payment (art. 41).
+  es:
+    terme: Impuesto a los Dividendos y a las Utilidades
+    definition: >
+      Impuesto sobre dividendos y utilidades distribuidos, con tasa del 8 % para beneficiarios
+      residentes y del 15 % para no residentes (art. 43); para personas físicas residentes es pago
+      único y definitivo (art. 41).
+
+- id: iva
+  acronyme: IVA
+  statut: provisoire
+  source_definition: {ref: ley6380_2019, locator: "arts. 80-106"}
+  references: [ley125_1991, ley2421_2004, decreto3107_2019]
+  voir_aussi: [iva-debito, iva-credito, saldo-tecnico, canasta-familiar]
+  en:
+    terme: Value added tax
+    definition: >
+      Tax on the sale of goods, on services other than salaried personal services, and on imports
+      (art. 80); general rate 10 %, reduced rate 5 % (art. 90). Created by Ley 125/1991.
+  es:
+    terme: Impuesto al Valor Agregado
+    definition: >
+      Impuesto que grava la enajenación de bienes, la prestación de servicios, excluidos los
+      personales en relación de dependencia, y la importación de bienes (art. 80); tasa general del
+      10 % y tasa del 5 % (art. 90). Creado por la Ley 125/1991.
+
+- id: iva-debito
+  statut: provisoire
+  source_definition: {ref: ley6380_2019, locator: "arts. 86-88"}
+  voir_aussi: [iva-credito, saldo-tecnico]
+  # TODO : contenu exact de l'art. 87 non relevé dans la note (seule la formule « Débito − Crédito », arts. 86-88).
+  en:
+    terme: Output VAT (IVA Débito)
+    definition: >
+      Tax charged on the taxable transactions of the month, from which the input tax (IVA Crédito) is
+      deducted to obtain the amount payable (arts. 86-88).
+  es:
+    terme: IVA Débito
+    definition: >
+      Impuesto correspondiente a las operaciones gravadas del mes, del cual se deduce el IVA Crédito
+      para obtener el impuesto a pagar (arts. 86-88).
+
+- id: iva-credito
+  statut: provisoire
+  source_definition: {ref: ley6380_2019, locator: "arts. 88-89"}
+  references: [decreto8175_2022]
+  voir_aussi: [iva-debito, saldo-tecnico]
+  en:
+    terme: Input VAT (IVA Crédito)
+    definition: >
+      Tax paid on purchases, imports and withholdings that may be deducted from the output tax
+      (art. 88), subject to use for taxable transactions, real expense and a compliant invoice
+      (art. 89). For personal-service providers, input tax on vehicles is deductible up to 30 %.
+  es:
+    terme: IVA Crédito
+    definition: >
+      Impuesto de las compras, importaciones y retenciones que se descuenta del IVA Débito (art. 88),
+      con afectación a operaciones gravadas, gasto real y comprobante conforme (art. 89). Para los
+      prestadores de servicios personales, el crédito por autovehículos llega hasta el 30 %.
+
+- id: saldo-tecnico
+  statut: provisoire
+  source_definition: {ref: decreto3107_2019, locator: "Anexo, art. 20"}
+  references: [ley6380_2019]
+  voir_aussi: [iva-credito, iva-debito]
+  # TODO : l'expression « saldo técnico » vient du décret (relais non officiel) ; la loi dit seulement que
+  # l'excédent se reporte sans remboursement (art. 88) ; texte officiel à confronter.
+  en:
+    terme: Technical balance
+    definition: >
+      Excess of input VAT over output VAT in a month, carried forward to later periods without a right
+      to refund, except for exporters (Ley 6380, art. 88; Decreto 3107/2019, Anexo, art. 20).
+  es:
+    terme: Saldo técnico
+    definition: >
+      Excedente del IVA Crédito sobre el IVA Débito de un período, que se traslada a los períodos
+      siguientes sin derecho a devolución, salvo para los exportadores (Ley 6380, art. 88;
+      Decreto 3107/2019, Anexo, art. 20).
+
+- id: canasta-familiar
+  statut: provisoire
+  source_definition: {ref: ley6380_2019, locator: "art. 90 c)"}
+  references: [decreto3107_2019]
+  voir_aussi: [iva]
+  en:
+    terme: Family basket (canasta familiar)
+    definition: >
+      Basic foods taxed at 5 % VAT: rice, noodles, vegetable oil, yerba mate, milk, eggs, flour and
+      iodised salt (art. 90 c); composition specified by Decreto 3107/2019, Anexo, art. 23.
+  es:
+    terme: Canasta familiar
+    definition: >
+      Alimentos básicos gravados con IVA del 5 %: arroz, fideos, aceite vegetal, yerba mate, leche,
+      huevos, harina y sal yodada (art. 90 c); su composición precisa el Decreto 3107/2019, Anexo,
+      art. 23.
+
+- id: dnit
+  acronyme: DNIT
+  statut: provisoire
+  source_definition: {ref: ley7143_2023, locator: "arts. 1 y 23"}
+  references: [decreto82_2023, mef_ifp_2024]
+  en:
+    terme: National Directorate of Tax Revenue (DNIT)
+    definition: >
+      Paraguay's tax and customs administration, created by Ley 7143/2023 as an autonomous public
+      body (art. 1). It took over the Subsecretaría de Estado de Tributación (SET) and the customs
+      directorate, now its Gerencia General de Impuestos Internos and Gerencia General de Aduanas
+      (arts. 5 and 23); in force from August 2023 (Decreto 82/2023).
+  es:
+    terme: Dirección Nacional de Ingresos Tributarios
+    definition: >
+      Administración tributaria y aduanera del Paraguay, creada por la Ley 7143/2023 como ente
+      autárquico y autónomo (art. 1). Absorbe la Subsecretaría de Estado de Tributación (SET) y la
+      Dirección Nacional de Aduanas, hoy Gerencia General de Impuestos Internos y Gerencia General de
+      Aduanas (arts. 5 y 23); vigente desde agosto de 2023 (Decreto 82/2023).
+
+# ---------------------------------------------------------------------------
+# Volumes « Social contributions », « Pensions », « Social benefits » (passe « termes »).
+# Sources : notes docs/notes/cotisations-retraites-note.md et prestations-note.md. Les clés de loi
+# proposées par ces notes (ley7446_2024, ley7633_2026, ley7322_2024…) sont désormais dans
+# references.json (passe du 2026-12-18) : `source_definition` renseigné quand la définition cite un
+# article précis ; laissé vide sinon (loi citée dans le texte sans clé, ou citation non spécifique).
+# ---------------------------------------------------------------------------
+
+# --- Cotisations sociales -----------------------------------------------------------------------
+
+- id: ips
+  acronyme: IPS
+  statut: provisoire
+  source_definition: {ref: ley98_1992, locator: "art. 2"}
+  voir_aussi: [aportes, fondo-comun-jubilaciones, agente-recaudador, caja-fiscal]
+  en:
+    terme: Social Insurance Institute (IPS)
+    definition: >
+      Public body that runs compulsory social insurance for private-sector employees: health and
+      maternity cover and, through its pension fund, retirement, disability and survivors' pensions.
+  es:
+    terme: Instituto de Previsión Social
+    definition: >
+      Ente que administra el seguro social obligatorio de los trabajadores del sector privado: salud,
+      maternidad y, mediante su fondo de jubilaciones y pensiones, jubilaciones, invalidez y pensiones
+      de sobrevivientes.
+
+- id: aportes
+  statut: valide
+  source_definition: {ref: ley98_1992, locator: "art. 2 (art. 17 a y b del Decreto-Ley 1860/50)"}
+  references: [ley7446_2024, ley5407_2015]
+  voir_aussi: [ips, remuneracion-imponible, agente-recaudador, fondo-comun-jubilaciones, afiliacion-voluntaria]
+  en:
+    terme: Social insurance contributions (employee and employer)
+    definition: >
+      Compulsory payments on the wage to the Social Insurance Institute: 9 % borne by the employee
+      (aporte obrero) and 14 % by the employer (aporte patronal) in the general scheme, plus an additional
+      2.5 % employer contribution that the institute collects (Ley 98/1992, art. 2; Ley 7446/2024, art. 7).
+  es:
+    terme: Aporte obrero y aporte patronal
+    definition: >
+      Cotizaciones obligatorias sobre la remuneración al Instituto de Previsión Social: 9 % a cargo del
+      trabajador (aporte obrero) y 14 % a cargo del empleador (aporte patronal) en el régimen general,
+      más un aporte adicional del empleador del 2,5 % que el instituto recauda (Ley 98/1992, art. 2;
+      Ley 7446/2024, art. 7).
+
+- id: remuneracion-imponible
+  statut: valide
+  source_definition: {ref: ley7633_2026, locator: "art. 5"}
+  references: [ley98_1992]
+  voir_aussi: [aportes, caja-fiscal]
+  en:
+    terme: Contribution base (taxable pay)
+    definition: >
+      Pay on which contributions are assessed: the wage paid in the general scheme of the Social
+      Insurance Institute; in the Caja Fiscal, pay capped at that of the Comptroller General of the
+      Republic (expenditure items 111 and 113; Ley 7633/2026, art. 5).
+  es:
+    terme: Remuneración imponible
+    definition: >
+      Remuneración sobre la cual se calculan los aportes; en la Caja Fiscal tiene como tope la
+      remuneración del Contralor General de la República (objetos de gasto 111 y 113; Ley 7633/2026, art. 5).
+
+- id: agente-recaudador
+  statut: valide
+  source_definition: {ref: ley7446_2024, locator: "arts. 7 y 9"}
+  voir_aussi: [ips, aportes]
+  en:
+    terme: Collecting agent
+    definition: >
+      Role of the Social Insurance Institute, which collects the additional 2.5 % employer contribution
+      and transfers each month to the Ministries of Health and of Labour the difference between that 2.5 %
+      and the share it keeps, which rises by 0.5 point a year (Ley 7446/2024, arts. 7 and 9).
+  es:
+    terme: Agente recaudador
+    definition: >
+      Función del Instituto de Previsión Social, que recauda el aporte adicional del empleador del
+      2,5 % y transfiere cada mes a los Ministerios de Salud y de Trabajo la diferencia entre ese 2,5 %
+      y la parte que retiene, que aumenta 0,5 punto por año (Ley 7446/2024, arts. 7 y 9).
+
+- id: fondo-comun-jubilaciones
+  statut: provisoire
+  source_definition: {ref: ley98_1992, locator: "art. 2 (art. 23 del Decreto-Ley 1860/50)"}
+  voir_aussi: [ips, aportes, fondo-enfermedad-maternidad, haber-jubilatorio]
+  en:
+    terme: Common Pension Fund
+    definition: >
+      Fund of the Social Insurance Institute that pays retirement, disability and survivors' pensions,
+      financed by 12.5 % of taxable pay.
+  es:
+    terme: Fondo Común de Jubilaciones y Pensiones
+    definition: >
+      Fondo del Instituto de Previsión Social con el que se pagan las jubilaciones y pensiones,
+      financiado con el 12,5 % de las remuneraciones imponibles.
+
+- id: fondo-enfermedad-maternidad
+  statut: valide
+  source_definition: {ref: ley7446_2024, locator: "art. 8 (nuevo art. 24 del Decreto-Ley 1860/50)"}
+  references: [ley98_1992]
+  voir_aussi: [ips, fondo-comun-jubilaciones]
+  en:
+    terme: Sickness and Maternity Fund
+    definition: >
+      Fund of the Social Insurance Institute that finances health and maternity cover; it received 9 % of
+      the wage under Ley 98/1992 and is to receive 12 %, reached by steps (10 % in the first year, then
+      0.5 point more a year, so 10.5 % in 2026) under Ley 7446/2024, art. 8.
+  es:
+    terme: Fondo de Enfermedad-Maternidad
+    definition: >
+      Fondo del Instituto de Previsión Social que financia las prestaciones de salud y maternidad; recibía
+      el 9 % de la remuneración según la Ley 98/1992 y debe recibir el 12 %, de modo gradual (10 % el
+      primer ejercicio, luego 0,5 punto más por año, es decir 10,5 % en 2026), según la Ley 7446/2024, art. 8.
+
+- id: continuidad-seguro
+  statut: valide
+  source_definition: {ref: ley3404_2007, locator: "art. 1"}
+  references: [ley7446_2024, ley98_1992]
+  voir_aussi: [aportes, ips, afiliacion-voluntaria]
+  en:
+    terme: Voluntary continuation of insurance
+    definition: >
+      Option for a former employee to keep paying into the pension fund at 12.5 % of the average of the
+      last 36 wages contributed, on a base never lower than the legal minimum wage; since 2024 the update
+      of that average follows consumer prices alone (Ley 3404/2007, art. 1; Ley 7446/2024, art. 5).
+  es:
+    terme: Continuidad en el seguro
+    definition: >
+      Facultad del asegurado que dejó de ser dependiente de seguir aportando al fondo de jubilaciones,
+      con el 12,5 % del promedio de los últimos 36 salarios cotizados, sobre una base nunca inferior al
+      salario mínimo; desde 2024 la actualización del promedio sigue solo el índice de precios al consumidor
+      (Ley 3404/2007, art. 1; Ley 7446/2024, art. 5).
+
+- id: afiliacion-voluntaria
+  statut: valide
+  source_definition: {ref: ley4933_2013, locator: "arts. 1 y 5"}
+  voir_aussi: [continuidad-seguro, aportes, fondo-comun-jubilaciones]
+  en:
+    terme: Voluntary affiliation
+    definition: >
+      Scheme opened in 2013 to independent workers, employers and persons working in the home: they pay
+      13 % of a base of at least one legal minimum wage (12.5 % to the pension fund, 0.5 % to administration)
+      and are entitled to long-term benefits only, without health cover (Ley 4933/2013, arts. 1 and 5).
+  es:
+    terme: Incorporación voluntaria al seguro social
+    definition: >
+      Régimen abierto en 2013 a trabajadores independientes, empleadores y amas de casa: aportan el 13 %
+      de una base no inferior a un salario mínimo (12,5 % al fondo de jubilaciones, 0,5 % a administración)
+      y solo tienen derecho a prestaciones de largo plazo, sin cobertura de salud (Ley 4933/2013, arts. 1 y 5).
+
+- id: haber-jubilatorio
+  statut: valide
+  source_definition: {ref: ley7446_2024, locator: "arts. 2 y 6"}
+  references: [ley4426_2011]
+  voir_aussi: [base-reguladora, haber-minimo, jubilacion-ordinaria, tasa-de-sustitucion]
+  en:
+    terme: Pension amount (haber jubilatorio)
+    definition: >
+      Monthly amount of a retirement pension of the Social Insurance Institute: a percentage of the
+      average of the declared wages, over a period lengthening from 36 to 120 months, and never below
+      33 % of the legal minimum wage (Ley 7446/2024, arts. 2 and 6; Ley 4426/2011, art. 1).
+  es:
+    terme: Haber jubilatorio
+    definition: >
+      Monto mensual de la jubilación del Instituto de Previsión Social: un porcentaje del promedio de las
+      remuneraciones declaradas, de un período que se alarga de 36 a 120 meses, y nunca inferior al 33 %
+      del salario mínimo (Ley 7446/2024, arts. 2 y 6; Ley 4426/2011, art. 1).
+
+- id: base-reguladora
+  statut: provisoire
+  source_definition: {ref: ley7446_2024, locator: "arts. 2 a) y 6"}
+  voir_aussi: [haber-jubilatorio, tasa-de-sustitucion]
+  # « Base reguladora » = terme d'usage du chapitre ; la loi dit « promedio de las remuneraciones
+  # declaradas y registradas ». Terme es à confirmer ; ne pas passer en valide avant.
+  en:
+    terme: Reference wage (base reguladora)
+    definition: >
+      Average of the wages declared and recorded over the last N months before the last contribution,
+      the 36 most recent months at face value and earlier months revalued on consumer prices; N rises
+      from 36 to 120, one month for each month the law is in force (Ley 7446/2024, arts. 2 a and 6).
+  es:
+    terme: Base reguladora (promedio de las remuneraciones declaradas)
+    definition: >
+      Promedio de las remuneraciones declaradas y registradas en los últimos N meses anteriores a la
+      última cotización, los 36 meses más recientes a valor nominal y los anteriores actualizados según
+      el índice de precios al consumidor; N pasa de 36 a 120, a razón de un mes por cada mes de vigencia
+      de la ley (Ley 7446/2024, arts. 2 a) y 6).
+
+- id: tasa-de-sustitucion
+  statut: provisoire
+  source_definition: {ref: ley7446_2024, locator: "art. 2"}
+  voir_aussi: [haber-jubilatorio, base-reguladora]
+  # Terme analytique : les lois disent « porcentaje » ; traduction es non attestée dans un texte.
+  en:
+    terme: Replacement rate
+    definition: >
+      Share of the reference wage that the pension represents: 100 % for the ordinary pension, 80 % plus
+      4 points a year from 55 to 59 for the early pension, 60 % for the proportional pension at 15 years
+      of contributions (Ley 7446/2024, art. 2).
+  es:
+    terme: Tasa de sustitución
+    definition: >
+      Proporción del salario de referencia que representa la jubilación: 100 % en la ordinaria, 80 % más
+      4 puntos por año de los 55 a los 59 en la anticipada, 60 % en la proporcional con 15 años de aportes
+      (Ley 7446/2024, art. 2).
+
+- id: jubilacion-ordinaria
+  statut: provisoire
+  source_definition: {ref: ley7446_2024, locator: "art. 2 a)"}
+  voir_aussi: [jubilacion-anticipada, jubilacion-proporcional, jubilacion-invalidez, haber-jubilatorio]
+  en:
+    terme: Ordinary retirement pension
+    definition: >
+      Pension of the Social Insurance Institute from 60 years of age with 25 years of contributions,
+      at 100 % of the reference average (Ley 7446/2024, art. 2 a).
+  es:
+    terme: Jubilación ordinaria
+    definition: >
+      Jubilación del Instituto de Previsión Social a partir de los 60 años de edad y 25 años de aportes,
+      con el 100 % del promedio de referencia (Ley 7446/2024, art. 2 a).
+
+- id: jubilacion-anticipada
+  statut: valide
+  source_definition: {ref: ley7446_2024, locator: "art. 2 b)"}
+  references: [ley98_1992]
+  voir_aussi: [jubilacion-ordinaria, jubilacion-proporcional]
+  en:
+    terme: Early retirement pension
+    definition: >
+      Pension from 55 years of age with 30 years of contributions, at 80 % of the reference average plus
+      4 points for each year of age above 55, up to 59 (96 %) (Ley 7446/2024, art. 2 b).
+  es:
+    terme: Jubilación anticipada
+    definition: >
+      Jubilación a partir de los 55 años de edad y 30 años de aportes, con el 80 % del promedio de
+      referencia más 4 puntos por cada año de edad sobre los 55, hasta los 59 (96 %) (Ley 7446/2024, art. 2 b).
+
+- id: jubilacion-proporcional
+  statut: provisoire
+  source_definition: {ref: ley7446_2024, locator: "art. 2 c)"}
+  voir_aussi: [jubilacion-ordinaria, jubilacion-anticipada]
+  en:
+    terme: Proportional retirement pension
+    definition: >
+      Pension for an insured person who has left work, from 65 years of age with at least 15 years of
+      contributions, at 60 % for 15 years and proportional to the contributions made (Ley 7446/2024, art. 2 c).
+  es:
+    terme: Jubilación proporcional
+    definition: >
+      Jubilación del asegurado retirado de la actividad, a partir de los 65 años y con al menos 15 años
+      de aportes, del 60 % para 15 años y proporcional al tiempo de aportes efectivamente realizados
+      (Ley 7446/2024, art. 2 c).
+
+- id: jubilacion-invalidez
+  statut: valide
+  source_definition: {ref: ley7446_2024, locator: "art. 3"}
+  references: [ley98_1992]
+  voir_aussi: [jubilacion-ordinaria, haber-jubilatorio]
+  en:
+    terme: Disability pension
+    definition: >
+      Pension for an insured person who loses all or part of the capacity to work: for common illness or
+      non-occupational accident, 50 % of the average of the last 120 months plus 1.5 points for each year
+      of contributions beyond three, up to 100 %; occupational accidents and diseases follow a separate
+      scale (Ley 7446/2024, art. 3).
+  es:
+    terme: Jubilación por invalidez
+    definition: >
+      Jubilación del asegurado que pierde total o parcialmente su capacidad de trabajo: por enfermedad
+      común o accidente no laboral, 50 % del promedio de los últimos 120 meses más 1,5 punto por cada año
+      de aportes que exceda de tres, hasta el 100 %; los accidentes y enfermedades profesionales tienen una
+      escala propia (Ley 7446/2024, art. 3).
+
+- id: pension-sobrevivientes
+  statut: provisoire
+  source_definition: {ref: ley98_1992, locator: "art. 2 (art. 62 del Decreto-Ley 1860/50)"}
+  voir_aussi: [jubilacion-invalidez, haber-jubilatorio]
+  # Ancre à poser dans retraites/_ips.qmd, § « Survivors' pensions ». Terme es à confirmer sur le texte
+  # de l'art. 62 (non relu par la passe) ; la Caja Fiscal a sa propre règle (Ley 7633/2026, art. 7).
+  en:
+    terme: Survivors' pension
+    definition: >
+      Pension paid when an insured person dies, equal to 60 % of the pension the deceased received or was
+      entitled to, to the survivors in an exclusive order of beneficiaries; due if the deceased was a
+      pensioner, was entitled to a pension or had at least 750 weeks of contributions (Ley 98/1992, art. 2).
+  es:
+    terme: Pensión de sobrevivientes
+    definition: >
+      Pensión que se paga al fallecer un asegurado, equivalente al 60 % de la jubilación que percibía o a
+      la que tenía derecho, a los sobrevivientes en un orden excluyente de beneficiarios; corresponde si el
+      causante era jubilado, tenía derecho a jubilación o contaba con al menos 750 semanas de aportes
+      (Ley 98/1992, art. 2).
+
+- id: haber-minimo
+  statut: valide
+  source_definition: {ref: ley4426_2011, locator: "arts. 1 y 2"}
+  voir_aussi: [haber-jubilatorio, sml, ips, ipc]
+  en:
+    terme: Minimum pension
+    definition: >
+      Floor for every pension of the Social Insurance Institute, new or already in payment: 33 % of the
+      legal minimum wage for miscellaneous unspecified activities, updated each year on the consumer
+      price index (Ley 4426/2011, arts. 1 and 2).
+  es:
+    terme: Haber mínimo jubilatorio
+    definition: >
+      Piso de todas las jubilaciones y pensiones del Instituto de Previsión Social, nuevas o ya en curso
+      de pago: el 33 % del salario mínimo legal para actividades diversas no especificadas, actualizado
+      cada año según el índice de precios al consumidor (Ley 4426/2011, arts. 1 y 2).
+
+- id: ipc
+  acronyme: IPC
+  statut: valide
+  source_definition: {ref: ley4426_2011, locator: "art. 1"}
+  voir_aussi: [haber-minimo, base-reguladora]
+  en:
+    terme: Consumer price index
+    definition: >
+      Price index published by the Central Bank of Paraguay, on which the minimum pension is updated each
+      year and earlier wages are revalued in the pension reference average (Ley 4426/2011, art. 1;
+      Ley 7446/2024, art. 6).
+  es:
+    terme: Índice de precios al consumidor
+    definition: >
+      Índice de precios publicado por el Banco Central del Paraguay, según el cual se actualiza cada año
+      el haber mínimo y se actualizan las remuneraciones anteriores en el promedio de referencia de la
+      jubilación (Ley 4426/2011, art. 1; Ley 7446/2024, art. 6).
+
+- id: sml
+  acronyme: SML
+  statut: valide
+  source_definition: {ref: decreto6225_2026, locator: "arts. 1 y 2"}
+  references: [decreto4122_2025]
+  voir_aussi: [haber-minimo, pension-universal, continuidad-seguro]
+  en:
+    terme: Legal minimum wage
+    definition: >
+      Monthly minimum pay of private-sector workers, set by decree: G. 2,899,048 a month from 1 July 2025
+      and G. 3,044,000 from 1 July 2026 for miscellaneous unspecified activities (Decreto 4122/2025, art. 2;
+      Decreto 6225/2026, arts. 1-2). Several benefits and contribution bases are indexed on it.
+  es:
+    terme: Salario mínimo legal
+    definition: >
+      Remuneración mínima mensual de los trabajadores del sector privado, fijada por decreto:
+      G. 2.899.048 al mes desde el 1 de julio de 2025 y G. 3.044.000 desde el 1 de julio de 2026 para
+      actividades diversas no especificadas (Decreto 4122/2025, art. 2; Decreto 6225/2026, arts. 1 y 2).
+      Varias prestaciones y bases de aportes se indexan sobre él.
+
+- id: caja-fiscal
+  statut: valide
+  source_definition: {ref: ley7633_2026}
+  references: [ley2345_2003, mef_caja_fiscal_2026]
+  voir_aussi: [dgjp, sectores-deficitarios, aporte-del-estado, derecho-adquirido, haber-de-retiro, revalorizacion]
+  en:
+    terme: Caja Fiscal (public-sector pension system)
+    definition: >
+      Pension system for public servants — civil administration, teachers, university teaching staff,
+      judges, the armed forces and the police — administered by the Ministry of Economy and Finance and
+      reformed by Ley 2345/2003 and Ley 7633/2026.
+  es:
+    terme: Caja Fiscal
+    definition: >
+      Sistema de jubilaciones y pensiones del sector público —administración civil, docentes, docentes
+      universitarios, magistrados, fuerzas armadas y policía—, administrado por el Ministerio de Economía
+      y Finanzas y reformado por la Ley 2345/2003 y la Ley 7633/2026.
+
+- id: dgjp
+  acronyme: DGJP
+  statut: provisoire
+  source_definition: {ref: ley7633_2026, locator: "art. 1"}
+  voir_aussi: [caja-fiscal]
+  en:
+    terme: General Directorate of Pensions (DGJP)
+    definition: >
+      Directorate of the Ministry of Economy and Finance that administers the Caja Fiscal
+      (Ley 7633/2026, art. 1).
+  es:
+    terme: Dirección General de Jubilaciones y Pensiones
+    definition: >
+      Dirección del Ministerio de Economía y Finanzas que administra la Caja Fiscal
+      (Ley 7633/2026, art. 1).
+
+- id: sectores-deficitarios
+  statut: valide
+  source_definition: {ref: ley7633_2026, locator: "arts. 3 f) y 4 a)"}
+  voir_aussi: [caja-fiscal, aporte-del-estado]
+  en:
+    terme: Deficit and surplus sectors
+    definition: >
+      Sectors of the Caja Fiscal classified by their financial result in the previous financial year;
+      members of deficit sectors contribute 19 % of taxable pay and those of surplus sectors 16 %
+      (Ley 7633/2026, arts. 3 f and 4 a).
+  es:
+    terme: Sectores deficitarios y superavitarios
+    definition: >
+      Sectores de la Caja Fiscal clasificados según su resultado financiero del ejercicio anterior; los
+      afiliados de los sectores deficitarios aportan el 19 % y los de los superavitarios el 16 % de la
+      remuneración imponible (Ley 7633/2026, arts. 3 f) y 4 a).
+
+- id: aporte-del-estado
+  statut: valide
+  source_definition: {ref: ley7633_2026, locator: "art. 4 b)"}
+  voir_aussi: [caja-fiscal, sectores-deficitarios]
+  en:
+    terme: State contribution as employer
+    definition: >
+      Contribution of the State to the Caja Fiscal, at least 10 % of the taxable pay of all members; all
+      budget appropriations made to the scheme, divided by the number of members, count towards it
+      (Ley 7633/2026, art. 4 b).
+  es:
+    terme: Aporte del Estado en carácter de contribución patronal
+    definition: >
+      Contribución del Estado a la Caja Fiscal, de al menos el 10 % de la remuneración imponible de todos
+      los afiliados; computan todos los créditos presupuestarios asignados al régimen, divididos por el
+      número de afiliados (Ley 7633/2026, art. 4 b).
+
+- id: revalorizacion
+  statut: provisoire
+  source_definition: {ref: ley7633_2026, locator: "art. 6"}
+  references: [ley2345_2003]
+  voir_aussi: [caja-fiscal, sml]
+  # Ancre à poser dans retraites/_caja_fiscal.qmd, puce « Revaluation » de la liste des six règles.
+  # Terme es à confirmer sur l'art. 6 (« reajuste » / « actualización » ?) : non relu par la passe.
+  en:
+    terme: Revaluation of pensions (Caja Fiscal)
+    definition: >
+      Adjustment of pensions in payment: on the variation of the minimum wage since 2026, capped at 25 %
+      of the minimum wage per beneficiary, in place of the average increase in public-sector pay capped
+      by consumer prices (Ley 7633/2026, art. 6; Ley 2345/2003, art. 8).
+  es:
+    terme: Reajuste de haberes
+    definition: >
+      Ajuste de las jubilaciones y pensiones en curso de pago: desde 2026, según la variación del salario
+      mínimo, con tope del 25 % del salario mínimo por beneficiario, en lugar del aumento promedio de las
+      remuneraciones del sector público con tope en el índice de precios (Ley 7633/2026, art. 6;
+      Ley 2345/2003, art. 8).
+
+- id: derecho-adquirido
+  statut: valide
+  source_definition: {ref: ley7633_2026, locator: "arts. 19 y 20"}
+  voir_aussi: [caja-fiscal]
+  en:
+    terme: Acquired right and mere expectation
+    definition: >
+      A pension right already acquired keeps the former rules, with an irrevocable option for the new law;
+      new members and holders of a mere expectation fall under the new law (Ley 7633/2026, arts. 19 and 20).
+  es:
+    terme: Derecho adquirido y mera expectativa
+    definition: >
+      El derecho jubilatorio ya adquirido mantiene el régimen anterior, con opción irrevocable por la ley
+      nueva; los nuevos afiliados y quienes tienen una simple expectativa quedan sujetos a la ley nueva
+      (Ley 7633/2026, arts. 19 y 20).
+
+- id: haber-de-retiro
+  statut: provisoire
+  references: [mef_caja_fiscal_2026, ley7633_2026]
+  voir_aussi: [caja-fiscal, haber-jubilatorio]
+  # Terme « haber de retiro » absent des chapitres : ils disent « equiparado al activo » (MEF) et
+  # l'abrogation de l'alignement (Ley 7633/2026, art. 21). Ancre à poser sur « equiparado al activo »
+  # (retraites/_caja_fiscal.qmd, § « Police and armed forces »). Passer en valide quand le terme est attesté.
+  en:
+    terme: Pension aligned on active pay (military and police)
+    definition: >
+      Pension of military and police personnel in the Caja Fiscal, "equiparado al activo" — aligned on
+      the pay of serving members — before 2026; the alignment is repealed by Ley 7633/2026, art. 21.
+  es:
+    terme: Haber de retiro
+    definition: >
+      Haber de los militares y policías en la Caja Fiscal, «equiparado al activo» antes de 2026; la
+      Ley 7633/2026, art. 21, deroga la equiparación.
+
+- id: mds
+  acronyme: MDS
+  statut: valide
+  source_definition: {ref: ley6137_2018}
+  references: [ley7322_2024, mds_tekopora]
+  voir_aussi: [pension-universal, tmc]
+  en:
+    terme: Ministry of Social Development (MDS)
+    definition: >
+      Ministry in charge of the universal pension for older persons and of the Tekoporã programme,
+      created in 2018 by raising the Social Action Secretariat to ministerial rank (Ley 6137/2018).
+  es:
+    terme: Ministerio de Desarrollo Social
+    definition: >
+      Ministerio a cargo de la pensión universal para las personas adultas mayores y del programa
+      Tekoporã, creado en 2018 al elevar a rango ministerial la Secretaría de Acción Social (Ley 6137/2018).
+
+- id: pension-universal
+  statut: valide
+  source_definition: {ref: ley7322_2024, locator: "arts. 3 y 12"}
+  voir_aussi: [asignacion-mensual, pension-alimentaria, mds, incorporacion-gradual, fondo-pension-universal]
+  en:
+    terme: Universal pension for older persons
+    definition: >
+      Non-contributory monthly pension for persons over 65 (from 60 with a severe disability, from 55 for
+      Indigenous communities), run by the Ministry of Social Development; it excludes anyone who receives
+      a salary or a pension, contributes to social security, pays income tax or owns more than thirty head
+      of cattle (Ley 7322/2024, arts. 3 and 12).
+  es:
+    terme: Pensión universal para las personas adultas mayores
+    definition: >
+      Pensión mensual no contributiva para mayores de 65 años (desde los 60 con discapacidad severa y los
+      55 en comunidades indígenas), a cargo del Ministerio de Desarrollo Social; excluye a quien percibe
+      salario o jubilación, aporta a la seguridad social, es contribuyente del impuesto a la renta o posee
+      más de treinta cabezas de ganado (Ley 7322/2024, arts. 3 y 12).
+
+- id: fondo-pension-universal
+  statut: valide
+  source_definition: {ref: ley7322_2024, locator: "arts. 7 y 8"}
+  voir_aussi: [pension-universal, dnit]
+  en:
+    terme: Universal Pension Fund
+    definition: >
+      Fund of the universal pension, financed by "ingresos genuinos" of the DNIT, entered in the budget
+      under a dedicated expenditure item and which may not be reduced; it receives the balances of the
+      former food-pension fund (Ley 7322/2024, arts. 7, 8 and 17).
+  es:
+    terme: Fondo de Pensión Universal
+    definition: >
+      Fondo de la pensión universal, financiado con «ingresos genuinos» de la DNIT, inscrito en el
+      presupuesto bajo un objeto de gasto propio y que no puede reducirse; recibe los saldos del antiguo
+      Fondo de Pensión Alimentaria (Ley 7322/2024, arts. 7, 8 y 17).
+
+- id: pension-alimentaria
+  statut: valide
+  source_definition: {ref: ley7322_2024, locator: "arts. 17 y 19"}
+  references: [ley7232_2024, ley6381_2020]
+  voir_aussi: [pension-universal]
+  en:
+    terme: Food pension for older persons (before 2024)
+    definition: >
+      Earlier pension for older persons created by Ley 3728/2009, with its own fund; Ley 7322/2024
+      repealed it in favour of the universal pension (arts. 17 and 19). Its content is not identified.
+  es:
+    terme: Pensión alimentaria para las personas adultas mayores
+    definition: >
+      Pensión anterior para adultos mayores creada por la Ley 3728/2009, con fondo propio; la
+      Ley 7322/2024 la derogó en favor de la pensión universal (arts. 17 y 19). Su contenido no está
+      identificado.
+
+- id: asignacion-mensual
+  statut: provisoire
+  source_definition: {ref: ley7322_2024, locator: "art. 3"}
+  voir_aussi: [pension-universal, sml]
+  en:
+    terme: Monthly allowance
+    definition: >
+      Monthly amount of the universal pension: not less than 25 % of the legal minimum wage in force,
+      adjusted automatically (Ley 7322/2024, art. 3).
+  es:
+    terme: Asignación mensual
+    definition: >
+      Monto mensual de la pensión universal: no menor al 25 % del salario mínimo legal vigente, con
+      reajuste automático (Ley 7322/2024, art. 3).
+
+- id: incorporacion-gradual
+  statut: valide
+  source_definition: {ref: ley7322_2024, locator: "arts. 5, 6 y 9"}
+  voir_aussi: [pension-universal]
+  en:
+    terme: Gradual incorporation
+    definition: >
+      Entry of the persons on the list of potential beneficiaries into the universal pension from the
+      oldest to the youngest according to budget availability, with at least 30,000 new beneficiaries a
+      year (Ley 7322/2024, arts. 5, 6 and 9).
+  es:
+    terme: Incorporación gradual
+    definition: >
+      Ingreso a la pensión universal de las personas de la lista de potenciales beneficiarios del mayor al
+      menor según la disponibilidad presupuestaria, con al menos 30.000 nuevos beneficiarios por año
+      (Ley 7322/2024, arts. 5, 6 y 9).
+
+- id: tmc
+  acronyme: TMC
+  statut: provisoire
+  source_definition: {ref: ley4087_2011, locator: "arts. 1 y 4"}
+  voir_aussi: [corresponsabilidades, tekopora, icv]
+  en:
+    terme: Conditional cash transfers
+    definition: >
+      Direct cash subsidies to poor and extremely poor households, subject to conditions such as school
+      attendance and health checks (Ley 4087/2011, arts. 1 and 4).
+  es:
+    terme: Transferencias monetarias condicionadas
+    definition: >
+      Subsidios directos en dinero a hogares pobres y extremadamente pobres, sujetos a condiciones como
+      la asistencia escolar y los controles de salud (Ley 4087/2011, arts. 1 y 4).
+
+- id: corresponsabilidades
+  statut: valide
+  source_definition: {ref: ley4087_2011, locator: "art. 4"}
+  voir_aussi: [tmc, tekopora]
+  en:
+    terme: Co-responsibilities
+    definition: >
+      Commitments of the beneficiary family of a conditional cash transfer: school attendance of the
+      children, vaccination of children under 15, prenatal care and annual check-ups, under a signed act
+      of commitment (Ley 4087/2011, art. 4).
+  es:
+    terme: Corresponsabilidades
+    definition: >
+      Compromisos de la familia beneficiaria de una transferencia monetaria condicionada: asistencia
+      escolar de los hijos, vacunación de los niños menores de 15 años, control prenatal y exámenes
+      médicos anuales, mediante un acta de compromiso (Ley 4087/2011, art. 4).
+
+- id: tekopora
+  statut: valide
+  source_definition: {ref: mds_tekopora}
+  references: [ley4087_2011, cepal_bpsnc_tekopora, mds_res433_2024]
+  voir_aussi: [tmc, corresponsabilidades, icv, bono-alimentario, mds]
+  en:
+    terme: Tekoporã (Tekoporã Mbarete)
+    definition: >
+      Conditional cash transfer programme of the Ministry of Social Development for families in poverty
+      and extreme poverty, running since 2005 according to CEPAL and under Ley 4087/2011 since 2011;
+      known in its present form as Tekoporã Mbarete.
+  es:
+    terme: Tekoporã
+    definition: >
+      Programa de transferencias monetarias condicionadas del Ministerio de Desarrollo Social para
+      familias en situación de pobreza y pobreza extrema, en marcha desde 2005 según la CEPAL y regulado
+      por la Ley 4087/2011 desde 2011; conocido hoy como Tekoporã Mbarete.
+
+- id: bono-alimentario
+  statut: provisoire
+  source_definition: {ref: mds_tekopora}
+  voir_aussi: [tekopora, bono-familiar]
+  # Chapitre : « food allowance » (G 112,500 par famille). Terme es « bono alimentario » à confirmer sur
+  # la page MDS avant « valide ».
+  en:
+    terme: Food allowance (bono alimentario)
+    definition: >
+      Fixed part of the Tekoporã transfer, paid per family: G 112,500 according to the Ministry of Social
+      Development.
+  es:
+    terme: Bono alimentario
+    definition: >
+      Parte fija de la transferencia de Tekoporã, que se paga por familia: G. 112.500 según el Ministerio
+      de Desarrollo Social.
+
+- id: bono-familiar
+  statut: provisoire
+  source_definition: {ref: mds_tekopora}
+  voir_aussi: [tekopora, bono-alimentario]
+  # Non employé : les chapitres disent « amount per participant ». Ancre possible sur « G 50,000 for
+  # each child… » (prestations_sociales/_tekopora.qmd, vue d'ensemble). Terme « bono familiar » à
+  # confirmer sur la page MDS avant « valide ».
+  en:
+    terme: Family bonus
+    definition: >
+      Variable part of the Tekoporã transfer: G 50,000 per participant — up to four children or
+      adolescents aged 0 to 18, one pregnant woman, one older adult and one person with a mild disability —
+      and G 187,500 per person with a severe disability, up to two (MDS).
+  es:
+    terme: Bono familiar
+    definition: >
+      Parte variable de la transferencia de Tekoporã: G 50.000 por participante —hasta cuatro niños o
+      adolescentes de 0 a 18 años, una mujer embarazada, un adulto mayor y una persona con discapacidad
+      leve— y G 187.500 por persona con discapacidad severa, hasta dos (MDS).
+
+- id: icv
+  acronyme: ICV
+  statut: provisoire
+  voir_aussi: [tekopora, tmc]
+  # Non employé : le chapitre Tekoporã renvoie le ciblage au manuel (Res. MDS 433/2024, non lu) et
+  # réserve l'ancre icv. Définition à écrire après lecture du manuel.
+  en:
+    terme: Quality of Life Index (ICV)
+    definition: >
+      Index that the Ministry of Social Development is reported to use to identify the households eligible
+      for its programmes; its content is set out in the operating manual of Tekoporã, not yet read.
+  es:
+    terme: Índice de Calidad de Vida
+    definition: >
+      Índice que el Ministerio de Desarrollo Social usaría para identificar a los hogares elegibles de sus
+      programas; su contenido consta en el manual operativo de Tekoporã, aún no leído.
+
+- id: pobreza-monetaria
+  statut: provisoire
+  voir_aussi: [linea-de-pobreza, canasta-basica]
+  en:
+    terme: Monetary poverty
+    definition: >
+      Share of the population whose income is below the poverty line; extreme poverty uses the food
+      basket as the line (National Institute of Statistics, household survey).
+  es:
+    terme: Pobreza monetaria total y extrema
+    definition: >
+      Proporción de la población cuyo ingreso es inferior a la línea de pobreza; la pobreza extrema usa
+      la canasta de alimentos como línea (Instituto Nacional de Estadística, encuesta de hogares).
+
+- id: linea-de-pobreza
+  statut: provisoire
+  voir_aussi: [pobreza-monetaria, canasta-basica]
+  en:
+    terme: Poverty line
+    definition: >
+      Monthly income per person needed to buy the basic consumption basket, set separately for urban
+      and rural areas.
+  es:
+    terme: Línea de pobreza
+    definition: >
+      Ingreso mensual por persona necesario para comprar la canasta básica de consumo, fijado por
+      separado para áreas urbanas y rurales.
+
+- id: canasta-basica
+  statut: provisoire
+  voir_aussi: [linea-de-pobreza, pobreza-monetaria]
+  en:
+    terme: Basic consumption basket
+    definition: >
+      Basket of goods and services whose cost gives the poverty line; the food part gives the extreme
+      poverty line.
+  es:
+    terme: Canasta básica de consumo
+    definition: >
+      Conjunto de bienes y servicios cuyo costo da la línea de pobreza; la parte alimentaria da la
+      línea de pobreza extrema.
+
+- id: hambre-cero
+  statut: provisoire
+  voir_aussi: [fonae]
+  en:
+    terme: Zero Hunger
+    definition: >
+      School feeding programme extended to all pupils by Ley 7264/2024, which creates the National
+      School Feeding Fund.
+  es:
+    terme: Hambre Cero
+    definition: >
+      Programa de alimentación escolar universalizado por la Ley 7264/2024, que crea el Fondo Nacional
+      de Alimentación Escolar.
+
+- id: fonae
+  acronyme: FONAE
+  statut: provisoire
+  voir_aussi: [hambre-cero]
+  en:
+    terme: National School Feeding Fund (FONAE)
+    definition: >
+      Fund created by Ley 7264/2024 to finance the universal provision of school meals.
+  es:
+    terme: Fondo Nacional de Alimentación Escolar
+    definition: >
+      Fondo creado por la Ley 7264/2024 para financiar la universalización de la alimentación escolar.

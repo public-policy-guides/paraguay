@@ -1,0 +1,887 @@
+[
+ {
+  "id": "cepal_bpsnc_tekopora",
+  "type": "webpage",
+  "title": "Tekoporã (2005-) – Programas de transferencias condicionadas",
+  "author": [
+   {
+    "literal": "CEPAL"
+   }
+  ],
+  "container-title": "Base de datos de programas de protección social no contributiva en América Latina y el Caribe (BPSNC)",
+  "language": "es",
+  "URL": "https://dds.cepal.org/bpsnc/programa?id=27",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     18
+    ]
+   ]
+  },
+  "note": "Consultada el 2026-12-18 (V-off); montos 2020 (bono 90.000; participante ≥ 40.000; discapacidad severa ≥ 150.000; familias indígenas 225.000); permanencia 6 años (extensible a 10); 4 participantes/hogar; la base cita la ley fundadora como «Ley N° 4.078/11» (errata por 4087)."
+ },
+ {
+  "id": "decreto2787_2019",
+  "type": "legislation",
+  "title": "Decreto N° 2787/2019 por el cual se establece la vigencia de las disposiciones contenidas en la Ley N° 6380/2019",
+  "authority": "Poder Ejecutivo",
+  "number": "2787",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     10,
+     31
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://impuestospy.com/impuestos/decreto-n-2-787-2019",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "214",
+  "note": "Gaceta Oficial N° 214 del 04-11-2019. Texto leído en relais no oficial (impuestospy.com)."
+ },
+ {
+  "id": "decreto3107_2019",
+  "type": "legislation",
+  "title": "Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019",
+  "authority": "Poder Ejecutivo",
+  "number": "3107",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     12,
+     19
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://impuestospy.com/impuestos/decreto-n-3-107-2019",
+  "note": "Texto leído en relais no oficial (impuestospy.com); Gaceta no identificada. TODO: texto oficial."
+ },
+ {
+  "id": "decreto3139_2024",
+  "type": "legislation",
+  "title": "Decreto N° 3139/2024 por el cual se reglamenta la Ley N° 7322/2024",
+  "authority": "Poder Ejecutivo",
+  "number": "3139",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     23
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/90167",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "265",
+  "note": "Gaceta N° 265 del 26-12-2024 (fascículo de 146 p., escaneado sin capa de texto; página del decreto no localizada). Texto leído por OCR en copia MDS (adultosmayores.mds.gov.py/normativas/decreto.pdf): arts. 2-3, 9-10, 13, 15-16; arts. 4-8, 11-12, 14 no releídos. Deroga el Decreto N° 1675/2024 (art. 16)."
+ },
+ {
+  "id": "decreto3184_2019",
+  "type": "legislation",
+  "title": "Decreto N° 3184/2019 por el cual se reglamenta el Impuesto a la Renta Personal (IRP) establecido en la Ley N° 6380/2019",
+  "authority": "Poder Ejecutivo",
+  "number": "3184",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     12,
+     30
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://impuestospy.com/impuestos/decreto-n-3-184-2019",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "253",
+  "note": "Gaceta Oficial N° 253 del 30-12-2019. Texto leído en relais no oficial (impuestospy.com). Gaceta: p. 379; PDF https://www.csj.gov.py/cache/lederes/G-253-30122019-D-3184.pdf (no abierto)."
+ },
+ {
+  "id": "decreto3667_2020",
+  "type": "legislation",
+  "title": "Decreto N° 3667/2020 modificatorio de los Decretos N° 3184/2019 y N° 3107/2019",
+  "authority": "Poder Ejecutivo",
+  "number": "3667",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Cita por anotación consolidada (impuestospy.com); texto no abierto. Art. 1: posterga al 1-1-2021 la retención sobre premios de juegos (Decreto 3184, art. 4); art. 3: posterga al 1-1-2021 la percepción sobre servicios digitales del exterior (Decreto 3107)."
+ },
+ {
+  "id": "decreto4122_2025",
+  "type": "legislation",
+  "title": "Decreto N° 4122 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado",
+  "authority": "Poder Ejecutivo (Ministerio de Trabajo, Empleo y Seguridad Social)",
+  "number": "4122",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     27
+    ]
+   ]
+  },
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "144",
+  "page": "19-20",
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/92800",
+  "note": "Art. 2: salario mínimo legal G. 2.899.048 y jornal mínimo G. 111.502 desde el 01-07-2025 (leído en la Gaceta, OCR, 2026-12-18)."
+ },
+ {
+  "id": "decreto5584_2021",
+  "type": "legislation",
+  "title": "Decreto N° 5584/2021 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019",
+  "authority": "Poder Ejecutivo",
+  "number": "5584",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     6,
+     30
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Encabezado y considerandos leídos en impuestospy.com."
+ },
+ {
+  "id": "decreto6225_2026",
+  "type": "legislation",
+  "title": "Decreto N° 6225 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado",
+  "authority": "Poder Ejecutivo (Ministerio de Trabajo, Empleo y Seguridad Social)",
+  "number": "6225",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     17
+    ]
+   ]
+  },
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "156",
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/96732",
+  "note": "Publicado el 18-06-2026; art. 2: salario mínimo legal G. 3.044.000 y jornal mínimo G. 117.077 desde el 01-07-2026."
+ },
+ {
+  "id": "decreto6560_2016",
+  "type": "legislation",
+  "title": "Decreto N° 6560/2016 modificatorio del Decreto N° 9371/2012",
+  "authority": "Poder Ejecutivo",
+  "number": "6560",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "No abierto; citado por artículo SciELO (UNA, 2018). TODO: fecha y texto."
+ },
+ {
+  "id": "decreto6738_2022",
+  "type": "legislation",
+  "title": "Decreto N° 6738/2022 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019",
+  "authority": "Poder Ejecutivo",
+  "number": "6738",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     3,
+     9
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Fecha y objeto leídos en impuestospy.com."
+ },
+ {
+  "id": "decreto8175_2022",
+  "type": "legislation",
+  "title": "Decreto N° 8175/2022 por el cual se modifica el artículo 19 del Anexo del Decreto N° 3107/2019",
+  "authority": "Poder Ejecutivo",
+  "number": "8175",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     11,
+     7
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://impuestospy.com/impuestos/decreto-n-8175-2022",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "217",
+  "note": "Gaceta Oficial N° 217 del 08-11-2022. Texto leído en relais no oficial (impuestospy.com)."
+ },
+ {
+  "id": "decreto82_2023",
+  "type": "legislation",
+  "title": "Decreto N° 82 por el cual se establece la vigencia de la Ley N° 7143/2023 y las disposiciones transitorias para su efectiva implementación",
+  "authority": "Poder Ejecutivo",
+  "number": "82",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     8,
+     18
+    ]
+   ]
+  },
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "160",
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/84559",
+  "note": "Vigencia de la Ley 7143 a partir del día siguiente a su publicación (art. 1); ciertas disposiciones desde el 01-01-2024 (art. 2)."
+ },
+ {
+  "id": "decreto9371_2012",
+  "type": "legislation",
+  "title": "Decreto N° 9371/2012 reglamentario del Impuesto a la Renta del Servicio de Carácter Personal",
+  "authority": "Poder Ejecutivo",
+  "number": "9371",
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     7,
+     30
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "No abierto; fecha según extracto de búsqueda. TODO: texto y Gaceta."
+ },
+ {
+  "id": "ine_pobreza_monetaria_2025",
+  "type": "report",
+  "title": "Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025 (EPHC anual 2022-2025)",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     27
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.ine.gov.py/Publicaciones/Biblioteca/documento/308/Pobreza%20Monetaria_%20EPHC_2025_INE.pdf",
+  "note": "PDF de 35 p.; leído vía copia Wayback el 2026-12-18 (ine.gov.py inalcanzable, timeout); comunicado INE del 27-03-2026."
+ },
+ {
+  "id": "ley125_1991",
+  "type": "legislation",
+  "title": "Ley N° 125 Que establece el nuevo régimen tributario",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "125",
+  "issued": {
+   "date-parts": [
+    [
+     1991,
+     12,
+     18
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/2345/ley-n-125-establece-el-nuevo-regimen-tributario",
+  "note": "Promulgación 18-12-1991, publicación 07-01-1992 (BACN)."
+ },
+ {
+  "id": "ley2345_2003",
+  "type": "legislation",
+  "title": "Ley N° 2345 de reforma y sostenibilidad de la Caja Fiscal. Sistema de jubilaciones y pensiones del sector público",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "2345",
+  "issued": {
+   "date-parts": [
+    [
+     2003,
+     12,
+     24
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/22721",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "250 bis",
+  "note": "Publicada el 30-12-2003; Diputados 09-12-2003, Senado 17-12-2003; promulgación Nicanor Duarte Frutos 24-12-2003."
+ },
+ {
+  "id": "ley2421_2004",
+  "type": "legislation",
+  "title": "Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "2421",
+  "issued": {
+   "date-parts": [
+    [
+     2004,
+     7,
+     5
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/",
+  "note": "Texto del art. 6 (IVA) leído en relais no oficial (Justia); Cap. III (IRP) no leído. Fecha de promulgación por confirmar (BACN)."
+ },
+ {
+  "id": "ley3404_2007",
+  "type": "legislation",
+  "title": "Ley N° 3404 que modifica el artículo 25 de la Ley N° 430/1973, modificado por el artículo 4° de la Ley N° 98/1992",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "3404",
+  "issued": {
+   "date-parts": [
+    [
+     2007,
+     12,
+     7
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/15824",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "84",
+  "note": "Fecha de la ley 07-12-2007 (Senado 13-11-2007, Diputados 22-11-2007); publicada en la Gaceta N° 84 del 30-04-2008. Texto leído: art. 1, incisos b-e."
+ },
+ {
+  "id": "ley4087_2011",
+  "type": "legislation",
+  "title": "Ley N° 4087 de regulación de transferencias monetarias condicionadas",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "4087",
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     5,
+     20
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/8395/ley-n-4087-regulaci-n-de-transferencias-monetarias-condicionadas",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "97",
+  "note": "Promulgación 20-05-2011, publicación 23-05-2011 (BACN). Texto leído: arts. 1-7."
+ },
+ {
+  "id": "ley4290_2011",
+  "type": "legislation",
+  "title": "Ley N° 4290 que establece el derecho a solicitar reconocimiento de servicios anteriores en el Instituto de Previsión Social y modifica parcialmente el artículo 59 del Decreto-Ley N° 1860/50",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "4290",
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     4,
+     6
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/8182",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "67",
+  "note": "Título conocido por el catálogo de la Gaceta; texto no leído."
+ },
+ {
+  "id": "ley4426_2011",
+  "type": "legislation",
+  "title": "Ley N° 4426 que establece un haber mínimo jubilatorio y de pensiones para los asegurados del Instituto de Previsión Social",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "4426",
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     9,
+     14
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/7161",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "178",
+  "note": "Sanción Diputados 09-06-2011, Senado 25-08-2011. Texto leído por OCR (Gaceta escaneada)."
+ },
+ {
+  "id": "ley4673_2012",
+  "type": "legislation",
+  "title": "Ley N° 4673 Que modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio de Carácter Personal",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "4673",
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     7,
+     23
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/1235/ley-n-4673-modifica-y-amplia-disposiciones-de-la-creacion-del-impuesto-a-la-renta-del-servicio-de-caracter-personal",
+  "note": "Promulgación y publicación 23-07-2012 (BACN)."
+ },
+ {
+  "id": "ley4933_2013",
+  "type": "legislation",
+  "title": "Ley N° 4933 que autoriza la incorporación voluntaria de trabajadores independientes, empleadores, amas de casa y trabajadores domésticos al seguro social — Fondo de Jubilaciones y Pensiones del IPS",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "4933",
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     11,
+     13
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/14566",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "217",
+  "note": "Fecha de sanción 05-06-2013 según catálogo Gaceta. Texto leído por OCR (arts. 1, 2, 5, 6)."
+ },
+ {
+  "id": "ley5407_2015",
+  "type": "legislation",
+  "title": "Ley N° 5407 del trabajo doméstico",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "5407",
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     10,
+     13
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/29931",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "195",
+  "note": "Publicada el 13-10-2015. Texto leído por OCR (arts. 10, 18-20, 25)."
+ },
+ {
+  "id": "ley6137_2018",
+  "type": "legislation",
+  "title": "Ley N° 6137 que eleva al rango de Ministerio a la Secretaría de Acción Social y pasa a denominarse Ministerio de Desarrollo Social",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "6137",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     8,
+     10
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/55946",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "153",
+  "note": "Promulgación 10-08-2018 (catálogo Gaceta); texto no leído."
+ },
+ {
+  "id": "ley6380_2019",
+  "type": "legislation",
+  "title": "Ley N° 6380 De modernización y simplificación del sistema tributario nacional",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "6380",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     9,
+     25
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "186",
+  "note": "Gaceta Oficial N° 186 del 25-09-2019. Promulgación 25-09-2019. Texto leído en la versión HTML de BACN."
+ },
+ {
+  "id": "ley6381_2020",
+  "type": "legislation",
+  "title": "Ley N° 6381 que modifica y amplía la Ley N° 3728/2009",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "6381",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     1,
+     2
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/61953",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "10",
+  "note": "Sanción 02-01-2020 según el catálogo; publicada en la Gaceta N° 10 del 15-01-2020. Extracto BACN: art. 3, inscripción automática a los 65 años; texto completo no leído."
+ },
+ {
+  "id": "ley7067_2023",
+  "type": "legislation",
+  "title": "Ley N° 7067 Que modifica el artículo 100 numeral 3) inciso h) de la Ley N° 6380/2019",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "7067",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     7,
+     10
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/11881/ley-n-7067-modifica-el-articulo-100-numeral-3-inciso-h-de-la-ley-n-63802019-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional",
+  "note": "Promulgación 10-07-2023, publicación 13-07-2023 (BACN), tras objeción total (Decreto 9153/2023) rechazada. Gaceta no identificada."
+ },
+ {
+  "id": "ley7143_2023",
+  "type": "legislation",
+  "title": "Ley N° 7143 Que crea la Dirección Nacional de Ingresos Tributarios",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "7143",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     8,
+     4
+    ]
+   ]
+  },
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "149",
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/12282/ley-n-7143-que-crea-la-direccion-nacional-de-ingresos-tributarios",
+  "note": "Sanción 20-07-2023 (BACN). Gaceta n° 149 del 04-08-2023 (catálogo); fecha de promulgación por releer en la imagen de la Gaceta."
+ },
+ {
+  "id": "ley7232_2024",
+  "type": "legislation",
+  "title": "Ley N° 7232 que transfiere el programa de pensión alimentaria para adultos mayores al Ministerio de Desarrollo Social",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "7232",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     15
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/86357",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "11",
+  "note": "Gaceta N° 11 del 16-01-2024; conocida por el catálogo y el título (texto no leído). À distinguer de la Ley N° 7264/2024 (Hambre Cero, Gaceta n° 66, hors périmètre de ce volume) : numéros, objets et Gaceta distincts, tous deux attestés avec URL propre — pas de conflit réel malgré la proximité des numéros."
+ },
+ {
+  "id": "ley7322_2024",
+  "type": "legislation",
+  "title": "Ley N° 7322 que establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "7322",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     28
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/12625/ley-n-73222024-que-establece-la-pension-universal-para-las-personas-adultas-mayores-y-dispone-beneficios-de-acceso-e-inclusion",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "215",
+  "note": "Promulgación y publicación 28-10-2024 (BACN); aprobada Diputados 07-08-2024, Senado 14-08-2024 tras objeción parcial (Decreto 2519/2024, contenido no leído)."
+ },
+ {
+  "id": "ley7446_2024",
+  "type": "legislation",
+  "title": "Ley N° 7446 por el cual se sustituyen, modifican e incorporan varias disposiciones del régimen legal del Instituto de Previsión Social",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "7446",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     30
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/90196",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "269",
+  "note": "Promulgación 30-12-2024; vigencia al día siguiente de la publicación (art. 12). Texto leído por OCR (tesseract fra; Gaceta escaneada, sin capa de texto)."
+ },
+ {
+  "id": "ley7633_2026",
+  "type": "legislation",
+  "title": "Ley N° 7633 que establece medidas para la reforma del sistema de jubilaciones y pensiones del sector público (de la reforma de la Caja Fiscal)",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "7633",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     18
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/12960/ley-n-7633-2026-que-establece-medidas-para-la-reforma-del-sistema-de-jubilaciones-y-pensiones-del-sector-p-blico-de-la-reforma-de-la-caja-fiscal",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "67",
+  "note": "Promulgación y publicación 18-03-2026 (BACN); sanción Senado 11-03-2026, Diputados 17-03-2026. Texto cotejado por OCR (Gaceta) y HTML (BACN)."
+ },
+ {
+  "id": "ley98_1992",
+  "type": "legislation",
+  "title": "Ley N° 98 que establece el régimen unificado de jubilaciones y pensiones y modifica las disposiciones del Decreto-Ley N° 1860/50",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "98",
+  "issued": {
+   "date-parts": [
+    [
+     1992
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/4394/ley-n-98",
+  "note": "Art. 2: nueva redacción del art. 17 del Decreto-Ley 1860/50 (aporte obrero 9 %, patronal 14 %). Fecha: la ficha BACN es incoherente (promulgación anterior a la sanción del Senado); no citar el día sin la Gaceta."
+ },
+ {
+  "id": "mds_pension_adultos_mayores",
+  "type": "webpage",
+  "title": "Decreto N° 3139/2024 (copia MDS)",
+  "author": [
+   {
+    "literal": "Ministerio de Desarrollo Social"
+   }
+  ],
+  "language": "es",
+  "URL": "https://adultosmayores.mds.gov.py/normativas/decreto.pdf",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     18
+    ]
+   ]
+  },
+  "note": "Copia del Decreto N° 3139/2024 alojada por el MDS; usada por OCR ante el escaneo sin capa de texto de la Gaceta n° 265."
+ },
+ {
+  "id": "mds_res433_2024",
+  "type": "legislation",
+  "title": "Resolución MDS N° 433/2024 que abroga la Resolución N° 563/2016 y aprueba el Manual Operativo del Programa Tekoporã",
+  "authority": "Ministerio de Desarrollo Social",
+  "number": "433",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://biblioteca.mds.gov.py/bitstream/handle/123456789/2177/433-24-SE-ABROGA-LA-RES.-N%c2%b0-563-2016-Y-SE-APRUEBA-EL-MANUAL-OPERATIVO-DEL-PROGRAMA-TEKOPORA.pdf",
+  "note": "PDF de 14 p., escaneado; contenido no leído (OCR no terminado). Título confirmado por el nombre del archivo en la biblioteca MDS."
+ },
+ {
+  "id": "mds_tekopora",
+  "type": "webpage",
+  "title": "Tekoporã – Programas",
+  "author": [
+   {
+    "literal": "Ministerio de Desarrollo Social"
+   }
+  ],
+  "language": "es",
+  "URL": "https://www.mds.gov.py/index.php/programas/tekopora",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     18
+    ]
+   ]
+  },
+  "note": "Página oficial consultada el 2026-12-18 (V-off); montos (bono alimentario, por participante, discapacidad severa, familias indígenas) y periodicidad bimensual; cita como normativa la Ley 5189/2014, la Ley 5282/2014 y la Ley 7089/2023 (no leídas)."
+ },
+ {
+  "id": "mef_caja_fiscal_2026",
+  "type": "report",
+  "title": "Sistema de Jubilaciones y Pensiones del Sector Público (Caja Fiscal)",
+  "author": [
+   {
+    "literal": "Ministerio de Economía y Finanzas, Dirección General de Jubilaciones y Pensiones"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     1
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.mef.gov.py/sites/default/files/2026-01/PresCajaFiscal.pdf",
+  "note": "Presentación, 21 p.; datos a diciembre 2025 (SINARH, JUPE); estudio actuarial MEF 2024."
+ },
+ {
+  "id": "mef_comparacion_ley125_ley2421",
+  "type": "report",
+  "title": "Comparación del texto de la Ley 125/91 con el texto de la Ley 2421/04",
+  "author": [
+   {
+    "literal": "Ministerio de Economía y Finanzas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://www.mef.gov.py/sites/default/files/2025-08/Comparaci%C3%B3n%20Ley%20125-1991%20-%20Ley%202.421-2004.pdf",
+  "language": "es",
+  "note": "Cuadro comparativo, 60 p.; fuente secundaria."
+ },
+ {
+  "id": "mef_ifp_2024",
+  "type": "report",
+  "title": "Informe de las Finanzas Públicas de la República del Paraguay 2024",
+  "author": [
+   {
+    "literal": "Ministerio de Economía y Finanzas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     2
+    ]
+   ]
+  },
+  "URL": "https://www.mef.gov.py/sites/default/files/2025-02/Informe%20de%20las%20Finanzas%20Pu%CC%81blicas%202024.pdf",
+  "language": "es",
+  "note": "Tabla 2 (p. 22): ingresos tributarios según clasificación DNIT, 2022-2023."
+ },
+ {
+  "id": "mef_ifp_2025",
+  "type": "report",
+  "title": "Informe de las Finanzas Públicas de la República del Paraguay 2025",
+  "author": [
+   {
+    "literal": "Ministerio de Economía y Finanzas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3
+    ]
+   ]
+  },
+  "URL": "https://www.mef.gov.py/sites/default/files/2026-03/IFP_2025_vf1.pdf",
+  "language": "es",
+  "note": "Tabla 2 (p. 26): ingresos tributarios según clasificación DNIT, 2024-2025."
+ },
+ {
+  "id": "rg69_2020",
+  "type": "legislation",
+  "title": "Resolución General N° 69/2020 por la cual se reglamentan las disposiciones relativas al Impuesto a la Renta Personal (IRP) y se aprueban los formularios de declaraciones juradas",
+  "authority": "Subsecretaría de Estado de Tributación (SET)",
+  "number": "69",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     11,
+     5
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.dnit.gov.py/documents/d/global/resolucion-general-n-69_2020_-irp",
+  "note": "Texto leído en relais no oficial (baselegal.com.py) hasta el art. 1 solamente; URL DNIT no abierta."
+ },
+ {
+  "id": "una_recaudacion_irp_2018",
+  "type": "article-journal",
+  "title": "Recaudación del Impuesto a la Renta Personal. Periodo 2012-2017",
+  "container-title": "Revista Científica del Instituto de Investigaciones en Ciencias Sociales (UNA)",
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "URL": "https://scielo.iics.una.py/scielo.php?script=sci_arttext&pid=S2076-054X2018004600062",
+  "language": "es",
+  "note": "Fuente secundaria; autor y paginación no relevados; datos SET."
+ }
+]

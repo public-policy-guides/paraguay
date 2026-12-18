@@ -1,0 +1,46 @@
+# Overview {#sec-prestations-sociales-presentation}
+
+This volume covers Paraguay's two main non-contributory cash benefits, both run by the Ministry of Social Development ([MDS](#g-mds)). The first is the [universal pension](#g-pension-universal) for persons over 65, established by Ley 7322/2024, whose monthly amount may not fall below a quarter of the [legal minimum wage](#g-sml) [@ley7322_2024, art. 3]. The second is Tekoporã, the [conditional cash transfer](#g-tmc) to families in poverty and extreme poverty, regulated by Ley 4087/2011 [@ley4087_2011, arts. 1 and 4]. Neither is financed by contributions: the pension draws on a dedicated fund fed by tax revenue [@ley7322_2024, arts. 7-8], and Tekoporã is a subsidy in cash conditioned on the family's commitments on schooling and health [@ley4087_2011, art. 4].
+
+| Benefit | Who receives it | What it pays | Founding text |
+|---|---|---|---|
+| Universal pension for older persons (@sec-pension-universal) | Persons over 65 (60 with a severe disability, 55 in Indigenous communities) with no salary, pension, social-security contribution or income tax | A monthly allowance of at least 25 % of the legal minimum wage | Ley 7322/2024 [@ley7322_2024] |
+| Tekoporã (@sec-tekopora) | Families in poverty and extreme poverty that meet conditions on schooling, vaccination and health checks | A food allowance per family and an amount per eligible member, paid every two months [@mds_tekopora] | Ley 4087/2011 [@ley4087_2011] |
+
+: Non-contributory cash benefits covered by this volume, Paraguay, 1 January 2026 {#tbl-prestations-carte .striped}
+
+In 2025, the two benefits made up 5.6 % and 1.9 % of the income of the poorest fifth of households, against 1.5 % and 0.2 % of the income of all households (@tbl-prestations-poids) [@ine_pobreza_monetaria_2025, p. 20].
+
+| Benefit | All households<br>(% of total income) | Poorest fifth<br>(% of total income) |
+|---|---:|---:|
+| Pension for older persons ("Adulto Mayor") | 1.5 | 5.6 |
+| Tekoporã | 0.2 | 1.9 |
+
+: What the two benefits weigh in household income, Paraguay, 2025 (%) {#tbl-prestations-poids .striped}
+
+Source: Instituto Nacional de Estadística, *Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025*, cuadro 4 [@ine_pobreza_monetaria_2025, p. 20].
+
+Note: official statistical survey (EPHC 2025), income declared by households. Reference population: excluding Boquerón, Alto Paraguay, Indigenous communities, collective dwellings and live-in domestic employees [@ine_pobreza_monetaria_2025, pp. 15-17].
+
+The volume has two chapters.
+
+- **Universal pension for older persons** (@sec-pension-universal). The chapter sets out the 2024 law that replaced the *pensión alimentaria* created in 2009, the conditions of entry and the exclusions, the floor tied to the minimum wage and the gradual incorporation of beneficiaries from the oldest to the youngest, and the earlier access granted to persons with a severe disability and to Indigenous communities.
+- **Tekoporã** (@sec-tekopora). The chapter traces the programme from its start in 2005 to its law of 2011, explains the conditions and the scale of the transfer as published by the MDS, and describes the single amount paid to Indigenous families.
+
+::: {.callout-note title="Reading conventions"}
+
+- **Date of the law.** Each chapter states the law on 1 January 2026; later texts are mentioned when they are identified.
+- **Amounts.** Amounts are in current guaraníes (G). The Tekoporã amounts are those published by the MDS on its programme page, consulted on 18 December 2026; the date from which they apply is not established.
+- **Families of figures.** Budgetary, administrative and survey figures are kept apart. The shares of household income come from the household survey of the National Institute of Statistics (INE) and are not budgetary ratios.
+- **Spanish terms.** Legal terms are kept in Spanish, in italics, with a link to the glossary at their first occurrence.
+
+:::
+
+| Related subject | Where it is treated |
+|---|---|
+| Contributory retirement pensions (IPS, Caja Fiscal) | Pensions volume |
+| Monetary poverty (INE household survey) | Framework volume |
+| School meals ([Hambre Cero](#g-hambre-cero)) | Future chapter of this volume |
+| Social electricity tariff (ANDE) | Future chapter of this volume |
+
+: Subjects related to this volume and where they are treated {#tbl-prestations-limitrophes .striped}

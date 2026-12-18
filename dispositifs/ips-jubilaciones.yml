@@ -1,0 +1,276 @@
+# Dispositif « IPS pensions — retraites de vieillesse, invalidité, survivants, minimum »
+# (Paraguay) — étapes datées et textes. Validé par socle.dispositif ; alimente la chronologie ET
+# la base législative du chapitre « IPS pensions ».
+# Régimes : — (vieillesse : ordinaire, anticipée, proportionnelle) ; invalidez ; sobrevivientes ;
+#           minimo (haber mínimo).
+# statut : verifie | annonce | a_reconstituer, d'après docs/notes/cotisations-retraites-note.md
+# (V / V-sec / NV). Plan du chapitre : docs/notes/retraites-ips-plan.yml ; classement des textes :
+# docs/notes/cotisations-retraites-plan.md § 4.
+# Ids repris de la maquette /tmp/plantest-cot/dispositifs/ips-jubilaciones.yml (non versée).
+#
+# Points NV, volontairement omis faute de texte lu ou de date établie :
+# - retraite proportionnelle « + 4 points par année au-delà de 15 ans jusqu'à 100 % » : texte de
+#   la Ley 4290/2011 non lu, règle non retrouvée dans la Ley 7446 (note § 3) — non saisie.
+# - plafond de pension (« 300 jornales ») : article non trouvé — non saisi.
+# - point de départ exact du comptage 36 → 120 mois (vigueur au 31-12-2024, mais la loi ne fixe
+#   pas le jour calendaire du comptage) — non saisi comme paramètre daté ; signalé en prose au
+#   plan, pas ici.
+# - conditions d'âge/durée du conjoint survivant (< 40 ans, paiement unique) : non vérifiées.
+
+langue_origine: en  # champs saisis en anglais (socle gen-es) ; es par traductions
+id: ips-jubilaciones
+titre: IPS pensions
+
+etapes:
+  - periode: "1992"
+    id: ipsj-1992
+    nature: >
+      "Régimen unificado de jubilaciones y pensiones": ordinary pension at 60 years and 25 years
+      of contributions, 100 % of the average of the last 36 months of declared wages; early
+      pension at 55 years and 30 years, 80 % + 4 percentage points per year of age beyond 55, up
+      to 59 (96 %); disability 50 % + 1.5 point per 50 weeks of contributions beyond 150;
+      survivors' pension 60 % of the deceased's pension.
+    date_effet: "1992-12-22"
+    portee: rupture
+    statut: verifie
+    ce_que_cherche: "régimen unificado de jubilaciones y pensiones"
+    avant: "benefits under Decreto-Ley 1860/50 (1950-1956), not read in this pass"
+    apres: "ordinary pension 60/25 years, 100 % of the average of the last 36 months; early pension 55/30 years, 80 % rising to 96 %"
+    traductions:
+      es:
+        nature: >
+          «Régimen unificado de jubilaciones y pensiones»: jubilación ordinaria a los 60 años y
+          25 años de cotizaciones, 100 % del promedio de los últimos 36 meses de salarios
+          declarados; jubilación anticipada a los 55 años y 30 años, 80 % + 4 puntos porcentuales
+          por año de edad más allá de los 55, hasta los 59 (96 %); invalidez 50 % + 1,5 punto por
+          cada 50 semanas de cotizaciones más allá de 150; pensión de sobrevivientes 60 % de la
+          jubilación del fallecido.
+        avant: >-
+          prestaciones bajo el Decreto-Ley 1860/50 (1950-1956), no leídas en esta pasada
+        apres: >-
+          jubilación ordinaria 60/25 años, 100 % del promedio de los últimos 36 meses; jubilación
+          anticipada 55/30 años, 80 % que sube al 96 %
+    textes:
+      - titre: Ley N° 98 que establece el régimen unificado de jubilaciones y pensiones y modifica las disposiciones del Decreto-Ley N° 1860/50
+        article: art. 2 (nueva redacción de los arts. 59-62 del Decreto-Ley N° 1860/50)
+        cle: ley98_1992
+
+  - periode: "1992 (survivors)"
+    nature: >
+      Survivors' pension: 60 % of the pension the deceased received or was entitled to, in an
+      exclusive order of eligible beneficiaries, conditional on the deceased being a pensioner,
+      entitled to a pension, or having at least 750 weeks of contributions. Not modified by Ley
+      7446/2024 (its art. 62 is absent from the 2024 reform).
+    date_effet: "1992-12-22"
+    portee: etape
+    rupture_de: ipsj-1992
+    regime: sobrevivientes
+    statut: verifie
+    traductions:
+      es:
+        periode: "1992 (sobrevivientes)"
+        nature: >
+          Pensión de sobrevivientes: 60 % de la jubilación que el fallecido percibía o tenía
+          derecho a percibir, en un orden excluyente de beneficiarios, condicionada a que el
+          fallecido fuera jubilado, tuviera derecho a jubilación, o contara con al menos 750
+          semanas de cotizaciones. No modificada por la Ley 7446/2024 (su art. 62 está ausente de
+          la reforma de 2024).
+    textes:
+      - titre: Ley N° 98/1992
+        article: art. 2 (art. 62 del Decreto-Ley N° 1860/50)
+        cle: ley98_1992
+
+  - periode: "2011"
+    nature: >
+      Title cited in secondary sources for the proportional pension rule; text not read in this
+      pass ("reconocimiento de servicios anteriores… y modifica parcialmente el art. 59 del
+      Decreto-Ley N° 1860/50").
+    date_effet: "2011-04-06"
+    statut: annonce
+    traductions:
+      es:
+        nature: >
+          Título citado en fuentes secundarias para la regla de jubilación proporcional; texto no
+          leído en esta pasada («reconocimiento de servicios anteriores… y modifica parcialmente
+          el art. 59 del Decreto-Ley N° 1860/50»).
+    textes:
+      - titre: Ley N° 4290 que establece el derecho a solicitar reconocimiento de servicios anteriores en el Instituto de Previsión Social y modifica parcialmente el artículo 59 del Decreto-Ley N° 1860/50
+        article: texto no leído
+        jo: Gaceta Oficial N° 67 del 06-04-2011
+
+  - periode: "2011 (minimum pension)"
+    id: ipsj-2011
+    nature: >
+      Minimum pension: no IPS pension below 33 % of the legal minimum wage, updated each year on
+      the consumer price index (BCP); applies to both existing and new pensions; not cumulative
+      with other IPS benefits already above the minimum.
+    date_effet: "2011-09-14"
+    portee: rupture
+    regime: minimo
+    statut: verifie
+    ce_que_cherche: "establece un haber mínimo jubilatorio y de pensiones para los asegurados del Instituto de Previsión Social"
+    apres: "no IPS pension below 33 % of the legal minimum wage, CPI-indexed"
+    traductions:
+      es:
+        periode: "2011 (haber mínimo)"
+        nature: >
+          Haber mínimo: ninguna jubilación del IPS por debajo del 33 % del salario mínimo legal,
+          actualizado cada año según el índice de precios al consumidor (BCP); se aplica tanto a
+          las jubilaciones existentes como a las nuevas; no acumulable con otras prestaciones del
+          IPS ya superiores al mínimo.
+        apres: >-
+          ninguna jubilación del IPS por debajo del 33 % del salario mínimo legal, indexada al IPC
+    textes:
+      - titre: Ley N° 4426 que establece un haber mínimo jubilatorio y de pensiones para los asegurados del Instituto de Previsión Social
+        article: arts. 1-3
+        jo: Gaceta Oficial N° 178 del 14-09-2011
+
+  - periode: "2024"
+    id: ipsj-2024
+    nature: >
+      "Se sustituyen, modifican e incorporan varias disposiciones del régimen legal del IPS":
+      the reference wage lengthens from 36 to 120 months, one month per month of the law's
+      validity, the last 36 months in nominal terms and earlier months revalued by the CPI, with
+      a transitional option for the full 120-month average at the insured's request (art. 6).
+      Disability is redefined (art. 3). Explanatory memorandum not read.
+    date_effet: "2024-12-31"
+    portee: rupture
+    statut: verifie
+    ce_que_cherche: "se sustituyen, modifican e incorporan varias disposiciones del régimen legal del Instituto de Previsión Social"
+    avant: "36-month reference wage (1992); disability 50 % + 1.5 point per 50 weeks beyond 150"
+    apres: "reference wage lengthened to 120 months, one month per month of validity; disability 50 % + 1.5 point per year of contributions beyond 3 years"
+    traductions:
+      es:
+        nature: >
+          «Se sustituyen, modifican e incorporan varias disposiciones del régimen legal del IPS»:
+          el salario de referencia se extiende de 36 a 120 meses, un mes por cada mes de vigencia
+          de la ley, los últimos 36 meses en términos nominales y los meses anteriores revalorizados
+          según el IPC, con una opción transitoria por el promedio completo de 120 meses a pedido
+          del asegurado (art. 6). Se redefine la invalidez (art. 3). Exposición de motivos no
+          leída.
+        avant: >-
+          salario de referencia de 36 meses (1992); invalidez 50 % + 1,5 punto por cada 50 semanas
+          más allá de 150
+        apres: >-
+          salario de referencia extendido a 120 meses, un mes por cada mes de vigencia; invalidez
+          50 % + 1,5 punto por año de cotizaciones más allá de 3 años
+    textes:
+      - titre: Ley N° 7446 por el cual se sustituyen, modifican e incorporan varias disposiciones del régimen legal del Instituto de Previsión Social
+        article: arts. 1-3, 6, 12
+        jo: Gaceta Oficial N° 269 del 30-12-2024
+        cle: ley7446_2024
+        lecture: Gaceta escaneada; OCR (tesseract fra)
+
+  - periode: "2024 (disability)"
+    nature: >
+      Disability recast: common illness or non-occupational accident, 50 % of the average of the
+      last 120 months preceding the declaration + 1.5 point per year of contributions beyond 3
+      years, up to 100 %; occupational accident or disease, a scale by capacity loss (30-100 %)
+      and seniority (3-5, 6-9, 10-14, 15-19, 20+ years) — at 100 % capacity loss: 75 %, 79.5 %,
+      85.5 %, 93 %, 100 % of average pay.
+    date_effet: "2024-12-31"
+    portee: etape
+    rupture_de: ipsj-2024
+    regime: invalidez
+    statut: verifie
+    traductions:
+      es:
+        periode: "2024 (invalidez)"
+        nature: >
+          Reformulación de la invalidez: enfermedad común o accidente no laboral, 50 % del
+          promedio de los últimos 120 meses anteriores a la declaración + 1,5 punto por año de
+          cotizaciones más allá de 3 años, hasta el 100 %; accidente de trabajo o enfermedad
+          profesional, una escala según pérdida de capacidad (30-100 %) y antigüedad (3-5, 6-9,
+          10-14, 15-19, 20+ años) — a pérdida de capacidad del 100 %: 75 %, 79,5 %, 85,5 %, 93 %,
+          100 % del salario promedio.
+    textes:
+      - titre: Ley N° 7446/2024
+        article: art. 3 (nueva redacción del art. 61 del Decreto-Ley N° 1860/50)
+        jo: Gaceta Oficial N° 269 del 30-12-2024
+
+  - periode: "2024 (ANDE)"
+    nature: >
+      ANDE pension, unchanged in substance by the 2024 reform beyond a cross-reference: 15 years
+      and 60 years, 42.5 %, +1.5 point per year up to 57.5 %, on a 120-month base.
+    date_effet: "2024-12-31"
+    portee: ajustement
+    statut: verifie
+    traductions:
+      es:
+        periode: "2024 (ANDE)"
+        nature: >
+          Jubilación ANDE, sin cambios de fondo por la reforma de 2024 más allá de una remisión
+          cruzada: 15 años y 60 años, 42,5 %, +1,5 punto por año hasta el 57,5 %, sobre una base
+          de 120 meses.
+    textes:
+      - titre: Ley N° 7446/2024
+        article: art. 4 (art. 6 de la Ley N° 98/1992)
+        jo: Gaceta Oficial N° 269 del 30-12-2024
+
+parametres:
+  - id: ips_edad_ordinaria
+    libelle: 'Ordinary pension: age'
+    unite: years
+    valeurs: {"1992-12-22": 60}
+    etapes: {"1992-12-22": "ipsj-1992"}
+    traductions:
+      es:
+        libelle: 'Jubilación ordinaria: edad'
+  - id: ips_anios_ordinaria
+    libelle: 'Ordinary pension: years of contributions'
+    unite: years
+    valeurs: {"1992-12-22": 25}
+    etapes: {"1992-12-22": "ipsj-1992"}
+    traductions:
+      es:
+        libelle: 'Jubilación ordinaria: años de cotizaciones'
+  - id: ips_tasa_ordinaria
+    libelle: 'Ordinary pension: replacement rate'
+    unite: "%"
+    valeurs: {"1992-12-22": 1.0}
+    etapes: {"1992-12-22": "ipsj-1992"}
+    traductions:
+      es:
+        libelle: 'Jubilación ordinaria: tasa de reemplazo'
+  - id: ips_tasa_anticipada
+    libelle: 'Early pension at 55: replacement rate'
+    unite: "%"
+    valeurs: {"1992-12-22": 0.8}
+    etapes: {"1992-12-22": "ipsj-1992"}
+    traductions:
+      es:
+        libelle: 'Jubilación anticipada a los 55: tasa de reemplazo'
+  - id: ips_meses_base_objetivo
+    libelle: 'Reference wage: months averaged (once phased in)'
+    unite: months
+    valeurs: {"1992-12-22": 36, "2024-12-31": 120}
+    etapes: {"1992-12-22": "ipsj-1992", "2024-12-31": "ipsj-2024"}
+    # La cible de 120 mois est V (Ley 7446 art. 6) ; la montée mensuelle (un mois par mois de
+    # vigueur) n'a pas de point de départ fixé par la loi — non saisie comme palier daté ici.
+    traductions:
+      es:
+        libelle: 'Salario de referencia: meses promediados (una vez implementado)'
+  - id: ips_tasa_invalidez_base
+    libelle: 'Disability: base rate'
+    unite: "%"
+    valeurs: {"1992-12-22": 0.5}
+    etapes: {"1992-12-22": "ipsj-1992"}
+    traductions:
+      es:
+        libelle: 'Invalidez: tasa base'
+  - id: ips_tasa_reversion
+    libelle: 'Survivors: rate'
+    unite: "%"
+    valeurs: {"1992-12-22": 0.6}
+    etapes: {"1992-12-22": "ipsj-1992"}
+    traductions:
+      es:
+        libelle: 'Sobrevivientes: tasa'
+  - id: ips_haber_minimo_sml
+    libelle: 'Minimum pension (share of the minimum wage)'
+    unite: "%"
+    valeurs: {"2011-09-14": 0.33}
+    etapes: {"2011-09-14": "ipsj-2011"}
+    traductions:
+      es:
+        libelle: 'Haber mínimo (porción del salario mínimo)'

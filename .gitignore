@@ -1,0 +1,64 @@
+corpus/
+*.pdf
+*.xls
+*.xlsx
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+.DS_Store
+
+# Quarto
+site/_site/
+.quarto/
+**/.quarto/
+
+# figures générées au rendu
+site/figures/
+site/_fig/
+site/.figcache/
+
+# habillage déposé par socle-structurer / socle-assembler (thème, CSL, filtres, scripts, navigation)
+**/_socle_*
+
+# annexe glossaire par volume (glossaire_annexe: par_volume), régénérée
+/site/en/*/_glossaire.qmd
+/site/en/*/_glossaire.infobulles.html
+/site/es/*/_glossaire.qmd
+/site/es/*/_glossaire.infobulles.html
+
+# configuration pi générée par socle-agents (propre à la machine)
+.pi/settings.json
+
+# Données : jamais versionnées (corpus, microdonnées, tableurs, archives, scans)
+data/raw/
+donnees/
+*.sav
+*.dta
+*.sas7bdat
+*.parquet
+*.zip
+*.7z
+*.doc
+*.docx
+*.tif
+*.tiff
+.claude/settings.local.json
+/.claude/
+
+# Rendu assemblé et sorties de livres
+local_site/
+**/_site/
+site/*/index.html
+site/*/index_files/
+
+# cache d'exécution Quarto et images des figures (régénérés au rendu)
+**/_freeze/
+**/_fig/
+
+# Diagnostics et état local (non versionnés)
+data/diagnostics/

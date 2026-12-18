@@ -1,0 +1,9 @@
+```{=comment}
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
+```
+
+| Since | What applies on 18 March 2026 | Text |
+|---|---|---|
+| 2026 | 16 %/19 % contribution depending on the sector's result; 10 % State-employer contribution; revaluation capped at 25 % of the minimum wage per beneficiary | Ley N° 7633 que establece medidas para la reforma del sistema de jubilaciones y pensiones del sector público (de la reforma de la Caja Fiscal), arts. 1-11, 19-24 [@ley7633_2026] |
+| 2026 (teachers) | Magisterio, university teaching staff, Institutos de Educación Superior and judges: ordinary retirement from 53 years and 25 years of contributions, 78 % (53) rising to 85 % (58 or more) at 25 years, and up to 90 % at 30 years, +1 point per additional year of contributions; female teachers gain one year of service per child born while teaching, up to 2 children; base = average of the last 5 years (10 years for the Magisterio if turnos/horas cátedra increased); transition: teachers with 20 or more years of contributions at entry into force may opt for the former Ley 2345 art. 13 regime; judges with 20 years and 58 years may opt for the former DL 23/1954 art. 1 regime, within 6 months. | Ley N° 7633/2026, arts. 12-15 (reglas de jubilación), 13-14 (transición) (Gaceta Oficial N° 67 del 18-03-2026) |
+| 2026 (police and armed forces) | Police and armed forces: retirement at 55 years and 25 years of contributions, replacement rate from 75 % (25 years, 55) to 90 % (30 years, 60 or more), base = average of the last 5 years; ends the alignment of pensions on serving members' pay ("equiparación"); transition for those who entered under Ley 1115/1997, who may keep the benefit from 15 years of service. | Ley N° 7633/2026, art. 17 (nuevo art. 93 de la Ley N° 7280/2024), art. 18 (Gaceta Oficial N° 67 del 18-03-2026) |

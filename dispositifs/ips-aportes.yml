@@ -1,0 +1,481 @@
+# Dispositif « IPS contributions — cotisations du régime général et de ses sections secondaires »
+# (Paraguay) — étapes datées et textes. Validé par socle.dispositif ; alimente la chronologie ET
+# la base législative du chapitre « Social contributions (IPS) ».
+# Régimes : — (régime général des dépendants) ; adicional (2,5 % patronal additionnel) ;
+#           jubilados (6 % des retraités) ; voluntarios (continuité, affiliation volontaire) ;
+#           especiales (ANDE, enseignants, rachat de services antérieurs).
+# statut : verifie | annonce | a_reconstituer, d'après docs/notes/cotisations-retraites-note.md
+# (V / V-sec / NV). Plan du chapitre : docs/notes/cotisations_sociales-ips-plan.yml ;
+# classement des textes : docs/notes/cotisations-retraites-plan.md § 4.
+# Ids repris de la maquette /tmp/plantest-cot/dispositifs/ips-aportes.yml (non versée).
+#
+# Points non établis sur pièce (NV), volontairement omis ou laissés en l'état faute de date :
+# - fondement légal initial et répartition du 2,5 % additionnel entre bénéficiaires (SENEPA, SNPP,
+#   Sinafocal) : non identifié sur pièce (note § 0.1, § 2.3) ; aucune étape datée ici.
+# - vigueur actuelle de la contribution de l'État de 1,5 % (Ley 98/1992 art. 17 c) : la Ley 7446
+#   renvoie à un art. 17 « modificado por esta ley » qu'elle ne modifie pas (note § 2.4) ; non saisie
+#   en paramètre (vigueur non établie).
+# - actualité du 6 % des retraités et des taux ANDE/enseignants au-delà de 1992 : non cherchée.
+
+langue_origine: en  # champs saisis en anglais (socle gen-es) ; es par traductions
+id: ips-aportes
+titre: IPS contributions
+
+etapes:
+  - periode: "1943"
+    id: ips-1943
+    nature: >
+      Creation of the Instituto de Previsión Social (title as cited by Ley 7446/2024, art. 1:
+      "Decreto Ley N° 17.071, del 18 de febrero de 1943 de creación del Instituto de Previsión
+      Social"). Text itself not read in this pass.
+    date_effet: "1943-02-18"
+    statut: annonce
+    traductions:
+      es:
+        nature: >
+          Creación del Instituto de Previsión Social (título citado por la Ley 7446/2024, art. 1:
+          «Decreto Ley N° 17.071, del 18 de febrero de 1943 de creación del Instituto de Previsión
+          Social»). Texto no leído en esta pasada.
+    textes:
+      - titre: Decreto-Ley N° 17.071/1943 de creación del Instituto de Previsión Social
+        article: texto no leído (citado por la Ley 7446/2024, art. 1)
+
+  - periode: "1950-1956"
+    nature: >
+      Organic charter of the IPS (Decreto-Ley N° 1860/1950, "por el cual se modifica el Decreto
+      Ley N° 17.071"), approved by Ley N° 375/1956 (27 August 1956, per Ley 98/1992 art. 2). Its
+      arts. 17 (resources), 23-24 (funds) and 59-62 (benefits) are known only through their later
+      rewriting by Ley 98/1992; the original text (Ley 375/1956 in particular) was not found in
+      the Gaceta catalogue and was not read.
+    date_effet: "1956-08-27"
+    statut: annonce
+    traductions:
+      es:
+        nature: >
+          Carta orgánica del IPS (Decreto-Ley N° 1860/1950, «por el cual se modifica el Decreto
+          Ley N° 17.071»), aprobada por la Ley N° 375/1956 (27 de agosto de 1956, según la Ley
+          98/1992 art. 2). Sus arts. 17 (recursos), 23-24 (fondos) y 59-62 (prestaciones) solo se
+          conocen por su reescritura posterior por la Ley 98/1992; el texto original (en
+          particular la Ley 375/1956) no fue hallado en el catálogo de la Gaceta y no fue leído.
+    textes:
+      - titre: Decreto-Ley N° 1860/1950 que modifica el Decreto-Ley N° 17.071
+        article: arts. 17, 23-24, 59-62 (texto no leído; conocido por su reescritura posterior)
+      - titre: Ley N° 375/1956 que aprueba el Decreto-Ley N° 1860/1950
+        article: texto no leído (ausente del catálogo de la Gaceta)
+
+  - periode: "1958-1987"
+    nature: >
+      Complementary laws cited only by the title of Ley 98/1992 (which the latter amends):
+      Ley 537/1958 (maternity), Ley 430/1973 (complementary pensions, later amended for the
+      buy-back of past service and for voluntary continuation), Ley 1286/1987. Texts not read.
+    date_effet: "1987-12-04"
+    statut: annonce
+    traductions:
+      es:
+        nature: >
+          Leyes complementarias citadas solamente por el título de la Ley 98/1992 (que las
+          modifica): Ley 537/1958 (maternidad), Ley 430/1973 (pensiones complementarias,
+          posteriormente modificada para el rescate de servicios anteriores y para la continuación
+          voluntaria de la afiliación), Ley 1286/1987. Textos no leídos.
+    textes:
+      - titre: Ley N° 537/1958
+        article: texto no leído (citado por el título de la Ley 98/1992)
+      - titre: Ley N° 430/1973
+        article: texto no leído (citado por el título de la Ley 98/1992; arts. 14, 23, 25 reescritos por la Ley 98 art. 4)
+      - titre: Ley N° 1286/1987
+        article: texto no leído (citado por el título de la Ley 98/1992)
+
+  - periode: "1992"
+    id: ips-1992
+    nature: >
+      "Régimen unificado de jubilaciones y pensiones": art. 2 rewrites arts. 2, 6-13, 17, 23, 24,
+      26-28, 30, 33, 59-68, 74, 77-79, 84 of Decreto-Ley 1860/50 — contribution rates (9 % worker,
+      14 % employer, 1.5 % the State on taxable wages), the allocation between funds (pension fund
+      12.5 %, sickness-maternity fund 9 %, administration 1.5 %; check: 12.5 + 9 + 1.5 = 23 =
+      9 + 14) and the rates of the special schemes. Art. 4 rewrites arts. 14, 23, 25 of Ley
+      430/1973 (buy-back of past service, voluntary continuation).
+    date_effet: "1992-12-22"
+    portee: rupture
+    statut: verifie
+    ce_que_cherche: "régimen unificado de jubilaciones y pensiones"
+    avant: "rates under Decreto-Ley 1860/50 (1950-1956), not read in this pass"
+    apres: "unified general scheme: 9 % worker + 14 % employer, allocated 12.5 % pension fund / 9 % sickness-maternity fund / 1.5 % administration; 1.5 % State contribution"
+    traductions:
+      es:
+        nature: >
+          «Régimen unificado de jubilaciones y pensiones»: el art. 2 reescribe los arts. 2, 6-13,
+          17, 23, 24, 26-28, 30, 33, 59-68, 74, 77-79, 84 del Decreto-Ley 1860/50 — tasas de
+          cotización (9 % obrero, 14 % patronal, 1,5 % el Estado sobre el salario imponible), la
+          asignación entre fondos (fondo de jubilaciones 12,5 %, fondo de enfermedad-maternidad
+          9 %, administración 1,5 %; control: 12,5 + 9 + 1,5 = 23 = 9 + 14) y las tasas de los
+          regímenes especiales. El art. 4 reescribe los arts. 14, 23, 25 de la Ley 430/1973
+          (rescate de servicios anteriores, continuación voluntaria).
+        avant: >-
+          tasas bajo el Decreto-Ley 1860/50 (1950-1956), no leídas en esta pasada
+        apres: >-
+          régimen general unificado: 9 % obrero + 14 % patronal, asignado 12,5 % fondo de
+          jubilaciones / 9 % fondo de enfermedad-maternidad / 1,5 % administración; 1,5 % de
+          aporte estatal
+    textes:
+      - titre: Ley N° 98 que establece el régimen unificado de jubilaciones y pensiones y modifica las disposiciones del Decreto-Ley N° 1860/50
+        article: art. 2 (nueva redacción de los arts. 17, 23-24 del Decreto-Ley N° 1860/50)
+        cle: ley98_1992
+
+  - periode: "1992 (retirees)"
+    nature: >
+      Health contribution of pensioners: "cuota del beneficiario de Jubilaciones y Pensiones,
+      6 % del monto de los respectivos beneficios" (DL 1860/50 art. 17 i, in the wording of Ley
+      98/1992 art. 2). Verified for 1992; whether it was modified since is not established.
+    date_effet: "1992-12-22"
+    portee: etape
+    rupture_de: ips-1992
+    regime: jubilados
+    statut: verifie
+    traductions:
+      es:
+        periode: "1992 (jubilados)"
+        nature: >
+          Cuota de salud de los jubilados: «cuota del beneficiario de Jubilaciones y Pensiones,
+          6 % del monto de los respectivos beneficios» (DL 1860/50 art. 17 i, en la redacción de la
+          Ley 98/1992 art. 2). Verificada para 1992; no está establecido si fue modificada desde
+          entonces.
+    textes:
+      - titre: Ley N° 98/1992
+        article: art. 2 (art. 17 i del Decreto-Ley N° 1860/50)
+        cle: ley98_1992
+
+  - periode: "1992 (special schemes)"
+    nature: >
+      Special-scheme rates set by the same rewriting of art. 17: ANDE (6 % worker / 12 %
+      employer, incisos ll, m), teachers (5.5 % of pay, inciso d; 2.5 % employer: private schools,
+      inciso f, and the Ministry of Education, inciso p), buy-back of past service (5 %, inciso ñ).
+      Rates as of 1992; later modifications not generally researched (teachers of the Caja Fiscal:
+      see the 2026 step below).
+    date_effet: "1992-12-22"
+    portee: etape
+    rupture_de: ips-1992
+    regime: especiales
+    statut: verifie
+    traductions:
+      es:
+        periode: "1992 (regímenes especiales)"
+        nature: >
+          Tasas de los regímenes especiales fijadas por la misma reescritura del art. 17: ANDE
+          (6 % obrero / 12 % patronal, incisos ll, m), docentes (5,5 % del salario, inciso d;
+          2,5 % patronal: colegios privados, inciso f, y el Ministerio de Educación, inciso p),
+          rescate de servicios anteriores (5 %, inciso ñ). Tasas vigentes en 1992; modificaciones
+          posteriores no investigadas en general (docentes de la Caja Fiscal: ver la etapa de 2026
+          más abajo).
+    textes:
+      - titre: Ley N° 98/1992
+        article: art. 2 (art. 17, incisos d, f, ll, m, ñ, p del Decreto-Ley N° 1860/50)
+        cle: ley98_1992
+
+  - periode: "2007"
+    id: ips-2007
+    nature: >
+      Voluntary continuation of insurance for former dependent workers: 12.5 % of the average of
+      the last 36 contributed wages, never below the legal minimum wage; indexed if more than 24
+      months have elapsed since leaving the scheme. Rewrites art. 25 of Ley 430/1973.
+    date_effet: "2008-04-30"
+    portee: rupture
+    regime: voluntarios
+    statut: verifie
+    ce_que_cherche: "modifica el artículo 25 de la Ley N° 430/1973, modificado por el artículo 4° de la Ley N° 98/1992"
+    apres: "voluntary continuation at 12.5 % of the average of the last 36 contributed wages, floor at the minimum wage"
+    traductions:
+      es:
+        nature: >
+          Continuación voluntaria del seguro para antiguos trabajadores dependientes: 12,5 % del
+          promedio de los últimos 36 salarios cotizados, nunca por debajo del salario mínimo legal;
+          indexada si transcurrieron más de 24 meses desde el egreso del régimen. Reescribe el
+          art. 25 de la Ley 430/1973.
+        apres: >-
+          continuación voluntaria al 12,5 % del promedio de los últimos 36 salarios cotizados, piso
+          en el salario mínimo
+    textes:
+      - titre: Ley N° 3404 que modifica el artículo 25 de la Ley N° 430/1973, modificado por el artículo 4° de la Ley N° 98/1992
+        article: art. 1 (incisos b-e leídos)
+        jo: Gaceta Oficial N° 84 del 30-04-2008
+
+  - periode: "2013"
+    id: ips-2013
+    nature: >
+      Voluntary affiliation of independent workers, employers, housewives and domestic workers
+      to the pension fund only: 13 % on a base of at least one minimum monthly wage (12.5 % to
+      the pension fund, 0.5 % to administration); long-duration benefits only, no health coverage.
+      Ordinary pension at 60/25 years, 100 % of the average contribution base of the last 120
+      months (already 120 months for this scheme in 2013).
+    date_effet: "2013-11-13"
+    portee: rupture
+    regime: voluntarios
+    statut: verifie
+    ce_que_cherche: "autoriza la incorporación voluntaria de trabajadores independientes, empleadores, amas de casa y trabajadores domésticos al seguro social"
+    apres: "voluntary affiliation at 13 % of a base of at least one minimum wage, pension fund only"
+    traductions:
+      es:
+        nature: >
+          Afiliación voluntaria de trabajadores independientes, empleadores, amas de casa y
+          trabajadores domésticos al fondo de jubilaciones únicamente: 13 % sobre una base de al
+          menos un salario mínimo mensual (12,5 % al fondo de jubilaciones, 0,5 % a
+          administración); solo prestaciones de larga duración, sin cobertura de salud. Jubilación
+          ordinaria a los 60 años/25 años, 100 % del promedio de la base de cotización de los
+          últimos 120 meses (ya 120 meses para este régimen en 2013).
+        apres: >-
+          afiliación voluntaria al 13 % de una base de al menos un salario mínimo, solo fondo de
+          jubilaciones
+    textes:
+      - titre: Ley N° 4933 que autoriza la incorporación voluntaria de trabajadores independientes, empleadores, amas de casa y trabajadores domésticos al seguro social — Fondo de Jubilaciones y Pensiones del IPS
+        article: arts. 1, 2, 5, 6
+        jo: Gaceta Oficial N° 217 del 13-11-2013
+
+  - periode: "2015"
+    id: ips-2015
+    nature: >
+      "Del trabajo doméstico": domestic workers move from their own scheme (DL 1860/50 art. 17
+      incisos e, h — 2.5 % + 5.5 % of the category-A minimum wage, now repealed, art. 25 d) into
+      the general scheme: compulsory affiliation (art. 18), base = total remuneration actually
+      received, including multiple employment (art. 19), 9 % worker + 14 % employer (art. 20).
+      Domestic minimum wage set at not less than 60 % of the general minimum wage (art. 10).
+    date_effet: "2015-10-13"
+    portee: rupture
+    statut: verifie
+    ce_que_cherche: "del trabajo doméstico"
+    avant: "domestic workers under their own scheme: 2.5 % + 5.5 % of the category-A minimum wage (DL 1860/50 art. 17 e, h)"
+    apres: "domestic workers in the general scheme: 9 % worker + 14 % employer on actual remuneration"
+    traductions:
+      es:
+        nature: >
+          «Del trabajo doméstico»: los trabajadores domésticos pasan de su propio régimen (DL
+          1860/50 art. 17 incisos e, h — 2,5 % + 5,5 % del salario mínimo de la categoría A, ahora
+          derogado, art. 25 d) al régimen general: afiliación obligatoria (art. 18), base = total
+          de la remuneración efectivamente percibida, incluido el pluriempleo (art. 19), 9 % obrero
+          + 14 % patronal (art. 20). Salario mínimo doméstico fijado en no menos del 60 % del
+          salario mínimo general (art. 10).
+        avant: >-
+          trabajadores domésticos bajo su propio régimen: 2,5 % + 5,5 % del salario mínimo de la
+          categoría A (DL 1860/50 art. 17 e, h)
+        apres: >-
+          trabajadores domésticos en el régimen general: 9 % obrero + 14 % patronal sobre la
+          remuneración efectiva
+    textes:
+      - titre: Ley N° 5407 del trabajo doméstico
+        article: arts. 10, 18-20, 25 d)
+        jo: Gaceta Oficial N° 195 del 13-10-2015
+
+  - periode: "2024"
+    id: ips-2024
+    nature: >
+      "Se sustituyen, modifican e incorporan varias disposiciones del régimen legal del IPS":
+      the 2.5 % additional employer contribution, until then collected by the IPS as a revenue
+      agent for the MSPyBS and the MTESS (art. 7), becomes an IPS resource over five years (art.
+      9); the sickness-maternity fund rises from 9 % to 12 % and administration falls from 1.5 %
+      to 1 % (art. 8, new art. 24). Explanatory memorandum not read (Mensaje del Poder Ejecutivo
+      N° 180/2024, SILpy unreachable).
+    date_effet: "2024-12-31"
+    portee: rupture
+    statut: verifie
+    ce_que_cherche: "se sustituyen, modifican e incorporan varias disposiciones del régimen legal del Instituto de Previsión Social"
+    avant: "2.5 % additional employer contribution collected by the IPS for third parties (MSPyBS, MTESS); sickness-maternity fund 9 %, administration 1.5 %"
+    apres: "2.5 % becomes an IPS resource, 0.5 point more per financial year from 2025 to 2029; sickness-maternity fund rising to 12 %, administration to 1 %"
+    traductions:
+      es:
+        nature: >
+          «Se sustituyen, modifican e incorporan varias disposiciones del régimen legal del IPS»:
+          el aporte patronal adicional del 2,5 %, hasta entonces recaudado por el IPS como agente
+          de recaudación del MSPyBS y del MTESS (art. 7), pasa a ser un recurso del IPS en cinco
+          ejercicios (art. 9); el fondo de enfermedad-maternidad sube del 9 % al 12 % y la
+          administración baja del 1,5 % al 1 % (art. 8, nuevo art. 24). Exposición de motivos no
+          leída (Mensaje del Poder Ejecutivo N° 180/2024, SILpy inaccesible).
+        avant: >-
+          aporte patronal adicional del 2,5 % recaudado por el IPS para terceros (MSPyBS, MTESS);
+          fondo de enfermedad-maternidad 9 %, administración 1,5 %
+        apres: >-
+          el 2,5 % pasa a ser un recurso del IPS, 0,5 punto más por ejercicio de 2025 a 2029; fondo
+          de enfermedad-maternidad subiendo al 12 %, administración al 1 %
+    textes:
+      - titre: Ley N° 7446 por el cual se sustituyen, modifican e incorporan varias disposiciones del régimen legal del Instituto de Previsión Social
+        article: arts. 7-9 (nuevo art. 24 del Decreto-Ley N° 1860/50)
+        jo: Gaceta Oficial N° 269 del 30-12-2024
+        cle: ley7446_2024
+        lecture: Gaceta escaneada; OCR (tesseract fra)
+
+  - periode: "2025-2029"
+    nature: >
+      Recovery schedule of the 2.5 % additional employer contribution (literal reading of art. 9:
+      five financial years, +0.5 point per year, starting the year following promulgation —
+      promulgation 30-12-2024, first year 2025): 0.5 (2025), 1.0 (2026), 1.5 (2027), 2.0 (2028),
+      full effect 2.5 (2029). The new art. 24 (sickness-maternity fund: 10 % in 2025, +0.5 point
+      per year over 4 further years) confirms the five-year horizon (12 % in 2029). Secondary
+      sources (press) read "full effect in 2028": incompatible with the
+      literal wording of art. 9, which would leave 0.5 point outstanding in 2028.
+    date_effet: "2025-01-01"
+    portee: etape
+    rupture_de: ips-2024
+    regime: adicional
+    statut: verifie
+    traductions:
+      es:
+        nature: >
+          Calendario de recuperación del aporte patronal adicional del 2,5 % (lectura literal del
+          art. 9: cinco ejercicios, +0,5 punto por año, a partir del año siguiente a la
+          promulgación — promulgación 30-12-2024, primer año 2025): 0,5 (2025), 1,0 (2026), 1,5
+          (2027), 2,0 (2028), plena vigencia 2,5 (2029). El nuevo art. 24 (fondo de
+          enfermedad-maternidad: 10 % en 2025, +0,5 punto por año durante 4 años más) confirma el
+          horizonte de cinco años (12 % en 2029). Fuentes secundarias (prensa) indican «plena
+          vigencia en 2028»: incompatible con el texto literal del art. 9, que dejaría 0,5 punto
+          pendiente en 2028.
+    textes:
+      - titre: Ley N° 7446/2024
+        article: art. 9 (calendario 2025-2029); art. 8, nuevo art. 24 (fondo de enfermedad-maternidad)
+        jo: Gaceta Oficial N° 269 del 30-12-2024
+
+  - periode: "2024 (continuation of insurance)"
+    nature: >
+      Adjustment of voluntary continuation of insurance (2007 scheme): indexation reduced to the
+      consumer price index alone, the minimum-wage floor on indexation being dropped; the 36-month
+      averaging period and the 12.5 % rate are unchanged.
+    date_effet: "2024-12-31"
+    portee: ajustement
+    regime: voluntarios
+    statut: verifie
+    traductions:
+      es:
+        periode: "2024 (continuación del seguro)"
+        nature: >
+          Ajuste de la continuación voluntaria del seguro (régimen de 2007): la indexación se
+          reduce al solo índice de precios al consumidor, eliminándose el piso del salario mínimo
+          en la indexación; el período de promediación de 36 meses y la tasa del 12,5 % quedan sin
+          cambios.
+    textes:
+      - titre: Ley N° 7446/2024
+        article: art. 5 (modifica el art. 1 de la Ley N° 3404/2007)
+        jo: Gaceta Oficial N° 269 del 30-12-2024
+
+  - periode: "2026 (special schemes)"
+    nature: >
+      Caja Fiscal teachers' health-insurance contribution to the IPS: 5.5 % of pay or pension,
+      compulsory for the Magisterio Nacional, voluntary for university teachers and Institutos de
+      Educación Superior.
+    date_effet: "2026-03-18"
+    portee: etape
+    regime: especiales
+    statut: verifie
+    traductions:
+      es:
+        periode: "2026 (regímenes especiales)"
+        nature: >
+          Aporte de salud de los docentes de la Caja Fiscal al IPS: 5,5 % del salario o de la
+          jubilación, obligatorio para el Magisterio Nacional, voluntario para los docentes
+          universitarios y los Institutos de Educación Superior.
+    textes:
+      - titre: Ley N° 7633 que establece medidas para la reforma del sistema de jubilaciones y pensiones del sector público (de la reforma de la Caja Fiscal)
+        article: art. 16
+        jo: Gaceta Oficial N° 67 del 18-03-2026
+        cle: ley7633_2026
+
+parametres:
+  - id: ips_aporte_obrero
+    libelle: Employee
+    unite: "%"
+    valeurs: {"1992-12-22": 0.09}
+    etapes: {"1992-12-22": "ips-1992"}
+    traductions:
+      es:
+        libelle: Obrero
+  - id: ips_aporte_patronal
+    libelle: Employer
+    unite: "%"
+    valeurs: {"1992-12-22": 0.14}
+    etapes: {"1992-12-22": "ips-1992"}
+    traductions:
+      es:
+        libelle: Patronal
+  - id: ips_aporte_adicional
+    libelle: 'Additional employer contribution (in force on 31-12-2024; date of origin not established)'
+    unite: "%"
+    valeurs: {"2024-12-31": 0.025}
+    etapes: {"2024-12-31": "ips-2024"}
+    # Rate confirmed in force at the Ley 7446 rewriting; its date of origin is not established on
+    # pièce (note § 0.1) — not dated earlier than 2024 here.
+    traductions:
+      es:
+        libelle: 'Aporte patronal adicional (vigente al 31-12-2024; fecha de origen no establecida)'
+  - id: ips_adicional_parte_ips
+    libelle: 'Of the 2.5 %, kept by the IPS'
+    unite: "%"
+    traductions:
+      es:
+        libelle: 'Del 2,5 %, retenido por el IPS'
+    valeurs:
+      "2025-01-01": 0.005
+      "2026-01-01": 0.010
+      "2027-01-01": 0.015
+      "2028-01-01": 0.020
+      "2029-01-01": 0.025
+    etapes:
+      "2025-01-01": "ips-2024#1"
+      "2026-01-01": "ips-2024#1"
+      "2027-01-01": "ips-2024#1"
+      "2028-01-01": "ips-2024#1"
+      "2029-01-01": "ips-2024#1"
+  - id: ips_fondo_jubilaciones
+    libelle: Pension fund
+    unite: "%"
+    valeurs: {"1992-12-22": 0.125}
+    etapes: {"1992-12-22": "ips-1992"}
+    traductions:
+      es:
+        libelle: Fondo de jubilaciones
+  - id: ips_fondo_salud
+    libelle: Sickness and maternity fund
+    unite: "%"
+    traductions:
+      es:
+        libelle: Fondo de enfermedad-maternidad
+    valeurs:
+      "1992-12-22": 0.09
+      "2025-01-01": 0.10
+      "2026-01-01": 0.105
+      "2027-01-01": 0.11
+      "2028-01-01": 0.115
+      "2029-01-01": 0.12
+    etapes:
+      "1992-12-22": "ips-1992"
+      "2025-01-01": "ips-2024#1"
+      "2026-01-01": "ips-2024#1"
+      "2027-01-01": "ips-2024#1"
+      "2028-01-01": "ips-2024#1"
+      "2029-01-01": "ips-2024#1"
+  - id: ips_fondo_administracion
+    libelle: Administration
+    unite: "%"
+    valeurs: {"1992-12-22": 0.015, "2024-12-31": 0.01}
+    etapes: {"1992-12-22": "ips-1992", "2024-12-31": "ips-2024"}
+    traductions:
+      es:
+        libelle: Administración
+  - id: ips_aporte_jubilados
+    libelle: Pensioners (health)
+    unite: "%"
+    valeurs: {"1992-12-22": 0.06}
+    etapes: {"1992-12-22": "ips-1992"}
+    traductions:
+      es:
+        libelle: Jubilados (salud)
+  - id: ips_aporte_voluntario
+    libelle: Voluntary (independent workers)
+    unite: "%"
+    valeurs: {"2013-11-13": 0.13}
+    etapes: {"2013-11-13": "ips-2013"}
+    traductions:
+      es:
+        libelle: Voluntario (trabajadores independientes)
+  - id: ips_aporte_continuidad
+    libelle: Continuation of insurance
+    unite: "%"
+    valeurs: {"2008-04-30": 0.125}
+    etapes: {"2008-04-30": "ips-2007"}
+    traductions:
+      es:
+        libelle: Continuación del seguro

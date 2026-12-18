@@ -1,0 +1,43 @@
+---
+title: Public Policy Guide — Paraguay
+subtitle: History, texts, data and analysis of public policy
+format:
+  html:
+    include-in-header: _socle_accueil.html
+---
+
+::: {.lien-langue}
+[Español](../es/index.html){lang="es"}
+:::
+
+## Parts
+
+::: {.sommaire-parties}
+
+### I. The framework {#partie-1}
+
+[The framework]{.etiquette-compte}
+
+- [The framework](./cadre/)
+
+### II. Income from work and activity {#partie-2}
+
+[Generation and allocation of primary income accounts]{.etiquette-compte}
+
+- [The labour market](./marche_travail/)
+
+### III. Taxes, contributions and benefits {#partie-3}
+
+[Secondary distribution of income account]{.etiquette-compte}
+
+- [Taxation](./fiscalite/)
+
+  The personal income tax (IRP) and the value added tax (IVA) since the 2019 reform (Ley 6380/2019), with their history since 1991, their rates and thresholds, and the weight of the IVA in tax revenue.
+
+- [Social contributions](./cotisations_sociales/)
+
+- [Pensions](./retraites/)
+
+- [Social benefits](./prestations_sociales/)
+
+:::

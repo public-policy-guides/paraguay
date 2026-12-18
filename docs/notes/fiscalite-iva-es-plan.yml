@@ -1,0 +1,300 @@
+# Variante es (engendrée de fiscalite-iva-plan.yml : chemin site/es, légendes des blocs en
+# espagnol ; le reste du plan suit la version en — la tenir à jour avec elle).
+# Plan de l'architecte — « Value added tax (IVA) » (site/es/fiscalite/_iva.qmd).
+# Fiche : docs/notes/fiscalite-plan.md. Matière : docs/notes/fiscalite-iva-note.md
+# (V / V-secondaire / NV). Seuls V et V-secondaire (marqué tel dans la prose : « text read in an
+# unofficial consolidation ») entrent au premier plan ; le NV reste en TODO ou au backlog.
+# Le dispositif dispositifs/iva.yml n'existe pas encore : à créer d'après la fiche (§ 4).
+# Régimes du dispositif : « general » (cœur), « tasa_reducida », « exoneraciones »,
+# « servicios_personales », « digitales ».
+chapitre:
+  titre: Value added tax (IVA)
+  ancre: sec-iva
+  prefixe: iva
+dispositif: dispositifs/iva.yml
+qmd: site/es/fiscalite/_iva.qmd
+date_etat: '2026-01-01'
+sections:
+- id: vue-ensemble
+  type: en_bref
+  titre: Overview
+  etablit: >-
+    l'IVA est un impôt général sur la consommation, liquidé chaque mois par différence entre IVA
+    Débito et IVA Crédito, au taux de 10 % et de 5 % pour une liste de biens et d'opérations
+    (Ley 6380/2019, arts. 80, 86-90) ; il fournit environ la moitié des impôts recouvrés par la DNIT
+    (50,6 % à 53,8 % de 2022 à 2025, MEF) ; trois ruptures : 1992, 2004, 2020
+  prose:
+  - >-
+    l'essentiel en une phrase : impôt sur les ventes de biens, les services (hors salariat) et les
+    importations (art. 80), payé par les entreprises et les prestataires, supporté par le
+    consommateur final, au profit du Trésor ; termes espagnols conservés avec infobulle (#g-iva,
+    #g-iva-debito, #g-iva-credito)
+  - >-
+    tableau des ruptures à quatre colonnes (date ; texte et article ; ce que la loi cherche, ses
+    mots ; avant → après) : Ley 125/1991, art. 77 (« Créase un impuesto… ») ; Ley 2421/2004, art. 6
+    (nouvel art. 91 de la Ley 125 : taux de 5 %) ; Ley 6380/2019, Libro II, arts. 80-106 (vigueur
+    1-1-2020, Decreto 3107/2019 art. 4, V-secondaire). Colonne « ce que la loi cherche » : les
+    intitulés seuls (« nuevo régimen tributario » ; « reordenamiento administrativo y adecuación
+    fiscal » ; « modernización y simplificación ») — exposés des motifs non lus
+  - >-
+    deux à quatre points, l'économique d'abord : (1) poids : la moitié des impôts recouvrés
+    (renvoi à Revenue, chiffres datés) ; (2) deux taux, 10 % et 5 %, inchangés depuis 2004 dans
+    leur principe ; (3) le crédit excédentaire ne se rembourse qu'aux exportateurs (arts. 88, 101) ;
+    (4) l'exonération des combustibles dérivés du pétrole et des services d'enseignement (art. 100)
+  - plan du chapitre en une phrase
+  blocs:
+  - type: reformes
+    legende: "IVA: rupturas, 1992-2020"
+- id: mise-en-place
+  type: mise_en_place
+  titre: 'Origins: the 1991 tax reform'
+  etablit: >-
+    l'IVA naît de la Ley 125/1991 « Que establece el nuevo régimen tributario » (promulgation
+    18-12-1991, publication 7-01-1992 ; Libro III, Título 1, arts. 77-96), qui abroge les impôts du
+    Decreto-Ley 5/1952 (art. 254) ; taux initial 8 %, porté à 10 % à l'abrogation de l'impôt sur
+    les actes et documents (art. 91)
+  prose:
+  - >-
+    l'antécédent : la Ley 125 abroge le Decreto-Ley 5 du 12-01-1952 « y sus modificaciones » et
+    d'autres décrets-lois (art. 254 n° 6, V) ; le contenu de ces impôts n'est pas lu : les nommer,
+    ne pas les décrire (ancre RECHERCHE)
+  - >-
+    ce que la Ley 125 crée (art. 77) et son architecture d'origine dans la mesure lue (taux,
+    art. 91 ; normes en vigueur le 11-01-1992 avec faculté de suspension en 1992, art. 253) ;
+    l'entrée en application effective de l'IVA et la date du passage de 8 % à 10 % ne sont pas
+    établies : constat, ancre RECHERCHE, aucune date avancée
+  todo:
+  - (documentaliste) date effective d'application de l'IVA (1992 ?) et du passage 8 % → 10 % (abrogation de l'impuesto a los actos y documentos, art. 128 de la Ley 125)
+  - '(documentaliste) Ley 125 : contribuables et exonérations d''origine ; contexte (exposé des motifs, presse 1991)'
+  - '(documentaliste) Decreto-Ley 5/1952 : objet des impôts remplacés (Gaceta / Registro Oficial)'
+- id: calcul
+  type: calcul
+  titre: How the IVA is calculated
+  etablit: >-
+    la chaîne de liquidation au 1-1-2026 : opérations imposables (art. 80), contribuables
+    (art. 82), naissance de l'obligation (art. 83), base (art. 85), IVA Débito − IVA Crédito
+    mensuel (arts. 86-89), taux (art. 90), report du saldo técnico sans remboursement (art. 88)
+  prose:
+  - 'objet : la mécanique générale, commune à tous les taux'
+  - >-
+    la chaîne en étapes numérotées avec leurs articles : (1) opérations : ventes de biens, services
+    hors relation de dépendance, importations (art. 80 ; définitions art. 81) ; (2) contribuables
+    (art. 82) ; (3) fait générateur : livraison, encaissement ou échéance, le premier (art. 83) ;
+    (4) base : prix ; importation : valeur en douane plus droits et impôts hors IVA (art. 85.7) ;
+    (5) IVA Débito = taux × base ; IVA Crédito sur achats et importations affectés aux opérations
+    imposables, au prorata en cas d'opérations mixtes (arts. 88-89) ; (6) impôt du mois = Débito −
+    Crédito ; l'excédent se reporte (saldo técnico, #g-saldo-tecnico, Decreto 3107 Anexo art. 20,
+    V-secondaire), sans remboursement hors exportateurs
+  - >-
+    formule en symboles, notation unique du chapitre : D = Σ_i t_i · b_i (b base, t taux de
+    l'opération), C crédit déductible, S_{m−1} saldo técnico reporté ; impôt du mois
+    I_m = max(0, D − C − S_{m−1}) ; valeurs en égalités datées (t = 10 % cas général ; t = 5 % pour
+    la liste de l'art. 90, au 1-1-2020)
+  - >-
+    deux à quatre points : l'IVA est neutre pour l'entreprise et pèse sur la consommation finale ;
+    l'importateur occasionnel paie sur une base majorée de 30 %, à titre définitif (art. 85.7) ;
+    à partir de la 4e année de vigueur, les retenues à valoir sont plafonnées à 10 % de l'impôt
+    facturé (art. 136)
+  blocs:
+  - type: tableau_valeurs
+    ids: [iva_tasa_general, iva_tasa_reducida]
+    legende: Tasas del IVA (Ley 125/1991 art. 91; Ley 2421/2004 art. 6; Ley 6380/2019 art. 90)
+    label: tbl-iva-tasas
+    unite: '%'
+    libelles: {iva_tasa_general: General rate, iva_tasa_reducida: Reduced rate}
+    format_date: annee
+  todo:
+  - (rédacteur) le tableau des taux ne porte que des dates sourcées (2004 ; 2020) ; la ligne 1992 (8 %) entre seulement si la date d'effet est établie
+- id: reformes
+  type: reformes
+  titre: Major reforms, 2004 and 2020
+  etablit: >-
+    deux grandes réformes datées : la Ley 2421/2004 réécrit les arts. 78-91 de la Ley 125 et crée
+    le taux de 5 % ; la Ley 6380/2019 abroge le livre III de la Ley 125 et refond l'IVA (en vigueur
+    le 1-1-2020) ; entre les deux, aucun texte du matériau
+  prose:
+  - 'objet : les grandes réformes par ordre de date, chaque date liée à son ancre de registre (#r-…)'
+  - >-
+    entre 1992 et 2004, puis entre 2004 et 2019 : une phrase chacune et renvoi au registre ; le
+    matériau ne contient aucun texte de ces périodes (relèvements éventuels des taux de 5 % par
+    l'Exécutif non cherchés : TODO, pas de récit)
+  - >-
+    entre 2020 et 2026, une phrase et renvoi : Decreto 8175/2022 (crédit des prestataires), Ley
+    7067/2023 (transport public), Decretos 5584/2021 et 6738/2022 (retenues des exportateurs),
+    racontés dans leurs sections ; aucune loi de 2024-2025 modifiant l'IVA trouvée — constat,
+    ancre RECHERCHE ; la « Ley 6494/2024 » du rapport n'est pas citée
+  blocs:
+  - type: registre
+    titre: 'IVA: textos fecha por fecha, con su alcance, 1991-2026'
+    ancres: true
+  sous_sections:
+  - id: reforme-2004
+    titre: '2004: a reduced rate of 5 %'
+    etablit: >-
+      la Ley 2421/2004 « De reordenamiento administrativo y de adecuación fiscal », art. 6, donne
+      une nouvelle rédaction aux arts. 78-91 de la Ley 125 ; le nouvel art. 91 crée le taux de 5 %
+      et garde 10 % « para todos los demás casos »
+    prose:
+    - >-
+      ce que la loi cherche : son intitulé (objet non relevé au-delà) ; contexte : non réuni
+      (TODO) ; avant → après : taux unique 10 % → 10 % et 5 % (location et vente d'immeubles ;
+      « hasta 5 % » sur riz, pâtes, yerba, huiles, lait, œufs, viandes non cuites, farine, sel
+      iodé ; intérêts et commissions de prêts ; produits pharmaceutiques) ; faculté pour l'Exécutif
+      de relever, après deux ans, les taux des intérêts et des produits pharmaceutiques d'un point
+      par an jusqu'à 10 % — la date de promulgation est à confirmer (5-07-2004, relais)
+    - >-
+      réserve de lecture : l'art. 6 réécrit aussi les arts. 78-88 et 90 ; seul l'art. 91 est
+      analysé dans la note : ne rien dire des autres
+    todo:
+    - '(documentaliste) Ley 2421/2004 sur BACN (édition officielle) : date de promulgation, arts. 78-90 nouveaux ; exposé des motifs'
+    - (documentaliste) décrets de l'Exécutif ayant relevé ou différencié les taux de 5 % entre 2006 et 2019
+  - id: reforme-2020
+    titre: '2020: the IVA re-enacted in Ley 6380/2019'
+    etablit: >-
+      la Ley 6380/2019 (Libro II, Título I) abroge le livre III de la Ley 125 et le chapitre III de
+      la Ley 2421 (art. 153) et refond l'IVA, en vigueur le 1-1-2020
+    prose:
+    - >-
+      ce que la loi cherche : « De modernización y simplificación del sistema tributario
+      nacional » (intitulé ; exposé des motifs non lu) ; contexte : TODO ; avant → après (note,
+      comparaison des textes 2004/2019) : même architecture 10 %/5 % ; liste du 5 % étendue
+      (produits agricoles, horticoles, fruitiers, d'élevage ; location de logement) ; fin du 5 %
+      sur intérêts et commissions ; vente d'immeuble sur 30 % de la valeur (art. 85.3) ; services
+      digitaux de l'étranger imposés (arts. 81.2.i, 84.5, 97) ; faculté de l'Exécutif de fixer des
+      taux entre 5 et 10 % pour les incisos a, b, c, e, f (art. 90, dernier alinéa)
+    - >-
+      naissances groupées, une ligne chacune avec renvoi : imposition des services digitaux de
+      l'étranger (section propre) ; règle des 30 % du crédit sur les véhicules des prestataires
+      (art. 88, section propre)
+- id: etat-du-droit
+  type: etat_du_droit
+  titre: The IVA on 1 January 2026
+  etablit: >-
+    taux, liste du 5 %, exonérations et régime des prestataires en vigueur au 1-1-2026 ;
+    population couverte (nombre de contribuables) non mesurée
+  prose:
+  - l'état du droit, dit par sa date (1 January 2026)
+  - >-
+    la liste du 5 % (art. 90 a-f ; canasta familiar, #g-canasta-familiar, précisée par Decreto
+    3107 Anexo art. 23, V-secondaire ; poissons 5 %, fruits de mer 10 %, Anexo art. 24) — tableau
+    court, non replié
+  - 'population couverte : nombre de contribuables IVA non relevé (TODO), aucun chiffre'
+  blocs:
+  - type: etat_du_droit
+  - type: valeurs
+    ids: [iva_tasa_general, iva_tasa_reducida]
+  todo:
+  - (documentaliste) nombre de contribuables inscrits à l'IVA (DNIT), 2020-2025
+- id: tasa-reducida
+  type: secondaire
+  titre: The reduced rate of 5 %
+  etablit: >-
+    né en 2004 (renvoi), le taux de 5 % aménage l'impôt pour des biens de consommation courante,
+    le logement, les produits agricoles et d'élevage et les médicaments ; étendu en 2020
+  prose:
+  - né de la Ley 2421/2004, art. 6 (renvoi #sec-iva-reforme-2004)
+  - >-
+    le mécanisme : liste de l'art. 90 a-f ; base de 30 % pour la vente d'immeubles (art. 85.3) —
+    pas de taux effectif calculé dans la prose ; faculté de l'Exécutif (art. 90 dernier alinéa)
+  - >-
+    son évolution propre : 2004 (liste d'origine) → 2020 (liste élargie, intérêts sortis) ;
+    projets de loi sur la canasta (panificados) : NV, non cités
+  blocs:
+  - type: registre
+    titre: 'Tasa reducida del 5 %: bienes y operaciones alcanzados, 2004-2026'
+    regime: tasa_reducida
+- id: exoneraciones
+  type: secondaire
+  titre: Exempt operations and the exporters' credit
+  etablit: >-
+    l'art. 100 exonère des ventes, services et importations (devises, livres, combustibles dérivés
+    du pétrole, enseignement, transport public de voyageurs…) ; les exportations sont exonérées et
+    leur crédit remboursé (arts. 101-103), sauf produits agricoles à l'état naturel ; la Ley
+    7067/2023 étend l'exonération à tout transport public national de voyageurs
+  prose:
+  - née de la Ley 125 (champ d'origine non lu) ; régime actuel de la Ley 6380, arts. 100-103
+  - >-
+    le mécanisme : sept familles de l'art. 100 en une phrase chacune ; remboursement exportateur :
+    plafond (taux maximal × valeur en douane), délai de 90 jours ouvrables, exclusion des produits
+    agricoles non transformés (art. 101 al. 3)
+  - >-
+    son évolution propre : Ley 7067/2023 (promulgation 10-07-2023, publication 13-07-2023) —
+    trajets aller-retour ≤ 100 km → tout transport public national ; adoptée malgré l'objection
+    totale de l'Exécutif (Decreto 9153 du 18-04-2023), rejetée par les deux chambres ;
+    Decretos 5584/2021 et 6738/2022 (retenues des inscrits au registre des exportateurs,
+    V-secondaire, objet seul)
+  blocs:
+  - type: registre
+    titre: 'Operaciones exoneradas y devolución a exportadores: textos fecha por fecha, 2019-2026'
+    regime: exoneraciones
+- id: servicios-personales
+  type: secondaire
+  titre: Independent professionals and the input-credit rules
+  etablit: >-
+    les personnes physiques qui fournissent des services personnels hors salariat sont
+    contribuables (art. 82.1.a) ; leur IVA Crédito sur véhicules est limité à 30 % (art. 88) ; la
+    liste de leurs dépenses ouvrant droit à crédit est fixée par décret (Anexo art. 19, réécrit par
+    le Decreto 8175/2022 : alimentation 30 %, bureau 50 % en usage mixte)
+  prose:
+  - >-
+    née de… : régime d'avant 2020 non lu (TODO) ; dans la loi actuelle, art. 82.1.a et art. 88
+  - >-
+    le mécanisme : la règle légale (30 % du crédit sur les autovéhicules) puis les règles du décret
+    (onze catégories ; alimentation jusqu'à 30 % du crédit ; services publics et bureau à 50 % en
+    usage mixte), en disant que la loi ne fixe que la première (V-secondaire pour le décret)
+  - >-
+    son évolution propre : Decreto 3107/2019 Anexo art. 19 (huit dépenses, sans alimentation) →
+    Decreto 8175/2022 (7-11-2022), « con el objetivo de aclarar dudas y controversias en cuanto a
+    su alcance » (considérant) ; aucune règle de 2025 trouvée — ne pas citer le « 100 % des loyers
+    en 2025 » du rapport
+  blocs:
+  - type: registre
+    titre: 'Crédito fiscal de los prestadores de servicios personales: gastos deducibles, 2019-2026'
+    regime: servicios_personales
+  todo:
+  - (documentaliste) édition officielle (Gaceta Oficial) des Decretos 3107/2019 et 8175/2022 ; date de publication du 8175 (vigueur au lendemain)
+- id: digitales
+  type: secondaire
+  titre: Digital services supplied from abroad
+  etablit: >-
+    depuis la Ley 6380, les services digitaux utilisés au Paraguay sont réputés y être fournis
+    (arts. 81.2.i, 84.5) ; l'IVA est perçu par les banques et processeurs de paiement (art. 97)
+  prose:
+  - né de la Ley 6380/2019 (renvoi #sec-iva-reforme-2020)
+  - >-
+    le mécanisme : critères de localisation (adresse IP, carte SIM, adresse de facturation, compte
+    ou banque émettrice) ; agents de perception (art. 97)
+  - >-
+    son évolution propre : perception prévue au 1-07-2020 (Decreto 3107 art. 4, V-secondaire) ; son
+    report au 1-01-2021 par le Decreto 3667/2020 est NV : TODO, pas de date publiée
+  blocs:
+  - type: registre
+    titre: 'Servicios digitales prestados desde el exterior: textos fecha por fecha, 2019-2026'
+    regime: digitales
+  todo:
+  - (documentaliste) Decreto 3667/2020 art. 3 (report au 1-1-2021) et R.G. d'application (R.G. 39/2020 ?)
+- id: rendement
+  type: rendement
+  titre: Revenue
+  etablit: >-
+    l'IVA a représenté 50,6 % (2022), 53,8 % (2023), 51,2 % (2024) et 52,0 % (2025) des impôts
+    recouvrés par la DNIT (MEF, IFP 2024 Tabla 2 p. 22 ; IFP 2025 Tabla 2 p. 26 ; base
+    déclarations DNIT) ; série courte, monnaie constante à faire
+  prose:
+  - >-
+    ce que l'IVA rapporte, famille budgétaire seule : montants (Mm PYG courants) et part dans le
+    total des impôts recouvrés DNIT (périmètre dit : impôts sur le commerce extérieur, ISC,
+    amendes et majorations compris) ; la base DNIT (déclarations) ne se mêle pas à la base
+    SITUFIN (caisse, Tabla 1) ; la projection « 48-52 % » du rapport n'est pas citée
+  - >-
+    en second, l'IVA en % du PIB tel que publié par le MEF (5,2 ; 5,4 ; 5,8 ; 5,8) seulement
+    après identification de la base du PIB (TODO) ; pas de calcul maison
+  - 'note de lecture du tableau : famille, unité, monnaie courante et constante, ruptures (aucune dans la période)'
+  todo:
+  - >-
+    (données) verser au cache les séries py-dnit-iva et py-dnit-impuestos-total (Mm PYG courants,
+    2022-2025, IFP 2024 et 2025, Tabla 2), la part calculée en amont (py-dnit-iva-part) et le
+    déflateur IPC ; puis ajouter à cette section un bloc tableau_series (label tbl-iva-recaudacion)
+    et, si la série s'allonge (IFP 2019-2023), un bloc serie (fig-iva-part)
+  - (documentaliste) IFP antérieurs (2015-2021) pour la série longue ; base du PIB des ratios MEF ; IVA intérieur / douane
+base_legislative: true

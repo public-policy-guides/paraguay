@@ -1,0 +1,270 @@
+# Value added tax (IVA) {#sec-iva}
+
+<!-- Squelette engendré par socle-squelette depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par socle-engendrer. -->
+
+## Overview {#sec-iva-vue-ensemble}
+
+The value added tax, the *[Impuesto al Valor Agregado](#g-iva)* (IVA), is Paraguay's general tax on consumption. It applies to the sale of goods, to the supply of services other than those performed under an employment relationship, and to the import of goods [@ley6380_2019, art. 80]. Firms, independent professionals and importers pay it to the Treasury, through the tax administration ([DNIT](#g-dnit), which succeeded the SET under Ley 7143/2023 [@ley7143_2023, art. 23]); since each of them recovers the tax charged on its own purchases, its burden falls on the final consumer. Each month, the taxpayer computes the tax charged on its sales, the *[IVA Débito](#g-iva-debito)*, and deducts from it the tax paid on its purchases and imports, the *[IVA Crédito](#g-iva-credito)* [@ley6380_2019, arts. 86-89]. The general rate is 10 %; a reduced rate of 5 % applies to a closed list of goods and operations — housing rental, real property, basic foodstuffs, agricultural and livestock products, medicines [@ley6380_2019, art. 90].
+
+The IVA is the largest of the taxes collected by the tax administration: it yielded between 50.6 % (2022) and 53.8 % (2023) of the taxes collected by the tax administration over 2022-2025 [@mef_ifp_2024, p. 22; @mef_ifp_2025, p. 26]. Its history is marked by three breaks: its creation by the 1991 tax reform, applied from [1992](#r-iva-1992); the introduction of the reduced rate of 5 % in [2004](#r-iva-2004); and its re-enactment, with the same two-rate architecture, in the tax-modernisation law in force since [1 January 2020](#r-iva-2020).
+
+::: {.callout-note title="How dates are read in this chapter"}
+Each break is dated by the moment its text takes effect, when that moment is known. For [1992](#r-iva-1992), the date is that of the general entry into force of the 1991 tax reform (11 January 1992), not that of the first actual collection of the IVA, which is not established. For [2004](#r-iva-2004), the year is that of Ley 2421/2004; its exact date of promulgation remains to be confirmed. For [2020](#r-iva-2020), the date is 1 January 2020, set by the implementing decree [@decreto3107_2019, art. 4].
+:::
+
+{{< include _gen/iva-vue-ensemble-reformes.md >}}
+
+The table above sets the three breaks side by side. In 1991, Congress creates the tax in a law whose title announces a complete overhaul, *Que establece el nuevo régimen tributario*: its article 77 opens with the words “Créase un impuesto que se denominará Impuesto al Valor Agregado” [@ley125_1991, art. 77]. In 2004, a law of *reordenamiento administrativo y de adecuación fiscal* rewrites the IVA articles of the 1991 law; its article 6 gives a new wording to article 91, which keeps 10 % “para todos los demás casos” and creates a rate of 5 % [@ley2421_2004, art. 6]. In 2019, the law *De modernización y simplificación del sistema tributario nacional* repeals the 1991 IVA and re-enacts it in its Book II, articles 80 to 106, in force on 1 January 2020 [@ley6380_2019, arts. 80-106, 153; @decreto3107_2019, art. 4].
+
+<!-- TODO (documentaliste) : exposés des motifs des Leyes 125/1991, 2421/2004 et 6380/2019 (SILpy, MEF/SET) pour le contexte et « ce que la loi cherche » au-delà des intitulés -->
+
+Four features summarise the tax:
+
+- **About half of the taxes collected.** The IVA brought in PYG 21,587 billion in 2025, 52.0 % of the taxes collected by the tax administration that year (@sec-iva-rendement) [@mef_ifp_2025, p. 26].
+- **Two rates, 10 % and 5 %.** The structure created in 2004 has not changed in principle since then; the 2020 law redrew the list of goods and operations taxed at 5 %, but kept both rates [@ley2421_2004, art. 6; @ley6380_2019, art. 90].
+- **No refund outside exports.** When the *IVA Crédito* of a month exceeds the *IVA Débito*, the excess is carried forward to the following months; only exporters can obtain its refund [@ley6380_2019, arts. 88, 101].
+- **Exempt operations.** Some sales and services are outside the tax altogether, among them petroleum-derived fuels, education services and public passenger transport [@ley6380_2019, art. 100].
+
+The chapter first goes back to the creation of the tax by the 1991 reform (@sec-iva-mise-en-place), then sets out the monthly calculation common to all rates (@sec-iva-calcul) and the two reforms of 2004 and 2020 (@sec-iva-reformes), before stating the law in force on 1 January 2026 (@sec-iva-etat-du-droit); four sections then follow the rules that can change without touching the debit-credit mechanism — the reduced rate (@sec-iva-tasa-reducida), exemptions and the exporters' credit (@sec-iva-exoneraciones), the credit rules of independent professionals (@sec-iva-servicios-personales) and digital services supplied from abroad (@sec-iva-digitales) — and the chapter closes on what the tax yields (@sec-iva-rendement).
+
+## Origins: the 1991 tax reform {#sec-iva-mise-en-place}
+
+The IVA was born of the general tax reform of 1991, Ley 125 *Que establece el nuevo régimen tributario*, promulgated on [18 December 1991]{.insecable} and published on [7 January 1992]{.insecable} [@ley125_1991]. Its Book III, Title 1 (articles 77 to 96) creates the tax. The reform replaced an earlier body of indirect taxation: its article 254 repeals the Decreto-Ley N° 5 of [12 January 1952]{.insecable} “y sus modificaciones”, which the transitional article 118 of the same law associates with a tax on production, together with other decree-laws [@ley125_1991, arts. 118, 254]. The content of these earlier taxes — their base, their rates, the goods they covered — is not established by the texts identified here.
+
+<!-- RECHERCHE iva-decreto-ley-5-1952 : objet et taux des impôts du Decreto-Ley 5/1952 remplacés par la Ley 125 (voir docs/notes/fiscalite-iva-note.md §1.5 et §4 ; fiche à créer au §5) -->
+
+Article 77 of Ley 125 creates “un impuesto que se denominará Impuesto al Valor Agregado” [@ley125_1991, art. 77]. Its original article 91 set the rate in two stages: “La tasa del impuesto será del 8 % (ocho por ciento). A partir de la derogación legal del impuesto a los Actos y Documentos prevista en el último párrafo del Art. 128 de la presente Ley, la tasa quedará establecida en el 10 %” [@ley125_1991, art. 91]. The rate of 8 % was thus a transitional rate, tied to the survival of a tax on acts and documents; the law already designated 10 % as the rate of the tax once that other tax was repealed. The tax provisions of the reform took effect on [11 January 1992]{.insecable}, and the law allowed the executive branch to suspend them during 1992 [@ley125_1991, art. 253]. The date from which the IVA was actually collected, and the date on which the rate moved from 8 % to 10 %, are not established in the texts identified. The rate of 10 % is therefore dated here only from 2004, when Ley 2421 confirms it as the general rate (@sec-iva-reforme-2004).
+
+<!-- RECHERCHE iva-ley125-vigencia-taux : date effective d'application de l'IVA en 1992 et du passage 8 % → 10 % (voir docs/notes/fiscalite-iva-note.md §5) -->
+
+<!-- TODO (documentaliste) date effective d'application de l'IVA (1992 ?) et du passage 8 % → 10 % (abrogation de l'impuesto a los actos y documentos, art. 128 de la Ley 125) -->
+
+<!-- TODO (documentaliste) Ley 125 : contribuables et exonérations d'origine ; contexte (exposé des motifs, presse 1991) -->
+
+<!-- TODO (documentaliste) Decreto-Ley 5/1952 : objet des impôts remplacés (Gaceta / Registro Oficial) -->
+
+## How the IVA is calculated {#sec-iva-calcul}
+
+This section describes the mechanism common to every rate, as it stands on 1 January 2026: which operations are taxed and who pays, when the tax becomes due, on what base, and how the monthly amount payable results from the difference between the tax charged on sales and the tax paid on purchases. The rate itself is a single parameter of this chain (@tbl-iva-tasas).
+
+{{< include _gen/iva-calcul-tableau-valeurs.md >}}
+
+The calculation follows six steps.
+
+1. **Taxable operations.** The tax applies to three kinds of operations: the transfer of goods (*enajenación*, whether for consideration or free of charge, including leasing, the sale of shares or interests and the owner's personal use of goods), the supply of services other than personal services performed in an employment relationship, and the import of goods [@ley6380_2019, arts. 80-81].
+2. **Taxpayers.** The tax is due by natural persons who supply personal or professional services outside an employment relationship or let real property, and by those who run a sole proprietorship; by private entities, branches and permanent establishments; by public entities with commercial activities; by habitual and occasional importers; by transparent legal structures; by taxpayers of the non-resident income tax; and by undivided estates [@ley6380_2019, art. 82].
+3. **When the tax becomes due.** The obligation arises at the earliest of three events: delivery of the goods, collection of the price, or its due date. For imports, it arises when the customs declaration is numbered; for services supplied from abroad, at payment or due date [@ley6380_2019, art. 83].
+4. **Base.** The base is the price of the operation. For imports, it is the customs value plus the duties and other taxes levied on the import, excluding the IVA itself [@ley6380_2019, art. 85].
+5. **Debit and credit.** The *IVA Débito* is the rate applied to the base of each sale. The *IVA Crédito* is the tax invoiced on purchases and paid on imports, together with amounts withheld from the taxpayer, provided these purchases are used for taxed operations, correspond to a real expense and are backed by a compliant voucher. A taxpayer who carries out both taxed and untaxed operations deducts the credit in proportion to its taxed operations [@ley6380_2019, arts. 88-89].
+6. **Tax of the month.** The tax payable for the month is the *IVA Débito* minus the *IVA Crédito* [@ley6380_2019, arts. 86-88]. If the credit is larger, the excess is carried forward to the following months, without any right to a refund except for exporters [@ley6380_2019, arts. 88, 101]; the implementing decree calls this excess the *[saldo técnico](#g-saldo-tecnico)* [@decreto3107_2019, Anexo, art. 20].
+
+::: {.callout-note title="Box: the monthly liquidation of the IVA"}
+For a taxpayer and a month $m$, let $b_i$ be the base of each taxed operation $i$ and $t_i$ the rate that applies to it. The *IVA Débito* is
+
+$$D_m = \sum_i t_i \, b_i .$$
+
+Let $C_m$ be the *IVA Crédito* deductible in the month (after the proportional rule for mixed operations) and $S_{m-1}$ the *saldo técnico* carried forward from the previous month. The tax payable $I_m$ and the balance carried forward $S_m$ are
+
+$$I_m = \max\left(0,\; D_m - C_m - S_{m-1}\right), \qquad S_m = \max\left(0,\; C_m + S_{m-1} - D_m\right).$$
+
+On 1 January 2020: $t_i = 10\,\%$ in the general case and $t_i = 5\,\%$ for the goods and operations listed in article 90, letters a) to f) [@ley6380_2019, art. 90]. These values are still those in force on 1 January 2026; the list of operations taxed at 5 % has changed over time (@sec-iva-tasa-reducida).
+:::
+
+Because each firm deducts the tax it has paid on its inputs, the IVA is neutral for the firm and weighs on final consumption. Three rules qualify this picture. An occasional importer pays the tax on a base increased by 30 %, and this payment is final [@ley6380_2019, art. 85]. Outside exports, an excess of credit is not refunded but carried forward until later debits absorb it (@sec-iva-exoneraciones). And from the fourth year in which the law is in force, the amounts withheld on account of the IVA may not exceed 10 % of the tax invoiced [@ley6380_2019, art. 136].
+
+<!-- TODO (rédacteur) le tableau des taux ne porte que des dates sourcées (2004 ; 2020) ; la ligne 1992 (8 %) entre seulement si la date d'effet est établie -->
+
+## Major reforms, 2004 and 2020 {#sec-iva-reformes}
+
+Since its creation, the IVA has undergone two major reforms. In [2004](#r-iva-2004), Ley 2421 rewrote the IVA articles of the 1991 law and created the reduced rate of 5 % [@ley2421_2004, art. 6]. In [2020](#r-iva-2020), Ley 6380/2019 repealed Book III of the 1991 law and re-enacted the tax in full [@ley6380_2019, art. 153]. Each reform is set out below with what it changes, before and after.
+
+**Between 1992 and 2004**, no text amending the IVA is identified here: the structure of the 1991 law, with its single rate, is the one that the 2004 reform rewrites. **Between 2004 and 2020**, the IVA kept the structure of 2004; the implementing decree of 2019 repealed the earlier Decreto 1030/2013 [@decreto3107_2019, art. 2]. No text identified here shows the executive branch using the power, granted in 2004, to raise some 5 % rates (@sec-iva-reforme-2004).
+
+<!-- TODO (documentaliste) textes modifiant l'IVA entre 1992 et 2004 ; décrets d'application de la Ley 2421 (2004-2019) -->
+
+**Between 2020 and 2026**, the tax was adjusted by decree and by one law, each set out in its own section: Decreto 8175/2022 rewrote the list of purchases on which independent professionals may deduct credit (@sec-iva-servicios-personales); Ley 7067/2023 extended the exemption of public passenger transport (@sec-iva-exoneraciones); Decretos 5584/2021 and 6738/2022 amended the withholding rules applicable to exporters (@sec-iva-exoneraciones). No law of 2024 or 2025 amending the IVA is identified; the law in force on 1 January 2026 is therefore Ley 6380/2019 as amended by Ley 7067/2023.
+
+<!-- RECHERCHE iva-ley-6494-2024 : loi de 2024-2025 modifiant l'IVA (voir docs/notes/fiscalite-iva-note.md §5) -->
+
+{{< include _gen/iva-reformes-registre.md >}}
+
+### 2004: a reduced rate of 5 % {#sec-iva-reforme-2004}
+
+In [2004](#r-iva-2004), Congress passed Ley 2421 *De reordenamiento administrativo y de adecuación fiscal*, whose title is the only statement of its purpose cited here [@ley2421_2004]. Its article 6 gives a new wording to articles 78 to 91 of Ley 125/1991, that is, to most of the IVA provisions [@ley2421_2004, art. 6; @mef_comparacion_ley125_ley2421].
+
+<!-- TODO (documentaliste) contexte de la Ley 2421/2004 (exposé des motifs, programme économique, presse de l'époque) -->
+
+The new article 91 replaces the single rate by two rates. The rate of 10 % remains “para todos los demás casos”. A rate of 5 % applies to four categories: the letting and sale of real property; a list of basic foodstuffs — rice, pasta, yerba mate, vegetable oils, milk, eggs, uncooked meat, flour and iodised salt — on which the rate is “hasta 5 %”; interest and commissions on loans; and pharmaceutical products. The law also allows the executive branch, after two years, to raise the rates on interest and on pharmaceutical products by one percentage point a year, up to 10 % [@ley2421_2004, art. 6].
+
+| | Before (Ley 125/1991, art. 91) | After (Ley 2421/2004, art. 6, new art. 91) |
+|---|---|---|
+| General rate | 8 %, then 10 % once the tax on acts and documents is repealed | 10 % “para todos los demás casos” |
+| Reduced rate | none | 5 %: real property (letting and sale); up to 5 % on basic foodstuffs; loan interest and commissions; pharmaceutical products |
+| Power of the executive branch | — | after two years, raise the rates on interest and pharmaceuticals by one point a year, up to 10 % |
+
+: IVA rates before and after the 2004 reform {#tbl-iva-2004 .striped}
+
+Source: [@ley125_1991, art. 91; @ley2421_2004, art. 6].
+
+<!-- TODO (documentaliste) : arts. 78-88 et 90 réécrits par l'art. 6 de la Ley 2421/2004 — contenu non analysé dans la note -->
+
+<!-- TODO (documentaliste) Ley 2421/2004 sur BACN (édition officielle) : date de promulgation, arts. 78-90 nouveaux ; exposé des motifs -->
+
+<!-- TODO (documentaliste) décrets de l'Exécutif ayant relevé ou différencié les taux de 5 % entre 2006 et 2019 -->
+
+### 2020: the IVA re-enacted in Ley 6380/2019 {#sec-iva-reforme-2020}
+
+In 2019, the IVA was re-enacted within a broader reform of the tax system, Ley 6380 *De modernización y simplificación del sistema tributario nacional*, passed by the Chamber of Deputies on [10 July 2019]{.insecable} and by the Senate on [12 September 2019]{.insecable}, and promulgated and published on [25 September 2019]{.insecable} [@ley6380_2019]. Its Book II, Title I (articles 80 to 106) contains the new IVA; its article 153 repeals Book III of Ley 125/1991 and Chapter III of Ley 2421/2004 [@ley6380_2019, art. 153]. The law left the date of its entry into force to the executive branch, within ninety days of its promulgation [@ley6380_2019, art. 154]; the implementing decree set it at [1 January 2020](#r-iva-2020) for the IVA [@decreto3107_2019, art. 4].
+
+<!-- TODO (documentaliste) contexte de la Ley 6380/2019 (exposé des motifs, rapports des commissions du Congrès, SILpy) -->
+
+The 2020 law keeps the architecture of 2004 — a general rate of 10 % and a reduced rate of 5 % — but changes its content on five points [@ley6380_2019, arts. 81, 84, 85, 90, 97]:
+
+| | Before (2004 wording) | After (Ley 6380/2019, from 1 January 2020) |
+|---|---|---|
+| List of the 5 % rate | real property, basic foodstuffs, loan interest and commissions, pharmaceutical products | housing rental, sale of real property, basic foodstuffs, agricultural, horticultural and fruit products, livestock products, medicines (art. 90 a-f) |
+| Loan interest and commissions | 5 % | no longer in the 5 % list |
+| Sale of real property | 5 % | 5 %, on 30 % of the value of the operation (art. 85) |
+| Digital services supplied from abroad | — | taxed when used in Paraguay (arts. 81, 84, 97) |
+| Power of the executive branch | raise interest and pharmaceutical rates up to 10 % | set rates between 5 % and 10 % for letters a), b), c), e) and f) of art. 90 |
+
+: The IVA before and after the 2020 reform {#tbl-iva-2020 .striped}
+
+Source: [@ley2421_2004, art. 6; @ley6380_2019, arts. 81, 84, 85, 90, 97].
+
+<!-- TODO (documentaliste) : base imposable de la vente d'immeubles sous la Ley 2421/2004 (arts. 78-90 nouveaux) -->
+
+Two rules were born with the 2020 law and are set out in their own sections: the taxation of digital services supplied from abroad (@sec-iva-digitales), and the limit of 30 % on the credit that independent professionals may deduct on the purchase of motor vehicles (@sec-iva-servicios-personales) [@ley6380_2019, art. 88].
+
+## The IVA on 1 January 2026 {#sec-iva-etat-du-droit}
+
+On 1 January 2026, the IVA is the tax of Ley 6380/2019, Book II, as amended by Ley 7067/2023, and regulated by Decreto 3107/2019 and its amending decrees (@sec-iva-reformes). The general rate is 10 % and the reduced rate 5 %; the excess credit is carried forward without refund except for exporters; the operations listed in article 100 are exempt; independent professionals deduct their credit within the limits set by law and decree.
+
+{{< include _gen/iva-etat-du-droit-etat-du-droit.md >}}
+
+{{< include _gen/iva-etat-du-droit-valeurs.md >}}
+
+On that date, the rate of 5 % applies to six categories of goods and operations; every other case is taxed at 10 % [@ley6380_2019, art. 90]. The basic foodstuffs of letter c) form the *[canasta familiar](#g-canasta-familiar)*, whose content the implementing decree specifies product by product [@decreto3107_2019, Anexo, art. 23].
+
+| Letter of art. 90 | Goods or operation | Rate |
+|---|---|---:|
+| a) | Letting of real property used exclusively as housing | 5 % |
+| b) | Sale of real property | 5 % |
+| c) | *Canasta familiar*: rice without additives, pasta, vegetable oils, yerba mate, fluid milk, eggs in shell, wheat, maize and cassava flour, iodised salt | 5 % |
+| d) | Agricultural, horticultural and fruit products (nominative lists) | 5 % |
+| e) | Livestock products not processed: live cattle, meat and offal, wool, hides | 5 % |
+| f) | Medicines for human use registered with the Ministry of Health | 5 % |
+| — | Fish | 5 % |
+| — | Seafood | 10 % |
+| g) | All other cases | 10 % |
+
+: Goods and operations taxed at 5 %, 1 January 2026 {#tbl-iva-lista-5 .striped}
+
+Source: [@ley6380_2019, art. 90]; content of the *canasta familiar*, fish and seafood: [@decreto3107_2019, Anexo, arts. 23-24].
+
+Note: the sale of real property is taxed on 30 % of the value of the operation [@ley6380_2019, art. 85]. The implementing decree treats magistral formulations as medicines [@decreto3107_2019, Anexo, art. 25].
+
+The number of taxpayers registered for the IVA, and hence the population the tax covers directly, is not reported in this edition.
+
+<!-- TODO (documentaliste) nombre de contribuables inscrits à l'IVA (DNIT), 2020-2025 -->
+
+## The reduced rate of 5 % {#sec-iva-tasa-reducida}
+
+The reduced rate was born in [2004](#r-iva-2004) (@sec-iva-reforme-2004). It lightens the tax on everyday consumer goods, on housing, on agricultural and livestock products and on medicines, and was extended to further agricultural products in 2020 (@sec-iva-reforme-2020).
+
+The rate applies to the six categories of article 90, letters a) to f), listed on 1 January 2026 in @tbl-iva-lista-5 [@ley6380_2019, art. 90]. For the sale of real property, the 5 % rate is applied not to the price but to 30 % of the value of the operation [@ley6380_2019, art. 85]. The list is not entirely fixed by law: the executive branch may “incrementar, así como fijar tasas diferenciales, inclusive dentro de cada inciso, entre el 5 % y el 10 %” for housing rental, real property, the *canasta familiar*, livestock products and medicines — letters a), b), c), e) and f) — but not for the agricultural, horticultural and fruit products of letter d) [@ley6380_2019, art. 90].
+
+The reduced rate has known two states. In 2004, it covered real property, a list of basic foodstuffs including uncooked meat, loan interest and commissions, and pharmaceutical products [@ley2421_2004, art. 6]. From 2020, loan interest and commissions no longer appear in the list, and so fall under the general case of letter g) — article 100 exempts only interest on securities and on deposits [@ley6380_2019, art. 100 n° 3] —, while agricultural, horticultural, fruit and livestock products enter the list and housing rental becomes a category of its own [@ley6380_2019, art. 90].
+
+<!-- TODO (documentaliste) projets de loi sur la canasta familiar (art. 90 c, panificados ; SILpy, expedientes 147187, dictámenes 431577, 420450) : statut d'adoption -->
+
+{{< include _gen/iva-tasa-reducida-registre.md >}}
+
+## Exempt operations and the exporters' credit {#sec-iva-exoneraciones}
+
+Exempt operations are those on which no IVA is charged. The present list was set by the 2020 law [@ley6380_2019, arts. 100-103].
+
+<!-- TODO (documentaliste) : exonérations d'origine de la Ley 125/1991 et de la Ley 2421/2004 -->
+
+Article 100 exempts a series of sales, services and imports, among them foreign currency, books, petroleum-derived fuels, education services and public passenger transport. Exports are exempt as well, and exporters are the only taxpayers who can obtain a refund of their credit, except for agricultural products in their natural state [@ley6380_2019, arts. 100-101]. In 2023, Ley 7067 extended the exemption of public transport to all national passenger transport [@ley7067_2023].
+
+Article 100 groups the exemptions in seven families [@ley6380_2019, art. 100]:
+
+1. **Sales**: foreign currency and securities; the assignment of claims; nationally produced capital goods covered by Ley 60/1990; books and newspapers, cultural magazines; laptops of educational programmes; donations to educational and sports foundations; games of chance governed by Ley 1016/1997; petroleum-derived fuels; reorganisations of firms and contributions of capital.
+2. **Exports.**
+3. **Services**: interest on securities; derivatives; international freight of exports; deposits in banks and cooperatives; services of embassy officials; education services; public passenger transport.
+4. **Imports** of the goods whose sale is exempt, travellers' luggage, imports of the diplomatic corps and buses imported under the fleet-renewal plan.
+5. **Non-profit associations, religious entities and political parties**, except for the activities the law excludes.
+6. **Equipment of educational establishments.**
+7. **Cooperatives and mutual societies.**
+
+Exporters may recover the *IVA Crédito* attached to their exports. The refund cannot exceed the maximum rate applied to the customs value of the goods exported, and must be granted within 90 working days. Exporters of agricultural products in their natural state and of their primary derivatives have no right to it [@ley6380_2019, arts. 101-103].
+
+The exemption of public passenger transport has been widened once. In its 2019 wording, it covered only trips of up to 100 km, round trip included [@ley6380_2019, art. 100]. Ley 7067 extends it to all “servicios de transporte público de pasajeros nacionales, ya sean urbanos, metropolitanos o de corta, media y larga distancia” [@ley7067_2023]. The law was passed by the Chamber of Deputies on [5 October 2022]{.insecable} and by the Senate on [23 March 2023]{.insecable}; the executive branch vetoed it in full by Decreto 9153 of [18 April 2023]{.insecable}; the Chamber of Deputies ([24 May 2023]{.insecable}) and the Senate ([22 June 2023]{.insecable}) rejected the veto, and the law was promulgated on [10 July 2023]{.insecable} and published on [13 July 2023](#r-iva-2023-exoneraciones) [@ley7067_2023].
+
+Two decrees have also amended article 37 of the annex to the implementing decree, which governs the withholding of IVA on the purchases of taxpayers registered as exporters and on the transport of agricultural products: Decreto 5584 of [30 June 2021]{.insecable} and Decreto 6738 of [9 March 2022]{.insecable} [@decreto5584_2021; @decreto6738_2022].
+
+<!-- TODO (documentaliste) Decretos 5584/2021 et 6738/2022 : contenu de l'art. 37 de l'Anexo avant et après (édition officielle) -->
+
+{{< include _gen/iva-exoneraciones-registre.md >}}
+
+## Independent professionals and the input-credit rules {#sec-iva-servicios-personales}
+
+Natural persons who supply personal or professional services outside an employment relationship are IVA taxpayers [@ley6380_2019, art. 82]. Their *IVA Crédito* is framed by two layers of rules. The law sets only one of them: these taxpayers may deduct “hasta el 30 % del IVA Crédito correspondiente a la adquisición de autovehículos” [@ley6380_2019, art. 88]. The list of the other expenses on which they may deduct credit is set by decree, in article 19 of the annex to Decreto 3107/2019, rewritten by Decreto 8175/2022 [@decreto3107_2019, Anexo, art. 19; @decreto8175_2022, art. 1].
+
+<!-- TODO (documentaliste) régime des prestataires de services personnels au titre de l'IVA avant 2020 (Ley 2421/2004, Decreto 1030/2013) -->
+
+Since Decreto 8175/2022, the deductible expenses of a “persona física prestadora de servicios personales y profesionales que no esté en relación de dependencia” fall into eleven categories: personal health (medicines, prepaid medical care); food, including non-alcoholic beverages; electricity, water and telecommunications; office rental; maintenance and renovation of the office; materials, servers and computer equipment; professional clothing; advertising and marketing; subcontracting; vehicle parts and insurance [@decreto8175_2022, art. 1]. Three of these categories carry a limit. Food gives right to credit “hasta el treinta por ciento (30 %) del IVA Crédito incluido en los comprobantes”. Electricity, water and telecommunications are deductible up to 50 % when they serve both the activity and private use. Office rent is deductible, and when the taxpayer “además arriende el inmueble para uso particular”, the deduction is limited to “hasta el cincuenta por ciento (50 %)” [@decreto8175_2022, art. 1]. The deductions must relate to the income of the taxpayer [@decreto8175_2022, art. 2]. Of all these limits, only the one on motor vehicles is set by law; the others derive from the decree, which the executive branch can amend.
+
+The decree list has known two states. In its original version, effective 1 January 2020, article 19 of the annex listed eight deductible expenses, among which food did not appear [@decreto3107_2019, Anexo, art. 19]. Decreto 8175 of [7 November 2022]{.insecable} rewrote it “con el objetivo de aclarar dudas y controversias en cuanto a su alcance”, in the words of its preamble; it takes effect on the day after its publication in the *Gaceta Oficial* [@decreto8175_2022, art. 3]. No later text amending these rules is identified.
+
+<!-- RECHERCHE iva-alquiler-100-2025 : décret ou loi de 2025 sur le crédit IVA des loyers des prestataires (voir docs/notes/fiscalite-iva-note.md §5) -->
+
+{{< include _gen/iva-servicios-personales-registre.md >}}
+
+<!-- TODO (documentaliste) édition officielle (Gaceta Oficial) des Decretos 3107/2019 et 8175/2022 ; date de publication du 8175 (vigueur au lendemain) -->
+
+## Digital services supplied from abroad {#sec-iva-digitales}
+
+Since the 2020 law (@sec-iva-reforme-2020), digital services supplied by providers established abroad are taxed when they are used in Paraguay: the law deems them “prestados en territorio nacional” [@ley6380_2019, arts. 81, 84]. The tax is collected by the banks and payment processors through which the customer pays [@ley6380_2019, art. 97].
+
+The law defines digital services as a category of services [@ley6380_2019, art. 81] and lists the criteria by which their use in Paraguay is established: the IP address, the SIM card, the billing address of the customer, and the bank account or the issuing bank used for payment [@ley6380_2019, art. 84]. Banks, payment processors and other intermediaries act as *agentes de percepción*: they collect the tax on the payments they handle. The same article provides for a final withholding when the payee is a taxpayer of the non-resident income tax [@ley6380_2019, art. 97].
+
+The collection of the tax on these services was set to start on [1 July 2020](#r-iva-2020-digitales), six months after the rest of the law [@decreto3107_2019, art. 4]. The date from which it was actually applied is not established in the texts identified.
+
+<!-- TODO (documentaliste) le report au 1-01-2021 par le Decreto 3667/2020, art. 3, n'est connu que par une annotation du relais ; lire le décret (clé decreto3667_2020) avant de l'écrire -->
+
+{{< include _gen/iva-digitales-registre.md >}}
+
+<!-- TODO (documentaliste) Decreto 3667/2020 art. 3 (report au 1-1-2021) et R.G. d'application (R.G. 39/2020 ?) -->
+
+## Revenue {#sec-iva-rendement}
+
+The figures below are budgetary figures: they come from the tax administration's records of taxes collected, as published by the Ministry of Economy and Finance in its annual public-finance report (*Informe de las Finanzas Públicas*). Over 2022-2025, the IVA brought in between 50.6 % and 53.8 % of the taxes collected by the tax administration, and its yield rose from PYG 15,178 billion in 2022 to PYG 21,587 billion in 2025, in current guaraníes (@tbl-iva-recaudacion-ifp).
+
+| Year | IVA<br>(PYG billion, current) | Total taxes collected<br>(PYG billion, current) | Share of the IVA<br>(%) |
+|---|---:|---:|---:|
+| 2022 | 15,178 | 29,976 | 50.6 |
+| 2023 | 17,077 | 31,723 | 53.8 |
+| 2024 | 19,598 | 38,273 | 51.2 |
+| 2025 | 21,587 | 41,483 | 52.0 |
+
+: IVA collected and its share of the taxes collected by the tax administration, Paraguay, 2022-2025 (PYG billion, current, and %) {#tbl-iva-recaudacion-ifp .striped}
+
+Source: Ministerio de Economía y Finanzas, *Informe de las Finanzas Públicas*, table “Ingresos tributarios directos e indirectos conforme a clasificación de la DNIT” (Tabla 2): 2022-2023 [@mef_ifp_2024, p. 22]; 2024-2025 [@mef_ifp_2025, p. 26].
+
+Note: budgetary family. Scope: taxes collected by the tax administration (DNIT) for the central administration, as recorded from taxpayers' sworn returns; the total includes taxes on foreign trade, the selective consumption tax (ISC), fines and surcharges. The share is the ratio of the two published amounts. PYG billion: thousand million guaraníes. Amounts in current guaraníes; the series in constant guaraníes remains to be computed. The cash-basis figures of the same report (*Administración Central*, Tabla 1) differ slightly and are not combined with these. No change of definition occurs over the period. The two editions join without revision: the growth rates for 2024 published in the 2025 report (total +20.6 %, IVA +14.8 %) match the 2023 amounts of the 2024 report [@mef_ifp_2025, p. 26].
+
+<!-- TODO (rédacteur) : montants en guaraníes constants (module du dépôt, déflateur IPC, « valeurs calculées, non observées ») à ajouter dès le versement du déflateur -->
+
+<!-- TODO (documentaliste) : IVA en % du PIB tel que publié par le MEF (IFP 2024-2025 : 5,2 ; 5,4 ; 5,8 ; 5,8) — base du PIB à identifier avant toute mention ; pas de calcul maison -->
+
+<!-- TODO (données) verser au cache les séries py-dnit-iva et py-dnit-impuestos-total (Mm PYG courants, 2022-2025, IFP 2024 et 2025, Tabla 2), la part calculée en amont (py-dnit-iva-part) et le déflateur IPC ; puis ajouter à cette section un bloc tableau_series (label tbl-iva-recaudacion) et, si la série s'allonge (IFP 2019-2023), un bloc serie (fig-iva-part) -->
+
+<!-- RECHERCHE iva-recaudacion-longue : série des recettes de l'IVA avant 2022, IVA intérieur et douane (voir docs/notes/fiscalite-iva-note.md §5) -->
+
+<!-- TODO (documentaliste) IFP antérieurs (2015-2021) pour la série longue ; base du PIB des ratios MEF ; IVA intérieur / douane -->
+
+## Base législative {.unnumbered}
+
+{{< include _gen/iva-base-legislative.md >}}

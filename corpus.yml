@@ -1,0 +1,18 @@
+# Manifeste du corpus Gaceta Oficial du Paraguay pour `socle-corpus` (socle.corpus).
+# Pas d'URL devinable : le connecteur balaye la liste paginée des gacetas de l'année
+# (/index/buscarGacetas), ouvre la page de chaque gaceta et en extrait le « Registro Oficial »
+# (/index/getDocumento/<id>, livré en ZIP contenant le PDF — géré par socle.collecte).
+# Les PDF anciens sont des scans : OCR en espagnol (`socle-corpus ocr`, langue_ocr: spa).
+# Le moissonnage complet est une décision humaine : ne lancer que par années bornées (--de/--a).
+pays: paraguay
+source:
+  nom: Gaceta Oficial de la República del Paraguay (Gabinete Civil, Publicaciones Oficiales)
+  url: https://www.gacetaoficial.gov.py
+connecteur: "reperes_paraguay.gaceta:candidats"
+couverture:
+  annee_debut: 2000   # à mesurer : couverture ancienne incertaine (voir backlog)
+  annee_fin: 2026
+cadence_max_par_an: 400
+delai_s: 3
+langue_ocr: spa
+destination: ${POLICY_GUIDES_SOURCES}/official-gazettes/paraguay
