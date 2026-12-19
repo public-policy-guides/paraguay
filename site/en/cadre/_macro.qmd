@@ -121,7 +121,7 @@ Between December 2020 and December 2024, the number of active contributors to th
 
 On the side of financial flows, only one aggregate is read here: the social security contributions recorded in the revenue of the central administration, PYG 3,377 billion in 2025 [@mef-mefp2001-administracion-central-2003-2025]. Their breakdown by fund is not given in that line. The pension expenditure of the IPS and of the Caja Fiscal, and the revenue and accounts of the IPS, are not established in this edition; the chapter therefore gives no figure for social security expenditure.
 
-<!-- TODO (documentaliste) dépenses de pensions et recettes de l'IPS (Memoria anual 2025, estados financieros — portail bloqué) ; dépense de la Caja Fiscal (IFP 2025 Tabla 3, Gobierno General) -->
+<!-- TODO (documentaliste) dépenses de pensions et recettes de l'IPS (Memoria anual 2025, estados financieros — portail bloqué) ; dépense de la Caja Fiscal : l’IFP 2025 Tabla 3 (Gobierno General, p. 31) ne la ventile pas, Tabla 34 déjà citée (volume Retraites) ; Tabla 10 (p. 36) : actifs financiers « líquidos » des caisses (IPS 4 626 Mm PYG à nov. 2025), pas les réserves — non repris -->
 
 <!-- RECHERCHE macro-ips-comptes : recettes, dépenses et étude actuarielle de l'IPS (voir docs/notes/sources-macro-note.md, fiche recherche-sources-macro-2026-12-18) -->
 

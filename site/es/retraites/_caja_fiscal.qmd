@@ -21,7 +21,7 @@ presupuesto [@ley2345_2003, art. 1]. Desde la Ley 7633/2026, en vigencia desde e
 [18 de marzo de 2026](#r-cf-2026), los afiliados pagan el 16 % o el 19 % según el resultado
 financiero de su sector, y el Estado paga, como empleador, al menos el 10 % de la remuneración
 imponible [@ley7633_2026, arts. 3-4]. Según el MEF, el régimen registró un déficit acumulado de
-USD 1.380 millones entre 2021 y 2025 [@mef_caja_fiscal_2026].
+USD 1.122 millones entre 2021 y 2025 [@mef_ifp_2025, p. 67].
 
 {{< include _gen/cf-vue-ensemble-reformes.md >}}
 
@@ -40,10 +40,10 @@ tales, en el registro de @sec-cf-reformes.
 Cuatro puntos resumen la Caja Fiscal en marzo de 2026.
 
 - **Un déficit cubierto por tributos y por el programa civil.** Según el MEF, el déficit del
-  régimen fue de USD 380 millones en 2025. Entre 2021 y 2025, el déficit de USD 801 millones de
-  las fuerzas armadas y la policía se cubrió con tributos, y el déficit de USD 579 millones del
+  régimen fue de USD 380 millones en 2025. Entre 2021 y 2025, el déficit de USD 822 millones de
+  las fuerzas armadas y la policía se cubrió con tributos, y el déficit de USD 597 millones del
   programa docente con el superávit del programa civil (cifras presupuestarias, dólares corrientes
-  tal como se publican) [@mef_caja_fiscal_2026].
+  tal como se publican) [@mef_caja_fiscal_2026; @mef_ifp_2025, p. 67].
 - **2,9 aportantes por jubilado.** En diciembre de 2025, el régimen contaba con 237.853 aportantes
   y 83.437 jubilados y sobrevivientes [@mef_caja_fiscal_2026].
 - **Retiros tempranos.** El MEF sitúa la edad promedio de jubilación en 57 años, y en 52 para
@@ -396,10 +396,16 @@ administración civil registró un superávit de USD 17 millones, mientras que t
 sectores estuvieron en déficit: docentes USD 174 millones, policía USD 108 millones y fuerzas
 armadas USD 102 millones. El déficit total fue de USD 380 millones: USD 170 millones para el
 programa civil y USD 210 millones para el programa no civil (@tbl-cf-deficit)
-[@mef_caja_fiscal_2026]. Entre 2021 y 2025, el déficit acumulado alcanzó USD 1.380 millones, de los
-cuales USD 801 millones para las fuerzas armadas y la policía, cubiertos con tributos, y
-USD 579 millones para el programa docente, cubiertos con el superávit del programa civil
-[@mef_caja_fiscal_2026]. El ministerio proyecta que, sin reforma, el déficit del programa civil
+[@mef_caja_fiscal_2026]. Entre 2021 y 2025, los déficits de las fuerzas armadas y la policía sumaron
+USD 822 millones, cubiertos con tributos, y los del programa docente USD 597 millones, cubiertos
+con el superávit del programa civil; neto de los resultados de los demás sectores, el déficit
+acumulado del régimen fue de USD 1.122 millones [@mef_ifp_2025, p. 67, tabla 33]. La
+presentación del ministerio de enero da USD 801 millones y USD 579 millones para esos dos
+déficits, USD 1.380 millones en conjunto; esos montos no son las sumas de su propio cuadro anual,
+que dan USD 822 millones y USD 598 millones, y la diferencia no se explica
+[@mef_caja_fiscal_2026, pp. 3, 20]. La misma presentación señala que los ingresos de 2022 y 2023
+incluyen recursos de cargos vacantes, por USD 84 millones y USD 98 millones
+[@mef_caja_fiscal_2026, p. 3]. El ministerio proyecta que, sin reforma, el déficit del programa civil
 comenzaría a cubrirse con tributos en 2028 [@mef_caja_fiscal_2026].
 
 | Programa y sector | Resultado 2025<br>(USD millones) |

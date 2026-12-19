@@ -121,7 +121,7 @@ Entre diciembre de 2020 y diciembre de 2024, el número de cotizantes activos de
 
 En cuanto a los flujos financieros, aquí se lee un solo agregado: las cotizaciones a la seguridad social registradas en los ingresos de la Administración Central, PYG 3.377 mil millones en 2025 [@mef-mefp2001-administracion-central-2003-2025]. Esa línea no da su desglose por caja. El gasto en jubilaciones del IPS y de la Caja Fiscal, y los ingresos y las cuentas del IPS, no se establecen en esta edición; el capítulo no da, por lo tanto, ninguna cifra del gasto en seguridad social.
 
-<!-- TODO (documentaliste) dépenses de pensions et recettes de l'IPS (Memoria anual 2025, estados financieros — portail bloqué) ; dépense de la Caja Fiscal (IFP 2025 Tabla 3, Gobierno General) -->
+<!-- TODO (documentaliste) dépenses de pensions et recettes de l'IPS (Memoria anual 2025, estados financieros — portail bloqué) ; dépense de la Caja Fiscal : l’IFP 2025 Tabla 3 (Gobierno General, p. 31) ne la ventile pas, Tabla 34 déjà citée (volume Retraites) ; Tabla 10 (p. 36) : actifs financiers « líquidos » des caisses (IPS 4 626 Mm PYG à nov. 2025), pas les réserves — non repris -->
 
 <!-- RECHERCHE macro-ips-comptes : recettes, dépenses et étude actuarielle de l'IPS (voir docs/notes/sources-macro-note.md, fiche recherche-sources-macro-2026-12-18) -->
 
