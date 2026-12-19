@@ -62,11 +62,12 @@ with $c_s = 16\,\%$ in a surplus sector and $c_s = 19\,\%$ in a deficit sector s
 
 :::
 
-Three points complete the picture.
+Four points complete the picture.
 
 - **Before 2026, the deficit went through the budget.** Ley 2345/2003 provided no employer contribution; whatever the members' contributions did not cover was financed by a budget appropriation ("partida presupuestaria") [@ley2345_2003, art. 1].
 - **The rates adopted differ from those the MEF proposed.** In January 2026, the MEF presented a total rate of 22 %, made of 19 % paid by members and 3 % paid by the employer [@mef_caja_fiscal_2026]. The law adopted in March retains 16 % or 19 % for members and at least 10 % for the State [@ley7633_2026, art. 4].
 - **Application date.** The law took effect on its promulgation and publication, on 18 March 2026, and sets no later date for the new rates [@ley7633_2026, art. 24]; it leaves its regulation to the Executive [@ley7633_2026, art. 23], and no implementing decree is identified here. According to the press, the 19 % rate was deducted from pay from April 2026 [@abc_caja_fiscal_aportes_2026_04_05], and in May teachers' unions complained of deductions "desde abril" [@abc_inconstitucionalidad_caja_fiscal_2026_05_26]. No administrative text setting that month is identified here.
+- **A floor set by the budget law.** The general budget for 2026 sets the minimum allowance (*asignación mínima*) of the retirement pensions of the public-administration sector at 40 % of the legal minimum wage in force when the budget law was promulgated, for retirees who meet the conditions of its regulation [@ley7609_2025, art. 157]. This floor comes from the annual budget law, not from the laws of the Caja Fiscal, and is not part of the formula above; whether earlier budget laws carried the same rule is not established here.
 
 {{< include _gen/cf-calcul-registre.md >}}
 

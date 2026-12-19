@@ -160,7 +160,7 @@ momento del retiro [@ley2345_2003, art. 10].
 
 :::
 
-Tres puntos completan el panorama.
+Cuatro puntos completan el panorama.
 
 - **Antes de 2026, el déficit pasaba por el presupuesto.** La Ley 2345/2003 no preveía ningún
   aporte patronal; lo que los aportes de los afiliados no cubrían se financiaba con una partida
@@ -176,6 +176,12 @@ Tres puntos completan el panorama.
   abril de 2026 [@abc_caja_fiscal_aportes_2026_04_05], y en mayo los gremios docentes denunciaron
   descuentos «desde abril» [@abc_inconstitucionalidad_caja_fiscal_2026_05_26]. No se identifica aquí
   ningún texto administrativo que fije ese mes.
+- **Un piso fijado por la ley de presupuesto.** El presupuesto general de 2026 fija la asignación
+  mínima de los haberes jubilatorios del sector de la Administración Pública en el 40 % del salario
+  mínimo legal vigente en el momento de la promulgación de la ley de presupuesto, para los jubilados
+  que acrediten las condiciones de su reglamentación [@ley7609_2025, art. 157]. Este piso procede de
+  la ley anual de presupuesto, no de las leyes de la Caja Fiscal, y no forma parte de la fórmula
+  anterior; no se establece aquí si las leyes de presupuesto anteriores contenían la misma regla.
 
 {{< include _gen/cf-calcul-registre.md >}}
 

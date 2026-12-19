@@ -218,7 +218,7 @@ Several schemes presented in other volumes are expressed in legal minimum wages.
 
 : Schemes that use the legal minimum wage as a unit {#tbl-sml-unite .striped}
 
-<!-- Ley 7609/2025 art. 157 lu le 2026-12-19 (corpus/mef/ley-7609-pgn-2026.pdf, p. 65) : 40 % du SML « vigente en el momento de la promulgación », jubilados du secteur Administración Pública. TODO (documentaliste) : la même disposition figure-t-elle dans les lois de budget antérieures (2016-2025) ? règlement d'application ; à reprendre au chapitre Caja Fiscal ; plancher d'assiette IPS des salariés = SML : pages IPS en V-relais, et le chapitre IPS dit qu'aucun texte identifié ne le fixe — ne pas l'ajouter -->
+<!-- Ley 7609/2025 art. 157 lu le 2026-12-19 (corpus/mef/ley-7609-pgn-2026.pdf, p. 65) : 40 % du SML « vigente en el momento de la promulgación », jubilados du secteur Administración Pública. TODO (documentaliste) : la même disposition figure-t-elle dans les lois de budget antérieures (2016-2025) ? règlement d'application ; plancher d'assiette IPS des salariés = SML : pages IPS en V-relais, et le chapitre IPS dit qu'aucun texte identifié ne le fixe — ne pas l'ajouter -->
 
 ## Over the long period {#sec-sml-longue-periode}
 
