@@ -119,7 +119,7 @@ The rates of the first three years were modest and close to one another: 3.9 % i
 
 The year [2022](#r-sml-2022) stands apart. The decree of that year raised the minimum wage by 11.4 %, to G. 2,550,307 a month and G. 98,089 a day [@decreto7270_2022; @mtess_sml_historial_oficio] — three times the rate of the years 2017-2021. From 2023, the rates returned to the range of the earlier years: 5.1 % in [2023](#r-sml-2023), which brought the minimum wage to G. 2,680,373 [@mtess_sml_evolucion_2023, p. 3; @mtess_reporte_tecnico_2_2024, p. 7], then, after the adjustment of [2024](#r-sml-2024), G. 2,899,048 from 1 July [2025](#r-sml-2025) and G. 3,044,000 from 1 July [2026](#r-sml-2026), an increase of 5.0 % [@decreto4122_2025, art. 2; @decreto6225_2026, art. 2]. Between November 2016 and July 2026, the nominal minimum wage rose by 55 %, from G. 1,964,507 to G. 3,044,000; this cumulative rate is computed here from the amounts of the ministry's record and of the 2026 decree.
 
-<!-- TODO (documentaliste) ouvrir le texte (Gaceta, OCR) des Decretos 9088/2018, 2046/2019, 5561/2021, 5562/2021 (ce qu'il rectifie), 7270/2022, 9584/2023 ; chercher le Decreto 1909/2024 par date de fascicule (17-20/06/2024) ; taux de 2024 (4,4 %) et montant 2 798 309 connus par relais seulement -->
+<!-- TODO (documentaliste) ouvrir le texte (Gaceta, OCR) des Decretos 9088/2018, 2046/2019, 5561/2021, 5562/2021 (ce qu'il rectifie), 7270/2022, 9584/2023 ; chercher le Decreto 1909/2024 par date de fascicule (17-20/06/2024) ; taux de 2024 (4,4 %) et montant 2 798 309 connus par relais seulement (dont BCP, Anexo 16-12-2026, cuadro 11 : 2 798 309 de juillet 2024 ; relais statistique, pas le décret) ; BCP cuadro 11 date la hausse de 2016 en décembre (MTESS : novembre) -->
 
 ## The minimum wage on 1 July 2026 and the wage earners it reaches {#sec-sml-etat-du-droit}
 
@@ -201,7 +201,7 @@ Several schemes presented in other volumes are expressed in legal minimum wages.
 
 ## Over the long period {#sec-sml-longue-periode}
 
-This section follows the minimum wage over time in two families of figures, kept apart: the amounts fixed by the decrees, a family of texts and administrative records, and the ratio of the minimum wage to the average wage, a family of survey figures. The two do not connect: the first is a legal amount, the second a comparison with declared pay.
+This section follows the minimum wage over time in two families of figures, kept apart: the amounts fixed by the decrees, a family of texts and administrative records — with, from the same amounts, the real minimum wage computed by the central bank — and the ratio of the minimum wage to the average wage, a family of survey figures. The two do not connect: the first is a legal amount, the second a comparison with declared pay.
 
 ### The nominal minimum wage, decrees and MTESS record, 2016-2026
 
@@ -224,9 +224,15 @@ Reading note: amounts in current guaraníes. The rates of change for 2016 to 202
 
 {{< include _gen/sml-nominal.md >}}
 
-<!-- TODO (données) IPC (INE/BCP) pour py-sml-constant : série du SML en guaraníes constants (année de référence = dernier indice publié, « valeurs calculées, non observées ») -->
+**A nominal rise of 55 % in ten years.** Between November 2016 and July 2026, the monthly minimum wage rose from G. 1,964,507 to G. 3,044,000, through nine adjustments after that of November 2016, none of them in 2020, the largest being that of 2022, at 11.4 % (@tbl-sml-serie; @fig-sml-nominal). The series is in current guaraníes; its purchasing power is the subject of the next subsection. The amounts before 2016 are not shown, no official text or record for them having been read; the MTESS's own count gives three changes in 2008-2013 and four in 2014-2018, for cumulative rises of 22 % and 25.1 % [@mtess_sml_evolucion_2023, p. 3].
 
-**A nominal rise of 55 % in ten years.** Between November 2016 and July 2026, the monthly minimum wage rose from G. 1,964,507 to G. 3,044,000, through nine adjustments after that of November 2016, none of them in 2020, the largest being that of 2022, at 11.4 % (@tbl-sml-serie; @fig-sml-nominal). The series is in current guaraníes: how much of this rise is a gain in purchasing power is not measured here, the consumer price index not yet being in the repository. The amounts before 2016 are not shown, no official text or record for them having been read; the MTESS's own count gives three changes in 2008-2013 and four in 2014-2018, for cumulative rises of 22 % and 25.1 % [@mtess_sml_evolucion_2023, p. 3].
+### The real minimum wage, central bank series, 1980-2025 {#sec-sml-reel}
+
+The central bank (Banco Central del Paraguay, BCP) publishes, in the statistical annex of its economic report, a series of the legal minimum wage since 1980 together with its value at constant prices: for each year, the average of the monthly minimum wage in force month by month, the [consumer price index](#g-ipc) of the year and the resulting real minimum wage, as an index with 1980 = 100 [@bcp-anexo-estadistico-2026-12-16, cuadro 11]. For every date of effect from July 2017 to July 2026 that @tbl-sml-serie shows, the monthly amount in this table is the same. The index is the bank's computation, not this guide's; because it averages over the calendar year, an adjustment in July weighs for half of its year and fully only in the next.
+
+{{< include _gen/sml-reel.md >}}
+
+**Purchasing power back to its level of the 2000s.** In 2025, the real minimum wage stood at 126.9, that is 26.9 % above its 1980 level [@bcp-anexo-estadistico-2026-12-16, cuadro 11] (@fig-sml-reel). Since 2000, the index has stayed between 119.8, in 2016, and 128.7, in 2006; its highest values in the series are those of 1988 and 1989 (134.9 and 135.9), its lowest those of 1983 and 1984 (93.5 and 93.1). Over the period of the 2016 law, the index rose from 119.8 in 2016 to 126.1 in 2017, the adjustment of late 2016 weighing on 2016 for one month only, fell to 123.9 in 2021 and 121.9 in 2022, then returned to 125.9 in 2023, 127.0 in 2024 and 126.9 in 2025 [@bcp-anexo-estadistico-2026-12-16, cuadro 11]. Between 2017 and 2025, the nominal rise was thus matched by the rise in prices: the minimum wage kept, on average over the year, the purchasing power it had in 2017.
 
 ### The minimum wage relative to the average wage {#sec-sml-salaire-moyen}
 

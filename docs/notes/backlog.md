@@ -54,6 +54,12 @@
       le tableau de l'IVA.
 - [ ] Montants en guaraníes constants (IRP : seuil 80 M ; IVA : recettes) : déflateur IPC (BCP) au
       cache + module du dépôt ; salaire minimum daté pour situer le seuil de l'IRP.
+      (22e session) IPC annuel versé : `bcp.ipc_1980` (Anexo BCP 16-12-2026, cuadro 11, 1980-2025) dans
+      data/series/macro.csv ; IPC mensuel base déc. 2017 au cuadro 15 (inflation totale ; le cuadro 13 a est l’indice du gasoil).
+      - [x] (22e session) IRP : `bcp.ipc_dic` et `bcp.inflacion_dic` (cuadro 15, décembre 2017-2025) relevés ;
+            `tbl-irp-seuil-reel` + paragraphe dans `sec-irp-etat-du-droit` (en + es) : seuil 80 M = 61,1 M de déc. 2019
+            fin 2025 (IPC +30,9 %) ; 10 % de l'art. 139 franchi fin 2022 (calcul) ; test `test_irp_seuil_reel`.
+      - [ ] Reste : recettes de l'IVA et de l'IRP en constants (`_iva`, sec-irp-rendement) ; plancher de pension.
 - [ ] Fiches de recherche à ouvrir : Ley 125/1991, Ley 2421/2004 (texte), Decreto-Ley 5/1952
       (`iva-decreto-ley-5-1952`) ; exposés des motifs 1991, 2004, 2019 (Mensaje 188) ; Decreto
       3667/2020 ; IFP 2015-2021 (série longue) ; ligne IRP de la Tabla 2 des IFP.
@@ -356,7 +362,7 @@
 - [ ] Decreto 3139/2024 art. 6 (inscription sans paiement automatique) cité d'après la copie MDS : à relire sur la Gaceta n° 265.
 - [ ] Renvoi « Monetary poverty » (volume cadre, arbitrage B) écrit en clair, sans lien : poser le `@sec-…` quand le chapitre existera.
 - [ ] Tableau des montants Tekoporã 2020 → actuel et date d'effet : après le texte du relèvement de 25 % (PREST-TEK-MANUAL).
-- [ ] Plancher de la pension en guaraníes courants et constants, 2024-2026 (SML × 0,25) : figure à construire après la série `py-sml` (versée le 2026-12-18 dans data/series/salaire-minimum.csv, mais SML 2024 non établi sur pièce : bloque l'année 2024 ; IPC requis pour les constants).
+- [ ] Plancher de la pension en guaraníes courants et constants, 2024-2026 (SML × 0,25) : figure à construire après la série `py-sml` (versée le 2026-12-18 dans data/series/salaire-minimum.csv, mais SML 2024 non établi sur pièce : bloque l'année 2024 ; IPC requis pour les constants). (22e session) IPC annuel versé (`bcp.ipc_1980`) ; SML de juillet 2024 = 2 798 309 au cuadro 11 de l'Anexo BCP (relais statistique officiel, pas le décret).
 
 ## Fiches de recherche — passe du 2026-12-18 (7e session)
 
@@ -490,7 +496,18 @@
         DÉCIDÉ (utilisateur, 2026-12-20) : garder SITUFIN 2025-12 comme dénominateur tant que le rapport CNA 2025 n'est pas
         ouvert sur pièce, puis basculer. Wayback rejoué le 2026-12-20 : aucun fichier archivé sous
         `bcp.gov.py/documents/20117/213069/` ; bcp.gov.py 403 en direct = défi Cloudflare anti-robots (r.jina.ai bloqué aussi, 2026-12-20) → navigateur réel, VPN sans doute inutile. SITUFIN 2026 xlsx, nota metodológica MEF : non suivis.
-  - [ ] (historique) **Écart de dénominateur 2025** (trouvé par le test) : dans le classeur MEFP 2001 (mai 2026), les % PIB de 2025
+  - [x] (20e session, suite) Pièces BCP téléchargées par l'utilisateur, versées dans `corpus/bcp` (PROVENANCE ; registre :
+        statut verifie) : Anexo 16-12-2026 (Cuadro 2 : 2025 = 371 826,242 = dénominateur MEFP ; 2003-2024 = SITUFIN) ; Informe
+        CNA 2025 (30-11-2026, p. 13 : 370 980,924, réel 7,1 %) ; CNA 2022-2024 ; IPoM mars 2026. DÉCIDÉ (utilisateur) : option B,
+        série du PIB lue dans l'Anexo du BCP (`releve_macro`, source `bcp-anexo-estadistico-2026-12-16`) ; seul 2025 change
+        (371 033 → 371 826) ; test : ratios MEF = PIB Anexo à 0,01 pt, 2025 compris ; chapô, tbl-macro-pib, note, § révisions
+        (révision CNA citée, `bcp-cna-2025`), figure macro-pib, en + es ; références ×3 (+2 clés). pytest 17, BILAN OK, site re-rendu.
+  - [ ] Suites PIB : (1) basculer sur le PIB CNA 2025 quand le BCP publie l'Anexo aligné (CNT I-2026, ≈ mars-avril 2027) :
+        retélécharger l'Anexo, changer `ANEXO_BCP` et la clé, revoir le § révisions ; les ratios MEF 2025 bougeront si le MEF
+        republie. (2) URL de la page de l'Anexo inconnue (registre tronqué « /anexo-estadistico- », Wayback hors service) :
+        la clé `bcp-anexo-estadistico-2026-12-16` n'a pas d'URL. (3) Anexo de 1991 à 2002 disponible (non repris : la série
+        commence en 2003). (4) Cuadro 1 (prix constants 2014) → déflateur du PIB possible pour la monnaie constante.
+  - [x] (historique, tranché le 2026-12-20) **Écart de dénominateur 2025** (trouvé par le test) : dans le classeur MEFP 2001 (mai 2026), les % PIB de 2025
         impliquent un PIB d'environ 371 830 Mds de PYG, non les 371 033 de SITUFIN 2025-12 (Aux) ; 2003-2024 concordent
         à 0,01 point. Millésime du PIB à établir sur pièce (BCP / note du MEF) avant d'écrire que tous les ratios ont
         le PIB de @sec-macro-pib pour dénominateur (vrai jusqu'en 2024 seulement).
@@ -515,7 +532,7 @@
         du contrefactuel (PREST-INE-CONTREF) ; IPC général/alimentaire ; −0,5/−0,7 pt vs 0,2 pt (2022) ; ~~extrême 2023~~ (fait) ;
         définitions brecha/severidad p. 17 ; départements complets ; 2017-2018 et 20,1 (2024 ancienne pondération) ;
         reporter les deux fiches de la note dans `recherches.md`.
-  - [ ] Monnaie constante : aucun montant du chapitre en guaraníes constants (IPC/déflateur BCP non versé).
+  - [ ] Monnaie constante : aucun montant du chapitre en guaraníes constants (IPC BCP versé en 22e session : `bcp.ipc_1980` ; déflateur du PIB du cuadro 1 non versé).
   - [ ] Documentaliste : pages de l'IFP 2025 pour Tabla 17 (PIB PGN 2026) et § 1.2.2 ; page du résumé exécutif du
         rapport actuariel Caja Fiscal ; rupture SITUFIN 1980-2022 / MEFP 2001 ; dépenses de pensions IPS et Caja Fiscal.
   - [ ] Fiscalité/_iva : le TODO « IVA en % du PIB — base du PIB à identifier » peut se fermer (base 2014, voir
@@ -549,11 +566,18 @@
 - [x] (fait 2026-12-18, 15e session) `py-sml` + jornal : `data/series/salaire-minimum.csv` (montants V du tableau
       tbl-sml-serie, 2016-2026, lacune 2024) ; `fig-sml-nominal` par `figures_poids.py` (tracé « paliers ») en + es ;
       test de cohérence avec `dispositifs/salaire_minimum.yml`. Non fait : 2014 et 2024 marqués (aucun montant V).
-- [ ] Données : IPC (INE/BCP) pour `py-sml-constant` ; `py-sml-salaire-moyen-ratio` (RT n° 2 fig. 6).
+- [x] (22e session, 2026-12-20) SML réel : Anexo BCP cuadro 11 relevé par `releve_macro` (`bcp.ipc_1980`,
+      `bcp.sml_moyen`, `bcp.sml_reel_1980`, `bcp.sml_indice_nominal`, `bcp.sml_indice_reel`, 1980-2025 ; 2026 partiel
+      écarté) avec contrôle des montants de juillet contre salaire-minimum.csv (tous égaux) ; figure `fig-sml-reel`
+      (indice publié par le BCP, aucun calcul du guide) et § `sec-sml-reel` en + es ; test (réel = nominal / IPC).
+- [ ] Suites du cuadro 11 BCP : (1) montants nominaux semestriels 1980-2016 = relais statistique pour les TODO pré-2016
+      du chapitre SML (ne pas les publier comme montants légaux sans décret) ; (2) le BCP date la hausse de 2016 en
+      décembre (MTESS : novembre) — à trancher avec le décret ; (3) 2026 (janv.-nov.) à reprendre à l'Anexo suivant.
+- [ ] Données : `py-sml-salaire-moyen-ratio` (RT n° 2 fig. 6).
 - [ ] Documentaliste : fiches TRAV-SML-DECRETS, -CODIGO-1993, -JORNAL-26 ; textes des Decretos 9088/2018, 5561 et
       5562/2021, 7270/2022, 9584/2023 (montant 2023 dans le décret) ; Res. MTESS 507/2024, 677/2025, 670/2026 ;
       RT n° 2 fig. 4 ; Ley 7609/2025 art. 157 ; Ley 5115/2013 mod. 6320/2019 ; date de publication Ley 6338/2019 ;
-      exposé des motifs Ley 5764/2016 ; CONASAM ; IPC de juin 2017-2026.
+      exposé des motifs Ley 5764/2016 ; CONASAM ; IPC de juin 2017-2026 (interannuel de juin : calculable depuis l’Anexo BCP, cuadro 15 (pas 13 a = gasoil), à vérifier).
 - [ ] Socle (remarque) : le bloc `etat_du_droit` liste chaque ajustement annuel comme « ce qui s'applique » ; le
       tableau `reformes` de l'Overview inclut la rupture du régime `domestico` (le plan voulait la seule Ley 5764) —
       un filtre `regime` sur ces blocs du plan corrigerait.

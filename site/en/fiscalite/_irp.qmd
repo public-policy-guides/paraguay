@@ -128,10 +128,24 @@ On the legislative side, the only law identified as amending Ley 6380/2019 since
 
 ## The IRP on 1 January 2026 {#sec-irp-etat-du-droit}
 
-On 1 January 2026, the IRP is the tax enacted in 2019 and in force since 1 January 2020. The threshold of the tax on personal-service income is G 80,000,000 of gross income a year [@ley6380_2019, art. 62]; the schedule taxes net income at 8 % up to G 50,000,000, 9 % up to G 150,000,000 and 10 % above [@ley6380_2019, art. 69]; capital income and gains are taxed at 8 % [@ley6380_2019, art. 60]. These amounts have not changed in current guaraníes since 2020: no decree updating them under article 139 is identified here (@sec-irp-reformes). That article allows the Executive to update the threshold and the brackets on the consumer price index, but does not oblige it to; the income limit of G 30,000,000 for dependants lies outside its scope [@ley6380_2019, arts. 65 and 139]. Their value in constant guaraníes is not computed in this edition.
+On 1 January 2026, the IRP is the tax enacted in 2019 and in force since 1 January 2020. The threshold of the tax on personal-service income is G 80,000,000 of gross income a year [@ley6380_2019, art. 62]; the schedule taxes net income at 8 % up to G 50,000,000, 9 % up to G 150,000,000 and 10 % above [@ley6380_2019, art. 69]; capital income and gains are taxed at 8 % [@ley6380_2019, art. 60]. These amounts have not changed in current guaraníes since 2020: no decree updating them under article 139 is identified here (@sec-irp-reformes). That article allows the Executive to update the threshold and the brackets on the consumer price index, but does not oblige it to; the income limit of G 30,000,000 for dependants lies outside its scope [@ley6380_2019, arts. 65 and 139]. Their value in constant guaraníes is computed below.
+
+**A threshold worth almost a quarter less than in 2020.** The consumer price index of the central bank rose by 30.9 % between December 2019 and December 2025, from 106.1 to 138.9 (base December 2017 = 100) [@bcp-anexo-estadistico-2026-12-16, cuadro 15]. Deflated by this index, the threshold of G 80,000,000 was worth G 61.1 million of December 2019 at the end of 2025, and the brackets of G 50,000,000 and G 150,000,000 were worth G 38.2 million and G 114.6 million; to keep the purchasing power it had when the tax took effect, the threshold would have had to reach about G 104.7 million (@tbl-irp-seuil-reel). The cumulative change passed the 10 % that article 139 sets as the condition of an update at the end of 2022 (18.0 %; 9.1 % at the end of 2021). Since the update is optional, this computation describes what the threshold has lost in real terms; it does not show that an update was owed.
+
+| December | Consumer price inflation, 12 months<br>(%) | Cumulative since December 2019<br>(%) | Threshold of G 80 million in guaraníes of December 2019<br>(G million) |
+|---|---:|---:|---:|
+| 2020 | 2.2 | 2.2 | 78.3 |
+| 2021 | 6.8 | 9.1 | 73.3 |
+| 2022 | 8.1 | 18.0 | 67.8 |
+| 2023 | 3.7 | 22.3 | 65.4 |
+| 2024 | 3.8 | 27.0 | 63.0 |
+| 2025 | 3.1 | 30.9 | 61.1 |
+
+: Threshold of the tax on personal-service income in constant guaraníes, 2020-2025 {#tbl-irp-seuil-reel .striped}
+
+Source: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 December 2026, cuadro 15 (consumer price index, Área Metropolitana de Asunción, December values) [@bcp-anexo-estadistico-2026-12-16]; threshold [@ley6380_2019, art. 62]. Reading note: the inflation rates are those published by the central bank; the cumulative change and the deflated threshold are computed here from its index, December 2019 being taken as the starting point because the IRP took effect on 1 January 2020. They are computed values, not observed ones.
 
 <!-- RECHERCHE FR-IRP-03 : décret d'actualisation des montants (art. 139 : arts. 27, 39, 62 et 69 ; G 80 M, 50 M, 150 M ; Gaceta de janvier 2021-2026) (voir docs/notes/fiscalite-irp-note.md, § 11) -->
-<!-- TODO (données) : seuil et tranches en guaraníes constants (déflateur IPC, module unique du dépôt), 2020-2025. -->
 
 {{< include _gen/irp-etat-du-droit-etat-du-droit.md >}}
 
@@ -151,7 +165,7 @@ The threshold can be set against the legal minimum wage for "actividades diversa
 
 <!-- TODO (documentaliste) nombre de contribuables et de déclarations IRP (DNIT, primaire), 2020-2025 -->
 
-<!-- TODO (documentaliste) décret d'actualisation art. 139 (arts. 27, 39, 62, 69 : G 80 M, 50 M, 150 M ; le plafond de 30 M de l'art. 65 n'y est pas) — Gaceta de janvier 2021-2026 ; IPC cumulé (BCP) pour le seuil de 10 % -->
+<!-- TODO (documentaliste) décret d'actualisation art. 139 (arts. 27, 39, 62, 69 : G 80 M, 50 M, 150 M ; le plafond de 30 M de l'art. 65 n'y est pas) — Gaceta de janvier 2021-2026 -->
 
 ## The IRP on capital income and gains (IRP-RGC) {#sec-irp-rgc}
 

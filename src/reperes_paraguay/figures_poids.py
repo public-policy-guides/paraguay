@@ -253,14 +253,28 @@ FIGURES = [
         etiquettes={"en": {"y": "Guaraníes per month"}, "es": {"y": "Guaraníes por mes"}},
     ),
     Figure(
+        slug="sml-reel", volume="marche_travail", csv=CSV_MACRO, prefixe="",
+        titre={"en": "Real legal minimum wage, annual average, 1980-2025 (index, 1980 = 100, BCP)",
+               "es": "Salario mínimo legal real, promedio anual, 1980-2025 (índice, 1980 = 100, BCP)"},
+        colonnes=[Colonne("bcp.sml_indice_reel", {"en": "Real minimum wage (1980 = 100)",
+                                                  "es": "Salario mínimo real (1980 = 100)"}, 1)],
+        source={"en": "Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 December 2026, table (cuadro) 11, «Evolución del salario mínimo legal» [@bcp-anexo-estadistico-2026-12-16].",
+                "es": "Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 de diciembre de 2026, cuadro 11, «Evolución del salario mínimo legal» [@bcp-anexo-estadistico-2026-12-16]."},
+        note={"en": "index computed and published by the BCP, not by this guide: annual average of the monthly minimum wage in force, month by month, divided by the consumer price index of the year given in the same table (base 1980 = 100). An adjustment in July weighs for half of its year. The year 2026 (January to November in the source) is not shown.",
+              "es": "índice calculado y publicado por el BCP, no por esta guía: promedio anual del salario mínimo mensual vigente, mes a mes, dividido por el índice de precios al consumidor del año que da el mismo cuadro (base 1980 = 100). Un reajuste de julio pesa la mitad de su año. No se muestra el año 2026 (enero a noviembre en la fuente)."},
+        trace="lignes",
+        etiquettes={"en": {"bcp.sml_indice_reel": "Real minimum wage", "y": "Index, 1980 = 100"},
+                    "es": {"bcp.sml_indice_reel": "Salario mínimo real", "y": "Índice, 1980 = 100"}},
+    ),
+    Figure(
         slug="macro-pib", volume="cadre", csv=CSV_MACRO, prefixe="",
-        titre={"en": "Nominal GDP, Paraguay, 2003-2025 (PYG billion, current prices, BCP base year 2014 as relayed by the MEF)",
-               "es": "PIB nominal, Paraguay, 2003-2025 (miles de millones de PYG, precios corrientes, año base 2014 del BCP según el MEF)"},
+        titre={"en": "Nominal GDP, Paraguay, 2003-2025 (PYG billion, current prices, BCP base year 2014)",
+               "es": "PIB nominal, Paraguay, 2003-2025 (miles de millones de PYG, precios corrientes, año base 2014 del BCP)"},
         colonnes=[Colonne("pib.nominal", {"en": "Nominal GDP (PYG billion)", "es": "PIB nominal (miles de millones de PYG)"})],
-        source={"en": "Ministerio de Economía y Finanzas, *Informe SITUFIN diciembre 2025*, sheet “Aux”, column “PIB nominal” [@mef-situfin-2025-12].",
-                "es": "Ministerio de Economía y Finanzas, *Informe SITUFIN diciembre 2025*, hoja «Aux», columna «PIB nominal» [@mef-situfin-2025-12]."},
-        note={"en": "national-accounts family (BCP), relayed by the MEF; current prices, base year 2014, values as published by the source without backcasting by this guide (@sec-macro-pib). PYG billion: thousand million guaraníes.",
-              "es": "familia de las cuentas nacionales (BCP), según el MEF; precios corrientes, año base 2014, valores tal como los publica la fuente, sin retropolación por esta guía (@sec-macro-pib)."},
+        source={"en": "Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 December 2026, table (cuadro) 2 [@bcp-anexo-estadistico-2026-12-16].",
+                "es": "Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 de diciembre de 2026, cuadro 2 [@bcp-anexo-estadistico-2026-12-16]."},
+        note={"en": "national-accounts family (BCP); current prices, base year 2014, values as published by the source without backcasting by this guide; 2023-2025 preliminary; the 2025 value predates the annual accounts of November 2026 (@sec-macro-pib). PYG billion: thousand million guaraníes.",
+              "es": "familia de las cuentas nacionales (BCP); precios corrientes, año base 2014, valores tal como los publica la fuente, sin retropolación por esta guía; 2023-2025 preliminares; el valor de 2025 es anterior a las cuentas anuales de noviembre de 2026 (@sec-macro-pib)."},
         trace="lignes",
         etiquettes={"en": {"pib.nominal": "Nominal GDP", "y": "PYG billion"},
                     "es": {"pib.nominal": "PIB nominal", "y": "Miles de millones de PYG"}},
@@ -544,7 +558,8 @@ def graphique(fig: Figure, series, langue: str):
         ax.set_ylabel(e["y"])
         ax.legend(frameon=False, fontsize=9, loc="lower left")
     for ax in f.axes:
-        ax.set_xticks(annees if len(annees) <= 12 else annees[::2])
+        pas = 1 if len(annees) <= 12 else 2 if len(annees) <= 24 else 5
+        ax.set_xticks([a for a in annees if (a - annees[0]) % pas == 0] if pas < 5 else [a for a in annees if a % 5 == 0])
         ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(sep))
         ax.spines[["top", "right"]].set_visible(False)
     f.tight_layout()

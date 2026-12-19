@@ -2037,5 +2037,47 @@
    ]
   },
   "note": "Publication INE codec=344 ; lu sous forme de conversion texte (r.jina.ai)"
+ },
+ {
+  "id": "bcp-anexo-estadistico-2026-12-16",
+  "type": "dataset",
+  "title": "Anexo Estadístico del Informe Económico, 16-12-2026",
+  "author": [
+   {
+    "literal": "Banco Central del Paraguay"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     16
+    ]
+   ]
+  },
+  "note": "Fichier « Anexo_Estadístico_del_Informe_Económico_16_12_2026.xlsx », bcp.gov.py ; Cuadro 2, Producto interno bruto a precios de comprador, millones de guaraníes corrientes",
+  "language": "es"
+ },
+ {
+  "id": "bcp-cna-2025",
+  "type": "report",
+  "title": "Informe de Cuentas Nacionales Anuales (CNA), año 2025",
+  "author": [
+   {
+    "literal": "Banco Central del Paraguay"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     30
+    ]
+   ]
+  },
+  "URL": "https://www.bcp.gov.py/cuentas-nacionales-anuales-i631",
+  "language": "es"
  }
 ]

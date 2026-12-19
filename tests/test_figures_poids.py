@@ -59,15 +59,18 @@ def test_sml_releve():
 
 def test_macro_releve():
     s = fp.lire_series(RACINE / fp.CSV_MACRO)
-    assert round(s["pib.nominal"][2025]) == 371033  # SITUFIN 2025-12, Aux (tbl-macro-pib)
+    # BCP, Anexo, Cuadro 11 : SML réel 1980-2025 (2026 partiel écarté) ; réel = nominal / IPC × 100
+    assert min(s["bcp.sml_indice_reel"]) == 1980 and max(s["bcp.sml_indice_reel"]) == 2025
+    assert round(s["bcp.sml_indice_reel"][2025], 1) == 126.9 and s["bcp.sml_moyen"][2024] == 2739341
+    for a, v in s["bcp.sml_moyen"].items():
+        assert abs(v / s["bcp.ipc_1980"][a] * 100 / s["bcp.sml_reel_1980"][a] - 1) < 1e-5, a  # IPC arrondi à 3 déc.
+    assert round(s["pib.nominal"][2025]) == 371826  # BCP, Anexo 16-12-2026, Cuadro 2 (tbl-macro-pib)
     assert round(s["mefp.ingresos_tributarios_pib"][2024], 1) == 11.3  # MEFP 2001, % PIB
     assert s["dnit.presion"][2009] == 8.2 and s["bess.cotizantes_7cajas"][2024] == 1050347
-    # les ratios publiés par le MEF ont pour dénominateur le PIB de SITUFIN (contrôle à 0,01 point),
-    # sauf 2025 : le classeur MEFP (mai 2026) divise par un PIB implicite d'environ 371 830 Mds, non
-    # celui de SITUFIN 2025-12 (371 033) — écart consigné au backlog, à élucider (millésime du PIB).
+    # les ratios publiés par le MEF ont pour dénominateur le PIB de l'Anexo du BCP, 2025 compris
+    # (contrôle à 0,01 point ; voir docs/notes/ecart-pib-2025.md).
     for a, v in s["mefp.iva"].items():
-        ecart = abs(v / s["pib.nominal"][a] * 100 - s["mefp.iva_pib"][a])
-        assert (ecart < 0.01) if a < 2025 else (0.01 < ecart < 0.02), a
+        assert abs(v / s["pib.nominal"][a] * 100 - s["mefp.iva_pib"][a]) < 0.01, a
 
 
 def test_emploi_releve():
@@ -163,3 +166,19 @@ def test_tableau_informalite_qui(ancre, table):
             assert float(ves.strip("*").replace(",", ".")) == attendu, (lib, annee)
         vues += 1
     assert vues == len(table)
+
+
+def test_irp_seuil_reel():
+    """tbl-irp-seuil-reel (fiscalite/_irp.qmd, en + es) = calcul sur l'IPC de décembre du BCP (Cuadro 15)."""
+    import re
+
+    s = fp.lire_series(RACINE / fp.CSV_MACRO)
+    i, f = s["bcp.ipc_dic"], s["bcp.inflacion_dic"]
+    attendu = {a: (f[a], (i[a] / i[2019] - 1) * 100, 80 * i[2019] / i[a]) for a in range(2020, 2026)}
+    for langue in ("en", "es"):
+        texte = (RACINE / f"site/{langue}/fiscalite/_irp.qmd").read_text(encoding="utf-8")
+        bloc = texte.split("{#tbl-irp-seuil-reel")[0].rsplit("|---|", 1)[1]
+        lignes = re.findall(r"^\| (20\d\d) \| ([\d.,]+) \| ([\d.,]+) \| ([\d.,]+) \|$", bloc, re.M)
+        assert [int(l[0]) for l in lignes] == list(attendu)
+        for a, *v in lignes:
+            assert [float(x.replace(",", ".")) for x in v] == [round(x, 1) for x in attendu[int(a)]], (langue, a)

@@ -335,11 +335,24 @@ se gravan al 8 % [@ley6380_2019, art. 60]. Estos montos no han cambiado en guara
 2020: no se identifica aquí ningún decreto que los actualice conforme al artículo 139 (@sec-irp-reformes).
 Ese artículo permite al Poder Ejecutivo actualizar el umbral y los tramos según el índice de precios
 al consumo, pero no lo obliga a hacerlo; el límite de ingresos de G 30.000.000 de los familiares a
-cargo queda fuera de su alcance [@ley6380_2019, arts. 65 y 139]. Su valor en guaraníes constantes no
-se calcula en esta edición.
+cargo queda fuera de su alcance [@ley6380_2019, arts. 65 y 139]. Su valor en guaraníes constantes se calcula a continuación.
+
+**Un umbral que vale casi una cuarta parte menos que en 2020.** El índice de precios al consumidor del banco central aumentó un 30,9 % entre diciembre de 2019 y diciembre de 2025, de 106,1 a 138,9 (base diciembre de 2017 = 100) [@bcp-anexo-estadistico-2026-12-16, cuadro 15]. Deflactado por este índice, el umbral de G 80.000.000 valía G 61,1 millones de diciembre de 2019 a fines de 2025, y los tramos de G 50.000.000 y G 150.000.000 valían G 38,2 millones y G 114,6 millones; para conservar el poder adquisitivo que tenía cuando el impuesto entró en vigor, el umbral habría tenido que llegar a unos G 104,7 millones (@tbl-irp-seuil-reel). La variación acumulada superó el 10 % que el artículo 139 fija como condición de la actualización a fines de 2022 (18,0 %; 9,1 % a fines de 2021). Como la actualización es facultativa, este cálculo describe lo que el umbral perdió en términos reales; no muestra que se debiera una actualización.
+
+| Diciembre | Inflación al consumidor, 12 meses<br>(%) | Acumulada desde diciembre de 2019<br>(%) | Umbral de G 80 millones en guaraníes de diciembre de 2019<br>(millones de G) |
+|---|---:|---:|---:|
+| 2020 | 2,2 | 2,2 | 78,3 |
+| 2021 | 6,8 | 9,1 | 73,3 |
+| 2022 | 8,1 | 18,0 | 67,8 |
+| 2023 | 3,7 | 22,3 | 65,4 |
+| 2024 | 3,8 | 27,0 | 63,0 |
+| 2025 | 3,1 | 30,9 | 61,1 |
+
+: Umbral del impuesto sobre las rentas de servicios personales en guaraníes constantes, 2020-2025 {#tbl-irp-seuil-reel .striped}
+
+Fuente: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 de diciembre de 2026, cuadro 15 (índice de precios al consumidor, Área Metropolitana de Asunción, valores de diciembre) [@bcp-anexo-estadistico-2026-12-16]; umbral [@ley6380_2019, art. 62]. Nota de lectura: las tasas de inflación son las que publica el banco central; la variación acumulada y el umbral deflactado se calculan aquí a partir de su índice, tomando diciembre de 2019 como punto de partida porque el IRP entró en vigor el 1 de enero de 2020. Son valores calculados, no observados.
 
 <!-- RECHERCHE FR-IRP-03 : décret d'actualisation des montants (art. 139 : arts. 27, 39, 62 et 69 ; G 80 M, 50 M, 150 M ; Gaceta de janvier 2021-2026) (voir docs/notes/fiscalite-irp-note.md, § 11) -->
-<!-- TODO (données) : seuil et tranches en guaraníes constants (déflateur IPC, module unique du dépôt), 2020-2025. -->
 
 {{< include _gen/irp-etat-du-droit-etat-du-droit.md >}}
 
@@ -377,7 +390,7 @@ decretos.
 
 <!-- TODO (documentaliste) nombre de contribuables et de déclarations IRP (DNIT, primaire), 2020-2025 -->
 
-<!-- TODO (documentaliste) décret d'actualisation art. 139 (arts. 27, 39, 62, 69 : G 80 M, 50 M, 150 M ; le plafond de 30 M de l'art. 65 n'y est pas) — Gaceta de janvier 2021-2026 ; IPC cumulé (BCP) pour le seuil de 10 % -->
+<!-- TODO (documentaliste) décret d'actualisation art. 139 (arts. 27, 39, 62, 69 : G 80 M, 50 M, 150 M ; le plafond de 30 M de l'art. 65 n'y est pas) — Gaceta de janvier 2021-2026 -->
 
 ## El IRP sobre las rentas y ganancias del capital (IRP-RGC) {#sec-irp-rgc}
 

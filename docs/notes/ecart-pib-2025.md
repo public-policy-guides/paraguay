@@ -58,3 +58,21 @@ Reports : (1) Anexo Estadístico du BCP en xlsx — URL connue d'une version du 
 (2) rapport CNA 2025 du BCP (https://www.bcp.gov.py/en/cuentas-nacionales-anuales) pour le PIB révisé ; (3) SITUFIN 2026 xlsx ;
 (4) IPoM mars 2026 (https://www.bcp.gov.py/documents/20117/2390739/IPoM+marzo+2026.pdf/06f7b244-c1c6-fb0a-cec3-5bcb4a6a4419).
 Pièces téléchargées : /tmp/pib2025/ → corpus/bcp/ (voir PROVENANCE.md).
+
+## Passe du 2026-12-20 (pièces BCP téléchargées par l'utilisateur) — TRANCHÉE
+
+Pièces dans `corpus/bcp/` (PROVENANCE.md, sha256). Tout **V** (fichiers ouverts) :
+
+| Source | PIB 2025 (Mds PYG) | Statut |
+|---|---|---|
+| SITUFIN 2025-12 (MEF, onglet Aux) | 371 032,852 | estimation antérieure aux CNT IV-2025, dépassée |
+| BCP, Anexo Estadístico 16-12-2026, Cuadro 2 | 371 826,242 | « cifras preliminares » (CNT IV-2025, mars 2026) ; = Y116 du classeur MEFP au centime |
+| BCP, Informe CNA 2025 (PDF du 30-11-2026), p. 13, Cuadro 1 | 370 980,924 | dernier millésime ; croissance réelle 7,1 % (CNT 6,6 %), nominale 9,7 % |
+
+- 371 826 = **Anexo Estadístico du BCP** (CNT) : l'hypothèse NV précédente est confirmée.
+- SITUFIN et Anexo **identiques de 2003 à 2024** ; seul 2025 diffère. 2024 = 338 236,551 = CNA 2024 (PDF du 03-12-2025).
+- La CNA 2025 n'est pas encore dans l'Anexo du 16-12-2026 : le BCP l'y reportera « en la próxima publicación de las CNT »
+  (≈ mars 2027), comme la CNA 2024 l'a été (Anexo 2024 = CNA 2024).
+- Écarts : Anexo − CNA = +845 Mds (+0,23 %) ; SITUFIN − CNA = +52 Mds (+0,01 %), par coïncidence.
+
+Décision (utilisateur, 2026-12-20) : option B — série du PIB lue dans l'Anexo du BCP (2025 = 371 826, dénominateur des ratios MEF) ; révision CNA (370 981) signalée dans le § révisions ; bascule quand l'Anexo l'intègre.

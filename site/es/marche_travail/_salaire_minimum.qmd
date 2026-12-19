@@ -119,7 +119,7 @@ Las tasas de los tres primeros años fueron moderadas y próximas entre sí: 3,9
 
 El año [2022](#r-sml-2022) se distingue. El decreto de ese año elevó el salario mínimo un 11,4 %, a G. 2.550.307 mensuales y G. 98.089 diarios [@decreto7270_2022; @mtess_sml_historial_oficio], el triple de la tasa de los años 2017-2021. A partir de 2023, las tasas volvieron al rango de los años anteriores: 5,1 % en [2023](#r-sml-2023), que llevó el salario mínimo a G. 2.680.373 [@mtess_sml_evolucion_2023, p. 3; @mtess_reporte_tecnico_2_2024, p. 7], luego, tras el reajuste de [2024](#r-sml-2024), G. 2.899.048 desde el 1 de julio de [2025](#r-sml-2025) y G. 3.044.000 desde el 1 de julio de [2026](#r-sml-2026), un aumento del 5,0 % [@decreto4122_2025, art. 2; @decreto6225_2026, art. 2]. Entre noviembre de 2016 y julio de 2026, el salario mínimo nominal aumentó un 55 %, de G. 1.964.507 a G. 3.044.000; esta tasa acumulada se calcula aquí a partir de los montos del registro del ministerio y del decreto de 2026.
 
-<!-- TODO (documentaliste) ouvrir le texte (Gaceta, OCR) des Decretos 9088/2018, 2046/2019, 5561/2021, 5562/2021 (ce qu'il rectifie), 7270/2022, 9584/2023 ; chercher le Decreto 1909/2024 par date de fascicule (17-20/06/2024) ; taux de 2024 (4,4 %) et montant 2 798 309 connus par relais seulement -->
+<!-- TODO (documentaliste) ouvrir le texte (Gaceta, OCR) des Decretos 9088/2018, 2046/2019, 5561/2021, 5562/2021 (ce qu'il rectifie), 7270/2022, 9584/2023 ; chercher le Decreto 1909/2024 par date de fascicule (17-20/06/2024) ; taux de 2024 (4,4 %) et montant 2 798 309 connus par relais seulement (dont BCP, Anexo 16-12-2026, cuadro 11 : 2 798 309 de juillet 2024 ; relais statistique, pas le décret) ; BCP cuadro 11 date la hausse de 2016 en décembre (MTESS : novembre) -->
 
 ## El salario mínimo al 1 de julio de 2026 y los asalariados a los que alcanza {#sec-sml-etat-du-droit}
 
@@ -201,7 +201,7 @@ Varios dispositivos presentados en otros volúmenes se expresan en salarios mín
 
 ## En el largo plazo {#sec-sml-longue-periode}
 
-Esta sección sigue el salario mínimo en el tiempo en dos familias de cifras, mantenidas por separado: los montos fijados por los decretos, familia de los textos y de los registros administrativos, y la razón entre el salario mínimo y el salario promedio, familia de las cifras de encuesta. Las dos no se enlazan: la primera es un monto legal, la segunda una comparación con remuneraciones declaradas.
+Esta sección sigue el salario mínimo en el tiempo en dos familias de cifras, mantenidas por separado: los montos fijados por los decretos, familia de los textos y de los registros administrativos —con, a partir de los mismos montos, el salario mínimo real calculado por el banco central—, y la razón entre el salario mínimo y el salario promedio, familia de las cifras de encuesta. Las dos no se enlazan: la primera es un monto legal, la segunda una comparación con remuneraciones declaradas.
 
 ### El salario mínimo nominal, decretos y registro del MTESS, 2016-2026
 
@@ -224,9 +224,15 @@ Nota de lectura: montos en guaraníes corrientes. Las tasas de variación de 201
 
 {{< include _gen/sml-nominal.md >}}
 
-<!-- TODO (données) IPC (INE/BCP) pour py-sml-constant : série du SML en guaraníes constants (année de référence = dernier indice publié, « valeurs calculées, non observées ») -->
+**Un aumento nominal del 55 % en diez años.** Entre noviembre de 2016 y julio de 2026, el salario mínimo mensual pasó de G. 1.964.507 a G. 3.044.000, a través de nueve reajustes posteriores al de noviembre de 2016, ninguno en 2020, el mayor de ellos el de 2022, del 11,4 % (@tbl-sml-serie; @fig-sml-nominal). La serie está en guaraníes corrientes; su poder adquisitivo es el objeto de la subsección siguiente. Los montos anteriores a 2016 no se muestran, al no haberse leído ningún texto ni registro oficial para ellos; el propio recuento del MTESS da tres variaciones en 2008-2013 y cuatro en 2014-2018, con aumentos acumulados del 22 % y del 25,1 % [@mtess_sml_evolucion_2023, p. 3].
 
-**Un aumento nominal del 55 % en diez años.** Entre noviembre de 2016 y julio de 2026, el salario mínimo mensual pasó de G. 1.964.507 a G. 3.044.000, a través de nueve reajustes posteriores al de noviembre de 2016, ninguno en 2020, el mayor de ellos el de 2022, del 11,4 % (@tbl-sml-serie; @fig-sml-nominal). La serie está en guaraníes corrientes: qué parte de este aumento es una ganancia de poder adquisitivo no se mide aquí, dado que el índice de precios al consumidor aún no figura en el repositorio. Los montos anteriores a 2016 no se muestran, al no haberse leído ningún texto ni registro oficial para ellos; el propio recuento del MTESS da tres variaciones en 2008-2013 y cuatro en 2014-2018, con aumentos acumulados del 22 % y del 25,1 % [@mtess_sml_evolucion_2023, p. 3].
+### El salario mínimo real, serie del banco central, 1980-2025 {#sec-sml-reel}
+
+El Banco Central del Paraguay (BCP) publica, en el anexo estadístico de su informe económico, una serie del salario mínimo legal desde 1980 junto con su valor a precios constantes: para cada año, el promedio del salario mínimo mensual vigente mes a mes, el [índice de precios al consumidor](#g-ipc) del año y el salario mínimo real que resulta, en índice con 1980 = 100 [@bcp-anexo-estadistico-2026-12-16, cuadro 11]. Para cada fecha de vigencia de julio de 2017 a julio de 2026 que muestra la @tbl-sml-serie, el monto mensual de este cuadro es el mismo. El índice es un cálculo del banco, no de esta guía; como promedia sobre el año calendario, un reajuste de julio pesa la mitad de su año y plenamente solo en el siguiente.
+
+{{< include _gen/sml-reel.md >}}
+
+**Un poder adquisitivo de vuelta a su nivel de los años 2000.** En 2025, el salario mínimo real se situaba en 126,9, es decir un 26,9 % por encima de su nivel de 1980 [@bcp-anexo-estadistico-2026-12-16, cuadro 11] (@fig-sml-reel). Desde 2000, el índice se mantuvo entre 119,8, en 2016, y 128,7, en 2006; sus valores más altos de la serie son los de 1988 y 1989 (134,9 y 135,9), los más bajos los de 1983 y 1984 (93,5 y 93,1). En el período de la ley de 2016, el índice pasó de 119,8 en 2016 a 126,1 en 2017, ya que el reajuste de fines de 2016 pesa sobre 2016 un solo mes, bajó a 123,9 en 2021 y a 121,9 en 2022, y luego volvió a 125,9 en 2023, 127,0 en 2024 y 126,9 en 2025 [@bcp-anexo-estadistico-2026-12-16, cuadro 11]. Entre 2017 y 2025, el aumento nominal fue así compensado por el de los precios: el salario mínimo conservó, en promedio anual, el poder adquisitivo que tenía en 2017.
 
 ### El salario mínimo en relación con el salario promedio {#sec-sml-salaire-moyen}
 

@@ -4,7 +4,7 @@
 
 ## Chart
 
-![Nominal GDP, Paraguay, 2003-2025 (PYG billion, current prices, BCP base year 2014 as relayed by the MEF)](_gen/macro-pib.png){#fig-macro-pib}
+![Nominal GDP, Paraguay, 2003-2025 (PYG billion, current prices, BCP base year 2014)](_gen/macro-pib.png){#fig-macro-pib}
 
 ## Data
 
@@ -32,10 +32,10 @@
 | 2022 | 292,167 |
 | 2023 | 314,445 |
 | 2024 | 338,237 |
-| 2025 | 371,033 |
+| 2025 | 371,826 |
 
 :::
 
-Source: Ministerio de Economía y Finanzas, *Informe SITUFIN diciembre 2025*, sheet “Aux”, column “PIB nominal” [@mef-situfin-2025-12].
+Source: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 December 2026, table (cuadro) 2 [@bcp-anexo-estadistico-2026-12-16].
 
-Note: national-accounts family (BCP), relayed by the MEF; current prices, base year 2014, values as published by the source without backcasting by this guide (@sec-macro-pib). PYG billion: thousand million guaraníes.
+Note: national-accounts family (BCP); current prices, base year 2014, values as published by the source without backcasting by this guide; 2023-2025 preliminary; the 2025 value predates the annual accounts of November 2026 (@sec-macro-pib). PYG billion: thousand million guaraníes.

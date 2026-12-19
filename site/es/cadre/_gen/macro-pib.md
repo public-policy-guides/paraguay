@@ -4,7 +4,7 @@
 
 ## Gráfico
 
-![PIB nominal, Paraguay, 2003-2025 (miles de millones de PYG, precios corrientes, año base 2014 del BCP según el MEF)](_gen/macro-pib.png){#fig-macro-pib}
+![PIB nominal, Paraguay, 2003-2025 (miles de millones de PYG, precios corrientes, año base 2014 del BCP)](_gen/macro-pib.png){#fig-macro-pib}
 
 ## Datos
 
@@ -32,10 +32,10 @@
 | 2022 | 292.167 |
 | 2023 | 314.445 |
 | 2024 | 338.237 |
-| 2025 | 371.033 |
+| 2025 | 371.826 |
 
 :::
 
-Fuente: Ministerio de Economía y Finanzas, *Informe SITUFIN diciembre 2025*, hoja «Aux», columna «PIB nominal» [@mef-situfin-2025-12].
+Fuente: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 de diciembre de 2026, cuadro 2 [@bcp-anexo-estadistico-2026-12-16].
 
-Nota: familia de las cuentas nacionales (BCP), según el MEF; precios corrientes, año base 2014, valores tal como los publica la fuente, sin retropolación por esta guía (@sec-macro-pib).
+Nota: familia de las cuentas nacionales (BCP); precios corrientes, año base 2014, valores tal como los publica la fuente, sin retropolación por esta guía; 2023-2025 preliminares; el valor de 2025 es anterior a las cuentas anuales de noviembre de 2026 (@sec-macro-pib).

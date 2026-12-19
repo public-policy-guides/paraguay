@@ -1,6 +1,6 @@
 """Relevé des séries macro du volume « cadre » dans ``data/series/macro.csv``.
 
-Lit les classeurs du MEF tels que publiés (aucun calcul : valeurs des cellules, arrondies à trois
+Lit les classeurs du BCP et du MEF tels que publiés (aucun calcul : valeurs des cellules, arrondies à trois
 décimales) et recopie la saisie de la DNIT et du BESS faite sur PDF (valeurs ci-dessous, lues le
 2026-12-18). Le corpus est ``$PY_CORPUS`` (défaut : ``~/data/policy-guides-sources/paraguay/corpus``).
 
@@ -14,6 +14,7 @@ from pathlib import Path
 
 CORPUS = Path(os.environ.get("PY_CORPUS", Path.home() / "data/policy-guides-sources/paraguay/corpus"))
 SORTIE = Path("data/series/macro.csv")
+ANEXO_BCP = "bcp/anexo-estadistico-informe-economico-2026-12-16.xlsx"
 
 # Lignes du classeur MEFP 2001 (colonne A) → série ; onglet « Serie » (miles de millones) et « % PIB ».
 LIGNES_MEFP = {
@@ -37,8 +38,13 @@ BESS_TOTAL = {
 ENTETE = """\
 # Séries macro du volume « cadre » (valeurs LUES, jamais calculées). Engendré par
 # reperes_paraguay.releve_macro ; ne pas éditer à la main.
-# mef-situfin-2025-12 : corpus/mef/situfin-2025-12.xlsx, onglet Aux, colonne « PIB nominal »
-#   (miles de millones de PYG courants, base 2014 du BCP relayée par le MEF).
+# bcp-anexo-estadistico-2026-12-16 : corpus/bcp/anexo-estadistico-informe-economico-2026-12-16.xlsx,
+#   Cuadro 2 (millions de PYG courants, base 2014, divisés par 1000) ; 2023-2025 préliminaires (CNT) ;
+#   PIB 2025 révisé par la CNA 2025 (370 980,924) non encore repris dans cet Anexo.
+#   Cuadro 11 « Evolución del salario mínimo legal » (base 1980 = 100) : IPC moyen annuel, SML nominal moyen
+#   annuel (guaraníes), SML réel (guaraníes de 1980) et indice réel, 1980-2025 (2026, janvier-novembre, écarté).
+#   Cuadro 15 (IPC, Área Metropolitana de Asunción, base déc. 2017 = 100) : indice général et inflation
+#   interannuelle de décembre, 2017-2025.
 # mef-mefp2001-administracion-central-2003-2025 : corpus/mef/mefp2001-ac-2003-2025-anual.xlsx,
 #   onglets « Serie » (miles de millones) et « % PIB » ; cellules arrondies à 3 décimales.
 # dnit-presion-tributaria-2009-2020 : corpus/dnit/presion-tributaria-2009-2020.pdf (PIB 2020 préliminaire).
@@ -52,15 +58,76 @@ def _ligne(serie, annee, valeur, unite, source, loc):
     return f'{serie},{annee},{v},{unite},{source},"{loc}"\n'
 
 
+# Cuadro 11 : colonnes de la ligne annuelle (après l'année) → série.
+C11 = (("bcp.ipc_1980", "índice 1980 = 100", "IPC"),
+       ("bcp.sml_moyen", "guaraníes", "Salario mínimo legal, nominal"),
+       ("bcp.sml_reel_1980", "guaraníes de 1980", "Salario mínimo legal, real"),
+       ("bcp.sml_indice_nominal", "índice 1980 = 100", "Índice de salario mínimo, nominal"),
+       ("bcp.sml_indice_reel", "índice 1980 = 100", "Índice de salario mínimo, real"))
+
+
+def _cuadro11(lignes) -> list[str]:
+    """Lignes annuelles du Cuadro 11 ; contrôle les montants par tranche contre salaire-minimum.csv."""
+    import csv
+
+    out, tranches, annee = [], {}, None
+    for r in lignes:
+        if r and isinstance(r[0], int) and len(r) >= 6:
+            annee = r[0]
+            if annee <= 2025:  # 2026 : moyenne de janvier à novembre, écartée
+                for (serie, unite, col), v in zip(C11, r[1:6]):
+                    out.append(_ligne(serie, annee, float(v), unite, "bcp-anexo-estadistico-2026-12-16",
+                                      f"Cuadro 11, {col}, {annee}"))
+        elif annee and len(r) == 2 and isinstance(r[0], str) and isinstance(r[1], (int, float)):
+            tranches[(annee, r[0].strip())] = r[1]
+    # contrôle : le montant décrété en juillet de l'année t (salaire-minimum.csv) = tranche « Julio/… » du BCP
+    with open("data/series/salaire-minimum.csv", encoding="utf-8") as f:
+        for l in csv.DictReader(r for r in f if not r.startswith("#")):
+            if l["serie"] == "sml.mensual" and l["date_effet"].endswith("-07-01"):
+                a = int(l["annee"])
+                bcp = next(v for (t, lib), v in tranches.items() if t == a and lib.startswith("Julio"))
+                assert bcp == int(l["valeur"]), (a, bcp, l["valeur"])
+    return out
+
+
+def _cuadro15(lignes) -> list[str]:
+    """IPC général de décembre (base déc. 2017 = 100) et inflation interannuelle de décembre, 2017-2025."""
+    import datetime
+
+    entete = next(r for r in lignes if "Índice general" in r)
+    c_ind, c_inf = entete.index("Índice general"), entete.index("Inflación total") + 2  # Mensual, Acum., Interanual
+    assert next(r for r in lignes if "Interanual" in r)[c_inf] == "Interanual"
+    out = []
+    for r in lignes:
+        d = r[0]
+        if isinstance(d, datetime.datetime) and d.month == 12 and 2017 <= d.year <= 2025:
+            out.append(_ligne("bcp.ipc_dic", d.year, float(r[c_ind]), "índice dic. 2017 = 100",
+                              "bcp-anexo-estadistico-2026-12-16", f"Cuadro 15, Índice general, diciembre {d.year}"))
+            out.append(_ligne("bcp.inflacion_dic", d.year, float(r[c_inf]), "%",
+                              "bcp-anexo-estadistico-2026-12-16",
+                              f"Cuadro 15, Inflación total, interanual, diciembre {d.year}"))
+    return out
+
+
 def releve() -> str:
     import openpyxl
 
     out = [ENTETE]
-    wb = openpyxl.load_workbook(CORPUS / "mef/situfin-2025-12.xlsx", data_only=True, read_only=True)
-    for row in wb["Aux"].iter_rows(min_row=3, max_col=5, values_only=True):
-        if isinstance(row[3], int) and isinstance(row[4], (int, float)):
-            out.append(_ligne("pib.nominal", row[3], float(row[4]), "miles de millones PYG",
-                              "mef-situfin-2025-12", "Aux, PIB nominal"))
+    # PIB nominal : BCP, Anexo Estadístico, Cuadro 2 (millions de PYG → miles de millones) ; années
+    # « 2023* » (préliminaires) gardées, projection « 2026** » écartée ; 2003+ (comme SITUFIN, identique).
+    wb = openpyxl.load_workbook(CORPUS / ANEXO_BCP, data_only=True, read_only=True)
+    lignes = list(wb["CUADRO 2"].iter_rows(values_only=True))
+    annees = next(r for r in lignes if "Sector económico" in r)
+    pib = next(r for r in lignes if any(isinstance(c, str) and c.startswith("PIB a precios") for c in r))
+    for a, v in zip(annees, pib):
+        a = str(a or "")
+        if a[:4].isdigit() and "**" not in a and int(a[:4]) >= 2003 and isinstance(v, (int, float)):
+            out.append(_ligne("pib.nominal", int(a[:4]), v / 1000, "miles de millones PYG",
+                              "bcp-anexo-estadistico-2026-12-16",
+                              "Cuadro 2, PIB a precios de comprador" + (" (cifras preliminares)" if "*" in a else "")))
+    lignes_c11 = [[c for c in r if c is not None] for r in wb["CUADRO 11"].iter_rows(values_only=True)]
+    out += _cuadro11(lignes_c11)
+    out += _cuadro15([list(r) for r in wb["CUADRO 15"].iter_rows(values_only=True)])
     wb = openpyxl.load_workbook(CORPUS / "mef/mefp2001-ac-2003-2025-anual.xlsx", data_only=True,
                                 read_only=True)
     for onglet, suffixe, unite in (("Serie", "", "miles de millones PYG"), ("% PIB", "_pib", "% PIB")):
