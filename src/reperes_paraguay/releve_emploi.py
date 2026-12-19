@@ -64,6 +64,9 @@ ENTETE = """\
 # ine-ephc-anexo-2017-2026-t3 : corpus/ine/empleo/anexo-ephc-2017-2026-t3.jina.md, CONVERSION TEXTE (r.jina.ai)
 #   de l'Anexo EPHC 2017-2026 (INE, T3 2026), Cuadros 1 et 14 ; seulement les trimestres absents des xlsx
 #   (2026-T3), à 1 décimale ; trimestres communs contrôlés à 0,05 près.
+# ine-ocupacion-informal-2012-2022 : corpus/ine/empleo/informal-area-sexo-2012-2022.xls (édition archivée en 2023),
+#   ligne « Total país » et sexes, colonne « % » : ephc.informalidad_no_agro_t4_2012* = 4e trimestre 2012-2022,
+#   « Serie comparable », pondération ANTÉRIEURE à 2025, jamais raccordée à ephc.informalidad_no_agro (annuel révisé).
 serie,annee,valeur,unite,source,localisation
 """
 
@@ -357,6 +360,46 @@ def _informalite_5_11(out: list[str]) -> None:
                           f"Cuadro 10, {lib}, % (columna)"))
 
 
+# ine-ocupacion-informal-2012-2022 : édition archivée (Wayback 20231027) du Cuadro « ocupación informal según área
+# y sexo, EPH 2012-2022 » : 4e trimestre, « Serie comparable » (EPH 2012-2016, EPHC 2017-2022), pondération
+# ANTÉRIEURE à la révision 2025 ; jamais raccordée à la série annuelle révisée 2022-2025 (2022 : 63,0 contre 62,5).
+# Note 2/ appelée sur les colonnes 2017-2018 mais absente du fichier.
+INFORMEL_ANCIEN = "ine/empleo/informal-area-sexo-2012-2022.xls"
+LIBELLES_ANCIEN = {"Total país 1/": "ephc.informalidad_no_agro_t4_2012"}
+
+
+def _informalite_2012_2022(out: list[str]) -> None:
+    import xlrd
+
+    s = xlrd.open_workbook(str(CORPUS / INFORMEL_ANCIEN)).sheet_by_index(0)
+    annees, sous = s.row_values(2), s.row_values(4)
+    cols, a = [], None
+    for j, (x, u) in enumerate(zip(annees, sous)):
+        a = int(x) if isinstance(x, float) else a
+        if str(u).strip() == "%":
+            cols.append((a, j))
+    if [c[0] for c in cols] != list(range(2012, 2023)):
+        raise ValueError(f"{INFORMEL_ANCIEN} : années inattendues {cols}")
+    bloc = None
+    for i in range(s.nrows):
+        r = s.row_values(i)
+        lib = str(r[1]).strip()
+        if lib in LIBELLES_ANCIEN:
+            bloc = LIBELLES_ANCIEN[lib]
+            series = {bloc: lib}
+        elif bloc and lib in ("Hombres", "Mujeres"):
+            series = {bloc + ("_hombres" if lib == "Hombres" else "_mujeres"): lib}
+        else:
+            bloc = None if lib else bloc
+            continue
+        for serie, l in series.items():
+            for annee, j in cols:
+                out.append(_ligne(serie, annee, r[j], "%", "ine-ocupacion-informal-2012-2022",
+                                  f"Total país, {l}, %"))
+        if lib == "Mujeres":
+            bloc = None
+
+
 def releve() -> str:
     out = [ENTETE]
     _taux(out)
@@ -364,6 +407,7 @@ def releve() -> str:
     _complement_anexo(out)
     _informalite(out)
     _informalite_5_11(out)
+    _informalite_2012_2022(out)
     return "".join(out)
 
 

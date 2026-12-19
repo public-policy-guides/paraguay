@@ -22,6 +22,9 @@
 # ine-ephc-anexo-2017-2026-t3 : corpus/ine/empleo/anexo-ephc-2017-2026-t3.jina.md, CONVERSION TEXTE (r.jina.ai)
 #   de l'Anexo EPHC 2017-2026 (INE, T3 2026), Cuadros 1 et 14 ; seulement les trimestres absents des xlsx
 #   (2026-T3), à 1 décimale ; trimestres communs contrôlés à 0,05 près.
+# ine-ocupacion-informal-2012-2022 : corpus/ine/empleo/informal-area-sexo-2012-2022.xls (édition archivée en 2023),
+#   ligne « Total país » et sexes, colonne « % » : ephc.informalidad_no_agro_t4_2012* = 4e trimestre 2012-2022,
+#   « Serie comparable », pondération ANTÉRIEURE à 2025, jamais raccordée à ephc.informalidad_no_agro (annuel révisé).
 serie,annee,valeur,unite,source,localisation
 ephc.tasa_fuerza_trabajo,2017-T1,69.592,%,ine-ephc-tasas-2017-2026,"Cuadro 1, Total país, Tasa de la Fuerza de Trabajo"
 ephc.tasa_fuerza_trabajo,2017-T2,70.722,%,ine-ephc-tasas-2017-2026,"Cuadro 1, Total país, Tasa de la Fuerza de Trabajo"
@@ -1075,3 +1078,36 @@ ephc.informalidad_no_agro_pobre,2025,88.3,%,ine-ocupacion-informal-2022-2025-cua
 ephc.informalidad_no_agro_pobre_part_informels,2025,11.2,%,ine-ocupacion-informal-2022-2025-cuadros-5-11,"Cuadro 10, Pobre, % (columna)"
 ephc.informalidad_no_agro_no_pobre,2025,57.7,%,ine-ocupacion-informal-2022-2025-cuadros-5-11,"Cuadro 10, No pobre, % (fila)"
 ephc.informalidad_no_agro_no_pobre_part_informels,2025,88.8,%,ine-ocupacion-informal-2022-2025-cuadros-5-11,"Cuadro 10, No pobre, % (columna)"
+ephc.informalidad_no_agro_t4_2012,2012,65.773,%,ine-ocupacion-informal-2012-2022,"Total país, Total país 1/, %"
+ephc.informalidad_no_agro_t4_2012,2013,64.338,%,ine-ocupacion-informal-2012-2022,"Total país, Total país 1/, %"
+ephc.informalidad_no_agro_t4_2012,2014,63.86,%,ine-ocupacion-informal-2012-2022,"Total país, Total país 1/, %"
+ephc.informalidad_no_agro_t4_2012,2015,64.954,%,ine-ocupacion-informal-2012-2022,"Total país, Total país 1/, %"
+ephc.informalidad_no_agro_t4_2012,2016,65.38,%,ine-ocupacion-informal-2012-2022,"Total país, Total país 1/, %"
+ephc.informalidad_no_agro_t4_2012,2017,65.143,%,ine-ocupacion-informal-2012-2022,"Total país, Total país 1/, %"
+ephc.informalidad_no_agro_t4_2012,2018,64.805,%,ine-ocupacion-informal-2012-2022,"Total país, Total país 1/, %"
+ephc.informalidad_no_agro_t4_2012,2019,63.676,%,ine-ocupacion-informal-2012-2022,"Total país, Total país 1/, %"
+ephc.informalidad_no_agro_t4_2012,2020,65.118,%,ine-ocupacion-informal-2012-2022,"Total país, Total país 1/, %"
+ephc.informalidad_no_agro_t4_2012,2021,64.19,%,ine-ocupacion-informal-2012-2022,"Total país, Total país 1/, %"
+ephc.informalidad_no_agro_t4_2012,2022,63,%,ine-ocupacion-informal-2012-2022,"Total país, Total país 1/, %"
+ephc.informalidad_no_agro_t4_2012_hombres,2012,63.405,%,ine-ocupacion-informal-2012-2022,"Total país, Hombres, %"
+ephc.informalidad_no_agro_t4_2012_hombres,2013,61.487,%,ine-ocupacion-informal-2012-2022,"Total país, Hombres, %"
+ephc.informalidad_no_agro_t4_2012_hombres,2014,62.077,%,ine-ocupacion-informal-2012-2022,"Total país, Hombres, %"
+ephc.informalidad_no_agro_t4_2012_hombres,2015,63.01,%,ine-ocupacion-informal-2012-2022,"Total país, Hombres, %"
+ephc.informalidad_no_agro_t4_2012_hombres,2016,63.291,%,ine-ocupacion-informal-2012-2022,"Total país, Hombres, %"
+ephc.informalidad_no_agro_t4_2012_hombres,2017,63.102,%,ine-ocupacion-informal-2012-2022,"Total país, Hombres, %"
+ephc.informalidad_no_agro_t4_2012_hombres,2018,62.909,%,ine-ocupacion-informal-2012-2022,"Total país, Hombres, %"
+ephc.informalidad_no_agro_t4_2012_hombres,2019,61.605,%,ine-ocupacion-informal-2012-2022,"Total país, Hombres, %"
+ephc.informalidad_no_agro_t4_2012_hombres,2020,64.271,%,ine-ocupacion-informal-2012-2022,"Total país, Hombres, %"
+ephc.informalidad_no_agro_t4_2012_hombres,2021,62.559,%,ine-ocupacion-informal-2012-2022,"Total país, Hombres, %"
+ephc.informalidad_no_agro_t4_2012_hombres,2022,61.3,%,ine-ocupacion-informal-2012-2022,"Total país, Hombres, %"
+ephc.informalidad_no_agro_t4_2012_mujeres,2012,68.803,%,ine-ocupacion-informal-2012-2022,"Total país, Mujeres, %"
+ephc.informalidad_no_agro_t4_2012_mujeres,2013,67.819,%,ine-ocupacion-informal-2012-2022,"Total país, Mujeres, %"
+ephc.informalidad_no_agro_t4_2012_mujeres,2014,66.257,%,ine-ocupacion-informal-2012-2022,"Total país, Mujeres, %"
+ephc.informalidad_no_agro_t4_2012_mujeres,2015,67.477,%,ine-ocupacion-informal-2012-2022,"Total país, Mujeres, %"
+ephc.informalidad_no_agro_t4_2012_mujeres,2016,68.113,%,ine-ocupacion-informal-2012-2022,"Total país, Mujeres, %"
+ephc.informalidad_no_agro_t4_2012_mujeres,2017,67.865,%,ine-ocupacion-informal-2012-2022,"Total país, Mujeres, %"
+ephc.informalidad_no_agro_t4_2012_mujeres,2018,67.29,%,ine-ocupacion-informal-2012-2022,"Total país, Mujeres, %"
+ephc.informalidad_no_agro_t4_2012_mujeres,2019,66.267,%,ine-ocupacion-informal-2012-2022,"Total país, Mujeres, %"
+ephc.informalidad_no_agro_t4_2012_mujeres,2020,66.212,%,ine-ocupacion-informal-2012-2022,"Total país, Mujeres, %"
+ephc.informalidad_no_agro_t4_2012_mujeres,2021,66.263,%,ine-ocupacion-informal-2012-2022,"Total país, Mujeres, %"
+ephc.informalidad_no_agro_t4_2012_mujeres,2022,65.2,%,ine-ocupacion-informal-2012-2022,"Total país, Mujeres, %"

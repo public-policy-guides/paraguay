@@ -248,6 +248,10 @@ The survey thus gives the share of wage earners who contribute only indirectly, 
 
 ## Over the long period {#sec-emploi-longue-periode}
 
-The labour-market figures of this chapter start in 2017 for the quarterly rates and in 2022 for informality (@sec-emploi-emploi-chomage, @sec-emploi-informalite). No longer series is presented: neither the EPHC before 2017, nor the series that international organisations compile with their own methods. Each will be given its own subsection, by family and by source — the INE's survey on the one hand, external reports such as those of the ILO on the other — once the series are collected and their breaks of method documented.
+The labour-market figures of this chapter start in 2017 for the quarterly rates and in 2022 for annual informality (@sec-emploi-emploi-chomage, @sec-emploi-informalite). For informality, the INE also published, before the 2025 revision of its weights, a “serie comparable” for the fourth quarter of each year from 2012 to 2022, linking the former annual survey (EPH, 2012-2016) and the continuous survey (EPHC, from 2017) [@ine-ocupacion-informal-2012-2022]. On that series, informal employment outside agriculture hardly moved: 65.8 % in 2012, between 63.7 % and 65.4 % in the following years, 63.0 % in 2022; among women it went from 68.8 % to 65.2 %, among men from 63.4 % to 61.3 %. The annual series with the revised weights takes over in 2022, at 62.5 %, and falls to 60.1 % in 2025 [@ine-ocupacion-informal-2022-2025-cuadros]. The two series differ in period (fourth quarter or year) and in weights; they are shown side by side and not joined (@fig-emploi-informalite-longue).
+
+{{< include _gen/emploi-informalite-longue.md >}}
+
+No other longer series is presented: neither the rates of employment and unemployment of the survey before 2017, nor the series that international organisations compile with their own methods. Each will be given its own subsection, by family and by source — the INE's survey on the one hand, external reports such as those of the ILO on the other — once the series are collected and their breaks of method documented.
 
 <!-- TODO (documentaliste) ILOSTAT (profil PRY), CEPALSTAT, BCP : séries d'emploi et de chômage, ruptures de méthode de l'EPHC (passage à l'enquête continue) -->

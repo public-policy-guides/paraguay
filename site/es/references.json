@@ -1965,6 +1965,31 @@
   "note": "Classeur « 14. Ocupados Formales.xlsx », page Empleo de l'INE ; copie Wayback 20261024001000 ; trimestres 2017-T1 à 2026-T2 ; pondération révisée 2025 ; sha256 b3b9cf65…"
  },
  {
+  "id": "ine-ocupacion-informal-2012-2022",
+  "type": "dataset",
+  "title": "Población de 15 y más años de edad ocupada y ocupación informal no agropecuaria por año, según área de residencia y sexo. Periodo 2012-2022",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares 2012-2016, Encuesta Permanente de Hogares Continua 2017-2022 (cuarto trimestre, serie comparable)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/50/Empleo_ocupaci%C3%B3n%20informal%20seg%C3%BAn%20%C3%A1rea%20y%20sexo_py_EPH%202012_2022.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur xls, copie Wayback 20231027233045 ; pondération antérieure à la révision 2025 ; sha256 017ba0ea…"
+ },
+ {
   "id": "ine-ocupacion-informal-2022-2025-cuadros",
   "type": "dataset",
   "title": "Cuadro N° 1. Población de 15 y más años de edad ocupada por año y ocupación informal no agropecuaria, según área de residencia y sexo. Años 2022-2025",

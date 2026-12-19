@@ -132,6 +132,21 @@ def test_emploi_releve():
     assert round(f[(2025, 3)], 1) == 41.5 and round(f[(2017, 1)], 1) == 36.2
     assert "ephc.informalidad_no_agro_trimestral" not in s
 
+def test_informalite_2012_2022():
+    """Série « comparable » du 4e trimestre 2012-2022 (ancienne pondération), chiffres du texte de
+    sec-emploi-longue-periode ; jamais raccordée à la série annuelle révisée (2022 : 63,0 contre 62,5)."""
+    s = fp.lire_series(RACINE / fp.CSV_EMPLOI)
+    v = s["ephc.informalidad_no_agro_t4_2012"]
+    assert sorted(v) == list(range(2012, 2023))
+    assert (round(v[2012], 1), round(v[2022], 1)) == (65.8, 63.0)
+    assert (round(min(v[a] for a in range(2013, 2022)), 1), round(max(v[a] for a in range(2013, 2022)), 1)) == (63.7, 65.4)
+    h, f = s["ephc.informalidad_no_agro_t4_2012_hombres"], s["ephc.informalidad_no_agro_t4_2012_mujeres"]
+    assert (round(f[2012], 1), round(f[2022], 1), round(h[2012], 1), round(h[2022], 1)) == (68.8, 65.2, 63.4, 61.3)
+    for a in v:  # le total est entre les valeurs des deux sexes
+        assert min(h[a], f[a]) <= v[a] <= max(h[a], f[a])
+    assert round(s["ephc.informalidad_no_agro"][2022], 1) == 62.5
+
+
 def test_emploi_revision_2025():
     """Effet de la révision 2025 des pondérations (texte de sec-emploi-definitions) : édition du Cuadro 1
     archivée en octobre 2023 contre la série relevée ; chiffres du texte (en, es) figés ici."""

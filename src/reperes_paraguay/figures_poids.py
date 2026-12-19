@@ -673,6 +673,26 @@ FIGURES = [
                     "es": {"ephc.informalidad_no_agro": "Total", "ephc.informalidad_no_agro_hombres": "Hombres",
                            "ephc.informalidad_no_agro_mujeres": "Mujeres", "y": "% de la ocupación no agropecuaria"}},
     ),
+    Figure(
+        slug="emploi-informalite-longue", volume="marche_travail", csv=CSV_EMPLOI, prefixe="",
+        titre={"en": "Informal employment outside agriculture, Paraguay, 2012-2025: two INE series not joined (% of employed persons aged 15 and over outside agriculture)",
+               "es": "Ocupación informal no agropecuaria, Paraguay, 2012-2025: dos series del INE no empalmadas (% de los ocupados de 15 y más años no agropecuarios)"},
+        colonnes=[
+            Colonne("ephc.informalidad_no_agro_t4_2012", {"en": "Fourth quarter, earlier weighting, 2012-2022 (%)", "es": "Cuarto trimestre, ponderación anterior, 2012-2022 (%)"}, 1),
+            Colonne("ephc.informalidad_no_agro", {"en": "Annual, 2025 weighting, 2022-2025 (%)", "es": "Anual, ponderación 2025, 2022-2025 (%)"}, 1),
+        ],
+        donnees=[
+            Colonne("ephc.informalidad_no_agro_t4_2012_hombres", {"en": "Men, fourth quarter, earlier weighting (%)", "es": "Hombres, cuarto trimestre, ponderación anterior (%)"}, 1),
+            Colonne("ephc.informalidad_no_agro_t4_2012_mujeres", {"en": "Women, fourth quarter, earlier weighting (%)", "es": "Mujeres, cuarto trimestre, ponderación anterior (%)"}, 1),
+        ],
+        source={"en": "Instituto Nacional de Estadística, “Población de 15 y más años de edad ocupada y ocupación informal no agropecuaria por año, según área de residencia y sexo. Periodo 2012-2022”, edition archived in October 2023 [@ine-ocupacion-informal-2012-2022]; *Ocupación Informal 2022 y 2025*, Cuadro N° 1 [@ine-ocupacion-informal-2022-2025-cuadros].",
+                "es": "Instituto Nacional de Estadística, «Población de 15 y más años de edad ocupada y ocupación informal no agropecuaria por año, según área de residencia y sexo. Periodo 2012-2022», edición archivada en octubre de 2023 [@ine-ocupacion-informal-2012-2022]; *Ocupación Informal 2022 y 2025*, cuadro N° 1 [@ine-ocupacion-informal-2022-2025-cuadros]."},
+        note={"en": "survey family (INE). First series: fourth quarter of each year, “serie comparable” of the INE linking the EPH (2012-2016) and the EPHC (2017-2022), weights prior to the 2025 revision; a note 2/ is called on 2017 and 2018 but not given in the file. Second series: annual EPHC, weights adjusted to the 2025 revision. The two series are not joined: in 2022, the first gives 63.0 % and the second 62.5 %. Percentages as published, rounded here to one decimal. Excludes the departments of Boquerón and Alto Paraguay.",
+              "es": "familia de las encuestas (INE). Primera serie: cuarto trimestre de cada año, «serie comparable» del INE que enlaza la EPH (2012-2016) y la EPHC (2017-2022), factores de ponderación anteriores a la revisión 2025; una nota 2/ se llama en 2017 y 2018 pero no figura en el archivo. Segunda serie: EPHC anual, factores de ponderación ajustados a la revisión 2025. Las dos series no se empalman: en 2022, la primera da 63,0 % y la segunda 62,5 %. Porcentajes tal como se publican, redondeados aquí a un decimal. Excluye los departamentos de Boquerón y Alto Paraguay."},
+        trace="lignes",
+        etiquettes={"en": {"ephc.informalidad_no_agro_t4_2012": "Fourth quarter, earlier weighting", "ephc.informalidad_no_agro": "Annual, 2025 weighting", "y": "% of non-agricultural employment"},
+                    "es": {"ephc.informalidad_no_agro_t4_2012": "Cuarto trimestre, ponderación anterior", "ephc.informalidad_no_agro": "Anual, ponderación 2025", "y": "% de la ocupación no agropecuaria"}},
+    ),
 ]
 
 

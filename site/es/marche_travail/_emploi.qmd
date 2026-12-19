@@ -248,6 +248,10 @@ La encuesta da así la proporción de asalariados que aportan solo de manera ind
 
 ## En el largo plazo {#sec-emploi-longue-periode}
 
-Las cifras del mercado de trabajo de este capítulo comienzan en 2017 para las tasas trimestrales y en 2022 para la informalidad (@sec-emploi-emploi-chomage, @sec-emploi-informalite). No se presenta ninguna serie más larga: ni la EPHC anterior a 2017, ni las series que los organismos internacionales compilan con sus propios métodos. Cada una tendrá su propia subsección, por familia y por fuente —la encuesta del INE por un lado, los informes externos como los de la OIT por el otro—, una vez reunidas las series y documentadas sus rupturas de método.
+Las cifras del mercado de trabajo de este capítulo comienzan en 2017 para las tasas trimestrales y en 2022 para la informalidad anual (@sec-emploi-emploi-chomage, @sec-emploi-informalite). Para la informalidad, el INE también publicó, antes de la revisión 2025 de sus factores de ponderación, una «serie comparable» del cuarto trimestre de cada año de 2012 a 2022, que enlaza la antigua encuesta anual (EPH, 2012-2016) y la encuesta continua (EPHC, desde 2017) [@ine-ocupacion-informal-2012-2022]. En esa serie, la ocupación informal no agropecuaria casi no se movió: 65,8 % en 2012, entre 63,7 % y 65,4 % en los años siguientes, 63,0 % en 2022; entre las mujeres pasó de 68,8 % a 65,2 %, entre los hombres de 63,4 % a 61,3 %. La serie anual con los factores revisados toma el relevo en 2022, con 62,5 %, y baja a 60,1 % en 2025 [@ine-ocupacion-informal-2022-2025-cuadros]. Las dos series difieren por el periodo (cuarto trimestre o año) y por la ponderación; se muestran una junto a otra, sin empalmarlas (@fig-emploi-informalite-longue).
+
+{{< include _gen/emploi-informalite-longue.md >}}
+
+No se presenta ninguna otra serie más larga: ni las tasas de ocupación y desocupación de la encuesta anteriores a 2017, ni las series que los organismos internacionales compilan con sus propios métodos. Cada una tendrá su propia subsección, por familia y por fuente —la encuesta del INE por un lado, los informes externos como los de la OIT por el otro—, una vez reunidas las series y documentadas sus rupturas de método.
 
 <!-- TODO (documentaliste) ILOSTAT (profil PRY), CEPALSTAT, BCP : séries d'emploi et de chômage, ruptures de méthode de l'EPHC (passage à l'enquête continue) -->
