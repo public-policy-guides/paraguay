@@ -125,9 +125,7 @@ On 1 January 2026, the general scheme of the IPS is financed by the rates of 199
 
 {{< include _gen/ipsa-etat-du-droit-valeurs.md >}}
 
-The population covered by these contributions — the number of insured contributors and of employers, and the wage bill on which contributions are paid — is not measured in this edition. The persons who escape them, employees not declared to the IPS and independent workers who have not joined voluntarily, are not measured either.
-
-<!-- TODO (rédacteur) renvoi au volume Labour market (salariés non déclarés, indépendants non affiliés) quand ce volume mesurera l'informalité -->
+The number of active contributors to the IPS, from the statistical bulletin of the MTESS, is given in the introduction to this volume; the number of employers and the wage bill on which contributions are paid are not measured in this edition. The persons who escape these contributions are measured only indirectly, by the household survey: in 2023, 58.3 % of wage earners contributed to no pension fund, whether the IPS or another [@mtess_reporte_tecnico_2_2024, p. 6] ([Wage earners and contributions to social insurance](../marche_travail/_emploi.html#sec-emploi-salaries-cotisants), in the volume The labour market). Independent workers who have not joined voluntarily are not counted.
 
 {{< include _gen/ipsa-etat-du-droit-registre.md >}}
 

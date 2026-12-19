@@ -332,12 +332,13 @@ identificados.
 
 {{< include _gen/ipsa-etat-du-droit-valeurs.md >}}
 
-La población cubierta por estos aportes — el número de asegurados cotizantes y de empleadores, y la
-masa salarial sobre la que se aportan las cotizaciones — no se mide en esta edición. Tampoco se
-miden las personas que escapan a ellos, los empleados no declarados al IPS y los trabajadores
-independientes que no se han afiliado voluntariamente.
-
-<!-- TODO (rédacteur) renvoi au volume Labour market (salariés non déclarés, indépendants non affiliés) quand ce volume mesurera l'informalité -->
+El número de cotizantes activos del IPS, según el boletín estadístico del MTESS, figura en la
+introducción de este volumen; el número de empleadores y la masa salarial sobre la que se aportan
+las cotizaciones no se miden en esta edición. Las personas que escapan a estos aportes solo se miden
+de forma indirecta, con la encuesta de hogares: en 2023, el 58,3 % de los asalariados no aportaba a
+ninguna caja de jubilación, fuera el IPS u otra [@mtess_reporte_tecnico_2_2024, p. 6]
+([Los asalariados y los aportes a la seguridad social](../marche_travail/_emploi.html#sec-emploi-salaries-cotisants), en el volumen El mercado de trabajo). Los
+trabajadores independientes que no se han afiliado voluntariamente no se cuentan.
 
 {{< include _gen/ipsa-etat-du-droit-registre.md >}}
 
