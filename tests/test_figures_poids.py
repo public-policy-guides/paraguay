@@ -25,6 +25,20 @@ def test_series_relevees():
         assert abs(s["cajafiscal.saldo_civil"][a] + s["cajafiscal.saldo_no_civil"][a] - total) <= 1
 
 
+def test_caja_fiscal_flux():
+    """Cuadro 1.8.1 de l'IFP-PGN 2021 (p. 38) : 2010-2019, hors 13e mois."""
+    s = fp.lire_series(RACINE / fp.CSV)
+    ap, ju = s["cajafiscal.aportes"], s["cajafiscal.jubilaciones"]
+    assert sorted(ap) == sorted(ju) == list(range(2010, 2020))
+    assert (ap[2019], ju[2019]) == (2355, 3141)
+    # soldes publiés dans le même cuadro (colonne (1) – (2)), à l'arrondi de la publication
+    publies = {2010: -84, 2011: 9, 2012: 259, 2015: -70, 2017: -542, 2018: -645, 2019: -786}
+    for a, solde in publies.items():
+        assert abs(ap[a] - ju[a] - solde) <= 1
+    for langue, montant in (("en", "786 billion"), ("es", "786 mil millones")):
+        assert montant in (RACINE / "site" / langue / "retraites" / "index.qmd").read_text(encoding="utf-8")
+
+
 def test_blocs_a_jour():
     for fig in fp.FIGURES:
         s = fp.lire_series(RACINE / fig.csv)

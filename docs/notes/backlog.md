@@ -248,9 +248,16 @@
         `reperes-py-figures-poids` (`src/reperes_paraguay/figures_poids.py`, PNG + bloc Markdown dans `_gen/`, sans
         noyau) ; `fig-ips-cotizantes` (Cotisations), `fig-retraites-effectifs`, `fig-caja-fiscal-saldo` (Retraites),
         en+es ; prose des index et du § Gasto IPS ; clé `mtess_bess_2025` ajoutée ; 3 tests ; BILAN OK.
-      - [ ] Figures d'index, 2e temps (TODO laissés dans les index) : recettes de cotisations et dépense de pensions
-        IPS et Caja Fiscal en part des recettes/dépenses publiques puis du PIB — attend les pièces IPS (Informe
-        actuarial FCJP, Anuario) et les IFP antérieures. Le générateur est propre au dépôt : à remonter au socle
+      - [x] (23e session) Figures d'index, 2e temps, partie Caja Fiscal : `fig-caja-fiscal-flux` (aportes et
+        jubilaciones 2010-2019, IFP-PGN 2021 cuadro 1.8.1, hors 13e mois ; 20 valeurs dans securite-sociale.csv) +
+        paragraphe (en + es) dans l'index Retraites ; 2025 (IFP 2025 tabla 34, DGPMF) cité en prose, NON raccordé
+        (périmètre non dit ; transferts « cargos vacantes » depuis 2022, IFP 2024 p. 19 n. 1) ; `test_caja_fiscal_flux`
+        (pytest 24) ; note `docs/notes/caja-fiscal-flux-note.md` + CSV candidat (soldes en % du PIB 2010-2019, USD
+        2021-2025, 13e mois 2017-2019 non repris) ; registre : copie ifp-pgn2021 (sources a7a8796).
+      - [ ] Figures d'index, 2e temps (reste ; TODO dans les index) : IPS (cotisations et pensions) — INDÉCIDABLE
+        d'ici : corpus/ips vide, portail IPS injoignable → Informe actuarial FCJP / Anuario via navigateur ;
+        Caja Fiscal 2020-2024 en PYG (aucune IFP ; rapports DGJP à chercher) ; parts des dépenses/recettes de l'État
+        et du PIB (à calculer = valeur « calculée, non observée », ou % publiés seulement ?). Le générateur est propre au dépôt : à remonter au socle
         (bloc figure statique depuis un CSV sourcé, libellés par langue) si un autre pays en a besoin ; `socle.quarto`
         a des onglets en français seulement (`ONGLETS`).
       - [ ] Données (reste) : série DGJP, saisie des barèmes art. 3 b), 12, 17 de la Ley 7633 ; Caja Fiscal par

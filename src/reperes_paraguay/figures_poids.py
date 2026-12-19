@@ -184,6 +184,35 @@ FIGURES = [
                            "y": "Millones de USD"}},
     ),
     Figure(
+        slug="caja-fiscal-flux", volume="retraites",
+        titre={"en": "Contributions and pension payments of the Caja Fiscal, 2010-2019 (PYG billion)",
+               "es": "Aportes y pagos de jubilaciones de la Caja Fiscal, 2010-2019 (miles de millones de PYG)"},
+        colonnes=[
+            Colonne("cajafiscal.aportes", {"en": "Contributions (PYG billion)",
+                                           "es": "Aportes (miles de millones de PYG)"}),
+            Colonne("cajafiscal.jubilaciones", {"en": "Pension payments (PYG billion)",
+                                                "es": "Pagos de jubilaciones (miles de millones de PYG)"}),
+        ],
+        source={"en": "Ministry of Finance (Ministerio de Hacienda), *Informe de Finanzas Públicas* for the "
+                      "2021 budget, cuadro 1.8.1 [@mef_ifp_pgn2021, pp. 38-39].",
+                "es": "Ministerio de Hacienda, *Informe de Finanzas Públicas* del Proyecto de Presupuesto "
+                      "2021, cuadro 1.8.1 [@mef_ifp_pgn2021, pp. 38-39]."},
+        note={"en": "billions of current guaraníes, as published (no price adjustment). Contributions of "
+                    "members and employers, and pensions paid by the scheme, all programmes; the "
+                    "thirteenth monthly payment, paid in December by the Treasury, is excluded, as in "
+                    "the scheme's own publications. With it, payments were PYG 3,382 billion in 2019.",
+              "es": "miles de millones de guaraníes corrientes, tal como se publican (sin ajuste por "
+                    "precios). Aportes de afiliados y empleadores, y jubilaciones pagadas por la Caja, "
+                    "todos los programas; se excluye el 13.º haber, que el Tesoro paga en diciembre, "
+                    "como en las publicaciones de la propia Caja. Con él, los pagos sumaron "
+                    "3.382 mil millones de PYG en 2019."},
+        trace="lignes",
+        etiquettes={"en": {"cajafiscal.aportes": "Contributions",
+                           "cajafiscal.jubilaciones": "Pension payments", "y": "PYG billion"},
+                    "es": {"cajafiscal.aportes": "Aportes",
+                           "cajafiscal.jubilaciones": "Jubilaciones", "y": "Miles de millones de PYG"}},
+    ),
+    Figure(
         slug="pauvrete-total", volume="cadre", csv=CSV_PAUVRETE, prefixe="",
         titre={"en": "Total monetary poverty, Paraguay, 2022-2025 (% of population, by area)",
                "es": "Pobreza monetaria total, Paraguay, 2022-2025 (% de la población, por área)"},

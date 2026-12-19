@@ -39,7 +39,11 @@ las de la serie anterior. No se establece aquí ninguna serie del gasto en jubil
 
 {{< include _gen/poids-caja-fiscal-saldo.md >}}
 
-<!-- TODO (documentaliste) figure « What pensions weigh », 2e temps : dépense des pensions IPS et Caja Fiscal en part des dépenses de l'État puis du PIB ; séries à constituer (Informe actuarial FCJP de l'IPS, IFP antérieures) — voir docs/notes/donnees-ips-caja-fiscal-note.md -->
+En un período más largo, **la Caja Fiscal pasó del superávit a un déficit creciente a mediados de la década de 2010.** Los aportes superaron los pagos de jubilaciones de 2011 a 2014; desde 2015 los pagos crecieron más rápido, y en 2019 alcanzaron 3.141 mil millones de PYG frente a 2.355 mil millones de aportes, un déficit de 786 mil millones, el 0,33 % del PIB (@fig-caja-fiscal-flux) [@mef_ifp_pgn2021, pp. 38-39]. Estos montos no incluyen el 13.º haber, que el Tesoro paga en diciembre (242 mil millones de PYG en 2019). Ningún informe del Ministerio da estos flujos en guaraníes para 2020 a 2024. Para 2025, una tabla del Ministerio da 3.320 mil millones de PYG de aportes y 6.335 mil millones de jubilaciones [@mef_ifp_2025, tabla 34]; proviene de otra dirección, no precisa qué abarca y, desde 2022, los ingresos de la Caja incluyen transferencias del Estado por cargos vacantes [@mef_ifp_2024, p. 19, nota 1]: no se empalma con la serie anterior.
+
+{{< include _gen/poids-caja-fiscal-flux.md >}}
+
+<!-- TODO (documentaliste) figure « What pensions weigh », suite : dépense des pensions IPS (Informe actuarial FCJP, Anuario IPS ; corpus/ips vide, portail injoignable) ; Caja Fiscal 2020-2024 en PYG (aucune IFP ne les donne : rapports DGJP) ; parts des dépenses de l'État et du PIB — voir docs/notes/donnees-ips-caja-fiscal-note.md et caja-fiscal-flux-note.md -->
 
 El volumen tiene dos capítulos.
 

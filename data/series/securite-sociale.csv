@@ -2,6 +2,8 @@
 # Note documentaire : docs/notes/donnees-ips-caja-fiscal-note.md. Vérifiées sur PDF (pdftotext) le 2026-12-18.
 # mtess_bess_2025 : corpus/mtess/boletin-seguridad-social-2025.pdf (cuadros 2 p. 14, 12 p. 33, 67-69 p. 122).
 # mef_ifp_2025 : corpus/mef/ifp-2025.pdf (tabla 33, pdf p. 67).
+# mef_ifp_pgn2021 : corpus/mef/ifp-pgn2021.pdf (cuadro 1.8.1, p. 38 imprimée, pdf p. 46 ; hors 13e mois payé par
+#   le Trésor) ; note docs/notes/caja-fiscal-flux-note.md ; vérifié sur la page le 2026-12-20.
 serie,annee,valeur,unite,source,localisation
 ips.cotizantes,2020,557564,personas,mtess_bess_2025,cuadro 67
 ips.cotizantes,2021,608074,personas,mtess_bess_2025,cuadro 67
@@ -53,3 +55,23 @@ cajafiscal.saldo_pib,2022,-0.3,% PIB,mef_ifp_2025,tabla 33
 cajafiscal.saldo_pib,2023,-0.4,% PIB,mef_ifp_2025,tabla 33
 cajafiscal.saldo_pib,2024,-0.7,% PIB,mef_ifp_2025,tabla 33
 cajafiscal.saldo_pib,2025,-0.8,% PIB,mef_ifp_2025,tabla 33
+cajafiscal.aportes,2010,1072,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.aportes,2011,1282,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.aportes,2012,1787,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.aportes,2013,1906,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.aportes,2014,2028,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.aportes,2015,2002,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.aportes,2016,1789,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.aportes,2017,1927,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.aportes,2018,2179,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.aportes,2019,2355,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.jubilaciones,2010,1156,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.jubilaciones,2011,1273,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.jubilaciones,2012,1529,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.jubilaciones,2013,1711,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.jubilaciones,2014,1843,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.jubilaciones,2015,2072,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.jubilaciones,2016,2218,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.jubilaciones,2017,2469,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.jubilaciones,2018,2823,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.jubilaciones,2019,3141,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1

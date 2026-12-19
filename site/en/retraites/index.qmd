@@ -19,7 +19,11 @@ What these schemes weigh is known only in part. **The IPS has more than three an
 
 {{< include _gen/poids-caja-fiscal-saldo.md >}}
 
-<!-- TODO (documentaliste) figure « What pensions weigh », 2e temps : dépense des pensions IPS et Caja Fiscal en part des dépenses de l'État puis du PIB ; séries à constituer (Informe actuarial FCJP de l'IPS, IFP antérieures) — voir docs/notes/donnees-ips-caja-fiscal-note.md -->
+Over a longer period, **the Caja Fiscal moved from surplus to a growing deficit in the mid-2010s.** Contributions exceeded pension payments from 2011 to 2014; from 2015, payments grew faster, and in 2019 they reached PYG 3,141 billion against PYG 2,355 billion of contributions, a deficit of PYG 786 billion, 0.33 % of GDP (@fig-caja-fiscal-flux) [@mef_ifp_pgn2021, pp. 38-39]. These amounts leave out the thirteenth monthly payment, which the Treasury pays in December (PYG 242 billion in 2019). No report of the Ministry gives these flows in guaraníes for 2020 to 2024. For 2025, a table of the Ministry gives PYG 3,320 billion of contributions and PYG 6,335 billion of pensions [@mef_ifp_2025, tabla 34]; it comes from another directorate and does not state what it covers, and since 2022 the scheme's revenue has included transfers from the State for vacant posts [@mef_ifp_2024, p. 19, note 1]: it is not joined to the series above.
+
+{{< include _gen/poids-caja-fiscal-flux.md >}}
+
+<!-- TODO (documentaliste) figure « What pensions weigh », suite : dépense des pensions IPS (Informe actuarial FCJP, Anuario IPS ; corpus/ips vide, portail injoignable) ; Caja Fiscal 2020-2024 en PYG (aucune IFP ne les donne : rapports DGJP) ; parts des dépenses de l'État et du PIB — voir docs/notes/donnees-ips-caja-fiscal-note.md et caja-fiscal-flux-note.md -->
 
 The volume has two chapters.
 
