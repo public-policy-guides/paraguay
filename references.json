@@ -2184,5 +2184,37 @@
   "language": "es",
   "URL": "https://www.bacn.gov.py/leyes-paraguayas/5293/codigo-civil",
   "note": "Texto consultado en la BACN el 19-12-2026 (art. 1: vigencia de las leyes)."
+ },
+ {
+  "id": "ine_eigcv_2011_metodologia",
+  "type": "report",
+  "title": "Aspectos metodológicos de la Encuesta de Ingresos y Gastos y de Condiciones de Vida (EIGyCV) 2011-2012",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "language": "es",
+  "URL": "https://www.ine.gov.py/microdatos/register/eig/Metodologia%20EIG%20y%20CV.pdf",
+  "note": "Nota de 5 p., sin fecha de publicación (PDF creado el 22-03-2017); copia Wayback (capturas desde 20220517), descargada el 2026-12-18, leída el 2026-12-19 (ine.gov.py inalcanzable)."
+ },
+ {
+  "id": "ley6670_2020",
+  "type": "legislation",
+  "title": "Ley N° 6670 que establece la modernización del Sistema Estadístico Nacional (SISEN) y crea el Instituto Nacional de Estadística (INE)",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "6670",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     28
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/9490/ley-n-6670-establece-la-modernizacion-del-sistema-estadistico-nacional-sisen-y-crea-el-instituto-nacional-de-estadistica-ine",
+  "note": "Promulgación 28-12-2020, publicación 30-12-2020 (BACN); texto leído en la BACN el 2026-12-19."
  }
 ]

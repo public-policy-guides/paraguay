@@ -115,7 +115,7 @@ Déjà présente : `ine_pobreza_monetaria_2025` (clé du site) ; `ine-pobreza-mo
 6. **Nuance IPC / IPC alimentaire** (p. 5 vs p. 32) à trancher en lisant l'anexo metodológico complet.
 7. **Taux 2023 extrême** lu sur texte de graphique ; **p. de la pagination imprimée** des citations à confirmer sur PDF.
 8. **Ciblage Tekoporã/Pensión Universal sur la pauvreté** : aucune étude officielle de ciblage retrouvée dans le périmètre de la passe (candidats : Banco Mundial *Paraguay Poverty and Equity Assessment 2003-2022*, documents1.worldbank.org/curated/en/099101424093534048, non ouvert ; MDS/STP ; CEPAL).
-9. **Loi du Comité / statut INE** : Ley 6670/2020 (INE, art. 13 inc. h) citée par l'INE (p. 7) ; texte de la loi non ouvert dans cette passe (Gaceta/BACN).
+9. **Loi du Comité / statut INE** : Ley 6670/2020 (INE, art. 13 inc. h) citée par l'INE (p. 7) ; texte de la loi non ouvert dans cette passe (Gaceta/BACN). **Fait 2026-12-19** : art. 13 h) lu sur la BACN (clé `ley6670_2020`), cité en § ruptures ; méthode EIGCV (clé `ine_eigcv_2011_metodologia`) en § mesure.
 10. EIGCV 2011/12 : ligne de base des canastas ; la méthode de construction (Metodologia_EIG_y_CV.pdf, local) non relue pour cette note.
 
 ### Fiches de recherche (rejouables)
