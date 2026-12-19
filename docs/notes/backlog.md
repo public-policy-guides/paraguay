@@ -52,7 +52,7 @@
       (total +20,6 %, IVA +14,8 %, IRP +10,8 %) retrouvent les montants 2023 de l'IFP 2024 ; pas de
       révision, le saut du total est réel (IRE +33 %, ISC +22 %, commerce extérieur +24 %). Noté sous
       le tableau de l'IVA.
-- [ ] Montants en guaraníes constants (IRP : seuil 80 M ; IVA : recettes) : déflateur IPC (BCP) au
+- [x] (clos en 29e : sous-points faits, pauvreté comprise) Montants en guaraníes constants (IRP : seuil 80 M ; IVA : recettes) : déflateur IPC (BCP) au
       cache + module du dépôt ; salaire minimum daté pour situer le seuil de l'IRP.
       (22e session) IPC annuel versé : `bcp.ipc_1980` (Anexo BCP 16-12-2026, cuadro 11, 1980-2025) dans
       data/series/macro.csv ; IPC mensuel base déc. 2017 au cuadro 15 (inflation totale ; le cuadro 13 a est l’indice du gasoil).
@@ -285,7 +285,9 @@
         et du PIB (à calculer = valeur « calculée, non observée », ou % publiés seulement ?). Le générateur est propre au dépôt : à remonter au socle
         (bloc figure statique depuis un CSV sourcé, libellés par langue) si un autre pays en a besoin ; `socle.quarto`
         a des onglets en français seulement (`ONGLETS`).
-      - [ ] Données (reste) : ~~série DGJP~~ (faite, 24e : page MEF), saisie des barèmes art. 3 b), 12, 17 de la Ley 7633 ; Caja Fiscal par
+      - [ ] Données (reste) : ~~série DGJP~~ (faite, 24e : page MEF), saisie des barèmes art. 3 b), 12, 17 de la Ley 7633 (29e : grille art. 17 = art. 18 saisie en entier,
+        `tbl-cf-fuerzas-tasas` en + es, test, fiche BACN au corpus ; art. 12 déjà en tableau (lignes 25 et 30 + règle « un point
+        par an », vérifiée sur la grille complète) ; art. 3 : définitions non numérotées sur BACN, « b) » à identifier) ; Caja Fiscal par
         secteur : fait en PYG (26e, page MEF) ; IFP 2025 tabla 32-33 (USD) non saisie, inutile désormais.
       - [ ] Tekoporã : la CEPAL dit 4 participants par ménage, le barème MDS en compte jusqu'à 7 — à trancher au manuel.
       - [ ] Relecture es par un locuteur : incorporación gradual, acceso anticipado, sectores deficitarios/superavitarios,

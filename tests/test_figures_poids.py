@@ -351,3 +351,23 @@ def test_pauvrete_lignes_ipc():
                        round(hausse[1], 1), round(hausse[3], 1), round(s["bcp.inflacion_jun"][a], 1),
                        round(s["bcp.inflacion_sin_alim_jun"][a], 1)]
             assert v == attendu, (langue, a, v, attendu)
+
+
+def test_cf_fuerzas_tasas():
+    """tbl-cf-fuerzas-tasas (en + es) = grille de la Ley 7633/2026, art. 17 (nouvel art. 93 de la Ley 7280/2024) et
+    art. 18 (nouvel art. 188 de la Ley 1115/1997), lue sur la fiche BACN (corpus/bacn/ley-7633-2026-bacn.html)."""
+    import re
+
+    loi = {25: [75.0, 77.4, 80.0, 83.0, 85.3, 88.0], 26: [75.4, 78.0, 80.5, 83.4, 85.7, 88.4],
+           27: [75.8, 78.4, 81.0, 83.7, 86.1, 88.8], 28: [76.2, 78.8, 81.5, 84.0, 86.5, 89.2],
+           29: [76.6, 79.2, 82.0, 84.4, 87.0, 89.6], 30: [77.0, 79.6, 82.5, 84.8, 87.6, 90.0]}
+    for ligne in loi.values():  # croissante avec l'âge
+        assert ligne == sorted(ligne)
+    for c in range(6):  # croissante avec les années d'apports
+        assert [loi[n][c] for n in range(25, 31)] == sorted(loi[n][c] for n in range(25, 31))
+    for langue in ("en", "es"):
+        texte = (RACINE / f"site/{langue}/retraites/_caja_fiscal.qmd").read_text(encoding="utf-8")
+        bloc = texte.split("{#tbl-cf-fuerzas-tasas")[0].rsplit("|---|", 1)[1]
+        lu = {int(n): [float(x.replace(",", ".")) for x in v.split(" | ")]
+              for n, v in re.findall(r"^\| (\d\d)[^|]* \| ([\d.,| ]+) \|$", bloc, re.M)}
+        assert lu == loi, langue

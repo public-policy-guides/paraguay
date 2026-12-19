@@ -160,7 +160,20 @@ Members of the National Police and of the armed forces form the non-civil progra
 
 Since 18 March 2026, police officers retire at 55 with 25 years of contributions, at a rate ranging from 75 % (25 years of contributions, age 55) to 90 % (30 years, age 60 or more), on a reference wage equal to the average of the last five years [@ley7633_2026, art. 17 (new art. 93 of Ley 7280/2024)]. The same rules apply to the armed forces [@ley7633_2026, art. 18]. The alignment of pensions on serving pay is repealed [@ley7633_2026, art. 21]. Members of the armed forces who entered under Ley 1115/1997 may keep the benefit from 15 years of service [@ley7633_2026, art. 18].
 
-<!-- TODO (données) saisir la grille art. 17 (nouvel art. 93 de la Ley 7280/2024) comme paramètre barème (cf_fuerzas_tasas) : seules les bornes 75 % et 90 % sont reprises ici -->
+The rate depends on both age and years of contributions, but age weighs more: with the same years of contributions, retiring at 60 rather than 55 adds 13 points, while five more years of contributions at the same age add 1.8 to 2.5 points (@tbl-cf-fuerzas-tasas).
+
+| Years of contributions | 55 | 56 | 57 | 58 | 59 | 60 or more |
+|---|---:|---:|---:|---:|---:|---:|
+| 25 | 75.0 | 77.4 | 80.0 | 83.0 | 85.3 | 88.0 |
+| 26 | 75.4 | 78.0 | 80.5 | 83.4 | 85.7 | 88.4 |
+| 27 | 75.8 | 78.4 | 81.0 | 83.7 | 86.1 | 88.8 |
+| 28 | 76.2 | 78.8 | 81.5 | 84.0 | 86.5 | 89.2 |
+| 29 | 76.6 | 79.2 | 82.0 | 84.4 | 87.0 | 89.6 |
+| 30 or more | 77.0 | 79.6 | 82.5 | 84.8 | 87.6 | 90.0 |
+
+: Caja Fiscal — replacement rate of police officers and members of the armed forces by age at retirement, from 18 March 2026 (% of the reference wage) {#tbl-cf-fuerzas-tasas .striped}
+
+Source: [@ley7633_2026, art. 17 (new art. 93 of Ley 7280/2024) and art. 18 (new art. 188 of Ley 1115/1997)]. The two articles give the same grid.
 
 The only change read in the texts identified here is that of [18 March 2026](#r-cf-2026).
 
