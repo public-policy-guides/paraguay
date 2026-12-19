@@ -264,7 +264,8 @@
         (pp. i-ii, 94, 143) → deux paragraphes dans `sec-cf-rendement` (en + es) ; références `ley2527_2004`,
         `mef-estudio-actuarial-caja-fiscal-2023` (×3) ; note caja-fiscal-flux § 9. Reste (TODO dans _caja_fiscal) :
         confirmation DGJP du périmètre 2020-2025 ; versement du 13e haber après la Ley 7633 ; Ley 2527 dans la Gaceta
-        de 2004 (non cherchée) ; tableaux par régime de l'étude (Tablas 10-17) non repris.
+        de 2004 (non cherchée) ; ~~tableaux par régime de l'étude (Tablas 10-17)~~ repris en 26e (`tbl-cf-actuarial`,
+        en + es, valeurs tronquées au million comme le texte de l'étude, pp. 95-98).
       - [x] (26e session) Caja Fiscal par secteur en PYG 2003-2025 : six lignes du tableau « Superávit/Déficit » de la
         page MEF → `cajafiscal.resultado_<secteur>` (138 valeurs, securite-sociale.csv) ; figure `fig-caja-fiscal-secteurs`
         (tracé « secteurs ») et phrases (en + es) dans `sec-cf-rendement` de `_caja_fiscal` (Magisterio premier déficit

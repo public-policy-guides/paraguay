@@ -413,6 +413,23 @@ Una serie a precios constantes, que permitiría comparar estas cifras con la ref
 
 **Un estudio actuarial sitúa el déficit de los programas civiles en 13.313 millones de dólares.** El estudio publicado por el ministerio, al 31 de diciembre de 2023 (septiembre de 2024), valúa cada programa por separado, con doce beneficios al año y sin aguinaldo [@mef-estudio-actuarial-caja-fiscal-2023, pp. 94, 143]. Para el conjunto de los programas civiles, las jubilaciones y pensiones debidas a los beneficiarios actuales y futuros (las reservas matemáticas) suman 16.713 millones de dólares, frente a 741 millones de recursos acumulados y 2.658 millones de aportes futuros: un [déficit actuarial](#g-deficit-actuarial) de 13.313 millones. Con los programas de las Fuerzas Armadas y Policiales, que no tienen recursos acumulados y se financian con el Presupuesto General de la Nación, llega a 18.663 millones; el 92 % de los recursos acumulados corresponde a la Administración Pública y no puede usarse para las fuerzas públicas [@mef-estudio-actuarial-caja-fiscal-2023, pp. i-ii]. El Magisterio Nacional y los Docentes Universitarios ya presentan déficits corrientes, y el fondo acumulado de los programas civiles se extinguiría en 2028, fecha que retoma la presentación del ministerio [@mef-estudio-actuarial-caja-fiscal-2023, p. ii; @mef_caja_fiscal_2026]. Un escenario de reforma que adecuaría los programas civiles a las reglas de la Administración Pública (retiro a los 62 años, al menos 20 años de aportes, tasa de sustitución inicial del 47 % creciente con la antigüedad) reduciría su déficit actuarial en un 60 %, a 5.302 millones de dólares, pero solo retrasaría en dos años la extinción del fondo [@mef-estudio-actuarial-caja-fiscal-2023, p. ii]. El estudio es anterior a la reforma de 2026 (@sec-cf-reformes).
 
+**El Magisterio Nacional concentra cuatro quintos del déficit civil.** De los 13.313 millones de dólares de déficit actuarial de los programas civiles, 10.557 millones corresponden al Magisterio Nacional, cuyas reservas matemáticas de 11.631 millones tienen como contrapartida 7 millones de recursos acumulados (@tbl-cf-actuarial) [@mef-estudio-actuarial-caja-fiscal-2023, pp. 95-98]. La Administración Pública, que reúne casi todos los recursos acumulados, presenta aun así un déficit de 1.095 millones, al igual que los Magistrados Judiciales (1.044 millones) y los Docentes Universitarios (616 millones).
+
+| Programa | Reservas matemáticas | Recursos acumulados | Aportes futuros | Déficit |
+|---|---:|---:|---:|---:|
+| Administración Pública (con Personal de Blanco) | 2.976 | 682 | 1.198 | −1.095 |
+| Magistrados Judiciales | 1.303 | 51 | 208 | −1.044 |
+| Docentes Universitarios | 801 | 0 | 185 | −616 |
+| Magisterio Nacional | 11.631 | 7 | 1.067 | −10.557 |
+| *Programas civiles* | *16.713* | *741* | *2.658* | *−13.313* |
+| Fuerzas Policiales | 3.714 | 0 | 434 | −3.279 |
+| Fuerzas Armadas | 2.332 | 0 | 260 | −2.071 |
+| **Caja Fiscal** | **22.759** | **741** | **3.354** | **−18.663** |
+
+: Caja Fiscal — balance actuarial por programa al 31 de diciembre de 2023 (millones de dólares) {#tbl-cf-actuarial .striped}
+
+Fuente: [@mef-estudio-actuarial-caja-fiscal-2023, Tablas 10-17, pp. 95-98]. Valores presentes al 31 de diciembre de 2023, convertidos por el estudio a 7.278 PYG por dólar y truncados al millón, como en el texto del estudio; doce haberes al año, sin el decimotercero. Las reservas matemáticas cubren las jubilaciones en curso y los derechos de los aportantes actuales; el déficit es la diferencia entre las reservas y la suma de los recursos acumulados y el valor presente de los aportes futuros. Docentes Universitarios: 0,17 millones de dólares de recursos acumulados.
+
 <!-- TODO (documentaliste) périmètre de la page « Situación de la Caja Fiscal » pour 2020-2025 (13e haber exclu comme en 2010-2019 ? transferts « cargos vacantes » comptés en recettes) à confirmer par la DGJP ; versement du 13e haber après la Ley 7633 de 2026 -->
 
 ## Base legislativa {.unnumbered}
