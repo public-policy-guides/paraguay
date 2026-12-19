@@ -182,3 +182,20 @@ def test_irp_seuil_reel():
         assert [int(l[0]) for l in lignes] == list(attendu)
         for a, *v in lignes:
             assert [float(x.replace(",", ".")) for x in v] == [round(x, 1) for x in attendu[int(a)]], (langue, a)
+
+
+@pytest.mark.parametrize("fichier,ancre", [("_iva", "tbl-iva-recaudacion-ifp"), ("_iva", "tbl-iva-recaudacion-ac"),
+                                           ("_irp", "tbl-irp-recaudacion-ifp")])
+def test_recettes_prix_2025(fichier, ancre):
+    """Colonne « prix de 2025 » = montant courant × IPC 2025 / IPC de l'année (BCP, cuadro 11), en + es."""
+    import re
+
+    i = fp.lire_series(RACINE / fp.CSV_MACRO)["bcp.ipc_1980"]
+    for langue in ("en", "es"):
+        texte = (RACINE / f"site/{langue}/fiscalite/{fichier}.qmd").read_text(encoding="utf-8")
+        bloc = texte.split("{#" + ancre)[0].rsplit("|---|", 1)[1]
+        lignes = re.findall(r"^\| (20\d\d) \| ([\d.,]+) \| ([\d.,]+) \|", bloc, re.M)
+        assert lignes
+        for a, courant, constant in lignes:
+            entier = lambda x: int(x.replace(",", "").replace(".", ""))
+            assert entier(constant) == round(entier(courant) * i[2025] / i[int(a)]), (langue, ancre, a)

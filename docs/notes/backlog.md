@@ -59,7 +59,11 @@
       - [x] (22e session) IRP : `bcp.ipc_dic` et `bcp.inflacion_dic` (cuadro 15, décembre 2017-2025) relevés ;
             `tbl-irp-seuil-reel` + paragraphe dans `sec-irp-etat-du-droit` (en + es) : seuil 80 M = 61,1 M de déc. 2019
             fin 2025 (IPC +30,9 %) ; 10 % de l'art. 139 franchi fin 2022 (calcul) ; test `test_irp_seuil_reel`.
-      - [ ] Reste : recettes de l'IVA et de l'IRP en constants (`_iva`, sec-irp-rendement) ; plancher de pension.
+      - [x] (22e session) Recettes en prix de 2025 : colonne ajoutée à tbl-iva-recaudacion-ifp, tbl-iva-recaudacion-ac,
+            tbl-irp-recaudacion-ifp (en + es ; IPC moyen BCP cuadro 11 ; « calculés, non observés ») ; phrases de
+            croissance réelle (IVA +25,8 % 2022-2025 ; IRP +13,5 %) ; test `test_recettes_prix_2025`.
+      - [ ] Reste : plancher de pension ; IVA en % du PIB publié par le MEF (TODO _iva : le dénominateur est le PIB de
+            l'Anexo BCP, établi pour le classeur MEFP 2001 — à vérifier pour l'IFP).
 - [ ] Fiches de recherche à ouvrir : Ley 125/1991, Ley 2421/2004 (texte), Decreto-Ley 5/1952
       (`iva-decreto-ley-5-1952`) ; exposés des motifs 1991, 2004, 2019 (Mensaje 188) ; Decreto
       3667/2020 ; IFP 2015-2021 (série longue) ; ligne IRP de la Tabla 2 des IFP.
