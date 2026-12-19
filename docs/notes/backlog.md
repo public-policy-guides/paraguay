@@ -265,13 +265,18 @@
         `mef-estudio-actuarial-caja-fiscal-2023` (×3) ; note caja-fiscal-flux § 9. Reste (TODO dans _caja_fiscal) :
         confirmation DGJP du périmètre 2020-2025 ; versement du 13e haber après la Ley 7633 ; Ley 2527 dans la Gaceta
         de 2004 (non cherchée) ; tableaux par régime de l'étude (Tablas 10-17) non repris.
+      - [x] (26e session) Caja Fiscal par secteur en PYG 2003-2025 : six lignes du tableau « Superávit/Déficit » de la
+        page MEF → `cajafiscal.resultado_<secteur>` (138 valeurs, securite-sociale.csv) ; figure `fig-caja-fiscal-secteurs`
+        (tracé « secteurs ») et phrases (en + es) dans `sec-cf-rendement` de `_caja_fiscal` (Magisterio premier déficit
+        depuis 2020, excédent de l'administration 2022-2023 avec les transferts « cargos vacantes ») ; test : somme des
+        secteurs = Totales (±3). TODO réduit : prix constants (déflateur à choisir).
       - [ ] Figures d'index, 2e temps (reste ; TODO dans les index) : IPS (cotisations et pensions) — INDÉCIDABLE
         d'ici : corpus/ips vide, portail IPS injoignable → Informe actuarial FCJP / Anuario via navigateur ; parts des dépenses/recettes de l'État
         et du PIB (à calculer = valeur « calculée, non observée », ou % publiés seulement ?). Le générateur est propre au dépôt : à remonter au socle
         (bloc figure statique depuis un CSV sourcé, libellés par langue) si un autre pays en a besoin ; `socle.quarto`
         a des onglets en français seulement (`ONGLETS`).
       - [ ] Données (reste) : ~~série DGJP~~ (faite, 24e : page MEF), saisie des barèmes art. 3 b), 12, 17 de la Ley 7633 ; Caja Fiscal par
-        secteur (IFP 2025 tabla 32-33, détail par secteur non saisi).
+        secteur : fait en PYG (26e, page MEF) ; IFP 2025 tabla 32-33 (USD) non saisie, inutile désormais.
       - [ ] Tekoporã : la CEPAL dit 4 participants par ménage, le barème MDS en compte jusqu'à 7 — à trancher au manuel.
       - [ ] Relecture es par un locuteur : incorporación gradual, acceso anticipado, sectores deficitarios/superavitarios,
         equiparación, titres de section (En resumen, Recaudación, Gasto, Base legislativa).

@@ -41,6 +41,13 @@ def test_caja_fiscal_flux():
         if a >= 2013:
             assert abs(ing[a] / 1000 - ap[a]) <= 0.5, a
     assert ing[2010] / 1000 - ap[2010] > 50  # 2010-2012 : recettes révisées (1 141 contre 1 072)
+    # tableau « Superávit/Déficit » : six secteurs dont la somme est la ligne Totales
+    secteurs = [s[f"cajafiscal.resultado_{c}"] for c in
+                ("admin", "magistrados", "magisterio", "docentes_univ", "ffaa", "policia")]
+    assert all(sorted(x) == sorted(res) for x in secteurs)
+    assert secteurs[2][2025] == -1173079 and secteurs[0][2003] == 30416
+    for a in res:
+        assert abs(sum(x[a] for x in secteurs) - res[a]) <= 3, a
     for langue, montant in (("en", "2,219 billion"), ("es", "2.219 mil millones")):
         assert montant in (RACINE / "site" / langue / "retraites" / "index.qmd").read_text(encoding="utf-8")
 

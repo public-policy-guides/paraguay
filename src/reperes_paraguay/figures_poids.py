@@ -81,7 +81,7 @@ class Figure:
     colonnes: list[Colonne]
     source: dict[str, str]
     note: dict[str, str]
-    trace: str  # « barres », « panneaux », « soldes », « lignes », « paliers »
+    trace: str  # « barres », « panneaux », « soldes », « lignes », « paliers », « secteurs »
     etiquettes: dict[str, dict[str, str]] = field(default_factory=dict)
     csv: Path = CSV
     prefixe: str = "poids"  # nom des fichiers : _gen/<prefixe>-<slug>.{md,png}
@@ -221,6 +221,42 @@ FIGURES = [
                            "cajafiscal.gasto": "Expenditure", "y": "PYG billion"},
                     "es": {"cajafiscal.ingreso": "Ingresos",
                            "cajafiscal.gasto": "Gastos", "y": "Miles de millones de PYG"}},
+    ),
+    Figure(
+        slug="caja-fiscal-secteurs", volume="retraites",
+        titre={"en": "Financial result of the Caja Fiscal by sector, 2003-2025 (PYG billion)",
+               "es": "Resultado financiero de la Caja Fiscal por sector, 2003-2025 (miles de millones de PYG)"},
+        colonnes=[
+            Colonne(f"cajafiscal.resultado_{cle}", titres, facteur=1e-3)
+            for cle, titres in (
+                ("admin", {"en": "Civil administration", "es": "Administración Pública"}),
+                ("magistrados", {"en": "Judges", "es": "Magistrados Judiciales"}),
+                ("magisterio", {"en": "Teachers", "es": "Magisterio Nacional"}),
+                ("docentes_univ", {"en": "University teaching staff", "es": "Docentes Universitarios"}),
+                ("ffaa", {"en": "Armed forces", "es": "Fuerzas Armadas"}),
+                ("policia", {"en": "Police", "es": "Fuerzas Policiales"}),
+            )
+        ],
+        source={"en": "Ministry of Economy and Finance (MEF), “Situación de la Caja Fiscal”, table "
+                      "“Superávit/Déficit”, one line per sector [@mef-situacion-caja-fiscal].",
+                "es": "Ministerio de Economía y Finanzas (MEF), «Situación de la Caja Fiscal», tabla "
+                      "«Superávit/Déficit», una línea por sector [@mef-situacion-caja-fiscal]."},
+        note={"en": "revenue less expenditure of each sector, published in millions of current "
+                    "guaraníes, shown here in billions (no price adjustment); a negative value is a "
+                    "deficit. The six lines add up to the total of the page. Same scope as the totals "
+                    "shown in the presentation of this volume: the thirteenth monthly payment paid by "
+                    "the Treasury is left out at least for 2010-2019, and revenue in 2022 and 2023 "
+                    "includes non-recurring transfers for vacant posts [@mef_ifp_pgn2021, pp. 38-39; "
+                    "@mef_ifp_2024, p. 19, note 1].",
+              "es": "ingresos menos gastos de cada sector, publicados en millones de guaraníes "
+                    "corrientes, presentados aquí en miles de millones (sin ajuste por precios); un "
+                    "valor negativo es un déficit. Las seis líneas suman el total de la página. Mismo "
+                    "alcance que los totales presentados al inicio de este volumen: el 13.º haber que "
+                    "paga el Tesoro queda fuera al menos en 2010-2019, y los ingresos de 2022 y 2023 "
+                    "incluyen transferencias no permanentes por cargos vacantes "
+                    "[@mef_ifp_pgn2021, pp. 38-39; @mef_ifp_2024, p. 19, nota 1]."},
+        trace="secteurs",
+        etiquettes={"en": {"y": "PYG billion"}, "es": {"y": "Miles de millones de PYG"}},
     ),
     Figure(
         slug="pauvrete-total", volume="cadre", csv=CSV_PAUVRETE, prefixe="",
@@ -583,6 +619,18 @@ def graphique(fig: Figure, series, langue: str):
         ax.set_ylim(bottom=0)
         ax.set_ylabel(fig.etiquettes[langue]["y"])
         annees = list(range(connues[0], connues[-1] + 1))
+    elif fig.trace == "secteurs":
+        # une ligne par secteur, de part et d'autre de zéro (soldes)
+        f, ax = plt.subplots(figsize=(7, 4))
+        palette = (gris, "#7f7f7f", bleu, "#9dc3e6", orange, "#843c0c")
+        styles = ("-", ":", "-", ":", "-", "-")
+        for c, couleur, style in zip(fig.colonnes, palette, styles):
+            s = series[c.serie]
+            ax.plot(annees, [s[a] * c.facteur for a in annees], style, color=couleur, linewidth=1.8,
+                    label=c.titre[langue])
+        ax.axhline(0, color="black", linewidth=0.8)
+        ax.set_ylabel(fig.etiquettes[langue]["y"])
+        ax.legend(frameon=False, fontsize=8, loc="lower left", ncol=2)
     else:  # soldes
         e = fig.etiquettes[langue]
         civ = [series["cajafiscal.saldo_civil"][a] for a in annees]
