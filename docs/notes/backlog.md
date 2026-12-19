@@ -576,10 +576,12 @@
   - [ ] Données (reste) : lignes py-ine-lpe/lpt-urbana/rural (xlsx lu, valeurs déjà en tableau), effectifs par aire,
         py-mef-pobreza-total-ancienne-ponderation (relais) ; blocs `_gen/` restants par la même voie (pas ppg-scaffold).
   - [ ] Documentaliste : série rétropolée 1997-2021 (INE-POBREZA-SERIE-RETRO) ; rapport Gini (INE-GINI-RAPPORT) ; méthode
-        du contrefactuel (PREST-INE-CONTREF) ; IPC général/alimentaire ; −0,5/−0,7 pt vs 0,2 pt (2022) ; ~~extrême 2023~~ (fait) ;
+        du contrefactuel (PREST-INE-CONTREF) ; ~~IPC général/alimentaire~~ (29e : p. 32 « IPC de alimentos », vrai pour les lignes extrêmes seulement) ; ~~−0,5/−0,7 pt vs 0,2 pt~~
+        (29e : effet conjoint p. 12 ; poids −0,8 à −1,7, almuerzo +0,2 à +1,6, pp. 8, 10 ; série anterior 2022-2024 au tableau) ; ~~extrême 2023~~ (fait) ;
         ~~définitions brecha/severidad~~ (29e : pp. 17-19, 27 ; glossaire sourcé) ; ~~départements complets~~ (29e : Anexo
         Cuadro 3 p. 26 → `releve_pauvrete`, `data/series/pauvrete-departements.csv`, `tbl-pauvrete-departements` repliée en + es,
-        IC 95 % et CV ; somme = national ; test) ; 2017-2018 et 20,1 (2024 ancienne pondération) ;
+        IC 95 % et CV ; somme = national ; test) ; 2017-2018 (reste) ; ~~20,1 (2024)~~ (29e : V, p. 12) ; NOUVEAU : 2022 ancienne série = 25,0 (INE p. 12) contre 24,7
+        (MEF NT 001/2023) — écart non expliqué ; Tekoporã 226 000 (Cuadro 5, p. 21 ; déf. p. 28) fait ;
         reporter les deux fiches de la note dans `recherches.md`.
   - [x] Monnaie constante : aucun montant du chapitre en guaraníes constants (IPC BCP versé en 22e session : `bcp.ipc_1980` ; déflateur du PIB du cuadro 1 non versé).
         (29e session) Clos par un constat : les lignes extrêmes INE suivent exactement l'IPC alimentaire BCP de juin à juin
