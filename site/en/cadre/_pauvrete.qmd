@@ -17,14 +17,14 @@ This chapter presents the official measurement of [monetary poverty](#g-pobreza-
 Four points summarise these figures.
 
 - **16.0 % poor and 2.4 % extremely poor in 2025.** The rate of total poverty was 13.6 % in urban areas and 22.1 % in rural areas; that of extreme poverty 1.2 % and 5.5 %. The INE published these results on [27 March 2026]{.insecable} (@sec-pauvrete-niveau) [@ine_noticia_pobreza_2025; @ine_pobreza_monetaria_2025].
-- **From 24.5 % to 16.0 % between 2022 and 2025, on the only comparable series.** Total poverty fell by 8.5 points over the four years, and extreme poverty from 5.4 % to 2.4 %. Earlier years rest on another weighting of the survey and are presented apart (@sec-pauvrete-ruptures) [@ine_pobreza_monetaria_2025].
+- **From 24.5 % to 16.0 % between 2022 and 2025, on the only comparable series.** Total poverty fell by 8.5 points over the four years, and extreme poverty from 5.4 % to 2.4 %. Earlier years are presented apart, on two other series of the INE that are not joined to it: the rates published on the earlier weighting since 1997/98, and a recalculation of 2008-2021 on the revised weights (@sec-pauvrete-ruptures) [@ine_pobreza_monetaria_2025].
 - **Higher rates in the countryside and in the north.** In 2025, the rate of total poverty was 22.1 % in rural areas against 13.6 % in urban areas; by department, it ranged from 28.7 % in Concepción to 6.0 % in Asunción [@ine_noticia_pobreza_2025].
 - **19.9 % without three programmes, according to the INE.** Without [Tekoporã](#g-tekopora), [Hambre Cero](#g-hambre-cero) and the pension for older persons, total poverty would have reached 19.9 % in 2025 according to the INE, which has not published the method of this calculation in the documents used here (@sec-pauvrete-transferts) [@ine_noticia_pobreza_2025].
 
 ::: {.callout-note title="One survey, one comparable series"}
 A person is counted as poor when the [income per person](#g-ingreso-per-capita) of the household in which he or she lives — the income of all its members, net of the tax they pay — is lower than the cost of a basic consumption basket, the [poverty line](#g-linea-de-pobreza); a person is extremely poor when that income is lower than the cost of the [food basket](#g-canasta-basica-de-alimentos) alone (@sec-pauvrete-mesure) [@ine_pobreza_monetaria_2025, pp. 5-6].
 
-The figures come from a single source, the household survey of the INE. They form a comparable series only from 2022 onwards: the INE revised the weights of the survey in August 2025 and recalculated 2022-2025 on the new weights. The rates published for earlier years rest on another weighting and do not join the 2022-2025 series (@sec-pauvrete-ruptures).
+The figures come from a single source, the household survey of the INE. They form a comparable series only from 2022 onwards: the INE revised the weights of the survey in August 2025 and recalculated 2022-2025 on the new weights. It has also recalculated 2008-2021 on these weights, but that series, like the rates published earlier on another weighting, does not join the 2022-2025 series (@sec-pauvrete-ruptures).
 
 Public transfers received by households — Tekoporã, the pension for older persons, the [school lunch](#g-almuerzo-escolar) — are part of the income compared with the line. The official rates are therefore measured after these transfers [@ine_pobreza_monetaria_2025, p. 20].
 :::
@@ -65,7 +65,7 @@ The results are published for the country as a whole, for urban and rural areas 
 
 ## Poverty from 2022 to 2025: the comparable series {#sec-pauvrete-niveau}
 
-On the weights revised in 2025, which rest on the population projections derived from the 2022 census, total poverty fell from 24.5 % of the population in 2022 to 21.6 % in 2023, 19.6 % in 2024 and 16.0 % in 2025; extreme poverty from 5.4 % to 4.4 %, 3.7 % and 2.4 % (@fig-pauvrete-total; @fig-pauvrete-extreme) [@ine_pobreza_monetaria_2025, p. 17]. **Fact.** Over four years, total poverty decreased by 8.5 points and extreme poverty by 3.0 points; between 2024 and 2025 alone, total poverty fell by 3.6 points, a fall that the INE describes as significant, as it does for each fall by area [@ine_pobreza_monetaria_2025]. The INE does not attribute the decrease to a cause in the report used here. Four annual points do not make a long trend: the years before 2022 are not on the same weights (@sec-pauvrete-ruptures).
+On the weights revised in 2025, which rest on the population projections derived from the 2022 census, total poverty fell from 24.5 % of the population in 2022 to 21.6 % in 2023, 19.6 % in 2024 and 16.0 % in 2025; extreme poverty from 5.4 % to 4.4 %, 3.7 % and 2.4 % (@fig-pauvrete-total; @fig-pauvrete-extreme) [@ine_pobreza_monetaria_2025, p. 17]. **Fact.** Over four years, total poverty decreased by 8.5 points and extreme poverty by 3.0 points; between 2024 and 2025 alone, total poverty fell by 3.6 points, a fall that the INE describes as significant, as it does for each fall by area [@ine_pobreza_monetaria_2025]. The INE does not attribute the decrease to a cause in the report used here. Four annual points do not make a long trend; the years before 2022 are given in @sec-pauvrete-ruptures, on series that are not joined to this one.
 
 By area, both rates fell every year from 2022 to 2025, in towns as in the countryside (@fig-pauvrete-total; @fig-pauvrete-extreme) [@ine_pobreza_monetaria_2025, pp. 23-24].
 
@@ -135,33 +135,36 @@ The fourth break dates from August 2025. The INE then adopted revised population
 
 The INE presents this revision as the exercise of a duty laid down by its founding statute. Ley 6670/2020, which created the institute, charges it in article 13, point h), to “evaluar la calidad de sus estadísticas […], promover la investigación, el desarrollo, el perfeccionamiento y la aplicación de la metodología estadística” [@ley6670_2020, art. 13; @ine_pobreza_monetaria_2025, p. 7]. The new valuation of the school lunch was prepared with the Interinstitutional Technical Poverty Committee [@ine_pobreza_monetaria_2025, p. 7].
 
-The rates published before the 2025 revision rest on the earlier weighting, that of the 2015 projections. For 2022 to 2024, the INE recalls them in its 2025 report; for the earlier years, they are known here only through the publications of two other bodies that cite the INE: the Directorate of Economic Studies of the Ministry of Economy and Finance (MEF), in its technical notes, and the World Bank. On this earlier weighting, total poverty was 23.5 % in 2019, 26.9 % in 2020, 26.9 % in 2021 and 24.7 % in 2022 (@tbl-pauvrete-ancienne) [@banque-mondiale-poverty-equity-brief-paraguay-2023; @mef-dee-pobreza-2021; @mef-dee-pobreza-2022]. The 2020 and 2021 rates are also affected by the incomplete measurement of income in those years.
+The rates published before the 2025 revision rest on the earlier weighting, that of the 2015 projections. For 1997/98 to 2021, the INE published them in 2022 in a file that it describes as “Cuarto trimestre. Serie comparable”, joining the EPH of 1997/98-2016 and the EPHC of 2017-2021 [@ine-pobreza-1997-2021-ponderacion-anterior]; for 2022 to 2024, it recalls them in its 2025 report. Two other bodies relay the same rates: the Directorate of Economic Studies of the Ministry of Economy and Finance (MEF), in its technical notes, and the World Bank. On this earlier weighting, total poverty was 26.4 % in 2017, 24.2 % in 2018, 23.5 % in 2019, 26.9 % in 2020 and 26.9 % in 2021 (@tbl-pauvrete-ancienne) [@ine-pobreza-1997-2021-ponderacion-anterior; @banque-mondiale-poverty-equity-brief-paraguay-2023; @mef-dee-pobreza-2021]. The 2020 and 2021 rates are also affected by the incomplete measurement of income in those years.
 
-| Year | Total poverty, earlier weighting<br>(% of population) | Source relaying the INE |
-|---|---:|---|
-| 2019 | 23.5 | World Bank, April 2023 |
-| 2020 | 26.9 | World Bank, April 2023; MEF, Nota Técnica DEE 002/2022 |
-| 2021 | 26.9 | MEF, Nota Técnica DEE 002/2022; World Bank, April 2023 |
-| 2022 | 24.7 | MEF, Nota Técnica DEE 001/2023 |
-| 2022 | 25.0 | INE, 2025 report (earlier series) |
-| 2023 | 22.3 | INE, 2025 report (earlier series) |
-| 2024 | 20.1 | INE, 2025 report (earlier series) |
+| Year | INE, file of 2022<br>(series 1997/98-2021) | Relayed by the MEF or the World Bank | INE, 2025 report<br>(earlier series) |
+|---|---:|---|---:|
+| 2017 | 26.4 | | |
+| 2018 | 24.2 | | |
+| 2019 | 23.5 | 23.5 (World Bank, April 2023) | |
+| 2020 | 26.9 | 26.9 (World Bank, April 2023; MEF, Nota Técnica DEE 002/2022) | |
+| 2021 | 26.9 | 26.9 (MEF, Nota Técnica DEE 002/2022; World Bank, April 2023) | |
+| 2022 | | 24.7 (MEF, Nota Técnica DEE 001/2023) | 25.0 |
+| 2023 | | | 22.3 |
+| 2024 | | | 20.1 |
 
-: Total monetary poverty on the earlier weighting (2015 population projections), Paraguay, 2019-2024 — earlier weighting, not comparable (% of population; INE data as relayed by the MEF and the World Bank, and as recalled by the INE in 2026) {#tbl-pauvrete-ancienne .striped .controle-source}
+: Total monetary poverty on the earlier weighting (2015 population projections), Paraguay, 2017-2024 — earlier weighting, not comparable (% of population; INE, and INE data as relayed by the MEF and the World Bank) {#tbl-pauvrete-ancienne .striped .controle-source}
 
-Source: World Bank, *Poverty & Equity Brief — Paraguay*, April 2023 [@banque-mondiale-poverty-equity-brief-paraguay-2023]; Ministerio de Economía y Finanzas, Dirección de Estudios Económicos, Nota Técnica 002/2022, Gráfico 4 [@mef-dee-pobreza-2021] and Nota Técnica 001/2023 [@mef-dee-pobreza-2022]; Instituto Nacional de Estadística, 2025 report, § 2.4.3, "Serie publicada anteriormente" [@ine_pobreza_monetaria_2025, p. 12].
+Source: Instituto Nacional de Estadística, file “Principales indicadores de pobreza de la población por año de la encuesta, según área de residencia. Periodo 1997/98 - 2021” [@ine-pobreza-1997-2021-ponderacion-anterior] and 2025 report, § 2.4.3, "Serie publicada anteriormente" [@ine_pobreza_monetaria_2025, p. 12]; World Bank, *Poverty & Equity Brief — Paraguay*, April 2023 [@banque-mondiale-poverty-equity-brief-paraguay-2023]; Ministerio de Economía y Finanzas, Dirección de Estudios Económicos, Nota Técnica 002/2022, Gráfico 4 [@mef-dee-pobreza-2021] and Nota Técnica 001/2023 [@mef-dee-pobreza-2022].
 
-Note: household-survey family (INE), relayed by other bodies. Not comparable with the 2022-2025 series of @fig-pauvrete-total. Income in 2020-2021 was collected without the specific income modules. No value is given for 2017 and 2018. The earlier series of the INE also values the school lunch by the earlier method. For 2022, the INE gives 25.0 % as the rate it had published, the MEF 24.7 %; the documents used here do not explain the difference.
-
-<!-- TODO (données) verser py-mef-pobreza-total-ancienne-ponderation (2019-2021 : MEF NT 002/2022 graph. 4 et Banque mondiale avr. 2023 ; 2022 : MEF NT 001/2023), famille « relais », non fusionnée avec py-ine-pobreza-total ; puis rétablir le bloc _gen/pauvrete-ruptures-tableau-series.md (ppg-scaffold) -->
+Note: household-survey family (INE). Not comparable with the 2022-2025 series of @fig-pauvrete-total. Income in 2020-2021 was collected without the specific income modules. The earlier series of the INE also values the school lunch by the earlier method. The 2022 file stops in 2021; the full series from 1997/98 is in @fig-pauvrete-longue. For 2022, the INE gives 25.0 % as the rate it had published, the MEF 24.7 %; the documents used here do not explain the difference.
 
 The INE sets the two series side by side for 2022-2025: the earlier series gives 25.0 %, 22.3 %, 20.1 % and 15.9 %, the adjusted series 24.5 %, 21.6 %, 19.6 % and 16.0 % [@ine_pobreza_monetaria_2025, p. 12]. The gaps — 0.5, 0.7 and 0.5 points, then 0.1 point the other way in 2025 — measure the joint effect of the two adjustments year by year. They vary from one year to the next and are not a coefficient that would allow the earlier years to be carried onto the revised series, and no such joining is made in this guide.
 
-For 2017 and 2018, no rate is identified here on either weighting, and the chapter gives none. The INE has announced a series for 1997-2021 recalculated on the revised weights; this series is not identified among the sources of this chapter, so that no year before 2022 can be placed on the weights of the comparable series.
+The INE has also recalculated the years 2008 to 2021 on the weights adjusted to the 2025 revision. Its file bears the mention “Factores de ponderación ajustados a las nuevas estimaciones y proyecciones (revisión 2025)” and joins, like the earlier series, the EPH of 2008-2016 and the EPHC of 2017-2021; it does not go back beyond 2008 [@ine-pobreza-revision2025-2008-2021]. On these weights, total poverty fell from 40.5 % in 2008 to 21.0 % in 2019, rose to 26.0 % in 2020 and was 24.6 % in 2021; extreme poverty fell from 9.2 % in 2008 to 3.2 % in 2019, and was 3.9 % in 2020 and 3.2 % in 2021 (@fig-pauvrete-longue) [@ine-pobreza-revision2025-2008-2021].
 
-<!-- RECHERCHE INE-POBREZA-SERIE-RETRO : xlsx INE « Factor Revision 2025 … EPH 1997-98_2021 » (relatif et absolu), série 1997-2021 aux poids révisés (voir docs/notes/cadre-pauvrete-note.md, « Fiches de recherche ») -->
+{{< include _gen/pauvrete-longue.md >}}
 
-This section takes the place of a long-period section for the chapter. A series of poverty over 1997-2021, on the weights of the 2022-2025 series, will be presented here once the INE's recalculated file is obtained; until then, the comparable series starts in 2022.
+The recalculation moves the earlier years more than the 2025 revision moved the years 2022-2024. Year after year, total poverty on the revised weights is 2.0 to 3.5 points lower than on the earlier weighting, except in 2020 (0.8 point), whereas the gap is 0.5 to 0.7 point in 2022-2024 (@fig-pauvrete-longue). The documents used here do not explain why the gap is wider before 2022. The numbers of persons differ as well: for 2021, the recalculated file counts 1.48 million poor persons, the file of 2022 1.95 million [@ine-pobreza-revision2025-2008-2021; @ine-pobreza-1997-2021-ponderacion-anterior].
+
+The recalculated series is not joined to the 2022-2025 series, although both rest on the revised weights and their 2021 and 2022 rates are close (24.6 % and 24.5 %). Three points prevent it. The file does not say whether the school lunch is valued by the method adopted in 2025, which alone raised total poverty by 0.2 to 1.6 points in 2022-2025; nor whether its rates for 2017-2021 are those of the fourth quarter, as in the earlier series, or those of the whole year, as from 2022; and the incomes of 2020 and 2021 were collected without the income modules. The 2008-2021 recalculation is therefore read here as a series of its own: it gives the fall in poverty from 2008 to 2019 on today's weights, not a level directly comparable with that of 2022-2025.
+
+<!-- INE-POBREZA-SERIE-RETRO close (33e session) : série 2008-2021 aux poids révisés et série 1997/98-2021 à l'ancienne pondération, retrouvées par l'index CDX de Wayback (corpus/ine/pobreza, PROVENANCE). Aucune série 1997-2007 aux poids révisés repérée. -->
 
 ## Income inequality {#sec-pauvrete-inegalites}
 

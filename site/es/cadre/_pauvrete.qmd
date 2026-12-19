@@ -17,14 +17,14 @@ Este capítulo presenta la medición oficial de la [pobreza monetaria](#g-pobrez
 Cuatro puntos resumen estas cifras.
 
 - **16,0 % de pobres y 2,4 % de pobres extremos en 2025.** La tasa de pobreza total fue del 13,6 % en el área urbana y del 22,1 % en el área rural; la de pobreza extrema, del 1,2 % y del 5,5 %. El INE publicó estos resultados el [27 de marzo de 2026]{.insecable} (@sec-pauvrete-niveau) [@ine_noticia_pobreza_2025; @ine_pobreza_monetaria_2025].
-- **Del 24,5 % al 16,0 % entre 2022 y 2025, en la única serie comparable.** La pobreza total bajó 8,5 puntos en los cuatro años, y la pobreza extrema del 5,4 % al 2,4 %. Los años anteriores se basan en otra ponderación de la encuesta y se presentan por separado (@sec-pauvrete-ruptures) [@ine_pobreza_monetaria_2025].
+- **Del 24,5 % al 16,0 % entre 2022 y 2025, en la única serie comparable.** La pobreza total bajó 8,5 puntos en los cuatro años, y la pobreza extrema del 5,4 % al 2,4 %. Los años anteriores se presentan por separado, en otras dos series del INE que no se empalman con ella: las tasas publicadas con la ponderación anterior desde 1997/98 y un recálculo de 2008-2021 con los factores revisados (@sec-pauvrete-ruptures) [@ine_pobreza_monetaria_2025].
 - **Tasas más altas en el campo y en el norte.** En 2025, la tasa de pobreza total fue del 22,1 % en el área rural frente al 13,6 % en el área urbana; por departamento, iba del 28,7 % en Concepción al 6,0 % en Asunción [@ine_noticia_pobreza_2025].
 - **19,9 % sin tres programas, según el INE.** Sin [Tekoporã](#g-tekopora), [Hambre Cero](#g-hambre-cero) y la pensión para adultos mayores, la pobreza total habría alcanzado el 19,9 % en 2025 según el INE, que no ha publicado el método de este cálculo en los documentos empleados aquí (@sec-pauvrete-transferts) [@ine_noticia_pobreza_2025].
 
 ::: {.callout-note title="Una encuesta, una serie comparable"}
 Una persona se considera pobre cuando el [ingreso per cápita](#g-ingreso-per-capita) del hogar en que vive — el ingreso de todos sus miembros, neto del impuesto que pagan — es inferior al costo de una canasta básica de consumo, la [línea de pobreza](#g-linea-de-pobreza); una persona es pobre extrema cuando ese ingreso es inferior al costo de la sola [canasta básica de alimentos](#g-canasta-basica-de-alimentos) (@sec-pauvrete-mesure) [@ine_pobreza_monetaria_2025, pp. 5-6].
 
-Las cifras provienen de una sola fuente, la encuesta de hogares del INE. Forman una serie comparable solo a partir de 2022: el INE revisó los factores de expansión de la encuesta en agosto de 2025 y recalculó 2022-2025 con los nuevos factores. Las tasas publicadas para los años anteriores se basan en otra ponderación y no empalman con la serie 2022-2025 (@sec-pauvrete-ruptures).
+Las cifras provienen de una sola fuente, la encuesta de hogares del INE. Forman una serie comparable solo a partir de 2022: el INE revisó los factores de expansión de la encuesta en agosto de 2025 y recalculó 2022-2025 con los nuevos factores. Recalculó también 2008-2021 con estos factores, pero esa serie, como las tasas publicadas antes con otra ponderación, no empalma con la serie 2022-2025 (@sec-pauvrete-ruptures).
 
 Las transferencias públicas que reciben los hogares — Tekoporã, la pensión para adultos mayores, el [almuerzo escolar](#g-almuerzo-escolar) — forman parte del ingreso que se compara con la línea. Las tasas oficiales se miden, por lo tanto, después de estas transferencias [@ine_pobreza_monetaria_2025, p. 20].
 :::
@@ -65,7 +65,7 @@ Los resultados se publican para el total del país, para las áreas urbana y rur
 
 ## La pobreza de 2022 a 2025: la serie comparable {#sec-pauvrete-niveau}
 
-Con los factores de expansión revisados en 2025, que se basan en las proyecciones de población derivadas del censo de 2022, la pobreza total bajó del 24,5 % de la población en 2022 al 21,6 % en 2023, al 19,6 % en 2024 y al 16,0 % en 2025; la pobreza extrema, del 5,4 % al 4,4 %, 3,7 % y 2,4 % (@fig-pauvrete-total; @fig-pauvrete-extreme) [@ine_pobreza_monetaria_2025, p. 17]. **Hecho.** En cuatro años, la pobreza total disminuyó 8,5 puntos y la pobreza extrema 3,0 puntos; solo entre 2024 y 2025, la pobreza total bajó 3,6 puntos, una caída que el INE califica de significativa, como lo hace con cada caída por área [@ine_pobreza_monetaria_2025]. El INE no atribuye la disminución a una causa en el informe empleado aquí. Cuatro puntos anuales no constituyen una tendencia larga: los años anteriores a 2022 no tienen los mismos factores de expansión (@sec-pauvrete-ruptures).
+Con los factores de expansión revisados en 2025, que se basan en las proyecciones de población derivadas del censo de 2022, la pobreza total bajó del 24,5 % de la población en 2022 al 21,6 % en 2023, al 19,6 % en 2024 y al 16,0 % en 2025; la pobreza extrema, del 5,4 % al 4,4 %, 3,7 % y 2,4 % (@fig-pauvrete-total; @fig-pauvrete-extreme) [@ine_pobreza_monetaria_2025, p. 17]. **Hecho.** En cuatro años, la pobreza total disminuyó 8,5 puntos y la pobreza extrema 3,0 puntos; solo entre 2024 y 2025, la pobreza total bajó 3,6 puntos, una caída que el INE califica de significativa, como lo hace con cada caída por área [@ine_pobreza_monetaria_2025]. El INE no atribuye la disminución a una causa en el informe empleado aquí. Cuatro puntos anuales no constituyen una tendencia larga; los años anteriores a 2022 se dan en @sec-pauvrete-ruptures, en series que no se empalman con esta.
 
 Por área, ambas tasas bajaron cada año de 2022 a 2025, tanto en las zonas urbanas como en las rurales (@fig-pauvrete-total; @fig-pauvrete-extreme) [@ine_pobreza_monetaria_2025, pp. 23-24].
 
@@ -135,33 +135,36 @@ La cuarta ruptura data de agosto de 2025. El INE adoptó entonces proyecciones d
 
 El INE presenta esta revisión como el ejercicio de una función que le asigna su ley de creación. La Ley 6670/2020 le encomienda, en el artículo 13, inciso h), «evaluar la calidad de sus estadísticas […], promover la investigación, el desarrollo, el perfeccionamiento y la aplicación de la metodología estadística» [@ley6670_2020, art. 13; @ine_pobreza_monetaria_2025, p. 7]. La nueva valoración del almuerzo escolar se preparó con el Comité Técnico Interinstitucional de Pobreza [@ine_pobreza_monetaria_2025, p. 7].
 
-Las tasas publicadas antes de la revisión de 2025 se basan en la ponderación anterior, la de las proyecciones de 2015. Para 2022 a 2024, el INE las recuerda en su informe 2025; para los años anteriores, aquí se conocen solo a través de las publicaciones de otros dos organismos que citan al INE: la Dirección de Estudios Económicos del Ministerio de Economía y Finanzas (MEF), en sus notas técnicas, y el Banco Mundial. Con esta ponderación anterior, la pobreza total fue del 23,5 % en 2019, del 26,9 % en 2020, del 26,9 % en 2021 y del 24,7 % en 2022 (@tbl-pauvrete-ancienne) [@banque-mondiale-poverty-equity-brief-paraguay-2023; @mef-dee-pobreza-2021; @mef-dee-pobreza-2022]. Las tasas de 2020 y 2021 están además afectadas por la medición incompleta del ingreso en esos años.
+Las tasas publicadas antes de la revisión de 2025 se basan en la ponderación anterior, la de las proyecciones de 2015. Para 1997/98 a 2021, el INE las publicó en 2022 en un archivo que describe como «Cuarto trimestre. Serie comparable», que enlaza la EPH de 1997/98-2016 y la EPHC de 2017-2021 [@ine-pobreza-1997-2021-ponderacion-anterior]; para 2022 a 2024, las recuerda en su informe 2025. Otros dos organismos difunden las mismas tasas: la Dirección de Estudios Económicos del Ministerio de Economía y Finanzas (MEF), en sus notas técnicas, y el Banco Mundial. Con esta ponderación anterior, la pobreza total fue del 26,4 % en 2017, del 24,2 % en 2018, del 23,5 % en 2019, del 26,9 % en 2020 y del 26,9 % en 2021 (@tbl-pauvrete-ancienne) [@ine-pobreza-1997-2021-ponderacion-anterior; @banque-mondiale-poverty-equity-brief-paraguay-2023; @mef-dee-pobreza-2021]. Las tasas de 2020 y 2021 están además afectadas por la medición incompleta del ingreso en esos años.
 
-| Año | Pobreza total, ponderación anterior<br>(% de la población) | Fuente que difunde al INE |
-|---|---:|---|
-| 2019 | 23,5 | Banco Mundial, abril de 2023 |
-| 2020 | 26,9 | Banco Mundial, abril de 2023; MEF, Nota Técnica DEE 002/2022 |
-| 2021 | 26,9 | MEF, Nota Técnica DEE 002/2022; Banco Mundial, abril de 2023 |
-| 2022 | 24,7 | MEF, Nota Técnica DEE 001/2023 |
-| 2022 | 25,0 | INE, informe 2025 (serie anterior) |
-| 2023 | 22,3 | INE, informe 2025 (serie anterior) |
-| 2024 | 20,1 | INE, informe 2025 (serie anterior) |
+| Año | INE, archivo de 2022<br>(serie 1997/98-2021) | Difundida por el MEF o el Banco Mundial | INE, informe 2025<br>(serie anterior) |
+|---|---:|---|---:|
+| 2017 | 26,4 | | |
+| 2018 | 24,2 | | |
+| 2019 | 23,5 | 23,5 (Banco Mundial, abril de 2023) | |
+| 2020 | 26,9 | 26,9 (Banco Mundial, abril de 2023; MEF, Nota Técnica DEE 002/2022) | |
+| 2021 | 26,9 | 26,9 (MEF, Nota Técnica DEE 002/2022; Banco Mundial, abril de 2023) | |
+| 2022 | | 24,7 (MEF, Nota Técnica DEE 001/2023) | 25,0 |
+| 2023 | | | 22,3 |
+| 2024 | | | 20,1 |
 
-: Pobreza monetaria total con la ponderación anterior (proyecciones de población de 2015), Paraguay, 2019-2024 — ponderación anterior, no comparable (% de la población; datos del INE difundidos por el MEF y el Banco Mundial, y recordados por el INE en 2026) {#tbl-pauvrete-ancienne .striped .controle-source}
+: Pobreza monetaria total con la ponderación anterior (proyecciones de población de 2015), Paraguay, 2017-2024 — ponderación anterior, no comparable (% de la población; INE, y datos del INE difundidos por el MEF y el Banco Mundial) {#tbl-pauvrete-ancienne .striped .controle-source}
 
-Fuente: Banco Mundial, *Poverty & Equity Brief — Paraguay*, abril de 2023 [@banque-mondiale-poverty-equity-brief-paraguay-2023]; Ministerio de Economía y Finanzas, Dirección de Estudios Económicos, Nota Técnica 002/2022, Gráfico 4 [@mef-dee-pobreza-2021] y Nota Técnica 001/2023 [@mef-dee-pobreza-2022]; Instituto Nacional de Estadística, informe 2025, § 2.4.3, «Serie publicada anteriormente» [@ine_pobreza_monetaria_2025, p. 12].
+Fuente: Instituto Nacional de Estadística, archivo «Principales indicadores de pobreza de la población por año de la encuesta, según área de residencia. Periodo 1997/98 - 2021» [@ine-pobreza-1997-2021-ponderacion-anterior] e informe 2025, § 2.4.3, «Serie publicada anteriormente» [@ine_pobreza_monetaria_2025, p. 12]; Banco Mundial, *Poverty & Equity Brief — Paraguay*, abril de 2023 [@banque-mondiale-poverty-equity-brief-paraguay-2023]; Ministerio de Economía y Finanzas, Dirección de Estudios Económicos, Nota Técnica 002/2022, Gráfico 4 [@mef-dee-pobreza-2021] y Nota Técnica 001/2023 [@mef-dee-pobreza-2022].
 
-Nota: familia de las encuestas de hogares (INE), difundida por otros organismos. No comparable con la serie 2022-2025 de @fig-pauvrete-total. El ingreso de 2020-2021 se relevó sin los módulos específicos de ingresos. No se da ningún valor para 2017 y 2018. La serie anterior del INE valora también el almuerzo escolar con el método anterior. Para 2022, el INE da el 25,0 % como tasa que había publicado, el MEF el 24,7 %; los documentos empleados aquí no explican la diferencia.
-
-<!-- TODO (données) verser py-mef-pobreza-total-ancienne-ponderation (2019-2021 : MEF NT 002/2022 graph. 4 et Banque mondiale avr. 2023 ; 2022 : MEF NT 001/2023), famille « relais », non fusionnée avec py-ine-pobreza-total ; puis rétablir le bloc _gen/pauvrete-ruptures-tableau-series.md (ppg-scaffold) -->
+Nota: familia de las encuestas de hogares (INE). No comparable con la serie 2022-2025 de @fig-pauvrete-total. El ingreso de 2020-2021 se relevó sin los módulos específicos de ingresos. La serie anterior del INE valora también el almuerzo escolar con el método anterior. El archivo de 2022 termina en 2021; la serie completa desde 1997/98 está en @fig-pauvrete-longue. Para 2022, el INE da el 25,0 % como tasa que había publicado, el MEF el 24,7 %; los documentos empleados aquí no explican la diferencia.
 
 El INE presenta las dos series lado a lado para 2022-2025: la serie anterior da el 25,0 %, el 22,3 %, el 20,1 % y el 15,9 %, la serie ajustada el 24,5 %, el 21,6 %, el 19,6 % y el 16,0 % [@ine_pobreza_monetaria_2025, p. 12]. Las diferencias — 0,5, 0,7 y 0,5 puntos, luego 0,1 punto en sentido contrario en 2025 — miden el efecto conjunto de ambos ajustes año por año. Varían de un año a otro y no son un coeficiente que permita trasladar los años anteriores a la serie revisada, y esta guía no realiza ningún empalme de ese tipo.
 
-Para 2017 y 2018, no se identifica aquí ninguna tasa en ninguna de las dos ponderaciones, y el capítulo no da ninguna. El INE ha anunciado una serie 1997-2021 recalculada con los factores de expansión revisados; esta serie no se identifica entre las fuentes de este capítulo, de modo que ningún año anterior a 2022 puede situarse en la ponderación de la serie comparable.
+El INE recalculó también los años 2008 a 2021 con los factores de ponderación ajustados a la revisión 2025. Su archivo lleva la mención «Factores de ponderación ajustados a las nuevas estimaciones y proyecciones (revisión 2025)» y enlaza, como la serie anterior, la EPH de 2008-2016 y la EPHC de 2017-2021; no se remonta más allá de 2008 [@ine-pobreza-revision2025-2008-2021]. Con estos factores, la pobreza total bajó del 40,5 % en 2008 al 21,0 % en 2019, subió al 26,0 % en 2020 y fue del 24,6 % en 2021; la pobreza extrema bajó del 9,2 % en 2008 al 3,2 % en 2019, y fue del 3,9 % en 2020 y del 3,2 % en 2021 (@fig-pauvrete-longue) [@ine-pobreza-revision2025-2008-2021].
 
-<!-- RECHERCHE INE-POBREZA-SERIE-RETRO : xlsx INE « Factor Revision 2025 … EPH 1997-98_2021 » (relatif et absolu), série 1997-2021 aux poids révisés (voir docs/notes/cadre-pauvrete-note.md, « Fiches de recherche ») -->
+{{< include _gen/pauvrete-longue.md >}}
 
-Esta sección ocupa el lugar de una sección de largo plazo para el capítulo. Una serie de la pobreza 1997-2021, con la ponderación de la serie 2022-2025, se presentará aquí una vez obtenido el archivo recalculado del INE; mientras tanto, la serie comparable comienza en 2022.
+El recálculo mueve los años anteriores más de lo que la revisión de 2025 movió los años 2022-2024. Año tras año, la pobreza total con los factores revisados es de 2,0 a 3,5 puntos más baja que con la ponderación anterior, salvo en 2020 (0,8 punto), mientras que la diferencia es de 0,5 a 0,7 punto en 2022-2024 (@fig-pauvrete-longue). Los documentos empleados aquí no explican por qué la diferencia es mayor antes de 2022. El número de personas también difiere: para 2021, el archivo recalculado cuenta 1,48 millones de personas pobres, el archivo de 2022 1,95 millones [@ine-pobreza-revision2025-2008-2021; @ine-pobreza-1997-2021-ponderacion-anterior].
+
+La serie recalculada no se empalma con la serie 2022-2025, aunque ambas descansan sobre los factores revisados y sus tasas de 2021 y 2022 son cercanas (24,6 % y 24,5 %). Tres puntos lo impiden. El archivo no indica si el almuerzo escolar se valora con el método adoptado en 2025, que por sí solo aumentó la pobreza total de 0,2 a 1,6 puntos en 2022-2025; ni si sus tasas de 2017-2021 son las del cuarto trimestre, como en la serie anterior, o las del año entero, como a partir de 2022; y los ingresos de 2020 y 2021 se relevaron sin los módulos de ingresos. El recálculo 2008-2021 se lee pues aquí como una serie propia: da la disminución de la pobreza de 2008 a 2019 con los factores de hoy, no un nivel directamente comparable con el de 2022-2025.
+
+<!-- INE-POBREZA-SERIE-RETRO close (33e session) : série 2008-2021 aux poids révisés et série 1997/98-2021 à l'ancienne pondération, retrouvées par l'index CDX de Wayback (corpus/ine/pobreza, PROVENANCE). Aucune série 1997-2007 aux poids révisés repérée. -->
 
 ## Desigualdad de ingresos {#sec-pauvrete-inegalites}
 

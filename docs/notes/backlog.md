@@ -571,11 +571,14 @@
       MÉTHODE NOUVELLE : l'INE (injoignable en direct) est largement archivé dans Wayback ; index CDX :
       `curl "http://web.archive.org/cdx/search/cdx?url=ine.gov.py/assets/documento/&matchType=prefix&output=txt&limit=30000&collapse=urlkey&fl=timestamp,original,statuscode"`
       puis `https://web.archive.org/web/<ts>id_/<url>` (6 553 documents).
-      RESTE : (a) **série de pauvreté 2008-2021 aux pondérations révisées** (xlsx INE « Factor Revisión 2025 … EPH
-      2008-2021 », relatif + absolu, versés dans corpus/ine/pobreza/, PROVENANCE) : relevé (releve_pauvrete_ine),
-      figure longue période, réécriture de sec-pauvrete-ruptures (§ « For 2017 and 2018, no rate… », fiche
-      INE-POBREZA-SERIE-RETRO close) ; vérifier si le almuerzo 2025 y est appliqué (rien dans le fichier) ; le
-      fichier couvre 2008-2021, pas 1997 ; (b) autres pièces INE de l'index : Pobreza_dpto 1997-2020, informalité par
+      RESTE : ~~(a) série de pauvreté 2008-2021 aux pondérations révisées~~ (FAIT en 33e : ine2008.* et, en plus,
+      série INE à l'ancienne pondération 1997/98-2021 « Cuarto trimestre. Serie comparable » (ine1997.*, xls
+      Wayback 20220721, corpus/ine/pobreza/pobreza-ponderacion-anterior-1997-2021.xls) ; fig-pauvrete-longue (3 séries
+      non raccordées) ; tbl-pauvrete-ancienne refaite avec la colonne INE (2017-2018 désormais connus : 26,4 / 24,2) ;
+      sec-pauvrete-ruptures réécrite ; clés ine-pobreza-revision2025-2008-2021, ine-pobreza-1997-2021-ponderacion-anterior ;
+      test_pauvrete_longue_periode. RESTE de (a) : almuerzo 2025 appliqué ou non au recalcul ? annuel ou T4 pour
+      2017-2021 ? écart 2,0-3,5 pts (0,8 en 2020) entre pondérations avant 2022 contre 0,5-0,7 après, non expliqué ;
+      les mêmes fichiers « Factor Revisión 2025 » existent-ils par département, brecha, severidad ? (index CDX)) ; (b) autres pièces INE de l'index : Pobreza_dpto 1997-2020, informalité par
       catégorie/âge 2012-2022, ocupados informales según pobreza 2017-2022, Pobreza 60 y más 2016-2020 ; (c) minima
       d'heures du questionnaire (1 h / 7 h agricole / 15 h aide familial) à vérifier sur une édition INE ;
       (d) Tabla 10 IFP 2025 (actifs « líquidos » des caisses, IPS 4 626 Mm PYG) non reprise (pas les réserves).
@@ -630,7 +633,7 @@
         `csv`, `prefixe`, tracé « lignes ») et incluses en + es ; extrême 2023 (4,4) confirmé sur tableau (p. 23).
   - [ ] Données (reste) : lignes py-ine-lpe/lpt-urbana/rural (xlsx lu, valeurs déjà en tableau), effectifs par aire,
         py-mef-pobreza-total-ancienne-ponderation (relais) ; blocs `_gen/` restants par la même voie (pas ppg-scaffold).
-  - [ ] Documentaliste : série rétropolée 1997-2021 (INE-POBREZA-SERIE-RETRO) ; ~~rapport Gini (INE-GINI-RAPPORT)~~ (30e : díptico INE doc. 312, copie Common Crawl TRONQUÉE à 5 Mio mais page des tableaux lisible → `releve_inegalites`, `data/series/inegalites.csv` (304 valeurs), `fig-pauvrete-inegalites` (petits multiples, tracé `grille` de figures_poids, onglet Données) + `tbl-pauvrete-inegalites-departements` (coupe 2025, repliée) en + es, glossaire DLM et P90/P10, test ; RESTE : copie entière du PDF quand ine.gov.py répondra, et relance du relevé) ; ~~méthode EIGCV / Ley 6670 art. 13 h~~ (30e : faits, clés `ine_eigcv_2011_metodologia`, `ley6670_2020`) ; méthode
+  - [ ] Documentaliste : ~~série rétropolée 1997-2021 (INE-POBREZA-SERIE-RETRO)~~ (33e : 2008-2021 aux poids révisés + 1997/98-2021 ancienne pondération, intégrées) ; ~~rapport Gini (INE-GINI-RAPPORT)~~ (30e : díptico INE doc. 312, copie Common Crawl TRONQUÉE à 5 Mio mais page des tableaux lisible → `releve_inegalites`, `data/series/inegalites.csv` (304 valeurs), `fig-pauvrete-inegalites` (petits multiples, tracé `grille` de figures_poids, onglet Données) + `tbl-pauvrete-inegalites-departements` (coupe 2025, repliée) en + es, glossaire DLM et P90/P10, test ; RESTE : copie entière du PDF quand ine.gov.py répondra, et relance du relevé) ; ~~méthode EIGCV / Ley 6670 art. 13 h~~ (30e : faits, clés `ine_eigcv_2011_metodologia`, `ley6670_2020`) ; méthode
         du contrefactuel (PREST-INE-CONTREF ; ~~contrefactuel MEF NT 001/2023~~ fait en 30e : graph. 6-7 p. 3 lus par coordonnées, `tbl-pauvrete-contrefactuel-mef` en + es, test ; 2,1 du texte vs 2,2 des valeurs arrondies signalé) ; ~~IPC général/alimentaire~~ (29e : p. 32 « IPC de alimentos », vrai pour les lignes extrêmes seulement) ; ~~−0,5/−0,7 pt vs 0,2 pt~~
         (29e : effet conjoint p. 12 ; poids −0,8 à −1,7, almuerzo +0,2 à +1,6, pp. 8, 10 ; série anterior 2022-2024 au tableau) ; ~~extrême 2023~~ (fait) ;
         ~~définitions brecha/severidad~~ (29e : pp. 17-19, 27 ; glossaire sourcé) ; ~~départements complets~~ (29e : Anexo

@@ -525,3 +525,29 @@ def test_pauvrete_ine_et_macro_donnees():
     for a in s["ifp.iva"]:  # même PIB que la série MEFP : % DNIT = montant DNIT / PIB de l'Anexo
         assert round(s["ifp.iva"][a] / s["pib.nominal"][a] * 100, 1) == s["ifp.iva_pib"][a], a
     assert s["bess.ratio_ips"][2024] == 8.86 and s["bess.ratio_fiscal"][2020] == 3.2  # BESS 2025, cuadro 69
+
+
+def test_pauvrete_longue_periode():
+    """Séries INE 2008-2021 (poids révisés 2025) et 1997/98-2021 (pondération antérieure) : contrôles comptables,
+    recoupement avec les relais (MEF, Banque mondiale) de tbl-pauvrete-ancienne, valeurs citées dans la prose."""
+    s = fp.lire_series(RACINE / fp.CSV_PAUVRETE_INE)
+    for a in range(2008, 2022):  # poids révisés : urbain + rural = pays ; extrêmes + non extrêmes = pauvres
+        for cle in ("poblacion", "pobres", "extremos"):
+            assert s[f"ine2008.{cle}_urbana"][a] + s[f"ine2008.{cle}_rural"][a] == s[f"ine2008.{cle}_total"][a], (cle, a)
+        for aire in ("total", "urbana", "rural"):
+            assert s[f"ine2008.extremos_{aire}"][a] + s[f"ine2008.no_extremos_{aire}"][a] == s[f"ine2008.pobres_{aire}"][a]
+            pct = s[f"ine2008.pobres_{aire}"][a] / s[f"ine2008.poblacion_{aire}"][a] * 100
+            assert abs(pct - s[f"ine2008.pobres_pct_{aire}"][a]) < 0.001, (aire, a)
+    for a in s["ine1997.pobres_total"]:  # pondération antérieure : urbain + rural = pays (personnes)
+        for cle in ("pobres", "extremos"):
+            assert s[f"ine1997.{cle}_urbana"][a] + s[f"ine1997.{cle}_rural"][a] == s[f"ine1997.{cle}_total"][a], (cle, a)
+    anc = {a: round(s["ine1997.pobres_pct_total"][a], 1) for a in range(2017, 2022)}
+    assert anc == {2017: 26.4, 2018: 24.2, 2019: 23.5, 2020: 26.9, 2021: 26.9}  # = relais MEF / Banque mondiale
+    rev = {a: round(s["ine2008.pobres_pct_total"][a], 1) for a in (2008, 2019, 2020, 2021)}
+    assert rev == {2008: 40.5, 2019: 21.0, 2020: 26.0, 2021: 24.6}
+    ecarts = {a: s["ine1997.pobres_pct_total"][a] - s["ine2008.pobres_pct_total"][a] for a in range(2008, 2022)}
+    assert all(2.0 <= round(e, 1) <= 3.5 for a, e in ecarts.items() if a != 2020) and round(ecarts[2020], 1) == 0.8
+    assert round(s["ine2008.pobres_total"][2021] / 1e6, 2) == 1.48 and round(s["ine1997.pobres_total"][2021] / 1e6, 2) == 1.95
+    for langue in ("en", "es"):
+        texte = (RACINE / f"site/{langue}/cadre/_pauvrete.qmd").read_text(encoding="utf-8")
+        assert "{{< include _gen/pauvrete-longue.md >}}" in texte and "INE-POBREZA-SERIE-RETRO close" in texte

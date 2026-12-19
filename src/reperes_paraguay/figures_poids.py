@@ -62,6 +62,8 @@ def lire_series(chemin: Path) -> dict[str, dict]:
 def series_figure(fig: "Figure", racine: Path) -> dict[str, dict]:
     """Séries de la figure ; si `prix_de`, montants × IPC(prix_de) / IPC(année) — valeurs calculées."""
     series = lire_series(racine / fig.csv)
+    for autre in fig.autres_csv:
+        series.update(lire_series(racine / autre))
     for nom, fonction in fig.derivees:
         series[nom] = fonction(series)
     if fig.prix_de is None:
@@ -115,6 +117,7 @@ class Figure:
     panneaux: tuple = ()  # « grille » : ({langue: titre}, (série, …)) par panneau ; légende = etiquettes
     donnees: list[Colonne] = field(default_factory=list)  # colonnes de l'onglet Données seulement (non tracées)
     derivees: tuple = ()  # (nom, fonction(séries) → {année: valeur}) : séries CALCULÉES ici (parts, prix constants)
+    autres_csv: tuple[Path, ...] = ()  # CSV lus en plus de `csv` (séries de deux relevés dans une même figure)
 
     @property
     def nom(self) -> str:
@@ -298,8 +301,8 @@ FIGURES = [
         ],
         source={"en": 'Instituto Nacional de Estadística (INE), *Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025*, Anexo 1, cuadro 1 [@ine_pobreza_monetaria_2025, pp. 23-24].',
                 "es": 'Instituto Nacional de Estadística (INE), *Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025*, Anexo 1, cuadro 1 [@ine_pobreza_monetaria_2025, pp. 23-24].'},
-        note={"en": 'household-survey family (INE, EPHC, annual); share of the population living in households whose income per person is below the total (which includes the extremely poor) line, on the weights revised in 2025. Excluding Boquerón and Alto Paraguay, indigenous communities and collective dwellings. Estimates rounded to one decimal, as published; the rates published for years before 2022 are not on these weights and are not joined to this series.',
-              "es": 'familia de las encuestas de hogares (INE, EPHC, anual); proporción de la población que vive en hogares cuyo ingreso per cápita es inferior a la línea de pobreza total (que incluye a los pobres extremos), con los factores de expansión revisados en 2025. Excluidos Boquerón y Alto Paraguay, las comunidades indígenas y las viviendas colectivas. Estimaciones redondeadas a un decimal, como se publican; las tasas publicadas para los años anteriores a 2022 no tienen estos factores y no se empalman con esta serie.'},
+        note={"en": 'household-survey family (INE, EPHC, annual); share of the population living in households whose income per person is below the total (which includes the extremely poor) line, on the weights revised in 2025. Excluding Boquerón and Alto Paraguay, indigenous communities and collective dwellings. Estimates rounded to one decimal, as published; the rates for years before 2022, on the earlier weighting or recalculated for 2008-2021 (@fig-pauvrete-longue), are not joined to this series.',
+              "es": 'familia de las encuestas de hogares (INE, EPHC, anual); proporción de la población que vive en hogares cuyo ingreso per cápita es inferior a la línea de pobreza total (que incluye a los pobres extremos), con los factores de expansión revisados en 2025. Excluidos Boquerón y Alto Paraguay, las comunidades indígenas y las viviendas colectivas. Estimaciones redondeadas a un decimal, como se publican; las tasas de los años anteriores a 2022, con la ponderación anterior o recalculadas para 2008-2021 (@fig-pauvrete-longue), no se empalman con esta serie.'},
         trace="lignes",
         etiquettes={"en": {"pobreza.total": "Country", "pobreza.total_urbana": "Urban",
                            "pobreza.total_rural": "Rural", "y": "% of population"},
@@ -317,13 +320,41 @@ FIGURES = [
         ],
         source={"en": 'Instituto Nacional de Estadística (INE), *Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025*, Anexo 1, cuadro 1 [@ine_pobreza_monetaria_2025, pp. 23-24].',
                 "es": 'Instituto Nacional de Estadística (INE), *Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025*, Anexo 1, cuadro 1 [@ine_pobreza_monetaria_2025, pp. 23-24].'},
-        note={"en": 'household-survey family (INE, EPHC, annual); share of the population living in households whose income per person is below the extreme line, on the weights revised in 2025. Excluding Boquerón and Alto Paraguay, indigenous communities and collective dwellings. Estimates rounded to one decimal, as published; the rates published for years before 2022 are not on these weights and are not joined to this series.',
-              "es": 'familia de las encuestas de hogares (INE, EPHC, anual); proporción de la población que vive en hogares cuyo ingreso per cápita es inferior a la línea de pobreza extrema, con los factores de expansión revisados en 2025. Excluidos Boquerón y Alto Paraguay, las comunidades indígenas y las viviendas colectivas. Estimaciones redondeadas a un decimal, como se publican; las tasas publicadas para los años anteriores a 2022 no tienen estos factores y no se empalman con esta serie.'},
+        note={"en": 'household-survey family (INE, EPHC, annual); share of the population living in households whose income per person is below the extreme line, on the weights revised in 2025. Excluding Boquerón and Alto Paraguay, indigenous communities and collective dwellings. Estimates rounded to one decimal, as published; the rates for years before 2022, on the earlier weighting or recalculated for 2008-2021 (@fig-pauvrete-longue), are not joined to this series.',
+              "es": 'familia de las encuestas de hogares (INE, EPHC, anual); proporción de la población que vive en hogares cuyo ingreso per cápita es inferior a la línea de pobreza extrema, con los factores de expansión revisados en 2025. Excluidos Boquerón y Alto Paraguay, las comunidades indígenas y las viviendas colectivas. Estimaciones redondeadas a un decimal, como se publican; las tasas de los años anteriores a 2022, con la ponderación anterior o recalculadas para 2008-2021 (@fig-pauvrete-longue), no se empalman con esta serie.'},
         trace="lignes",
         etiquettes={"en": {"pobreza.extrema": "Country", "pobreza.extrema_urbana": "Urban",
                            "pobreza.extrema_rural": "Rural", "y": "% of population"},
                     "es": {"pobreza.extrema": "Total país", "pobreza.extrema_urbana": "Urbana",
                            "pobreza.extrema_rural": "Rural", "y": "% de la población"}},
+    ),
+    Figure(
+        slug="pauvrete-longue", volume="cadre", csv=CSV_PAUVRETE_INE, prefixe="", autres_csv=(CSV_PAUVRETE,),
+        titre={"en": "Total monetary poverty, Paraguay, 1997-2025: three INE series, not joined (% of population)",
+               "es": "Pobreza monetaria total, Paraguay, 1997-2025: tres series del INE, no empalmadas (% de la población)"},
+        colonnes=[
+            Colonne("ine1997.pobres_pct_total", {"en": "Earlier weighting, 1997/98-2021 (%)", "es": "Ponderación anterior, 1997/98-2021 (%)"}, 1),
+            Colonne("ine2008.pobres_pct_total", {"en": "2025 weighting, recalculation 2008-2021 (%)", "es": "Ponderación 2025, recálculo 2008-2021 (%)"}, 1),
+            Colonne("pobreza.total", {"en": "2025 weighting, annual series 2022-2025 (%)", "es": "Ponderación 2025, serie anual 2022-2025 (%)"}, 1),
+        ],
+        donnees=[
+            Colonne("ine1997.extremos_pct_total", {"en": "Extreme poverty, earlier weighting (%)", "es": "Pobreza extrema, ponderación anterior (%)"}, 1),
+            Colonne("ine2008.extremos_pct_total", {"en": "Extreme poverty, recalculation 2008-2021 (%)", "es": "Pobreza extrema, recálculo 2008-2021 (%)"}, 1),
+            Colonne("pobreza.extrema", {"en": "Extreme poverty, 2022-2025 (%)", "es": "Pobreza extrema, 2022-2025 (%)"}, 1),
+            Colonne("ine2008.pobres_pct_urbana", {"en": "Total poverty, urban, recalculation (%)", "es": "Pobreza total, urbana, recálculo (%)"}, 1),
+            Colonne("ine2008.pobres_pct_rural", {"en": "Total poverty, rural, recalculation (%)", "es": "Pobreza total, rural, recálculo (%)"}, 1),
+            Colonne("ine1997.pobres_total", {"en": "Poor persons, earlier weighting", "es": "Personas pobres, ponderación anterior"}),
+            Colonne("ine2008.pobres_total", {"en": "Poor persons, recalculation", "es": "Personas pobres, recálculo"}),
+        ],
+        source={"en": "Instituto Nacional de Estadística (INE), file “Principales indicadores de pobreza de la población por año de la encuesta, según área de residencia. Periodo 1997/98 - 2021” (2022) [@ine-pobreza-1997-2021-ponderacion-anterior]; files “Factor Revisión 2025_Incidencia relativa [and absoluta] de pobreza extrema, pobreza no extrema, pobre y no pobre_py_EPH 2008-2021” [@ine-pobreza-revision2025-2008-2021]; *Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025*, Anexo 1, cuadro 1 [@ine_pobreza_monetaria_2025, pp. 23-24].",
+                "es": "Instituto Nacional de Estadística (INE), archivo «Principales indicadores de pobreza de la población por año de la encuesta, según área de residencia. Periodo 1997/98 - 2021» (2022) [@ine-pobreza-1997-2021-ponderacion-anterior]; archivos «Factor Revisión 2025_Incidencia relativa [y absoluta] de pobreza extrema, pobreza no extrema, pobre y no pobre_py_EPH 2008-2021» [@ine-pobreza-revision2025-2008-2021]; *Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025*, Anexo 1, cuadro 1 [@ine_pobreza_monetaria_2025, pp. 23-24]."},
+        note={"en": "household-survey family (INE); same 2011/2012 lines throughout. Grey: the series published in 2022 on the earlier weighting (“Cuarto trimestre. Serie comparable”; EPH 1997/98-2016, EPHC 2017-2021); the 1997/98 and 2000/01 surveys are placed at 1997 and 2000. Blue: the 2008-2021 series recalculated by the INE on the weights adjusted to the 2025 revision; the file does not say whether the school lunch is valued by the 2025 method. Orange: the annual 2022-2025 series of the 2025 report. The lines are not joined. Income in 2020-2021 was collected without the specific income modules. Excluding Boquerón and Alto Paraguay, indigenous communities and collective dwellings. Values of the files rounded here to one decimal; extreme poverty, urban and rural rates and numbers of persons in the Data tab.",
+              "es": "familia de las encuestas de hogares (INE); las mismas líneas de 2011/2012 en todo el periodo. Gris: la serie publicada en 2022 con la ponderación anterior («Cuarto trimestre. Serie comparable»; EPH 1997/98-2016, EPHC 2017-2021); las encuestas 1997/98 y 2000/01 se sitúan en 1997 y 2000. Azul: la serie 2008-2021 recalculada por el INE con los factores de ponderación ajustados a la revisión 2025; el archivo no indica si el almuerzo escolar se valora con el método de 2025. Naranja: la serie anual 2022-2025 del informe 2025. Las líneas no se empalman. En 2020-2021 los ingresos se relevaron sin los módulos específicos de ingresos. Excluidos Boquerón y Alto Paraguay, las comunidades indígenas y las viviendas colectivas. Valores de los archivos redondeados aquí a un decimal; pobreza extrema, tasas urbana y rural y número de personas en la pestaña de datos."},
+        trace="lignes",
+        etiquettes={"en": {"ine1997.pobres_pct_total": "Earlier weighting (published 2022)", "ine2008.pobres_pct_total": "2025 weighting, recalculated 2008-2021",
+                           "pobreza.total": "2025 weighting, 2022-2025", "y": "% of population"},
+                    "es": {"ine1997.pobres_pct_total": "Ponderación anterior (publicada en 2022)", "ine2008.pobres_pct_total": "Ponderación 2025, recálculo 2008-2021",
+                           "pobreza.total": "Ponderación 2025, 2022-2025", "y": "% de la población"}},
     ),
     Figure(
         slug="pauvrete-lignes", volume="cadre", csv=CSV_PAUVRETE_INE, prefixe="",

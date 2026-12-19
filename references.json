@@ -2334,5 +2334,55 @@
   },
   "language": "es",
   "note": "PDF de 14 p. (anexo: principales resultados, pp. 9-14). Copia del corpus (nota-prensa-cna-cab-2014-2018-05-29.pdf, descargada de bcp.gov.py por navegador); URL de origen no registrada (bcp.gov.py inalcanzable por curl). Leído el 2026-12-19."
+ },
+ {
+  "id": "ine-pobreza-revision2025-2008-2021",
+  "type": "dataset",
+  "title": "Incidencia relativa y absoluta de pobreza extrema, pobreza no extrema, pobre y no pobre, según área de residencia. Periodo 2008-2021 (factores de ponderación, revisión 2025)",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares 2008-2016, Encuesta Permanente de Hogares Continua 2017-2021",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/11/Factor%20Revisi%C3%B3n%202025_Incidencia%20relativa%20de%20pobreza%20extrema,%20pobreza%20no%20extrema,%20pobre%20y%20no%20pobre_py_EPH%202008-2021.xlsx",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Deux classeurs xlsx (incidence relative et absolue), copies Wayback 20260716111744 ; « Factores de ponderación ajustados a las nuevas estimaciones y proyecciones (revisión 2025) » ; sha256 79b632aa… (relative), 2c926457… (absolue)"
+ },
+ {
+  "id": "ine-pobreza-1997-2021-ponderacion-anterior",
+  "type": "dataset",
+  "title": "Principales indicadores de pobreza de la población por año de la encuesta, según área de residencia. Periodo 1997/98 - 2021",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares 1997/98-2016, Encuesta Permanente de Hogares Continua 2017-2021 (cuarto trimestre, serie comparable)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/67d6bPobreza_py_EPH%201997-98_2021.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur xls (enregistré le 24-03-2022), copie Wayback 20220721021149 ; pondération antérieure à la révision 2025 ; sha256 9cbae506…"
  }
 ]
