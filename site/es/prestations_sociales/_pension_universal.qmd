@@ -394,10 +394,10 @@ empleados domésticos que residen en el hogar. Quintiles de la distribución del
 hogares tal como los define el INE.
 
 La pobreza monetaria, medida por la misma encuesta, es el tema de un capítulo del volumen de Marco
-general.
+general ([Pobreza monetaria](../cadre/_pauvrete.html#sec-pauvrete)).
 
 <!-- TODO (données) série py-ine-ingreso-adulto-mayor-part (total, Q1), 2022-2025, si l'INE publie les années antérieures de la nouvelle série -->
-<!-- TODO (documentaliste) quintiles : vérifier dans l'INE (cuadro 4) s'il s'agit de quintiles de revenu par habitant des ménages ; renvoi au chapitre « Monetary poverty » du volume cadre une fois créé (arbitrage B, fiche prestations § 7) -->
+<!-- TODO (documentaliste) quintiles : vérifier dans l'INE (cuadro 4) s'il s'agit de quintiles de revenu par habitant des ménages -->
 
 ## Base legislativa {.unnumbered}
 

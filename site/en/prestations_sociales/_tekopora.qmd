@@ -101,7 +101,7 @@ On 1 January 2026, Tekoporã rests on Ley 4087/2011, which sets its object and i
 
 {{< include _gen/tek-etat-du-droit-etat-du-droit.md >}}
 
-The number of families covered on 1 January 2026 is not published in this edition: no primary administrative series of the MDS is read here. The budget for 2026 plans transfers to 220,000 families [@mef_ifp_2025, p. 51]; this is a budget target, not a count of the families paid (@sec-tek-chiffres-budget). The population in poverty, which the programme targets, is measured by the household survey of the National Institute of Statistics and is the subject of a chapter of the volume on the framework.
+The number of families covered on 1 January 2026 is not published in this edition: no primary administrative series of the MDS is read here. The budget for 2026 plans transfers to 220,000 families [@mef_ifp_2025, p. 51]; this is a budget target, not a count of the families paid (@sec-tek-chiffres-budget). The population in poverty, which the programme targets, is measured by the household survey of the National Institute of Statistics and is the subject of a chapter of the volume on the framework ([Monetary poverty](../cadre/_pauvrete.html#sec-pauvrete)).
 
 <!-- TODO (documentaliste) familles et personnes couvertes, MDS primaire (transparence) ou CEPAL bpsnc (Excel), série longue ; Agencia IP (≈ 197 000 familles, mars 2025, « selon les données officielles du MDS », V-secondaire) : clé absente, à n'écrire que si la revue admet ce relais -->
 
@@ -159,7 +159,7 @@ Source: Instituto Nacional de Estadística, *Principales Resultados de Pobreza M
 
 Note: official statistical survey (EPHC 2025), income declared by households, current guaraníes. Reference population: excluding Boquerón, Alto Paraguay, Indigenous communities, collective dwellings and live-in domestic employees. The average amount is not comparable with the administrative scale of @sec-tek-calcul.
 
-<!-- TODO (données) série des parts de Tekoporã (total, Q1) 2022-2025 si l'INE publie les années antérieures de la nouvelle série ; renvoi au chapitre « Monetary poverty » du volume cadre une fois créé (arbitrage B, fiche prestations § 7) -->
+<!-- TODO (données) série des parts de Tekoporã (total, Q1) 2022-2025 si l'INE publie les années antérieures de la nouvelle série -->
 
 ## Legal basis {.unnumbered}
 

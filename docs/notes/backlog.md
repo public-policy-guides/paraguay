@@ -375,8 +375,8 @@
 
 - [ ] Clé de citation pour Paraguay TV (27-07-2026, montant 2026 de la pension, pratique « SML jusqu'au 30 juin ») et Agencia IP (25-03-2025, ≈ 197 000 familles Tekoporã) si la revue admet ces relais (bibliographe) ; sinon rester en TODO.
 - [ ] Titre de section « Origins: a pension for older persons in poverty, 2009-2024 » : « in poverty » ne repose que sur l'intitulé NV de la Ley 3728/2009 ; à confirmer à la lecture ou à retitrer (plan).
-- [ ] Decreto 3139/2024 art. 6 (inscription sans paiement automatique) cité d'après la copie MDS : à relire sur la Gaceta n° 265.
-- [ ] Renvoi « Monetary poverty » (volume cadre, arbitrage B) écrit en clair, sans lien : poser le `@sec-…` quand le chapitre existera.
+- [x] (fait au lot F : lu sur la Gaceta n° 265, citation `decreto3139_2024, art. 6`) Decreto 3139/2024 art. 6 (inscription sans paiement automatique) cité d'après la copie MDS : à relire sur la Gaceta n° 265.
+- [x] (23e : liens `../cadre/_pauvrete.html#sec-pauvrete` en + es, pension universelle, Tekoporã, index es) Renvoi « Monetary poverty » (volume cadre, arbitrage B) écrit en clair, sans lien : poser le `@sec-…` quand le chapitre existera.
 - [ ] Tableau des montants Tekoporã 2020 → actuel et date d'effet : après le texte du relèvement de 25 % (PREST-TEK-MANUAL).
 - [x] (22e session : figure jugée inutile sur 2-3 points ; remplacée par une phrase dans _pension_universal en + es — pouvoir d'achat du plancher = SML réel BCP cuadro 11, 127,0 en 2024, 126,9 en 2025 ; décalage de six mois si l'ajustement de janvier se maintient) Plancher de la pension en guaraníes courants et constants, 2024-2026 (SML × 0,25) : figure à construire après la série `py-sml` (versée le 2026-12-18 dans data/series/salaire-minimum.csv, mais SML 2024 non établi sur pièce : bloque l'année 2024 ; IPC requis pour les constants). (22e session) IPC annuel versé (`bcp.ipc_1980`) ; SML de juillet 2024 = 2 798 309 au cuadro 11 de l'Anexo BCP (relais statistique officiel, pas le décret).
 

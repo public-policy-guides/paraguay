@@ -76,7 +76,7 @@ El volumen tiene dos capítulos.
 | Tema relacionado | Dónde se trata |
 |---|---|
 | Jubilaciones contributivas (IPS, Caja Fiscal) | Volumen de Jubilaciones |
-| Pobreza monetaria (encuesta de hogares del INE) | Volumen de Marco general |
+| Pobreza monetaria (encuesta de hogares del INE) | [Volumen de Marco general](../cadre/_pauvrete.html#sec-pauvrete) |
 | Alimentación escolar ([Hambre Cero](#g-hambre-cero)) | Futuro capítulo de este volumen |
 | Tarifa social de electricidad (ANDE) | Futuro capítulo de este volumen |
 

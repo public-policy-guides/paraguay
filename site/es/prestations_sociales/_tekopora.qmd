@@ -219,7 +219,7 @@ administrativa primaria del MDS se lee aquí. El presupuesto de 2026 prevé tran
 familias [@mef_ifp_2025, p. 51]; se trata de una meta presupuestaria, no de un recuento de las
 familias pagadas (@sec-tek-chiffres-budget). La población en situación de pobreza, a la que apunta
 el programa, se mide con la encuesta de hogares del Instituto Nacional de Estadística y es el tema
-de un capítulo del volumen de Marco general.
+de un capítulo del volumen de Marco general ([Pobreza monetaria](../cadre/_pauvrete.html#sec-pauvrete)).
 
 <!-- TODO (documentaliste) familles et personnes couvertes, MDS primaire (transparence) ou CEPAL bpsnc (Excel), série longue ; Agencia IP (≈ 197 000 familles, mars 2025, « selon les données officielles du MDS », V-secondaire) : clé absente, à n'écrire que si la revue admet ce relais -->
 
@@ -326,7 +326,7 @@ corrientes. Población de referencia: excluidos Boquerón, Alto Paraguay, comuni
 viviendas colectivas y empleados domésticos que residen en el hogar. El monto promedio no es
 comparable con la escala administrativa de @sec-tek-calcul.
 
-<!-- TODO (données) série des parts de Tekoporã (total, Q1) 2022-2025 si l'INE publie les années antérieures de la nouvelle série ; renvoi au chapitre « Monetary poverty » du volume cadre une fois créé (arbitrage B, fiche prestations § 7) -->
+<!-- TODO (données) série des parts de Tekoporã (total, Q1) 2022-2025 si l'INE publie les années antérieures de la nouvelle série -->
 
 ## Base legislativa {.unnumbered}
 
