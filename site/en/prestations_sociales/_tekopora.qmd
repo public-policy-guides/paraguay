@@ -159,6 +159,8 @@ Source: Instituto Nacional de Estadística, *Principales Resultados de Pobreza M
 
 Note: official statistical survey (EPHC 2025), income declared by households, current guaraníes. Reference population: excluding Boquerón, Alto Paraguay, Indigenous communities, collective dwellings and live-in domestic employees. The average amount is not comparable with the administrative scale of @sec-tek-calcul.
 
+On the earlier weighting of the survey, the share of Tekoporã in the income of the poorest fifth fell from 4.6 % in 2016 to 2.7 % in 2022 (fourth quarter), and from 2.5 % in 2022 to 2.0 % in 2024 (annual edition); these series, not joined to the 2025 value, are presented in the chapter on monetary poverty ([Social transfers and poverty](../cadre/_pauvrete.html#sec-pauvrete-transferts)) [@ine-quintiles-estructura-2016-2022; @ine-quintiles-estructura-2022-2024].
+
 <!-- TODO (données) série des parts de Tekoporã (total, Q1) 2022-2025 si l'INE publie les années antérieures de la nouvelle série -->
 
 ## Legal basis {.unnumbered}

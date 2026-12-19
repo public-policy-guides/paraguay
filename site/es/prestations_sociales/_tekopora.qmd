@@ -326,6 +326,8 @@ corrientes. Población de referencia: excluidos Boquerón, Alto Paraguay, comuni
 viviendas colectivas y empleados domésticos que residen en el hogar. El monto promedio no es
 comparable con la escala administrativa de @sec-tek-calcul.
 
+Con la ponderación anterior de la encuesta, la participación de Tekoporã en el ingreso del quintil más pobre bajó del 4,6 % en 2016 al 2,7 % en 2022 (cuarto trimestre), y del 2,5 % en 2022 al 2,0 % en 2024 (edición anual); estas series, no empalmadas con el valor de 2025, se presentan en el capítulo de pobreza monetaria ([Transferencias sociales y pobreza](../cadre/_pauvrete.html#sec-pauvrete-transferts)) [@ine-quintiles-estructura-2016-2022; @ine-quintiles-estructura-2022-2024].
+
 <!-- TODO (données) série des parts de Tekoporã (total, Q1) 2022-2025 si l'INE publie les années antérieures de la nouvelle série -->
 
 ## Base legislativa {.unnumbered}

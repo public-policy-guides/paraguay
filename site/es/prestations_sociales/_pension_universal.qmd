@@ -396,6 +396,8 @@ empleados domésticos que residen en el hogar. Hogares clasificados por quintile
 La pobreza monetaria, medida por la misma encuesta, es el tema de un capítulo del volumen de Marco
 general ([Pobreza monetaria](../cadre/_pauvrete.html#sec-pauvrete)).
 
+Con la ponderación anterior de la encuesta, la participación de la pensión de adultos mayores en el ingreso del quintil más pobre pasó del 2,5 % en 2016 al 5,6 % en 2022 (cuarto trimestre), y fue del 6,3 %, 7,3 % y 6,6 % en 2022, 2023 y 2024 (edición anual); estas series, no empalmadas con el valor de 2025, se presentan en ese capítulo ([Transferencias sociales y pobreza](../cadre/_pauvrete.html#sec-pauvrete-transferts)) [@ine-quintiles-estructura-2016-2022; @ine-quintiles-estructura-2022-2024].
+
 <!-- TODO (données) série py-ine-ingreso-adulto-mayor-part (total, Q1), 2022-2025, si l'INE publie les années antérieures de la nouvelle série -->
 
 ## Base legislativa {.unnumbered}

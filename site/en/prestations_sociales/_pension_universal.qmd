@@ -186,6 +186,8 @@ Note: official statistical survey (EPHC 2025), income declared by households. Re
 
 Monetary poverty, measured by the same survey, is the subject of a chapter of the volume on the framework ([Monetary poverty](../cadre/_pauvrete.html#sec-pauvrete)).
 
+On the earlier weighting of the survey, the share of the pension for older persons in the income of the poorest fifth rose from 2.5 % in 2016 to 5.6 % in 2022 (fourth quarter), and stood at 6.3 %, 7.3 % and 6.6 % in 2022, 2023 and 2024 (annual edition); these series, not joined to the 2025 value, are presented in that chapter ([Social transfers and poverty](../cadre/_pauvrete.html#sec-pauvrete-transferts)) [@ine-quintiles-estructura-2016-2022; @ine-quintiles-estructura-2022-2024].
+
 <!-- TODO (données) série py-ine-ingreso-adulto-mayor-part (total, Q1), 2022-2025, si l'INE publie les années antérieures de la nouvelle série -->
 
 ## Legal basis {.unnumbered}
