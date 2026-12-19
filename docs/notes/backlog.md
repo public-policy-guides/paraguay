@@ -649,9 +649,9 @@
       238/1954, DL 1550 et 10.047), ANDE d'origine (Ley 71/1968, 1042/1983, 1300/1987) : non indexés à la BACN → Gaceta ;
       DL 1860/1950 édition officielle ; date de la Ley 98/1992 (03-12 BACN / « 31-12 » Leyes 4290, 3404) ; vigueur de la
       Ley 7714 (pas d'article repéré) ; banques : art. 9 (cotisations) en vigueur (Leyes 5762/2016, 6303/2019) non lu.
-      À CLARIFIER : _ips « Electricity company staff » (pension spéciale ANDE 42,5 % à 60 ans/15 ans, Ley 7446 art. 4,
-      régime IPS) vs caisse de l'ANDE (Ley 6196/2019, 2/3 à 60 ans/25 ans) : deux régimes distincts ? Lire Ley 7446 art. 4
-      et l'article de la Ley 98 qu'il modifie avant d'ajouter un renvoi.
+      ANDE : deux régimes en vigueur pour le même personnel — IPS (Ley 98 art. 6, rédaction Ley 7446 art. 4 : 42,5 %
+      à 60 ans/750 semaines ; cotisations 6 %/12 %, Ley 98 art. 17 ll-m) et caisse de l'ANDE (Ley 6196/2019) ; renvoi
+      ajouté dans l'index, articulation (cumul ? complément ?) NON établie : à chercher (Ley 71/1968, IPS).
 - [ ] (32e session, 2026-12-19 soir) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
       Caja Fiscal : déficits 2021-2025 forces 822 / Magisterio 597 / net 1 122 (IFP 2025 Tabla 33, p. 67) ; écart avec la
       présentation MEF (801/579/1 380 ≠ sommes de son propre tableau) dit ; cargos vacantes USD 84 M / 98 M (présentation
