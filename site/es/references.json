@@ -436,7 +436,7 @@
     [
      2011,
      4,
-     6
+     1
     ]
    ]
   },
@@ -444,7 +444,7 @@
   "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/8182",
   "container-title": "Gaceta Oficial de la República del Paraguay",
   "issue": "67",
-  "note": "Título conocido por el catálogo de la Gaceta; texto no leído."
+  "note": "Promulgación 01-04-2011, publicación 06-04-2011 (BACN, ficha 3670: https://www.bacn.gov.py/leyes-paraguayas/3670); texto leído en la BACN el 2026-12-19."
  },
  {
   "id": "ley4426_2011",
@@ -589,7 +589,7 @@
   "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/61953",
   "container-title": "Gaceta Oficial de la República del Paraguay",
   "issue": "10",
-  "note": "Sanción 02-01-2020 según el catálogo; publicada en la Gaceta N° 10 del 15-01-2020. Extracto BACN: art. 3, inscripción automática a los 65 años; texto completo no leído."
+  "note": "Promulgación 02-01-2020, publicación 15-01-2020 en la Gaceta N° 10; sanción de Diputados 16-09-2019 (BACN, ficha 9312). Texto completo leído en la BACN el 2026-12-19."
  },
  {
   "id": "ley7067_2023",
@@ -671,7 +671,7 @@
   "URL": "https://www.bacn.gov.py/leyes-paraguayas/12625/ley-n-73222024-que-establece-la-pension-universal-para-las-personas-adultas-mayores-y-dispone-beneficios-de-acceso-e-inclusion",
   "container-title": "Gaceta Oficial de la República del Paraguay",
   "issue": "215",
-  "note": "Promulgación y publicación 28-10-2024 (BACN); aprobada Diputados 07-08-2024, Senado 14-08-2024 tras objeción parcial (Decreto 2519/2024, contenido no leído)."
+  "note": "Promulgación y publicación 28-10-2024 (BACN, ficha 12625); aprobada Diputados 07-08-2024, sancionada Senado 14-08-2024; objeción parcial (Decreto 2519 del 12-09-2024) aceptada, parte no objetada sancionada nuevamente: Res. HCS 816 (25-09-2024) y Res. HCD 2351 (15-10-2024). Parte objetada no indicada por la BACN."
  },
  {
   "id": "ley7446_2024",
@@ -2709,5 +2709,62 @@
    ]
   },
   "note": "Classeur xls, copie Wayback 20220726093113 ; pondération antérieure à la révision 2025 ; sha256 07a39cd1…"
+ },
+ {
+  "id": "ley5371_2014",
+  "type": "legislation",
+  "title": "Ley N° 5371 que modifica el artículo 3° de la Ley N° 3728/09 «Que establece el derecho a la pensión alimentaria para las personas adultas mayores en situación de pobreza»",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "5371",
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     11,
+     27
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/3065",
+  "note": "Promulgación 27-11-2014, publicación 01-12-2014 (BACN, ficha 3065); texto leído en la BACN el 2026-12-19."
+ },
+ {
+  "id": "ley5483_2015",
+  "type": "legislation",
+  "title": "Ley N° 5483 que modifica el artículo 8° de la Ley N° 3728/09 «Que establece el derecho a la pensión alimentaria para las personas adultas mayores en situación de pobreza»",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "5483",
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     10,
+     5
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/4466",
+  "note": "Promulgación 05-10-2015, publicación 07-10-2015 (BACN, ficha 4466); texto leído en la BACN el 2026-12-19."
+ },
+ {
+  "id": "ley6795_2021",
+  "type": "legislation",
+  "title": "Ley N° 6795 que establece condiciones y exigencias para la suspensión o exclusión de las personas adultas mayores al régimen de la pensión alimentaria establecido en la Ley N° 3728/2009",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "6795",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     10,
+     29
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/11290",
+  "note": "Promulgación y publicación 29-10-2021 (BACN, ficha 11290); objeción total (Decreto 5873/2021) rechazada; texto leído en la BACN el 2026-12-19."
  }
 ]

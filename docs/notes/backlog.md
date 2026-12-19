@@ -608,6 +608,17 @@
       RESTE : aucune édition 2021-2025 du tableau « tipo de pensión 60 y más » dans l'index CDX ; édition par département
       1997/98-2021 (documento/69207…, Wayback 20220726093128) non relevée ; le récap. Adultos mayores EPHC 2025 n'a pas
       de pensions. Les 60+ percevant une pension après 2020 : seulement via microdonnées EPHC (Ernesto). Gaceta : 502 à 20 h 02.
+- [ ] (35e session, suite) BESS 2025 (MTESS) : IPS — 90 280 pensions déc. 2024 par type (cuadro 1, p. 13), beneficio
+      promedio 4 453 446 (cuadro 71), 104,4 % du salaire moyen (cuadro 72), vejez par âge (cuadro 6) dans _ips ; Caja
+      Fiscal — 78 913 bénéfices (cuadro 11, p. 32), vejez moyenne 5 968 157 (cuadro 16, p. 41), 80,6 % dans _caja_fiscal.
+      Lot G (juriste, docs/notes/recherches-lot-g.md, pièces BACN au corpus) intégré : modifications 2014-2021 de la
+      pension alimentaire (Leyes 5371, 5483, 6381, 6795 ; clés nouvelles ×3 ; dispositif pension_universal : statut
+      verifie, portee etape) ; Ley 4290/2011 art. 1 et 4 (retraite proportionnelle 65 ans, 750 semaines, règlement IPS)
+      dans _ips + dispositif ips-jubilaciones ; notes ley6381_2020, ley4290_2011 (issued = promulgation 01-04), ley7322_2024
+      corrigées. RESTE : Ley 3728/2009 (texte, date, Gaceta 2009 ; fiche BACN 153 rompue) ; Decreto 2519/2024 (partie
+      objetée : SILpy, Res. HCS 816/2024, HCD 2351/2024) ; Decretos 3816 (Ley 6381) et 6578 (Ley 6795) non lus ; date
+      d'effet de la Ley 6381 (art. 9 nouveau : publication ou +6 mois) ; règlement IPS du taux de la proportionnelle ;
+      articulation 65 ans (Ley 4290) / Ley 7446 art. 2 c).
 - [ ] (32e session, 2026-12-19 soir) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
       Caja Fiscal : déficits 2021-2025 forces 822 / Magisterio 597 / net 1 122 (IFP 2025 Tabla 33, p. 67) ; écart avec la
       présentation MEF (801/579/1 380 ≠ sommes de son propre tableau) dit ; cargos vacantes USD 84 M / 98 M (présentation

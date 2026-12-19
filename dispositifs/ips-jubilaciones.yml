@@ -9,8 +9,8 @@
 # Ids repris de la maquette /tmp/plantest-cot/dispositifs/ips-jubilaciones.yml (non versée).
 #
 # Points NV, volontairement omis faute de texte lu ou de date établie :
-# - retraite proportionnelle « + 4 points par année au-delà de 15 ans jusqu'à 100 % » : texte de
-#   la Ley 4290/2011 non lu, règle non retrouvée dans la Ley 7446 (note § 3) — non saisie.
+# - retraite proportionnelle « + 4 points par année au-delà de 15 ans jusqu'à 100 % » : la Ley 4290/2011
+#   (lue sur BACN, lot G) renvoie le calcul au règlement IPS (non lu) — non saisie.
 # - plafond de pension (« 300 jornales ») : article non trouvé — non saisi.
 # - point de départ exact du comptage 36 → 120 mois (vigueur au 31-12-2024, mais la loi ne fixe
 #   pas le jour calendaire du comptage) — non saisi comme paramètre daté ; signalé en prose au
@@ -112,21 +112,27 @@ etapes:
 
   - periode: "2011"
     nature: >
-      Title cited in secondary sources for the proportional pension rule; text not read in this
-      pass ("reconocimiento de servicios anteriores… y modifica parcialmente el art. 59 del
-      Decreto-Ley N° 1860/50").
+      Recognition of periods of service before February 1974 (art. 1) and new art. 59 of
+      Decreto-Ley 1860/50 (art. 4): four pensions (ordinary, two disability, proportional); the
+      proportional pension is due at 65, retired, with at least 750 weeks of contributions,
+      proportional to contributions actually paid, terms set by IPS regulation (not read).
     date_effet: "2011-04-06"
-    statut: annonce
+    portee: etape
+    statut: verifie
     traductions:
       es:
         nature: >
-          Título citado en fuentes secundarias para la regla de jubilación proporcional; texto no
-          leído en esta pasada («reconocimiento de servicios anteriores… y modifica parcialmente
-          el art. 59 del Decreto-Ley N° 1860/50»).
+          Reconocimiento de servicios anteriores a febrero de 1974 (art. 1) y nuevo art. 59 del
+          Decreto-Ley 1860/50 (art. 4): cuatro jubilaciones (ordinaria, dos por invalidez,
+          proporcional); la proporcional corresponde a los 65 años, retirado, con al menos 750
+          semanas de cuotas, proporcional a los aportes efectivamente realizados, con aspectos
+          fijados por reglamento del IPS (no leído).
     textes:
       - titre: Ley N° 4290 que establece el derecho a solicitar reconocimiento de servicios anteriores en el Instituto de Previsión Social y modifica parcialmente el artículo 59 del Decreto-Ley N° 1860/50
-        article: texto no leído
+        article: arts. 1 y 4 (nuevo art. 59 del Decreto-Ley N° 1860/50)
         jo: Gaceta Oficial N° 67 del 06-04-2011
+        cle: ley4290_2011
+        lecture: texto HTML de la BACN (ficha 3670)
 
   - periode: "2011 (minimum pension)"
     id: ipsj-2011

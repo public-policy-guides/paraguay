@@ -50,7 +50,9 @@ The pension results from four steps.
 3. **Replacement rate.** The [*tasa de sustitución*](#g-tasa-de-sustitucion) is 100 % for the ordinary pension; 80 % for the early pension, plus 4 points for each year of age beyond 55 up to 59, so that it reaches 96 % at 59; and 60 % for the proportional pension with 15 years of contributions, "proporcional al tiempo de aportes efectivamente realizados" [@ley7446_2024, art. 2 a)-c)]. How the proportional rate rises with contributions beyond 15 years is not stated in the 2024 text.
 4. **Floor.** The pension cannot be lower than 33 % of the legal minimum wage ([SML](#g-sml)) for miscellaneous activities, a floor updated each year on the consumer price index (@sec-ipsj-minimo) [@ley4426_2011, art. 1].
 
-<!-- TODO (documentaliste) règle de la retraite proportionnelle au-delà de 15 ans : Ley 4290/2011 (art. 59 du DL 1860/50) non lue ; ne rien écrire avant lecture -->
+The proportional pension itself comes from Ley 4290/2011, which rewrote article 59 of Decreto-Ley 1860/50: it is due to an insured person who "se encuentre retirado de la actividad laboral, haya cumplido sesenta y cinco años de edad y tenga setecientos cincuenta semanas de cuotas como mínimo", is "proporcional al tiempo de aportes efectivamente realizados", and its financial terms are set by regulation of the IPS [@ley4290_2011, art. 4]. That regulation, and therefore the rate beyond 15 years, is not identified here.
+
+<!-- TODO (documentaliste) règlement IPS du calcul de la jubilación proporcional (taux au-delà de 15 ans) ; articulation âge 65 (Ley 4290) / Ley 7446 art. 2 c) — docs/notes/recherches-lot-g.md § 4 -->
 
 ::: {.callout-note title="Formula: the IPS old-age pension"}
 
@@ -78,7 +80,7 @@ Three features of this calculation deserve attention.
 
 The revaluation of pensions already in payment, the maximum pension and the rules for recognising earlier periods of service are not established by the texts identified here.
 
-<!-- TODO (documentaliste) Ley 4290/2011 (retraite proportionnelle, art. 59) ; plafond « 300 jornales » (article ?) ; revalorisation des pensions en cours ; lecture IPS du comptage des 120 mois (portail c=466) -->
+<!-- TODO (documentaliste) plafond « 300 jornales » (article ?) ; revalorisation des pensions en cours ; lecture IPS du comptage des 120 mois (portail c=466) -->
 
 ## The 2024 reform: from the last three years to the last ten {#sec-ipsj-reformes}
 
@@ -97,7 +99,7 @@ The reform changes four rules.
 
 The ages and rates of the ordinary and early pensions are unchanged (@tbl-ipsj-parametros).
 
-**Between 1992 and 2024**, the general rules of the old-age pension did not change in the texts identified here. Two laws added to them: the minimum pension of [2011](#r-ipsj-2011) (@sec-ipsj-minimo) and the voluntary affiliation of 2013, which introduced the 120-month base for its members ([IPS contributions](../cotisations_sociales/_ips.html#sec-ips-aportes)). A third, Ley 4290/2011, partly modified article 59 of Decreto-Ley 1860/50 and organised the recognition of earlier periods of service [@ley4290_2011]; its text is not identified here, and the register lists it with that reservation.
+**Between 1992 and 2024**, the general rules of the old-age pension did not change in the texts identified here. Two laws added to them: the minimum pension of [2011](#r-ipsj-2011) (@sec-ipsj-minimo) and the voluntary affiliation of 2013, which introduced the 120-month base for its members ([IPS contributions](../cotisations_sociales/_ips.html#sec-ips-aportes)). A third, Ley 4290/2011, allowed insured persons to claim recognition of periods of service before February 1974 [@ley4290_2011, art. 1] and rewrote article 59 of Decreto-Ley 1860/50, which lists four pensions — ordinary, disability from common illness, disability from a work accident or occupational disease, and proportional — and sets the conditions of the proportional pension (@sec-ipsj-calcul) [@ley4290_2011, art. 4].
 
 {{< include _gen/ipsj-reformes-registre.md >}}
 

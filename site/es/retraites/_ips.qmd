@@ -145,7 +145,14 @@ La jubilación resulta de cuatro pasos.
    para actividades diversas, un piso actualizado cada año según el índice de precios al
    consumidor (@sec-ipsj-minimo) [@ley4426_2011, art. 1].
 
-<!-- TODO (documentaliste) règle de la retraite proportionnelle au-delà de 15 ans : Ley 4290/2011 (art. 59 du DL 1860/50) non lue ; ne rien écrire avant lecture -->
+La jubilación proporcional misma proviene de la Ley 4290/2011, que reescribió el artículo 59 del
+Decreto-Ley 1860/50: corresponde al asegurado que «se encuentre retirado de la actividad laboral,
+haya cumplido sesenta y cinco años de edad y tenga setecientos cincuenta semanas de cuotas como
+mínimo», es «proporcional al tiempo de aportes efectivamente realizados», y sus aspectos
+financieros se establecen por reglamento del IPS [@ley4290_2011, art. 4]. Ese reglamento, y por
+tanto la tasa más allá de 15 años, no está identificado aquí.
+
+<!-- TODO (documentaliste) règlement IPS du calcul de la jubilación proporcional (taux au-delà de 15 ans) ; articulation âge 65 (Ley 4290) / Ley 7446 art. 2 c) — docs/notes/recherches-lot-g.md § 4 -->
 
 ::: {.callout-note title="Fórmula: la jubilación por vejez del IPS"}
 
@@ -194,7 +201,7 @@ Tres rasgos de este cálculo merecen atención.
 La revalorización de las jubilaciones ya en pago, la jubilación máxima y las reglas para reconocer
 períodos de servicio anteriores no están establecidas por los textos aquí identificados.
 
-<!-- TODO (documentaliste) Ley 4290/2011 (retraite proportionnelle, art. 59) ; plafond « 300 jornales » (article ?) ; revalorisation des pensions en cours ; lecture IPS du comptage des 120 mois (portail c=466) -->
+<!-- TODO (documentaliste) plafond « 300 jornales » (article ?) ; revalorisation des pensions en cours ; lecture IPS du comptage des 120 mois (portail c=466) -->
 
 ## La reforma de 2024: de los últimos tres años a los últimos diez {#sec-ipsj-reformes}
 
@@ -238,9 +245,11 @@ Las edades y tasas de las jubilaciones ordinaria y anticipada no cambian (@tbl-i
 aquí identificados. Dos leyes las complementaron: la jubilación mínima de
 [2011](#r-ipsj-2011) (@sec-ipsj-minimo) y la afiliación voluntaria de 2013, que introdujo la base de
 120 meses para sus afiliados ([Aportes al IPS](../cotisations_sociales/_ips.html#sec-ips-aportes)).
-Una tercera, la Ley 4290/2011, modificó parcialmente el artículo 59 del Decreto-Ley 1860/50 y
-organizó el reconocimiento de períodos de servicio anteriores [@ley4290_2011]; su texto no está
-identificado aquí, y el registro lo enumera con esa reserva.
+Una tercera, la Ley 4290/2011, permitió a los asegurados solicitar el reconocimiento de servicios
+anteriores a febrero de 1974 [@ley4290_2011, art. 1] y reescribió el artículo 59 del Decreto-Ley
+1860/50, que enumera cuatro jubilaciones —ordinaria, por invalidez por enfermedad común, por
+invalidez por accidente del trabajo o enfermedad profesional, y proporcional— y fija las
+condiciones de la proporcional (@sec-ipsj-calcul) [@ley4290_2011, art. 4].
 
 {{< include _gen/ipsj-reformes-registre.md >}}
 

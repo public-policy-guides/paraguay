@@ -25,12 +25,12 @@ edad, según el presupuesto disponible [@ley7322_2024, art. 6].
 
 {{< include _gen/pu-vue-ensemble-reformes.md >}}
 
-El cuadro tiene una sola fila, porque la ley de [2024](#r-pu-2024) es el único texto de la línea de
-continuidad que se lee aquí. La precede una pensión para personas mayores creada en
-[2009](#r-pu-2009) por la Ley 3728/2009 y modificada cuatro veces entre 2014 y 2021; estos textos
-se conocen a través de su derogación por el artículo 19 de la Ley 7322/2024, que los enumera, no a
-través de su contenido [@ley7322_2024, art. 19]. Figuran, señalados como tales, en el registro de
-textos de @sec-pu-reformes, junto con el traspaso del programa al MDS en 2024. La columna «qué
+El cuadro tiene una sola fila, porque la ley de [2024](#r-pu-2024) es la única ruptura de la línea
+de continuidad. La precede una pensión para personas mayores creada en [2009](#r-pu-2009) por la
+Ley 3728/2009, cuyo texto original no está identificado aquí, y modificada cuatro veces entre 2014 y
+2021; las modificaciones, leídas en la Biblioteca del Congreso, se resumen en @sec-pu-mise-en-place y
+figuran en el registro de textos de @sec-pu-reformes, junto con el traspaso del programa al MDS en
+2024. La columna «qué
 busca la ley» cita el título de la ley; su exposición de motivos no está identificada aquí.
 
 <!-- TODO (documentaliste) exposé des motifs de la Ley 7322 (Diputados, 2024) et Decreto 2519/2024 (objection partielle de l'Exécutif) : sans eux, « ce que la loi cherche » s'en tient à l'intitulé -->
@@ -71,16 +71,16 @@ régimen proviene de la ley de 2024 que le puso fin. El artículo 19 de la Ley 7
 Pensión Universal los saldos del antiguo Fondo de Pensión Alimentaria [@ley7322_2024, art. 17]. La
 pensión anterior tenía así su propio fondo, y la ley de 2024 traspasa sus recursos al nuevo.
 
-El contenido de la Ley 3728/2009 — sus condiciones de ingreso, su monto y su fecha de promulgación —
-no está identificado aquí, ni tampoco el de las modificaciones de 2014 a 2021. La Ley 6381/2020,
-publicada en la Gaceta Oficial del 15 de enero de 2020, se conoce por su título, que enuncia que
-«modifica y amplía» la Ley 3728/2009 [@ley6381_2020]. El capítulo no describe, por tanto, la
-pensión tal como estaba antes de 2024; el registro en @sec-pu-reformes enumera estos textos con esa
-reserva.
+El texto mismo de la Ley 3728/2009 —sus condiciones de ingreso originales, su monto y su fecha de promulgación— no está identificado aquí: la ficha de la Biblioteca y Archivo del Congreso (BACN) a la que remiten las leyes posteriores no está disponible. Sus modificaciones sí se conocen, y muestran cómo la pensión se acercó a la ley de 2024.
 
-<!-- TODO (documentaliste) Ley 3728/2009 (texte, date de promulgation, art. 3) — MEF ou BACN ; l'intitulé (« en situación de pobreza ») et la règle du quart du salaire minimum en 2009 ne sont connus que par un extrait vLex (NV) : rien au premier plan avant lecture -->
+- **2014: sin pensión para quien tiene otros ingresos.** La Ley 5371/2014 reescribió el artículo 3 de la Ley 3728: no podían acogerse las personas que recibieran remuneración del sector público o privado, «tales como sueldo, jubilación, pensión y/o seguro social» [@ley5371_2014, art. 1].
+- **2015: el organismo responsable.** La Ley 5483/2015 designó al Ministerio de Hacienda, a través de la Dirección de Pensiones no Contributivas, como institución responsable, y obligó al registro civil a comunicar las defunciones cada seis meses [@ley5483_2015, art. 1].
+- **2020: de la pobreza a la vulnerabilidad, e inscripción automática.** La Ley 6381/2020, promulgada el 2 de enero de 2020, suprimió «en situación de pobreza» del título de la Ley 3728 [@ley6381_2020, art. 1]. Su nuevo artículo 1 concede a toda persona mayor de 65 años «en situación de vulnerabilidad social» residente en el país —paraguaya, o extranjera con treinta años de residencia— «una pensión mensual no menor a la cuarta parte del salario mínimo vigente»; su nuevo artículo 3 excluye además a los contribuyentes del impuesto a la renta personal, a los declarantes de IVA por más de dos salarios mínimos mensuales y a los propietarios de más de treinta cabezas de ganado [@ley6381_2020, art. 2]. Los paraguayos que cumplieran 65 años serían inscriptos de manera automática como beneficiarios una vez que el Ministerio de Hacienda verificara los requisitos en un plazo no mayor a treinta días [@ley6381_2020, art. 3], y la pensión se financiaba con ingresos genuinos del Ministerio, el impuesto selectivo al consumo de bebidas alcohólicas y otros tributos [@ley6381_2020, art. 4]. Si estas reglas rigieron desde la publicación de la ley o seis meses después de su promulgación, como puede leerse el nuevo artículo 9, no se resuelve aquí.
+- **2021: suspensión limitada a cinco casos.** La Ley 6795/2021, sancionada pese a la objeción total del Poder Ejecutivo, solo permite suspender o excluir a un beneficiario por ingresos públicos o privados, sujeción al impuesto a la renta personal, declaraciones de IVA por más de dos salarios mínimos, percepción de otro programa social o fallecimiento [@ley6795_2021, art. 1].
 
-<!-- TODO (documentaliste) contenu des Leyes 5371/2014, 5483/2015, 6381/2020 (inscription automatique à 65 ans ?), 6795/2021 -->
+Las exclusiones de la ley de 2024 —sin sueldo, sin jubilación, sin impuesto a la renta, no más de treinta cabezas de ganado (@sec-pu-calcul)— provienen así de las modificaciones de 2014 a 2021, al igual que el monto de una cuarta parte del salario mínimo.
+
+<!-- TODO (documentaliste) Ley 3728/2009 : texte d'origine, date de promulgation, Gaceta 2009 (fiche BACN 153 rompue ; résumé « Conoce tu ley » 939 seulement, docs/notes/recherches-lot-g.md) ; Decreto 3816 (Ley 6381) et Decreto 6578 (Ley 6795) non lus ; date d'effet de la Ley 6381 (art. 9 nouveau : deux lectures) -->
 
 En enero de 2024, el Estado cambió el organismo a cargo de la pensión. La Ley 7232/2024, publicada
 en la Gaceta Oficial del 16 de enero de 2024, traspasa el programa de la *pensión alimentaria* para
@@ -189,8 +189,8 @@ Tres rasgos se desprenden de esta cadena.
 
 ## La ley de 2024: de una pensión para los pobres a una pensión universal {#sec-pu-reformes}
 
-La pensión universal data de la reforma de [2024](#r-pu-2024), el único texto de la línea de
-continuidad leído aquí. La Ley 7322/2024 hace de la pensión un derecho de toda persona mayor de 65
+La pensión universal data de la reforma de [2024](#r-pu-2024), la única ruptura de la línea de
+continuidad. La Ley 7322/2024 hace de la pensión un derecho de toda persona mayor de 65
 años que no incurre en ninguna de las exclusiones del artículo 12, le da un fondo propio y fija un
 ritmo mínimo para incorporar nuevos beneficiarios [@ley7322_2024, arts. 3, 7-9 y 12].
 
