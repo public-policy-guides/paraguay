@@ -2409,5 +2409,30 @@
    ]
   },
   "note": "Classeur xls, copie Wayback 20230705053604 ; pondération antérieure à la révision 2025 ; sha256 953a8c29…"
+ },
+ {
+  "id": "ine-poblacion-60-pobreza-2016-2021",
+  "type": "dataset",
+  "title": "Población de 60 y más años de edad por año y sexo, según área de residencia y estatus de pobreza (%). Periodo 2016 - 2020; Año 2021",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares 2016, Encuesta Permanente de Hogares Continua 2017-2021",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/b0a82Pobreza%2060%20y%20mas_py_EPH2016_2020.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Deux classeurs xls (2016-2020, « Cuarto trimestre. Serie comparable » ; 2021 : documento/20297…_EPHC 2021.xls), copies Wayback 20220721 ; pondération antérieure à la révision 2025"
  }
 ]
