@@ -386,7 +386,9 @@ sube un 5 % a G 3.044.000 [@decreto6225_2026, arts. 1-2], y el umbral, sin cambi
 salarios mínimos mensuales. Estas proporciones se calculan aquí a partir de los montos de los
 decretos.
 
-<!-- TODO (documentaliste) : salaire minimum légal 2020-2024 (décrets de fixation) pour suivre le seuil en salaires minimums sur toute la période. -->
+A lo largo de toda la vida del impuesto, la misma comparación puede hacerse con el salario mínimo vigente al 1 de enero de cada año según el registro del banco central, que publica el monto mensual de cada periodo de vigencia [@bcp-anexo-estadistico-2026-12-16, cuadro 11]. El umbral equivalía a 36,5 salarios mínimos mensuales en 2020 y 2021 (G 2.192.839, sin reajuste en 2020), 34,9 en 2022, 31,4 en 2023, 29,8 en 2024 y 28,6 en 2025, antes de los 27,6 de 2026: en seis años, perdió una cuarta parte de su valor en salarios mínimos. Estas proporciones se calculan aquí; el cuadro del banco central es un registro estadístico, no los decretos que fijan los montos (véase el capítulo [El salario mínimo legal](../marche_travail/_salaire_minimum.html#sec-sml-bcp)).
+
+<!-- TODO (documentaliste) : décrets de fixation du salaire minimum 2021-2024 (montants relevés par le BCP, cuadro 11) à lire sur la Gaceta pour citer le texte plutôt que le relevé statistique. -->
 
 <!-- TODO (documentaliste) nombre de contribuables et de déclarations IRP (DNIT, primaire), 2020-2025 -->
 
