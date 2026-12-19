@@ -257,7 +257,20 @@ According to the INE, three programmes taken together — Tekoporã, Hambre Cero
 
 <!-- RECHERCHE PREST-INE-CONTREF : méthode du contrefactuel INE (19,9 % / 4,8 %) — résultat établi, méthode non publiée dans les pièces lues (voir docs/notes/recherches.md et docs/notes/cadre-pauvrete-note.md § 5.1) -->
 
-<!-- TODO (documentaliste) contrefactuel MEF NT 001/2023 (2022, graph. 6 vs texte « 26,9 %, 2,1 p.p. ») — non réconcilié, exclu en l'état -->
+For 2022, on the earlier weighting, the Directorate of Economic Studies of the MEF separates the two cash transfers. According to its calculations from the INE's survey, total poverty would have been 25.1 % without Tekoporã, 26.5 % without the pension for older persons and 26.9 % without both, against 24.7 % with all incomes; extreme poverty 6.1 %, 7.1 % and 7.3 %, against 5.6 % (@tbl-pauvrete-contrefactuel-mef) [@mef-dee-pobreza-2022, p. 3]. The pension for older persons accounts for most of the effect: 1.8 points of total poverty, against 0.4 point for Tekoporã. The MEF puts the joint effect at 2.1 points, about 158,000 persons kept out of poverty, and at 1.7 points, about 124,000 persons, for extreme poverty [@mef-dee-pobreza-2022, p. 3]; the rounded rates of its chart give 2.2 and 1.7 points. These figures are not comparable with those of the INE for 2025: they relate to two programmes, not three (the school lunch is not among them), to another year and to the earlier weighting; the note does not describe its method either.
+
+| Income counted | Total poverty, country | Total poverty, urban | Total poverty, rural | Extreme poverty, country | Extreme poverty, urban | Extreme poverty, rural |
+|---|---:|---:|---:|---:|---:|---:|
+| All incomes | 24.7 | 19.5 | 33.8 | 5.6 | 3.0 | 10.2 |
+| Without Tekoporã | 25.1 | 19.6 | 34.8 | 6.1 | 3.2 | 11.1 |
+| Without the pension for older persons | 26.5 | 20.6 | 36.7 | 7.1 | 3.6 | 13.3 |
+| Without both transfers | 26.9 | 20.8 | 37.5 | 7.3 | 3.6 | 13.7 |
+
+: Poverty with and without the two cash transfers, Paraguay, 2022 (% of population; MEF calculations from the INE's EPHC, earlier weighting) {#tbl-pauvrete-contrefactuel-mef .striped}
+
+Source: Ministerio de Economía y Finanzas, Dirección de Estudios Económicos, Nota Técnica 001/2023, Gráficos 6 and 7 [@mef-dee-pobreza-2022, p. 3].
+
+Note: household-survey family (INE), calculations of the MEF. Earlier weighting (2015 projections): the rate with all incomes, 24.7 %, is that of @tbl-pauvrete-ancienne, not that of the revised series. Values read on the charts, rounded to one decimal as printed.
 
 The weight of these transfers in income is largest for the poorest households. In 2025, the pension for older persons made up 5.6 % of the income of the poorest fifth of households, and Tekoporã 1.9 %; households receiving Tekoporã declared from it, in 2025, PYG 226,000 a month on average, a sum almost the same in every fifth, from PYG 230,000 in the poorest to PYG 214,000 in the fourth [@ine_pobreza_monetaria_2025, pp. 20-21]. The INE counts this income as the monthly cash transfer "otorgado a hogares en condición de pobreza" by the programme, and averages it over the households that receive it [@ine_pobreza_monetaria_2025, pp. 21, 28]. For all households, the pension for older persons made up 1.5 % of total income, while contributory retirement and survivors' pensions made up 9.2 % [@ine_pobreza_monetaria_2025, p. 20].
 

@@ -450,3 +450,23 @@ def test_inegalites():
         assert {d for d, *_ in lu} == set(gini25), langue
         for d, *vals in lu:
             assert [num(x) for x in vals] == [v[d, 2025, i] for i in ind]
+
+
+def test_pauvrete_contrefactuel_mef():
+    """tbl-pauvrete-contrefactuel-mef (MEF NT 001/2023, graph. 6-7, p. 3) : la ligne « tous revenus » = taux de
+    l'ancienne pondération (24,7 ; tbl-pauvrete-ancienne) ; écarts du texte du MEF : Adulto Mayor 1,8 pt,
+    rural 3,7 et 3,5 pt, extrême national 1,7 pt ; en = es."""
+    import re
+
+    tableaux = {}
+    for langue in ("en", "es"):
+        texte = (RACINE / f"site/{langue}/cadre/_pauvrete.qmd").read_text(encoding="utf-8")
+        bloc = texte.split("{#tbl-pauvrete-contrefactuel-mef")[0].rsplit("|---|", 1)[1]
+        lignes = re.findall(r"^\| [^|]+ \|((?: [\d.,]+ \|){6})$", bloc, re.M)
+        tableaux[langue] = [[float(x.replace(",", ".")) for x in l.split("|") if x.strip()] for l in lignes]
+    t = tableaux["en"]
+    assert t == tableaux["es"] and len(t) == 4
+    assert t[0][0] == 24.7 and t[3][0] == 26.9 and t[0][3] == 5.6 and t[3][3] == 7.3
+    assert round(t[2][0] - t[0][0], 1) == 1.8  # « Adulto Mayor … 1,8 p.p. »
+    assert round(t[3][2] - t[0][2], 1) == 3.7 and round(t[3][5] - t[0][5], 1) == 3.5
+    assert round(t[3][3] - t[0][3], 1) == 1.7

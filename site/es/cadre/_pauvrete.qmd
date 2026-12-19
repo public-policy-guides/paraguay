@@ -257,7 +257,20 @@ Según el INE, tres programas tomados en conjunto — Tekoporã, Hambre Cero y l
 
 <!-- RECHERCHE PREST-INE-CONTREF : méthode du contrefactuel INE (19,9 % / 4,8 %) — résultat établi, méthode non publiée dans les pièces lues (voir docs/notes/recherches.md et docs/notes/cadre-pauvrete-note.md § 5.1) -->
 
-<!-- TODO (documentaliste) contrefactuel MEF NT 001/2023 (2022, graph. 6 vs texte « 26,9 %, 2,1 p.p. ») — non réconcilié, exclu en l'état -->
+Para 2022, con la ponderación anterior, la Dirección de Estudios Económicos del MEF separa las dos transferencias monetarias. Según sus cálculos a partir de la encuesta del INE, la pobreza total habría sido de 25,1 % sin Tekoporã, de 26,5 % sin la pensión para adultos mayores y de 26,9 % sin ambas, frente a 24,7 % con todos los ingresos; la pobreza extrema, de 6,1 %, 7,1 % y 7,3 %, frente a 5,6 % (@tbl-pauvrete-contrefactuel-mef) [@mef-dee-pobreza-2022, p. 3]. La pensión para adultos mayores explica la mayor parte del efecto: 1,8 puntos de pobreza total, frente a 0,4 punto para Tekoporã. El MEF cifra el efecto conjunto en 2,1 puntos, unas 158 mil personas fuera de la pobreza, y en 1,7 puntos, unas 124 mil personas, para la pobreza extrema [@mef-dee-pobreza-2022, p. 3]; las tasas redondeadas de su gráfico dan 2,2 y 1,7 puntos. Estas cifras no son comparables con las del INE para 2025: se refieren a dos programas, no tres (el almuerzo escolar no figura entre ellos), a otro año y a la ponderación anterior; la nota tampoco describe su método.
+
+| Ingreso considerado | Pobreza total, total país | Pobreza total, urbana | Pobreza total, rural | Pobreza extrema, total país | Pobreza extrema, urbana | Pobreza extrema, rural |
+|---|---:|---:|---:|---:|---:|---:|
+| Todos los ingresos | 24,7 | 19,5 | 33,8 | 5,6 | 3,0 | 10,2 |
+| Sin Tekoporã | 25,1 | 19,6 | 34,8 | 6,1 | 3,2 | 11,1 |
+| Sin la pensión para adultos mayores | 26,5 | 20,6 | 36,7 | 7,1 | 3,6 | 13,3 |
+| Sin las dos transferencias | 26,9 | 20,8 | 37,5 | 7,3 | 3,6 | 13,7 |
+
+: Pobreza con y sin las dos transferencias monetarias, Paraguay, 2022 (% de la población; cálculos del MEF con la EPHC del INE, ponderación anterior) {#tbl-pauvrete-contrefactuel-mef .striped}
+
+Fuente: Ministerio de Economía y Finanzas, Dirección de Estudios Económicos, Nota Técnica 001/2023, Gráficos 6 y 7 [@mef-dee-pobreza-2022, p. 3].
+
+Nota: familia de las encuestas de hogares (INE), cálculos del MEF. Ponderación anterior (proyecciones 2015): la tasa con todos los ingresos, 24,7 %, es la de @tbl-pauvrete-ancienne, no la de la serie revisada. Valores leídos en los gráficos, redondeados a un decimal como se imprimen.
 
 El peso de estas transferencias en el ingreso es mayor en los hogares más pobres. En 2025, la pensión para adultos mayores representaba el 5,6 % del ingreso del quintil más pobre de los hogares, y Tekoporã el 1,9 %; los hogares que reciben Tekoporã declaraban por este concepto, en 2025, PYG 226.000 por mes en promedio, una suma casi igual en todos los quintiles, de PYG 230.000 en el más pobre a PYG 214.000 en el cuarto [@ine_pobreza_monetaria_2025, pp. 20-21]. El INE cuenta este ingreso como la transferencia mensual en efectivo «otorgado a hogares en condición de pobreza» por el programa, y lo promedia sobre los hogares que la reciben [@ine_pobreza_monetaria_2025, pp. 21, 28]. Para el conjunto de los hogares, la pensión para adultos mayores representaba el 1,5 % del ingreso total, mientras que las jubilaciones y pensiones contributivas representaban el 9,2 % [@ine_pobreza_monetaria_2025, p. 20].
 
