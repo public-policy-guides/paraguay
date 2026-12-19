@@ -176,8 +176,7 @@ Tres rasgos se desprenden de esta cadena.
   depende de la cohorte alcanzada en un año dado [@ley7322_2024, arts. 6 y 9]. La cohorte alcanzada
   al 1 de enero de 2026 no está establecida por los textos aquí identificados.
 - **El monto es un piso indexado al salario.** La ley dice «no menor al 25 %»: el Estado puede
-  pagar más, no menos, y el piso sigue el salario mínimo legal, no los precios al consumidor
-  [@ley7322_2024, art. 3].
+  pagar más, no menos, y el piso sigue el salario mínimo legal, no los precios al consumidor [@ley7322_2024, art. 3]. Su poder adquisitivo es, por lo tanto, el del salario mínimo, que mide el banco central: el salario mínimo real, en promedio anual, se situaba en 127,0 en 2024 y en 126,9 en 2025 (índice 1980 = 100), cerca de su nivel de todos los años desde 2017 salvo 2021 y 2022 [@bcp-anexo-estadistico-2026-12-16, cuadro 11] (volumen *El mercado de trabajo*, capítulo sobre el salario mínimo legal). Si se mantiene la práctica de reajustar la pensión solo en enero, el piso sigue al salario mínimo con un desfase de seis meses.
 - **Un complemento a las jubilaciones contributivas.** Al excluir a quien percibe una jubilación o
   aporta a la seguridad social [@ley7322_2024, art. 12], la pensión universal cubre a las personas
   mayores que quedan fuera de los regímenes contributivos descritos en el volumen de Jubilaciones.

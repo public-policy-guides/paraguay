@@ -366,7 +366,7 @@
 - [ ] Decreto 3139/2024 art. 6 (inscription sans paiement automatique) cité d'après la copie MDS : à relire sur la Gaceta n° 265.
 - [ ] Renvoi « Monetary poverty » (volume cadre, arbitrage B) écrit en clair, sans lien : poser le `@sec-…` quand le chapitre existera.
 - [ ] Tableau des montants Tekoporã 2020 → actuel et date d'effet : après le texte du relèvement de 25 % (PREST-TEK-MANUAL).
-- [ ] Plancher de la pension en guaraníes courants et constants, 2024-2026 (SML × 0,25) : figure à construire après la série `py-sml` (versée le 2026-12-18 dans data/series/salaire-minimum.csv, mais SML 2024 non établi sur pièce : bloque l'année 2024 ; IPC requis pour les constants). (22e session) IPC annuel versé (`bcp.ipc_1980`) ; SML de juillet 2024 = 2 798 309 au cuadro 11 de l'Anexo BCP (relais statistique officiel, pas le décret).
+- [x] (22e session : figure jugée inutile sur 2-3 points ; remplacée par une phrase dans _pension_universal en + es — pouvoir d'achat du plancher = SML réel BCP cuadro 11, 127,0 en 2024, 126,9 en 2025 ; décalage de six mois si l'ajustement de janvier se maintient) Plancher de la pension en guaraníes courants et constants, 2024-2026 (SML × 0,25) : figure à construire après la série `py-sml` (versée le 2026-12-18 dans data/series/salaire-minimum.csv, mais SML 2024 non établi sur pièce : bloque l'année 2024 ; IPC requis pour les constants). (22e session) IPC annuel versé (`bcp.ipc_1980`) ; SML de juillet 2024 = 2 798 309 au cuadro 11 de l'Anexo BCP (relais statistique officiel, pas le décret).
 
 ## Fiches de recherche — passe du 2026-12-18 (7e session)
 

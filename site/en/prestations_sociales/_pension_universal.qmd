@@ -74,7 +74,7 @@ The pension is in practice adjusted once a year, in January. According to the Mi
 Three features follow from this chain.
 
 - **65 is the age of the right, not the age of entry.** Because incorporation proceeds from the oldest down and depends on the budget, the age at which a person is actually paid depends on the cohort reached in a given year [@ley7322_2024, arts. 6 and 9]. The cohort reached on 1 January 2026 is not established by the texts identified here.
-- **The amount is a floor indexed on wages.** The law says "no menor al 25 %": the State may pay more, not less, and the floor follows the legal minimum wage, not consumer prices [@ley7322_2024, art. 3].
+- **The amount is a floor indexed on wages.** The law says "no menor al 25 %": the State may pay more, not less, and the floor follows the legal minimum wage, not consumer prices [@ley7322_2024, art. 3]. Its purchasing power is therefore that of the minimum wage, which the central bank measures: the real minimum wage, averaged over the year, stood at 127.0 in 2024 and 126.9 in 2025 (index 1980 = 100), close to its level of every year since 2017 except 2021 and 2022 [@bcp-anexo-estadistico-2026-12-16, cuadro 11] (volume *The labour market*, chapter on the legal minimum wage). If the practice of adjusting the pension only in January holds, the floor follows the minimum wage with a lag of six months.
 - **A complement to contributory pensions.** By excluding anyone who draws a retirement pension or contributes to social security [@ley7322_2024, art. 12], the universal pension covers older persons outside the contributory schemes described in the Pensions volume.
 
 {{< include _gen/pu-calcul-registre.md >}}
