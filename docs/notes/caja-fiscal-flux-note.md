@@ -116,3 +116,25 @@ Cinq valeurs ont été tirées au hasard (seed 7) puis relues dans le texte d'if
 - aportes 2013 = 1.906.
 
 Les cinq sont conformes.
+
+## 8. Mise à jour (24e session, 2026-12-19 à l'horloge du poste) : page MEF « Situación de la Caja Fiscal »
+
+Les § 5 (« 2020-2024 : aucun flux en PYG ») et la figure 2010-2019 sont **dépassés**. La page
+<https://www.mef.gov.py/es/situacion-caja-fiscal> (copie : `corpus/mef/mef-situacion-caja-fiscal-2026-12.html`, registre
+des sources 686995d) publie « Cifras Anuales por Sectores Contributivos – En millones de guaraníes » : Evolución del
+Ingreso, del Gasto, Superávit/Déficit, 6 sectores + total, **2003-2025**. Aucune date ni note de périmètre.
+
+- Contrôle (test `test_caja_fiscal_flux`) : gastos 2010-2019 = jubilaciones du cuadro 1.8.1 (hors 13e haber) à
+  l'arrondi ; ingresos 2013-2019 = aportes ; ingresos 2010-2012 **révisés** à la hausse (2010 : 1 141 contre 1 072) ;
+  solde publié = ingreso − gasto (±1) pour les 23 années.
+- 2025 : ingreso 3 314 ≈ IFP 2025 tabla 34 (3 320) ; gasto 5 874 contre 6 335 (tabla 34 : périmètre non dit ; l'écart,
+  ≈ 1/13, est compatible avec le 13e haber, NV).
+- Recettes 2022-2023 gonflées par les transferts « cargos vacantes » (IFP 2024 p. 19 n. 1 ; IFP 2025 pdf p. 67 :
+  « superávits transitorios explicados por ingresos extraordinarios… La finalización de estos ingresos… déficits
+  observados en 2024 y 2025 ») ; la chute de 2024 en découle.
+- DÉCIDÉ (mode handoff) : la figure `fig-caja-fiscal-flux` passe sur la page MEF (2003-2025, un seul millésime) ;
+  valeurs IFP 2021 gardées dans le CSV sous `cajafiscal.ifp2021_*` comme contrôle. Paragraphes de l'index Retraites
+  et § `sec-cf-rendement` de `_caja_fiscal` (déficits par secteur 2003 → 2025) en + es.
+- Restes : périmètre (13e haber, transferts) à confirmer par la DGJP ; étude actuarielle au 31-12-2023 (sept. 2024,
+  `corpus/mef/caja-fiscal-estudio-actuarial-2023.pdf`) lue par mots-clés seulement ; projections 2024 en PYG de
+  l'Informe actuarial 2026-01-30 (tableaux 26, 31, 32, population fermée) non reprises (projections, pas des flux observés).

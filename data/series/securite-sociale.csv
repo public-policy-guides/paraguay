@@ -3,7 +3,10 @@
 # mtess_bess_2025 : corpus/mtess/boletin-seguridad-social-2025.pdf (cuadros 2 p. 14, 12 p. 33, 67-69 p. 122).
 # mef_ifp_2025 : corpus/mef/ifp-2025.pdf (tabla 33, pdf p. 67).
 # mef_ifp_pgn2021 : corpus/mef/ifp-pgn2021.pdf (cuadro 1.8.1, p. 38 imprimée, pdf p. 46 ; hors 13e mois payé par
-#   le Trésor) ; note docs/notes/caja-fiscal-flux-note.md ; vérifié sur la page le 2026-12-20.
+#   le Trésor) ; note docs/notes/caja-fiscal-flux-note.md ; vérifié sur la page le 2026-12-20. Gardé comme contrôle
+#   (préfixe ifp2021_) de la série suivante.
+# mef-situacion-caja-fiscal : corpus/mef/mef-situacion-caja-fiscal-2026-12.html (page MEF « Situación de la Caja
+#   Fiscal », lignes TOTAL / Totales des trois tableaux, millions de PYG, 2003-2025) ; enregistrée le 2026-12-19.
 serie,annee,valeur,unite,source,localisation
 ips.cotizantes,2020,557564,personas,mtess_bess_2025,cuadro 67
 ips.cotizantes,2021,608074,personas,mtess_bess_2025,cuadro 67
@@ -55,23 +58,92 @@ cajafiscal.saldo_pib,2022,-0.3,% PIB,mef_ifp_2025,tabla 33
 cajafiscal.saldo_pib,2023,-0.4,% PIB,mef_ifp_2025,tabla 33
 cajafiscal.saldo_pib,2024,-0.7,% PIB,mef_ifp_2025,tabla 33
 cajafiscal.saldo_pib,2025,-0.8,% PIB,mef_ifp_2025,tabla 33
-cajafiscal.aportes,2010,1072,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.aportes,2011,1282,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.aportes,2012,1787,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.aportes,2013,1906,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.aportes,2014,2028,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.aportes,2015,2002,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.aportes,2016,1789,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.aportes,2017,1927,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.aportes,2018,2179,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.aportes,2019,2355,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.jubilaciones,2010,1156,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.jubilaciones,2011,1273,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.jubilaciones,2012,1529,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.jubilaciones,2013,1711,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.jubilaciones,2014,1843,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.jubilaciones,2015,2072,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.jubilaciones,2016,2218,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.jubilaciones,2017,2469,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.jubilaciones,2018,2823,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
-cajafiscal.jubilaciones,2019,3141,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_aportes,2010,1072,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_aportes,2011,1282,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_aportes,2012,1787,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_aportes,2013,1906,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_aportes,2014,2028,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_aportes,2015,2002,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_aportes,2016,1789,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_aportes,2017,1927,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_aportes,2018,2179,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_aportes,2019,2355,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_jubilaciones,2010,1156,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_jubilaciones,2011,1273,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_jubilaciones,2012,1529,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_jubilaciones,2013,1711,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_jubilaciones,2014,1843,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_jubilaciones,2015,2072,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_jubilaciones,2016,2218,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_jubilaciones,2017,2469,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_jubilaciones,2018,2823,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ifp2021_jubilaciones,2019,3141,mm_PYG,mef_ifp_pgn2021,cuadro 1.8.1
+cajafiscal.ingreso,2003,376424,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2004,439658,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2005,541310,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2006,559774,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2007,752132,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2008,906653,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2009,1019379,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2010,1140654,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2011,1325905,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2012,1693124,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2013,1906079,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2014,2028323,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2015,2001731,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2016,1789316,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2017,1927499,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2018,2178517,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2019,2354724,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2020,2407885,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2021,2464859,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2022,3221836,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2023,3621049,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2024,3099589,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.ingreso,2025,3313893,m_PYG,mef-situacion-caja-fiscal,Evolución del Ingreso (TOTAL)
+cajafiscal.gasto,2003,598518,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2004,634224,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2005,703638,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2006,798434,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2007,873568,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2008,975330,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2009,1103650,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2010,1155806,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2011,1273436,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2012,1528583,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2013,1710666,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2014,1842753,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2015,2071892,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2016,2218377,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2017,2469359,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2018,2823443,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2019,3140716,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2020,3425533,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2021,3597737,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2022,4102569,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2023,4761041,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2024,5318708,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.gasto,2025,5873795,m_PYG,mef-situacion-caja-fiscal,Evolución del Gasto (TOTAL)
+cajafiscal.resultado,2003,-222094,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2004,-194566,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2005,-162328,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2006,-238660,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2007,-121435,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2008,-68677,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2009,-84271,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2010,-15153,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2011,52468,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2012,164541,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2013,195413,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2014,185570,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2015,-70161,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2016,-429060,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2017,-541859,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2018,-644927,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2019,-785992,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2020,-1017648,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2021,-1132878,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2022,-880734,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2023,-1139992,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2024,-2219119,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)
+cajafiscal.resultado,2025,-2559902,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (TOTAL)

@@ -70,6 +70,7 @@ class Colonne:
     serie: str
     titre: dict[str, str]
     decimales: int = 0
+    facteur: float = 1  # changement d'unité à l'affichage (ex. millions → milliards : 1e-3)
 
 
 @dataclass
@@ -185,32 +186,41 @@ FIGURES = [
     ),
     Figure(
         slug="caja-fiscal-flux", volume="retraites",
-        titre={"en": "Contributions and pension payments of the Caja Fiscal, 2010-2019 (PYG billion)",
-               "es": "Aportes y pagos de jubilaciones de la Caja Fiscal, 2010-2019 (miles de millones de PYG)"},
+        titre={"en": "Revenue and expenditure of the Caja Fiscal, 2003-2025 (PYG billion)",
+               "es": "Ingresos y gastos de la Caja Fiscal, 2003-2025 (miles de millones de PYG)"},
         colonnes=[
-            Colonne("cajafiscal.aportes", {"en": "Contributions (PYG billion)",
-                                           "es": "Aportes (miles de millones de PYG)"}),
-            Colonne("cajafiscal.jubilaciones", {"en": "Pension payments (PYG billion)",
-                                                "es": "Pagos de jubilaciones (miles de millones de PYG)"}),
+            Colonne("cajafiscal.ingreso", {"en": "Revenue (PYG billion)",
+                                           "es": "Ingresos (miles de millones de PYG)"}, facteur=1e-3),
+            Colonne("cajafiscal.gasto", {"en": "Expenditure (PYG billion)",
+                                         "es": "Gastos (miles de millones de PYG)"}, facteur=1e-3),
         ],
-        source={"en": "Ministry of Finance (Ministerio de Hacienda), *Informe de Finanzas Públicas* for the "
-                      "2021 budget, cuadro 1.8.1 [@mef_ifp_pgn2021, pp. 38-39].",
-                "es": "Ministerio de Hacienda, *Informe de Finanzas Públicas* del Proyecto de Presupuesto "
-                      "2021, cuadro 1.8.1 [@mef_ifp_pgn2021, pp. 38-39]."},
-        note={"en": "billions of current guaraníes, as published (no price adjustment). Contributions of "
-                    "members and employers, and pensions paid by the scheme, all programmes; the "
-                    "thirteenth monthly payment, paid in December by the Treasury, is excluded, as in "
-                    "the scheme's own publications. With it, payments were PYG 3,382 billion in 2019.",
-              "es": "miles de millones de guaraníes corrientes, tal como se publican (sin ajuste por "
-                    "precios). Aportes de afiliados y empleadores, y jubilaciones pagadas por la Caja, "
-                    "todos los programas; se excluye el 13.º haber, que el Tesoro paga en diciembre, "
-                    "como en las publicaciones de la propia Caja. Con él, los pagos sumaron "
-                    "3.382 mil millones de PYG en 2019."},
+        source={"en": "Ministry of Economy and Finance (MEF), “Situación de la Caja Fiscal”, tables "
+                      "“Evolución del Ingreso” and “Evolución del Gasto”, line TOTAL "
+                      "[@mef-situacion-caja-fiscal].",
+                "es": "Ministerio de Economía y Finanzas (MEF), «Situación de la Caja Fiscal», tablas "
+                      "«Evolución del Ingreso» y «Evolución del Gasto», línea TOTAL "
+                      "[@mef-situacion-caja-fiscal]."},
+        note={"en": "published in millions of current guaraníes, shown here in billions (no price "
+                    "adjustment); all six programmes. The page does not state its scope. Its "
+                    "expenditure for 2010-2019 equals the pensions of the 2021 public-finance report, "
+                    "which leave out the thirteenth monthly payment paid by the Treasury in December, "
+                    "and so does its revenue for 2013-2019; its revenue for 2010-2012 is higher, a "
+                    "revision [@mef_ifp_pgn2021, pp. 38-39]. Revenue in 2022 and 2023 includes "
+                    "non-recurring transfers for vacant posts [@mef_ifp_2024, p. 19, note 1; "
+                    "@mef_ifp_2025, p. 67].",
+              "es": "publicado en millones de guaraníes corrientes, presentado aquí en miles de "
+                    "millones (sin ajuste por precios); los seis programas. La página no precisa su "
+                    "alcance. Sus gastos de 2010-2019 coinciden con las jubilaciones del informe de "
+                    "finanzas públicas de 2021, que no incluyen el 13.º haber que el Tesoro paga en "
+                    "diciembre, al igual que sus ingresos de 2013-2019; sus ingresos de 2010-2012 son "
+                    "más altos, una revisión [@mef_ifp_pgn2021, pp. 38-39]. Los ingresos de 2022 y "
+                    "2023 incluyen transferencias no permanentes por cargos vacantes "
+                    "[@mef_ifp_2024, p. 19, nota 1; @mef_ifp_2025, p. 67]."},
         trace="lignes",
-        etiquettes={"en": {"cajafiscal.aportes": "Contributions",
-                           "cajafiscal.jubilaciones": "Pension payments", "y": "PYG billion"},
-                    "es": {"cajafiscal.aportes": "Aportes",
-                           "cajafiscal.jubilaciones": "Jubilaciones", "y": "Miles de millones de PYG"}},
+        etiquettes={"en": {"cajafiscal.ingreso": "Revenue",
+                           "cajafiscal.gasto": "Expenditure", "y": "PYG billion"},
+                    "es": {"cajafiscal.ingreso": "Ingresos",
+                           "cajafiscal.gasto": "Gastos", "y": "Miles de millones de PYG"}},
     ),
     Figure(
         slug="pauvrete-total", volume="cadre", csv=CSV_PAUVRETE, prefixe="",
@@ -501,7 +511,7 @@ def tableau(fig: Figure, series, langue: str) -> str:
     lignes = ["| " + " | ".join(entete) + " |",
               "|---|" + "---:|" * len(fig.colonnes)]
     for a in annees:
-        cellules = [_etiquette(a, langue)] + [nombre(series[c.serie][a], langue, c.decimales)
+        cellules = [_etiquette(a, langue)] + [nombre(series[c.serie][a] * c.facteur, langue, c.decimales)
                                if a in series[c.serie] else "" for c in fig.colonnes]
         lignes.append("| " + " | ".join(cellules) + " |")
     return "\n".join(lignes)
@@ -540,7 +550,7 @@ def graphique(fig: Figure, series, langue: str):
         for c, couleur, marque in zip(fig.colonnes, couleurs, ("o", "s", "^")):
             s = series[c.serie]
             xs = [a for a in annees if a in s]
-            ax.plot(xs, [s[a] for a in xs], marker=marque, color=couleur,
+            ax.plot(xs, [s[a] * c.facteur for a in xs], marker=marque, color=couleur,
                     label=fig.etiquettes[langue].get(c.serie, c.titre[langue]))
         ax.set_ylim(bottom=0)
         ax.set_ylabel(fig.etiquettes[langue]["y"])

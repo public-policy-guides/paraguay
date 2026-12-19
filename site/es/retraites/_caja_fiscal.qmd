@@ -401,12 +401,11 @@ estadounidenses corrientes) {#tbl-cf-deficit .striped}
 Fuente: [@mef_caja_fiscal_2026]. Datos presupuestarios (DGJP, SINARH, JUPE), en dólares
 estadounidenses corrientes tal como los publica el MEF; un signo negativo es un déficit.
 
-Una serie más larga, en guaraníes y a precios constantes, permitiría comparar estas cifras con la
-reforma de 2003; no está disponible en esta edición.
+En guaraníes, el ministerio publica los ingresos, los gastos y el resultado de cada sector para cada año desde 2003 [@mef-situacion-caja-fiscal]. En ese período, el déficit del Magisterio Nacional pasó de 67 mil millones de PYG en 2003 a 1.173 mil millones en 2025, el de las Fuerzas Armadas de 146 a 688 mil millones y el de las Fuerzas Policiales de 56 a 727 mil millones; la Administración Pública tuvo superávit todos los años, de 115 mil millones en 2025. Los totales del régimen figuran en la presentación de este volumen (@fig-caja-fiscal-flux). Una serie a precios constantes, que permitiría comparar estas cifras con la reforma de 2003, no está disponible en esta edición.
 
 <!-- TODO (données) verser au cache py-mef-caja-fiscal-resultado (USD M, par secteur, 2021-2025) et, si disponible, en guaraníes (budget, MEF) ; monnaie constante ; puis bloc tableau_series (tbl-cf-deficit) et bloc serie (fig-cf-deficit, réformes 2026 marquées) quand la série s'allonge -->
 
-<!-- TODO (documentaliste) série longue DGJP (rapports annuels) et étude actuarielle MEF 2024 -->
+<!-- TODO (documentaliste) étude actuarielle au 31-12-2023 (MEF, sept. 2024 ; corpus/mef/caja-fiscal-estudio-actuarial-2023.pdf, lue par mots-clés seulement) ; périmètre de la page « Situación de la Caja Fiscal » (13e haber, transferts) à confirmer par la DGJP -->
 
 ## Base legislativa {.unnumbered}
 

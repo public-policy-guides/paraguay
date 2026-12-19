@@ -774,7 +774,7 @@
   "title": "Sistema de Jubilaciones y Pensiones del Sector Público (Caja Fiscal)",
   "author": [
    {
-    "literal": "Ministerio de Economía y Finanzas, Dirección General de Jubilaciones y Pensiones"
+    "literal": "Ministerio de Economía y Finanzas"
    }
   ],
   "issued": {
@@ -2104,5 +2104,27 @@
    ]
   },
   "note": "Fichiers .xls du dossier assets/documento/318 (5_…tiempo que lleva trabajando, 10_…condición de pobreza, 11_…departamento), lus en texte par r.jina.ai le 2026-12-20 (Wayback hors service) ; corpus/ine/empleo/informal-{antiguedad,pobreza,departamento}.jina.md."
+ },
+ {
+  "id": "mef-situacion-caja-fiscal",
+  "type": "webpage",
+  "title": "Situación de la Caja Fiscal: cifras anuales por sectores contributivos (en millones de guaraníes)",
+  "author": [
+   {
+    "literal": "Ministerio de Economía y Finanzas"
+   }
+  ],
+  "URL": "https://www.mef.gov.py/es/situacion-caja-fiscal",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Tablas « Evolución del Ingreso », « Evolución del Gasto », « Superávit/Déficit », 2003-2025."
  }
 ]

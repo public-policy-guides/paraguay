@@ -190,11 +190,11 @@ The financial result of the Caja Fiscal is known here through the MEF presentati
 
 Source: [@mef_caja_fiscal_2026]. Budget data (DGJP, SINARH, JUPE), in current US dollars as published by the MEF; a negative sign is a deficit.
 
-A longer series, in guaraníes and at constant prices, would allow these figures to be set against the 2003 reform; it is not available in this edition.
+In guaraníes, the ministry publishes the revenue, expenditure and balance of each sector for every year since 2003 [@mef-situacion-caja-fiscal]. Over this period, the deficit of the teachers' programme grew from PYG 67 billion in 2003 to PYG 1,173 billion in 2025, that of the armed forces from PYG 146 billion to PYG 688 billion, and that of the police from PYG 56 billion to PYG 727 billion; the civil administration was in surplus in every year, by PYG 115 billion in 2025. The totals for the whole scheme are shown in the presentation of this volume (@fig-caja-fiscal-flux). A series at constant prices, which would allow these figures to be set against the 2003 reform, is not available in this edition.
 
 <!-- TODO (données) verser au cache py-mef-caja-fiscal-resultado (USD M, par secteur, 2021-2025) et, si disponible, en guaraníes (budget, MEF) ; monnaie constante ; puis bloc tableau_series (tbl-cf-deficit) et bloc serie (fig-cf-deficit, réformes 2026 marquées) quand la série s'allonge -->
 
-<!-- TODO (documentaliste) série longue DGJP (rapports annuels) et étude actuarielle MEF 2024 -->
+<!-- TODO (documentaliste) étude actuarielle au 31-12-2023 (MEF, sept. 2024 ; corpus/mef/caja-fiscal-estudio-actuarial-2023.pdf, lue par mots-clés seulement) ; périmètre de la page « Situación de la Caja Fiscal » (13e haber, transferts) à confirmer par la DGJP -->
 
 ## Legal basis {.unnumbered}
 

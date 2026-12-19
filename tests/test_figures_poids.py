@@ -26,16 +26,22 @@ def test_series_relevees():
 
 
 def test_caja_fiscal_flux():
-    """Cuadro 1.8.1 de l'IFP-PGN 2021 (p. 38) : 2010-2019, hors 13e mois."""
+    """Page MEF « Situación de la Caja Fiscal » (2003-2025, millions) ; contrôle par l'IFP-PGN 2021, cuadro 1.8.1."""
     s = fp.lire_series(RACINE / fp.CSV)
-    ap, ju = s["cajafiscal.aportes"], s["cajafiscal.jubilaciones"]
+    ing, gas, res = s["cajafiscal.ingreso"], s["cajafiscal.gasto"], s["cajafiscal.resultado"]
+    assert sorted(ing) == sorted(gas) == sorted(res) == list(range(2003, 2026))
+    assert (ing[2025], gas[2025]) == (3313893, 5873795)
+    for a in ing:  # le solde publié = ingreso - gasto, à l'arrondi de la publication
+        assert abs(ing[a] - gas[a] - res[a]) <= 1, a
+    # même série que le cuadro 1.8.1 (milliards, hors 13e mois) : gastos 2010-2019, ingresos 2013-2019
+    ap, ju = s["cajafiscal.ifp2021_aportes"], s["cajafiscal.ifp2021_jubilaciones"]
     assert sorted(ap) == sorted(ju) == list(range(2010, 2020))
-    assert (ap[2019], ju[2019]) == (2355, 3141)
-    # soldes publiés dans le même cuadro (colonne (1) – (2)), à l'arrondi de la publication
-    publies = {2010: -84, 2011: 9, 2012: 259, 2015: -70, 2017: -542, 2018: -645, 2019: -786}
-    for a, solde in publies.items():
-        assert abs(ap[a] - ju[a] - solde) <= 1
-    for langue, montant in (("en", "786 billion"), ("es", "786 mil millones")):
+    for a in ju:
+        assert abs(gas[a] / 1000 - ju[a]) <= 0.5, a
+        if a >= 2013:
+            assert abs(ing[a] / 1000 - ap[a]) <= 0.5, a
+    assert ing[2010] / 1000 - ap[2010] > 50  # 2010-2012 : recettes révisées (1 141 contre 1 072)
+    for langue, montant in (("en", "2,219 billion"), ("es", "2.219 mil millones")):
         assert montant in (RACINE / "site" / langue / "retraites" / "index.qmd").read_text(encoding="utf-8")
 
 

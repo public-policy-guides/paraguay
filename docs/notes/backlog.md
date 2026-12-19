@@ -62,8 +62,9 @@
       - [x] (22e session) Recettes en prix de 2025 : colonne ajoutée à tbl-iva-recaudacion-ifp, tbl-iva-recaudacion-ac,
             tbl-irp-recaudacion-ifp (en + es ; IPC moyen BCP cuadro 11 ; « calculés, non observés ») ; phrases de
             croissance réelle (IVA +25,8 % 2022-2025 ; IRP +13,5 %) ; test `test_recettes_prix_2025`.
-      - [ ] Reste : plancher de pension ; IVA en % du PIB publié par le MEF (TODO _iva : le dénominateur est le PIB de
-            l'Anexo BCP, établi pour le classeur MEFP 2001 — à vérifier pour l'IFP).
+      - [x] Reste : plancher de pension (22e, 6d2143f) ; IVA en % du PIB publié par le MEF (24e session : TODO de _iva
+            remplacé, en + es, par un renvoi à cadre/_macro#sec-macro-iva-irp, qui confronte déjà IFP et MEFP 2001 ;
+            contrôle : 19 598 / PIB 2024 implicite du classeur = 5,79 % ≈ 5,8 % publié).
 - [ ] Fiches de recherche à ouvrir : Ley 125/1991, Ley 2421/2004 (texte), Decreto-Ley 5/1952
       (`iva-decreto-ley-5-1952`) ; exposés des motifs 1991, 2004, 2019 (Mensaje 188) ; Decreto
       3667/2020 ; IFP 2015-2021 (série longue) ; ligne IRP de la Tabla 2 des IFP.
@@ -254,13 +255,17 @@
         (périmètre non dit ; transferts « cargos vacantes » depuis 2022, IFP 2024 p. 19 n. 1) ; `test_caja_fiscal_flux`
         (pytest 24) ; note `docs/notes/caja-fiscal-flux-note.md` + CSV candidat (soldes en % du PIB 2010-2019, USD
         2021-2025, 13e mois 2017-2019 non repris) ; registre : copie ifp-pgn2021 (sources a7a8796).
+      - [x] (24e session) Caja Fiscal 2003-2025 en PYG : page MEF « Situación de la Caja Fiscal » (ingreso, gasto,
+        résultat par secteur, millions) → `fig-caja-fiscal-flux` refaite (2003-2025), paragraphes de l'index Retraites
+        et de `_caja_fiscal` (§ sec-cf-rendement, déficits par secteur) en + es ; référence `mef-situacion-caja-fiscal`
+        (×3) ; `Colonne.facteur` dans figures_poids ; test contrôlé par l'IFP-PGN 2021 ; note caja-fiscal-flux § 8 ;
+        registre des sources 686995d. Reste : périmètre de la page (13e haber, transferts) à confirmer (DGJP).
       - [ ] Figures d'index, 2e temps (reste ; TODO dans les index) : IPS (cotisations et pensions) — INDÉCIDABLE
-        d'ici : corpus/ips vide, portail IPS injoignable → Informe actuarial FCJP / Anuario via navigateur ;
-        Caja Fiscal 2020-2024 en PYG (aucune IFP ; rapports DGJP à chercher) ; parts des dépenses/recettes de l'État
+        d'ici : corpus/ips vide, portail IPS injoignable → Informe actuarial FCJP / Anuario via navigateur ; parts des dépenses/recettes de l'État
         et du PIB (à calculer = valeur « calculée, non observée », ou % publiés seulement ?). Le générateur est propre au dépôt : à remonter au socle
         (bloc figure statique depuis un CSV sourcé, libellés par langue) si un autre pays en a besoin ; `socle.quarto`
         a des onglets en français seulement (`ONGLETS`).
-      - [ ] Données (reste) : série DGJP, saisie des barèmes art. 3 b), 12, 17 de la Ley 7633 ; Caja Fiscal par
+      - [ ] Données (reste) : ~~série DGJP~~ (faite, 24e : page MEF), saisie des barèmes art. 3 b), 12, 17 de la Ley 7633 ; Caja Fiscal par
         secteur (IFP 2025 tabla 32-33, détail par secteur non saisi).
       - [ ] Tekoporã : la CEPAL dit 4 participants par ménage, le barème MDS en compte jusqu'à 7 — à trancher au manuel.
       - [ ] Relecture es par un locuteur : incorporación gradual, acceso anticipado, sectores deficitarios/superavitarios,
@@ -494,11 +499,11 @@
       voulu ? sinon retirer les commentaires du rendu.
 - [x] Chapitre `site/en/cadre/_macro.qmd` rédigé (en) depuis `cadre-macro-plan.yml` et `sources-macro-note.md`.
       Suites :
-  - [ ] Bibliographe : fusionner `docs/notes/references-a-fusionner-cadre.json` (6 clés) dans `site/en/references.json`
+  - [x] (vérifié 24e session : 6 clés présentes dans references.json) Bibliographe : fusionner `docs/notes/references-a-fusionner-cadre.json` (6 clés) dans `site/en/references.json`
         (et es) — sans quoi les citations du chapitre restent non résolues.
   - [ ] Terminologue : notions à créer (SITUFIN, SICO, MEFP 2001, Administración Central, presión tributaria,
         cotizante activo, jubilado/pensionado, déficit actuarial, Programa Civil/No Civil, DNA, PIB base 2014).
-  - [ ] Inscrire `_macro.qmd` dans `structure-en.yml` / `structure-es.yml` (chapitres de `cadre`) ; tant qu'il n'y est
+  - [x] (vérifié 24e session : inscrit en + es) Inscrire `_macro.qmd` dans `structure-en.yml` / `structure-es.yml` (chapitres de `cadre`) ; tant qu'il n'y est
         pas, le chapitre n'est pas rendu.
   - [x] (16e session, 2026-12-18) Données : `data/series/macro.csv` engendré par `reperes_paraguay.releve_macro`
         (`uv run --with openpyxl …` ; PIB SITUFIN Aux 2003-2025, MEFP 2001 Serie et % PIB pour tributaires, IVA,
@@ -536,12 +541,12 @@
         faire reconnaître ce bloc par le contrôle (session socle).
 - [x] Chapitre `site/en/cadre/_pauvrete.qmd` rédigé (en) depuis `cadre-pauvrete-plan.yml` et `cadre-pauvrete-note.md`
       (ancre `sec-pauvrete`). Suites :
-  - [ ] Bibliographe : fusionner `docs/notes/references-a-fusionner-pauvrete.json` (4 clés : ine-noticia-desigualdad-2025,
+  - [x] (vérifié 24e session : 4 clés présentes) Bibliographe : fusionner `docs/notes/references-a-fusionner-pauvrete.json` (4 clés : ine-noticia-desigualdad-2025,
         mef-dee-pobreza-2021, mef-dee-pobreza-2022, banque-mondiale-poverty-equity-brief-paraguay-2023).
   - [ ] Terminologue : Gini (lien à poser), EPHC, LPT/LPE (ligne totale / extrême), canasta básica de alimentos, brecha /
         severidad, ingreso per cápita, almuerzo escolar, Comité Técnico Interinstitucional de Pobreza, EIGCV.
-  - [ ] Inscrire `_pauvrete.qmd` dans `structure-en.yml` (après `_macro.qmd`) ; version es.
-  - [ ] Poser `@sec-pauvrete` dans `_pension_universal.qmd` (l. 187-190) — fait par l'utilisateur.
+  - [x] (vérifié 24e session : inscrit en + es) Inscrire `_pauvrete.qmd` dans `structure-en.yml` (après `_macro.qmd`) ; version es.
+  - [x] (vérifié 24e session : présent en + es) Poser `@sec-pauvrete` dans `_pension_universal.qmd` (l. 187-190) — fait par l'utilisateur.
   - [x] (15e session) Données : pauvreté totale et extrême 2022-2025, national/urbain/rural, versées dans
         `data/series/pauvrete.csv` (INE 2025, Anexo 1 cuadro 1, pp. 23-24 ; recoupé au xlsx 2024-2025) ; figures
         `fig-pauvrete-total` et `fig-pauvrete-extreme` engendrées par `reperes_paraguay.figures_poids` (généralisé :
@@ -555,7 +560,7 @@
   - [ ] Monnaie constante : aucun montant du chapitre en guaraníes constants (IPC BCP versé en 22e session : `bcp.ipc_1980` ; déflateur du PIB du cuadro 1 non versé).
   - [ ] Documentaliste : pages de l'IFP 2025 pour Tabla 17 (PIB PGN 2026) et § 1.2.2 ; page du résumé exécutif du
         rapport actuariel Caja Fiscal ; rupture SITUFIN 1980-2022 / MEFP 2001 ; dépenses de pensions IPS et Caja Fiscal.
-  - [ ] Fiscalité/_iva : le TODO « IVA en % du PIB — base du PIB à identifier » peut se fermer (base 2014, voir
+  - [x] (24e session, renvoi posé) Fiscalité/_iva : le TODO « IVA en % du PIB — base du PIB à identifier » peut se fermer (base 2014, voir
         `cadre/_macro`, sec-macro-pib) ; renvoyer à l'annexe PIB.
 - [x] **Tranché le 2026-12-18 (recommandation suivie)** : séries de sécurité sociale gardées dans
       `data/series/securite-sociale.csv` avec le générateur actuel (`figures_poids.py`) ; les séries nouvelles suivent la même voie.
