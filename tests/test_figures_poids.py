@@ -322,3 +322,32 @@ def test_sml_ipc_juin():
         for a, r, i in lignes:
             num = lambda x: None if x == "—" else float(x.replace(",", "."))
             assert (num(r), num(i)) == (taux.get(int(a)), round(inf[int(a)], 1)), (langue, a)
+
+
+def test_pauvrete_lignes_ipc():
+    """tbl-pauvrete-lignes-ipc (en + es) : hausse des lignes INE (tbl-pauvrete-lignes) et inflation de juin du BCP
+    (cuadros 14 b et 15) ; lignes extrêmes = IPC alimentaire de juin à la 3e décimale."""
+    import re
+
+    s = fp.lire_series(RACINE / fp.CSV_MACRO)
+    for langue in ("en", "es"):
+        texte = (RACINE / f"site/{langue}/cadre/_pauvrete.qmd").read_text(encoding="utf-8")
+        num = (lambda x: float(x.replace(",", ""))) if langue == "en" else \
+            (lambda x: float(x.replace(".", "").replace(",", ".")))
+        bloc = texte.split("{#tbl-pauvrete-lignes ")[0].rsplit("|---|", 1)[1]
+        lignes = {int(a): [num(x) for x in v] for a, *v in
+                  re.findall(r"^\| (20\d\d) \| ([\d.,]+) \| ([\d.,]+) \| ([\d.,]+) \| ([\d.,]+) \|$", bloc, re.M)}
+        assert sorted(lignes) == [2022, 2023, 2024, 2025], langue
+        bloc = texte.split("{#tbl-pauvrete-lignes-ipc")[0].rsplit("|---|", 1)[1]
+        lu = re.findall(r"^\| (20\d\d) \|" + r" ([\d,.]+) \|" * 7 + "$", bloc, re.M)
+        assert [int(r[0]) for r in lu] == [2023, 2024, 2025], langue
+        for a, *v in lu:
+            a, v = int(a), [float(x.replace(",", ".")) for x in v]
+            # colonnes INE : extrême urbaine, totale urbaine, extrême rurale, totale rurale
+            hausse = [(lignes[a][k] / lignes[a - 1][k] - 1) * 100 for k in range(4)]
+            for k in (0, 2):  # identité des lignes extrêmes et de l'IPC alimentaire
+                assert abs(hausse[k] - s["bcp.inflacion_alim_jun"][a]) < 0.001, (langue, a, k)
+            attendu = [round(hausse[0], 1), round(hausse[2], 1), round(s["bcp.inflacion_alim_jun"][a], 1),
+                       round(hausse[1], 1), round(hausse[3], 1), round(s["bcp.inflacion_jun"][a], 1),
+                       round(s["bcp.inflacion_sin_alim_jun"][a], 1)]
+            assert v == attendu, (langue, a, v, attendu)

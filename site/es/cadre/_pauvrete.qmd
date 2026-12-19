@@ -58,6 +58,20 @@ Fuente: Instituto Nacional de Estadística, archivo «Pobreza_valores mensuales 
 
 Nota: familia de las encuestas de hogares (INE). Valores redondeados al guaraní, como en el archivo del INE; guaraníes corrientes, actualizados cada año por el Índice de precios al consumidor del Banco Central del Paraguay, de modo que su aumento refleja los precios y no un cambio de canasta. Estas líneas son líneas nacionales en guaraníes; no son comparables con las líneas internacionales expresadas en dólares estadounidenses a paridad de poder adquisitivo, que no se emplean en este capítulo.
 
+**Las líneas y el índice de precios al consumidor.** El INE no dice qué índice ni qué mes aplica. Comparado con las variaciones interanuales de junio que publica el banco central para su índice de precios al consumidor (Área Metropolitana de Asunción), el aumento anual de las líneas da @tbl-pauvrete-lignes-ipc. Las líneas extremas, urbana y rural, subieron cada año exactamente como el componente de alimentos del índice entre junio y junio: 6,3 % en 2023, 9,0 % en 2024 y 5,3 % en 2025, iguales hasta el tercer decimal [@bcp-anexo-estadistico-2026-12-16, cuadro 14 b]. Junio es el mes al que el INE lleva los ingresos, como se indicó más arriba. Las líneas totales subieron menos, porque su parte no alimentaria subió menos que los precios de los alimentos: entre 2,2 % y 3,5 % por año, cerca de la variación de junio del índice sin alimentos (2,4 % a 3,4 %) sin ser igual a ella; los documentos empleados aquí no indican el índice aplicado a esa parte. Como las líneas siguen a los precios, expresarlas en guaraníes constantes solo mostraría una recta: el poder adquisitivo de la línea es constante por construcción, y solo las canastas de 2011/2012 lo definen.
+
+| Año | Línea extrema, urbana | Línea extrema, rural | IPC, alimentos (junio) | Línea total, urbana | Línea total, rural | IPC, general (junio) | IPC sin alimentos (junio) |
+|---|---|---|---|---|---|---|---|
+| 2023 | 6,3 | 6,3 | 6,3 | 4,6 | 5,0 | 4,2 | 3,4 |
+| 2024 | 9,0 | 9,0 | 9,0 | 5,1 | 5,8 | 4,3 | 2,4 |
+| 2025 | 5,3 | 5,3 | 5,3 | 4,0 | 4,2 | 4,0 | 3,4 |
+
+: Aumento anual de las líneas de pobreza e inflación interanual de precios al consumidor en junio, 2023-2025 (%) {#tbl-pauvrete-lignes-ipc .striped}
+
+Fuente: líneas, @tbl-pauvrete-lignes (tasas calculadas a partir de los valores del INE); índice de precios al consumidor, Banco Central del Paraguay, variaciones interanuales de junio publicadas [@bcp-anexo-estadistico-2026-12-16, cuadros 14 b y 15].
+
+Nota: el índice de precios abarca solo el Área Metropolitana de Asunción; se aplica aquí también a las líneas rurales, como muestra la igualdad de las tasas de las líneas extremas. Cálculo: aumento de la línea entre el año $t-1$ y el año $t$, redondeado a un decimal.
+
 <!-- TODO (données) verser py-ine-lpe-urbana, py-ine-lpt-urbana, py-ine-lpe-rural, py-ine-lpt-rural (xlsx INE « Pobreza_valores mensuales … EPHC_2022_2025 », Wayback 20261217171516) ; puis rétablir le bloc _gen/pauvrete-mesure-tableau-series.md (ppg-scaffold) à la place du tableau tbl-pauvrete-lignes -->
 
 <!-- TODO (rédacteur) : la pièce INE qui donne la source du fichier des lignes (« Cálculos en base al IPC… ») n'a pas de clé propre ; la citation renvoie au rapport ; clé du xlsx à créer si le bibliographe l'admet -->

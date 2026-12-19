@@ -57,6 +57,8 @@ ENTETE = """\
 #   annuel (guaraníes), SML réel (guaraníes de 1980) et indice réel, 1980-2025 (2026, janvier-novembre, écarté).
 #   Cuadro 15 (IPC, Área Metropolitana de Asunción, base déc. 2017 = 100) : indice général et inflation
 #   interannuelle de décembre, 2017-2025 ; inflation interannuelle de juin, 2016-2026 (art. 255 du Code du travail).
+#   Cuadro 14 b (même indice, par agrégat) : inflation interannuelle de juin des biens alimentaires et de l'IPC
+#   hors aliments, 2016-2026 (rapprochées des lignes de pauvreté de l'INE, valeurs de juin).
 # mef-mefp2001-administracion-central-2003-2025 : corpus/mef/mefp2001-ac-2003-2025-anual.xlsx,
 #   onglets « Serie » (miles de millones) et « % PIB » ; cellules arrondies à 3 décimales.
 # dnit-presion-tributaria-2009-2020 : corpus/dnit/presion-tributaria-2009-2020.pdf (PIB 2020 préliminaire).
@@ -151,6 +153,29 @@ def _cuadro15(lignes) -> list[str]:
     return out
 
 
+# Cuadro 14 b : indice → série de l'inflation interannuelle de juin (colonne « Inter. » qui suit l'indice).
+C14B = (("Índice de bienes alimenticios", "bcp.inflacion_alim_jun"),
+        ("IPC sin alimentos", "bcp.inflacion_sin_alim_jun"))
+
+
+def _cuadro14b(lignes) -> list[str]:
+    """Inflation interannuelle de juin des biens alimentaires et de l'IPC hors aliments, 2016-2026."""
+    import datetime
+
+    entete = next(r for r in lignes if "Índice de bienes alimenticios" in r)
+    sous = next(r for r in lignes if "Inter." in r)
+    out = []
+    for libelle, serie in C14B:
+        c = entete.index(libelle) + 3  # Mens., Acum., Inter.
+        assert sous[c] == "Inter.", (libelle, sous[c])
+        for r in lignes:
+            d = r[0]
+            if isinstance(d, datetime.datetime) and d.month == 6 and 2016 <= d.year <= 2026:
+                out.append(_ligne(serie, d.year, float(r[c]), "%", "bcp-anexo-estadistico-2026-12-16",
+                                  f"Cuadro 14 b, {libelle}, variación interanual, junio {d.year}"))
+    return out
+
+
 def releve() -> str:
     import openpyxl
 
@@ -171,6 +196,7 @@ def releve() -> str:
     out += _cuadro11(lignes_c11)
     SORTIE_TRANCHES.write_text(_tranches(lignes_c11), encoding="utf-8")
     out += _cuadro15([list(r) for r in wb["CUADRO 15"].iter_rows(values_only=True)])
+    out += _cuadro14b([list(r) for r in wb["CUADRO 14 b"].iter_rows(values_only=True)])
     wb = openpyxl.load_workbook(CORPUS / "mef/mefp2001-ac-2003-2025-anual.xlsx", data_only=True,
                                 read_only=True)
     for onglet, suffixe, unite in (("Serie", "", "miles de millones PYG"), ("% PIB", "_pib", "% PIB")):

@@ -58,6 +58,20 @@ Source: Instituto Nacional de Estadística, file “Pobreza_valores mensuales �
 
 Note: household-survey family (INE). Values rounded to the guaraní, as in the INE file; current guaraníes, updated each year by the consumer price index of the Banco Central del Paraguay, so that their rise reflects prices and not a change of basket. These lines are national lines in guaraníes; they are not comparable with the international lines expressed in US dollars at purchasing power parity, which are not used in this chapter.
 
+**The lines and the consumer price index.** The INE does not say which index, or which month, it applies. Set against the year-on-year changes in June published by the central bank for its consumer price index (Área Metropolitana de Asunción), the yearly rise of the lines gives @tbl-pauvrete-lignes-ipc. The extreme lines, urban and rural, rose each year exactly as the food component of the index did between June and June: 6.3 % in 2023, 9.0 % in 2024 and 5.3 % in 2025, the same to the third decimal [@bcp-anexo-estadistico-2026-12-16, cuadro 14 b]. June is the month to which the INE brings incomes, as noted above. The total lines rose less, because their non-food part rose less than food prices: from 2.2 % to 3.5 % a year, close to the June change in the index excluding food (2.4 % to 3.4 %) without being equal to it; the documents used here do not give the index applied to this part. As the lines follow prices, expressing them in constant guaraníes would only show a flat line: the purchasing power of the line is constant by construction, and only the baskets of 2011/2012 define it.
+
+| Year | Extreme line, urban | Extreme line, rural | CPI, food (June) | Total line, urban | Total line, rural | CPI, general (June) | CPI excluding food (June) |
+|---|---|---|---|---|---|---|---|
+| 2023 | 6.3 | 6.3 | 6.3 | 4.6 | 5.0 | 4.2 | 3.4 |
+| 2024 | 9.0 | 9.0 | 9.0 | 5.1 | 5.8 | 4.3 | 2.4 |
+| 2025 | 5.3 | 5.3 | 5.3 | 4.0 | 4.2 | 4.0 | 3.4 |
+
+: Yearly rise of the poverty lines and year-on-year consumer price inflation in June, 2023-2025 (%) {#tbl-pauvrete-lignes-ipc .striped}
+
+Source: lines, @tbl-pauvrete-lignes (rates calculated from the INE values); consumer price index, Banco Central del Paraguay, year-on-year changes in June as published [@bcp-anexo-estadistico-2026-12-16, cuadros 14 b and 15].
+
+Note: the price index covers the Área Metropolitana de Asunción only; it is applied here to the rural lines as well, as the identity of the rates for the extreme lines shows. Calculation: rise of the line between year $t-1$ and year $t$, rounded to one decimal.
+
 <!-- TODO (données) verser py-ine-lpe-urbana, py-ine-lpt-urbana, py-ine-lpe-rural, py-ine-lpt-rural (xlsx INE « Pobreza_valores mensuales … EPHC_2022_2025 », Wayback 20261217171516) ; puis rétablir le bloc _gen/pauvrete-mesure-tableau-series.md (ppg-scaffold) à la place du tableau tbl-pauvrete-lignes -->
 
 <!-- TODO (rédacteur) : la pièce INE qui donne la source du fichier des lignes (« Cálculos en base al IPC… ») n'a pas de clé propre ; la citation renvoie au rapport ; clé du xlsx à créer si le bibliographe l'admet -->
