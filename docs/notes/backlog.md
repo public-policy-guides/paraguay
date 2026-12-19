@@ -619,6 +619,16 @@
       objetée : SILpy, Res. HCS 816/2024, HCD 2351/2024) ; Decretos 3816 (Ley 6381) et 6578 (Ley 6795) non lus ; date
       d'effet de la Ley 6381 (art. 9 nouveau : publication ou +6 mois) ; règlement IPS du taux de la proportionnelle ;
       articulation 65 ans (Ley 4290) / Ley 7446 art. 2 c).
+- [ ] (36e session, 2026-12-19 soir) Autres caisses (BESS 2025, « Estadísticas comparadas », cuadros 67-72, pp. 122-125) :
+      `reperes_paraguay.releve_cajas` (pdftotext -layout, colonnes par position ; contrôles : Total = somme des caisses,
+      cuadro 69 = cotisants/pensionnés à 0,005, cuadro 72 = prestation/salaire à 0,05 pt) → data/series/cajas.csv (224
+      valeurs) et site/<l>/retraites/_gen/cajas-2024.md (tbl-retraites-cajas, coupe 2024, 7 caisses) ; index Retraites
+      en + es : deux § (effectifs et rapports des 5 petites caisses ; salaires et prestations moyens), l. 3 « will
+      follow » réécrite (chiffres seulement ; règles des 5 caisses et de la caisse parlementaire à venir) ; page du
+      ratio 8,86/2,82 corrigée (pp. 122-123) ; test_cajas_bess. RESTE : règles des caisses Bancaria, Municipal, ANDE,
+      CAJUBI, Ferroviaria, Parlementaire (lois fondatrices à identifier sur la BACN — juriste) ; cuadros 21-66 (détail
+      par caisse : type de prestation, âge, sexe) non relevés, à reprendre si un chapitre leur est ouvert ; Ferroviaria :
+      salaire et prestation moyens identiques 2020-2022 (report de valeur probable, dit au texte sans interprétation).
 - [ ] (32e session, 2026-12-19 soir) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
       Caja Fiscal : déficits 2021-2025 forces 822 / Magisterio 597 / net 1 122 (IFP 2025 Tabla 33, p. 67) ; écart avec la
       présentation MEF (801/579/1 380 ≠ sommes de son propre tableau) dit ; cargos vacantes USD 84 M / 98 M (présentation
