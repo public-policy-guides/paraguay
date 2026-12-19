@@ -1393,48 +1393,55 @@ entries:
 # Chapitres emploi et salaire minimum (volume marche_travail), passe « définitions ».
 - id: fuerza-de-trabajo
   statut: provisoire
-  source_definition: {ref: ine-ephc-t4-2025-mercado-laboral}
+  source_definition: {ref: ine-ephc-boletin-t3-2026}
   voir_aussi: [desocupacion, subocupacion, ephc]
   en:
     terme: Labour force
     definition: >
-      Persons aged 15 and over who are employed or unemployed; the employment and unemployment rates
-      of the household survey relate to it or to the population of that age.
+      Persons aged 15 and over who, in the seven days before the interview, worked at least one hour in an
+      economic activity (the employed) or did not work, were available and actively looked for work (the
+      unemployed); the labour-force rate relates them to the population aged 15 and over.
   es:
     terme: Fuerza de trabajo
     definition: >
-      Personas de 15 años y más que están ocupadas o desocupadas, según la Encuesta Permanente de
-      Hogares Continua.
+      Personas de 15 y más años que, en los 7 días anteriores a la entrevista, realizaron alguna actividad
+      económica por lo menos durante 1 hora (ocupados) o no trabajaron, estaban disponibles y buscaron
+      activamente trabajo (desocupados); la tasa de la fuerza de trabajo las relaciona con la población
+      de 15 y más años.
 
 - id: desocupacion
   statut: provisoire
-  source_definition: {ref: ine-ephc-t4-2025-mercado-laboral}
+  source_definition: {ref: ine-ephc-boletin-t3-2026}
   voir_aussi: [fuerza-de-trabajo, subocupacion]
   en:
     terme: Unemployment
     definition: >
-      Situation of persons in the labour force who are not employed; the unemployment rate relates the
-      unemployed to the labour force (3.6 % in the fourth quarter of 2025).
+      Situation of persons aged 15 and over who did not work even one hour in the seven days before the
+      interview, were available to work and actively looked for work; the unemployment rate relates the
+      unemployed to the labour force.
   es:
     terme: Desocupación
     definition: >
-      Situación de las personas de la fuerza de trabajo que no están ocupadas; la tasa de desocupación
-      relaciona los desocupados con la fuerza de trabajo (3,6 % en el cuarto trimestre de 2025).
+      Situación de las personas de 15 y más años que no trabajaron ni 1 hora en los 7 días anteriores a la
+      entrevista, estaban disponibles para trabajar y buscaron activamente trabajo; la tasa de
+      desocupación relaciona los desocupados con la fuerza de trabajo.
 
 - id: subocupacion
   statut: provisoire
-  source_definition: {ref: ine-ephc-t4-2025-mercado-laboral}
+  source_definition: {ref: ine-ephc-boletin-t3-2026}
   voir_aussi: [fuerza-de-trabajo, desocupacion]
   en:
     terme: Time-related underemployment
     definition: >
-      Measure, separate from unemployment, of employed persons whose working time is insufficient
-      (3.5 % in the fourth quarter of 2025). The INE's operational definition is not reproduced here.
+      Situation of employed persons who work fewer than 30 hours a week in all their occupations, wish to
+      work more hours and are available to do so; with unemployment, part of the underutilisation of the
+      labour force.
   es:
     terme: Subocupación por insuficiencia de tiempo de trabajo
     definition: >
-      Medida, distinta de la desocupación, de las personas ocupadas con tiempo de trabajo insuficiente
-      (3,5 % en el cuarto trimestre de 2025); la definición operativa del INE no se reproduce aquí.
+      Situación de las personas ocupadas que trabajan menos de 30 horas por semana en su ocupación
+      principal y en las demás, desean trabajar más horas y están disponibles para hacerlo; junto con la
+      desocupación, forma parte de la subutilización de la fuerza de trabajo.
 
 - id: ocupacion-informal
   statut: valide
