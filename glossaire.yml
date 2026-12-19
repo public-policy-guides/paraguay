@@ -1345,6 +1345,36 @@ entries:
       línea; el INE la lee como el grado de desigualdad entre los pobres.
 
 # TODO (terminologue) : source du Gini : communiqué INE 11-05-2026 (clé ine-noticia-desigualdad-2025) ; définition formelle non lue.
+- id: desviacion-logaritmica-media
+  statut: provisoire
+  source_definition: {ref: ine-diptico-desigualdad-2022-2025}
+  voir_aussi: [indice-de-gini, razon-p90-p10]
+  en:
+    terme: Mean log deviation
+    definition: >
+      Inequality measure of the generalised entropy family, equal to zero for an equal distribution of
+      income and rising, without upper bound, with inequality.
+  es:
+    terme: Desviación logarítmica media
+    definition: >
+      Medida de desigualdad de la familia de entropía generalizada, que vale cero para una distribución
+      equitativa del ingreso y crece, sin límite superior, con la desigualdad.
+
+- id: razon-p90-p10
+  statut: provisoire
+  source_definition: {ref: ine-diptico-desigualdad-2022-2025}
+  voir_aussi: [indice-de-gini, desviacion-logaritmica-media]
+  en:
+    terme: P90/P10 ratio
+    definition: >
+      Ratio of the upper limit of the ninth income decile to that of the first: the income of the rich
+      as a multiple of that of the poor. It compares only the two ends of the distribution.
+  es:
+    terme: Razón P90/P10
+    definition: >
+      Cociente entre el límite superior del noveno decil de ingreso y el del primer decil: el ingreso de
+      los ricos como múltiplo del de los pobres. Compara solo los dos extremos de la distribución.
+
 - id: indice-de-gini
   statut: provisoire
   voir_aussi: [ingreso-per-capita]

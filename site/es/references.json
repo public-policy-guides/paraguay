@@ -2216,5 +2216,27 @@
   "language": "es",
   "URL": "https://www.bacn.gov.py/leyes-paraguayas/9490/ley-n-6670-establece-la-modernizacion-del-sistema-estadistico-nacional-sisen-y-crea-el-instituto-nacional-de-estadistica-ine",
   "note": "Promulgación 28-12-2020, publicación 30-12-2020 (BACN); texto leído en la BACN el 2026-12-19."
+ },
+ {
+  "id": "ine-diptico-desigualdad-2022-2025",
+  "type": "report",
+  "title": "Desigualdad de ingresos 2022-2025 (díptico)",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     8
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.ine.gov.py/Publicaciones/Biblioteca/documento/312/Diptico%20desigualdad%20de%20ingresos_2022-2025_INE.pdf",
+  "note": "Díptico de 2 p. (fecha: Last-Modified del servidor, 08-05-2026; comunicado del 11-05-2026). Copia Common Crawl vía Wayback (20260606023223) truncada a 5 MiB de 7 268 292 bytes: la página de los cuadros (flujo de contenido completo) se leyó por coordenadas el 2026-12-19; ine.gov.py inalcanzable."
  }
 ]

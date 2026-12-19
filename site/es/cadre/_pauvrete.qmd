@@ -206,12 +206,63 @@ Esta sección ocupa el lugar de una sección de largo plazo para el capítulo. U
 
 ## Desigualdad de ingresos {#sec-pauvrete-inegalites}
 
-El INE mide también la desigualdad del ingreso de los hogares mediante el [Índice de Gini](#g-indice-de-gini), que vale 0 cuando todos los ingresos son iguales y 1 cuando una sola persona recibe todo el ingreso. Su comunicado de prensa del 11 de mayo de 2026 da dos valores recientes: 0,439 en 2024 y 0,431 en 2025 [@ine-noticia-desigualdad-2025]. La desigualdad era más alta en los departamentos de Caaguazú (0,605) y Canindeyú (0,545), y más baja en Central (0,359), Cordillera (0,362) y Ñeembucú (0,366) [@ine-noticia-desigualdad-2025]. Estos valores son los del comunicado de prensa; el informe completo del INE sobre la desigualdad de ingresos en 2022-2025 no se emplea aquí, y por lo tanto no se dan los valores de 2022 y 2023, por área, ni los demás indicadores que calcula.
+El INE mide también la desigualdad del ingreso de los hogares mediante el [Índice de Gini](#g-indice-de-gini), que vale 0 cuando todos los ingresos son iguales y 1 cuando una sola persona recibe todo el ingreso. Su comunicado de prensa del 11 de mayo de 2026 da dos valores recientes: 0,439 en 2024 y 0,431 en 2025 [@ine-noticia-desigualdad-2025]. La desigualdad era más alta en los departamentos de Caaguazú (0,605) y Canindeyú (0,545), y más baja en Central (0,359), Cordillera (0,362) y Ñeembucú (0,366) [@ine-noticia-desigualdad-2025].
 
+El comunicado resume una publicación de dos páginas del INE (díptico), que da cuatro indicadores para cada año de 2022 a 2025, para el total del país, por área y por departamento, con los factores de expansión revisados en 2025 [@ine-diptico-desigualdad-2022-2025]. Además del índice de Gini, el INE calcula un coeficiente de Gini *top-coding* (suavizado), en el que los ingresos de los hogares del percentil más alto se reemplazan por el límite superior del percentil 99, para limitar la influencia de los ingresos más volátiles; la [desviación logarítmica media](#g-desviacion-logaritmica-media), una medida de la familia de entropía generalizada que vale cero para una distribución equitativa y crece con la desigualdad; y la [razón entre los percentiles 90 y 10](#g-razon-p90-p10) del ingreso (P90/P10), que compara solo los dos extremos de la distribución, expresando el ingreso de los ricos como múltiplo del de los pobres [@ine-diptico-desigualdad-2022-2025].
 
-<!-- RECHERCHE INE-GINI-RAPPORT : rapport INE « Desigualdad de ingresos 2022-2025 » (resumen/312), Gini 2022-2023, urbain/rural, P90/P10 (voir docs/notes/cadre-pauvrete-note.md, « Fiches de recherche ») -->
+| Año | Área | Índice de Gini | Gini *top-coding* | Desviación logarítmica media | Razón P90/P10 |
+|---|---|---:|---:|---:|---:|
+| 2022 | Total país | 0,445 | 0,423 | 0,341 | 7,554 |
+| 2023 | Total país | 0,438 | 0,417 | 0,331 | 6,934 |
+| 2024 | Total país | 0,439 | 0,415 | 0,334 | 6,831 |
+| 2025 | Total país | 0,431 | 0,397 | 0,330 | 5,917 |
+| 2022 | Urbana | 0,421 | 0,404 | 0,302 | 6,463 |
+| 2023 | Urbana | 0,416 | 0,398 | 0,297 | 6,260 |
+| 2024 | Urbana | 0,412 | 0,396 | 0,290 | 6,253 |
+| 2025 | Urbana | 0,397 | 0,380 | 0,269 | 5,550 |
+| 2022 | Rural | 0,468 | 0,425 | 0,395 | 7,808 |
+| 2023 | Rural | 0,469 | 0,436 | 0,391 | 7,657 |
+| 2024 | Rural | 0,484 | 0,436 | 0,433 | 6,872 |
+| 2025 | Rural | 0,502 | 0,414 | 0,496 | 5,896 |
 
-<!-- TODO (données) figure du Gini 2022-2025 quand la série est lue (py-ine-gini) -->
+: Indicadores de desigualdad de ingresos por área, Paraguay, 2022-2025 (ingreso per cápita del hogar; INE, EPHC, factores de expansión revisados en 2025) {#tbl-pauvrete-inegalites-aires .striped}
+
+Fuente: Instituto Nacional de Estadística, *Desigualdad de ingresos 2022-2025* (díptico), cuadro «Indicadores de desigualdad de ingresos por área de residencia» [@ine-diptico-desigualdad-2022-2025].
+
+Nota: familia de las encuestas de hogares (INE). Excluye Boquerón y Alto Paraguay, las comunidades indígenas y las viviendas colectivas. Índices de Gini entre 0 y 1; desviación logarítmica media desde 0; P90/P10: cociente entre el límite superior del noveno decil y el del primer decil. Valores publicados, con tres decimales; el díptico no da márgenes de error.
+
+A nivel nacional, el índice de Gini pasó de 0,445 en 2022 a 0,438 en 2023, 0,439 en 2024 y 0,431 en 2025 (@tbl-pauvrete-inegalites-aires). La razón P90/P10 bajó de 7,554 a 5,917, sobre todo entre 2024 y 2025 (desde 6,831). La evolución difiere según el área. En el área urbana, los cuatro indicadores bajaron entre 2024 y 2025. En el área rural, el índice de Gini subió de 0,484 a 0,502 y la desviación logarítmica media de 0,433 a 0,496, lo que el INE lee como un aumento de la desigualdad rural, mientras que el Gini *top-coding* bajó de 0,436 a 0,414 y la razón P90/P10 de 6,872 a 5,896 [@ine-diptico-desigualdad-2022-2025]. Los indicadores no se mueven todos en el mismo sentido en el área rural; sobre la desviación logarítmica media, el INE atribuye la leve mejora nacional al área urbana.
+
+Por departamento, el díptico da los cuatro indicadores para cada año (@tbl-pauvrete-inegalites-departements), sin márgenes de error. Las muestras departamentales de la misma encuesta son pequeñas, como lo muestra la precisión de las tasas de pobreza por departamento (@tbl-pauvrete-departements), de modo que un cambio de un año a otro en un departamento —el índice de Gini de Caaguazú subió de 0,512 en 2024 a 0,605 en 2025— debe leerse con cautela.
+
+::: {.callout-note collapse="true" title="Cuadro: índice de Gini por departamento, 2022-2025"}
+
+| Departamento | 2022 | 2023 | 2024 | 2025 |
+|---|---:|---:|---:|---:|
+| Caaguazú | 0,496 | 0,484 | 0,512 | 0,605 |
+| Canindeyú | 0,501 | 0,522 | 0,503 | 0,545 |
+| Asunción | 0,442 | 0,463 | 0,438 | 0,447 |
+| San Pedro | 0,505 | 0,470 | 0,455 | 0,441 |
+| Misiones | 0,468 | 0,462 | 0,465 | 0,438 |
+| Presidente Hayes | 0,412 | 0,410 | 0,457 | 0,434 |
+| Caazapá | 0,462 | 0,477 | 0,476 | 0,427 |
+| Guairá | 0,451 | 0,404 | 0,417 | 0,419 |
+| Itapúa | 0,457 | 0,458 | 0,439 | 0,415 |
+| Concepción | 0,476 | 0,459 | 0,437 | 0,415 |
+| Alto Paraná | 0,455 | 0,432 | 0,449 | 0,409 |
+| Paraguarí | 0,394 | 0,421 | 0,408 | 0,406 |
+| Amambay | 0,431 | 0,438 | 0,401 | 0,399 |
+| Ñeembucú | 0,426 | 0,432 | 0,423 | 0,366 |
+| Cordillera | 0,395 | 0,407 | 0,391 | 0,362 |
+| Central | 0,370 | 0,364 | 0,378 | 0,359 |
+
+: Índice de Gini del ingreso per cápita del hogar por departamento, Paraguay, 2022-2025 (INE, EPHC, factores de expansión revisados en 2025), en orden decreciente del valor de 2025 {#tbl-pauvrete-inegalites-departements .striped}
+
+Fuente: Instituto Nacional de Estadística, *Desigualdad de ingresos 2022-2025* (díptico), cuadro «Indicadores de desigualdad de ingresos por año, según departamento» [@ine-diptico-desigualdad-2022-2025].
+
+Nota: familia de las encuestas de hogares (INE). Boquerón y Alto Paraguay no están cubiertos. El cuadro del díptico da también, para cada departamento y año, el Gini *top-coding*, la desviación logarítmica media y la razón P90/P10; no se reproducen aquí. No se publican márgenes de error.
+
+:::
 
 En un periodo más largo, los únicos valores leídos aquí corresponden a la ponderación anterior y los difunde el MEF: el índice de Gini bajó de 0,573 en 2002 a 0,431 en 2021, y el MEF señala que «se estanca entre el 2020-2021» [@mef-dee-pobreza-2021]. La igualdad entre el valor de 2021 (0,431, ponderación anterior) y el de 2025 (0,431, ponderación revisada) es fortuita: ambos valores no se basan en los mismos factores de expansión, y no muestran que la desigualdad haya sido estable entre esos años.
 

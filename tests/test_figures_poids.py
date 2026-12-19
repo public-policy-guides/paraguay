@@ -406,3 +406,45 @@ def test_pauvrete_departements():
             assert num(e) == float(v["extrema_pct"]["estimacion"]) and num(cv) == float(v["extrema_pct"]["cv"])
             assert e.startswith("(") == (v["extrema_pct"]["imprecis"] == "1")
             assert num(p) == float(v["total_personas"]["estimacion"])
+
+
+def test_inegalites():
+    """inegalites.csv (díptico INE « Desigualdad de ingresos 2022-2025 », copie tronquée lue par coordonnées) :
+    valeurs que le texte du díptico cite en toutes lettres ; tbl-pauvrete-inegalites-aires et -departements
+    (en + es) = CSV ; 16 départements."""
+    import csv
+    import re
+
+    with open(RACINE / "data/series/inegalites.csv", encoding="utf-8") as f:
+        r = list(csv.DictReader(l for l in f if not l.startswith("#")))
+    v = {(x["champ"], int(x["annee"]), x["indicateur"]): float(x["valeur"]) for x in r}
+    assert len(v) == len(r) == 304
+    # Texte du díptico (paragraphes d'analyse, 2024 → 2025) et communiqué du 11-05-2026.
+    cites = {("Total", "gini"): (0.439, 0.431), ("Urbana", "gini"): (0.412, 0.397), ("Rural", "gini"): (0.484, 0.502),
+             ("Total", "gini_topcoding"): (0.415, 0.397), ("Urbana", "gini_topcoding"): (0.396, 0.380),
+             ("Rural", "gini_topcoding"): (0.436, 0.414), ("Total", "dlm"): (0.334, 0.330),
+             ("Urbana", "dlm"): (0.290, 0.269), ("Rural", "dlm"): (0.433, 0.496),
+             ("Total", "p90_p10"): (6.831, 5.917), ("Urbana", "p90_p10"): (6.253, 5.550),
+             ("Rural", "p90_p10"): (6.872, 5.896)}
+    for (champ, ind), (a, b) in cites.items():
+        assert (v[champ, 2024, ind], v[champ, 2025, ind]) == (a, b), (champ, ind)
+    gini25 = {"Caaguazú": 0.605, "Canindeyú": 0.545, "Asunción": 0.447, "San Pedro": 0.441, "Misiones": 0.438,
+              "Presidente Hayes": 0.434, "Caazapá": 0.427, "Guairá": 0.419, "Concepción": 0.415, "Itapúa": 0.415,
+              "Alto Paraná": 0.409, "Paraguarí": 0.406, "Amambay": 0.399, "Central": 0.359, "Cordillera": 0.362,
+              "Ñeembucú": 0.366}
+    assert {d: v[d, 2025, "gini"] for d in gini25} == gini25
+    for langue in ("en", "es"):
+        texte = (RACINE / f"site/{langue}/cadre/_pauvrete.qmd").read_text(encoding="utf-8")
+        num = (lambda s: float(s)) if langue == "en" else (lambda s: float(s.replace(",", ".")))
+        aires = dict(en={"Country": "Total", "Urban": "Urbana", "Rural": "Rural"},
+                     es={"Total país": "Total", "Urbana": "Urbana", "Rural": "Rural"})[langue]
+        bloc = texte.split("{#tbl-pauvrete-inegalites-aires")[0].rsplit("|---|", 1)[1]
+        lu = re.findall(r"^\| (\d{4}) \| ([^|]+?) \| ([\d.,]+) \| ([\d.,]+) \| ([\d.,]+) \| ([\d.,]+) \|$", bloc, re.M)
+        assert len(lu) == 12, langue
+        for y, a, *vals in lu:
+            assert [num(x) for x in vals] == [v[aires[a], int(y), i] for i in ("gini", "gini_topcoding", "dlm", "p90_p10")]
+        bloc = texte.split("{#tbl-pauvrete-inegalites-departements")[0].rsplit("|---|", 1)[1]
+        lu = re.findall(r"^\| ([^|]+?) \| ([\d.,]+) \| ([\d.,]+) \| ([\d.,]+) \| ([\d.,]+) \|$", bloc, re.M)
+        assert {d for d, *_ in lu} == set(gini25), langue
+        for d, *vals in lu:
+            assert [num(x) for x in vals] == [v[d, y, "gini"] for y in range(2022, 2026)]

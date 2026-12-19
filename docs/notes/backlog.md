@@ -575,7 +575,7 @@
         `csv`, `prefixe`, tracé « lignes ») et incluses en + es ; extrême 2023 (4,4) confirmé sur tableau (p. 23).
   - [ ] Données (reste) : lignes py-ine-lpe/lpt-urbana/rural (xlsx lu, valeurs déjà en tableau), effectifs par aire,
         py-mef-pobreza-total-ancienne-ponderation (relais) ; blocs `_gen/` restants par la même voie (pas ppg-scaffold).
-  - [ ] Documentaliste : série rétropolée 1997-2021 (INE-POBREZA-SERIE-RETRO) ; rapport Gini (INE-GINI-RAPPORT) ; méthode
+  - [ ] Documentaliste : série rétropolée 1997-2021 (INE-POBREZA-SERIE-RETRO) ; ~~rapport Gini (INE-GINI-RAPPORT)~~ (30e : díptico INE doc. 312, copie Common Crawl TRONQUÉE à 5 Mio mais page des tableaux lisible → `releve_inegalites`, `data/series/inegalites.csv` (304 valeurs), `tbl-pauvrete-inegalites-aires` + `-departements` (repliée) en + es, glossaire DLM et P90/P10, test ; RESTE : copie entière du PDF quand ine.gov.py répondra, et relance du relevé) ; ~~méthode EIGCV / Ley 6670 art. 13 h~~ (30e : faits, clés `ine_eigcv_2011_metodologia`, `ley6670_2020`) ; méthode
         du contrefactuel (PREST-INE-CONTREF) ; ~~IPC général/alimentaire~~ (29e : p. 32 « IPC de alimentos », vrai pour les lignes extrêmes seulement) ; ~~−0,5/−0,7 pt vs 0,2 pt~~
         (29e : effet conjoint p. 12 ; poids −0,8 à −1,7, almuerzo +0,2 à +1,6, pp. 8, 10 ; série anterior 2022-2024 au tableau) ; ~~extrême 2023~~ (fait) ;
         ~~définitions brecha/severidad~~ (29e : pp. 17-19, 27 ; glossaire sourcé) ; ~~départements complets~~ (29e : Anexo

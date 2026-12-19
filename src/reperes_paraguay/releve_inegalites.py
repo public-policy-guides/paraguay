@@ -1,0 +1,180 @@
+"""Relevé des indicateurs d'inégalité de revenu (INE, díptico « Desigualdad de ingresos 2022-2025 »).
+
+La copie du díptico est TRONQUÉE (Common Crawl a coupé le PDF à 5 Mio sur 7 268 292 octets : plus d'arbre des pages,
+``pdftotext`` échoue). Le flux de contenu de la page des tableaux (objet 2) est pourtant complet : on le décompresse,
+on rejoue les opérateurs de texte (Tm, Td, cm) et l'on regroupe les caractères par coordonnées. Valeurs LUES, jamais
+calculées. Écrit ``data/series/inegalites.csv``. Le corpus est ``$PY_CORPUS``.
+
+    PYTHONPATH=src uv run python -m reperes_paraguay.releve_inegalites
+"""
+
+from __future__ import annotations
+
+import os
+import re
+import zlib
+from collections import defaultdict
+from pathlib import Path
+
+CORPUS = Path(os.environ.get("PY_CORPUS", Path.home() / "data/policy-guides-sources/paraguay/corpus"))
+PDF = CORPUS / "ephc-annuelle/doc/Diptico_desigualdad_ingresos_2022-2025_INE.pdf"
+OBJET = 2
+SORTIE = Path("data/series/inegalites.csv")
+INDICATEURS = ("gini", "gini_topcoding", "dlm", "p90_p10")
+AIRES = ("Total", "Urbana", "Rural")
+DEPARTEMENTS = ("Asunción", "Concepción", "San Pedro", "Cordillera", "Guairá", "Caaguazú", "Caazapá", "Itapúa",
+                "Misiones", "Paraguarí", "Alto Paraná", "Central", "Ñeembucú", "Amambay", "Canindeyú",
+                "Presidente Hayes")
+# Libellés tels que la couche texte les rend (lettres interverties par l'ordre de dessin des glyphes).
+LIBELLES = {"Toatl país": "Total", "San Pedor": "San Pedro", "Codrillear": "Cordillera", "Paarguarí": "Paraguarí",
+            "Alto Paarná": "Alto Paraná", "Centarl": "Central", "Pdte. Hayes": "Presidente Hayes"}
+ENTETE = """\
+# Indicateurs d'inégalité du revenu par habitant, 2022-2025 (INE, EPHC annuelle, pondération « revisión 2025 » ;
+#   Boquerón, Alto Paraguay, communautés indigènes et logements collectifs exclus).
+# Engendré par reperes_paraguay.releve_inegalites ; ne pas éditer à la main. Valeurs LUES.
+# ine-diptico-desigualdad-2022-2025 : tableaux « Indicadores de desigualdad de ingresos por área de residencia »
+#   et « … por año, según departamento ». gini = coeficiente de Gini ; gini_topcoding = Gini « top-coding
+#   (suavizado) » ; dlm = desviación logarítmica media ; p90_p10 = razón P90/P10.
+champ,annee,indicateur,valeur,source,localisation
+"""
+
+
+def _unesc(b: bytes) -> str:
+    b = re.sub(rb"\\\r\n?|\\\n", b"", b)
+    out, i = bytearray(), 0
+    while i < len(b):
+        if b[i] == 92 and i + 1 < len(b):
+            j, k = i + 1, b""
+            while j < len(b) and len(k) < 3 and 48 <= b[j] <= 55:
+                k += bytes([b[j]])
+                j += 1
+            if k:
+                out.append(int(k, 8))
+                i = j
+            else:
+                out.append({110: 10, 114: 13, 116: 9}.get(b[i + 1], b[i + 1]))
+                i += 2
+            continue
+        out.append(b[i])
+        i += 1
+    return out.decode("latin1")
+
+
+def _mul(a, b):
+    return [a[0] * b[0] + a[1] * b[2], a[0] * b[1] + a[1] * b[3], a[2] * b[0] + a[3] * b[2],
+            a[2] * b[1] + a[3] * b[3], a[4] * b[0] + a[5] * b[2] + b[4], a[4] * b[1] + a[5] * b[3] + b[5]]
+
+
+def glyphes(pdf: Path = PDF, objet: int = OBJET) -> list[tuple[float, float, str]]:
+    """Chaînes horizontales du flux de contenu, avec leur position (x, y) dans la page."""
+    d = pdf.read_bytes()
+    m = re.search(rb"(?<!\d)%d 0 obj.{0,400}?stream\r?\n" % objet, d, re.DOTALL)
+    flux = zlib.decompressobj().decompress(d[m.end():d.find(b"endstream", m.end())])
+    tok = re.compile(rb"\[(?:[^\]\\]|\\.)*\]\s*TJ|\((?:[^)\\]|\\.)*\)\s*Tj|(?:-?[\d.]+\s+){6}(?:Tm|cm)"
+                     rb"|(?:-?[\d.]+\s+){2}T[dD]|BT|\bq\b|\bQ\b", re.DOTALL)
+    tm, lm, ctm, pile, res = [1, 0, 0, 1, 0, 0], [0, 0], [1, 0, 0, 1, 0, 0], [], []
+    for t in tok.finditer(flux):
+        x = t.group(0)
+        if x.endswith(b"Tm"):
+            tm = list(map(float, x.split()[:6]))
+            lm = tm[4:]
+        elif x.endswith(b"cm"):
+            ctm = _mul(list(map(float, x.split()[:6])), ctm)
+        elif x == b"q":
+            pile.append(ctm[:])
+        elif x == b"Q":
+            ctm = pile.pop()
+        elif x == b"BT":
+            tm, lm = [1, 0, 0, 1, 0, 0], [0, 0]
+        elif x.endswith((b"Td", b"TD")):
+            dx, dy = map(float, x.split()[:2])
+            lm = [lm[0] + dx * tm[0] + dy * tm[2], lm[1] + dx * tm[1] + dy * tm[3]]
+            tm = tm[:4] + lm
+        else:
+            s = "".join(_unesc(y) for y in re.findall(rb"\(((?:[^)\\]|\\.)*)\)", x, re.DOTALL))
+            p = _mul(tm, ctm)
+            if abs(p[1]) < 0.5:  # en-têtes verticaux écartés
+                res.append((p[4], p[5], s))
+    return res
+
+
+def _lignes(gl, xmin, xmax, tol=1.6):
+    """Regroupe les glyphes d'une bande x en lignes (y proches), chaque ligne en mots séparés par les blancs."""
+    par_y = defaultdict(list)
+    for x, y, s in gl:
+        if xmin <= x <= xmax:
+            par_y[round(y)].append((x, s))
+    lignes, ys = [], sorted(par_y, reverse=True)
+    for y in ys:
+        cars = sorted(par_y[y])
+        texte, dernier = "", None
+        for x, s in cars:
+            if dernier is not None and x - dernier > 2.5:
+                texte += " "
+            texte += s
+            dernier = x + 2.2 * len(s)
+        lignes.append((y, texte))
+    return lignes
+
+
+NOMBRE = re.compile(r"\d+,\d{3}")
+XFIN = 630  # bord droit du tableau par département (x ≈ 9-620) ; étiquettes des graphiques au-delà de 640
+
+
+def releve(gl=None) -> list[dict]:
+    gl = glyphes() if gl is None else gl
+    rows = []
+    # Tableau par aire : lignes « 2022 … 2025 » suivies de 12 nombres (Total, Urbana, Rural × 4 indicateurs).
+    for y, t in _lignes(gl, 0, 10_000):
+        m = re.match(r"^(202[2-5])\s+(.*)$", t.strip())
+        if m and len(NOMBRE.findall(m.group(2))) == 12:
+            v = NOMBRE.findall(m.group(2))
+            for a, aire in enumerate(AIRES):
+                for i, ind in enumerate(INDICATEURS):
+                    rows.append({"champ": aire, "annee": int(m.group(1)), "indicateur": ind,
+                                 "valeur": v[4 * a + i], "loc": "cuadro por área de residencia"})
+    assert len(rows) == 4 * 3 * 4, len(rows)
+    # Tableau par département : nom, puis 4 années × (gini, gini_topcoding, dlm, p90_p10). La couche texte insère des
+    # blancs dans les noms et, pour les premières lignes, dessine la colonne P90/P10 un point plus haut (ou les autres
+    # colonnes un point plus bas) : on réunit la ligne du nom et ses voisines à ±1,6 point.
+    noms = {**{d: d for d in DEPARTEMENTS}, **LIBELLES}
+    cle = {n.replace(" ", ""): v for n, v in noms.items()}
+    lignes = _lignes(gl, 0, XFIN)
+    for y, t in lignes:
+        lettres = re.match(r"^([^\d]+)", t.strip())
+        champ = cle.get(lettres.group(1).replace(" ", "")) if lettres else None
+        if champ is None:
+            continue
+        groupes = [NOMBRE.findall(t2.replace(lettres.group(1), "", 1) if y2 == y else t2)
+                   for y2, t2 in lignes if abs(y2 - y) <= 1.6]
+        groupes = [g for g in groupes if g]
+        if len(groupes) == 1:
+            v = groupes[0]
+        else:
+            g12 = next(g for g in groupes if len(g) == 12)
+            g4 = next(g for g in groupes if len(g) == 4)
+            v = [w for a in range(4) for w in g12[3 * a:3 * a + 3] + [g4[a]]]
+        assert len(v) == 16, (champ, t)
+        if champ == "Total":  # ligne « Total país » du tableau départemental : contrôlée contre le tableau par aire
+            assert v == [r["valeur"] for r in rows[:48] if r["champ"] == "Total"], v
+            continue
+        for a in range(4):
+            for i, ind in enumerate(INDICATEURS):
+                rows.append({"champ": champ, "annee": 2022 + a, "indicateur": ind, "valeur": v[4 * a + i],
+                             "loc": "cuadro por departamento"})
+    assert len(rows) == 48 + 16 * 16, len(rows)
+    return rows
+
+
+def ecrire(rows, sortie: Path = SORTIE) -> None:
+    with sortie.open("w", encoding="utf-8") as f:
+        f.write(ENTETE)
+        for r in rows:
+            f.write(f"{r['champ']},{r['annee']},{r['indicateur']},{r['valeur'].replace(',', '.')},"
+                    f"ine-diptico-desigualdad-2022-2025,{r['loc']}\n")
+
+
+if __name__ == "__main__":
+    r = releve()
+    ecrire(r)
+    print(f"{len(r)} valeurs → {SORTIE}")
