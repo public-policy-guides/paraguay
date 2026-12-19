@@ -287,7 +287,7 @@
         a des onglets en français seulement (`ONGLETS`).
       - [ ] Données (reste) : ~~série DGJP~~ (faite, 24e : page MEF), saisie des barèmes art. 3 b), 12, 17 de la Ley 7633 (29e : grille art. 17 = art. 18 saisie en entier,
         `tbl-cf-fuerzas-tasas` en + es, test, fiche BACN au corpus ; art. 12 déjà en tableau (lignes 25 et 30 + règle « un point
-        par an », vérifiée sur la grille complète) ; art. 3 : définitions non numérotées sur BACN, « b) » à identifier) ; Caja Fiscal par
+        par an », vérifiée sur la grille complète) ; ~~art. 3 b)~~ (30e : identifié — la Ley 7633 art. 3 ne contient que des définitions sans lettres ; la grille « art. 3 b) » est celle de la Ley 7446 (IPS, accident du travail), déjà en tableau dans retraites/_ips.qmd ; sa saisie comme barème reste au TODO de ce chapitre)) ; Caja Fiscal par
         secteur : fait en PYG (26e, page MEF) ; IFP 2025 tabla 32-33 (USD) non saisie, inutile désormais.
       - [ ] Tekoporã : la CEPAL dit 4 participants par ménage, le barème MDS en compte jusqu'à 7 — à trancher au manuel.
       - [ ] Relecture es par un locuteur : incorporación gradual, acceso anticipado, sectores deficitarios/superavitarios,
