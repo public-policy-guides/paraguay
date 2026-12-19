@@ -145,10 +145,15 @@
 - [x] (12e session) Pile #7→#11 FUSIONNÉE sur openfisca/openfisca-paraguay (main 90fbfe6, 0.5.0) ; branches distantes et
       worktrees supprimés. Échecs CI de #9/#10 = job dbnomics (push concurrent refusé), relancés, verts.
 - [x] Modèle : PR #12 (`tbs/forme-anglais`, 0.5.1) FUSIONNÉE (main fef0dda).
-- [ ] Modèle : lien de la Ley 7446/2024 absent dans `tasa_empleador_general.yaml` (SILpy 145203 injoignable d'ici le
-      12e jour ; pas de page BACN trouvée) — ajouter un href vérifié.
-- [ ] Modèle : art. 41 Ley 6380 (IDU « único y definitivo » pour un résident, base de #10) non revérifié en 12e session.
-- [ ] Modèle : aucun agrégat (total des impôts, revenu disponible) ; l'IDU n'est rattaché à rien.
+- [x] (23e session) Modèle : href Gaceta (getDocumento/90196, URL de la référence `ley7446_2024` du guide) ajouté à
+      `tasa_empleador_general.yaml` ; art. 41 Ley 6380 relu sur la BACN (dernier alinéa : « pago único y definitivo »
+      pour la personne physique résidente) et cité dans `irp_capital.py`. Branche `tbs/href-ley7446` (0.5.2, 4d15fcd
+      + uv.lock), POUSSÉE, PR non ouverte (accord requis) ; 16 tests, ruff OK.
+- [ ] Modèle : aucun agrégat (total des impôts, revenu disponible) ; l'IDU n'est rattaché à rien. **À trancher** (choix
+      de périmètre) : (A) un seul agrégat `impuestos_directos` = IRP + IDU + aporte IPS salarié, sans revenu disponible
+      — simple, sans hypothèse sur l'IVA ; (B) A + `ingreso_disponible` = revenus − impôts directs + Tekoporã + pension
+      universelle — utile à l'app, mais suppose de trancher Tekoporã et l'unité (persona/familia) ; (C) attendre la
+      décision IVA. Recommandé : A (B quand Tekoporã sera tranché).
 - [x] App et deploy repointés sur openfisca-paraguay main@fef0dda (0.5.1) : app a38585c (7 tests OK), deploy 03213a7,
       lab-paraguay redéployé (HTTP 200, 0,13 Go).
 - [ ] Modèle (2026-12-18, 4e session) : `tbs/periodicite-irp-add` FUSIONNÉE en amont (PR #5, puis #6 : origin/main 0.2.3) ;
@@ -553,10 +558,10 @@
   - [x] (fait en en+es, citation `decreto3139_2024, art. 6` ; plan YAML non retouché) Pension universelle : « listado de potenciales destinatarios » (Decreto 3139/2024, art. 6, lu sur la Gaceta
         n° 265) au lieu d'« inscription » dans le plan et le chapitre ; citer la Gaceta (remplace le TODO de la
         ligne « Decreto 3139/2024 art. 6 » ci-dessus).
-  - [ ] Modèle : `tasa_empleador_general` → art. 17 du Decreto-Ley 1860/1950 modifié (Ley 98/1992) ; la Ley 7446/2024
+  - [x] (fait avant la 23e ; href ajouté en 23e) Modèle : `tasa_empleador_general` → art. 17 du Decreto-Ley 1860/1950 modifié (Ley 98/1992) ; la Ley 7446/2024
         (Gaceta n° 269) crée le 2,5 % additionnel (art. 7, art. 17 bis) et l'affecte au fonds Enfermedad-Maternidad
         (art. 9, +0,5 point par an) : réponse au « NV bloquant : fondement du 2,5 % ».
-  - [ ] IRP : l'art. 41 de la Ley 6380 (V, BACN) rend l'IDU « único y definitivo » aussi pour le non-résident.
+  - [x] (23e, cité dans le modèle) IRP : l'art. 41 de la Ley 6380 (V, BACN) rend l'IDU « único y definitivo » aussi pour le non-résident.
   - [ ] R.G. 69/2020 : arts. 8 et suivants non lus (PDF DNIT injoignable) ; IVA 8 → 10 % toujours indécidable.
 - [ ] Pauvreté, série 2017-2021 : xlsx INE « Factor Revision 2025 » non archivé (8 essais en 404) → Ernesto / VPN.
 
