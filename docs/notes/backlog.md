@@ -266,6 +266,10 @@
         confirmation DGJP du périmètre 2020-2025 ; versement du 13e haber après la Ley 7633 ; Ley 2527 dans la Gaceta
         de 2004 (non cherchée) ; ~~tableaux par régime de l'étude (Tablas 10-17)~~ repris en 26e (`tbl-cf-actuarial`,
         en + es, valeurs tronquées au million comme le texte de l'étude, pp. 95-98).
+        (26e) Date d'effet de la Ley 2345 : pas d'article de vigueur, art. 18 (abrogations à la publication) et Código
+        Civil art. 1 (lendemain de la publication → 31-12-2003), lus sur BACN ; phrase en + es, clé `ley1183_1985`.
+        Gaceta Oficial INJOIGNABLE le 2026-12-19 (curl et reperes-py-gaceta : délai dépassé) → Ley 2527 dans la
+        Gaceta de 2004 à rechercher plus tard (le corpus Gaceta ne couvre que 2019 ; la Ley 2345 y est : getDocumento/22721).
       - [x] (26e session) Caja Fiscal par secteur en PYG 2003-2025 : six lignes du tableau « Superávit/Déficit » de la
         page MEF → `cajafiscal.resultado_<secteur>` (138 valeurs, securite-sociale.csv) ; figure `fig-caja-fiscal-secteurs`
         (tracé « secteurs ») et phrases (en + es) dans `sec-cf-rendement` de `_caja_fiscal` (Magisterio premier déficit

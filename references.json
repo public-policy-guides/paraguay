@@ -2167,5 +2167,22 @@
   "language": "es",
   "URL": "https://www.mef.gov.py/sites/default/files/2026-02/Caja_Fiscal_Est_Actuarial_2023.pdf",
   "note": "Septiembre de 2024, firmado el 28-10-2024; publicado en el sitio del MEF (2026-02). Copia local: corpus/mef/caja-fiscal-estudio-actuarial-2023.pdf."
+ },
+ {
+  "id": "ley1183_1985",
+  "type": "legislation",
+  "title": "Ley N° 1183 Código Civil",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "1183",
+  "issued": {
+   "date-parts": [
+    [
+     1985
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/5293/codigo-civil",
+  "note": "Texto consultado en la BACN el 19-12-2026 (art. 1: vigencia de las leyes)."
  }
 ]
