@@ -818,6 +818,48 @@ FIGURES.append(Figure(
 ))
 
 
+# Informalité 2012-2022 par groupe (« serie comparable », 4e trimestre, pondération antérieure) : petits multiples,
+# un groupe de classes par panneau ; pauvreté 2017-2022 seulement.
+_A = "ephc.informalidad_no_agro_t4_2012"
+_GROUPES_2012 = (
+    ({"en": "By occupational category", "es": "Por categoría ocupacional"}, (
+        ("_cat_publico", "Public employees", "Empleados públicos"),
+        ("_cat_privado", "Private employees", "Empleados privados"),
+        ("_cat_cuenta_propia", "Own-account workers", "Cuenta propia"),
+        ("_cat_domestico", "Domestic workers", "Trabajo doméstico"))),
+    ({"en": "By age", "es": "Por edad"}, (
+        ("_edad_15_19", "15 to 19", "15 a 19"), ("_edad_25_29", "25 to 29", "25 a 29"),
+        ("_edad_40_44", "40 to 44", "40 a 44"), ("_edad_65_mas", "65 and over", "65 y más"))),
+    ({"en": "By years of schooling", "es": "Por años de estudio"}, (
+        ("_estudio_1_6", "1 to 6 years", "1 a 6 años"), ("_estudio_7_12", "7 to 12 years", "7 a 12 años"),
+        ("_estudio_13_18", "13 to 18 years", "13 a 18 años"))),
+    ({"en": "By size of the firm", "es": "Por tamaño de la empresa"}, (
+        ("_empresa_1", "Alone", "Solo"), ("_empresa_6_10", "6 to 10 persons", "6 a 10 personas"),
+        ("_empresa_21_50", "21 to 50 persons", "21 a 50 personas"),
+        ("_empresa_500_mas", "More than 500", "Más de 500"))),
+    ({"en": "By branch of activity", "es": "Por rama de actividad"}, (
+        ("_rama_industria", "Manufacturing", "Industria"), ("_rama_construccion", "Construction", "Construcción"),
+        ("_rama_comercio", "Trade, restaurants, hotels", "Comercio, restaurantes, hoteles"),
+        ("_rama_finanzas", "Finance, real estate", "Finanzas, inmuebles"))),
+    ({"en": "By household poverty (2017-2022)", "es": "Por pobreza del hogar (2017-2022)"}, (
+        ("_pobre", "Poor", "Pobres"), ("_no_pobre", "Non-poor", "No pobres"))),
+)
+FIGURES.append(Figure(
+    slug="emploi-informalite-groupes-longue", volume="marche_travail", csv=CSV_EMPLOI, prefixe="",
+    titre={"en": "Informal employment outside agriculture by group, Paraguay, 2012-2022, fourth quarter, earlier weighting (% of employed persons outside agriculture in the group)",
+           "es": "Ocupación informal no agropecuaria por grupo, Paraguay, 2012-2022, cuarto trimestre, ponderación anterior (% de los ocupados no agropecuarios del grupo)"},
+    colonnes=[Colonne(_A + s, {"en": f"{p['en']}: {en} (%)", "es": f"{p['es']}: {es} (%)"}, 1)
+              for p, g in _GROUPES_2012 for s, en, es in g],
+    panneaux=tuple((p, tuple(_A + s for s, _en, _es in g)) for p, g in _GROUPES_2012),
+    etiquettes={"en": {_A + s: en for _p, g in _GROUPES_2012 for s, en, _es in g},
+                "es": {_A + s: es for _p, g in _GROUPES_2012 for s, _en, es in g}},
+    source={"en": "Instituto Nacional de Estadística (INE), tables “Población de 15 y más años de edad ocupada y ocupación informal no agropecuaria por año, según …”, 2012-2022 (occupational category, age groups, years of schooling, size of the firm, branch of activity) and 2017-2022 (poverty status), editions archived in October 2023 [@ine-ocupacion-informal-2012-2022-cuadros; @ine-ocupacion-informal-pobreza-2017-2022].",
+            "es": "Instituto Nacional de Estadística (INE), cuadros «Población de 15 y más años de edad ocupada y ocupación informal no agropecuaria por año, según …», 2012-2022 (categoría ocupacional, grupos de edad, años de estudio, tamaño de la empresa, rama de actividad) y 2017-2022 (condición de pobreza), ediciones archivadas en octubre de 2023 [@ine-ocupacion-informal-2012-2022-cuadros; @ine-ocupacion-informal-pobreza-2017-2022]."},
+    note={"en": "survey family (INE). Fourth quarter of each year, “serie comparable” linking the EPH (2012-2016) and the EPHC (2017-2022), weights prior to the 2025 revision; same series as the grey line of @fig-emploi-informalite-longue, not joined to the 2022-2025 tables of @sec-emploi-informalite-qui. Selected classes only; all classes are in the Data tab of this figure or in the INE files. The size classes differ from those of the 2022-2025 tables. The poverty table excludes live-in domestic workers and starts in 2017; poverty is the monetary poverty of the household on the earlier method. Excludes the departments of Boquerón and Alto Paraguay. Percentages as published, rounded here to one decimal.",
+          "es": "familia de las encuestas (INE). Cuarto trimestre de cada año, «serie comparable» que enlaza la EPH (2012-2016) y la EPHC (2017-2022), factores de ponderación anteriores a la revisión 2025; misma serie que la línea gris de @fig-emploi-informalite-longue, no empalmada con los cuadros 2022-2025 de @sec-emploi-informalite-qui. Solo algunas clases; todas figuran en la pestaña Datos de este gráfico o en los archivos del INE. Las clases de tamaño difieren de las de los cuadros 2022-2025. El cuadro de pobreza excluye el trabajo doméstico sin retiro y empieza en 2017; la pobreza es la pobreza monetaria del hogar con el método anterior. Excluye los departamentos de Boquerón y Alto Paraguay. Porcentajes tal como se publican, redondeados aquí a un decimal."},
+    trace="grille",
+))
+
 def _annees(fig: Figure, series) -> list[int]:
     return sorted({a for c in fig.colonnes for a in series[c.serie]})
 
@@ -907,17 +949,25 @@ def graphique(fig: Figure, series, langue: str):
     elif fig.trace == "grille":
         # petits multiples : un panneau par indicateur, mêmes séries (aires) dans chaque panneau
         n = len(fig.panneaux)
-        f, axes = plt.subplots((n + 1) // 2, 2, figsize=(9, 3.2 * ((n + 1) // 2)))
+        # mêmes séries dans chaque panneau (légende unique, clé = suffixe après « . ») ou groupes propres à chaque
+        # panneau (légende par panneau, clé = identifiant complet) ; année absente d'une série = trou.
+        propres = any(sid in fig.etiquettes[langue] for _t, ids in fig.panneaux for sid in ids)
+        f, axes = plt.subplots((n + 1) // 2, 2, figsize=(9, (4.0 if propres else 3.2) * ((n + 1) // 2)))
         for k, (ax, (titre, ids)) in enumerate(zip(f.axes, fig.panneaux)):
-            for sid, couleur, marque in zip(ids, (gris, bleu, orange), ("o", "s", "^")):
+            for sid, couleur, marque in zip(ids, (gris, bleu, orange, "#548235"), ("o", "s", "^", "D")):
                 s = series[sid]
-                ax.plot(annees, [s[a] for a in annees], marker=marque, color=couleur,
-                        label=fig.etiquettes[langue][sid.split(".", 1)[1]])
+                ax.plot(annees, [s.get(a, float("nan")) for a in annees], marker=marque, color=couleur,
+                        markersize=4 if propres else 6,
+                        label=fig.etiquettes[langue][sid if propres else sid.split(".", 1)[1]])
             ax.set_title(titre[langue], fontsize=10)
-            ax.set_ylim(bottom=0)
-            if k == 0:
+            ax.set_ylim(bottom=0, top=100 if propres else None)
+            if propres:  # légende sous le panneau, pour ne pas couvrir les courbes
+                ax.legend(frameon=False, fontsize=8, loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=2)
+            elif k == 0:
                 ax.legend(frameon=False, fontsize=9, loc="lower left")
-        sep = (lambda v, _p: nombre(v, langue, 1 if v == 0 or abs(v) >= 1 else 2))
+        for ax in f.axes[n:]:
+            ax.set_visible(False)
+        sep = (lambda v, _p: nombre(v, langue, 0 if propres else 1 if v == 0 or abs(v) >= 1 else 2))
     elif fig.trace == "paliers":
         # niveau constant d'une date d'effet à la suivante ; pas de trait à travers une lacune
         s = series[fig.colonnes[0].serie]
@@ -956,7 +1006,7 @@ def graphique(fig: Figure, series, langue: str):
         ax.set_ylabel(e["y"])
         ax.legend(frameon=False, fontsize=9, loc="lower left")
     for ax in f.axes:
-        pas = 1 if len(annees) <= 12 else 2 if len(annees) <= 24 else 5
+        pas = 1 if len(annees) <= (8 if fig.trace == "grille" else 12) else 2 if len(annees) <= 24 else 5
         ax.set_xticks([a for a in annees if (a - annees[0]) % pas == 0] if pas < 5 else [a for a in annees if a % 5 == 0])
         ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(sep))
         ax.spines[["top", "right"]].set_visible(False)

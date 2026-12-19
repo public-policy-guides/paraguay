@@ -400,6 +400,103 @@ def _informalite_2012_2022(out: list[str]) -> None:
             bloc = None
 
 
+# Même édition archivée (Wayback 20231025, dossier documento/50) : autres Cuadros de la « serie comparable »
+# 2012-2022 (4e trimestre, pondération antérieure). Libellé → suffixe ; mêmes suffixes que CUADROS_INFORMEL quand
+# les classes sont les mêmes (les tailles d'entreprise ne le sont pas). Contrôle : ligne « Total 1/ » = Cuadro
+# área y sexo. Non relevés : « No disponible », « No sabe », « Electricidad, gas y agua » (moins de 30 cas).
+_ANC = "ephc.informalidad_no_agro_t4_2012"
+CUADROS_ANCIENS = [
+    ("informal-categoria-2012-2022.xls", {
+        "Empleado /obrero público": "_cat_publico", "Empleado /obrero privado": "_cat_privado",
+        "Empleador o patrón": "_cat_empleador", "Trabajador por cuenta propia": "_cat_cuenta_propia",
+        "Trabajador familiar no remunerado": "_cat_familiar", "Trabajador doméstico": "_cat_domestico"}),
+    ("informal-edad-2012-2022.xls", {
+        "15-19": "_edad_15_19", "20-24": "_edad_20_24", "25-29": "_edad_25_29", "30-34": "_edad_30_34",
+        "35-39": "_edad_35_39", "40-44": "_edad_40_44", "45-49": "_edad_45_49", "50-54": "_edad_50_54",
+        "55-59": "_edad_55_59", "60-64": "_edad_60_64", "65 y más": "_edad_65_mas"}),
+    ("informal-estudio-2012-2022.xls", {
+        "Sin instrucción": "_estudio_0", "1 a 6 años": "_estudio_1_6", "7 a 12 años": "_estudio_7_12",
+        "13 a 18 años": "_estudio_13_18"}),
+    ("informal-tamano-2012-2022.xls", {
+        "Solo": "_empresa_1", "2 a 5 personas": "_empresa_2_5", "6 a 10 personas": "_empresa_6_10",
+        "11 a 20 personas": "_empresa_11_20", "21 a 50 personas": "_empresa_21_50",
+        "51 a 100 personas": "_empresa_51_100", "101 a 500 personas": "_empresa_101_500",
+        "Más de 500 personas": "_empresa_500_mas"}),
+    ("informal-rama-2012-2022.xls", {
+        "Industrias manufactureras": "_rama_industria", "Construcción": "_rama_construccion",
+        "Comercio, restaurant y hoteles": "_rama_comercio",
+        "Transporte, almacenamiento y comunicaciones": "_rama_transporte",
+        "Finanzas, seguros, inmuebles": "_rama_finanzas",
+        "Servicios sociales, comunales y personales": "_rama_servicios"}),
+]
+SOURCE_ANCIENS = "ine-ocupacion-informal-2012-2022-cuadros"
+
+
+def _informalite_2012_2022_groupes(out: list[str]) -> None:
+    import xlrd
+
+    total = {int(l.split(",")[1]): float(l.split(",")[2]) for l in out if l.startswith(_ANC + ",")}
+    for fichier, libelles in CUADROS_ANCIENS:
+        s = xlrd.open_workbook(str(CORPUS / "ine/empleo" / fichier)).sheet_by_index(0)
+        cols, a = [], None
+        for j, (x, u) in enumerate(zip(s.row_values(2), s.row_values(4))):
+            a = int(x) if isinstance(x, float) else a
+            if str(u).strip() == "%":
+                cols.append((a, j))
+        if [c[0] for c in cols] != list(range(2012, 2023)):
+            raise ValueError(f"{fichier} : années inattendues {cols}")
+        vus = set()
+        for i in range(s.nrows):
+            r = s.row_values(i)
+            lib = str(r[1]).strip()
+            if lib == "Total 1/":
+                if any(abs(r[j] - total[a]) > 0.0501 for a, j in cols):  # colonne 2022 arrondie à 1 déc. (sauf âge)
+                    raise ValueError(f"{fichier} : total ≠ Cuadro área y sexo")
+                continue
+            if lib not in libelles:
+                continue
+            vus.add(lib)
+            for annee, j in cols:
+                if isinstance(r[j], float):
+                    out.append(_ligne(_ANC + libelles[lib], annee, r[j], "%", SOURCE_ANCIENS, f"{lib}, %"))
+        if set(libelles) - vus:
+            raise ValueError(f"{fichier} : libellés non trouvés {sorted(set(libelles) - vus)}")
+
+
+# Pauvreté : Cuadro « según condición de pobreza » 2017-2022 (même édition, 4e trimestre, hors domestiques sin
+# retiro, donc total ≠ Cuadro área y sexo) et 2023-2024 (édition « Anual », documento/26, Wayback 20250902, encore
+# à l'ancienne pondération). % (Fila) = part des informels dans le groupe ; % (Columna) = part du groupe parmi les
+# informels.
+PAUVRETE_ANCIENNE = [
+    ("informal-pobreza-2017-2022.xls", _ANC, "ine-ocupacion-informal-pobreza-2017-2022", range(2017, 2023)),
+    ("informal-pobreza-2023-2024.xls", "ephc.informalidad_no_agro_anual_ant",
+     "ine-ocupacion-informal-pobreza-2023-2024", range(2023, 2025)),
+]
+
+
+def _informalite_pauvrete_ancienne(out: list[str]) -> None:
+    import xlrd
+
+    for fichier, prefixe, source, annees in PAUVRETE_ANCIENNE:
+        s = xlrd.open_workbook(str(CORPUS / "ine/empleo" / fichier)).sheet_by_index(0)
+        ans = [int(x) for x in s.row_values(2) if isinstance(x, float)]
+        unites = s.row_values(5)
+        fila = [j for j, u in enumerate(unites) if str(u).strip() == "%(Fila)"]
+        if ans != list(annees) or len(fila) != len(ans):
+            raise ValueError(f"{fichier} : en-têtes inattendus {ans}")
+        for i in range(s.nrows):
+            r = s.row_values(i)
+            lib = str(r[1]).strip()
+            suffixe = {"Total": "_hors_sin_retiro", "Pobre": "_pobre", "No pobre": "_no_pobre"}.get(lib)
+            if suffixe is None:
+                continue
+            for annee, j in zip(ans, fila):
+                out.append(_ligne(prefixe + suffixe, annee, r[j], "%", source, f"{lib}, % (fila)"))
+                if lib != "Total":
+                    out.append(_ligne(prefixe + suffixe + "_part_informels", annee, r[j + 1], "%", source,
+                                      f"{lib}, % (columna)"))
+
+
 def releve() -> str:
     out = [ENTETE]
     _taux(out)
@@ -408,6 +505,8 @@ def releve() -> str:
     _informalite(out)
     _informalite_5_11(out)
     _informalite_2012_2022(out)
+    _informalite_2012_2022_groupes(out)
+    _informalite_pauvrete_ancienne(out)
     return "".join(out)
 
 

@@ -248,6 +248,30 @@ def test_informalite_pauvrete():
     assert s[_I + "_pobre_part_informels"][2025] == 11.2
 
 
+def test_informalite_groupes_2012_2022():
+    """Cuadros 2012-2022 (4e trimestre, ancienne pondération) par groupe et pauvreté 2017-2022 / 2023-2024 :
+    chiffres du texte de sec-emploi-longue-periode (en, es) figés ici."""
+    s = fp.lire_series(RACINE / fp.CSV_EMPLOI)
+    a = "ephc.informalidad_no_agro_t4_2012"
+    r = lambda serie, an: round(s[a + serie][an], 1)
+    assert (r("_cat_privado", 2012), r("_cat_privado", 2022)) == (66.4, 59.6)
+    assert (r("_cat_cuenta_propia", 2012), r("_cat_cuenta_propia", 2022)) == (81.1, 75.6)
+    assert (r("_rama_construccion", 2012), r("_rama_construccion", 2022)) == (88.4, 82.6)
+    assert (r("_estudio_13_18", 2012), r("_estudio_13_18", 2022)) == (35.6, 39.1)
+    assert (r("_cat_publico", 2022), r("_cat_domestico", 2022)) == (23.8, 97.6)
+    ans = range(2017, 2023)
+    assert sorted(s[a + "_pobre"]) == list(ans)
+    bornes = lambda serie: (min(r(serie, x) for x in ans), max(r(serie, x) for x in ans))
+    assert bornes("_pobre") == (88.3, 92.6) and bornes("_no_pobre") == (59.2, 61.3)
+    assert bornes("_pobre_part_informels") == (15.6, 19.0)
+    assert max(ans, key=lambda x: s[a + "_pobre_part_informels"][x]) == 2020
+    b = "ephc.informalidad_no_agro_anual_ant"
+    assert [round(s[b + x][y], 1) for x in ("_pobre", "_no_pobre", "_pobre_part_informels") for y in (2023, 2024)] \
+        == [89.0, 89.4, 58.7, 59.6, 15.5, 13.4]
+    for x in ans:  # parts des pauvres et des non-pauvres parmi les informels = 100
+        assert abs(s[a + "_pobre_part_informels"][x] + s[a + "_no_pobre_part_informels"][x] - 100) < 0.01
+
+
 def test_irp_seuil_reel():
     """tbl-irp-seuil-reel (fiscalite/_irp.qmd, en + es) = calcul sur l'IPC de décembre du BCP (Cuadro 15)."""
     import re

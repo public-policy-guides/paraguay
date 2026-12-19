@@ -2434,5 +2434,80 @@
    ]
   },
   "note": "Deux classeurs xls (2016-2020, « Cuarto trimestre. Serie comparable » ; 2021 : documento/20297…_EPHC 2021.xls), copies Wayback 20220721 ; pondération antérieure à la révision 2025"
+ },
+ {
+  "id": "ine-ocupacion-informal-2012-2022-cuadros",
+  "type": "dataset",
+  "title": "Población de 15 y más años de edad ocupada y ocupación informal no agropecuaria por año, según categoría ocupacional, grupos de edad, años de estudio, tamaño de la empresa y rama de actividad. Periodo 2012-2022",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares 2012-2016, Encuesta Permanente de Hogares Continua 2017-2022 (cuarto trimestre, serie comparable)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/50/",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Cinq classeurs xls du dossier documento/50, copies Wayback 20231025 ; pondération antérieure à la révision 2025 ; sha256 categoria 9d8a2cd9…, edad d14ba8ce…, estudio e2a44186…, rama aa8dce82…, tamano 8111c077…"
+ },
+ {
+  "id": "ine-ocupacion-informal-pobreza-2017-2022",
+  "type": "dataset",
+  "title": "Población de 15 y más años de edad ocupada y ocupación informal no agropecuaria por año, según condición de pobreza. Periodo 2017-2022",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares Continua 2017-2022 (cuarto trimestre, serie comparable)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/50/Empleo_ocupados%20informales%20seg%C3%BAn%20condici%C3%B3n%20de%20pobreza_py_EPHC%202017_2022.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur xls, copie Wayback 20231025191824 ; pondération antérieure à la révision 2025 ; hors domestiques sin retiro ; sha256 2374f209…"
+ },
+ {
+  "id": "ine-ocupacion-informal-pobreza-2023-2024",
+  "type": "dataset",
+  "title": "Población de 15 y más años de edad ocupada y ocupación informal no agropecuaria por año, según condición de pobreza. Años 2023-2024",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares Continua 2023-2024 (anual)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/26/Empleo_ocupados%20informales%20seg%C3%BAn%20condici%C3%B3n%20de%20pobreza_py_EPHC%202023-2024.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur xls, copie Wayback 20250902233534 ; édition antérieure à la révision 2025 ; totaux estimés avec le facteur du plan de sondage (note du fichier) ; sha256 a28c4b3a…"
  }
 ]
