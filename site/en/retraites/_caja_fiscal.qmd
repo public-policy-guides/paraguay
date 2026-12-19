@@ -128,6 +128,8 @@ Source: [@mef_caja_fiscal_2026]. Administrative records of the DGJP (SINARH and 
 
 How many public employees are affiliated to the IPS or to other funds rather than to the Caja Fiscal is not established here.
 
+The statistical bulletin of the Ministry of Labour (MTESS) gives a shorter series by type of benefit. In December 2024, the Caja Fiscal paid 78,913 benefits — 65,925 old-age pensions, 12,108 survivors' pensions and 880 disability pensions, cases not classified excluded — against 67,339 in December 2020 [@mtess_bess_2025, p. 32, cuadro 11]. The average old-age pension was PYG 5,968,157 a month in 2024, PYG 7,281,575 for men and PYG 4,960,953 for women [@mtess_bess_2025, p. 41, cuadro 16]; the average benefit, all types together, was PYG 5,519,468, 80.6 % of the average pay of active contributors, against 104.4 % at the IPS [@mtess_bess_2025, pp. 124-125, cuadros 71 and 72]. These counts, from the records of the fund as harmonised by the MTESS, are not those of the Ministry of Economy above, which date from December 2025.
+
 <!-- TODO (données) verser les effectifs MEF déc. 2025 au cache (py-mef-caja-fiscal-afiliados) et remplacer le tableau fait main par un bloc tableau_series -->
 
 ## Teachers, university staff and judges {#sec-cf-docentes}

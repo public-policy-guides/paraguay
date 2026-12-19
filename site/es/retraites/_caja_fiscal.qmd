@@ -299,6 +299,8 @@ programa civil agrupa los cuatro primeros sectores, el programa no civil los dos
 Cuántos empleados públicos están afiliados al IPS o a otras cajas en lugar de la Caja Fiscal no se
 establece aquí.
 
+El boletín estadístico del Ministerio de Trabajo (MTESS) da una serie más corta por tipo de beneficio. En diciembre de 2024, la Caja Fiscal pagaba 78.913 beneficios —65.925 jubilaciones por vejez, 12.108 pensiones de sobrevivencia y 880 jubilaciones por invalidez, sin los casos no clasificados— frente a 67.339 en diciembre de 2020 [@mtess_bess_2025, p. 32, cuadro 11]. La jubilación por vejez promedio era de G 5.968.157 mensuales en 2024, G 7.281.575 para los hombres y G 4.960.953 para las mujeres [@mtess_bess_2025, p. 41, cuadro 16]; el beneficio promedio, todos los tipos juntos, era de G 5.519.468, el 80,6 % del salario promedio de los cotizantes activos, frente al 104,4 % en el IPS [@mtess_bess_2025, pp. 124-125, cuadros 71 y 72]. Estos recuentos, tomados de los registros de la caja armonizados por el MTESS, no son los del Ministerio de Economía citados arriba, que corresponden a diciembre de 2025.
+
 <!-- TODO (données) verser les effectifs MEF déc. 2025 au cache (py-mef-caja-fiscal-afiliados) et remplacer le tableau fait main par un bloc tableau_series -->
 
 ## Docentes, personal universitario y jueces {#sec-cf-docentes}
