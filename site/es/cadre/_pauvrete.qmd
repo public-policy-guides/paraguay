@@ -122,11 +122,38 @@ Nota: familia de las encuestas de hogares (INE). Los pobres comprenden a los pob
 
 Por departamento, el comunicado de prensa del INE del 27 de marzo de 2026 nombra los extremos. La pobreza total era más alta en Concepción (28,7 %), Caazapá (25,1 %) y San Pedro (24,8 %), y más baja en Asunción (6,0 %) y Central (9,9 %); la pobreza extrema iba del 6,7 % en Concepción al 0,1 % en Asunción [@ine_noticia_pobreza_2025].
 
-<!-- TODO (documentaliste) incidences départementales 2025 complètes (seuls cinq départements cités) ; pagination imprimée des citations -->
+El informe da las tasas de los dieciséis departamentos que abarca la encuesta, con su precisión (@tbl-pauvrete-departements) [@ine_pobreza_monetaria_2025, p. 26]. La muestra de cada departamento es pequeña y los márgenes son amplios: al 95 %, la pobreza total de Concepción está entre el 21,6 % y el 37,0 %, de modo que su lugar por delante de Caazapá (20,5 % a 30,3 %) o San Pedro (20,9 % a 29,2 %) no lo establece la encuesta; la distancia entre estos departamentos y Asunción (4,4 % a 8,1 %) o Central (8,2 % a 11,9 %) supera en cambio con creces los márgenes. La pobreza extrema por departamento es aún menos precisa. El INE considera una estimación «poco confiable», que se debe utilizar con precaución, cuando su coeficiente de variación supera el 20 % [@ine_pobreza_monetaria_2025, p. 33]; es el caso de la tasa de pobreza extrema de todos los departamentos salvo Caaguazú e Itapúa, y la tasa de Asunción (0,1 %) se basa en menos de 30 casos muestrales [@ine_pobreza_monetaria_2025, p. 26]. En número, los pobres son más numerosos donde la tasa es menor pero la población grande: unas 198.000 personas en Central, 118.000 en Alto Paraná y 102.000 en Caaguazú y en Itapúa cada uno.
 
-La tasa de pobreza dice cuántas personas están por debajo de la línea, no a qué distancia de ella se encuentran. El INE mide esta distancia por la [brecha de la pobreza](#g-brecha-pobreza) (*brecha* o *intensidad de la pobreza*), el déficit medio del ingreso de los pobres respecto de la línea: en 2025, fue del 26,8 % a nivel nacional, del 29,8 % en el área rural y del 24,9 % en el área urbana; la [severidad de la pobreza](#g-severidad-pobreza), que da más peso a los más pobres, fue del 2,9 % en el área rural [@ine_pobreza_monetaria_2025, p. 17].
+::: {.callout-note collapse="true" title="Cuadro: pobreza monetaria por departamento, 2025"}
 
-<!-- TODO (documentaliste) définition exacte de la brecha et de la severidad dans le rapport INE (p. 17 ou anexo) : la phrase « average shortfall … relative to the line » et « more weight to the poorest » est la définition usuelle, à confirmer mot pour mot ; sévérité nationale et urbaine 2025 non relevées -->
+| Departamento | Pobreza total<br>(%) | Intervalo de confianza 95 %<br>(%) | Pobreza extrema<br>(%) | Coeficiente de variación, pobreza extrema<br>(%) | Personas pobres |
+|---|---:|---:|---:|---:|---:|
+| Concepción | 28,7 | 21,6 – 37,0 | 6,7 | 34,2 | 62.166 |
+| Caazapá | 25,1 | 20,5 – 30,3 | 5,0 | 23,4 | 36.321 |
+| San Pedro | 24,8 | 20,9 – 29,2 | 5,8 | 22,3 | 92.314 |
+| Guairá | 24,3 | 19,8 – 29,4 | 3,1 | 30,0 | 43.925 |
+| Paraguarí | 23,0 | 17,3 – 29,8 | 4,0 | 27,7 | 47.446 |
+| Caaguazú | 22,9 | 19,0 – 27,4 | 4,2 | 17,6 | 101.843 |
+| Itapúa | 22,3 | 18,7 – 26,5 | 4,3 | 16,6 | 101.714 |
+| Canindeyú | 21,7 | 17,3 – 26,8 | 5,1 | 21,3 | 41.333 |
+| Misiones | 20,5 | 15,1 – 27,2 | 1,2 | 37,6 | 22.794 |
+| Ñeembucú | 16,8 | 10,4 – 25,9 | 1,4 | 37,8 | 13.091 |
+| Cordillera | 16,2 | 13,1 – 20,0 | 2,2 | 30,3 | 44.794 |
+| Alto Paraná | 15,1 | 12,0 – 18,8 | 1,1 | 27,4 | 117.652 |
+| Amambay | 14,1 | 10,3 – 18,9 | 1,7 | 33,8 | 22.836 |
+| Presidente Hayes | 12,6 | 9,5 – 16,4 | 1,7 | 36,0 | 12.503 |
+| Central | 9,9 | 8,2 – 11,9 | 1,0 | 36,6 | 197.746 |
+| Asunción | 6,0 | 4,4 – 8,1 | (0,1) | 92,2 | 26.648 |
+
+: Pobreza monetaria por departamento, Paraguay, 2025 (% de la población y personas; INE, EPHC, factores de ponderación ajustados a la revisión 2025), en orden decreciente de pobreza total {#tbl-pauvrete-departements .striped}
+
+Fuente: Instituto Nacional de Estadística, *Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025*, Anexo, Cuadro N° 3, «Indicadores de precisión» [@ine_pobreza_monetaria_2025, p. 26].
+
+Nota: familia de las encuestas de hogares (INE). Boquerón y Alto Paraguay no están cubiertos. La pobreza total incluye la pobreza extrema. Entre paréntesis: «cifra basada en menos a 30 casos muestrales». El coeficiente de variación es el error estándar dividido por la estimación; por encima del 20 %, el INE considera la estimación poco confiable [@ine_pobreza_monetaria_2025, p. 33]. Las personas pobres de los dieciséis departamentos suman el total nacional de @tbl-pauvrete-aire (985.126).
+
+:::
+
+La tasa de pobreza dice cuántas personas están por debajo de la línea, no a qué distancia de ella se encuentran. El INE mide esta distancia por la [brecha de la pobreza](#g-brecha-pobreza) (*brecha* o *intensidad de la pobreza*), que define como «la diferencia entre el ingreso promedio de los pobres y la línea de pobreza total», medida en proporción de la línea [@ine_pobreza_monetaria_2025, p. 27]. En sus palabras, la cifra es «el porcentaje del valor de la canasta básica de consumo que en promedio un hogar pobre no logró cubrir con sus ingresos»: en 2025, el 26,8 % a nivel nacional, el 29,8 % en el área rural y el 24,9 % en el área urbana [@ine_pobreza_monetaria_2025, p. 17]. Ha bajado cada año desde 2022: 33,3 %, luego 32,1 % en 2023, 30,7 % en 2024 y 26,8 % en 2025 [@ine_pobreza_monetaria_2025, p. 18]. La [severidad de la pobreza](#g-severidad-pobreza) «resulta de dar un peso mayor a las distancias relativas de los más pobres»; el INE la lee como una medida de la desigualdad entre los pobres [@ine_pobreza_monetaria_2025, p. 27]. Fue del 1,8 % a nivel nacional en 2025, del 1,3 % en el área urbana y del 2,9 % en el área rural, frente al 3,9 % nacional en 2022, el 3,2 % en 2023 y el 2,7 % en 2024 [@ine_pobreza_monetaria_2025, p. 19]. Las tres medidas mejoraron pues juntas de 2022 a 2025: menos pobres, menos alejados de la línea y menos desiguales entre sí.
 
 ## Rupturas de la serie y años anteriores a 2022 {#sec-pauvrete-ruptures}
 

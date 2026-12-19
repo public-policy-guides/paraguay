@@ -371,3 +371,38 @@ def test_cf_fuerzas_tasas():
         lu = {int(n): [float(x.replace(",", ".")) for x in v.split(" | ")]
               for n, v in re.findall(r"^\| (\d\d)[^|]* \| ([\d.,| ]+) \|$", bloc, re.M)}
         assert lu == loi, langue
+
+
+def test_pauvrete_departements():
+    """pauvrete-departements.csv (INE 2025, Anexo, Cuadro 3, p. 26) : 16 départements, totaux = national
+    (tbl-pauvrete-aire : 985 126 pauvres, 146 938 extrêmes) ; tbl-pauvrete-departements (en + es) = CSV."""
+    import csv
+    import re
+
+    with open(RACINE / "data/series/pauvrete-departements.csv", encoding="utf-8") as f:
+        r = list(csv.DictReader(l for l in f if not l.startswith("#")))
+    d = {}
+    for x in r:
+        d.setdefault(x["departement"], {})[x["indicateur"]] = x
+    assert len(d) == 16 and all(len(v) == 4 for v in d.values())
+    assert sum(float(v["total_personas"]["estimacion"]) for v in d.values()) == 985126
+    assert sum(float(v["extrema_personas"]["estimacion"]) for v in d.values()) == 146938
+    for v in d.values():  # estimation dans son intervalle
+        for x in v.values():
+            assert float(x["ic_inf"]) <= float(x["estimacion"]) <= float(x["ic_sup"]), x
+    for langue in ("en", "es"):
+        texte = (RACINE / f"site/{langue}/cadre/_pauvrete.qmd").read_text(encoding="utf-8")
+        bloc = texte.split("{#tbl-pauvrete-departements")[0].rsplit("|---|", 1)[1]
+        num = (lambda s: float(s.strip("()").replace(",", ""))) if langue == "en" else \
+            (lambda s: float(s.strip("()").replace(".", "").replace(",", ".")))
+        lu = re.findall(r"^\| ([^|]+?) \| ([\d.,]+) \| ([\d.,]+) – ([\d.,]+) \| (\(?[\d.,]+\)?) \| ([\d.,]+) \| ([\d.,]+) \|$",
+                        bloc, re.M)
+        assert len(lu) == 16, langue
+        taux = [num(x[1]) for x in lu]
+        assert taux == sorted(taux, reverse=True)
+        for dep, t, a, b, e, cv, p in lu:
+            v = d[dep]
+            assert [num(t), num(a), num(b)] == [float(v["total_pct"][k]) for k in ("estimacion", "ic_inf", "ic_sup")]
+            assert num(e) == float(v["extrema_pct"]["estimacion"]) and num(cv) == float(v["extrema_pct"]["cv"])
+            assert e.startswith("(") == (v["extrema_pct"]["imprecis"] == "1")
+            assert num(p) == float(v["total_personas"]["estimacion"])

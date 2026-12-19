@@ -1314,31 +1314,35 @@ entries:
 # TODO (terminologue) : définition sourcée de brecha / severidad : INE 2025 p. 17 non relue ; définition usuelle seulement.
 - id: brecha-pobreza
   statut: provisoire
+  source_definition: {ref: ine_pobreza_monetaria_2025, locator: "pp. 17, 27"}
   voir_aussi: [pobreza-monetaria, severidad-pobreza]
   en:
     terme: Poverty gap
     definition: >
-      Average shortfall of the income of the poor relative to the poverty line (usual definition, not
-      yet checked against the INE report).
+      Difference between the average income of the poor and the total poverty line, as a proportion of
+      the line: the share of the cost of the basic consumption basket that a poor household, on average,
+      does not cover with its income. It says how poor the poor are.
   es:
     terme: Brecha de la pobreza (intensidad)
     definition: >
-      Distancia media entre el ingreso de los pobres y la línea de pobreza (definición usual, aún no
-      contrastada con el informe del INE).
+      Diferencia entre el ingreso promedio de los pobres y la línea de pobreza total, en proporción de la
+      línea: el porcentaje del valor de la canasta básica de consumo que en promedio un hogar pobre no
+      logra cubrir con sus ingresos. Indica qué tan pobres son los pobres.
 
 - id: severidad-pobreza
   statut: provisoire
+  source_definition: {ref: ine_pobreza_monetaria_2025, locator: "pp. 19, 27"}
   voir_aussi: [pobreza-monetaria, brecha-pobreza]
   en:
     terme: Poverty severity
     definition: >
-      Poverty measure that gives more weight to the poorest (usual definition, not yet checked against
-      the INE report).
+      Poverty measure that gives greater weight to the relative distances of the poorest from the line;
+      the INE reads it as a measure of the inequality of income among the poor.
   es:
     terme: Severidad de la pobreza
     definition: >
-      Medida de pobreza que da más peso a los más pobres (definición usual, aún no contrastada con el
-      informe del INE).
+      Medida de pobreza que da un peso mayor a las distancias relativas de los más pobres respecto de la
+      línea; el INE la lee como el grado de desigualdad entre los pobres.
 
 # TODO (terminologue) : source du Gini : communiqué INE 11-05-2026 (clé ine-noticia-desigualdad-2025) ; définition formelle non lue.
 - id: indice-de-gini
