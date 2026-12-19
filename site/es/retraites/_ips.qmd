@@ -53,8 +53,10 @@ Cuatro puntos resumen las jubilaciones del IPS al 1 de enero de 2026.
 - **Un piso de un tercio del salario mínimo.** Desde 2011, ninguna jubilación del IPS puede ser
   inferior al 33 % del salario mínimo legal, actualizado cada año según los precios al consumidor
   [@ley4426_2011, art. 1].
-- **Peso aún no medido.** El número de jubilados del IPS y el monto que la caja paga cada año no se
-  establecen aquí (@sec-ipsj-rendement).
+- **90.280 jubilaciones y pensiones, el gasto aún no medido.** En diciembre de 2024, el IPS pagaba
+  90.280 jubilaciones y pensiones, 64.845 de ellas por vejez, con un beneficio promedio de G 4.453.446
+  mensuales [@mtess_bess_2025, pp. 13 y 124]; el monto que la caja paga cada año no se establece aquí
+  (@sec-ipsj-rendement).
 
 El capítulo presenta primero el régimen unificado de 1992 (@sec-ipsj-mise-en-place), explica luego
 quién recibe una jubilación por vejez y cómo se calcula (@sec-ipsj-calcul), describe la reforma de
@@ -258,12 +260,13 @@ reforma de 2024.
 
 {{< include _gen/ipsj-etat-du-droit-valeurs.md >}}
 
-El número de jubilados del IPS, por tipo de jubilación, y el monto promedio pagado no se establecen
-aquí. Las personas mayores que no reciben ninguna jubilación contributiva pueden tener derecho a la
+**En diciembre de 2024, el IPS pagaba 90.280 jubilaciones y pensiones**: 64.845 jubilaciones por vejez, 19.602 pensiones de sobrevivencia, 4.949 jubilaciones por invalidez y 884 otros beneficios; en diciembre de 2020 pagaba 61.962, de ellas 44.729 jubilaciones por vejez [@mtess_bess_2025, p. 13, cuadro 1]. Los otros beneficios incluyen el complemento al haber mínimo jubilatorio, los pagos de única vez y las jubilaciones por convenios o intercajas [@mtess_bess_2025, p. 13, cuadro 1, nota 1]. El beneficio promedio, todos los tipos juntos, era de G 4.453.446 mensuales en diciembre de 2024, frente a G 3.567.114 en diciembre de 2020 [@mtess_bess_2025, p. 124, cuadro 71]; equivalía al 104,4 % del salario promedio de los cotizantes activos del IPS, G 4.264.630, la relación más alta de las siete cajas del boletín [@mtess_bess_2025, pp. 124-125, cuadros 70 y 72]. La jubilación por vejez promedio era de G 5.328.791 —G 5.467.796 para los hombres y G 4.963.716 para las mujeres— y era menor en cada grupo de edad más avanzado, de G 7.061.853 a los 60-64 años a G 2.441.738 a los 85 y más [@mtess_bess_2025, p. 21, cuadro 6]; el boletín no dice si ello refleja salarios más bajos de las cohortes mayores o la falta de actualización. Estos recuentos provienen de los registros administrativos del IPS armonizados por el Ministerio de Trabajo (MTESS) y pueden diferir de los que publica el IPS.
+
+Las personas mayores que no reciben ninguna jubilación contributiva pueden tener derecho a la
 pensión no contributiva para personas mayores, descrita en el volumen de Prestaciones sociales
 ([pensión universal para personas adultas mayores](../prestations_sociales/_pension_universal.html#sec-pension-universal)).
 
-<!-- TODO (documentaliste) annuaire statistique IPS : retraités et pensionnés par type, pension moyenne -->
+<!-- TODO (documentaliste) annuaire statistique IPS (au-delà du BESS 2025 du MTESS) : séries antérieures à 2020, pension moyenne par type hors vejez en moyenne générale -->
 
 ## Jubilaciones por invalidez {#sec-ipsj-invalidez}
 

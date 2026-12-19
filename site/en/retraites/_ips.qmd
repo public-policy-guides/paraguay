@@ -17,7 +17,7 @@ Four points summarise IPS pensions on 1 January 2026.
 - **A full replacement rate at 60.** An insured worker aged 60 with 25 years of contributions receives 100 % of the reference wage; at 55 with 30 years, 80 %, rising by 4 points for each year of age beyond 55 up to 59 [@ley7446_2024, art. 2 a) and b)]. Both rates date from 1992 [@ley98_1992, art. 2 (art. 60)].
 - **A reference wage moving from 36 to 120 months.** The lengthening proceeds one month for each month of validity of the law; the 36 most recent months are taken at face value and earlier months are revalued on the [consumer price index](#g-ipc) [@ley7446_2024, art. 6]. The law does not fix the month from which the counting starts. Read from January 2025, the period reaches 48 months in January 2026 and 120 months at the beginning of 2032 (36 + 84 months); this timetable is the reading adopted in this guide, not a date set by any text.
 - **A floor at a third of the minimum wage.** Since 2011, no IPS pension may be lower than 33 % of the legal minimum wage, updated each year on consumer prices [@ley4426_2011, art. 1].
-- **Weight not yet measured.** The number of IPS pensioners and the amount the fund pays out each year are not established here (@sec-ipsj-rendement).
+- **90,280 pensions, the amount spent not yet measured.** In December 2024, the IPS paid 90,280 pensions, 64,845 of them old-age pensions, with an average benefit of PYG 4,453,446 a month [@mtess_bess_2025, pp. 13 and 124]; the amount the fund pays out each year is not established here (@sec-ipsj-rendement).
 
 The chapter first presents the unified scheme of 1992 (@sec-ipsj-mise-en-place), then explains who receives an old-age pension and how it is calculated (@sec-ipsj-calcul), describes the 2024 reform (@sec-ipsj-reformes) and states the law on 1 January 2026 (@sec-ipsj-etat-du-droit). Three sections follow on the disability pension (@sec-ipsj-invalidez), the survivors' pension (@sec-ipsj-sobrevivientes) and the minimum pension (@sec-ipsj-minimo); the last section concerns expenditure (@sec-ipsj-rendement).
 
@@ -111,9 +111,11 @@ On 1 January 2026, the IPS pays the ordinary pension at 60 with 25 years of cont
 
 {{< include _gen/ipsj-etat-du-droit-valeurs.md >}}
 
-The number of IPS pensioners, by type of pension, and the average amount paid are not established here. Older persons who receive no contributory pension may be entitled to the non-contributory pension for older persons, described in the Social benefits volume ([universal pension for older persons](../prestations_sociales/_pension_universal.html#sec-pension-universal)).
+**In December 2024, the IPS paid 90,280 pensions**: 64,845 old-age pensions (*jubilaciones por vejez*), 19,602 survivors' pensions, 4,949 disability pensions and 884 other benefits; in December 2020, it paid 61,962, of which 44,729 old-age pensions [@mtess_bess_2025, p. 13, cuadro 1]. The other benefits include the complement paid to raise a pension to the minimum, one-off payments and pensions under agreements between funds [@mtess_bess_2025, p. 13, cuadro 1, note 1]. The average benefit, all types together, was PYG 4,453,446 a month in December 2024, against PYG 3,567,114 in December 2020 [@mtess_bess_2025, p. 124, cuadro 71]; it equalled 104.4 % of the average wage of the IPS's active contributors, PYG 4,264,630, the highest ratio of the seven funds of the bulletin [@mtess_bess_2025, pp. 124-125, cuadros 70 and 72]. The average old-age pension was PYG 5,328,791 — PYG 5,467,796 for men and PYG 4,963,716 for women — and was lower in each older age group, from PYG 7,061,853 at 60-64 to PYG 2,441,738 at 85 and over [@mtess_bess_2025, p. 21, cuadro 6]; the bulletin does not say whether this reflects lower wages in older cohorts or the absence of revaluation. These counts come from the administrative records of the IPS as harmonised by the Ministry of Labour (MTESS), and may differ from those the IPS publishes.
 
-<!-- TODO (documentaliste) annuaire statistique IPS : retraités et pensionnés par type, pension moyenne -->
+Older persons who receive no contributory pension may be entitled to the non-contributory pension for older persons, described in the Social benefits volume ([universal pension for older persons](../prestations_sociales/_pension_universal.html#sec-pension-universal)).
+
+<!-- TODO (documentaliste) annuaire statistique IPS (au-delà du BESS 2025 du MTESS) : séries antérieures à 2020, pension moyenne par type hors vejez en moyenne générale -->
 
 ## Disability pensions {#sec-ipsj-invalidez}
 
