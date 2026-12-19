@@ -621,6 +621,9 @@
       précédente : mars 2014, G. 1 824 055, relais statistique) ; constat : les cumuls MTESS 22 % / 25,1 % sont des
       SOMMES de taux (composés : 23,6 % / 27,4 %) ; `test_sml_bcp_tranches` (moyenne pondérée des périodes = SML moyen
       publié 1980-2025, au centime). pytest 26, BILAN OK, site re-rendu.
+- [x] (28e session) r_t et inflation de juin : `bcp.inflacion_jun` (cuadro 15, 2016-2026) dans macro.csv ;
+      `tbl-sml-ipc-juin` + paragraphe dans sec-sml-calcul (en + es) à la place du TODO IPC de juin ; nouveau TODO :
+      indice employé par le CONASAM (INE ou BCP/AMA ; actes du CONASAM) ; `test_sml_ipc_juin`. pytest 27, BILAN OK.
 - [ ] Suites du cuadro 11 BCP : (2) le BCP date la hausse de 2016 en décembre (MTESS : novembre) — à trancher avec le
       décret (écart dit dans sec-sml-bcp) ; (3) 2026 (janv.-nov.) à reprendre à l'Anexo suivant ; (4) juillet 2023 et
       juillet 2024 : montants BCP cités dans sec-sml-bcp, tbl-sml-serie attend toujours le décret ; (5) décrets

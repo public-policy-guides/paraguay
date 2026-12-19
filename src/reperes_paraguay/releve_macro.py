@@ -56,7 +56,7 @@ ENTETE = """\
 #   Cuadro 11 « Evolución del salario mínimo legal » (base 1980 = 100) : IPC moyen annuel, SML nominal moyen
 #   annuel (guaraníes), SML réel (guaraníes de 1980) et indice réel, 1980-2025 (2026, janvier-novembre, écarté).
 #   Cuadro 15 (IPC, Área Metropolitana de Asunción, base déc. 2017 = 100) : indice général et inflation
-#   interannuelle de décembre, 2017-2025.
+#   interannuelle de décembre, 2017-2025 ; inflation interannuelle de juin, 2016-2026 (art. 255 du Code du travail).
 # mef-mefp2001-administracion-central-2003-2025 : corpus/mef/mefp2001-ac-2003-2025-anual.xlsx,
 #   onglets « Serie » (miles de millones) et « % PIB » ; cellules arrondies à 3 décimales.
 # dnit-presion-tributaria-2009-2020 : corpus/dnit/presion-tributaria-2009-2020.pdf (PIB 2020 préliminaire).
@@ -128,7 +128,8 @@ def _tranches(lignes) -> str:
 
 
 def _cuadro15(lignes) -> list[str]:
-    """IPC général de décembre (base déc. 2017 = 100) et inflation interannuelle de décembre, 2017-2025."""
+    """IPC général de décembre (base déc. 2017 = 100) et inflation interannuelle de décembre, 2017-2025, et de juin,
+    2016-2026."""
     import datetime
 
     entete = next(r for r in lignes if "Índice general" in r)
@@ -143,6 +144,10 @@ def _cuadro15(lignes) -> list[str]:
             out.append(_ligne("bcp.inflacion_dic", d.year, float(r[c_inf]), "%",
                               "bcp-anexo-estadistico-2026-12-16",
                               f"Cuadro 15, Inflación total, interanual, diciembre {d.year}"))
+        if isinstance(d, datetime.datetime) and d.month == 6 and 2016 <= d.year <= 2026:
+            out.append(_ligne("bcp.inflacion_jun", d.year, float(r[c_inf]), "%",
+                              "bcp-anexo-estadistico-2026-12-16",
+                              f"Cuadro 15, Inflación total, interanual, junio {d.year}"))
     return out
 
 

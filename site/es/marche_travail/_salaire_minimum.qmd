@@ -74,7 +74,27 @@ $$S_t = S_{t-1} \times (1 + r_t).$$
 La ley exige que $r_t$ se fije sobre la base de la variación interanual del índice de precios al consumidor a junio y de «su impacto en la economía nacional» [@ley5764_2016, art. 1 (nuevo art. 255)]; no hace $r_t$ igual a esa variación, y ningún texto identificado aquí lo hace. Para 2026: $S_{2025}$ = G. 2.899.048 desde el 1 de julio de 2025 y $S_{2026}$ = G. 3.044.000 desde el 1 de julio de 2026 [@decreto4122_2025, art. 2; @decreto6225_2026, art. 2], de modo que $r_{2026}$ = 5,0 %. Varios de estos valores cambian cada año; los montos desde 2016 figuran en @sec-sml-longue-periode.
 :::
 
-<!-- TODO (documentaliste) IPC interannuel de juin (INE/BCP) de 2017 à 2026, pour rapprocher r_t de l'inflation sans le présumer -->
+<!-- TODO (documentaliste) indice employé par le CONASAM (INE ou BCP, national ou AMA) : actes ou procès-verbaux du CONASAM -->
+
+**El reajuste y la inflación de junio.** La ley nombra el índice, no la serie. El banco central publica mes a mes la variación interanual de su índice de precios al consumidor, que abarca el Área Metropolitana de Asunción [@bcp-anexo-estadistico-2026-12-16, cuadro 15]; puesta frente a la tasa de cada reajuste, da la @tbl-sml-ipc-juin. En 2021, 2022 y 2024, el reajuste quedó a 0,1 punto o menos de la inflación de junio. En 2016, 2017, 2019, 2023 y 2026 la superó, en 3,0 puntos en 2016 (7,7 % frente a 4,7 %) y en 2,9 puntos en 2026 (5,0 % frente a 2,1 %); en 2018 y 2025 quedó por debajo (3,5 % frente a 4,4 %, 3,6 % frente a 4,0 %). No hubo reajuste en 2020, cuando la inflación de junio fue del 0,5 %. No se establece aquí si el CONASAM trabaja con este índice o con otro, ni qué peso da al «impacto en la economía nacional»: el cuadro pone lado a lado dos series publicadas, no reconstruye la decisión.
+
+| Año | Reajuste del salario mínimo mensual<br>(%) | Inflación de precios al consumidor, junio, 12 meses<br>(%) |
+|---|---:|---:|
+| 2016 | 7,7 | 4,7 |
+| 2017 | 3,9 | 2,9 |
+| 2018 | 3,5 | 4,4 |
+| 2019 | 3,8 | 2,8 |
+| 2020 | — | 0,5 |
+| 2021 | 4,4 | 4,5 |
+| 2022 | 11,4 | 11,5 |
+| 2023 | 5,1 | 4,2 |
+| 2024 | 4,4 | 4,3 |
+| 2025 | 3,6 | 4,0 |
+| 2026 | 5,0 | 2,1 |
+
+: Tasa de reajuste del salario mínimo e inflación interanual de precios al consumidor en junio, 2016-2026 {#tbl-sml-ipc-juin .striped}
+
+Fuente: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 de diciembre de 2026, cuadro 11 (montos) y cuadro 15 (índice de precios al consumidor, Área Metropolitana de Asunción, variación interanual en junio) [@bcp-anexo-estadistico-2026-12-16]. Nota de lectura: las tasas de reajuste se calculan aquí a partir de los montos del banco central (@tbl-sml-bcp); de 2016 a 2023 son iguales a las publicadas por el MTESS [@mtess_sml_evolucion_2023, p. 3], y en 2026 a la calculada a partir de los decretos. El reajuste de 2016 rigió desde noviembre según el MTESS, desde diciembre según el banco central. Las tasas de inflación son las publicadas por el banco central.
 
 El mínimo diario, el *jornal mínimo*, se fija en el mismo decreto que el monto mensual: G. 117.077 desde el 1 de julio de 2026 [@decreto6225_2026, art. 2]. En todos los años del registro, el monto diario es igual al mensual dividido por 26, redondeado al guaraní: G. 3.044.000 / 26 = G. 117.077, y G. 2.899.048 / 26 = G. 111.502. La disposición del Código del Trabajo que establecería esta división no está identificada aquí; la razón es una observación aritmética sobre los montos, no una regla de derecho enunciada en este capítulo.
 

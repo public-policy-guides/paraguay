@@ -300,3 +300,25 @@ def test_sml_bcp_tranches():
             (lambda x: float(x.replace(".", "").replace(",", ".")))
         lu = [(num(m), None if r == "—" else num(r)) for m, r in lignes]
         assert lu == attendu, langue
+
+
+def test_sml_ipc_juin():
+    """tbl-sml-ipc-juin (en + es) : taux des montants BCP (tbl-sml-bcp) et inflation de juin du BCP (cuadro 15)."""
+    import re
+
+    t, prec, taux = _sml_bcp(), None, {}
+    for r in t:
+        v = float(r["valeur"])
+        if prec is not None and v != prec:
+            taux[int(r["debut"][:4])] = round((v / prec - 1) * 100, 1)
+        prec = v
+    inf = fp.lire_series(RACINE / fp.CSV_MACRO)["bcp.inflacion_jun"]
+    assert [taux[a] for a in (2016, 2017, 2018, 2019, 2021, 2022, 2023)] == [7.7, 3.9, 3.5, 3.8, 4.4, 11.4, 5.1]  # MTESS
+    for langue in ("en", "es"):
+        texte = (RACINE / f"site/{langue}/marche_travail/_salaire_minimum.qmd").read_text(encoding="utf-8")
+        bloc = texte.split("{#tbl-sml-ipc-juin")[0].rsplit("|---|", 1)[1]
+        lignes = re.findall(r"^\| (20\d\d) \| ([\d.,—]+) \| ([\d.,]+) \|$", bloc, re.M)
+        assert [int(a) for a, *_ in lignes] == list(range(2016, 2027))
+        for a, r, i in lignes:
+            num = lambda x: None if x == "—" else float(x.replace(",", "."))
+            assert (num(r), num(i)) == (taux.get(int(a)), round(inf[int(a)], 1)), (langue, a)

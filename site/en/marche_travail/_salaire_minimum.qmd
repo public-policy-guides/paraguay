@@ -74,7 +74,27 @@ $$S_t = S_{t-1} \times (1 + r_t).$$
 The law requires $r_t$ to be fixed on the basis of the year-on-year change in the consumer price index in June and of "su impacto en la economía nacional" [@ley5764_2016, art. 1 (new art. 255)]; it does not make $r_t$ equal to that change, and no text identified here does. For 2026: $S_{2025}$ = G. 2,899,048 from 1 July 2025 and $S_{2026}$ = G. 3,044,000 from 1 July 2026 [@decreto4122_2025, art. 2; @decreto6225_2026, art. 2], so that $r_{2026}$ = 5.0 %. Several of these values change every year; the amounts since 2016 are in @sec-sml-longue-periode.
 :::
 
-<!-- TODO (documentaliste) IPC interannuel de juin (INE/BCP) de 2017 à 2026, pour rapprocher r_t de l'inflation sans le présumer -->
+<!-- TODO (documentaliste) indice employé par le CONASAM (INE ou BCP, national ou AMA) : actes ou procès-verbaux du CONASAM -->
+
+**The adjustment and June inflation.** The law names the index, not the series. The central bank publishes month by month the year-on-year change of its consumer price index, which covers the Área Metropolitana de Asunción [@bcp-anexo-estadistico-2026-12-16, cuadro 15]; set against the rate of each adjustment, it gives @tbl-sml-ipc-juin. In 2021, 2022 and 2024, the adjustment came within 0.1 point of June inflation. In 2016, 2017, 2019, 2023 and 2026 it exceeded it, by 3.0 points in 2016 (7.7 % against 4.7 %) and 2.9 points in 2026 (5.0 % against 2.1 %); in 2018 and 2025 it fell short of it (3.5 % against 4.4 %, 3.6 % against 4.0 %). There was no adjustment in 2020, when June inflation was 0.5 %. Whether the CONASAM works from this index or from another, and what weight it gives to the "impacto en la economía nacional", is not established here: the table sets two published series side by side, it does not reconstruct the decision.
+
+| Year | Adjustment of the monthly minimum wage<br>(%) | Consumer price inflation, June, 12 months<br>(%) |
+|---|---:|---:|
+| 2016 | 7.7 | 4.7 |
+| 2017 | 3.9 | 2.9 |
+| 2018 | 3.5 | 4.4 |
+| 2019 | 3.8 | 2.8 |
+| 2020 | — | 0.5 |
+| 2021 | 4.4 | 4.5 |
+| 2022 | 11.4 | 11.5 |
+| 2023 | 5.1 | 4.2 |
+| 2024 | 4.4 | 4.3 |
+| 2025 | 3.6 | 4.0 |
+| 2026 | 5.0 | 2.1 |
+
+: Rate of adjustment of the minimum wage and year-on-year consumer price inflation in June, 2016-2026 {#tbl-sml-ipc-juin .striped}
+
+Source: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 December 2026, cuadro 11 (amounts) and cuadro 15 (consumer price index, Área Metropolitana de Asunción, year-on-year change in June) [@bcp-anexo-estadistico-2026-12-16]. Reading note: the rates of adjustment are computed here from the amounts of the central bank (@tbl-sml-bcp); for 2016 to 2023 they equal those published by the MTESS [@mtess_sml_evolucion_2023, p. 3], and for 2026 that computed from the decrees. The adjustment of 2016 took effect in November according to the MTESS, in December according to the central bank. The inflation rates are those published by the central bank.
 
 The daily minimum, the *jornal mínimo*, is fixed by the same decree as the monthly amount: G. 117,077 since 1 July 2026 [@decreto6225_2026, art. 2]. In every year of the record, the daily amount equals the monthly amount divided by 26, rounded to the guaraní: G. 3,044,000 / 26 = G. 117,077, and G. 2,899,048 / 26 = G. 111,502. The provision of the Labour Code that would set this division is not identified here; the ratio is an arithmetic observation on the amounts, not a rule of law stated in this chapter.
 
