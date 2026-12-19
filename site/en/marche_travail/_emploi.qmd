@@ -194,6 +194,42 @@ Source: Instituto Nacional de Estadística, EPHC, *Ocupación informal 2022-2025
 
 Note: same scope as @tbl-emploi-qui. Domestic workers form a separate row of Cuadro N° 7 (shown in @tbl-emploi-qui); the rows “does not know” and “not available” are omitted. The branch “electricity, gas and water” is omitted: the INE flags its estimate as based on fewer than 30 sample cases.
 
+Informality also differs between places and with time in the job. In 2025 it ranged from 44.0 % of employed persons outside agriculture in Asunción and 53.0 % in the Central department to more than 71 % in Cordillera, Caaguazú and Canindeyú. It concerned 90.9 % of those who had been in their workplace for less than two months, against 52.2 % of those who had been there for three years or more (@tbl-emploi-qui-lieu) [@ine-ocupacion-informal-2022-2025-cuadros-5-11].
+
+| Group | 2022 | 2025 |
+|---|---:|---:|
+| *By department* | | |
+| Asunción | 46.3 | 44.0 |
+| Concepción | 71.0 | 68.6 |
+| San Pedro | 70.2 | 67.5 |
+| Cordillera | 72.2 | 71.3 |
+| Guairá | 72.3 | 69.1 |
+| Caaguazú | 73.6 | 71.4 |
+| Caazapá | 66.1 | 67.0 |
+| Itapúa | 65.2 | 67.9 |
+| Misiones | 66.0 | 62.4 |
+| Paraguarí | 71.6 | 69.4 |
+| Alto Paraná | 67.6 | 65.0 |
+| Central | 57.1 | 53.0 |
+| Ñeembucú | 65.7 | 65.2 |
+| Amambay | 72.2 | 68.1 |
+| Canindeyú | 76.3 | 71.6 |
+| Presidente Hayes | 59.7 | 58.6 |
+| *By time in the establishment* | | |
+| Less than 2 months | 91.8 | 90.9 |
+| 2 months to less than 1 year | 78.3 | 74.8 |
+| 1 to less than 2 years | 72.6 | 68.0 |
+| 2 to less than 3 years | 69.9 | 64.9 |
+| 3 years or more | 53.7 | 52.2 |
+
+: Informal employment outside agriculture by department and by time in the establishment, Paraguay, 2022 and 2025 (% of employed persons outside agriculture in the group, INE definition) {#tbl-emploi-qui-lieu .striped}
+
+Source: Instituto Nacional de Estadística, EPHC, *Ocupación informal 2022-2025*, Cuadros N° 11 (department) and 5 (time in the establishment) [@ine-ocupacion-informal-2022-2025-cuadros-5-11].
+
+Note: same scope as @tbl-emploi-qui; the departments of Boquerón and Alto Paraguay are not covered by the survey. The row “not available” of Cuadro N° 5 is omitted. Both tables give the same national totals as Cuadro N° 1.
+
+**Informality and poverty.** In 2025, 88.3 % of employed persons outside agriculture living in poor households held an informal job, against 57.7 % of those in non-poor households; persons in poor households made up 11.2 % of informal workers outside agriculture [@ine-ocupacion-informal-2022-2025-cuadros-5-11]. This table of the INE excludes live-in domestic workers, so that its total (60.0 %) differs slightly from that of @tbl-emploi-qui (60.1 %); poverty is the monetary poverty of the household, measured by the same survey.
+
 ## Wage earners and contributions to social insurance {#sec-emploi-salaries-cotisants}
 
 The contributions paid to the social insurance institute and the number of its contributors are presented in the Contributions volume ([Social insurance contributions (IPS)](../cotisations_sociales/_ips.html#sec-ips-aportes)). This section only sets out what the survey says about wage earners' contributions, and why the two counts are kept apart.

@@ -271,12 +271,62 @@ def _complement_anexo(out: list[str]) -> None:
                 out.append(_ligne(serie, p, v, "%", SOURCE_ANEXO, loc))
 
 
+# Cuadros N° 5, 10 et 11 « Ocupación informal 2022 y 2025 » (dossier 318), lus en texte par r.jina.ai
+# (corpus/ine/empleo/informal-*.jina.md, PROVENANCE.md) : libellé → suffixe de série.
+SOURCE_5_11 = "ine-ocupacion-informal-2022-2025-cuadros-5-11"
+DEPARTEMENTS = {
+    "Asunción": "asuncion", "Concepción": "concepcion", "San Pedro": "san_pedro", "Cordillera": "cordillera",
+    "Guairá": "guaira", "Caaguazú": "caaguazu", "Caazapá": "caazapa", "Itapúa": "itapua", "Misiones": "misiones",
+    "Paraguarí": "paraguari", "Alto Paraná": "alto_parana", "Central": "central", "Ñeembucú": "neembucu",
+    "Amambay": "amambay", "Canindeyú": "canindeyu", "Pdte. Hayes": "presidente_hayes"}
+ANCIENNETE = {
+    "Menos de 2 meses": "0_2m", "Dos meses a menos de 1 año": "2m_1a",
+    "Mayor o igual a 1 año pero menor a dos años": "1_2a",
+    "Mayor o igual a 2 años pero menor a tres años": "2_3a", "Tres años y más": "3a_mas"}
+
+
+def _lignes_jina(fichier: str) -> dict[str, list[float]]:
+    """Lignes « libellé n1 n2 … » d'un tableau converti en texte (milliers à virgule, décimales à point)."""
+    import re
+
+    res = {}
+    for l in (CORPUS / "ine/empleo" / fichier).read_text(encoding="utf-8").splitlines():
+        l = l.replace("**", " ").strip()
+        m = re.match(r"^(.+?)\s+((?:[\d,]+(?:\.\d+)?\s*)+)$", l)
+        if m:
+            res[m.group(1).strip()] = [float(x.replace(",", "")) for x in m.group(2).split()]
+    return res
+
+
+def _informalite_5_11(out: list[str]) -> None:
+    # total publié par le Cuadro 1 (déjà relevé), par année, à 0,1 point
+    c1 = {int(l.split(",")[1]): round(float(l.split(",")[2]), 1) for l in out if l.startswith(_INF + ",")}
+    for fichier, num, libelles, prefixe in (("informal-departamento.jina.md", 11, DEPARTEMENTS, "_dpto_"),
+                                            ("informal-antiguedad.jina.md", 5, ANCIENNETE, "_antig_")):
+        lignes = _lignes_jina(fichier)
+        tot = next(v for k, v in lignes.items() if k.startswith("Total"))
+        assert [round(tot[3 * k + 2], 1) for k in range(4)] == [c1[a] for a in (2022, 2023, 2024, 2025)], fichier
+        for lib, suffixe in libelles.items():
+            v = lignes[lib]
+            assert len(v) == 12, (fichier, lib)
+            for k, annee in enumerate((2022, 2023, 2024, 2025)):
+                out.append(_ligne(_INF + prefixe + suffixe, annee, v[3 * k + 2], "%", SOURCE_5_11,
+                                  f"Cuadro {num}, {lib}, %"))
+    lignes = _lignes_jina("informal-pobreza.jina.md")
+    for lib, suffixe in (("Pobre", "_pobre"), ("No pobre", "_no_pobre")):
+        out.append(_ligne(_INF + suffixe, 2025, lignes[lib][2], "%", SOURCE_5_11,
+                          f"Cuadro 10, {lib}, % (fila)"))
+        out.append(_ligne(_INF + suffixe + "_part_informels", 2025, lignes[lib][3], "%", SOURCE_5_11,
+                          f"Cuadro 10, {lib}, % (columna)"))
+
+
 def releve() -> str:
     out = [ENTETE]
     _taux(out)
     _formalite(out)
     _complement_anexo(out)
     _informalite(out)
+    _informalite_5_11(out)
     return "".join(out)
 
 

@@ -2079,5 +2079,30 @@
   },
   "URL": "https://www.bcp.gov.py/cuentas-nacionales-anuales-i631",
   "language": "es"
+ },
+ {
+  "id": "ine-ocupacion-informal-2022-2025-cuadros-5-11",
+  "type": "dataset",
+  "title": "Cuadros N° 5, 10 y 11. Población de 15 y más años de edad ocupada por año y ocupación informal no agropecuaria, según tiempo que lleva trabajando en el establecimiento (Cuadro 5, 2022-2025), condición de pobreza (Cuadro 10, 2025) y departamento (Cuadro 11, 2022-2025)",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Ocupación Informal 2022 y 2025 (EPHC anual)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/publicacion/3/empleo",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     20
+    ]
+   ]
+  },
+  "note": "Fichiers .xls du dossier assets/documento/318 (5_…tiempo que lleva trabajando, 10_…condición de pobreza, 11_…departamento), lus en texte par r.jina.ai le 2026-12-20 (Wayback hors service) ; corpus/ine/empleo/informal-{antiguedad,pobreza,departamento}.jina.md."
  }
 ]

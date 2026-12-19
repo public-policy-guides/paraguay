@@ -143,7 +143,19 @@ _QUI_TRAVAIL = {
 }
 
 
-@pytest.mark.parametrize("ancre,table", [("tbl-emploi-qui", _QUI), ("tbl-emploi-qui-travail", _QUI_TRAVAIL)])
+# tbl-emploi-qui-lieu (Cuadros 11 et 5).
+_QUI_LIEU = {**{("Presidente Hayes" if k == "Pdte. Hayes" else k): _I + "_dpto_" + v for k, v in {
+    "Asunción": "asuncion", "Concepción": "concepcion", "San Pedro": "san_pedro", "Cordillera": "cordillera",
+    "Guairá": "guaira", "Caaguazú": "caaguazu", "Caazapá": "caazapa", "Itapúa": "itapua", "Misiones": "misiones",
+    "Paraguarí": "paraguari", "Alto Paraná": "alto_parana", "Central": "central", "Ñeembucú": "neembucu",
+    "Amambay": "amambay", "Canindeyú": "canindeyu", "Pdte. Hayes": "presidente_hayes"}.items()},
+    "Less than 2 months": _I + "_antig_0_2m", "2 months to less than 1 year": _I + "_antig_2m_1a",
+    "1 to less than 2 years": _I + "_antig_1_2a", "2 to less than 3 years": _I + "_antig_2_3a",
+    "3 years or more": _I + "_antig_3a_mas"}
+
+
+@pytest.mark.parametrize("ancre,table", [("tbl-emploi-qui", _QUI), ("tbl-emploi-qui-travail", _QUI_TRAVAIL),
+                                         ("tbl-emploi-qui-lieu", _QUI_LIEU)])
 def test_tableau_informalite_qui(ancre, table):
     """Les valeurs des tableaux d'informalité (en et es) sont celles relevées dans les Cuadros de l'INE."""
     s = fp.lire_series(RACINE / fp.CSV_EMPLOI)
@@ -166,6 +178,12 @@ def test_tableau_informalite_qui(ancre, table):
             assert float(ves.strip("*").replace(",", ".")) == attendu, (lib, annee)
         vues += 1
     assert vues == len(table)
+
+
+def test_informalite_pauvrete():
+    s = fp.lire_series(RACINE / fp.CSV_EMPLOI)
+    assert s[_I + "_pobre"][2025] == 88.3 and s[_I + "_no_pobre"][2025] == 57.7  # Cuadro 10, % (fila)
+    assert s[_I + "_pobre_part_informels"][2025] == 11.2
 
 
 def test_irp_seuil_reel():

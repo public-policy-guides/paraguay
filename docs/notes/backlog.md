@@ -460,7 +460,11 @@
       « parmi les salariés » (elle laissait croire à tous les occupés) ; clé `ine-ocupacion-informal-2022-2025-cuadros-2-6` ;
       `test_tableau_informalite_qui`. [x] Cuadros 3 (années d'études), 7 (taille d'entreprise), 8 (branche ; « Electricidad,
       gas y agua » écartée, < 30 cas, signalée par le format « ( ) » du classeur) relevés, tableau `tbl-emploi-qui-travail`
-      (en + es), clé `ine-ocupacion-informal-2022-2025-cuadros-3-8`. Reste [ ] : Cuadros 5, 9, 10, 11 non téléchargés ;
+      (en + es), clé `ine-ocupacion-informal-2022-2025-cuadros-3-8`. [x] (22e session) Cuadros 5, 10, 11 lus via r.jina.ai (Wayback hors service) → `releve_emploi._informalite_5_11`
+      (totaux contrôlés contre le Cuadro 1), `tbl-emploi-qui-lieu` (département, ancienneté) + § pauvreté (en + es), clé
+      `…-cuadros-5-11` (×3), tests. Reste [ ] : Cuadro 9 (salariés privés informels « según sexo y sector formal », champ
+      ambigu : 551 193 sur 1 087 754 « Formal ») non repris — lire le document méthodologique de l'INE ; entrées du
+      registre des sources pour les Cuadros INE de l'emploi (aucune clé ine-ocupacion-* au registre) ;
       [x] (2026-12-20) série T3 2026 INTÉGRÉE : Anexo EPHC 2017-2026 et boletín T3 2026 (INE codec=344) lus via
       r.jina.ai (CONVERSION TEXTE, le fichier n'étant ni archivé ni joignable ; VPN de la machine = France, inutile ;
       VPN Firefox en échec) → corpus/ine/empleo/*.jina.md (PROVENANCE) ; `releve_emploi._complement_anexo` n'ajoute que

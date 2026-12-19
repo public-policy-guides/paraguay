@@ -194,6 +194,42 @@ Fuente: Instituto Nacional de Estadística, EPHC, *Ocupación informal 2022-2025
 
 Nota: mismo ámbito que @tbl-emploi-qui. Las trabajadoras y los trabajadores domésticos forman una fila aparte del Cuadro N° 7 (presentada en @tbl-emploi-qui); se omiten las filas «no sabe» y «no disponible». Se omite la rama «electricidad, gas y agua»: el INE señala que su estimación se basa en menos de 30 casos muestrales.
 
+La informalidad también difiere según el lugar y la antigüedad en el empleo. En 2025 iba del 44,0 % de los ocupados no agropecuarios en Asunción y el 53,0 % en el departamento Central a más del 71 % en Cordillera, Caaguazú y Canindeyú. Alcanzaba al 90,9 % de quienes llevaban menos de dos meses en su establecimiento, frente al 52,2 % de quienes llevaban tres años o más (@tbl-emploi-qui-lieu) [@ine-ocupacion-informal-2022-2025-cuadros-5-11].
+
+| Grupo | 2022 | 2025 |
+|---|---:|---:|
+| *Por departamento* | | |
+| Asunción | 46,3 | 44,0 |
+| Concepción | 71,0 | 68,6 |
+| San Pedro | 70,2 | 67,5 |
+| Cordillera | 72,2 | 71,3 |
+| Guairá | 72,3 | 69,1 |
+| Caaguazú | 73,6 | 71,4 |
+| Caazapá | 66,1 | 67,0 |
+| Itapúa | 65,2 | 67,9 |
+| Misiones | 66,0 | 62,4 |
+| Paraguarí | 71,6 | 69,4 |
+| Alto Paraná | 67,6 | 65,0 |
+| Central | 57,1 | 53,0 |
+| Ñeembucú | 65,7 | 65,2 |
+| Amambay | 72,2 | 68,1 |
+| Canindeyú | 76,3 | 71,6 |
+| Presidente Hayes | 59,7 | 58,6 |
+| *Por tiempo en el establecimiento* | | |
+| Menos de 2 meses | 91,8 | 90,9 |
+| De 2 meses a menos de 1 año | 78,3 | 74,8 |
+| De 1 a menos de 2 años | 72,6 | 68,0 |
+| De 2 a menos de 3 años | 69,9 | 64,9 |
+| 3 años y más | 53,7 | 52,2 |
+
+: Ocupación informal no agropecuaria por departamento y por tiempo en el establecimiento, Paraguay, 2022 y 2025 (% de los ocupados no agropecuarios del grupo, definición del INE) {#tbl-emploi-qui-lieu .striped}
+
+Fuente: Instituto Nacional de Estadística, EPHC, *Ocupación informal 2022-2025*, Cuadros N° 11 (departamento) y 5 (tiempo que lleva trabajando en el establecimiento) [@ine-ocupacion-informal-2022-2025-cuadros-5-11].
+
+Nota: mismo ámbito que la @tbl-emploi-qui; los departamentos de Boquerón y Alto Paraguay no están cubiertos por la encuesta. Se omite la fila «no disponible» del Cuadro N° 5. Ambos cuadros dan los mismos totales nacionales que el Cuadro N° 1.
+
+**Informalidad y pobreza.** En 2025, el 88,3 % de los ocupados no agropecuarios que vivían en hogares pobres tenía un empleo informal, frente al 57,7 % de los que vivían en hogares no pobres; las personas de hogares pobres eran el 11,2 % de los ocupados informales no agropecuarios [@ine-ocupacion-informal-2022-2025-cuadros-5-11]. Este cuadro del INE excluye a los trabajadores domésticos sin retiro, por lo que su total (60,0 %) difiere ligeramente del de la @tbl-emploi-qui (60,1 %); la pobreza es la pobreza monetaria del hogar, medida por la misma encuesta.
+
 ## Los asalariados y los aportes a la seguridad social {#sec-emploi-salaries-cotisants}
 
 Los aportes pagados al instituto de seguridad social y el número de sus cotizantes se presentan en el volumen de las cotizaciones sociales ([Aportes a la seguridad social (IPS)](../cotisations_sociales/_ips.html#sec-ips-aportes)). Esta sección expone solo lo que dice la encuesta sobre los aportes de los asalariados, y por qué los dos recuentos se mantienen separados.
