@@ -300,6 +300,31 @@
   "note": "PDF de 35 p.; leído vía copia Wayback el 2026-12-18 (ine.gov.py inalcanzable, timeout); comunicado INE del 27-03-2026."
  },
  {
+  "id": "ine-poblacion-60-pobreza-2024-2025",
+  "type": "dataset",
+  "title": "Población de 60 y más años de edad por año de la encuesta y sexo, según área de residencia y estatus de pobreza (%). Años 2024-2025",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares Continua (EPHC), anual",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/11/Poblaci%C3%B3n%20de%2060%20y%20m%C3%A1s%20a%C3%B1os%20de%20edad_pobreza_py_EPHC%202024-2025.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur xls, copie Wayback 20260716111742 ; pondération révisée 2025 ; sha256 2d0f237d…"
+ },
+ {
   "id": "ley125_1991",
   "type": "legislation",
   "title": "Ley N° 125 Que establece el nuevo régimen tributario",
