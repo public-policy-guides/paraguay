@@ -2509,5 +2509,55 @@
    ]
   },
   "note": "Classeur xls, copie Wayback 20250902233534 ; édition antérieure à la révision 2025 ; totaux estimés avec le facteur du plan de sondage (note du fichier) ; sha256 a28c4b3a…"
+ },
+ {
+  "id": "ine-deciles-2016-2022",
+  "type": "dataset",
+  "title": "Promedio y distribución del ingreso mensual per cápita de la población, según deciles de ingreso per cápita. Periodo 2016-2022",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares 2016, Encuesta Permanente de Hogares Continua 2017-2022 (cuarto trimestre, serie comparable)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/182/Ingresos_promedio%20y%20distribuci%C3%B3n%20del%20ingreso%20seg%C3%BAn%20deciles_py_EPH%202016_2022.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur xls, copie Wayback 20230411181751 ; pondération antérieure à la révision 2025 ; sha256 3a49d5d6…"
+ },
+ {
+  "id": "ine-deciles-2022-2024",
+  "type": "dataset",
+  "title": "Promedio y distribución del ingreso mensual per cápita de la población, según deciles de ingreso per cápita. Años 2022-2024",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares Continua 2022-2024 (anual)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/27/Ingresos_promedio%20y%20distribuci%C3%B3n%20del%20ingreso%20seg%C3%BAn%20deciles_py_EPHC%202022_2024.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur xls, copie Wayback 20250415020703 ; édition antérieure à la révision 2025 (volumes du plan de sondage) ; sha256 d1601c65…"
  }
 ]

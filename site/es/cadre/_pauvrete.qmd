@@ -213,6 +213,10 @@ En un periodo más largo, el INE publicó en 2023 los mismos cuatro indicadores 
 
 La igualdad entre el valor de 2021 (0,431, ponderación anterior) y el de 2025 (0,431, ponderación revisada) es fortuita: ambos valores no se basan en los mismos factores de expansión, y no muestran que la desigualdad haya sido estable entre esos años.
 
+El INE publica también cómo se reparte el ingreso total entre las diez décimas partes (deciles) de la población ordenada según el ingreso per cápita del hogar. En la serie del cuarto trimestre con la ponderación anterior, el decil más rico recibía el 37,9 % del ingreso total en 2016 y el 39,5 % en 2017, luego el 33,8 % en 2020 y el 33,6 % en 2021, y el 35,7 % en 2022; el decil más pobre recibía el 1,5 % en 2016, el 2,0 % en 2021 y el 1,7 % en 2022 [@ine-deciles-2016-2022]. La edición anual 2022-2024, todavía con la ponderación anterior, da 34,7 %, 34,7 % y 35,2 % para el decil más rico y 1,7 %, 1,8 % y 1,9 % para el más pobre [@ine-deciles-2022-2024] (@fig-pauvrete-deciles). Las dos ediciones difieren por el periodo y por los volúmenes de población y no se empalman; no se ha encontrado un cuadro por deciles con los factores revisados en 2025.
+
+{{< include _gen/pauvrete-deciles.md >}}
+
 El Banco Mundial publica también un índice de Gini para el Paraguay, pero expresado en puntos y calculado sobre un concepto de ingreso armonizado entre los países de América Latina; no se presenta junto a los valores del INE, de los que puede diferir para un mismo año.
 
 ## Transferencias sociales y pobreza {#sec-pauvrete-transferts}

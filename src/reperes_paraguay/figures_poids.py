@@ -118,6 +118,7 @@ class Figure:
     donnees: list[Colonne] = field(default_factory=list)  # colonnes de l'onglet Données seulement (non tracées)
     derivees: tuple = ()  # (nom, fonction(séries) → {année: valeur}) : séries CALCULÉES ici (parts, prix constants)
     autres_csv: tuple[Path, ...] = ()  # CSV lus en plus de `csv` (séries de deux relevés dans une même figure)
+    ymax: float | None = None  # « grille » : même échelle 0-ymax dans tous les panneaux (parts comparables)
 
     @property
     def nom(self) -> str:
@@ -818,6 +819,30 @@ FIGURES.append(Figure(
 ))
 
 
+# Parts des déciles extrêmes dans le revenu par habitant : deux éditions à l'ancienne pondération, non raccordées.
+_D = {"en": {}, "es": {}}
+for _k, _en, _es in ((10, "richest 10 %", "10 % más rico"), (1, "poorest 10 %", "10 % más pobre")):
+    for _s, _pen, _pes in (("t4", "fourth quarter, 2016-2022", "cuarto trimestre, 2016-2022"),
+                           ("anual", "annual, 2022-2024", "anual, 2022-2024")):
+        _D["en"][f"decil_{_k}_part_{_s}.Total"] = (f"Share of the {_en}, {_pen} (%)", _pen[0].upper() + _pen[1:])
+        _D["es"][f"decil_{_k}_part_{_s}.Total"] = (f"Participación del {_es}, {_pes} (%)", _pes[0].upper() + _pes[1:])
+FIGURES.append(Figure(
+    slug="pauvrete-deciles", volume="cadre", csv=CSV_INEGALITES, prefixe="",
+    titre={"en": "Share of the richest and of the poorest 10 % in total per capita household income, Paraguay, 2016-2024: two INE editions on the earlier weighting, not joined (%)",
+           "es": "Participación del 10 % más rico y del 10 % más pobre en el ingreso per cápita total de los hogares, Paraguay, 2016-2024: dos ediciones del INE con la ponderación anterior, no empalmadas (%)"},
+    colonnes=[Colonne(sid, {l: _D[l][sid][0] for l in _D}, 2) for sid in _D["en"]],
+    donnees=[Colonne(f"decil_{k}_part_t4.{a}", {"en": f"Decile {k}, {ae}, fourth quarter (%)", "es": f"Decil {k}, {aes}, cuarto trimestre (%)"}, 2)
+             for k in (10, 1) for a, ae, aes in (("Urbana", "urban", "urbana"), ("Rural", "rural", "rural"))],
+    panneaux=(({"en": "Richest 10 %", "es": "10 % más rico"}, ("decil_10_part_t4.Total", "decil_10_part_anual.Total")),
+              ({"en": "Poorest 10 %", "es": "10 % más pobre"}, ("decil_1_part_t4.Total", "decil_1_part_anual.Total"))),
+    etiquettes={l: {sid: v[1] for sid, v in _D[l].items()} for l in _D},
+    source={"en": "Instituto Nacional de Estadística (INE), tables “Promedio y distribución del ingreso mensual per cápita … según deciles”, 2016-2022 (edition archived in April 2023) and 2022-2024 (edition archived in April 2025) [@ine-deciles-2016-2022; @ine-deciles-2022-2024].",
+            "es": "Instituto Nacional de Estadística (INE), cuadros «Promedio y distribución del ingreso mensual per cápita … según deciles», 2016-2022 (edición archivada en abril de 2023) y 2022-2024 (edición archivada en abril de 2025) [@ine-deciles-2016-2022; @ine-deciles-2022-2024]."},
+    note={"en": "household-survey family (INE). Deciles of per capita household income; share of each decile in the total income of the population, as published. Grey: fourth quarter of each year, EPH 2016 and EPHC 2017-2022 (“serie comparable”). Blue: annual EPHC 2022-2024, edition published before the 2025 revision, population volumes from the sample design alone. Both rest on weights prior to the 2025 revision and are not joined (2022: 35.72 % and 34.70 % for the richest decile). Excludes Boquerón and Alto Paraguay and live-in domestic workers; the annual edition also excludes indigenous communities and collective dwellings. Urban and rural shares in the Data tab.",
+          "es": "familia de las encuestas de hogares (INE). Deciles del ingreso per cápita del hogar; participación de cada decil en el ingreso total de la población, tal como se publica. Gris: cuarto trimestre de cada año, EPH 2016 y EPHC 2017-2022 («serie comparable»). Azul: EPHC anual 2022-2024, edición publicada antes de la revisión 2025, volúmenes de población del solo diseño muestral. Ambas descansan en factores anteriores a la revisión 2025 y no se empalman (2022: 35,72 % y 34,70 % para el decil más rico). Excluye Boquerón y Alto Paraguay y el trabajo doméstico sin retiro; la edición anual excluye además las comunidades indígenas y las viviendas colectivas. Participaciones urbana y rural en la pestaña Datos."},
+    trace="grille",
+))
+
 # Informalité 2012-2022 par groupe (« serie comparable », 4e trimestre, pondération antérieure) : petits multiples,
 # un groupe de classes par panneau ; pauvreté 2017-2022 seulement.
 _A = "ephc.informalidad_no_agro_t4_2012"
@@ -857,7 +882,7 @@ FIGURES.append(Figure(
             "es": "Instituto Nacional de Estadística (INE), cuadros «Población de 15 y más años de edad ocupada y ocupación informal no agropecuaria por año, según …», 2012-2022 (categoría ocupacional, grupos de edad, años de estudio, tamaño de la empresa, rama de actividad) y 2017-2022 (condición de pobreza), ediciones archivadas en octubre de 2023 [@ine-ocupacion-informal-2012-2022-cuadros; @ine-ocupacion-informal-pobreza-2017-2022]."},
     note={"en": "survey family (INE). Fourth quarter of each year, “serie comparable” linking the EPH (2012-2016) and the EPHC (2017-2022), weights prior to the 2025 revision; same series as the grey line of @fig-emploi-informalite-longue, not joined to the 2022-2025 tables of @sec-emploi-informalite-qui. Selected classes only; all classes are in the Data tab of this figure or in the INE files. The size classes differ from those of the 2022-2025 tables. The poverty table excludes live-in domestic workers and starts in 2017; poverty is the monetary poverty of the household on the earlier method. Excludes the departments of Boquerón and Alto Paraguay. Percentages as published, rounded here to one decimal.",
           "es": "familia de las encuestas (INE). Cuarto trimestre de cada año, «serie comparable» que enlaza la EPH (2012-2016) y la EPHC (2017-2022), factores de ponderación anteriores a la revisión 2025; misma serie que la línea gris de @fig-emploi-informalite-longue, no empalmada con los cuadros 2022-2025 de @sec-emploi-informalite-qui. Solo algunas clases; todas figuran en la pestaña Datos de este gráfico o en los archivos del INE. Las clases de tamaño difieren de las de los cuadros 2022-2025. El cuadro de pobreza excluye el trabajo doméstico sin retiro y empieza en 2017; la pobreza es la pobreza monetaria del hogar con el método anterior. Excluye los departamentos de Boquerón y Alto Paraguay. Porcentajes tal como se publican, redondeados aquí a un decimal."},
-    trace="grille",
+    trace="grille", ymax=100,
 ))
 
 def _annees(fig: Figure, series) -> list[int]:
@@ -960,14 +985,17 @@ def graphique(fig: Figure, series, langue: str):
                         markersize=4 if propres else 6,
                         label=fig.etiquettes[langue][sid if propres else sid.split(".", 1)[1]])
             ax.set_title(titre[langue], fontsize=10)
-            ax.set_ylim(bottom=0, top=100 if propres else None)
-            if propres:  # légende sous le panneau, pour ne pas couvrir les courbes
+            ax.set_ylim(bottom=0, top=fig.ymax)
+            if propres:
+                ax.yaxis.set_major_locator(matplotlib.ticker.MaxNLocator(steps=[1, 2, 5, 10]))  # légende sous le panneau, pour ne pas couvrir les courbes
                 ax.legend(frameon=False, fontsize=8, loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=2)
             elif k == 0:
                 ax.legend(frameon=False, fontsize=9, loc="lower left")
         for ax in f.axes[n:]:
             ax.set_visible(False)
-        sep = (lambda v, _p: nombre(v, langue, 0 if propres else 1 if v == 0 or abs(v) >= 1 else 2))
+        # groupes propres : graduations 1-2-5 et décimales minimales (5 et non 5.0 ; 0.5 garde la sienne)
+        sep = (lambda v, _p: nombre(v, langue, (0 if abs(v - round(v)) < 1e-9 else 1) if propres
+                                    else 1 if v == 0 or abs(v) >= 1 else 2))
     elif fig.trace == "paliers":
         # niveau constant d'une date d'effet à la suivante ; pas de trait à travers une lacune
         s = series[fig.colonnes[0].serie]

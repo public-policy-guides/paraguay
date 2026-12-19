@@ -42,6 +42,10 @@ ENTETE = """\
 #   según año de la encuesta. Periodo 1997/98-2022 » (EPH 1997/98-2016, EPHC 2017-2022, « Cuarto trimestre. Serie
 #   comparable »), pondération ANTÉRIEURE à la révision 2025 ; séries <indicateur>_1997.<champ>, cellules arrondies à
 #   4 décimales ; 1997/98 noté 1997, 2000/01 noté 2000. Non raccordées aux séries 2022-2025.
+# ine-deciles-2016-2022 / ine-deciles-2022-2024 : xls « Promedio y distribución del ingreso mensual per cápita … según
+#   deciles » ; colonnes « Distribución porcentual » seulement : decil_<k>_part_t4.<aire> (4e trimestre, EPH 2016, EPHC
+#   2017-2022, « serie comparable ») et decil_<k>_part_anual.<aire> (EPHC annuelle 2022-2024, édition antérieure à la
+#   révision 2025, volumes du seul plan de sondage). Pondération ANTÉRIEURE ; non raccordées entre elles.
 serie,annee,valeur,unite,source,localisation
 """
 
@@ -190,6 +194,40 @@ def releve_ancien(xls: Path = XLS_ANCIEN) -> list[str]:
     return out
 
 
+DECILES = (("ine/ingresos/deciles-2016-2022.xls", "t4", "ine-deciles-2016-2022", range(2016, 2023)),
+           ("ine/ingresos/deciles-2022-2024.xls", "anual", "ine-deciles-2022-2024", range(2022, 2025)))
+
+
+def releve_deciles() -> list[str]:
+    """Part de chaque décile dans le revenu par habitant (%), total et aires ; contrôle : somme = 100 à 0,05."""
+    import xlrd
+
+    out = []
+    for fichier, suffixe, source, annees in DECILES:
+        ws = xlrd.open_workbook(str(CORPUS / fichier)).sheet_by_index(0)
+        annee, vus = None, []
+        for i in range(ws.nrows):
+            r = ws.row_values(i)[1:]  # colonne A vide
+            lib = r[0]
+            if isinstance(lib, float) and lib > 1990 and not any(isinstance(x, float) for x in r[1:]):
+                annee, k = int(lib), 0
+                vus.append(annee)
+                continue
+            if annee is None or not isinstance(r[4], float) or str(lib).strip() == "Total":
+                continue
+            k += 1
+            for aire, v in zip(AIRES, r[4:7]):
+                out.append(f"decil_{k}_part_{suffixe}.{aire},{annee},{v:.4f},%,{source},deciles {annee} fila {i + 1}\n")
+        if vus != list(annees):
+            raise ValueError(f"{fichier} : années {vus}")
+        for a in annees:
+            for aire in AIRES:
+                s = sum(float(l.split(",")[2]) for l in out
+                        if l.startswith("decil_") and f"_part_{suffixe}.{aire}," in l and l.split(",")[1] == str(a))
+                assert abs(s - 100) < 0.05, (fichier, a, aire, s)
+    return out
+
+
 def ecrire(rows, sortie: Path = SORTIE, ancien: list[str] | None = None) -> None:
     with sortie.open("w", encoding="utf-8") as f:
         f.write(ENTETE)
@@ -201,5 +239,5 @@ def ecrire(rows, sortie: Path = SORTIE, ancien: list[str] | None = None) -> None
 
 if __name__ == "__main__":
     r = releve()
-    ecrire(r, ancien=releve_ancien())
+    ecrire(r, ancien=releve_ancien() + releve_deciles())
     print(f"{len(r)} valeurs → {SORTIE}")

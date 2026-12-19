@@ -589,3 +589,16 @@ def test_inegalites_longue_periode():
     for langue in ("en", "es"):
         texte = (RACINE / f"site/{langue}/cadre/_pauvrete.qmd").read_text(encoding="utf-8")
         assert "{{< include _gen/pauvrete-gini-longue.md >}}" in texte
+
+
+def test_deciles():
+    """Parts des déciles extrêmes (deux éditions INE, ancienne pondération) : chiffres de la prose (en, es) figés."""
+    s = fp.lire_series(RACINE / fp.CSV_INEGALITES)
+    r = lambda k, e, a: round(s[f"decil_{k}_part_{e}.Total"][a], 1)
+    assert [r(10, "t4", a) for a in (2016, 2017, 2020, 2021, 2022)] == [37.9, 39.5, 33.8, 33.6, 35.7]
+    assert [r(1, "t4", a) for a in (2016, 2021, 2022)] == [1.5, 2.0, 1.7]
+    assert [r(10, "anual", a) for a in (2022, 2023, 2024)] == [34.7, 34.7, 35.2]
+    assert [r(1, "anual", a) for a in (2022, 2023, 2024)] == [1.7, 1.8, 1.9]
+    for e, ans in (("t4", range(2016, 2023)), ("anual", range(2022, 2025))):
+        for a in ans:  # somme des dix parts = 100 à l'arrondi
+            assert abs(sum(s[f"decil_{k}_part_{e}.Total"][a] for k in range(1, 11)) - 100) < 0.05
