@@ -567,6 +567,15 @@
       pour le registre replié tbl-sml-bcp ; inégalités converties (figure + coupe 2025). Cliquet inchangé (32).
       RESTE (convention § 11) : convertir les 27 tableaux « serie » admis en composants riches (onglets) ; à faire
       chapitre par chapitre, en commençant par _macro (5) et _pauvrete (4).
+      FAIT (31e session) pour _macro et _pauvrete (en + es) : cliquet 32 → 14 (serie 9). Tableaux remplacés par les
+      figures `figures_poids` (onglet Données), nouveau champ `Figure.donnees` (colonnes de l'onglet Données seules) :
+      macro-pib, -presion (tableaux redondants retirés) ; -presion-dnit (+ recettes et PIB 2009-2020 lus dans la couche
+      texte du PDF DNIT) ; -iva (+ montants MEFP et colonnes DNIT de l'IFP Tabla 2, `ifp.iva*`) ; -cotizantes (+ ratios
+      du cuadro 69, p. 123 et non 122 : citation corrigée) ; pauvreté : `releve_pauvrete_ine` lit les deux xlsx INE →
+      data/series/pauvrete-ine.csv, figures fig-pauvrete-lignes et fig-pauvrete-aire (tracé « barres-groupees ») ;
+      tbl-pauvrete-national retiré (couvert par fig-pauvrete-total/-extreme) ; tbl-pauvrete-ancienne classé
+      `.controle-source` (confrontation des relais). Taux 22,07/13,58 → 22,1/13,6 (figure). Test
+      test_pauvrete_ine_et_macro_donnees. RESTE : 9 « serie » (_iva 2, _irp 1, _salaire_minimum es 1, _gen ipsa 1, ×2 langues).
   - Ressource non exploitée : INE « Población adulta mayor (60 y más años), EPHC 2025 » (doc. 310, avril 2026,
     corpus/ephc-annuelle/doc/) : 784 803 personnes de 60 ans et plus (12,7 %), activité 45,3 %, occupation 44,3 %,
     assurance IPS 30,4 % ; ni pauvreté ni pensions. Utile au chapitre pension universelle ou retraites (contexte).

@@ -2,7 +2,7 @@
 
 <!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
 
-<!-- Figures et tableaux de séries : aucune série n'est encore au cache (data/seriescache/ absent). Les deux figures (fig-pauvrete-total, fig-pauvrete-extreme) sont engendrées par reperes_paraguay.figures_poids depuis data/series/pauvrete.csv ; les trois blocs engendrés (_gen/pauvrete-mesure-tableau-series.md, _gen/pauvrete-niveau-tableau-series.md, _gen/pauvrete-ruptures-tableau-series.md) du squelette sont remplacés par des TODO (données) qui nomment la série ; ils se rétablissent par ppg-scaffold (voir docs/notes/cadre-pauvrete-plan.yml) une fois les séries versées. En attendant, les valeurs publiées sont données en tableaux courts, recopiées de docs/notes/cadre-pauvrete-note.md (addendum compris). -->
+<!-- Figures et tableaux de séries : aucune série n'est encore au cache (data/seriescache/ absent). Les figures fig-pauvrete-total et fig-pauvrete-extreme (data/series/pauvrete.csv), fig-pauvrete-lignes et fig-pauvrete-aire (data/series/pauvrete-ine.csv, reperes_paraguay.releve_pauvrete_ine) sont engendrées par reperes_paraguay.figures_poids ; les trois blocs engendrés (_gen/pauvrete-mesure-tableau-series.md, _gen/pauvrete-niveau-tableau-series.md, _gen/pauvrete-ruptures-tableau-series.md) du squelette sont remplacés par des TODO (données) qui nomment la série ; ils se rétablissent par ppg-scaffold (voir docs/notes/cadre-pauvrete-plan.yml) une fois les séries versées. En attendant, les valeurs publiées sont données en tableaux courts, recopiées de docs/notes/cadre-pauvrete-note.md (addendum compris). -->
 
 ```{python}
 #| echo: false
@@ -41,20 +41,9 @@ That was the very purpose of the 2011/2012 survey. Its methodological note gives
 
 The income compared with the line covers all the members of the household and all their income, from work and from other sources. The INE sums it, deducts the tax paid, and divides it by the number of persons usually resident in the household, excluding live-in domestic employees: “la suma de todos los ingresos del hogar menos el gasto por impuesto se divide por la cantidad de personas que residen habitualmente en el hogar, a excepción del servicio doméstico sin retiro” [@ine_pobreza_monetaria_2025, pp. 6, 32]. Incomes are brought to the value of June, the middle month of the year. The school lunch served by the [Hambre Cero](#g-hambre-cero) programme is valued and imputed to the income of the households whose children receive it [@ine_pobreza_monetaria_2025, pp. 6-7]. Public cash transfers — Tekoporã and the pension for older persons — are part of the income [@ine_pobreza_monetaria_2025, p. 20]: a household lifted above the line by a transfer is counted as non-poor, and the official rates are measured after transfers.
 
-The INE sets two lines, one urban and one rural; Asunción has no line of its own and appears only as a department in the results [@ine_pobreza_monetaria_2025, p. 6]. In 2025, the total line was PYG 933,108 per person per month in urban areas and PYG 681,839 in rural areas; the extreme line PYG 412,618 and PYG 376,816 (@tbl-pauvrete-lignes). The urban total line exceeded the rural one by about 27 % [@ine_pobreza_monetaria_2025, p. 6]. Expressed per day, the urban total line came to PYG 31,104 per person [@ine_noticia_pobreza_2025]. Between 2024 and 2025, the extreme lines rose by 5.3 %, and the total lines by 4.0 % in urban areas and 4.2 % in rural areas [@ine_noticia_pobreza_2025].
+The INE sets two lines, one urban and one rural; Asunción has no line of its own and appears only as a department in the results [@ine_pobreza_monetaria_2025, p. 6]. In 2025, the total line was PYG 933,108 per person per month in urban areas and PYG 681,839 in rural areas; the extreme line PYG 412,618 and PYG 376,816 (@fig-pauvrete-lignes). The urban total line exceeded the rural one by about 27 % [@ine_pobreza_monetaria_2025, p. 6]. Expressed per day, the urban total line came to PYG 31,104 per person [@ine_noticia_pobreza_2025]. Between 2024 and 2025, the extreme lines rose by 5.3 %, and the total lines by 4.0 % in urban areas and 4.2 % in rural areas [@ine_noticia_pobreza_2025].
 
-| Year | Urban, extreme<br>(PYG per person per month) | Urban, total<br>(PYG per person per month) | Rural, extreme<br>(PYG per person per month) | Rural, total<br>(PYG per person per month) |
-|---|---:|---:|---:|---:|
-| 2022 | 338,225 | 816,163 | 308,878 | 589,563 |
-| 2023 | 359,480 | 853,778 | 328,289 | 618,789 |
-| 2024 | 391,894 | 897,168 | 357,891 | 654,657 |
-| 2025 | 412,618 | 933,108 | 376,816 | 681,839 |
-
-: Monthly poverty lines per person, urban and rural, Paraguay, 2022-2025 (guaraníes per person per month, current prices; INE, EPHC) {#tbl-pauvrete-lignes .striped}
-
-Source: Instituto Nacional de Estadística, file “Pobreza_valores mensuales … EPHC_2022_2025” (calculations based on the consumer price index); 2024 and 2025 also in Cuadro 1 of the 2025 report [@ine_pobreza_monetaria_2025, p. 6].
-
-Note: household-survey family (INE). Values rounded to the guaraní, as in the INE file; current guaraníes, updated each year by the consumer price index of the Banco Central del Paraguay, so that their rise reflects prices and not a change of basket. These lines are national lines in guaraníes; they are not comparable with the international lines expressed in US dollars at purchasing power parity, which are not used in this chapter.
+{{< include _gen/pauvrete-lignes.md >}}
 
 **The lines and the consumer price index.** The INE gives two indications: its presentation says the baskets are updated by the consumer price index (p. 5), its methodological annex that they are updated "en función del IPC de alimentos reportado por el BCP" [@ine_pobreza_monetaria_2025, p. 32]; neither states the month. Set against the year-on-year changes in June published by the central bank for its consumer price index (Área Metropolitana de Asunción), the yearly rise of the lines gives @tbl-pauvrete-lignes-ipc. The extreme lines, urban and rural, rose each year exactly as the food component of the index did between June and June: 6.3 % in 2023, 9.0 % in 2024 and 5.3 % in 2025, the same to the third decimal [@bcp-anexo-estadistico-2026-12-16, cuadro 14 b]. June is the month to which the INE brings incomes, as noted above. The total lines rose less, because their non-food part rose less than food prices: from 2.2 % to 3.5 % a year, close to the June change in the index excluding food (2.4 % to 3.4 %) without being equal to it; the food index of the annex therefore does not apply to the whole of the total lines, and the documents used here do not give the index applied to their non-food part. As the lines follow prices, expressing them in constant guaraníes would only show a flat line: the purchasing power of the line is constant by construction, and only the baskets of 2011/2012 define it.
 
@@ -66,11 +55,9 @@ Note: household-survey family (INE). Values rounded to the guaraní, as in the I
 
 : Yearly rise of the poverty lines and year-on-year consumer price inflation in June, 2023-2025 (%) {#tbl-pauvrete-lignes-ipc .striped .tableau-prose}
 
-Source: lines, @tbl-pauvrete-lignes (rates calculated from the INE values); consumer price index, Banco Central del Paraguay, year-on-year changes in June as published [@bcp-anexo-estadistico-2026-12-16, cuadros 14 b and 15].
+Source: lines, @fig-pauvrete-lignes (rates calculated from the INE values); consumer price index, Banco Central del Paraguay, year-on-year changes in June as published [@bcp-anexo-estadistico-2026-12-16, cuadros 14 b and 15].
 
 Note: the price index covers the Área Metropolitana de Asunción only; it is applied here to the rural lines as well, as the identity of the rates for the extreme lines shows. Calculation: rise of the line between year $t-1$ and year $t$, rounded to one decimal.
-
-<!-- TODO (données) verser py-ine-lpe-urbana, py-ine-lpt-urbana, py-ine-lpe-rural, py-ine-lpt-rural (xlsx INE « Pobreza_valores mensuales … EPHC_2022_2025 », Wayback 20261217171516) ; puis rétablir le bloc _gen/pauvrete-mesure-tableau-series.md (ppg-scaffold) à la place du tableau tbl-pauvrete-lignes -->
 
 <!-- TODO (rédacteur) : la pièce INE qui donne la source du fichier des lignes (« Cálculos en base al IPC… ») n'a pas de clé propre ; la citation renvoie au rapport ; clé du xlsx à créer si le bibliographe l'admet -->
 
@@ -78,20 +65,7 @@ The results are published for the country as a whole, for urban and rural areas 
 
 ## Poverty from 2022 to 2025: the comparable series {#sec-pauvrete-niveau}
 
-On the weights revised in 2025, which rest on the population projections derived from the 2022 census, total poverty fell from 24.5 % of the population in 2022 to 21.6 % in 2023, 19.6 % in 2024 and 16.0 % in 2025; extreme poverty from 5.4 % to 4.4 %, 3.7 % and 2.4 % (@tbl-pauvrete-national) [@ine_pobreza_monetaria_2025, p. 17]. **Fact.** Over four years, total poverty decreased by 8.5 points and extreme poverty by 3.0 points; between 2024 and 2025 alone, total poverty fell by 3.6 points, a fall that the INE describes as significant, as it does for each fall by area [@ine_pobreza_monetaria_2025]. The INE does not attribute the decrease to a cause in the report used here. Four annual points do not make a long trend: the years before 2022 are not on the same weights (@sec-pauvrete-ruptures).
-
-| Year | Total poverty<br>(% of population) | Extreme poverty<br>(% of population) |
-|---|---:|---:|
-| 2022 | 24.5 | 5.4 |
-| 2023 | 21.6 | 4.4 |
-| 2024 | 19.6 | 3.7 |
-| 2025 | 16.0 | 2.4 |
-
-: Total and extreme monetary poverty, Paraguay, 2022-2025 (% of population; INE, EPHC, weights revised in 2025) {#tbl-pauvrete-national .striped}
-
-Source: Instituto Nacional de Estadística, *Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025*, Cuadro 2 and Gráfico 17 [@ine_pobreza_monetaria_2025, p. 17].
-
-Note: household-survey family (INE); persons living in households whose income per person is below the total line (total poverty, which includes the extremely poor) or below the extreme line. Excluding Boquerón and Alto Paraguay. The series starts in 2022 because the revised weights cover 2022-2025 only; the rates published for earlier years are not on these weights (@tbl-pauvrete-ancienne).
+On the weights revised in 2025, which rest on the population projections derived from the 2022 census, total poverty fell from 24.5 % of the population in 2022 to 21.6 % in 2023, 19.6 % in 2024 and 16.0 % in 2025; extreme poverty from 5.4 % to 4.4 %, 3.7 % and 2.4 % (@fig-pauvrete-total; @fig-pauvrete-extreme) [@ine_pobreza_monetaria_2025, p. 17]. **Fact.** Over four years, total poverty decreased by 8.5 points and extreme poverty by 3.0 points; between 2024 and 2025 alone, total poverty fell by 3.6 points, a fall that the INE describes as significant, as it does for each fall by area [@ine_pobreza_monetaria_2025]. The INE does not attribute the decrease to a cause in the report used here. Four annual points do not make a long trend: the years before 2022 are not on the same weights (@sec-pauvrete-ruptures).
 
 By area, both rates fell every year from 2022 to 2025, in towns as in the countryside (@fig-pauvrete-total; @fig-pauvrete-extreme) [@ine_pobreza_monetaria_2025, pp. 23-24].
 
@@ -99,24 +73,9 @@ By area, both rates fell every year from 2022 to 2025, in towns as in the countr
 
 {{< include _gen/pauvrete-extreme.md >}}
 
-The rate of poverty is higher in rural areas, but most poor persons live in towns. In 2025, 22.07 % of the rural population was poor against 13.58 % of the urban population; yet the 597,313 poor persons in urban areas outnumbered the 387,813 in rural areas, because the urban population, 4.4 million persons, is much larger than the rural population, 1.8 million (@tbl-pauvrete-aire) [@ine_pobreza_monetaria_2025]. Extreme poverty, by contrast, is concentrated in rural areas in both rate and number: 95,959 extremely poor persons in rural areas against 50,979 in urban areas in 2025.
+The rate of poverty is higher in rural areas, but most poor persons live in towns. In 2025, 22.1 % of the rural population was poor against 13.6 % of the urban population (@fig-pauvrete-total); yet the 597,313 poor persons in urban areas outnumbered the 387,813 in rural areas, because the urban population, 4.4 million persons, is much larger than the rural population, 1.8 million (@fig-pauvrete-aire) [@ine_pobreza_monetaria_2025]. Extreme poverty, by contrast, is concentrated in rural areas in both rate and number: 95,959 extremely poor persons in rural areas against 50,979 in urban areas in 2025.
 
-| Year | Area | Population<br>(persons) | Poor<br>(persons) | Poor<br>(% of population) | Extremely poor<br>(persons) | Extremely poor<br>(% of population) |
-|---|---|---:|---:|---:|---:|---:|
-| 2024 | Country | 6,112,370 | 1,198,290 | 19.60 | 228,093 | 3.73 |
-| 2024 | Urban | 4,340,917 | 732,434 | 16.87 | 83,070 | 1.91 |
-| 2024 | Rural | 1,771,453 | 465,856 | 26.30 | 145,023 | 8.19 |
-| 2025 | Country | 6,156,095 | 985,126 | 16.00 | 146,938 | 2.39 |
-| 2025 | Urban | 4,399,242 | 597,313 | 13.58 | 50,979 | 1.16 |
-| 2025 | Rural | 1,756,853 | 387,813 | 22.07 | 95,959 | 5.46 |
-
-: Monetary poverty by area, Paraguay, 2024-2025 (persons and % of population; INE, EPHC, weights adjusted to the 2022 census) {#tbl-pauvrete-aire .striped}
-
-Source: Instituto Nacional de Estadística, file “Pobreza_incidencia absoluta y relativa, según área_py_EPHC 2024_2025”; rates also in the 2025 report [@ine_pobreza_monetaria_2025].
-
-Note: household-survey family (INE). The poor include the extremely poor and the non-extremely poor. The country total excludes the departments of Boquerón and Alto Paraguay. Values and decimals as in the INE file.
-
-<!-- TODO (données) verser py-ine-pobreza-total-urbana, py-ine-pobreza-total-rural, py-ine-pobreza-extrema-urbana, py-ine-pobreza-extrema-rural (2024-2025) et les effectifs du même xlsx ; puis rétablir le bloc _gen/pauvrete-niveau-tableau-series.md (ppg-scaffold) ; le tableau tbl-pauvrete-aire, plus riche (effectifs), peut rester -->
+{{< include _gen/pauvrete-aire.md >}}
 
 By department, the INE's press release of 27 March 2026 names the extremes. Total poverty was highest in Concepción (28.7 %), Caazapá (25.1 %) and San Pedro (24.8 %), and lowest in Asunción (6.0 %) and Central (9.9 %); extreme poverty ranged from 6.7 % in Concepción to 0.1 % in Asunción [@ine_noticia_pobreza_2025].
 
@@ -147,7 +106,7 @@ The report gives the rates of all sixteen departments covered by the survey, wit
 
 Source: Instituto Nacional de Estadística, *Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025*, Anexo, Cuadro N° 3, "Indicadores de precisión" [@ine_pobreza_monetaria_2025, p. 26].
 
-Note: household-survey family (INE). Boquerón and Alto Paraguay are not covered. Total poverty includes extreme poverty. In parentheses: "cifra basada en menos a 30 casos muestrales". The coefficient of variation is the standard error divided by the estimate; above 20 %, the INE deems the estimate unreliable [@ine_pobreza_monetaria_2025, p. 33]. The persons in poverty of the sixteen departments add up to the national total of @tbl-pauvrete-aire (985,126).
+Note: household-survey family (INE). Boquerón and Alto Paraguay are not covered. Total poverty includes extreme poverty. In parentheses: "cifra basada en menos a 30 casos muestrales". The coefficient of variation is the standard error divided by the estimate; above 20 %, the INE deems the estimate unreliable [@ine_pobreza_monetaria_2025, p. 33]. The persons in poverty of the sixteen departments add up to the national total of @fig-pauvrete-aire (985,126).
 
 :::
 
@@ -188,11 +147,11 @@ The rates published before the 2025 revision rest on the earlier weighting, that
 | 2023 | 22.3 | INE, 2025 report (earlier series) |
 | 2024 | 20.1 | INE, 2025 report (earlier series) |
 
-: Total monetary poverty on the earlier weighting (2015 population projections), Paraguay, 2019-2024 — earlier weighting, not comparable (% of population; INE data as relayed by the MEF and the World Bank, and as recalled by the INE in 2026) {#tbl-pauvrete-ancienne .striped}
+: Total monetary poverty on the earlier weighting (2015 population projections), Paraguay, 2019-2024 — earlier weighting, not comparable (% of population; INE data as relayed by the MEF and the World Bank, and as recalled by the INE in 2026) {#tbl-pauvrete-ancienne .striped .controle-source}
 
 Source: World Bank, *Poverty & Equity Brief — Paraguay*, April 2023 [@banque-mondiale-poverty-equity-brief-paraguay-2023]; Ministerio de Economía y Finanzas, Dirección de Estudios Económicos, Nota Técnica 002/2022, Gráfico 4 [@mef-dee-pobreza-2021] and Nota Técnica 001/2023 [@mef-dee-pobreza-2022]; Instituto Nacional de Estadística, 2025 report, § 2.4.3, "Serie publicada anteriormente" [@ine_pobreza_monetaria_2025, p. 12].
 
-Note: household-survey family (INE), relayed by other bodies. Not comparable with the 2022-2025 series of @tbl-pauvrete-national. Income in 2020-2021 was collected without the specific income modules. No value is given for 2017 and 2018. The earlier series of the INE also values the school lunch by the earlier method. For 2022, the INE gives 25.0 % as the rate it had published, the MEF 24.7 %; the documents used here do not explain the difference.
+Note: household-survey family (INE), relayed by other bodies. Not comparable with the 2022-2025 series of @fig-pauvrete-total. Income in 2020-2021 was collected without the specific income modules. No value is given for 2017 and 2018. The earlier series of the INE also values the school lunch by the earlier method. For 2022, the INE gives 25.0 % as the rate it had published, the MEF 24.7 %; the documents used here do not explain the difference.
 
 <!-- TODO (données) verser py-mef-pobreza-total-ancienne-ponderation (2019-2021 : MEF NT 002/2022 graph. 4 et Banque mondiale avr. 2023 ; 2022 : MEF NT 001/2023), famille « relais », non fusionnée avec py-ine-pobreza-total ; puis rétablir le bloc _gen/pauvrete-ruptures-tableau-series.md (ppg-scaffold) -->
 

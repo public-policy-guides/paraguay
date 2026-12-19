@@ -27,6 +27,7 @@ CSV_SML = Path("data/series/salaire-minimum.csv")
 CSV_MACRO = Path("data/series/macro.csv")  # engendré par reperes_paraguay.releve_macro
 CSV_EMPLOI = Path("data/series/emploi.csv")  # engendré par reperes_paraguay.releve_emploi
 CSV_INEGALITES = Path("data/series/inegalites.csv")  # engendré par reperes_paraguay.releve_inegalites
+CSV_PAUVRETE_INE = Path("data/series/pauvrete-ine.csv")  # engendré par reperes_paraguay.releve_pauvrete_ine
 
 ONGLETS = {"en": ("Chart", "Data"), "es": ("Gráfico", "Datos")}
 SOURCE = {"en": "Source", "es": "Fuente"}
@@ -100,6 +101,7 @@ class Figure:
     lacunes: tuple[int, ...] = ()  # « paliers » : années où le niveau n'est pas connu (pas de trait)
     prix_de: int | None = None  # montants convertis aux prix de cette année (IPC annuel BCP, cuadro 11)
     panneaux: tuple = ()  # « grille » : ({langue: titre}, (série, …)) par panneau ; légende = etiquettes
+    donnees: list[Colonne] = field(default_factory=list)  # colonnes de l'onglet Données seulement (non tracées)
 
     @property
     def nom(self) -> str:
@@ -311,6 +313,53 @@ FIGURES = [
                            "pobreza.extrema_rural": "Rural", "y": "% de la población"}},
     ),
     Figure(
+        slug="pauvrete-lignes", volume="cadre", csv=CSV_PAUVRETE_INE, prefixe="",
+        titre={"en": "Monthly poverty lines per person, urban and rural, Paraguay, 2022-2025 (guaraníes per person per month, current prices; INE, EPHC)",
+               "es": "Líneas de pobreza mensuales por persona, urbanas y rurales, Paraguay, 2022-2025 (guaraníes por persona por mes, precios corrientes; INE, EPHC)"},
+        colonnes=[
+            Colonne("ine.lpe_urbana", {"en": "Urban, extreme (PYG per person per month)", "es": "Urbana, extrema (PYG por persona por mes)"}),
+            Colonne("ine.lpt_urbana", {"en": "Urban, total (PYG per person per month)", "es": "Urbana, total (PYG por persona por mes)"}),
+            Colonne("ine.lpe_rural", {"en": "Rural, extreme (PYG per person per month)", "es": "Rural, extrema (PYG por persona por mes)"}),
+            Colonne("ine.lpt_rural", {"en": "Rural, total (PYG per person per month)", "es": "Rural, total (PYG por persona por mes)"}),
+        ],
+        source={"en": "Instituto Nacional de Estadística (INE), file “Pobreza_valores mensuales … EPHC_2022_2025” (“Cálculos en base al IPC del BCP y líneas de pobreza INE”); 2024 and 2025 also in Cuadro 1 of the 2025 report [@ine_pobreza_monetaria_2025, p. 6].",
+                "es": "Instituto Nacional de Estadística (INE), archivo «Pobreza_valores mensuales … EPHC_2022_2025» («Cálculos en base al IPC del BCP y líneas de pobreza INE»); 2024 y 2025 también en el Cuadro 1 del informe 2025 [@ine_pobreza_monetaria_2025, p. 6]."},
+        note={"en": "household-survey family (INE). Values of the INE file rounded to the guaraní; current guaraníes, updated each year by the consumer price index of the Banco Central del Paraguay, so that their rise reflects prices and not a change of basket. These are national lines in guaraníes; they are not comparable with the international lines expressed in US dollars at purchasing power parity, which are not used in this chapter.",
+              "es": "familia de las encuestas de hogares (INE). Valores del archivo del INE redondeados al guaraní; guaraníes corrientes, actualizados cada año por el Índice de precios al consumidor del Banco Central del Paraguay, de modo que su aumento refleja los precios y no un cambio de canasta. Son líneas nacionales en guaraníes; no son comparables con las líneas internacionales expresadas en dólares estadounidenses a paridad de poder adquisitivo, que no se emplean en este capítulo."},
+        trace="lignes",
+        etiquettes={"en": {"ine.lpe_urbana": "Urban, extreme", "ine.lpt_urbana": "Urban, total",
+                           "ine.lpe_rural": "Rural, extreme", "ine.lpt_rural": "Rural, total",
+                           "y": "Guaraníes per person per month"},
+                    "es": {"ine.lpe_urbana": "Urbana, extrema", "ine.lpt_urbana": "Urbana, total",
+                           "ine.lpe_rural": "Rural, extrema", "ine.lpt_rural": "Rural, total",
+                           "y": "Guaraníes por persona por mes"}},
+    ),
+    Figure(
+        slug="pauvrete-aire", volume="cadre", csv=CSV_PAUVRETE_INE, prefixe="",
+        titre={"en": "Poor persons by area, Paraguay, 2024-2025 (persons; INE, EPHC, weights revised in 2025)",
+               "es": "Personas pobres por área, Paraguay, 2024-2025 (personas; INE, EPHC, factores de expansión revisados en 2025)"},
+        colonnes=[
+            Colonne("ine.pobres_urbana", {"en": "Poor, urban (persons)", "es": "Pobres, urbana (personas)"}),
+            Colonne("ine.pobres_rural", {"en": "Poor, rural (persons)", "es": "Pobres, rural (personas)"}),
+        ],
+        donnees=[
+            Colonne("ine.pobres_total", {"en": "Poor, country (persons)", "es": "Pobres, total país (personas)"}),
+            Colonne("ine.extremos_urbana", {"en": "Extremely poor, urban (persons)", "es": "Pobres extremos, urbana (personas)"}),
+            Colonne("ine.extremos_rural", {"en": "Extremely poor, rural (persons)", "es": "Pobres extremos, rural (personas)"}),
+            Colonne("ine.extremos_total", {"en": "Extremely poor, country (persons)", "es": "Pobres extremos, total país (personas)"}),
+            Colonne("ine.poblacion_urbana", {"en": "Population, urban (persons)", "es": "Población, urbana (personas)"}),
+            Colonne("ine.poblacion_rural", {"en": "Population, rural (persons)", "es": "Población, rural (personas)"}),
+            Colonne("ine.poblacion_total", {"en": "Population, country (persons)", "es": "Población, total país (personas)"}),
+        ],
+        source={"en": "Instituto Nacional de Estadística (INE), file “Pobreza_incidencia absoluta y relativa, según área_py_EPHC 2024_2025”; rates also in the 2025 report [@ine_pobreza_monetaria_2025].",
+                "es": "Instituto Nacional de Estadística (INE), archivo «Pobreza_incidencia absoluta y relativa, según área_py_EPHC 2024_2025»; tasas también en el informe 2025 [@ine_pobreza_monetaria_2025]."},
+        note={"en": "household-survey family (INE); estimated numbers of persons, as in the INE file. The poor include the extremely poor and the non-extremely poor. The country excludes the departments of Boquerón and Alto Paraguay, indigenous communities and collective dwellings. The rates for the same years are in @fig-pauvrete-total and @fig-pauvrete-extreme. Only the urban and rural poor are drawn; the other columns are in the Data tab.",
+              "es": "familia de las encuestas de hogares (INE); número estimado de personas, como en el archivo del INE. Los pobres comprenden a los pobres extremos y a los pobres no extremos. El total del país excluye los departamentos de Boquerón y Alto Paraguay, las comunidades indígenas y las viviendas colectivas. Las tasas de los mismos años están en @fig-pauvrete-total y @fig-pauvrete-extreme. Solo se trazan los pobres urbanos y rurales; las demás columnas están en la pestaña de datos."},
+        trace="barres-groupees",
+        etiquettes={"en": {"ine.pobres_urbana": "Urban", "ine.pobres_rural": "Rural", "y": "Poor persons"},
+                    "es": {"ine.pobres_urbana": "Urbana", "ine.pobres_rural": "Rural", "y": "Personas pobres"}},
+    ),
+    Figure(
         slug="sml-nominal", volume="marche_travail", csv=CSV_SML, prefixe="",
         titre={"en": 'Legal minimum wage for "actividades diversas no especificadas", monthly, '
                      'November 2016 - July 2026 (guaraníes, current prices)',
@@ -385,10 +434,14 @@ FIGURES = [
         titre={"en": "Tax burden measured by the tax administration, Paraguay, 2009-2020 (% of GDP; SET and DNA collection; preliminary GDP, base year 2014)",
                "es": "Presión tributaria medida por la administración tributaria, Paraguay, 2009-2020 (% del PIB; recaudación de la SET y la DNA; PIB preliminar, año base 2014)"},
         colonnes=[Colonne("dnit.presion", {"en": "Tax burden (% of GDP)", "es": "Presión tributaria (% del PIB)"}, 1)],
+        donnees=[Colonne("dnit.recaudacion", {"en": "Tax revenue, SET and DNA (PYG million)",
+                                              "es": "Ingresos tributarios, SET y DNA (millones de PYG)"}),
+                 Colonne("dnit.pib", {"en": "GDP, base 2014, preliminary (PYG million)",
+                                      "es": "PIB, base 2014, preliminar (millones de PYG)"})],
         source={"en": "Dirección Nacional de Ingresos Tributarios, Asesoría Económica, *Presión tributaria 2009-2020* [@dnit-presion-tributaria-2009-2020].",
                 "es": "Dirección Nacional de Ingresos Tributarios, Asesoría Económica, *Presión tributaria 2009-2020* [@dnit-presion-tributaria-2009-2020]."},
-        note={"en": "budgetary family (numerator: collection of the tax administration and of customs); denominator: GDP of the BCP, base year 2014, as known on 22 January 2021 (preliminary). Ratios as published. This series does not join that of @fig-macro-presion: its numerator covers customs and its GDP is an earlier vintage.",
-              "es": "familia presupuestaria (numerador: recaudación de la administración tributaria y de aduanas); denominador: PIB del BCP, año base 2014, al 22 de enero de 2021 (preliminar). Cocientes tal como se publican. Esta serie no se empalma con la de @fig-macro-presion: su numerador incluye las aduanas y su PIB es de una versión anterior."},
+        note={"en": "budgetary family (numerator: collection of the tax administration and of customs); denominator: GDP of the BCP, base year 2014, as known on 22 January 2021 (preliminary), which differs from the revised GDP of @sec-macro-pib. Amounts in current guaraníes and ratios as published; the source calls its figures “cifras preliminares sujetas a revisión”. This series does not join that of @fig-macro-presion: its numerator covers customs and its GDP is an earlier vintage.",
+              "es": "familia presupuestaria (numerador: recaudación de la administración tributaria y de aduanas); denominador: PIB del BCP, año base 2014, al 22 de enero de 2021 (preliminar), que difiere del PIB revisado de @sec-macro-pib. Montos en guaraníes corrientes y cocientes tal como se publican; la fuente los califica de «cifras preliminares sujetas a revisión». Esta serie no se empalma con la de @fig-macro-presion: su numerador incluye las aduanas y su PIB es de una versión anterior."},
         trace="lignes",
         etiquettes={"en": {"dnit.presion": "Tax burden (SET and DNA)", "y": "% of GDP"},
                     "es": {"dnit.presion": "Presión tributaria (SET y DNA)", "y": "% del PIB"}},
@@ -397,11 +450,16 @@ FIGURES = [
         slug="macro-iva", volume="cadre", csv=CSV_MACRO, prefixe="",
         titre={"en": "IVA revenue of the central administration, Paraguay, 2003-2025 (% of GDP, MEFP 2001 basis, GDP base year 2014)",
                "es": "Recaudación del IVA de la Administración Central, Paraguay, 2003-2025 (% del PIB, base MEFP 2001, PIB año base 2014)"},
-        colonnes=[Colonne("mefp.iva_pib", {"en": "IVA (% of GDP)", "es": "IVA (% del PIB)"}, 2)],
-        source={"en": "Ministerio de Economía y Finanzas, *MEFP 2001 Administración Central 2003-2025, serie anual*, line “Impuestos sobre el valor agregado”, sheet “% PIB” [@mef-mefp2001-administracion-central-2003-2025].",
-                "es": "Ministerio de Economía y Finanzas, *MEFP 2001 Administración Central 2003-2025, serie anual*, línea «Impuestos sobre el valor agregado», hoja «% PIB» [@mef-mefp2001-administracion-central-2003-2025]."},
-        note={"en": "budgetary family (accounting revenue of the central administration, SICO); denominator: nominal GDP of the BCP, base year 2014, without backcasting (@sec-macro-pib). Ratios as published by the MEF, rounded to two decimals. The DNIT series (@tbl-macro-iva) is not drawn here.",
-              "es": "familia presupuestaria (ingresos contables de la Administración Central, SICO); denominador: PIB nominal del BCP, año base 2014, sin retropolación (@sec-macro-pib). Cocientes tal como los publica el MEF, redondeados a dos decimales. La serie de la DNIT (@tbl-macro-iva) no se traza aquí."},
+        colonnes=[Colonne("mefp.iva_pib", {"en": "IVA, MEFP 2001 (% of GDP)", "es": "IVA, MEFP 2001 (% del PIB)"}, 2)],
+        donnees=[Colonne("mefp.iva", {"en": "IVA, MEFP 2001 (PYG billion)", "es": "IVA, MEFP 2001 (miles de millones de PYG)"}),
+                 Colonne("ifp.iva", {"en": "IVA, DNIT classification (PYG billion)",
+                                     "es": "IVA, clasificación de la DNIT (miles de millones de PYG)"}),
+                 Colonne("ifp.iva_pib", {"en": "IVA, DNIT classification (% of GDP)",
+                                         "es": "IVA, clasificación de la DNIT (% del PIB)"}, 1)],
+        source={"en": "Ministerio de Economía y Finanzas, *MEFP 2001 Administración Central 2003-2025, serie anual*, line “Impuestos sobre el valor agregado”, sheets “Serie” and “% PIB” [@mef-mefp2001-administracion-central-2003-2025]; DNIT classification: *Informe de las Finanzas Públicas*, Tabla 2, 2022-2023 [@mef_ifp_2024, p. 22] and 2024-2025 [@mef_ifp_2025, p. 26].",
+                "es": "Ministerio de Economía y Finanzas, *MEFP 2001 Administración Central 2003-2025, serie anual*, línea «Impuestos sobre el valor agregado», hojas «Serie» y «% PIB» [@mef-mefp2001-administracion-central-2003-2025]; clasificación de la DNIT: *Informe de las Finanzas Públicas*, Tabla 2, 2022-2023 [@mef_ifp_2024, p. 22] y 2024-2025 [@mef_ifp_2025, p. 26]."},
+        note={"en": "budgetary family (accounting revenue of the central administration, SICO); denominator: nominal GDP of the BCP, base year 2014, without backcasting (@sec-macro-pib). Ratios as published by the MEF, rounded to two decimals. The two DNIT columns, in the Data tab only, come from the revenue recorded by the DNIT from sworn returns, which the MEF says “difieren levemente” from the accounting revenue [@mef_ifp_2025, p. 26]; they are not drawn and not joined to the MEFP 2001 series. Amounts in current guaraníes (PYG billion: thousand million guaraníes).",
+              "es": "familia presupuestaria (ingresos contables de la Administración Central, SICO); denominador: PIB nominal del BCP, año base 2014, sin retropolación (@sec-macro-pib). Cocientes tal como los publica el MEF, redondeados a dos decimales. Las dos columnas de la DNIT, solo en la pestaña de datos, proceden de la recaudación registrada por la DNIT a partir de las declaraciones juradas, que según el MEF «difieren levemente» de los ingresos contables [@mef_ifp_2025, p. 26]; no se trazan ni se empalman con la serie MEFP 2001. Montos en guaraníes corrientes."},
         trace="lignes",
         etiquettes={"en": {"mefp.iva_pib": "IVA", "y": "% of GDP"},
                     "es": {"mefp.iva_pib": "IVA", "y": "% del PIB"}},
@@ -414,10 +472,14 @@ FIGURES = [
             Colonne("bess.cotizantes_7cajas", {"en": "Active contributors (persons)", "es": "Cotizantes activos (personas)"}),
             Colonne("bess.pasivos_7cajas", {"en": "Retirees and pensioners (persons)", "es": "Jubilados/pensionados (personas)"}),
         ],
-        source={"en": "Ministerio de Trabajo, Empleo y Seguridad Social, *Boletín Estadístico de Seguridad Social 2025*, Cuadros 67 and 68 [@mtess_bess_2025, p. 122].",
-                "es": "Ministerio de Trabajo, Empleo y Seguridad Social, *Boletín Estadístico de Seguridad Social 2025*, cuadros 67 y 68 [@mtess_bess_2025, p. 122]."},
-        note={"en": "administrative records of seven of the eight public pension funds (IPS, Caja Fiscal, ANDE, Bancaria, Ferroviaria, CAJUBI, Municipal), harmonised by the MTESS; December of each year; totals as published. The CAJUBI is missing from the 2022 totals (empty cell in the source).",
-              "es": "registros administrativos de siete de las ocho cajas previsionales públicas (IPS, Caja Fiscal, ANDE, Bancaria, Ferroviaria, CAJUBI, Municipal), armonizados por el MTESS; diciembre de cada año; totales tal como se publican. La CAJUBI falta en los totales de 2022 (casilla vacía en la fuente)."},
+        donnees=[Colonne("bess.ratio_ips", {"en": "Active contributors per pensioner, IPS (ratio)",
+                                            "es": "Cotizantes activos por jubilado/pensionado, IPS (relación)"}, 2),
+                 Colonne("bess.ratio_fiscal", {"en": "Active contributors per pensioner, Caja Fiscal (ratio)",
+                                               "es": "Cotizantes activos por jubilado/pensionado, Caja Fiscal (relación)"}, 2)],
+        source={"en": "Ministerio de Trabajo, Empleo y Seguridad Social, *Boletín Estadístico de Seguridad Social 2025*, Cuadros 67, 68 and 69 [@mtess_bess_2025, pp. 122-123].",
+                "es": "Ministerio de Trabajo, Empleo y Seguridad Social, *Boletín Estadístico de Seguridad Social 2025*, cuadros 67, 68 y 69 [@mtess_bess_2025, pp. 122-123]."},
+        note={"en": "administrative records of seven of the eight public pension funds (IPS, Caja Fiscal, ANDE, Bancaria, Ferroviaria, CAJUBI, Municipal), harmonised by the MTESS; December of each year; totals and ratios as published (the ratios, in the Data tab only, are not drawn). The CAJUBI is missing from the 2022 totals (empty cell in the source). The totals of the 2025 edition differ from those of the 2024 edition because of updates by the funds (Cuadro 67, note 3).",
+              "es": "registros administrativos de siete de las ocho cajas previsionales públicas (IPS, Caja Fiscal, ANDE, Bancaria, Ferroviaria, CAJUBI, Municipal), armonizados por el MTESS; diciembre de cada año; totales y relaciones tal como se publican (las relaciones, solo en la pestaña de datos, no se trazan). La CAJUBI falta en los totales de 2022 (casilla vacía en la fuente). Los totales de la edición 2025 difieren de los de la edición 2024 por la actualización de las cajas (cuadro 67, nota 3)."},
         trace="lignes",
         etiquettes={"en": {"bess.cotizantes_7cajas": "Active contributors", "bess.pasivos_7cajas": "Retirees and pensioners", "y": "Persons"},
                     "es": {"bess.cotizantes_7cajas": "Cotizantes activos", "bess.pasivos_7cajas": "Jubilados/pensionados", "y": "Personas"}},
@@ -622,13 +684,14 @@ def _annees(fig: Figure, series) -> list[int]:
 
 def tableau(fig: Figure, series, langue: str) -> str:
     annees = _annees(fig, series)
+    colonnes = fig.colonnes + fig.donnees
     entete = [(TRIMESTRE if fig.trace == "trimestres" else ANNEE)[langue]] + [
-        c.titre[langue] for c in fig.colonnes]
+        c.titre[langue] for c in colonnes]
     lignes = ["| " + " | ".join(entete) + " |",
-              "|---|" + "---:|" * len(fig.colonnes)]
+              "|---|" + "---:|" * len(colonnes)]
     for a in annees:
         cellules = [_etiquette(a, langue)] + [nombre(series[c.serie][a] * c.facteur, langue, c.decimales)
-                               if a in series[c.serie] else "" for c in fig.colonnes]
+                               if a in series[c.serie] else "" for c in colonnes]
         lignes.append("| " + " | ".join(cellules) + " |")
     return "\n".join(lignes)
 
@@ -647,6 +710,16 @@ def graphique(fig: Figure, series, langue: str):
         ax.bar(annees, [s[a] / 1000 for a in annees], color=bleu, width=0.6)
         ax.set_ylabel(fig.colonnes[0].titre[langue].replace("(persons)", "(thousands)")
                       .replace("(personas)", "(miles)"))
+    elif fig.trace == "barres-groupees":
+        # une grappe par année, une barre par colonne tracée
+        f, ax = plt.subplots(figsize=(7, 3.6))
+        n, w = len(fig.colonnes), 0.8 / len(fig.colonnes)
+        for k, (c, couleur) in enumerate(zip(fig.colonnes, (bleu, orange, gris, "#9dc3e6"))):
+            s = series[c.serie]
+            ax.bar([a + (k - (n - 1) / 2) * w for a in annees], [s[a] * c.facteur for a in annees], width=w,
+                   color=couleur, label=fig.etiquettes[langue].get(c.serie, c.titre[langue]))
+        ax.set_ylabel(fig.etiquettes[langue]["y"])
+        ax.legend(frameon=False, fontsize=9)
     elif fig.trace == "panneaux":
         e = fig.etiquettes[langue]
         f, axes = plt.subplots(1, 2, figsize=(9, 3.6))
@@ -662,11 +735,13 @@ def graphique(fig: Figure, series, langue: str):
             ax.legend(frameon=False, fontsize=9)
     elif fig.trace == "lignes":
         f, ax = plt.subplots(figsize=(7, 3.6))
-        couleurs = (bleu,) if len(fig.colonnes) == 1 else (gris, bleu, orange)
-        for c, couleur, marque in zip(fig.colonnes, couleurs, ("o", "s", "^")):
+        couleurs = (bleu,) if len(fig.colonnes) == 1 else (gris, bleu, orange) if len(fig.colonnes) <= 3 \
+            else (bleu, bleu, orange, orange)
+        styles = ("-",) * 3 if len(fig.colonnes) <= 3 else ("--", "-", "--", "-")
+        for c, couleur, marque, style in zip(fig.colonnes, couleurs, ("o", "s", "^", "D"), styles):
             s = series[c.serie]
             xs = [a for a in annees if a in s]
-            ax.plot(xs, [s[a] * c.facteur for a in xs], marker=marque, color=couleur,
+            ax.plot(xs, [s[a] * c.facteur for a in xs], style, marker=marque, color=couleur,
                     label=fig.etiquettes[langue].get(c.serie, c.titre[langue]))
         ax.set_ylim(bottom=0)
         ax.set_ylabel(fig.etiquettes[langue]["y"])

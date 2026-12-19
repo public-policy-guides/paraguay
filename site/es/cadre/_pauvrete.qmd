@@ -2,7 +2,7 @@
 
 <!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
 
-<!-- Figures et tableaux de séries : aucune série n'est encore au cache (data/seriescache/ absent). Les deux figures (fig-pauvrete-total, fig-pauvrete-extreme) sont engendrées par reperes_paraguay.figures_poids depuis data/series/pauvrete.csv ; les trois blocs engendrés (_gen/pauvrete-mesure-tableau-series.md, _gen/pauvrete-niveau-tableau-series.md, _gen/pauvrete-ruptures-tableau-series.md) du squelette sont remplacés par des TODO (données) qui nomment la série ; ils se rétablissent par ppg-scaffold (voir docs/notes/cadre-pauvrete-plan.yml) une fois les séries versées. En attendant, les valeurs publiées sont données en tableaux courts, recopiées de docs/notes/cadre-pauvrete-note.md (addendum compris). -->
+<!-- Figures et tableaux de séries : aucune série n'est encore au cache (data/seriescache/ absent). Les figures fig-pauvrete-total et fig-pauvrete-extreme (data/series/pauvrete.csv), fig-pauvrete-lignes et fig-pauvrete-aire (data/series/pauvrete-ine.csv, reperes_paraguay.releve_pauvrete_ine) sont engendrées par reperes_paraguay.figures_poids ; les trois blocs engendrés (_gen/pauvrete-mesure-tableau-series.md, _gen/pauvrete-niveau-tableau-series.md, _gen/pauvrete-ruptures-tableau-series.md) du squelette sont remplacés par des TODO (données) qui nomment la série ; ils se rétablissent par ppg-scaffold (voir docs/notes/cadre-pauvrete-plan.yml) une fois les séries versées. En attendant, les valeurs publiées sont données en tableaux courts, recopiées de docs/notes/cadre-pauvrete-note.md (addendum compris). -->
 
 ```{python}
 #| echo: false
@@ -41,20 +41,9 @@ Tal era precisamente el objeto de la encuesta de 2011/2012. Su nota metodológic
 
 El ingreso que se compara con la línea abarca a todos los miembros del hogar y todos sus ingresos, laborales y de otras fuentes. El INE los suma, descuenta el impuesto pagado y los divide por el número de personas que residen habitualmente en el hogar, excluido el servicio doméstico sin retiro: «la suma de todos los ingresos del hogar menos el gasto por impuesto se divide por la cantidad de personas que residen habitualmente en el hogar, a excepción del servicio doméstico sin retiro» [@ine_pobreza_monetaria_2025, pp. 6, 32]. Los ingresos se llevan al valor de junio, mes central del año. El almuerzo escolar servido por el programa [Hambre Cero](#g-hambre-cero) se valora y se imputa al ingreso de los hogares cuyos hijos lo reciben [@ine_pobreza_monetaria_2025, pp. 6-7]. Las transferencias monetarias públicas — Tekoporã y la pensión para adultos mayores — forman parte del ingreso [@ine_pobreza_monetaria_2025, p. 20]: un hogar que una transferencia sitúa por encima de la línea se cuenta como no pobre, y las tasas oficiales se miden después de las transferencias.
 
-El INE fija dos líneas, una urbana y una rural; Asunción no tiene línea propia y aparece solo como departamento en los resultados [@ine_pobreza_monetaria_2025, p. 6]. En 2025, la línea total era de PYG 933.108 por persona y por mes en el área urbana y de PYG 681.839 en el área rural; la línea extrema, de PYG 412.618 y PYG 376.816 (@tbl-pauvrete-lignes). La línea total urbana superaba a la rural en un 27 % aproximadamente [@ine_pobreza_monetaria_2025, p. 6]. Expresada por día, la línea total urbana equivalía a PYG 31.104 por persona [@ine_noticia_pobreza_2025]. Entre 2024 y 2025, las líneas extremas subieron un 5,3 %, y las líneas totales un 4,0 % en el área urbana y un 4,2 % en el área rural [@ine_noticia_pobreza_2025].
+El INE fija dos líneas, una urbana y una rural; Asunción no tiene línea propia y aparece solo como departamento en los resultados [@ine_pobreza_monetaria_2025, p. 6]. En 2025, la línea total era de PYG 933.108 por persona y por mes en el área urbana y de PYG 681.839 en el área rural; la línea extrema, de PYG 412.618 y PYG 376.816 (@fig-pauvrete-lignes). La línea total urbana superaba a la rural en un 27 % aproximadamente [@ine_pobreza_monetaria_2025, p. 6]. Expresada por día, la línea total urbana equivalía a PYG 31.104 por persona [@ine_noticia_pobreza_2025]. Entre 2024 y 2025, las líneas extremas subieron un 5,3 %, y las líneas totales un 4,0 % en el área urbana y un 4,2 % en el área rural [@ine_noticia_pobreza_2025].
 
-| Año | Urbana, extrema<br>(PYG por persona por mes) | Urbana, total<br>(PYG por persona por mes) | Rural, extrema<br>(PYG por persona por mes) | Rural, total<br>(PYG por persona por mes) |
-|---|---:|---:|---:|---:|
-| 2022 | 338.225 | 816.163 | 308.878 | 589.563 |
-| 2023 | 359.480 | 853.778 | 328.289 | 618.789 |
-| 2024 | 391.894 | 897.168 | 357.891 | 654.657 |
-| 2025 | 412.618 | 933.108 | 376.816 | 681.839 |
-
-: Líneas de pobreza mensuales por persona, urbanas y rurales, Paraguay, 2022-2025 (guaraníes por persona por mes, precios corrientes; INE, EPHC) {#tbl-pauvrete-lignes .striped}
-
-Fuente: Instituto Nacional de Estadística, archivo «Pobreza_valores mensuales … EPHC_2022_2025» (cálculos en base al índice de precios al consumidor); 2024 y 2025 también en el Cuadro 1 del informe 2025 [@ine_pobreza_monetaria_2025, p. 6].
-
-Nota: familia de las encuestas de hogares (INE). Valores redondeados al guaraní, como en el archivo del INE; guaraníes corrientes, actualizados cada año por el Índice de precios al consumidor del Banco Central del Paraguay, de modo que su aumento refleja los precios y no un cambio de canasta. Estas líneas son líneas nacionales en guaraníes; no son comparables con las líneas internacionales expresadas en dólares estadounidenses a paridad de poder adquisitivo, que no se emplean en este capítulo.
+{{< include _gen/pauvrete-lignes.md >}}
 
 **Las líneas y el índice de precios al consumidor.** El INE da dos indicaciones: su presentación dice que las canastas se actualizan por el índice de precios al consumidor (p. 5), su anexo metodológico que se actualizan «en función del IPC de alimentos reportado por el BCP» [@ine_pobreza_monetaria_2025, p. 32]; ninguna indica el mes. Comparado con las variaciones interanuales de junio que publica el banco central para su índice de precios al consumidor (Área Metropolitana de Asunción), el aumento anual de las líneas da @tbl-pauvrete-lignes-ipc. Las líneas extremas, urbana y rural, subieron cada año exactamente como el componente de alimentos del índice entre junio y junio: 6,3 % en 2023, 9,0 % en 2024 y 5,3 % en 2025, iguales hasta el tercer decimal [@bcp-anexo-estadistico-2026-12-16, cuadro 14 b]. Junio es el mes al que el INE lleva los ingresos, como se indicó más arriba. Las líneas totales subieron menos, porque su parte no alimentaria subió menos que los precios de los alimentos: entre 2,2 % y 3,5 % por año, cerca de la variación de junio del índice sin alimentos (2,4 % a 3,4 %) sin ser igual a ella; el índice de alimentos del anexo no se aplica pues al conjunto de las líneas totales, y los documentos empleados aquí no indican el índice aplicado a su parte no alimentaria. Como las líneas siguen a los precios, expresarlas en guaraníes constantes solo mostraría una recta: el poder adquisitivo de la línea es constante por construcción, y solo las canastas de 2011/2012 lo definen.
 
@@ -66,11 +55,9 @@ Nota: familia de las encuestas de hogares (INE). Valores redondeados al guaraní
 
 : Aumento anual de las líneas de pobreza e inflación interanual de precios al consumidor en junio, 2023-2025 (%) {#tbl-pauvrete-lignes-ipc .striped .tableau-prose}
 
-Fuente: líneas, @tbl-pauvrete-lignes (tasas calculadas a partir de los valores del INE); índice de precios al consumidor, Banco Central del Paraguay, variaciones interanuales de junio publicadas [@bcp-anexo-estadistico-2026-12-16, cuadros 14 b y 15].
+Fuente: líneas, @fig-pauvrete-lignes (tasas calculadas a partir de los valores del INE); índice de precios al consumidor, Banco Central del Paraguay, variaciones interanuales de junio publicadas [@bcp-anexo-estadistico-2026-12-16, cuadros 14 b y 15].
 
 Nota: el índice de precios abarca solo el Área Metropolitana de Asunción; se aplica aquí también a las líneas rurales, como muestra la igualdad de las tasas de las líneas extremas. Cálculo: aumento de la línea entre el año $t-1$ y el año $t$, redondeado a un decimal.
-
-<!-- TODO (données) verser py-ine-lpe-urbana, py-ine-lpt-urbana, py-ine-lpe-rural, py-ine-lpt-rural (xlsx INE « Pobreza_valores mensuales … EPHC_2022_2025 », Wayback 20261217171516) ; puis rétablir le bloc _gen/pauvrete-mesure-tableau-series.md (ppg-scaffold) à la place du tableau tbl-pauvrete-lignes -->
 
 <!-- TODO (rédacteur) : la pièce INE qui donne la source du fichier des lignes (« Cálculos en base al IPC… ») n'a pas de clé propre ; la citation renvoie au rapport ; clé du xlsx à créer si le bibliographe l'admet -->
 
@@ -78,20 +65,7 @@ Los resultados se publican para el total del país, para las áreas urbana y rur
 
 ## La pobreza de 2022 a 2025: la serie comparable {#sec-pauvrete-niveau}
 
-Con los factores de expansión revisados en 2025, que se basan en las proyecciones de población derivadas del censo de 2022, la pobreza total bajó del 24,5 % de la población en 2022 al 21,6 % en 2023, al 19,6 % en 2024 y al 16,0 % en 2025; la pobreza extrema, del 5,4 % al 4,4 %, 3,7 % y 2,4 % (@tbl-pauvrete-national) [@ine_pobreza_monetaria_2025, p. 17]. **Hecho.** En cuatro años, la pobreza total disminuyó 8,5 puntos y la pobreza extrema 3,0 puntos; solo entre 2024 y 2025, la pobreza total bajó 3,6 puntos, una caída que el INE califica de significativa, como lo hace con cada caída por área [@ine_pobreza_monetaria_2025]. El INE no atribuye la disminución a una causa en el informe empleado aquí. Cuatro puntos anuales no constituyen una tendencia larga: los años anteriores a 2022 no tienen los mismos factores de expansión (@sec-pauvrete-ruptures).
-
-| Año | Pobreza total<br>(% de la población) | Pobreza extrema<br>(% de la población) |
-|---|---:|---:|
-| 2022 | 24,5 | 5,4 |
-| 2023 | 21,6 | 4,4 |
-| 2024 | 19,6 | 3,7 |
-| 2025 | 16,0 | 2,4 |
-
-: Pobreza monetaria total y extrema, Paraguay, 2022-2025 (% de la población; INE, EPHC, factores de expansión revisados en 2025) {#tbl-pauvrete-national .striped}
-
-Fuente: Instituto Nacional de Estadística, *Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025*, Cuadro 2 y Gráfico 17 [@ine_pobreza_monetaria_2025, p. 17].
-
-Nota: familia de las encuestas de hogares (INE); personas que viven en hogares cuyo ingreso per cápita es inferior a la línea total (pobreza total, que incluye a los pobres extremos) o a la línea extrema. Excluidos Boquerón y Alto Paraguay. La serie comienza en 2022 porque los factores de expansión revisados abarcan solo 2022-2025; las tasas publicadas para los años anteriores no tienen estos factores (@tbl-pauvrete-ancienne).
+Con los factores de expansión revisados en 2025, que se basan en las proyecciones de población derivadas del censo de 2022, la pobreza total bajó del 24,5 % de la población en 2022 al 21,6 % en 2023, al 19,6 % en 2024 y al 16,0 % en 2025; la pobreza extrema, del 5,4 % al 4,4 %, 3,7 % y 2,4 % (@fig-pauvrete-total; @fig-pauvrete-extreme) [@ine_pobreza_monetaria_2025, p. 17]. **Hecho.** En cuatro años, la pobreza total disminuyó 8,5 puntos y la pobreza extrema 3,0 puntos; solo entre 2024 y 2025, la pobreza total bajó 3,6 puntos, una caída que el INE califica de significativa, como lo hace con cada caída por área [@ine_pobreza_monetaria_2025]. El INE no atribuye la disminución a una causa en el informe empleado aquí. Cuatro puntos anuales no constituyen una tendencia larga: los años anteriores a 2022 no tienen los mismos factores de expansión (@sec-pauvrete-ruptures).
 
 Por área, ambas tasas bajaron cada año de 2022 a 2025, tanto en las zonas urbanas como en las rurales (@fig-pauvrete-total; @fig-pauvrete-extreme) [@ine_pobreza_monetaria_2025, pp. 23-24].
 
@@ -99,24 +73,9 @@ Por área, ambas tasas bajaron cada año de 2022 a 2025, tanto en las zonas urba
 
 {{< include _gen/pauvrete-extreme.md >}}
 
-La tasa de pobreza es más alta en el área rural, pero la mayoría de los pobres vive en las ciudades. En 2025, el 22,07 % de la población rural era pobre, frente al 13,58 % de la población urbana; sin embargo, las 597.313 personas pobres del área urbana superaban a las 387.813 del área rural, porque la población urbana, 4,4 millones de personas, es mucho mayor que la rural, 1,8 millones (@tbl-pauvrete-aire) [@ine_pobreza_monetaria_2025]. La pobreza extrema, en cambio, se concentra en el área rural tanto en tasa como en número: 95.959 pobres extremos en el área rural frente a 50.979 en el área urbana en 2025.
+La tasa de pobreza es más alta en el área rural, pero la mayoría de los pobres vive en las ciudades. En 2025, el 22,1 % de la población rural era pobre, frente al 13,6 % de la población urbana (@fig-pauvrete-total); sin embargo, las 597.313 personas pobres del área urbana superaban a las 387.813 del área rural, porque la población urbana, 4,4 millones de personas, es mucho mayor que la rural, 1,8 millones (@fig-pauvrete-aire) [@ine_pobreza_monetaria_2025]. La pobreza extrema, en cambio, se concentra en el área rural tanto en tasa como en número: 95.959 pobres extremos en el área rural frente a 50.979 en el área urbana en 2025.
 
-| Año | Área | Población<br>(personas) | Pobres<br>(personas) | Pobres<br>(% de la población) | Pobres extremos<br>(personas) | Pobres extremos<br>(% de la población) |
-|---|---|---:|---:|---:|---:|---:|
-| 2024 | País | 6.112.370 | 1.198.290 | 19,60 | 228.093 | 3,73 |
-| 2024 | Urbana | 4.340.917 | 732.434 | 16,87 | 83.070 | 1,91 |
-| 2024 | Rural | 1.771.453 | 465.856 | 26,30 | 145.023 | 8,19 |
-| 2025 | País | 6.156.095 | 985.126 | 16,00 | 146.938 | 2,39 |
-| 2025 | Urbana | 4.399.242 | 597.313 | 13,58 | 50.979 | 1,16 |
-| 2025 | Rural | 1.756.853 | 387.813 | 22,07 | 95.959 | 5,46 |
-
-: Pobreza monetaria por área, Paraguay, 2024-2025 (personas y % de la población; INE, EPHC, factores de expansión ajustados al censo de 2022) {#tbl-pauvrete-aire .striped}
-
-Fuente: Instituto Nacional de Estadística, archivo «Pobreza_incidencia absoluta y relativa, según área_py_EPHC 2024_2025»; tasas también en el informe 2025 [@ine_pobreza_monetaria_2025].
-
-Nota: familia de las encuestas de hogares (INE). Los pobres comprenden a los pobres extremos y a los pobres no extremos. El total del país excluye los departamentos de Boquerón y Alto Paraguay. Valores y decimales como en el archivo del INE.
-
-<!-- TODO (données) verser py-ine-pobreza-total-urbana, py-ine-pobreza-total-rural, py-ine-pobreza-extrema-urbana, py-ine-pobreza-extrema-rural (2024-2025) et les effectifs du même xlsx ; puis rétablir le bloc _gen/pauvrete-niveau-tableau-series.md (ppg-scaffold) ; le tableau tbl-pauvrete-aire, plus riche (effectifs), peut rester -->
+{{< include _gen/pauvrete-aire.md >}}
 
 Por departamento, el comunicado de prensa del INE del 27 de marzo de 2026 nombra los extremos. La pobreza total era más alta en Concepción (28,7 %), Caazapá (25,1 %) y San Pedro (24,8 %), y más baja en Asunción (6,0 %) y Central (9,9 %); la pobreza extrema iba del 6,7 % en Concepción al 0,1 % en Asunción [@ine_noticia_pobreza_2025].
 
@@ -147,7 +106,7 @@ El informe da las tasas de los dieciséis departamentos que abarca la encuesta, 
 
 Fuente: Instituto Nacional de Estadística, *Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025*, Anexo, Cuadro N° 3, «Indicadores de precisión» [@ine_pobreza_monetaria_2025, p. 26].
 
-Nota: familia de las encuestas de hogares (INE). Boquerón y Alto Paraguay no están cubiertos. La pobreza total incluye la pobreza extrema. Entre paréntesis: «cifra basada en menos a 30 casos muestrales». El coeficiente de variación es el error estándar dividido por la estimación; por encima del 20 %, el INE considera la estimación poco confiable [@ine_pobreza_monetaria_2025, p. 33]. Las personas pobres de los dieciséis departamentos suman el total nacional de @tbl-pauvrete-aire (985.126).
+Nota: familia de las encuestas de hogares (INE). Boquerón y Alto Paraguay no están cubiertos. La pobreza total incluye la pobreza extrema. Entre paréntesis: «cifra basada en menos a 30 casos muestrales». El coeficiente de variación es el error estándar dividido por la estimación; por encima del 20 %, el INE considera la estimación poco confiable [@ine_pobreza_monetaria_2025, p. 33]. Las personas pobres de los dieciséis departamentos suman el total nacional de @fig-pauvrete-aire (985.126).
 
 :::
 
@@ -188,11 +147,11 @@ Las tasas publicadas antes de la revisión de 2025 se basan en la ponderación a
 | 2023 | 22,3 | INE, informe 2025 (serie anterior) |
 | 2024 | 20,1 | INE, informe 2025 (serie anterior) |
 
-: Pobreza monetaria total con la ponderación anterior (proyecciones de población de 2015), Paraguay, 2019-2024 — ponderación anterior, no comparable (% de la población; datos del INE difundidos por el MEF y el Banco Mundial, y recordados por el INE en 2026) {#tbl-pauvrete-ancienne .striped}
+: Pobreza monetaria total con la ponderación anterior (proyecciones de población de 2015), Paraguay, 2019-2024 — ponderación anterior, no comparable (% de la población; datos del INE difundidos por el MEF y el Banco Mundial, y recordados por el INE en 2026) {#tbl-pauvrete-ancienne .striped .controle-source}
 
 Fuente: Banco Mundial, *Poverty & Equity Brief — Paraguay*, abril de 2023 [@banque-mondiale-poverty-equity-brief-paraguay-2023]; Ministerio de Economía y Finanzas, Dirección de Estudios Económicos, Nota Técnica 002/2022, Gráfico 4 [@mef-dee-pobreza-2021] y Nota Técnica 001/2023 [@mef-dee-pobreza-2022]; Instituto Nacional de Estadística, informe 2025, § 2.4.3, «Serie publicada anteriormente» [@ine_pobreza_monetaria_2025, p. 12].
 
-Nota: familia de las encuestas de hogares (INE), difundida por otros organismos. No comparable con la serie 2022-2025 de @tbl-pauvrete-national. El ingreso de 2020-2021 se relevó sin los módulos específicos de ingresos. No se da ningún valor para 2017 y 2018. La serie anterior del INE valora también el almuerzo escolar con el método anterior. Para 2022, el INE da el 25,0 % como tasa que había publicado, el MEF el 24,7 %; los documentos empleados aquí no explican la diferencia.
+Nota: familia de las encuestas de hogares (INE), difundida por otros organismos. No comparable con la serie 2022-2025 de @fig-pauvrete-total. El ingreso de 2020-2021 se relevó sin los módulos específicos de ingresos. No se da ningún valor para 2017 y 2018. La serie anterior del INE valora también el almuerzo escolar con el método anterior. Para 2022, el INE da el 25,0 % como tasa que había publicado, el MEF el 24,7 %; los documentos empleados aquí no explican la diferencia.
 
 <!-- TODO (données) verser py-mef-pobreza-total-ancienne-ponderation (2019-2021 : MEF NT 002/2022 graph. 4 et Banque mondiale avr. 2023 ; 2022 : MEF NT 001/2023), famille « relais », non fusionnée avec py-ine-pobreza-total ; puis rétablir le bloc _gen/pauvrete-ruptures-tableau-series.md (ppg-scaffold) -->
 

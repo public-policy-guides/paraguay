@@ -325,18 +325,18 @@ def test_sml_ipc_juin():
 
 
 def test_pauvrete_lignes_ipc():
-    """tbl-pauvrete-lignes-ipc (en + es) : hausse des lignes INE (tbl-pauvrete-lignes) et inflation de juin du BCP
+    """tbl-pauvrete-lignes-ipc (en + es) : hausse des lignes INE (fig-pauvrete-lignes) et inflation de juin du BCP
     (cuadros 14 b et 15) ; lignes extrêmes = IPC alimentaire de juin à la 3e décimale."""
     import re
 
     s = fp.lire_series(RACINE / fp.CSV_MACRO)
+    ine = fp.lire_series(RACINE / fp.CSV_PAUVRETE_INE)  # lignes de l'INE (fig-pauvrete-lignes), arrondies au guaraní
     for langue in ("en", "es"):
         texte = (RACINE / f"site/{langue}/cadre/_pauvrete.qmd").read_text(encoding="utf-8")
         num = (lambda x: float(x.replace(",", ""))) if langue == "en" else \
             (lambda x: float(x.replace(".", "").replace(",", ".")))
-        bloc = texte.split("{#tbl-pauvrete-lignes ")[0].rsplit("|---|", 1)[1]
-        lignes = {int(a): [num(x) for x in v] for a, *v in
-                  re.findall(r"^\| (20\d\d) \| ([\d.,]+) \| ([\d.,]+) \| ([\d.,]+) \| ([\d.,]+) \|$", bloc, re.M)}
+        lignes = {a: [round(ine[f"ine.{c}"][a]) for c in ("lpe_urbana", "lpt_urbana", "lpe_rural", "lpt_rural")]
+                  for a in ine["ine.lpe_urbana"]}
         assert sorted(lignes) == [2022, 2023, 2024, 2025], langue
         bloc = texte.split("{#tbl-pauvrete-lignes-ipc")[0].rsplit("|---|", 1)[1]
         lu = re.findall(r"^\| (20\d\d) \|" + r" ([\d,.]+) \|" * 7 + "$", bloc, re.M)
@@ -470,3 +470,24 @@ def test_pauvrete_contrefactuel_mef():
     assert round(t[2][0] - t[0][0], 1) == 1.8  # « Adulto Mayor … 1,8 p.p. »
     assert round(t[3][2] - t[0][2], 1) == 3.7 and round(t[3][5] - t[0][5], 1) == 3.5
     assert round(t[3][3] - t[0][3], 1) == 1.7
+
+
+def test_pauvrete_ine_et_macro_donnees():
+    """Colonnes des onglets Données venues des tableaux convertis (_macro, _pauvrete) : contrôles comptables."""
+    ine = fp.lire_series(RACINE / fp.CSV_PAUVRETE_INE)
+    assert round(ine["ine.lpt_urbana"][2025]) == 933108 and round(ine["ine.lpe_rural"][2022]) == 308878
+    for a in (2024, 2025):  # urbain + rural = pays ; % = personnes / population, au millième près
+        for cle in ("poblacion", "pobres", "extremos"):
+            assert ine[f"ine.{cle}_urbana"][a] + ine[f"ine.{cle}_rural"][a] == ine[f"ine.{cle}_total"][a], (cle, a)
+        for aire in ("total", "urbana", "rural"):
+            for cle in ("pobres", "extremos"):
+                pct = ine[f"ine.{cle}_{aire}"][a] / ine[f"ine.poblacion_{aire}"][a] * 100
+                assert abs(pct - ine[f"ine.{cle}_pct_{aire}"][a]) < 0.001, (cle, aire, a)
+    assert ine["ine.pobres_urbana"][2025] == 597313 and ine["ine.pobres_rural"][2025] == 387813  # prose
+    s = fp.lire_series(RACINE / fp.CSV_MACRO)
+    for a, v in s["dnit.presion"].items():  # % publié = recettes / PIB, à l'arrondi d'une décimale
+        assert round(s["dnit.recaudacion"][a] / s["dnit.pib"][a] * 100, 1) == v, a
+    assert s["ifp.iva"][2024] == 19598 and s["ifp.iva_pib"][2025] == 5.8  # IFP 2025, Tabla 2, p. 26
+    for a in s["ifp.iva"]:  # même PIB que la série MEFP : % DNIT = montant DNIT / PIB de l'Anexo
+        assert round(s["ifp.iva"][a] / s["pib.nominal"][a] * 100, 1) == s["ifp.iva_pib"][a], a
+    assert s["bess.ratio_ips"][2024] == 8.86 and s["bess.ratio_fiscal"][2020] == 3.2  # BESS 2025, cuadro 69

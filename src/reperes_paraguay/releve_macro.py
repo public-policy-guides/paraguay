@@ -37,9 +37,22 @@ LIGNES_MEFP = {
     "GASTO TOTAL OBLIGADO": "mefp.gasto_total",
 }
 
-# DNIT, « Presión tributaria » 2009-2020 (corpus/dnit/presion-tributaria-2009-2020.pdf, p. 1), % publié.
+# DNIT, « Presión tributaria » 2009-2020 (corpus/dnit/presion-tributaria-2009-2020.pdf, p. 1), % publié ;
+# recettes et PIB (millions de PYG) lus dans la couche texte (`_dnit_montants`), % contrôlés contre ce relevé.
+DNIT_PDF = "dnit/presion-tributaria-2009-2020.pdf"
 DNIT_PRESION = {2009: 8.2, 2010: 8.8, 2011: 9.3, 2012: 9.4, 2013: 8.9, 2014: 9.7, 2015: 9.6,
                 2016: 9.5, 2017: 9.9, 2018: 10.0, 2019: 10.0, 2020: 9.5}
+
+# MEF, Informe de las Finanzas Públicas, Tabla 2 (classification de la DNIT), ligne « Impuesto al valor
+# agregado » : Mm de PYG et % du PIB, tels que publiés (lus le 2026-12-19).
+IFP_IVA = {2022: (15178, 5.2, "mef_ifp_2024", "Tabla 2, p. 22"), 2023: (17077, 5.4, "mef_ifp_2024", "Tabla 2, p. 22"),
+           2024: (19598, 5.8, "mef_ifp_2025", "Tabla 2, p. 26"), 2025: (21587, 5.8, "mef_ifp_2025", "Tabla 2, p. 26")}
+
+# MTESS, BESS 2025, cuadro 69 (pdf p. 126 ; page imprimée 123) : cotisants actifs par pensionné, publié.
+BESS_RATIO = {
+    "bess.ratio_ips": {2020: 9.00, 2021: 9.47, 2022: 10.04, 2023: 9.55, 2024: 8.86},
+    "bess.ratio_fiscal": {2020: 3.20, 2021: 3.21, 2022: 3.10, 2023: 3.00, 2024: 2.82},
+}
 
 # MTESS, BESS 2025, cuadros 67 et 68 (pdf p. 125 ; page imprimée 122), ligne « Total » (sept caisses).
 BESS_TOTAL = {
@@ -62,7 +75,10 @@ ENTETE = """\
 # mef-mefp2001-administracion-central-2003-2025 : corpus/mef/mefp2001-ac-2003-2025-anual.xlsx,
 #   onglets « Serie » (miles de millones) et « % PIB » ; cellules arrondies à 3 décimales.
 # dnit-presion-tributaria-2009-2020 : corpus/dnit/presion-tributaria-2009-2020.pdf (PIB 2020 préliminaire).
-# mtess_bess_2025 : BESS 2025, cuadros 67-68, ligne Total (2022 sans la CAJUBI, case vide).
+#   Recettes (SET et DNA) et PIB en millions de PYG, lus dans la couche texte de la p. 1.
+# mef_ifp_2024, mef_ifp_2025 : Tabla 2 (classification DNIT), IVA en Mm de PYG et % du PIB, 2022-2025.
+# mtess_bess_2025 : BESS 2025, cuadros 67-68, ligne Total (2022 sans la CAJUBI, case vide) ; cuadro 69,
+#   cotisants actifs par pensionné, IPS et Caja Fiscal (p. 123).
 serie,annee,valeur,unite,source,localisation
 """
 
@@ -210,13 +226,36 @@ def releve() -> str:
                         out.append(_ligne(LIGNES_MEFP[libelle] + suffixe, a, float(v), unite,
                                           "mef-mefp2001-administracion-central-2003-2025",
                                           f"{onglet}, {libelle}"))
+    montants = _dnit_montants()
+    assert sorted(montants) == sorted(DNIT_PRESION), "DNIT : années de la couche texte"
     for a, v in DNIT_PRESION.items():
+        recaudacion, pib, presion = montants[a]
+        assert presion == v, ("DNIT : % de la couche texte", a)
+        out.append(_ligne("dnit.recaudacion", a, recaudacion, "millones PYG", "dnit-presion-tributaria-2009-2020", "p. 1"))
+        out.append(_ligne("dnit.pib", a, pib, "millones PYG", "dnit-presion-tributaria-2009-2020", "p. 1"))
         out.append(_ligne("dnit.presion", a, v, "% PIB", "dnit-presion-tributaria-2009-2020", "p. 1"))
+    for a, (mm, pct, cle, loc) in IFP_IVA.items():
+        out.append(_ligne("ifp.iva", a, mm, "miles de millones PYG", cle, loc))
+        out.append(_ligne("ifp.iva_pib", a, pct, "% PIB", cle, loc))
     for serie, valeurs in BESS_TOTAL.items():
         cuadro = 67 if "cotizantes" in serie else 68
         for a, v in valeurs.items():
             out.append(_ligne(serie, a, v, "personas", "mtess_bess_2025", f"cuadro {cuadro}, p. 122"))
+    for serie, valeurs in BESS_RATIO.items():
+        for a, v in valeurs.items():
+            out.append(_ligne(serie, a, v, "cotizantes por jubilado/pensionado", "mtess_bess_2025", "cuadro 69, p. 123"))
     return "".join(out)
+
+
+def _dnit_montants() -> dict[int, tuple[int, int, float]]:
+    """p. 1 du PDF de la DNIT : « 2009   9.139.382   111.030.934   8,2% » → {2009: (9139382, 111030934, 8.2)}."""
+    import re
+    import subprocess
+
+    texte = subprocess.run(["pdftotext", "-layout", "-f", "1", "-l", "1", str(CORPUS / DNIT_PDF), "-"],
+                           capture_output=True, text=True, check=True).stdout
+    return {int(a): (int(r.replace(".", "")), int(p.replace(".", "")), float(t.replace(",", ".")))
+            for a, r, p, t in re.findall(r"^\s*(20\d\d)(?: \(\d\))?\s+([\d.]+)\s+([\d.]+)\s+([\d,]+)%", texte, re.M)}
 
 
 def main() -> int:
