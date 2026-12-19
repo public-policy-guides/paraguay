@@ -63,12 +63,13 @@ actual (@sec-irp-reformes), expone el estado del derecho al 1 de enero de 2026
 
 Antes de 2020, el sistema tributario del Paraguay se apoyaba en la Ley 125/1991, el «Nuevo Régimen
 Tributario», cuyos Libros I, III y IV derogó la reforma de 2019 [@ley6380_2019, art. 153;
-@ley125_1991]. Ese sistema gravaba la renta empresarial: el régimen de 2012 se refiere a los
-dividendos distribuidos por entidades sujetas a los impuestos a la renta empresarial IRACIS e
-IMAGRO [@ley4673_2012, art. 1 (nuevo art. 10 de la Ley 2421)]. Si también alcanzaba los salarios y
-honorarios de las personas físicas no lo establecen los textos aquí identificados.
-
-<!-- TODO (documentaliste) : Ley 125/1991, livre I — confirmer l'absence d'impôt personnel sur le salaire avant 2004 ; fiche de recherche à ouvrir (aucune fiche FR-IRP ne couvre cet objet). -->
+@ley125_1991]. Ese sistema gravaba solo la renta empresarial. Su Libro I creaba un único impuesto a la renta sobre
+«las rentas de fuente paraguaya provenientes de las actividades comerciales, industriales, de
+servicios y agropecuarias», y limitaba los servicios gravados a los «que no sean de carácter
+personal» [@ley125_1991, arts. 1 y 2]. Los sueldos y salarios eran un gasto deducible de la empresa,
+no una renta gravada del trabajador [@ley125_1991, art. 8 c)]. Hasta 2004, por tanto, ningún impuesto
+alcanzaba los salarios de las personas físicas; las modificaciones de la Ley 125/1991 entre 1992 y
+2004 no se han revisado aquí.
 
 Un impuesto a la renta personal aparece por primera vez en la Ley 2421/2004, cuyo Capítulo III lleva
 el título «De la creación del Impuesto a la Renta del Servicio de Carácter Personal» — el
@@ -76,16 +77,26 @@ el título «De la creación del Impuesto a la Renta del Servicio de Carácter P
 sobre las rentas de servicios personales [@ley2421_2004; @ley4673_2012]. El capítulo fue derogado con
 efecto desde 2020 [@ley6380_2019, art. 153]. En su redacción original, el capítulo comprendía los
 artículos 10 a 19: el artículo 10 definía el hecho generador y los contribuyentes, y el artículo 19
-hacía aplicable al impuesto el Libro V de la Ley 125/1991 [@ley2421_2004, arts. 10, 19]. El
-artículo 38 de la misma ley dejaba la entrada en vigencia de la ley al Poder Ejecutivo, dentro del
-año, pero fijaba la del nuevo impuesto: «el Impuesto a la Renta del Servicio del Carácter Personal
-entrará en vigencia el 1 de enero del año 2006» [@ley2421_2004, art. 38]. El aplazamiento a 2012 no
-figura, por tanto, en el texto original. La fecha a partir de la cual el impuesto de 2004 se cobró
-efectivamente no está establecida, y el capítulo describe el impuesto en la forma que le dio la
-Ley 4673/2012. Una modificación intermedia, la Ley
-4064/2010, fue a su vez derogada por la ley de 2012 [@ley4673_2012, art. 4].
+hacía aplicable al impuesto el Libro V de la Ley 125/1991 [@ley2421_2004, arts. 10, 19]. El impuesto de 2004 ya tenía la forma que conservaría en 2012.
+Alcanzaba los salarios, los honorarios profesionales, la mitad de los dividendos pagados por las
+empresas, las ganancias de capital y los intereses. El contribuyente podía deducir sus gastos
+personales y familiares. El rango no incidido era de diez salarios mínimos mensuales (120 al año) el
+primer año, y bajaba un salario mínimo por año hasta tres. La tasa era del 10 % para ingresos
+superiores a diez salarios mínimos mensuales y del 8 % por debajo [@ley2421_2004, arts. 10, 13, 15
+y 16].
 
-<!-- TODO (documentaliste) : texte original du chapitre III de la Ley 2421/2004, date d'application, contenu de la Ley 4064/2010 ; fiche de recherche à ouvrir (aucune fiche FR-IRP ne couvre cet objet). -->
+El artículo 38 de la misma ley dejaba la entrada en vigencia de la ley al Poder Ejecutivo, dentro del
+año, pero fijaba la del nuevo impuesto: «el Impuesto a la Renta del Servicio del Carácter Personal
+entrará en vigencia el 1 de enero del año 2006» [@ley2421_2004, art. 38]. **Esa fecha se aplazó
+luego cuatro veces, cada vez por una ley que reescribía el artículo 38 y derogaba la anterior.** La
+nueva fecha fue el 1 de enero de 2007 en 2006 [@ley2932_2006, art. 1], el 1 de enero de 2009 en 2007
+[@ley3307_2007, arts. 1 y 2] y el 1 de enero de 2010 en 2009 [@ley3712_2009, arts. 1 y 2]. La Ley
+4064/2010 aplazó el inicio al 1 de enero de 2013 y endureció además el impuesto. Gravó las demás
+rentas superiores a 30 salarios mínimos mensuales. Limitó las deducciones a la mitad de la renta
+bruta. Y bajó la renta neta presunta de las ganancias de capital del 30 % al 20 % [@ley4064_2010,
+art. 1]. Esa ley fue derogada por la de 2012 antes de aplicarse [@ley4673_2012, art. 4]. El impuesto
+no se cobró, por tanto, antes de 2012, y el capítulo lo describe en la forma que le dio la Ley
+4673/2012.
 
 La Ley 4673/2012, sancionada por la Cámara de Diputados el 3 de mayo de 2012 y por la Cámara de
 Senadores el 5 de julio de 2012, promulgada y publicada el [23 de julio de 2012]{.insecable},
@@ -126,13 +137,9 @@ como la fecha fijada por el decreto reglamentario, el Decreto 9371/2012, en su a
 
 <!-- TODO (rédacteur) rien de replié ici : les textes 2004-2019 sont au registre de la section des réformes (renvoi), un fait raconté une fois -->
 
-<!-- TODO (documentaliste) Ley 2421/2004 : contenu détaillé des arts. 10-19 d'origine (BACN lu pour la structure et l'art. 38, lot E) ; Ley 3307 (BACN 2936, « modifica el artículo 38 de la Ley 2421/04 ») : date et contenu non lus — report probable entre 2006 et 2012 ; clé ley3307_2008 à créer seulement après lecture -->
+<!-- TODO (documentaliste) Decreto 9371/2012, art. 63 (1-08-2012) et art. 38 (rangos 120 → 36 salaires annuels 2012-2019), Decreto 6560/2016 (34 articles modifiés, vigueur au lendemain de la publication, arts. 24, 29, 48 au 1-01-2017) : lus sur relais seulement (lot J) ; pièce officielle DNIT/SET ou Gaceta à ouvrir -->
 
-<!-- TODO (documentaliste) Decreto 9371/2012, art. 63 (1-08-2012) : lire sur pièce officielle (aujourd'hui portalguarani et extraits set.gov.py ; voir docs/notes/recherches-lot-e.md Q2, fiche proposée irp-decreto9371-art63) -->
-
-<!-- TODO (documentaliste) Ley 4064/2010 (contenu) et Decreto 6560/2016 ; seuils annuels 2012-2017 en guaraníes (SET, primaire) -->
-
-<!-- TODO (documentaliste) Ley 125/1991 : confirmer l'absence d'impôt personnel sur le salaire (livre I) -->
+<!-- TODO (documentaliste) seuils annuels 2012-2017 en guaraníes : nombre de salaires (Decreto 9371 art. 38) × SML de janvier (Decreto 9371 art. 39) ; valeurs secondaires (2016 : Gs 131 331 960 ; 2017 : Gs 117 870 420) non recoupées, lot J -->
 
 ## Cómo se calcula el impuesto sobre las rentas de servicios personales {#sec-irp-calcul}
 

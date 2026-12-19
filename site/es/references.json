@@ -3006,5 +3006,81 @@
   "URL": "https://www.bacn.gov.py/leyes-paraguayas/9094",
   "container-title": "Biblioteca y Archivo Central del Congreso de la Nación (BACN)",
   "note": "Promulgación 07-12-2018, publicación 11-12-2018 (BACN, ficha 9094); texto leído en la BACN el 2026-12-19 (lote H, docs/notes/recherches-lot-h.md). Derogada por la Ley N° 7714/2026, art. 38."
+ },
+ {
+  "id": "ley2932_2006",
+  "type": "legislation",
+  "title": "Ley N° 2932 Que modifica el artículo 38 de la Ley N° 2421/04 «De reordenamiento administrativo y de adecuación fiscal»",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "2932",
+  "issued": {
+   "date-parts": [
+    [
+     2006,
+     9,
+     28
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/2016/x",
+  "note": "Promulgación 28-09-2006, publicación 27-10-2006 (BACN). Objetada totalmente por el Decreto 7709 (9-06-2006), objeción rechazada (Senado 27-07-2006, Diputados 14-09-2006). Art. 1: nuevo art. 38 de la Ley 2421, el IRP «entrará en vigencia el 1 de enero del año 2007». Texto leído en BACN (lote J)."
+ },
+ {
+  "id": "ley3307_2007",
+  "type": "legislation",
+  "title": "Ley N° 3307 Que modifica el artículo 38 de la Ley N° 2421/04 «De reordenamiento administrativo y de adecuación fiscal»",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "3307",
+  "issued": {
+   "date-parts": [
+    [
+     2007,
+     10,
+     27
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/2936/x",
+  "note": "Promulgación 27-10-2007, publicación 01-11-2007 (BACN; la Ley 3712/2009 la fecha el 25-10-2007). Objetada totalmente por el Decreto 10.835 (28-08-2007), objeción rechazada. Art. 1: el IRP «entrará en vigencia el 1 de enero del año 2009»; art. 2 deroga la Ley 2932/2006. Texto leído en BACN (lote J)."
+ },
+ {
+  "id": "ley3712_2009",
+  "type": "legislation",
+  "title": "Ley N° 3712 Que modifica el artículo 38 de la Ley N° 2421/04 «De reordenamiento administrativo y de adecuación fiscal»",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "3712",
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     6,
+     23
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/2935/x",
+  "note": "Promulgación 23-06-2009, publicación 24-06-2009 (BACN). Art. 1: el IRP «entrará en vigencia el 1 de enero de 2010»; art. 2 deroga la Ley 3307/2007. Texto leído en BACN (lote J)."
+ },
+ {
+  "id": "ley4064_2010",
+  "type": "legislation",
+  "title": "Ley N° 4064 Que modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio de Carácter Personal",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "4064",
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     11,
+     22
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/572/x",
+  "note": "Promulgación 22-11-2010, publicación 23-11-2010 (BACN). Art. 1 modifica los arts. 10, 13, 15, 16, 18 y 38 de la Ley 2421 (otras rentas > 30 salarios mínimos; deducciones limitadas al 50 % de la renta bruta; renta neta presunta de ganancias de capital 20 %; IRP en vigencia el 1 de enero del año 2013). Derogada por la Ley 4673/2012. Texto leído en BACN (lote J)."
  }
 ]

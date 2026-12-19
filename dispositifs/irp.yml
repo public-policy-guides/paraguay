@@ -15,7 +15,8 @@ etapes:
       Creation of the personal-service income tax (Capítulo III, "De la creación del Impuesto a
       la Renta del Servicio de Carácter Personal") within the broader tax-administration reform
       law (arts. 10-19); original art. 38 sets the tax's entry into force on 1 January 2006.
-      Actual levy before 2012 not established; repealed in 2020 (Ley 6380/2019 art. 153).
+      Postponed four times by 2006-2010 laws rewriting art. 38, never levied before 2012;
+      repealed in 2020 (Ley 6380/2019 art. 153).
     date_effet: "2004-07-05"
     statut: annonce
     regime: rsp
@@ -26,12 +27,49 @@ etapes:
           Creación del impuesto sobre la renta de los servicios personales (Capítulo III, «De la
           creación del Impuesto a la Renta del Servicio de Carácter Personal») dentro de la ley
           más amplia de reordenamiento administrativo y de adecuación fiscal (arts. 10-19); el
-          art. 38 de origen fija la entrada en vigencia del impuesto el 1 de enero de 2006. Cobro
-          efectivo antes de 2012 no establecido; derogado en 2020 (Ley 6380/2019 art. 153).
+          art. 38 de origen fija la entrada en vigencia del impuesto el 1 de enero de 2006.
+          Aplazado cuatro veces por leyes de 2006-2010 que reescriben el art. 38, nunca cobrado
+          antes de 2012; derogado en 2020 (Ley 6380/2019 art. 153).
     textes:
       - titre: Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal
         article: Capítulo III (arts. 10-19) y art. 38 de origen
         cle: ley2421_2004
+
+  - periode: "2006-2010 (postponements)"
+    id: irp-2006-2010-reports
+    nature: >
+      Four laws rewrite art. 38 of Ley 2421/2004, each repealing the previous one, and push the
+      start of the tax back: to 1 January 2007 (Ley 2932/2006), 2009 (Ley 3307/2007), 2010
+      (Ley 3712/2009) and 2013 (Ley 4064/2010). Ley 4064/2010 also amends arts. 10, 13, 15, 16
+      and 18 (other income above 30 minimum wages; deductions capped at 50 % of gross income;
+      presumed net capital gain 20 %); it is repealed by Ley 4673/2012 art. 4 before applying.
+    date_effet: "2006-09-28"
+    portee: ajustement
+    statut: verifie
+    regime: rsp
+    traductions:
+      es:
+        periode: "2006-2010 (aplazamientos)"
+        nature: >
+          Cuatro leyes reescriben el art. 38 de la Ley 2421/2004, cada una derogando la anterior,
+          y aplazan el inicio del impuesto: al 1 de enero de 2007 (Ley 2932/2006), 2009 (Ley
+          3307/2007), 2010 (Ley 3712/2009) y 2013 (Ley 4064/2010). La Ley 4064/2010 modifica
+          además los arts. 10, 13, 15, 16 y 18 (otras rentas superiores a 30 salarios mínimos;
+          deducciones limitadas al 50 % de la renta bruta; renta neta presunta de las ganancias
+          de capital del 20 %); la deroga la Ley 4673/2012 art. 4 antes de aplicarse.
+    textes:
+      - titre: Ley N° 2932 Que modifica el artículo 38 de la Ley N° 2421/04
+        article: art. 1
+        cle: ley2932_2006
+      - titre: Ley N° 3307 Que modifica el artículo 38 de la Ley N° 2421/04
+        article: arts. 1 y 2
+        cle: ley3307_2007
+      - titre: Ley N° 3712 Que modifica el artículo 38 de la Ley N° 2421/04
+        article: arts. 1 y 2
+        cle: ley3712_2009
+      - titre: Ley N° 4064 Que modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio de Carácter Personal
+        article: art. 1 (arts. 10, 13, 15, 16, 18 y 38 de la Ley 2421)
+        cle: ley4064_2010
 
   - periode: "2012"
     id: irp-2012
@@ -46,7 +84,7 @@ etapes:
     statut: verifie
     regime: rsp
     ce_que_cherche: "Que modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio de Carácter Personal"
-    avant: "tax created in 2004 (Ley 2421, Cap. III) with no primary text read and no confirmed entry into force"
+    avant: "tax created in 2004 (Ley 2421, Cap. III), its start postponed four times and never levied"
     apres: "tax actually applied from 2012 on personal-service income, with a wage-indexed untaxed range and a two-rate scale (8 %/10 %)"
     traductions:
       es:
@@ -59,8 +97,8 @@ etapes:
           gravadas por el IRACIS/IMAGRO incluidos en la base (art. 10); deducciones por aportes a
           la seguridad social, gastos personales y familiares (art. 13).
         avant: >-
-          impuesto creado en 2004 (Ley 2421, Cap. III) sin texto primario leído ni entrada en
-          vigencia confirmada
+          impuesto creado en 2004 (Ley 2421, Cap. III), cuyo inicio se aplazó cuatro veces y que
+          nunca se cobró
         apres: >-
           impuesto efectivamente aplicado a partir de 2012 sobre la renta de los servicios
           personales, con un rango no incidido indexado al salario y una escala de dos tasas

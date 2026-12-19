@@ -3,6 +3,10 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
 - Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal, Capítulo III (arts. 10-19) y art. 38 de origen [@ley2421_2004]
+- Ley N° 2932 Que modifica el artículo 38 de la Ley N° 2421/04, art. 1 [@ley2932_2006]
+- Ley N° 3307 Que modifica el artículo 38 de la Ley N° 2421/04, arts. 1 y 2 [@ley3307_2007]
+- Ley N° 3712 Que modifica el artículo 38 de la Ley N° 2421/04, arts. 1 y 2 [@ley3712_2009]
+- Ley N° 4064 Que modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio de Carácter Personal, art. 1 (arts. 10, 13, 15, 16, 18 y 38 de la Ley 2421) [@ley4064_2010]
 - [Ley N° 4673 Que modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio de Carácter Personal, art. 1 (nuevos arts. 10-19 de la Ley 2421/2004)](https://www.bacn.gov.py/leyes-paraguayas/1235/ley-n-4673-modifica-y-amplia-disposiciones-de-la-creacion-del-impuesto-a-la-renta-del-servicio-de-caracter-personal)
 - Decreto N° 9371/2012 reglamentario del Impuesto a la Renta del Servicio de Carácter Personal, texto no leído
 - Decreto N° 6560/2016 modificatorio del Decreto N° 9371/2012, texto no leído

@@ -652,6 +652,19 @@
       ANDE : deux régimes en vigueur pour le même personnel — IPS (Ley 98 art. 6, rédaction Ley 7446 art. 4 : 42,5 %
       à 60 ans/750 semaines ; cotisations 6 %/12 %, Ley 98 art. 17 ll-m) et caisse de l'ANDE (Ley 6196/2019) ; renvoi
       ajouté dans l'index, articulation (cumul ? complément ?) NON établie : à chercher (Ley 71/1968, IPS).
+- [ ] (37e session, 2026-12-19 soir) Lot J (juriste, docs/notes/recherches-lot-j.md ; 6 copies BACN au corpus,
+      registre des sources) intégré dans sec-irp-mise-en-place (en + es), citations recoupées sur les copies : Ley
+      125/1991 livre I = impôt sur l'activité d'entreprise seulement, services « que no sean de carácter personal »
+      (arts. 1-2), salaires déductibles de l'entreprise (art. 8 c ; le juriste disait art. 5 : c'est 8) → pas d'impôt
+      sur les salaires avant 2004 ; Ley 2421/2004 cap. III d'origine (rango 10 → 3 SML, taux 8/10 %) ; reports de
+      l'art. 38 : Ley 2932/2006 (→ 2007), 3307/2007 (→ 2009 ; la clé proposée « 3307_2008 » était fausse), 3712/2009
+      (→ 2010), 4064/2010 (→ 2013, plus durcissements), abrogée par la Ley 4673 art. 4 (lu) ; impôt jamais perçu avant
+      2012. Dispositif irp : entrée « 2006-2010 (postponements) » ; 4 clés (×3).
+      RESTE : Decretos 9371/2012 (art. 38 rangos 120 → 36 SML annuels 2012-2019 ; art. 43 lit « 10 SML » comme 120
+      annuels ; art. 63 vigueur 1-08-2012) et 6560/2016 lus sur relais seulement (portalguarani, abitapp) → pièce
+      DNIT/SET (injoignables le 2026-12-19) ou Gaceta ; seuils 2012-2017 en guaraníes = nombre × SML de janvier
+      (sml-bcp.csv suffit peut-être : à calculer seulement si le décret officiel est lu) ; modifications de la Ley 125
+      1992-2004 non revues ; écart de date de la Ley 3307 (25-10 dans la Ley 3712, 27-10 BACN).
 - [ ] (32e session, 2026-12-19 soir) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
       Caja Fiscal : déficits 2021-2025 forces 822 / Magisterio 597 / net 1 122 (IFP 2025 Tabla 33, p. 67) ; écart avec la
       présentation MEF (801/579/1 380 ≠ sommes de son propre tableau) dit ; cargos vacantes USD 84 M / 98 M (présentation
