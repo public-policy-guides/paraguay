@@ -36,11 +36,11 @@ The legal minimum wage predates the law of 2016. The Labour Code, Ley 213 of 199
 
 <!-- TODO (documentaliste) texte d'origine des arts. 255 et 256 du Código del Trabajo (Ley 213/1993), édition officielle -->
 
-What can be stated is the rhythm of the revisions, through the one official document that covers the years before the law. The Observatorio Laboral of the MTESS counts three changes in the nominal minimum wage over the six years 2008-2013, for a cumulative rise of 22 %, and four over the five years 2014-2018, for a cumulative rise of 25.1 % [@mtess_sml_evolucion_2023, p. 3]. Revisions were thus neither yearly nor of a constant size. The ministry's record of amounts opens in November 2016, when the minimum wage was raised to G. 1,964,507 a month, an increase of 7.7 % on the previous amount [@mtess_sml_historial_oficio; @mtess_sml_evolucion_2023, p. 3]. The year of the previous revision, the amount it fixed and the text that carried it are not established from an official text here.
+What can be stated is the rhythm of the revisions, through the one official document that covers the years before the law. The Observatorio Laboral of the MTESS counts three changes in the nominal minimum wage over the six years 2008-2013, for a cumulative rise of 22 %, and four over the five years 2014-2018, for a cumulative rise of 25.1 % [@mtess_sml_evolucion_2023, p. 3]. Revisions were thus neither yearly nor of a constant size. The ministry's record of amounts opens in November 2016, when the minimum wage was raised to G. 1,964,507 a month, an increase of 7.7 % on the previous amount [@mtess_sml_historial_oficio; @mtess_sml_evolucion_2023, p. 3]. The central bank's statistical record places the previous revision in March 2014, at G. 1,824,055 [@bcp-anexo-estadistico-2026-12-16, cuadro 11]; the text that carried it has not been read here, and the record of every change since 1980 is presented in @sec-sml-bcp.
 
-<!-- TODO (documentaliste) décret ou Res. MTESS de mars 2014 (Res. MTESS 84/2014 connue par impuestospy seulement ; montant 1 824 055 en V-relais) ; décrets antérieurs à 2014 ; années 2009, 2010, 2011 et absence de révision en 2015 (Wikipédia, impuestospy) à établir sur pièce -->
+<!-- TODO (documentaliste) décret ou Res. MTESS de mars 2014 (Res. MTESS 84/2014 connue par impuestospy seulement ; montant 1 824 055 et mois confirmés par le relevé statistique du BCP, cuadro 11, sec-sml-bcp) ; décrets antérieurs à 2014 ; années 2009, 2010, 2011 et absence de révision en 2015 (Wikipédia, impuestospy) à établir sur pièce -->
 
-<!-- TODO (documentaliste) série pré-2014 (1964-2011) : tout vient de Wikipédia — pièce primaire (BACN, Gaceta, tableau MTESS/DGEEC) avant toute publication -->
+<!-- TODO (documentaliste) série pré-1980 (1964-1979) : tout vient de Wikipédia (1980-2026 : relevé BCP, sec-sml-bcp, relais statistique) — pièce primaire (BACN, Gaceta, tableau MTESS/DGEEC) avant toute publication -->
 
 The context of the 2016 law is known through one source of the time. On the day of its promulgation, the government's news agency reported that the Executive had promulgated a law "que modifica política salarial", and quoted the Minister of Labour as announcing that the implementing decree would set the wage at G. 1,964,507 [@ip_2016_11_28_ley5764]. The debates in Congress and the explanatory memorandum, which would say why the legislature tied the minimum wage to June inflation, are not identified here.
 
@@ -224,7 +224,71 @@ Reading note: amounts in current guaraníes. The rates of change for 2016 to 202
 
 {{< include _gen/sml-nominal.md >}}
 
-**A nominal rise of 55 % in ten years.** Between November 2016 and July 2026, the monthly minimum wage rose from G. 1,964,507 to G. 3,044,000, through nine adjustments after that of November 2016, none of them in 2020, the largest being that of 2022, at 11.4 % (@tbl-sml-serie; @fig-sml-nominal). The series is in current guaraníes; its purchasing power is the subject of the next subsection. The amounts before 2016 are not shown, no official text or record for them having been read; the MTESS's own count gives three changes in 2008-2013 and four in 2014-2018, for cumulative rises of 22 % and 25.1 % [@mtess_sml_evolucion_2023, p. 3].
+**A nominal rise of 55 % in ten years.** Between November 2016 and July 2026, the monthly minimum wage rose from G. 1,964,507 to G. 3,044,000, through nine adjustments after that of November 2016, none of them in 2020, the largest being that of 2022, at 11.4 % (@tbl-sml-serie; @fig-sml-nominal). The series is in current guaraníes; its purchasing power is the subject of the next subsection. The amounts before 2016 are not in this table, no text that set them having been read; the central bank's statistical record, which dates every change since 1980, is the subject of @sec-sml-bcp.
+
+### The adjustments recorded by the central bank, 1980-2026 {#sec-sml-bcp}
+
+The same table of the central bank gives, under each year, the periods during which each monthly amount was in force, for instance "Enero/Marzo" and "Abril/Diciembre" [@bcp-anexo-estadistico-2026-12-16, cuadro 11]. Read in sequence, these periods date every change in the monthly minimum wage from January 1980 to November 2026 (@tbl-sml-bcp). This is a statistical record, not the texts that fixed the amounts: the decrees before 2016 have not been read here, and the table does not stand for them. From July 2017 on, its amounts and months are those of @tbl-sml-serie, and it fills the two lines that the decrees leave empty, G. 2,680,373 in July 2023 and G. 2,798,309 in July 2024; for the adjustment of 2016, it shows the new amount, G. 1,964,507, from December, where the ministry's record gives November.
+
+**Thirty-six adjustments before the 2016 law.** Between July 1980 and March 2014, the monthly minimum wage changed thirty-six times, from G. 20,520 to G. 1,824,055 [@bcp-anexo-estadistico-2026-12-16, cuadro 11]. Changes were most frequent between 1984 and 1990, two a year from 1984 to 1988, one in 1989 and three in 1990, years in which the consumer price index of the same table rose from 166.7 to 717.2 (1980 = 100); no change is recorded in 1982, 1991, 1999, 2004, 2008, 2012, 2013 and 2015. Twenty-nine of the thirty-six adjustments were of exactly 10, 12, 15 or 20 % of the previous amount; the others were of 15.1 % (1980 and 1981), 12.5 % (January 1990), 11.3 % (April 1993), 11.0 % (February 2003), 5.0 % (May 2009) and 7.0 % (July 2010). The last adjustment before the 2016 law dates from March 2014, at 10.0 %, and the amount it set remained in force until the adjustment of late 2016. The record agrees with the count of the MTESS (@sec-sml-mise-en-place): three changes in 2008-2013 (May 2009, July 2010, April 2011) and four in 2014-2018 (March 2014, late 2016, July 2017, July 2018). The cumulative rises of 22 % and 25.1 % that the ministry gives for these periods equal the sums of the rates of the adjustments (5 + 7 + 10; 10 + 7.7 + 3.9 + 3.5), not their compounded effect, which the amounts put at 23.6 % and 27.4 %.
+
+::: {.callout-note collapse="true" title="Table: changes in the monthly minimum wage, central bank record, 1980-2026"}
+
+| Month of change | Monthly amount<br>(guaraníes) | Change on the previous amount<br>(%) |
+|---|---:|---:|
+| January 1980 (in force) | 20,520 | — |
+| July 1980 | 23,610 | 15.1 |
+| May 1981 | 27,180 | 15.1 |
+| July 1983 | 29,910 | 10.0 |
+| June 1984 | 34,410 | 15.0 |
+| September 1984 | 39,570 | 15.0 |
+| February 1985 | 43,530 | 10.0 |
+| October 1985 | 52,230 | 20.0 |
+| February 1986 | 60,060 | 15.0 |
+| July 1986 | 72,060 | 20.0 |
+| January 1987 | 86,460 | 20.0 |
+| October 1987 | 103,740 | 20.0 |
+| March 1988 | 119,310 | 15.0 |
+| October 1988 | 143,160 | 20.0 |
+| June 1989 | 164,640 | 15.0 |
+| January 1990 | 185,220 | 12.5 |
+| July 1990 | 213,000 | 15.0 |
+| October 1990 | 244,950 | 15.0 |
+| July 1992 | 269,445 | 10.0 |
+| April 1993 | 300,000 | 11.3 |
+| January 1994 | 345,000 | 15.0 |
+| July 1994 | 379,500 | 10.0 |
+| May 1995 | 436,425 | 15.0 |
+| April 1996 | 480,067.5 | 10.0 |
+| January 1997 | 528,075 | 10.0 |
+| March 1998 | 591,445 | 12.0 |
+| February 2000 | 680,162 | 15.0 |
+| May 2001 | 782,186 | 15.0 |
+| August 2002 | 876,048 | 12.0 |
+| February 2003 | 972,413 | 11.0 |
+| April 2005 | 1,089,103 | 12.0 |
+| April 2006 | 1,219,795 | 12.0 |
+| October 2007 | 1,341,775 | 10.0 |
+| May 2009 | 1,408,864 | 5.0 |
+| July 2010 | 1,507,484 | 7.0 |
+| April 2011 | 1,658,232 | 10.0 |
+| March 2014 | 1,824,055 | 10.0 |
+| December 2016 | 1,964,507 | 7.7 |
+| July 2017 | 2,041,123 | 3.9 |
+| July 2018 | 2,112,562 | 3.5 |
+| July 2019 | 2,192,839 | 3.8 |
+| July 2021 | 2,289,324 | 4.4 |
+| July 2022 | 2,550,307 | 11.4 |
+| July 2023 | 2,680,373 | 5.1 |
+| July 2024 | 2,798,309 | 4.4 |
+| July 2025 | 2,899,048 | 3.6 |
+| July 2026 | 3,044,000 | 5.0 |
+
+: Legal minimum wage, monthly, by month of change, January 1980 - July 2026 (guaraníes, current prices) {#tbl-sml-bcp .striped}
+
+Source: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 December 2026, cuadro 11, «Evolución del salario mínimo legal», periods of validity under each year [@bcp-anexo-estadistico-2026-12-16]. Reading note: the month is the first of the period in which the amount appears in the bank's table; it is the month from which the amount enters the bank's annual averages, not necessarily the date of effect of the text that set it, which has not been read before 2016. The rates of change are computed here from the amounts. The amount of April 1996 is published with a half guaraní. The amount of July 2026 is still in force in November 2026, the last month of the table.
+
+:::
 
 ### The real minimum wage, central bank series, 1980-2025 {#sec-sml-reel}
 

@@ -14,6 +14,18 @@ from pathlib import Path
 
 CORPUS = Path(os.environ.get("PY_CORPUS", Path.home() / "data/policy-guides-sources/paraguay/corpus"))
 SORTIE = Path("data/series/macro.csv")
+SORTIE_TRANCHES = Path("data/series/sml-bcp.csv")
+MOIS = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+        "noviembre", "diciembre")
+ENTETE_TRANCHES = """\
+# Salaire minimum légal mensuel, guaraníes courants, par période de vigueur, d.après le relevé statistique du
+# BCP (valeurs LUES, jamais calculées). Engendré par reperes_paraguay.releve_macro ; ne pas éditer à la main.
+# bcp-anexo-estadistico-2026-12-16 : Cuadro 11 « Evolución del salario mínimo legal », lignes de période
+#   (« Enero/Junio », « Julio/Diciembre »…) sous chaque année, 1980-2026 (2026 : jusqu'à novembre).
+# debut, fin = premier et dernier mois (AAAA-MM) de la période dans l'année ; une période qui continue l'année
+#   suivante y figure de nouveau. Relais statistique : ce n'est pas le texte qui fixe le montant.
+debut,fin,valeur,source,localisation
+"""
 ANEXO_BCP = "bcp/anexo-estadistico-informe-economico-2026-12-16.xlsx"
 
 # Lignes du classeur MEFP 2001 (colonne A) → série ; onglet « Serie » (miles de millones) et « % PIB ».
@@ -90,6 +102,31 @@ def _cuadro11(lignes) -> list[str]:
     return out
 
 
+def _tranches(lignes) -> str:
+    """Périodes de vigueur du Cuadro 11 (mois de début et de fin, montant mensuel), 1980-2026."""
+    out, annee = [ENTETE_TRANCHES], None
+    for r in lignes:
+        if r and isinstance(r[0], int) and len(r) >= 6:
+            annee = r[0]
+        elif annee and len(r) == 2 and isinstance(r[0], str) and isinstance(r[1], (int, float)):
+            lib = r[0].strip()
+            m = [MOIS.index(x.strip().lower()) + 1 for x in lib.split("/")]
+            assert float(r[1]).is_integer() or annee == 1996, (annee, lib, r[1])  # 480 067,5 (1996)
+            v = f"{r[1]:.1f}".rstrip("0").rstrip(".")
+            out.append(f'{annee}-{m[0]:02d},{annee}-{m[-1]:02d},{v},bcp-anexo-estadistico-2026-12-16,'
+                       f'"Cuadro 11, {annee}, {lib}"\n')
+    # périodes contiguës d'une année à l'autre, de janvier 1980 à novembre 2026
+    prec = None
+    for ligne in out[1:]:
+        debut, fin = ligne.split(",")[:2]
+        if prec:
+            a, m = map(int, prec.split("-"))
+            assert debut == (f"{a + 1}-01" if m == 12 else f"{a}-{m + 1:02d}"), (prec, debut)
+        prec = fin
+    assert out[1].startswith("1980-01") and prec == "2026-11"
+    return "".join(out)
+
+
 def _cuadro15(lignes) -> list[str]:
     """IPC général de décembre (base déc. 2017 = 100) et inflation interannuelle de décembre, 2017-2025."""
     import datetime
@@ -127,6 +164,7 @@ def releve() -> str:
                               "Cuadro 2, PIB a precios de comprador" + (" (cifras preliminares)" if "*" in a else "")))
     lignes_c11 = [[c for c in r if c is not None] for r in wb["CUADRO 11"].iter_rows(values_only=True)]
     out += _cuadro11(lignes_c11)
+    SORTIE_TRANCHES.write_text(_tranches(lignes_c11), encoding="utf-8")
     out += _cuadro15([list(r) for r in wb["CUADRO 15"].iter_rows(values_only=True)])
     wb = openpyxl.load_workbook(CORPUS / "mef/mefp2001-ac-2003-2025-anual.xlsx", data_only=True,
                                 read_only=True)
@@ -152,7 +190,7 @@ def releve() -> str:
 
 def main() -> int:
     SORTIE.write_text(releve(), encoding="utf-8")
-    print(f"releve_macro : {SORTIE} écrit")
+    print(f"releve_macro : {SORTIE} et {SORTIE_TRANCHES} écrits")
     return 0
 
 

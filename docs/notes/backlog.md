@@ -269,7 +269,7 @@
         (26e) Date d'effet de la Ley 2345 : pas d'article de vigueur, art. 18 (abrogations à la publication) et Código
         Civil art. 1 (lendemain de la publication → 31-12-2003), lus sur BACN ; phrase en + es, clé `ley1183_1985`.
         Gaceta Oficial INJOIGNABLE le 2026-12-19 (curl et reperes-py-gaceta : délai dépassé) → Ley 2527 dans la
-        Gaceta de 2004 à rechercher plus tard (27e : encore 502 Bad Gateway le 2026-12-19 15:55) (le corpus Gaceta ne couvre que 2019 ; la Ley 2345 y est : getDocumento/22721).
+        Gaceta de 2004 à rechercher plus tard (27e : encore 502 Bad Gateway le 2026-12-19 15:55) (28e : 502 encore le 2026-12-19 16:30 ; r.jina.ai ne rend qu'une page d'accueil en cache, la recherche échoue) (le corpus Gaceta ne couvre que 2019 ; la Ley 2345 y est : getDocumento/22721).
         (26e) Ley 2345 arts. 4 (assiette) et 11 (invalidité) ajoutés à l'historique ; art. 2 : l'interdiction de
         l'aguinaldo date de 2003, la Ley 2527 n'a ajouté que l'exception (lisiados, veteranos) — phrase en + es.
         Reste : art. 12 (survivants des lisiados et veteranos, hors chapitre).
@@ -615,9 +615,16 @@
       `bcp.sml_moyen`, `bcp.sml_reel_1980`, `bcp.sml_indice_nominal`, `bcp.sml_indice_reel`, 1980-2025 ; 2026 partiel
       écarté) avec contrôle des montants de juillet contre salaire-minimum.csv (tous égaux) ; figure `fig-sml-reel`
       (indice publié par le BCP, aucun calcul du guide) et § `sec-sml-reel` en + es ; test (réel = nominal / IPC).
-- [ ] Suites du cuadro 11 BCP : (1) montants nominaux semestriels 1980-2016 = relais statistique pour les TODO pré-2016
-      du chapitre SML (ne pas les publier comme montants légaux sans décret) ; (2) le BCP date la hausse de 2016 en
-      décembre (MTESS : novembre) — à trancher avec le décret ; (3) 2026 (janv.-nov.) à reprendre à l'Anexo suivant.
+- [x] (28e session) Cuadro 11 BCP, périodes de vigueur : `releve_macro` écrit `data/series/sml-bcp.csv` (89 périodes,
+      janv. 1980 - nov. 2026, contiguïté contrôlée) ; § `sec-sml-bcp` + `tbl-sml-bcp` repliée (47 lignes, variations
+      calculées) en + es ; phrases de sec-sml-mise-en-place et de la sous-section nominale mises à jour (révision
+      précédente : mars 2014, G. 1 824 055, relais statistique) ; constat : les cumuls MTESS 22 % / 25,1 % sont des
+      SOMMES de taux (composés : 23,6 % / 27,4 %) ; `test_sml_bcp_tranches` (moyenne pondérée des périodes = SML moyen
+      publié 1980-2025, au centime). pytest 26, BILAN OK, site re-rendu.
+- [ ] Suites du cuadro 11 BCP : (2) le BCP date la hausse de 2016 en décembre (MTESS : novembre) — à trancher avec le
+      décret (écart dit dans sec-sml-bcp) ; (3) 2026 (janv.-nov.) à reprendre à l'Anexo suivant ; (4) juillet 2023 et
+      juillet 2024 : montants BCP cités dans sec-sml-bcp, tbl-sml-serie attend toujours le décret ; (5) décrets
+      d'avant 2016 (mois connus par le BCP : recherche Gaceta/BACN par date désormais possible).
 - [ ] Données : `py-sml-salaire-moyen-ratio` (RT n° 2 fig. 6).
 - [ ] Documentaliste : fiches TRAV-SML-DECRETS, -CODIGO-1993, -JORNAL-26 ; textes des Decretos 9088/2018, 5561 et
       5562/2021, 7270/2022, 9584/2023 (montant 2023 dans le décret) ; Res. MTESS 507/2024, 677/2025, 670/2026 ;

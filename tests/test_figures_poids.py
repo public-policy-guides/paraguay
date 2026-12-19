@@ -260,3 +260,43 @@ def test_caja_fiscal_secteurs_prix_2025():
                              ("es", ("200 mil millones", "2.560 mil millones"))):
         texte = (RACINE / "site" / langue / "retraites" / "_caja_fiscal.qmd").read_text(encoding="utf-8")
         assert all(m in texte for m in montants)
+
+
+def _sml_bcp():
+    import csv
+    lignes = [l for l in (RACINE / "data/series/sml-bcp.csv").read_text(encoding="utf-8").splitlines()
+              if l and not l.startswith("#")]
+    return list(csv.DictReader(lignes))
+
+
+def test_sml_bcp_tranches():
+    """Périodes du Cuadro 11 (BCP) : moyenne pondérée par les mois = SML moyen annuel publié (1980-2025) ;
+    montants de juillet = salaire-minimum.csv ; tbl-sml-bcp (en + es) = variations de la série."""
+    import re
+
+    t = _sml_bcp()
+    moyen = fp.lire_series(RACINE / fp.CSV_MACRO)["bcp.sml_moyen"]
+    for a in range(1980, 2026):
+        p = [r for r in t if r["debut"].startswith(str(a))]
+        mois = [int(r["fin"][5:]) - int(r["debut"][5:]) + 1 for r in p]
+        assert sum(mois) == 12, a
+        assert abs(sum(m * float(r["valeur"]) for m, r in zip(mois, p)) / 12 - moyen[a]) < 0.01, a
+    sml = fp.lire_series(RACINE / fp.CSV_SML)["sml.mensual"]
+    juillet = {int(r["debut"][:4]): float(r["valeur"]) for r in t if r["debut"][5:] == "07"}
+    for a, v in sml.items():
+        if a >= 2017:
+            assert juillet[a] == v, a
+    attendu, prec = [], None
+    for r in t:
+        v = float(r["valeur"])
+        if v != prec:
+            attendu.append((v, None if prec is None else round((v / prec - 1) * 100, 1)))
+        prec = v
+    for langue in ("en", "es"):
+        texte = (RACINE / f"site/{langue}/marche_travail/_salaire_minimum.qmd").read_text(encoding="utf-8")
+        bloc = texte.split("{#tbl-sml-bcp")[0].rsplit("|---|", 1)[1]
+        lignes = re.findall(r"^\| [^|]+ \| ([\d.,]+) \| ([\d.,—]+) \|$", bloc, re.M)
+        num = (lambda x: float(x.replace(",", ""))) if langue == "en" else \
+            (lambda x: float(x.replace(".", "").replace(",", ".")))
+        lu = [(num(m), None if r == "—" else num(r)) for m, r in lignes]
+        assert lu == attendu, langue
