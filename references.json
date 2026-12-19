@@ -2584,5 +2584,55 @@
    ]
   },
   "note": "Classeur xls, copie Wayback 20250902233534 ; édition de mars 2025, antérieure à la révision 2025 ; sha256 0fa77124…"
+ },
+ {
+  "id": "ine-quintiles-estructura-2016-2022",
+  "type": "dataset",
+  "title": "Estructura de los ingresos familiares mensuales por quintiles de ingreso per cápita mensual, según año de la encuesta y fuente de ingreso. Periodo 2016-2022",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares 2016, Encuesta Permanente de Hogares Continua 2017-2022 (cuarto trimestre, serie comparable)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/182/Ingresos_estructura%20de%20los%20ingresos%20por%20quintiles_py_EPH%202016_2022.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur xls, copie Wayback 20230411172707 ; pondération antérieure à la révision 2025 ; sha256 3e327f3c…"
+ },
+ {
+  "id": "ine-quintiles-estructura-2022-2024",
+  "type": "dataset",
+  "title": "Estructura de los ingresos familiares mensuales por quintiles de ingresos per cápita mensual, según año de la encuesta y fuente de ingreso. Años 2022, 2023 y 2024",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares Continua 2022-2024 (anual)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/27/Ingresos_estructura%20de%20los%20ingresos%20por%20quintiles_py_EPHC%202022_2024.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur xls, copie Wayback 20250415020157 ; édition antérieure à la révision 2025 ; sha256 e77911ab…"
  }
 ]

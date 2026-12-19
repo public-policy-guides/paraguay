@@ -46,6 +46,10 @@ ENTETE = """\
 #   deciles » ; colonnes « Distribución porcentual » seulement : decil_<k>_part_t4.<aire> (4e trimestre, EPH 2016, EPHC
 #   2017-2022, « serie comparable ») et decil_<k>_part_anual.<aire> (EPHC annuelle 2022-2024, édition antérieure à la
 #   révision 2025, volumes du seul plan de sondage). Pondération ANTÉRIEURE ; non raccordées entre elles.
+# ine-quintiles-estructura-2016-2022 / -2022-2024 : xls « Estructura de los ingresos familiares mensuales por quintiles
+#   de ingreso per cápita mensual … según fuente de ingreso » (mêmes éditions que les déciles) : part de chaque source
+#   dans le revenu des ménages du quintile (%), ingreso_<source>_{t4,anual}.<Total|Q1…Q5> (Q1 = 20 % más pobre) ;
+#   cellules « (*) » (moins de 30 cas) non relevées.
 serie,annee,valeur,unite,source,localisation
 """
 
@@ -228,6 +232,55 @@ def releve_deciles() -> list[str]:
     return out
 
 
+QUINTILES = (("ine/ingresos/quintiles-estructura-2016-2022.xls", "t4", "ine-quintiles-estructura-2016-2022",
+              range(2016, 2023)),
+             ("ine/ingresos/quintiles-estructura-2022-2024.xls", "anual", "ine-quintiles-estructura-2022-2024",
+              range(2022, 2025)))
+SOURCES_REVENU = {  # libellé (sans « Ing. », « Ing », espaces et appels de note) → suffixe
+    "Ingresos laborales": "laborales", "por ayuda familiar del país": "ayuda_pais",
+    "por ayuda familiar del exterior": "ayuda_exterior", "por jubilación o pensión": "jubilacion",
+    "del Estado Monetario Tekopora": "tekopora", "del Estado Monetario Tekoporã": "tekopora",
+    "del Estado Monetario Adulto Mayor": "adulto_mayor", "Otros ingresos": "otros",
+    "Ingreso por Ñangareko": "nangareko", "Ingreso por Pytyvo": "pytyvo", "Ingreso por Pytyvõ": "pytyvo",
+    "Ingreso adicional por Tekopora": "tekopora_adicional", "por almuerzo o cena": "almuerzo"}
+CHAMPS_Q = ("Total", "Q1", "Q2", "Q3", "Q4", "Q5")
+
+
+def releve_quintiles() -> list[str]:
+    """Structure du revenu des ménages par source et quintile ; contrôle : chaque colonne somme à 100 (± 0,05)
+    quand aucune cellule n'est masquée."""
+    import xlrd
+
+    out = []
+    for fichier, suffixe, source, annees in QUINTILES:
+        ws = xlrd.open_workbook(str(CORPUS / fichier)).sheet_by_index(0)
+        annee, vus, sommes, masque = None, [], {}, set()
+        for i in range(ws.nrows):
+            r = ws.row_values(i)[1:]
+            lib = r[0]
+            if isinstance(lib, float) and lib > 1990:
+                annee = int(lib)
+                vus.append(annee)
+                continue
+            lib = re.sub(r"\s+", " ", re.sub(r"^Ing\.? ", "", str(lib).strip())).rstrip("0123456789/ ")
+            if annee is None or lib == "TOTAL" or not isinstance(r[1], float):
+                continue
+            if lib not in SOURCES_REVENU:
+                raise ValueError(f"{fichier} : libellé inconnu {lib!r} ({annee})")
+            for champ, v in zip(CHAMPS_Q, r[1:7]):
+                if not isinstance(v, float):
+                    masque.add((annee, champ))
+                    continue
+                sommes[(annee, champ)] = sommes.get((annee, champ), 0) + v
+                out.append(f"ingreso_{SOURCES_REVENU[lib]}_{suffixe}.{champ},{annee},{v:.4f},%,{source},"
+                           f"quintiles {annee} fila {i + 1}\n")
+        if vus != list(annees):
+            raise ValueError(f"{fichier} : années {vus}")
+        for cle, s in sommes.items():
+            assert cle in masque or abs(s - 100) < 0.05, (fichier, cle, s)
+    return out
+
+
 def ecrire(rows, sortie: Path = SORTIE, ancien: list[str] | None = None) -> None:
     with sortie.open("w", encoding="utf-8") as f:
         f.write(ENTETE)
@@ -239,5 +292,5 @@ def ecrire(rows, sortie: Path = SORTIE, ancien: list[str] | None = None) -> None
 
 if __name__ == "__main__":
     r = releve()
-    ecrire(r, ancien=releve_ancien() + releve_deciles())
+    ecrire(r, ancien=releve_ancien() + releve_deciles() + releve_quintiles())
     print(f"{len(r)} valeurs → {SORTIE}")

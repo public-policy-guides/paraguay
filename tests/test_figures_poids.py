@@ -602,3 +602,20 @@ def test_deciles():
     for e, ans in (("t4", range(2016, 2023)), ("anual", range(2022, 2025))):
         for a in ans:  # somme des dix parts = 100 à l'arrondi
             assert abs(sum(s[f"decil_{k}_part_{e}.Total"][a] for k in range(1, 11)) - 100) < 0.05
+
+
+def test_transferts_quintiles():
+    """Structure des revenus par quintile (deux éditions INE, ancienne pondération) : chiffres de la prose figés."""
+    s = fp.lire_series(RACINE / fp.CSV_INEGALITES)
+    r = lambda src, e, q, a: round(s[f"ingreso_{src}_{e}.{q}"][a], 1)
+    assert (r("adulto_mayor", "t4", "Q1", 2016), r("adulto_mayor", "t4", "Q1", 2022)) == (2.5, 5.6)
+    assert [r("adulto_mayor", "anual", "Q1", a) for a in (2022, 2023, 2024)] == [6.3, 7.3, 6.6]
+    assert (r("tekopora", "t4", "Q1", 2016), r("tekopora", "t4", "Q1", 2022)) == (4.6, 2.7)
+    assert (r("tekopora", "anual", "Q1", 2022), r("tekopora", "anual", "Q1", 2024)) == (2.5, 2.0)
+    j5 = [r("jubilacion", "t4", "Q5", a) for a in range(2016, 2023)]
+    assert (min(j5), max(j5)) == (5.0, 6.9)
+    j5a = [r("jubilacion", "anual", "Q5", a) for a in (2022, 2023, 2024)]
+    assert (min(j5a), max(j5a)) == (7.5, 8.4)
+    j1 = list(s["ingreso_jubilacion_t4.Q1"].values()) + list(s["ingreso_jubilacion_anual.Q1"].values())
+    assert sorted(s["ingreso_jubilacion_t4.Q1"]) == [2019, 2020, 2021, 2022] and max(j1) < 1  # 2016-2018 masqués
+    assert r("pytyvo", "t4", "Q1", 2020) == 4.3

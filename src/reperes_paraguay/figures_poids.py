@@ -843,6 +843,36 @@ FIGURES.append(Figure(
     trace="grille",
 ))
 
+# Poids des transferts et des pensions dans le revenu des quintiles extrêmes (structure des revenus par source), deux
+# éditions à l'ancienne pondération, non raccordées ; Q1 = 20 % le plus pauvre, Q5 = 20 % le plus riche.
+_ED = (("t4", "Fourth quarter, 2016-2022", "Cuarto trimestre, 2016-2022"),
+       ("anual", "Annual, 2022-2024", "Anual, 2022-2024"))
+_PANNEAUX_Q = (("adulto_mayor", "Q1", "Pension for older persons, poorest fifth", "Pensión adultos mayores, quintil más pobre"),
+               ("tekopora", "Q1", "Tekoporã, poorest fifth", "Tekoporã, quintil más pobre"),
+               ("jubilacion", "Q5", "Retirement and other pensions, richest fifth", "Jubilaciones y pensiones, quintil más rico"),
+               ("jubilacion", "Q1", "Retirement and other pensions, poorest fifth", "Jubilaciones y pensiones, quintil más pobre"))
+FIGURES.append(Figure(
+    slug="pauvrete-transferts-quintiles", volume="cadre", csv=CSV_INEGALITES, prefixe="",
+    titre={"en": "Share of the pension for older persons, Tekoporã and retirement pensions in the income of the poorest and richest fifths of households, Paraguay, 2016-2024: two INE editions on the earlier weighting, not joined (% of household income)",
+           "es": "Participación de la pensión de adultos mayores, Tekoporã y las jubilaciones en el ingreso de los quintiles más pobre y más rico de hogares, Paraguay, 2016-2024: dos ediciones del INE con la ponderación anterior, no empalmadas (% del ingreso de los hogares)"},
+    colonnes=[Colonne(f"ingreso_{src}_{e}.{q}", {"en": f"{ten}, {een.lower()} (%)", "es": f"{tes}, {ees.lower()} (%)"}, 1)
+              for src, q, ten, tes in _PANNEAUX_Q for e, een, ees in _ED],
+    donnees=[Colonne(f"ingreso_{src}_{e}.{q}", {"en": f"{nen}, {qen}, {een.lower()} (%)", "es": f"{nes}, {qes}, {ees.lower()} (%)"}, 1)
+             for src, nen, nes in (("adulto_mayor", "Pension for older persons", "Pensión adultos mayores"),
+                                   ("tekopora", "Tekoporã", "Tekoporã"))
+             for q, qen, qes in (("Q2", "second fifth", "segundo quintil"), ("Total", "all households", "total"))
+             for e, een, ees in _ED],
+    panneaux=tuple(({"en": ten, "es": tes}, tuple(f"ingreso_{src}_{e}.{q}" for e, _a, _b in _ED))
+                   for src, q, ten, tes in _PANNEAUX_Q),
+    etiquettes={"en": {f"ingreso_{src}_{e}.{q}": een for src, q, _t, _u in _PANNEAUX_Q for e, een, _x in _ED},
+                "es": {f"ingreso_{src}_{e}.{q}": ees for src, q, _t, _u in _PANNEAUX_Q for e, _x, ees in _ED}},
+    source={"en": "Instituto Nacional de Estadística (INE), tables “Estructura de los ingresos familiares mensuales por quintiles de ingreso per cápita mensual, según año de la encuesta y fuente de ingreso”, 2016-2022 (edition archived in April 2023) and 2022-2024 (edition archived in April 2025) [@ine-quintiles-estructura-2016-2022; @ine-quintiles-estructura-2022-2024].",
+            "es": "Instituto Nacional de Estadística (INE), cuadros «Estructura de los ingresos familiares mensuales por quintiles de ingreso per cápita mensual, según año de la encuesta y fuente de ingreso», 2016-2022 (edición archivada en abril de 2023) y 2022-2024 (edición archivada en abril de 2025) [@ine-quintiles-estructura-2016-2022; @ine-quintiles-estructura-2022-2024]."},
+    note={"en": "household-survey family (INE). Households ranked by fifths (quintiles) of per capita monthly income; share of each source in the income of the households of the fifth, as published. Grey: fourth quarter of each year, EPH 2016 and EPHC 2017-2022 (“serie comparable”). Blue: annual EPHC 2022-2024, edition published before the 2025 revision. The two editions rest on weights prior to the 2025 revision and are not joined. “Retirement and other pensions” is the survey's income from “jubilación o pensión”; the pension for older persons and Tekoporã are the State's cash transfers. Gaps: cells the INE masks as based on fewer than 30 sample cases. Excludes Boquerón and Alto Paraguay and live-in domestic workers; the annual edition also excludes indigenous communities and collective dwellings. Second fifth and all households in the Data tab.",
+          "es": "familia de las encuestas de hogares (INE). Hogares clasificados por quintiles de ingreso per cápita mensual; participación de cada fuente en el ingreso de los hogares del quintil, tal como se publica. Gris: cuarto trimestre de cada año, EPH 2016 y EPHC 2017-2022 («serie comparable»). Azul: EPHC anual 2022-2024, edición publicada antes de la revisión 2025. Las dos ediciones descansan en factores anteriores a la revisión 2025 y no se empalman. «Jubilaciones y pensiones» es el ingreso por «jubilación o pensión» de la encuesta; la pensión de adultos mayores y Tekoporã son transferencias monetarias del Estado. Huecos: celdas que el INE oculta por basarse en menos de 30 casos muestrales. Excluye Boquerón y Alto Paraguay y el trabajo doméstico sin retiro; la edición anual excluye además las comunidades indígenas y las viviendas colectivas. Segundo quintil y total en la pestaña Datos."},
+    trace="grille", ymax=10,
+))
+
 # Informalité 2012-2022 par groupe (« serie comparable », 4e trimestre, pondération antérieure) : petits multiples,
 # un groupe de classes par panneau ; pauvreté 2017-2022 seulement.
 _A = "ephc.informalidad_no_agro_t4_2012"
