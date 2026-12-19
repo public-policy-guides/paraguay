@@ -561,6 +561,16 @@
   - [ ] Socle / éditorial : `figures_riches` (22, non bloquant) signale toutes les figures de `figures_poids.py`
         (onglets « Chart/Data » sans les onglets riches du socle) ; migrer vers `socle.quarto.figure_serie` ou
         faire reconnaître ce bloc par le contrôle (session socle).
+- [ ] (31e session, 2026-12-19 soir) Fait et poussé : conversions de tableaux (cliquet 32 → 8) ; Caja Fiscal : projection
+      en population ouverte 2027-2031 (USD 796 M/an, fonds civil épuisé en 2027, réforme USD 306 M ; rapport actuariel
+      pp. 7-8, 89, 115) et décompte en « aportes » (232 631, p. 22) vs BESS (222 688) dans _macro ; seuil IRP en SML
+      2020-2026 (relevé BCP) dans _irp ; Ley 7609/2025 art. 157 (plancher 40 % du SML, retraités de l'Administración
+      Pública) dans tbl-sml-unite et _caja_fiscal ; dépense sociale 0,1 % → 1,6 % du PIB (IFP 2026 p. 90) à l'index
+      prestations. Correction : BESS cuadro 69 = p. 123.
+      RESTE : (a) l'art. 157 figure-t-il dans les lois de budget 2016-2025 ? (corpus : seule la Ley 7609) ; règlement ;
+      (b) décrets du SML 2021-2024 à citer sur la Gaceta (le seuil IRP en SML s'appuie sur le relevé BCP) ; (c) Gaceta
+      toujours injoignable (000 à 19 h le 2026-12-19) ; (d) série IRP DNIT avant 2022 : les IFP-PGN 2019-2023 n'ont pas
+      de Tabla 2 comparable (projections, % du PIB à 0,01) — piste close sauf autre pièce.
 - [ ] (30e session, 2026-12-19) Contrôle `tableaux` (cliquet `tableaux-bruts.lock.yml`) devenu bloquant avec le socle
       f65bcb3 (reclassement 099056e) : 8 dépassements. Traités sans relever le cliquet : `.tableau-prose` pour les
       tableaux de calcul (tbl-pauvrete-lignes-ipc, tbl-sml-ipc-juin, tbl-irp-seuil-reel, en + es) ; `.controle-source`
