@@ -450,7 +450,8 @@ def test_inegalites():
     import re
 
     with open(RACINE / "data/series/inegalites.csv", encoding="utf-8") as f:
-        r = list(csv.DictReader(l for l in f if not l.startswith("#")))
+        r = [x for x in csv.DictReader(l for l in f if not l.startswith("#"))
+             if x["source"] == "ine-diptico-desigualdad-2022-2025"]  # série 1997/98-2022 : test_inegalites_longue_periode
     v = {(*x["serie"].split(".", 1)[::-1], int(x["annee"])): float(x["valeur"]) for x in r}
     v = {(champ, a, ind): val for (champ, ind, a), val in v.items()}
     assert len(v) == len(r) == 304
@@ -551,3 +552,16 @@ def test_pauvrete_longue_periode():
     for langue in ("en", "es"):
         texte = (RACINE / f"site/{langue}/cadre/_pauvrete.qmd").read_text(encoding="utf-8")
         assert "{{< include _gen/pauvrete-longue.md >}}" in texte and "INE-POBREZA-SERIE-RETRO close" in texte
+
+
+def test_inegalites_longue_periode():
+    """Série INE 1997/98-2022 (ancienne pondération, T4) : relais MEF (Gini 0,573 en 2002, 0,431 en 2021) et prose."""
+    s = fp.lire_series(RACINE / fp.CSV_INEGALITES)
+    g = s["gini_1997.Total"]
+    assert len(g) == 24 and round(g[2002], 3) == 0.573 and round(g[2021], 3) == 0.431 and max(g.values()) == g[2002]
+    assert round(g[2022], 3) == 0.453 and s["gini.Total"][2022] == 0.445  # 2022 : deux séries non raccordées
+    p = s["p90_p10_1997.Total"]
+    assert round(p[1997], 1) == 15.3 and round(p[2021], 1) == 6.8
+    for langue in ("en", "es"):
+        texte = (RACINE / f"site/{langue}/cadre/_pauvrete.qmd").read_text(encoding="utf-8")
+        assert "{{< include _gen/pauvrete-gini-longue.md >}}" in texte

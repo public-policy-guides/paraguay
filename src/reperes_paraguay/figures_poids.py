@@ -793,6 +793,31 @@ FIGURES.append(Figure(
                 "es": {"Total": "Total país", "Urbana": "Urbana", "Rural": "Rural"}},
 ))
 
+FIGURES.append(Figure(
+    slug="pauvrete-gini-longue", volume="cadre", csv=CSV_INEGALITES, prefixe="",
+    titre={"en": "Gini index of household income per capita, Paraguay, 1997-2025: two INE series, not joined",
+           "es": "Índice de Gini del ingreso per cápita del hogar, Paraguay, 1997-2025: dos series del INE, no empalmadas"},
+    colonnes=[
+        Colonne("gini_1997.Total", {"en": "Earlier weighting, fourth quarter, 1997/98-2022", "es": "Ponderación anterior, cuarto trimestre, 1997/98-2022"}, 3),
+        Colonne("gini.Total", {"en": "2025 weighting, annual, 2022-2025", "es": "Ponderación 2025, anual, 2022-2025"}, 3),
+    ],
+    donnees=[
+        Colonne("gini_1997.Urbana", {"en": "Gini, urban, earlier weighting", "es": "Gini, urbana, ponderación anterior"}, 3),
+        Colonne("gini_1997.Rural", {"en": "Gini, rural, earlier weighting", "es": "Gini, rural, ponderación anterior"}, 3),
+        Colonne("gini_topcoding_1997.Total", {"en": "Gini top-coded, country, earlier weighting", "es": "Gini top-coding, total país, ponderación anterior"}, 3),
+        Colonne("dlm_1997.Total", {"en": "Mean log deviation, country, earlier weighting", "es": "Desviación logarítmica media, total país, ponderación anterior"}, 3),
+        Colonne("p90_p10_1997.Total", {"en": "P90/P10 ratio, country, earlier weighting", "es": "Razón P90/P10, total país, ponderación anterior"}, 2),
+    ],
+    source={"en": "Instituto Nacional de Estadística (INE), file “Indicadores de desigualdad de ingresos por área de residencia, según año de la encuesta. Periodo 1997/98-2022” [@ine-desigualdad-1997-2022-ponderacion-anterior]; *Desigualdad de ingresos 2022-2025* (díptico) [@ine-diptico-desigualdad-2022-2025].",
+            "es": "Instituto Nacional de Estadística (INE), archivo «Indicadores de desigualdad de ingresos por área de residencia, según año de la encuesta. Periodo 1997/98-2022» [@ine-desigualdad-1997-2022-ponderacion-anterior]; *Desigualdad de ingresos 2022-2025* (díptico) [@ine-diptico-desigualdad-2022-2025]."},
+    note={"en": "household-survey family (INE). Grey: the series published in 2023 on the earlier weighting (“Cuarto trimestre. Serie comparable”; EPH 1997/98-2016, EPHC 2017-2022); the 1997/98 and 2000/01 surveys are placed at 1997 and 2000. Blue: the annual series on the weights revised in 2025 (@fig-pauvrete-inegalites). The two series are not joined: for 2022, the first gives 0.453, the second 0.445. Excluding Boquerón and Alto Paraguay. Values of the file rounded here to three decimals (P90/P10: two); other indicators of the earlier series in the Data tab.",
+          "es": "familia de las encuestas de hogares (INE). Gris: la serie publicada en 2023 con la ponderación anterior («Cuarto trimestre. Serie comparable»; EPH 1997/98-2016, EPHC 2017-2022); las encuestas 1997/98 y 2000/01 se sitúan en 1997 y 2000. Azul: la serie anual con los factores revisados en 2025 (@fig-pauvrete-inegalites). Las dos series no se empalman: para 2022, la primera da 0,453 y la segunda 0,445. Excluidos Boquerón y Alto Paraguay. Valores del archivo redondeados aquí a tres decimales (P90/P10: dos); otros indicadores de la serie anterior en la pestaña de datos."},
+    trace="lignes",
+    etiquettes={"en": {"gini_1997.Total": "Earlier weighting (published 2023)", "gini.Total": "2025 weighting, 2022-2025", "y": "Gini index"},
+                "es": {"gini_1997.Total": "Ponderación anterior (publicada en 2023)", "gini.Total": "Ponderación 2025, 2022-2025", "y": "Índice de Gini"}},
+))
+
+
 def _annees(fig: Figure, series) -> list[int]:
     return sorted({a for c in fig.colonnes for a in series[c.serie]})
 
@@ -859,6 +884,8 @@ def graphique(fig: Figure, series, langue: str):
             ax.plot(xs, [s[a] * c.facteur for a in xs], style, marker=marque, color=couleur,
                     label=fig.etiquettes[langue].get(c.serie, c.titre[langue]))
         ax.set_ylim(bottom=0)
+        if max(v * c.facteur for c in fig.colonnes for v in series[c.serie].values()) < 2:  # indices (Gini…)
+            sep = (lambda v, _p: nombre(v, langue, 1))
         ax.set_ylabel(fig.etiquettes[langue]["y"])
         ax.legend(frameon=False, fontsize=9)
     elif fig.trace == "trimestres":
@@ -988,3 +1015,4 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

@@ -5,7 +5,7 @@ La copie du díptico est TRONQUÉE (Common Crawl a coupé le PDF à 5 Mio sur 7 
 on rejoue les opérateurs de texte (Tm, Td, cm) et l'on regroupe les caractères par coordonnées. Valeurs LUES, jamais
 calculées. Écrit ``data/series/inegalites.csv``. Le corpus est ``$PY_CORPUS``.
 
-    PYTHONPATH=src uv run python -m reperes_paraguay.releve_inegalites
+    PYTHONPATH=src uv run --with xlrd python -m reperes_paraguay.releve_inegalites
 """
 
 from __future__ import annotations
@@ -20,6 +20,8 @@ CORPUS = Path(os.environ.get("PY_CORPUS", Path.home() / "data/policy-guides-sour
 PDF = CORPUS / "ephc-annuelle/doc/Diptico_desigualdad_ingresos_2022-2025_INE.pdf"
 OBJET = 2
 SORTIE = Path("data/series/inegalites.csv")
+XLS_ANCIEN = CORPUS / "ine/ingresos/desigualdad-1997-2022.xls"
+SOURCE_ANCIEN = "ine-desigualdad-1997-2022-ponderacion-anterior"
 INDICATEURS = ("gini", "gini_topcoding", "dlm", "p90_p10")
 AIRES = ("Total", "Urbana", "Rural")
 DEPARTEMENTS = ("Asunción", "Concepción", "San Pedro", "Cordillera", "Guairá", "Caaguazú", "Caazapá", "Itapúa",
@@ -36,6 +38,10 @@ ENTETE = """\
 #   et « … por año, según departamento ». gini = coeficiente de Gini ; gini_topcoding = Gini « top-coding
 #   (suavizado) » ; dlm = desviación logarítmica media ; p90_p10 = razón P90/P10. serie = <indicateur>.<champ>,
 #   champ = Total, Urbana, Rural ou le département.
+# ine-desigualdad-1997-2022-ponderacion-anterior : xls « Indicadores de desigualdad de ingresos por área de residencia,
+#   según año de la encuesta. Periodo 1997/98-2022 » (EPH 1997/98-2016, EPHC 2017-2022, « Cuarto trimestre. Serie
+#   comparable »), pondération ANTÉRIEURE à la révision 2025 ; séries <indicateur>_1997.<champ>, cellules arrondies à
+#   4 décimales ; 1997/98 noté 1997, 2000/01 noté 2000. Non raccordées aux séries 2022-2025.
 serie,annee,valeur,unite,source,localisation
 """
 
@@ -167,15 +173,33 @@ def releve(gl=None) -> list[dict]:
     return rows
 
 
-def ecrire(rows, sortie: Path = SORTIE) -> None:
+def releve_ancien(xls: Path = XLS_ANCIEN) -> list[str]:
+    """Série 1997/98-2022 à l'ancienne pondération : une ligne par année, 4 indicateurs × (Total, Urbana, Rural)."""
+    import xlrd
+
+    ws = xlrd.open_workbook(str(xls)).sheet_by_index(0)
+    out = []
+    for i in range(ws.nrows):
+        r = [c for c in ws.row_values(i) if c != ""]
+        if len(r) == 13 and (isinstance(r[0], float) or str(r[0]).startswith(("1997/", "2000/"))):
+            annee = int(str(r[0])[:4]) if isinstance(r[0], str) else int(r[0])
+            for k, v in enumerate(r[1:]):
+                ind, champ = INDICATEURS[k % 4], AIRES[k // 4]
+                out.append(f"{ind}_1997.{champ},{annee},{v:.4f},indice,{SOURCE_ANCIEN},xls 1997/98-2022 fila {r[0]}\n")
+    assert len(out) == 24 * 12, len(out)
+    return out
+
+
+def ecrire(rows, sortie: Path = SORTIE, ancien: list[str] | None = None) -> None:
     with sortie.open("w", encoding="utf-8") as f:
         f.write(ENTETE)
         for r in rows:
             f.write(f"{r['indicateur']}.{r['champ']},{r['annee']},{r['valeur'].replace(',', '.')},indice,"
                     f"ine-diptico-desigualdad-2022-2025,{r['loc']}\n")
+        f.writelines(ancien or [])
 
 
 if __name__ == "__main__":
     r = releve()
-    ecrire(r)
+    ecrire(r, ancien=releve_ancien())
     print(f"{len(r)} valeurs → {SORTIE}")

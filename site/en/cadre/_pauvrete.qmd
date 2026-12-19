@@ -207,7 +207,11 @@ Note: household-survey family (INE). Boquerón and Alto Paraguay are not covered
 
 :::
 
-Over a longer period, the only values read here are on the earlier weighting, relayed by the MEF: the Gini index fell from 0.573 in 2002 to 0.431 in 2021, and the MEF notes that it “se estanca entre el 2020-2021” [@mef-dee-pobreza-2021]. The equality between the value of 2021 (0.431, earlier weighting) and that of 2025 (0.431, revised weighting) is fortuitous: the two values do not rest on the same weights, and they do not show that inequality was stable between those years.
+Over a longer period, the INE published in 2023 the same four indicators for 1997/98 to 2022, on the earlier weighting and from the fourth quarter of each year (“Cuarto trimestre. Serie comparable”) [@ine-desigualdad-1997-2022-ponderacion-anterior]. On that series, the Gini index peaked at 0.573 in 2002 and fell to 0.431 in 2021, the values that the MEF relays, noting that it “se estanca entre el 2020-2021” [@mef-dee-pobreza-2021]; the P90/P10 ratio fell from 15.3 in 1997/98 to 6.8 in 2021 (@fig-pauvrete-gini-longue). For 2022, the year common to both series, the earlier series gives a Gini index of 0.453 and the revised annual series 0.445: the two are not joined.
+
+{{< include _gen/pauvrete-gini-longue.md >}}
+
+The equality between the value of 2021 (0.431, earlier weighting) and that of 2025 (0.431, revised weighting) is fortuitous: the two values do not rest on the same weights, and they do not show that inequality was stable between those years.
 
 The World Bank also publishes a Gini index for Paraguay, but expressed in points and computed on an income concept harmonised across Latin American countries; it is not set alongside the INE's values, from which it may differ for the same year.
 

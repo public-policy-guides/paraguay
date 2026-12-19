@@ -2384,5 +2384,30 @@
    ]
   },
   "note": "Classeur xls (enregistré le 24-03-2022), copie Wayback 20220721021149 ; pondération antérieure à la révision 2025 ; sha256 9cbae506…"
+ },
+ {
+  "id": "ine-desigualdad-1997-2022-ponderacion-anterior",
+  "type": "dataset",
+  "title": "Indicadores de desigualdad de ingresos por área de residencia, según año de la encuesta. Periodo 1997/98-2022",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares 1997/98-2016, Encuesta Permanente de Hogares Continua 2017-2022 (cuarto trimestre, serie comparable)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/217/Ingresos_indicadores%20de%20desigualdad_py_EPH%201997-98_2022.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur xls, copie Wayback 20230705053604 ; pondération antérieure à la révision 2025 ; sha256 953a8c29…"
  }
 ]

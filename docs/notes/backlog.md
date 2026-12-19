@@ -578,7 +578,12 @@
       sec-pauvrete-ruptures réécrite ; clés ine-pobreza-revision2025-2008-2021, ine-pobreza-1997-2021-ponderacion-anterior ;
       test_pauvrete_longue_periode. RESTE de (a) : almuerzo 2025 appliqué ou non au recalcul ? annuel ou T4 pour
       2017-2021 ? écart 2,0-3,5 pts (0,8 en 2020) entre pondérations avant 2022 contre 0,5-0,7 après, non expliqué ;
-      les mêmes fichiers « Factor Revisión 2025 » existent-ils par département, brecha, severidad ? (index CDX)) ; (b) autres pièces INE de l'index : Pobreza_dpto 1997-2020, informalité par
+      fichiers « Factor Revisión 2025 » de pauvreté par département, brecha, severidad : AUCUN dans l'index CDX (seuls
+      les 2 fichiers 2008-2021 et des TIC)) ; inégalités : série INE 1997/98-2022 à l'ancienne pondération (T4) versée
+      (corpus/ine/ingresos/desigualdad-1997-2022.xls, PROVENANCE ; <ind>_1997.* dans inegalites.csv ;
+      fig-pauvrete-gini-longue ; clé ine-desigualdad-1997-2022-ponderacion-anterior ; test) — remplace le seul relais
+      MEF ; reste à voir dans l'index : Ingresos_coeficiente gini_dpto 1997-98_2022, desigualdad_dpto EPHC 2017,
+      2022-2023, quintiles/deciles 2016-2022 ; (b) autres pièces INE de l'index : Pobreza_dpto 1997-2020, informalité par
       catégorie/âge 2012-2022, ocupados informales según pobreza 2017-2022, Pobreza 60 y más 2016-2020 ; (c) minima
       d'heures du questionnaire (1 h / 7 h agricole / 15 h aide familial) à vérifier sur une édition INE ;
       (d) Tabla 10 IFP 2025 (actifs « líquidos » des caisses, IPS 4 626 Mm PYG) non reprise (pas les réserves).

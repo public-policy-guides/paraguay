@@ -207,7 +207,11 @@ Nota: familia de las encuestas de hogares (INE). Boquerón y Alto Paraguay no es
 
 :::
 
-En un periodo más largo, los únicos valores leídos aquí corresponden a la ponderación anterior y los difunde el MEF: el índice de Gini bajó de 0,573 en 2002 a 0,431 en 2021, y el MEF señala que «se estanca entre el 2020-2021» [@mef-dee-pobreza-2021]. La igualdad entre el valor de 2021 (0,431, ponderación anterior) y el de 2025 (0,431, ponderación revisada) es fortuita: ambos valores no se basan en los mismos factores de expansión, y no muestran que la desigualdad haya sido estable entre esos años.
+En un periodo más largo, el INE publicó en 2023 los mismos cuatro indicadores para 1997/98 a 2022, con la ponderación anterior y a partir del cuarto trimestre de cada año («Cuarto trimestre. Serie comparable») [@ine-desigualdad-1997-2022-ponderacion-anterior]. En esa serie, el índice de Gini alcanzó su máximo, 0,573, en 2002 y bajó a 0,431 en 2021, los valores que difunde el MEF, que señala que «se estanca entre el 2020-2021» [@mef-dee-pobreza-2021]; la razón P90/P10 bajó de 15,3 en 1997/98 a 6,8 en 2021 (@fig-pauvrete-gini-longue). Para 2022, año común a ambas series, la serie anterior da un índice de Gini de 0,453 y la serie anual revisada 0,445: ambas no se empalman.
+
+{{< include _gen/pauvrete-gini-longue.md >}}
+
+La igualdad entre el valor de 2021 (0,431, ponderación anterior) y el de 2025 (0,431, ponderación revisada) es fortuita: ambos valores no se basan en los mismos factores de expansión, y no muestran que la desigualdad haya sido estable entre esos años.
 
 El Banco Mundial publica también un índice de Gini para el Paraguay, pero expresado en puntos y calculado sobre un concepto de ingreso armonizado entre los países de América Latina; no se presenta junto a los valores del INE, de los que puede diferir para un mismo año.
 
