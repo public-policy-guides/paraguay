@@ -325,8 +325,17 @@ arts. 8-9]. Los jubilados pagan el 6 % de su jubilación para salud (@sec-ipsa-j
 afiliados voluntarios pagan el 13 % y los ex empleados que continúan aportando el 12,5 %
 (@sec-ipsa-voluntarios). Las tasas de los regímenes especiales — ANDE, docentes, reconocimiento de
 servicios anteriores — son las fijadas en 1992, tal como se enumeran en el registro replegado al
-final de esta sección; si fueron modificadas desde entonces no está establecido por los textos aquí
-identificados.
+final de esta sección, con dos cambios para los docentes. Los trabajadores de la ANDE aportan el 6 %
+de sus salarios y la ANDE el 12 % [@ley98_1992, art. 2 (art. 17 ll y m)]; no se ha encontrado
+ninguna modificación posterior de esas dos tasas. Los docentes aportan el 5,5 % de su remuneración
+al seguro de enfermedad y maternidad, y el Ministerio de Educación el 2,5 % por los de la enseñanza
+pública [@ley98_1992, art. 2 (art. 17 d y p)]. Desde julio de 2011, los docentes de instituciones
+educativas privadas aportan en cambio las tasas del régimen general, 9 % el trabajador y 14 % el
+empleador [@ley4370_2011, art. 5; @ley5555_2015, art. 1]. Desde marzo de 2026, los docentes del
+Magisterio Nacional, cuyas jubilaciones paga la Caja Fiscal, deben aportar el 5,5 % de su
+remuneración imponible o de su haber al seguro de salud del IPS; para los docentes universitarios
+es voluntario [@ley7633_2026, art. 16]. No se ha leído un texto consolidado del artículo 17, de modo
+que no puede descartarse una modificación hecha por otra ley.
 
 {{< include _gen/ipsa-etat-du-droit-etat-du-droit.md >}}
 
@@ -342,7 +351,7 @@ trabajadores independientes que no se han afiliado voluntariamente no se cuentan
 
 {{< include _gen/ipsa-etat-du-droit-registre.md >}}
 
-<!-- TODO (documentaliste) taux ANDE et enseignants postérieurs à 1992 (modifications non cherchées) -->
+<!-- Taux ANDE et enseignants : lot K (docs/notes/recherches-lot-k.md, Q1). TODO (documentaliste) texte consolidé de l'art. 17 du DL 1860/50 (digestolegislativo, HTTP 522 le 2026-12-19) ; Leyes 4290/2011, 4933/2013, 5407/2015, 5741/2016 non relues pour ll), m), d) ; ll)-m) face à la Caja ANDE (Ley 71/1968) -->
 
 <!-- TODO (documentaliste) annuaire statistique IPS : assurés cotisants, employeurs, masse salariale, par année -->
 
@@ -362,9 +371,16 @@ Capacitación Laboral (SINAFOCAL) [@ips-preguntas-respuestas-aporte-obrero-patro
 Las dos partes descansan en textos distintos. El 1 % tiene su fundamento legal en la Ley N°
 1652/2000, que creó el sistema nacional de formación y capacitación laboral y enumera entre sus
 recursos «el aporte patronal del 1 % (uno por ciento) sobre las remuneraciones pagadas a los
-trabajadores de las empresas privadas» [@ley1652_2000]. El texto que creó el 1,5 % para el
-Ministerio de Salud no está identificado aquí, como tampoco la fecha desde la cual se aplica el
-2,5 % en su conjunto. Su historia como recurso del IPS comienza con la reforma de 2024.
+trabajadores de las empresas privadas» [@ley1652_2000, art. 7 f)]. Ese 1 % se remonta a 1971, cuando la ley que creó el
+SNPP impuso a los empleadores privados un aporte del 1 % de su planilla, que se paga al IPS con los
+aportes sociales [@ley253_1971, arts. 28-29]. El 1,5 % para el Ministerio de Salud se compone de dos
+aportes más antiguos. En 1957 una ley aprobó un decreto-ley de diciembre de 1956 que elevó el aporte patronal del 10 %
+al 11 % de los salarios, destinando el 1 % adicional al Ministerio de Salud Pública y Bienestar Social
+[@ley446_1957, art. 1]. En 1973 otra ley añadió un 0,5 %, calculado sobre la cuota patronal y
+percibido por el IPS desde el 1 de abril de 1974, para la campaña de erradicación del paludismo,
+por cinco años [@ley432_1973, arts. 1-3]; las leyes de presupuesto siguen transfiriéndolo al
+ministerio para el SENEPA [@ley6469_2020, art. 76]. Ninguna ley creó el 2,5 % como un aporte único
+antes de 2024. Su historia como recurso del IPS comienza con la reforma de 2024.
 
 <!-- RECHERCHE ips-adicional-2-5-origen : fondement légal initial du 2,5 % et répartition entre bénéficiaires (voir docs/notes/cotisations-retraites-note.md, § 2.3 et § 9 n° 4) -->
 
@@ -386,7 +402,7 @@ gradualidad año por año.
 
 {{< include _gen/ipsa-adicional-registre.md >}}
 
-<!-- TODO (documentaliste) fondement légal du 1,5 % (SENEPA, MSPyBS) ; article exact de la Ley 1652/2000 pour le 1 % (art. 7 f ?) ; date de création du 2,5 % (piste Ley 430/73 art. 14 écartée : cet article vise l'aporte complementario de 5 %) -->
+<!-- 1 %, 1,5 % et 2,5 % : lot K (docs/notes/recherches-lot-k.md, Q2) ; Ley 1652/2000 art. 7 f). TODO (documentaliste) prorogations de la Ley 432/1973 après 1979 (non indexées à la BACN ; Digeste IPS injoignable) ; Decreto-Ley 103/1956 (Gaceta) -->
 
 <!-- TODO (documentaliste) lecture IPS ou MEF du calendrier (2029 d'après la loi ; « 2028 » dans la presse et MICROPAR, écart à signaler au modèle) -->
 
@@ -432,7 +448,8 @@ independientes, empleadores, personas que trabajan en el hogar y, hasta 2015, de
 domésticos [@ley4933_2013, art. 1].
 
 **Continuidad del seguro.** Un ex empleado que deja el régimen general puede seguir aportando a la
-caja de jubilaciones al 12,5 % del promedio de los últimos 36 salarios sobre los que aportó, una
+caja de jubilaciones, con miras a una jubilación extraordinaria a los 60 años con 1.250 semanas de
+aportes en total, al 12,5 % del promedio de los últimos 36 salarios sobre los que aportó, una
 base que nunca puede ser inferior al salario mínimo legal; cuando han transcurrido más de 24 meses
 desde que dejó de aportar, ese promedio se actualiza [@ley3404_2007, art. 1]. Desde la reforma de
 2024, la actualización sigue únicamente el índice de precios al consumidor [@ley7446_2024, art. 5].
@@ -453,7 +470,7 @@ a continuación los expone.
 
 {{< include _gen/ipsa-voluntarios-registre.md >}}
 
-<!-- TODO (documentaliste) nombre d'affiliés volontaires (IPS) ; Ley 3404 alinéa a) non lu -->
+<!-- TODO (documentaliste) nombre d'affiliés volontaires (IPS) ; Ley 3404 art. 1 a) lu (lot K) -->
 
 ## Recaudación {#sec-ipsa-rendement}
 

@@ -652,6 +652,20 @@
       ANDE : deux régimes en vigueur pour le même personnel — IPS (Ley 98 art. 6, rédaction Ley 7446 art. 4 : 42,5 %
       à 60 ans/750 semaines ; cotisations 6 %/12 %, Ley 98 art. 17 ll-m) et caisse de l'ANDE (Ley 6196/2019) ; renvoi
       ajouté dans l'index, articulation (cumul ? complément ?) NON établie : à chercher (Ley 71/1968, IPS).
+- [ ] (37e session, suite) Lot K (juriste, docs/notes/recherches-lot-k.md ; 11 copies BACN au corpus, registre) intégré,
+      recoupé sur les copies : _ips — taux ANDE 6 %/12 % (art. 17 ll-m, aucune modification trouvée), enseignants 5,5 %
+      + MEC 2,5 % (d, p), enseignants du privé 9 %/14 % depuis le 13-07-2011 (Ley 4370 art. 5, Ley 5555 art. 1), Magisterio
+      5,5 % santé IPS depuis 2026 (Ley 7633 art. 16) ; 2,5 % = 1 % SNPP (Ley 253/1971 arts. 28-29 ; Ley 1652 art. 7 f) + 1 %
+      MSPyBS (Ley 446/1957 approuvant le DL 103/1956) + 0,5 % paludisme (Ley 432/1973 arts. 1-3 ; PGN 2020 art. 76) ; Ley
+      3404 art. 1 a) (pension extraordinaire 60 ans/1 250 semaines) ; _irp — pensions contributives : Decreto 3184 Anexo
+      art. 10 (relais) définit « jubilación y pensión » (IPS et caisses) ; lecture « exonérées » = cabinets ; non tranché
+      au texte. 6 clés (×3), dont ley6469_2020 (PGN 2020, promulguée le 02-01-2020).
+      RESTE : texte consolidé de l'art. 17 DL 1860/50 (digestolegislativo, 522) ; prorogations de la Ley 432/1973 après 1979
+      (Digeste IPS, portal.ips.gov.py injoignable) ; DL 103/1956 (Gaceta) ; R.G. 69/2020 arts. 8-40 et Decreto 3184 (Gaceta
+      n° 253) ; nombre d'affiliés volontaires IPS ; Ley 1405/1999 (art. 30 Ley 1265/1987).
+      DÉCISION (petite) pour l'utilisateur : traitement IRP des pensions IPS — (A) garder « non établi » tant que le décret
+      officiel et la R.G. 69 ne sont pas lus (choisi) ; (B) écrire « exonérées selon l'administration » sur relais.
+      Recommandé A ; passer à B dès lecture d'une pièce DNIT/Gaceta.
 - [ ] (37e session, 2026-12-19 soir) Lot I (juriste, docs/notes/recherches-lot-i.md ; copies BACN 2102/2003, 3856/2009
       au corpus) intégré dans l'index Retraites (en + es), recoupé sur les fiches : Caja Municipal = Ley 122/1993 (titre
       cité par la Ley 2102/2003, qui ne modifie que les arts. 5, 17, 27 : affiliés, conseil) ; ferroviaires = Ley 238/1954

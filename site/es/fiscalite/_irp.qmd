@@ -203,7 +203,7 @@ El impuesto a pagar resulta de seis pasos.
    régimen especial al personal diplomático y militar en el exterior, gravado mediante un pago único y
    definitivo sobre una base presunta [@decreto3184_2019, Anexo arts. 63-64].
 
-<!-- TODO (documentaliste) : R.G. 69/2020 — désignation éventuelle d'agents de retenue sur salaires ; ne rien affirmer sur la pratique avant lecture. -->
+<!-- TODO (documentaliste) : R.G. 69/2020 — désignation éventuelle d'agents de retenue sur salaires ; ne rien affirmer sur la pratique avant lecture. Lot K : arts. 1-7 lus sur relais, aucune retenue générale sur salaires ; cartilla DNIT IRP-RSP (relais) : aucun employeur général parmi les agents ; arts. 8-40 non lus. -->
 
 ::: {.callout-note title="Fórmula: el impuesto sobre las rentas de servicios personales"}
 
@@ -377,10 +377,17 @@ remuneraciones de los diplomáticos extranjeros, sujetas a reciprocidad; los pre
 inferiores a G 500.000; las becas en el exterior; y las ventas de bienes muebles hasta un acumulado
 de G 20.000.000 al año [@ley6380_2019, art. 56].
 
-La ley no nombra las jubilaciones contributivas, como las que paga el instituto de previsión social;
-su tratamiento no está establecido por los textos aquí identificados.
+La ley no nombra las jubilaciones contributivas, como las que paga el instituto de previsión social,
+ni cuenta las jubilaciones entre las rentas de servicios personales [@ley6380_2019, arts. 56 n° 8 y
+62]. El decreto reglamentario define «jubilación y pensión» como las retribuciones que, en tales
+conceptos, otorgan el IPS, las cajas ferroviaria, de la ANDE y municipal, las cajas de las entidades
+binacionales Itaipú y Yacyretá, el fondo del Poder Legislativo, otras cajas creadas por ley y las
+cajas privadas voluntarias [@decreto3184_2019, Anexo art. 10]. Asesores tributarios leen esa
+definición como una extensión de la exoneración a esas jubilaciones contributivas, pero la ley misma
+solo exonera las jubilaciones graciables o no contributivas, y el texto oficial del decreto no se ha
+abierto aquí; su tratamiento no queda, por tanto, establecido aquí.
 
-<!-- TODO (documentaliste) : régime des retraites contributives (IPS) — lire la R.G. 69/2020 et le Decreto 3184 Anexo art. 10. -->
+<!-- Lot K (docs/notes/recherches-lot-k.md, Q4) : Decreto 3184 Anexo art. 10 lu sur relais (impuestospy) ; lecture « exonérées » = cabinet RSA (V-secondaire). TODO (documentaliste) Gaceta n° 253 (Decreto 3184) et R.G. 69/2020 arts. 8-40 (DNIT, injoignable le 2026-12-19) -->
 
 El número de personas alcanzadas por el IRP no se mide en esta edición: no se publica aquí ninguna
 serie primaria de contribuyentes o de declaraciones.

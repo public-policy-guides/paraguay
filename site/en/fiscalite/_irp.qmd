@@ -60,7 +60,7 @@ The tax due results from six steps.
 5. **Schedule.** Net income is taxed at 8 % up to G 50,000,000, 9 % on the slice from G 50,000,001 to G 150,000,000 and 10 % above (@tbl-irp-bareme) [@ley6380_2019, art. 69].
 6. **Return and payment.** The tax year is the calendar year; income counts when received, expenditure when actually made [@ley6380_2019, art. 52]. The return is filed and the tax paid in the third month after the end of the year [@decreto3184_2019, Anexo art. 61]. The law does not organise a general withholding on wages: it allows the tax administration to designate withholding agents [@ley6380_2019, art. 54]. A special regime applies to diplomatic and military personnel abroad, taxed by a single and final withholding on a presumed base [@decreto3184_2019, Anexo arts. 63-64].
 
-<!-- TODO (documentaliste) : R.G. 69/2020 — désignation éventuelle d'agents de retenue sur salaires ; ne rien affirmer sur la pratique avant lecture. -->
+<!-- TODO (documentaliste) : R.G. 69/2020 — désignation éventuelle d'agents de retenue sur salaires ; ne rien affirmer sur la pratique avant lecture. Lot K : arts. 1-7 lus sur relais, aucune retenue générale sur salaires ; cartilla DNIT IRP-RSP (relais) : aucun employeur général parmi les agents ; arts. 8-40 non lus. -->
 
 ::: {.callout-note title="Formula: the tax on personal-service income"}
 
@@ -147,9 +147,9 @@ Source: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*,
 
 The main exemptions, common to both categories, are set out in article 56 of Ley 6380/2019. They cover the *aguinaldo* [@ley6380_2019, art. 56 n° 5]; severance pay up to the legal minimum, the excess, voluntary-retirement payments and the benefits of collective agreements remaining taxable [@ley6380_2019, art. 56 n° 6; @decreto3184_2019, Anexo art. 9; @decreto7047_2022, art. 1]; retirement and other pensions that are "graciables o no contributivas" [@ley6380_2019, art. 56 n° 8]; interest paid by banks and by savings cooperatives [@ley6380_2019, art. 56 n° 12]; interest on public debt issued by the Treasury or by municipalities; the proceeds of regulated stock-market products; gains on expropriation; exchange-rate differences; the pay of foreign diplomats, subject to reciprocity; lottery prizes below G 500,000; scholarships abroad; and sales of movable goods up to a cumulative G 20,000,000 a year [@ley6380_2019, art. 56].
 
-The law does not name contributory retirement pensions, such as those paid by the social-security institute; their treatment is not established by the texts identified here.
+The law does not name contributory retirement pensions, such as those paid by the social-security institute, and does not list pensions among the income from personal services either [@ley6380_2019, arts. 56 n° 8 and 62]. The regulating decree defines "jubilación y pensión" as the benefits paid, under those names, by the IPS, the railway, ANDE and municipal funds, the funds of the binational entities Itaipú and Yacyretá, the fund of Congress, other funds created by law and private voluntary funds [@decreto3184_2019, Anexo art. 10]. Tax advisers read that definition as extending the exemption to these contributory pensions, but the law itself exempts only ex gratia and non-contributory pensions, and the official text of the decree has not been opened here; their treatment is therefore not settled here.
 
-<!-- TODO (documentaliste) : régime des retraites contributives (IPS) — lire la R.G. 69/2020 et le Decreto 3184 Anexo art. 10. -->
+<!-- Lot K (docs/notes/recherches-lot-k.md, Q4) : Decreto 3184 Anexo art. 10 lu sur relais (impuestospy) ; lecture « exonérées » = cabinet RSA (V-secondaire). TODO (documentaliste) Gaceta n° 253 (Decreto 3184) et R.G. 69/2020 arts. 8-40 (DNIT, injoignable le 2026-12-19) -->
 
 The number of persons liable to the IRP is not measured in this edition: no primary series of taxpayers or returns is published here.
 

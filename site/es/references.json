@@ -3139,5 +3139,119 @@
   "language": "es",
   "URL": "https://www.bacn.gov.py/leyes-paraguayas/1487/x",
   "note": "Promulgación 09-10-2009, publicación 21-10-2009 (BACN). Art. 4 a): períodos sucesivos y no simultáneos; en caso de simultaneidad, división equitativa entre cajas. Art. 5: por acumulación no podrá accederse a más de un beneficio. Texto leído en BACN (lote I)."
+ },
+ {
+  "id": "ley4370_2011",
+  "type": "legislation",
+  "title": "Ley N° 4370 Que establece el seguro social para docentes dependientes de instituciones educativas privadas",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "4370",
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     7,
+     13
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/3727/x",
+  "note": "Promulgación y publicación 13-07-2011 (BACN). Art. 5: aporte del trabajador 9 %, del empleador 14 %. Texto leído en BACN (lote K)."
+ },
+ {
+  "id": "ley5555_2015",
+  "type": "legislation",
+  "title": "Ley N° 5555 Que modifica la Ley N° 4370/11 «Que establece el seguro social para docentes dependientes de instituciones educativas privadas»",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "5555",
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     12,
+     27
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/4533/x",
+  "note": "Promulgación 27-12-2015, publicación 30-12-2015 (BACN). Art. 1: nuevo art. 5 de la Ley 4370 (9 % y 14 %). Texto leído en BACN (lote K)."
+ },
+ {
+  "id": "ley253_1971",
+  "type": "legislation",
+  "title": "Ley N° 253 Que crea el Servicio Nacional de Promoción Profesional",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "253",
+  "issued": {
+   "date-parts": [
+    [
+     1971,
+     7,
+     2
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/2379/x",
+  "note": "Promulgación y publicación 02-07-1971 (BACN). Art. 28: aporte de los empleadores privados del 1 % de sueldos y salarios; art. 29: se deposita en el IPS. Texto leído en BACN (lote K)."
+ },
+ {
+  "id": "ley446_1957",
+  "type": "legislation",
+  "title": "Ley N° 446 Que aprueba el Decreto-Ley N° 103 del 13 de diciembre de 1956",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "446",
+  "issued": {
+   "date-parts": [
+    [
+     1957,
+     8,
+     12
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/2629/x",
+  "note": "Promulgación 12-08-1957 (BACN; publicación no indicada). Art. 1 (del Decreto-Ley): cuota patronal del 10 % al 11 %, el 1 % destinado al Ministerio de Salud Pública y Bienestar Social. Texto leído en BACN (lote K)."
+ },
+ {
+  "id": "ley432_1973",
+  "type": "legislation",
+  "title": "Ley N° 432 Que establece un aporte patronal del medio por ciento (0,50 %) al Instituto de Previsión Social, destinado a sufragar gastos de la campaña de erradicación del paludismo",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "432",
+  "issued": {
+   "date-parts": [
+    [
+     1973,
+     12,
+     28
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/2630/x",
+  "note": "Promulgación 28-12-1973 (BACN). Art. 1: 0,50 % calculado sobre la cuota patronal desde el 1-04-1974; art. 2: el IPS agente recaudador, transferencia al MSPyBS; art. 3: del 1-04-1974 al 31-03-1979. Prórrogas no indexadas en BACN. Texto leído en BACN (lote K)."
+ },
+ {
+  "id": "ley6469_2020",
+  "type": "legislation",
+  "title": "Ley N° 6469 Que aprueba el Presupuesto General de la Nación para el ejercicio fiscal 2020",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "6469",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     1,
+     2
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/9115/x",
+  "note": "Promulgación 02-01-2020, publicación 06-01-2020 (BACN). Art. 76: el IPS transfiere el 0,50 % del aporte patronal al MSPyBS para el SENEPA. Texto leído en BACN (lote K)."
  }
 ]

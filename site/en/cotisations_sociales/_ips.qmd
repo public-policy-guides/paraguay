@@ -119,7 +119,7 @@ Between 1992 and 2024, the IPS also opened its pension fund to two new publics, 
 
 ## IPS contributions on 1 January 2026 {#sec-ipsa-etat-du-droit}
 
-On 1 January 2026, the general scheme of the IPS is financed by the rates of 1992: 9 % of the wage paid by the employee and 14 % by the employer [@ley98_1992, art. 2], to which the employer adds the additional 2.5 % [@ley7446_2024, art. 7]. In 2026, the second financial year of the phase-in, the IPS keeps 1 point of that 2.5 % and transfers the remaining 1.5 points to the two ministries; the sickness and maternity fund receives 10.5 % of the wage [@ley7446_2024, arts. 8-9]. Pensioners pay 6 % of their pension for health (@sec-ipsa-jubilados); voluntary affiliates pay 13 % and former employees who continue to contribute 12.5 % (@sec-ipsa-voluntarios). The rates of the special schemes — ANDE, teachers, buy-back of past service — are those set in 1992, as listed in the folded register at the end of this section; whether they were amended since is not established by the texts identified here.
+On 1 January 2026, the general scheme of the IPS is financed by the rates of 1992: 9 % of the wage paid by the employee and 14 % by the employer [@ley98_1992, art. 2], to which the employer adds the additional 2.5 % [@ley7446_2024, art. 7]. In 2026, the second financial year of the phase-in, the IPS keeps 1 point of that 2.5 % and transfers the remaining 1.5 points to the two ministries; the sickness and maternity fund receives 10.5 % of the wage [@ley7446_2024, arts. 8-9]. Pensioners pay 6 % of their pension for health (@sec-ipsa-jubilados); voluntary affiliates pay 13 % and former employees who continue to contribute 12.5 % (@sec-ipsa-voluntarios). The rates of the special schemes — ANDE, teachers, buy-back of past service — are those set in 1992, as listed in the folded register at the end of this section, with two changes for teachers. ANDE workers pay 6 % of their salaries and ANDE 12 % [@ley98_1992, art. 2 (art. 17 ll and m)]; no later change to these two rates has been found. Teachers pay 5.5 % of their pay to the sickness and maternity insurance, and the Ministry of Education 2.5 % for those in public schools [@ley98_1992, art. 2 (art. 17 d and p)]. Since July 2011, teachers employed by private schools pay the general-scheme rates instead, 9 % for the employee and 14 % for the employer [@ley4370_2011, art. 5; @ley5555_2015, art. 1]. Since March 2026, the teachers of the Magisterio Nacional, whose pensions are paid by the Caja Fiscal, must pay 5.5 % of their taxable pay or pension to the health insurance of the IPS; for university teachers this is voluntary [@ley7633_2026, art. 16]. No consolidated text of article 17 has been read, so a change made by another law cannot be ruled out.
 
 {{< include _gen/ipsa-etat-du-droit-etat-du-droit.md >}}
 
@@ -129,7 +129,7 @@ The number of active contributors to the IPS, from the statistical bulletin of t
 
 {{< include _gen/ipsa-etat-du-droit-registre.md >}}
 
-<!-- TODO (documentaliste) taux ANDE et enseignants postérieurs à 1992 (modifications non cherchées) -->
+<!-- Taux ANDE et enseignants : lot K (docs/notes/recherches-lot-k.md, Q1). TODO (documentaliste) texte consolidé de l'art. 17 du DL 1860/50 (digestolegislativo, HTTP 522 le 2026-12-19) ; Leyes 4290/2011, 4933/2013, 5407/2015, 5741/2016 non relues pour ll), m), d) ; ll)-m) face à la Caja ANDE (Ley 71/1968) -->
 
 <!-- TODO (documentaliste) annuaire statistique IPS : assurés cotisants, employeurs, masse salariale, par année -->
 
@@ -137,7 +137,7 @@ The number of active contributors to the IPS, from the statistical bulletin of t
 
 The additional 2.5 % is a contribution of the employer, assessed on the wage and collected by the IPS with the other contributions, which until 2024 financed other public bodies. The law of 2024 describes it as the "aporte adicional del empleador del 2,5 %" provided for in the rules that require the IPS to act as collecting agent for the MSPyBS and the MTESS [@ley7446_2024, art. 7]. The IPS describes it, in its brochure to employers, as an obligation "por ley" of all employers of the general scheme, "un aporte adicional del 2,5 % sobre la nómina", of which 1.5 % went to the Ministry of Public Health and Social Welfare "para financiar programas de prevención y los gastos del SENEPA" and 1 % to the National Vocational Training Service (SNPP) and the National Labour Training System (SINAFOCAL) [@ips-preguntas-respuestas-aporte-obrero-patronal, p. 38].
 
-The two parts rest on different texts. The 1 % has its legal basis in Ley N° 1652/2000, which created the national labour training system and lists among its resources "el aporte patronal del 1 % (uno por ciento) sobre las remuneraciones pagadas a los trabajadores de las empresas privadas" [@ley1652_2000]. The text that created the 1.5 % for the Ministry of Health is not identified here, and neither is the date from which the 2.5 % as a whole applies. Its history as a resource of the IPS begins with the reform of 2024.
+The two parts rest on different texts. The 1 % has its legal basis in Ley N° 1652/2000, which created the national labour training system and lists among its resources "el aporte patronal del 1 % (uno por ciento) sobre las remuneraciones pagadas a los trabajadores de las empresas privadas" [@ley1652_2000, art. 7 f)]. The 1 % itself goes back to 1971, when the law that created the SNPP charged private employers 1 % of their wage bill, to be paid to the IPS with the social contributions [@ley253_1971, arts. 28-29]. The 1.5 % for the Ministry of Health is made of two older levies. In 1957 a law approved a decree-law of December 1956 that raised the employer contribution from 10 % to 11 % of wages, the extra 1 % going to the Ministry of Public Health and Social Welfare [@ley446_1957, art. 1]. In 1973 another law added 0.5 %, reckoned on the employer contribution and collected by the IPS from 1 April 1974, for the malaria eradication campaign, for five years [@ley432_1973, arts. 1-3]; budget laws still transfer it to the ministry for the malaria service (SENEPA) [@ley6469_2020, art. 76]. No law created the 2.5 % as a single contribution before 2024. Its history as a resource of the IPS begins with the reform of 2024.
 
 <!-- RECHERCHE ips-adicional-2-5-origen : fondement légal initial du 2,5 % et répartition entre bénéficiaires (voir docs/notes/cotisations-retraites-note.md, § 2.3 et § 9 n° 4) -->
 
@@ -147,7 +147,7 @@ The additional contribution has no other change in its own history identified he
 
 {{< include _gen/ipsa-adicional-registre.md >}}
 
-<!-- TODO (documentaliste) fondement légal du 1,5 % (SENEPA, MSPyBS) ; article exact de la Ley 1652/2000 pour le 1 % (art. 7 f ?) ; date de création du 2,5 % (piste Ley 430/73 art. 14 écartée : cet article vise l'aporte complementario de 5 %) -->
+<!-- 1 %, 1,5 % et 2,5 % : lot K (docs/notes/recherches-lot-k.md, Q2) ; Ley 1652/2000 art. 7 f). TODO (documentaliste) prorogations de la Ley 432/1973 après 1979 (non indexées à la BACN ; Digeste IPS injoignable) ; Decreto-Ley 103/1956 (Gaceta) -->
 
 <!-- TODO (documentaliste) lecture IPS ou MEF du calendrier (2029 d'après la loi ; « 2028 » dans la presse et MICROPAR, écart à signaler au modèle) -->
 
@@ -167,7 +167,7 @@ No amendment of the 6 % contribution since 1992 is identified here. The reform o
 
 Two laws open the pension fund of the IPS to persons who are not, or are no longer, dependent workers. Each brings in a new public and pays into the pension fund only. Ley N° 3404 of 7 December 2007, published in Gaceta Oficial N° 84 of 30 April 2008, rewrites article 25 of Ley 430/1973 and organises the [voluntary continuation of insurance](#g-continuidad-seguro) of former employees [@ley3404_2007, art. 1]. Ley N° 4933/2013 "autoriza la incorporación voluntaria de trabajadores independientes, empleadores, amas de casa y trabajadores domésticos al seguro social" — that is, of independent workers, employers, persons working in the home and, until 2015, domestic workers [@ley4933_2013, art. 1].
 
-**Continuation of insurance.** A former employee who leaves the general scheme may keep contributing to the pension fund at 12.5 % of the average of the last 36 wages on which he or she contributed, a base that may never be lower than the legal minimum wage; when more than 24 months have passed since he or she stopped contributing, that average is updated [@ley3404_2007, art. 1]. Since the reform of 2024, the update follows the consumer price index alone [@ley7446_2024, art. 5].
+**Continuation of insurance.** A former employee who leaves the general scheme may keep contributing to the pension fund, towards an extraordinary pension at 60 after 1,250 weeks of contributions in all, at 12.5 % of the average of the last 36 wages on which he or she contributed, a base that may never be lower than the legal minimum wage; when more than 24 months have passed since he or she stopped contributing, that average is updated [@ley3404_2007, art. 1]. Since the reform of 2024, the update follows the consumer price index alone [@ley7446_2024, art. 5].
 
 **[Voluntary affiliation](#g-afiliacion-voluntaria).** Independent workers, employers and persons working in the home pay 13 % of a base that may not be lower than one legal minimum wage for "actividades diversas no especificadas"; 12.5 % goes to the pension fund and 0.5 % to administration [@ley4933_2013, art. 5]. They are entitled to long-term benefits only, without health cover [@ley4933_2013, art. 1]. The pensions they earn are presented in the Pensions volume ([IPS pensions](../retraites/_ips.html#sec-ips-jubilaciones)). Domestic workers left this scheme in 2015, when they joined the general scheme (@sec-ipsa-reforme-2015) [@ley5407_2015, art. 25 d)].
 
@@ -175,7 +175,7 @@ The two schemes have their own history: continuation of insurance from [2007](#r
 
 {{< include _gen/ipsa-voluntarios-registre.md >}}
 
-<!-- TODO (documentaliste) nombre d'affiliés volontaires (IPS) ; Ley 3404 alinéa a) non lu -->
+<!-- TODO (documentaliste) nombre d'affiliés volontaires (IPS) ; Ley 3404 art. 1 a) lu (lot K) -->
 
 ## Revenue {#sec-ipsa-rendement}
 
