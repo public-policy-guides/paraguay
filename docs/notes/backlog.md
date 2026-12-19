@@ -582,7 +582,7 @@
         (cuadro 14 b ; 6,284 / 9,017 / 5,288 % en 2023-2025, urbain et rural) → en guaraníes constants elles seraient plates.
         `tbl-pauvrete-lignes-ipc` + paragraphe (en + es), séries `bcp.inflacion_alim_jun`, `bcp.inflacion_sin_alim_jun`,
         test `test_pauvrete_lignes_ipc`. Reste (documentaliste) : indice appliqué à la partie non alimentaire des lignes
-        totales (proche de l'IPC hors aliments, non égal : écart jusqu'à 0,4 pt).
+        totales (proche de l'IPC hors aliments, non égal : écart jusqu'à 0,65 pt, rural 2025).
   - [ ] Documentaliste : pages de l'IFP 2025 pour Tabla 17 (PIB PGN 2026) et § 1.2.2 ; page du résumé exécutif du
         rapport actuariel Caja Fiscal ; rupture SITUFIN 1980-2022 / MEFP 2001 ; dépenses de pensions IPS et Caja Fiscal.
   - [x] (24e session, renvoi posé) Fiscalité/_iva : le TODO « IVA en % du PIB — base du PIB à identifier » peut se fermer (base 2014, voir
