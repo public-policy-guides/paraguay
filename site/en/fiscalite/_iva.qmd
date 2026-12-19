@@ -255,7 +255,7 @@ Note: budgetary family. Scope: taxes collected by the tax administration (DNIT) 
 
 
 
-<!-- TODO (documentaliste) : IVA en % du PIB tel que publié par le MEF (IFP 2024-2025 : 5,2 ; 5,4 ; 5,8 ; 5,8) — base du PIB à identifier avant toute mention ; pas de calcul maison -->
+The weight of the IVA relative to GDP — between 5.2 % and 5.8 % of GDP over 2022-2025 in this report, between 5.19 % and 5.76 % in the central administration's accounts — is set out, with the GDP used as denominator, in the chapter [Paraguay in figures](../cadre/_macro.html#sec-macro-iva-irp) [@mef_ifp_2024, p. 22; @mef_ifp_2025, p. 26; @mef-mefp2001-administracion-central-2003-2025].
 
 <!-- TODO (données) verser au cache les séries py-dnit-iva et py-dnit-impuestos-total (Mm PYG courants, 2022-2025, IFP 2024 et 2025, Tabla 2), la part calculée en amont (py-dnit-iva-part) et le déflateur IPC ; puis ajouter à cette section un bloc tableau_series (label tbl-iva-recaudacion) et, si la série s'allonge (IFP 2019-2023), un bloc serie (fig-iva-part) -->
 

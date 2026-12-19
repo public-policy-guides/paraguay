@@ -527,7 +527,7 @@ del informe de 2024 [@mef_ifp_2025, p. 26].
 
 
 
-<!-- TODO (documentaliste) : IVA en % du PIB tel que publié par le MEF (IFP 2024-2025 : 5,2 ; 5,4 ; 5,8 ; 5,8) — base du PIB à identifier avant toute mention ; pas de calcul maison -->
+El peso del IVA en relación con el PIB — entre el 5,2 % y el 5,8 % del PIB en 2022-2025 según este informe, entre el 5,19 % y el 5,76 % según las cuentas de la Administración Central — se expone, junto con el PIB usado como denominador, en el capítulo [El Paraguay en cifras](../cadre/_macro.html#sec-macro-iva-irp) [@mef_ifp_2024, p. 22; @mef_ifp_2025, p. 26; @mef-mefp2001-administracion-central-2003-2025].
 
 <!-- TODO (données) verser au cache les séries py-dnit-iva et py-dnit-impuestos-total (Mm PYG courants, 2022-2025, IFP 2024 et 2025, Tabla 2), la part calculée en amont (py-dnit-iva-part) et le déflateur IPC ; puis ajouter à cette section un bloc tableau_series (label tbl-iva-recaudacion) et, si la série s'allonge (IFP 2019-2023), un bloc serie (fig-iva-part) -->
 
