@@ -214,10 +214,11 @@ Varios dispositivos presentados en otros volúmenes se expresan en salarios mín
 | Incorporación voluntaria al seguro social (IPS) | Aporte del 13 % sobre una base no inferior a un salario mínimo legal para *actividades diversas no especificadas* [@ley4933_2013, art. 5]; véase [Afiliación voluntaria](../cotisations_sociales/_ips.html#sec-ipsa-voluntarios) |
 | Continuidad del seguro en el IPS | Base nunca inferior al salario mínimo legal [@ley3404_2007, art. 1]; véase [Afiliación voluntaria](../cotisations_sociales/_ips.html#sec-ipsa-voluntarios) |
 | Impuesto a la Renta Personal, 2012-2019 | [Rango no incidido](#g-rango-no-incidido) de diez salarios mínimos mensuales, reducido luego a tres [@ley4673_2012, art. 1 (nuevo art. 15.2)]; véase [Impuesto a la Renta Personal](../fiscalite/_irp.html#sec-irp-mise-en-place) |
+| Haber mínimo de la Administración Pública (Caja Fiscal), ejercicio 2026 | Asignación mínima del 40 % del salario mínimo legal vigente en el momento de la promulgación de la ley de presupuesto, para los jubilados del sector de la Administración Pública que acrediten las condiciones de su reglamentación [@ley7609_2025, art. 157]; véase [Jubilaciones del sector público (Caja Fiscal)](../retraites/_caja_fiscal.html#sec-caja-fiscal) |
 
 : Dispositivos que emplean el salario mínimo legal como unidad {#tbl-sml-unite .striped}
 
-<!-- TODO (documentaliste) Ley 7609/2025 art. 157 (40 % du SML, retraites de l'Administración Central) — à vérifier avant d'entrer dans le tableau ; plancher d'assiette IPS des salariés = SML : pages IPS en V-relais, et le chapitre IPS dit qu'aucun texte identifié ne le fixe — ne pas l'ajouter -->
+<!-- Ley 7609/2025 art. 157 lu le 2026-12-19 (corpus/mef/ley-7609-pgn-2026.pdf, p. 65) : 40 % du SML « vigente en el momento de la promulgación », jubilados du secteur Administración Pública. TODO (documentaliste) : la même disposition figure-t-elle dans les lois de budget antérieures (2016-2025) ? règlement d'application ; à reprendre au chapitre Caja Fiscal ; plancher d'assiette IPS des salariés = SML : pages IPS en V-relais, et le chapitre IPS dit qu'aucun texte identifié ne le fixe — ne pas l'ajouter -->
 
 ## En el largo plazo {#sec-sml-longue-periode}
 

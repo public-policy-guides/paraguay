@@ -24,7 +24,7 @@ Note: official statistical survey (EPHC 2025), income declared by households. Re
 
 The INE also estimates the effect of the main social programmes on poverty. According to its release of 27 March 2026, the two benefits of this volume and the school-meal programme [Hambre Cero](#g-hambre-cero), taken together, kept total monetary poverty from reaching 19.9 % in 2025, against 16.0 % observed, and extreme poverty from reaching 4.8 %, against 2.4 % observed [@ine_noticia_pobreza_2025]. The release does not state the method of the calculation, and the effect cannot be split between the three programmes.
 
-In the general budget for 2026, the pension is allocated G 3,200 billion and Tekoporã Mbarete G 586 billion; these are appropriations, not executed expenditure [@mef_ifp_2025, p. 51]. Each chapter gives these figures with their sources and the draft for 2027.
+In the general budget for 2026, the pension is allocated G 3,200 billion and Tekoporã Mbarete G 586 billion; these are appropriations, not executed expenditure [@mef_ifp_2025, p. 51]. Each chapter gives these figures with their sources and the draft for 2027. Over a longer period, the MEF measures the spending on Tekoporã, the pension for older persons and the school-meal programme together: it rose from 0.1 % of GDP in 2006 to 1.6 % in 2025, and the ministry projects 1.8 % for 2026 [@mef_ifp_2026, p. 90, Gráfico 93]. The share of each programme is drawn but not printed in that chart.
 
 The volume has two chapters.
 
