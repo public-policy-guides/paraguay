@@ -561,6 +561,24 @@
   - [ ] Socle / éditorial : `figures_riches` (22, non bloquant) signale toutes les figures de `figures_poids.py`
         (onglets « Chart/Data » sans les onglets riches du socle) ; migrer vers `socle.quarto.figure_serie` ou
         faire reconnaître ce bloc par le contrôle (session socle).
+- [ ] (32e session, 2026-12-19 soir) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
+      Caja Fiscal : déficits 2021-2025 forces 822 / Magisterio 597 / net 1 122 (IFP 2025 Tabla 33, p. 67) ; écart avec la
+      présentation MEF (801/579/1 380 ≠ sommes de son propre tableau) dit ; cargos vacantes USD 84 M / 98 M (présentation
+      p. 3, versée au corpus : corpus/mef/pres-caja-fiscal-2026-01.pdf). Emploi : définitions INE (bulletin T3 2026) au
+      texte et au glossaire ; effet de la révision 2025 mesuré contre l'édition Wayback 2023-10 du Cuadro 1 (test
+      test_emploi_revision_2025) ; série « comparable » informalité T4 2012-2022 (fig-emploi-informalite-longue, test).
+      Pauvreté : 60 ans et plus 2024-2025 (xls INE, Wayback).
+      MÉTHODE NOUVELLE : l'INE (injoignable en direct) est largement archivé dans Wayback ; index CDX :
+      `curl "http://web.archive.org/cdx/search/cdx?url=ine.gov.py/assets/documento/&matchType=prefix&output=txt&limit=30000&collapse=urlkey&fl=timestamp,original,statuscode"`
+      puis `https://web.archive.org/web/<ts>id_/<url>` (6 553 documents).
+      RESTE : (a) **série de pauvreté 2008-2021 aux pondérations révisées** (xlsx INE « Factor Revisión 2025 … EPH
+      2008-2021 », relatif + absolu, versés dans corpus/ine/pobreza/, PROVENANCE) : relevé (releve_pauvrete_ine),
+      figure longue période, réécriture de sec-pauvrete-ruptures (§ « For 2017 and 2018, no rate… », fiche
+      INE-POBREZA-SERIE-RETRO close) ; vérifier si le almuerzo 2025 y est appliqué (rien dans le fichier) ; le
+      fichier couvre 2008-2021, pas 1997 ; (b) autres pièces INE de l'index : Pobreza_dpto 1997-2020, informalité par
+      catégorie/âge 2012-2022, ocupados informales según pobreza 2017-2022, Pobreza 60 y más 2016-2020 ; (c) minima
+      d'heures du questionnaire (1 h / 7 h agricole / 15 h aide familial) à vérifier sur une édition INE ;
+      (d) Tabla 10 IFP 2025 (actifs « líquidos » des caisses, IPS 4 626 Mm PYG) non reprise (pas les réserves).
 - [ ] (31e session, 2026-12-19 soir) Fait et poussé : conversions de tableaux (cliquet 32 → 8) ; Caja Fiscal : projection
       en population ouverte 2027-2031 (USD 796 M/an, fonds civil épuisé en 2027, réforme USD 306 M ; rapport actuariel
       pp. 7-8, 89, 115) et décompte en « aportes » (232 631, p. 22) vs BESS (222 688) dans _macro ; seuil IRP en SML
