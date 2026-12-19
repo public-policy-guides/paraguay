@@ -134,23 +134,25 @@ The IPS pays a disability pension to the insured worker who loses all or part of
 
 Source: [@ley7446_2024, art. 3 b)].
 
-The scale of the law also sets rates for partial losses of capacity between 30 % and 100 %, which are not reproduced here. The conditions under which disability is recognised are set by article 54 of Decreto-Ley 1860/50, whose text is not identified here.
+The scale of the law also sets rates for partial losses of capacity between 30 % and 100 %, which are not reproduced here. The conditions under which disability gives a right to a pension are those of article 54 of Decreto-Ley 1860/1950, to which the 1992 and 2024 laws refer without rewriting it: the insured person must be declared invalid by a panel of three IPS doctors and have at least 150 weeks of contributions and be under 55 when the disability arises, or 150 to 250 weeks and be under 60, or 250 to 400 weeks and be under 65 [@decreto_ley1860_1950, art. 54; @ley98_1992, art. 2 (art. 61)]. The decree-law, approved by Ley 375/1956 [@ley375_1956], is read here in a non-official reproduction, the 1950 official edition not having been consulted; no text amending article 54 has been found.
 
 The rule has had two states. From 1992 to 2024, the pension was 50 % of the reference wage plus 1.5 points per 50 weeks of contributions beyond 150 weeks, on the 36-month reference wage of the old-age pension [@ley98_1992, art. 2 (art. 61)]. Since [31 December 2024](#r-ipsj-2024), the increment is counted per year beyond three, on a 120-month average [@ley7446_2024, art. 3].
 
 {{< include _gen/ipsj-invalidez-registre.md >}}
 
-<!-- TODO (documentaliste) art. 54 du DL 1860/50 (conditions) ; (données) saisir la grille art. 3 b) comme paramètre barème pour un bloc tableau_valeurs -->
+<!-- Art. 54 du DL 1860/50 lu sur la copie CEPAL (lot H, docs/notes/recherches-lot-h.md). TODO (documentaliste) édition officielle de 1950 (Gaceta) ; (données) saisir la grille art. 3 b) comme paramètre barème pour un bloc tableau_valeurs -->
 
 ## Survivors' pensions {#sec-ipsj-sobrevivientes}
 
-When an insured person dies, the IPS pays a [survivors' pension](#g-pension-sobrevivientes) to the family members the law designates. Its rule dates from Ley 98/1992; the regime it replaced is not identified here. The pension is 60 % of the pension the deceased received or would have been entitled to, paid to the survivors in an exclusive order of beneficiaries — each category excluding the following ones. It is due if the deceased was a pensioner, was entitled to a pension, had at least 750 weeks of contributions without having reached the minimum pension age, or died as a result of a work accident or occupational disease [@ley98_1992, art. 2 (art. 62)].
+When an insured person dies, the IPS pays a [survivors' pension](#g-pension-sobrevivientes) to the family members the law designates. Its rule dates from Ley 98/1992. In the 1950 text, as read in a non-official reproduction, a death from a non-occupational cause gave rise only to a funeral allowance and a lump-sum death grant, life pensions to the widow and children being reserved for deaths from a work accident [@decreto_ley1860_1950, arts. 43 and 62]. The pension is 60 % of the pension the deceased received or would have been entitled to, paid to the survivors in an exclusive order of beneficiaries — each category excluding the following ones. It is due if the deceased was a pensioner, was entitled to a pension, had at least 750 weeks of contributions without having reached the minimum pension age, or died as a result of a work accident or occupational disease [@ley98_1992, art. 2 (art. 62)].
 
-The age conditions that apply to the surviving spouse and any lump-sum payment in lieu of a pension are not established by the texts identified here. The 2024 reform does not modify article 62: its rule has remained unchanged since 1992 in the texts identified here.
+**The surviving spouse's pension depends on age, not on the length of the marriage.** The widow, widower or partner shares the pension with the unmarried children under age and the disabled children, half each; if under 40, he or she receives instead a lump sum equal to three years of the pension. Remarriage or a new cohabitation ends the pension against a lump sum of two years [@ley2263_2003, art. 1 (new arts. 62 and 63)]. A partner (*concubino* or *concubina*) must have lived with the deceased in a stable and publicly known union for at least two years if they had children together, five years otherwise, and have been registered with the IPS before the death [@ley2263_2003, art. 1 (new art. 64)].
+
+These rules date from 1992, when they applied to the widow, the female partner and the widower; the 2003 law rewrote articles 62 to 64 in gender-neutral terms to open them to the male partner, without changing the amounts or the conditions [@ley98_1992, art. 2 (arts. 62-64); @ley2263_2003, art. 1]. The 2024 reform does not modify article 62.
 
 {{< include _gen/ipsj-sobrevivientes-registre.md >}}
 
-<!-- TODO (documentaliste) règles d'âge et de durée pour le conjoint survivant (texte en vigueur) -->
+<!-- Règles du conjoint survivant : Ley 2263/2003 art. 1 et Ley 98/1992 art. 2, lus sur la BACN (lot H). -->
 
 ## The minimum pension {#sec-ipsj-minimo}
 

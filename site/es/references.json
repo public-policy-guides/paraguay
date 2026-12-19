@@ -2766,5 +2766,245 @@
   "language": "es",
   "URL": "https://www.bacn.gov.py/leyes-paraguayas/11290",
   "note": "Promulgación y publicación 29-10-2021 (BACN, ficha 11290); objeción total (Decreto 5873/2021) rechazada; texto leído en la BACN el 2026-12-19."
+ },
+ {
+  "id": "ley375_1956",
+  "type": "legislation",
+  "title": "Ley N° 375 que aprueba el Decreto-Ley N° 1.860 del 1° de diciembre de 1950, por el cual se modifica el Decreto-Ley N° 17.071 de fecha 18 de febrero de 1943 de creación del Instituto de Previsión Social",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "375",
+  "issued": {
+   "date-parts": [
+    [
+     1956,
+     8,
+     27
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/2600",
+  "container-title": "Biblioteca y Archivo Central del Congreso de la Nación (BACN)",
+  "note": "Promulgación 27-08-1956 (BACN, ficha 2600); texto leído en la BACN el 2026-12-19 (lote H, docs/notes/recherches-lot-h.md). Acto de aprobación de dos artículos: no reproduce el texto del decreto-ley."
+ },
+ {
+  "id": "decreto_ley1860_1950",
+  "type": "legislation",
+  "title": "Decreto-Ley N° 1860 por el cual se modifica el Decreto-Ley N° 17.071 de creación del Instituto de Previsión Social",
+  "authority": "Poder Ejecutivo (Decreto-Ley)",
+  "number": "1860",
+  "issued": {
+   "date-parts": [
+    [
+     1950,
+     12,
+     1
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://oig.cepal.org/sites/default/files/1950_ley1860_pry.pdf",
+  "container-title": "CEPAL, Observatorio de Igualdad de Género (copia no oficial)",
+  "note": "Aprobado por la Ley N° 375/1956. Texto leído en la copia de la CEPAL (reproducción no oficial, cotejada con otras dos reproducciones) el 2026-12-19; edición oficial de 1950 no consultada (lote H)."
+ },
+ {
+  "id": "ley2263_2003",
+  "type": "legislation",
+  "title": "Ley N° 2263 que modifica parcialmente la Ley N° 98/92, que establece el régimen unificado de jubilaciones y pensiones y modifica las disposiciones del Decreto Ley N° 1.860/50, aprobado por la Ley N° 375/56",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "2263",
+  "issued": {
+   "date-parts": [
+    [
+     2003,
+     10,
+     16
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/4932",
+  "container-title": "Biblioteca y Archivo Central del Congreso de la Nación (BACN)",
+  "note": "Promulgación 16-10-2003, publicación 22-10-2003 (BACN, ficha 4932); texto leído en la BACN el 2026-12-19 (lote H, docs/notes/recherches-lot-h.md)."
+ },
+ {
+  "id": "ley1115_1997",
+  "type": "legislation",
+  "title": "Ley N° 1115 del Estatuto del Personal Militar",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "1115",
+  "issued": {
+   "date-parts": [
+    [
+     1997,
+     8,
+     13
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/681",
+  "container-title": "Biblioteca y Archivo Central del Congreso de la Nación (BACN)",
+  "note": "Promulgación 13-08-1997, publicación 26-08-1997 (BACN, ficha 681); texto leído en la BACN el 2026-12-19 (lote H, docs/notes/recherches-lot-h.md)."
+ },
+ {
+  "id": "ley222_1993",
+  "type": "legislation",
+  "title": "Ley N° 222 Orgánica de la Policía Nacional",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "222",
+  "issued": {
+   "date-parts": [
+    [
+     1993,
+     6,
+     29
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/2509",
+  "container-title": "Biblioteca y Archivo Central del Congreso de la Nación (BACN)",
+  "note": "Promulgación 29-06-1993, publicación 09-07-1993 (BACN, ficha 2509); texto leído en la BACN el 2026-12-19 (lote H, docs/notes/recherches-lot-h.md). Derogada por la Ley N° 7280/2024, art. 280."
+ },
+ {
+  "id": "ley7280_2024",
+  "type": "legislation",
+  "title": "Ley N° 7280 de reforma y modernización de la Policía Nacional",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "7280",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     11
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/12364",
+  "container-title": "Biblioteca y Archivo Central del Congreso de la Nación (BACN)",
+  "note": "Promulgación 11-06-2024, publicación 11-06-2024 (BACN, ficha 12364); texto leído en la BACN el 2026-12-19 (lote H, docs/notes/recherches-lot-h.md)."
+ },
+ {
+  "id": "ley4493_2011",
+  "type": "legislation",
+  "title": "Ley N° 4493 que establece los montos de la escala del sueldo básico mensual y otras remuneraciones de los integrantes de las Fuerzas Públicas",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "4493",
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     11,
+     15
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/3122",
+  "container-title": "Biblioteca y Archivo Central del Congreso de la Nación (BACN)",
+  "note": "Promulgación 15-11-2011, publicación 17-11-2011 (BACN, ficha 3122); texto leído en la BACN el 2026-12-19 (lote H, docs/notes/recherches-lot-h.md)."
+ },
+ {
+  "id": "ley7235_2023",
+  "type": "legislation",
+  "title": "Ley N° 7235 que reglamenta el rol supervisor del Estado a las entidades de jubilaciones y pensiones, en cumplimiento del artículo 95 de la Constitución Nacional",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "7235",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     12,
+     14
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/12162",
+  "container-title": "Biblioteca y Archivo Central del Congreso de la Nación (BACN)",
+  "note": "Promulgación 14-12-2023, publicación 14-12-2023 (BACN, ficha 12162); texto leído en la BACN el 2026-12-19 (lote H, docs/notes/recherches-lot-h.md)."
+ },
+ {
+  "id": "ley4773_2012",
+  "type": "legislation",
+  "title": "Ley N° 4773 que modifica la Ley N° 2.856/06 «Que sustituye las Leyes N° 73/91 y 1.802/01 de la Caja de Jubilaciones y Pensiones de Empleados Bancarios del Paraguay» y deroga la Ley N° 3.492/08",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "4773",
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     12,
+     13
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/1308",
+  "container-title": "Biblioteca y Archivo Central del Congreso de la Nación (BACN)",
+  "note": "Promulgación 13-12-2012, publicación 14-12-2012 (BACN, ficha 1308); texto leído en la BACN el 2026-12-19 (lote H, docs/notes/recherches-lot-h.md)."
+ },
+ {
+  "id": "ley6196_2019",
+  "type": "legislation",
+  "title": "Ley N° 6196 que modifica y amplía algunos artículos de la Ley N° 71/1968 «Que crea la Caja de Jubilaciones y Pensiones del Personal de la Administración Nacional de Electricidad», modificada por las Leyes N° 1042/1983 y 1300/1987",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "6196",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     3,
+     25
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/9576",
+  "container-title": "Biblioteca y Archivo Central del Congreso de la Nación (BACN)",
+  "note": "Promulgación 25-03-2019, publicación 27-03-2019 (BACN, ficha 9576); texto leído en la BACN el 2026-12-19 (lote H, docs/notes/recherches-lot-h.md)."
+ },
+ {
+  "id": "ley7714_2026",
+  "type": "legislation",
+  "title": "Ley N° 7714 del Fondo de Jubilaciones para Miembros del Poder Legislativo de la Nación",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "7714",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     8
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/13356",
+  "container-title": "Biblioteca y Archivo Central del Congreso de la Nación (BACN)",
+  "note": "Promulgación 08-10-2026, publicación 09-10-2026 (BACN, ficha 13356); texto leído en la BACN el 2026-12-19 (lote H, docs/notes/recherches-lot-h.md). Deroga las Leyes N° 6112/2018, 6496/2020 y 7118/2023 (art. 38)."
+ },
+ {
+  "id": "ley6112_2018",
+  "type": "legislation",
+  "title": "Ley N° 6112 del Fondo de Jubilaciones y Pensiones para Miembros del Poder Legislativo de la Nación",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "6112",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     12,
+     7
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/9094",
+  "container-title": "Biblioteca y Archivo Central del Congreso de la Nación (BACN)",
+  "note": "Promulgación 07-12-2018, publicación 11-12-2018 (BACN, ficha 9094); texto leído en la BACN el 2026-12-19 (lote H, docs/notes/recherches-lot-h.md). Derogada por la Ley N° 7714/2026, art. 38."
  }
 ]

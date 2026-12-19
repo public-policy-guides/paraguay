@@ -89,8 +89,12 @@ etapes:
       Survivors' pension: 60 % of the pension the deceased received or was entitled to, in an
       exclusive order of eligible beneficiaries, conditional on the deceased being a pensioner,
       entitled to a pension, having at least 750 weeks of contributions, or dying of a work accident
-      or occupational disease. Not modified by Ley
-      7446/2024 (its art. 62 is absent from the 2024 reform).
+      or occupational disease. The widow, female partner or widower shares the pension with the
+      children, half each; under 40, he or she receives instead a lump sum of three years of the
+      pension; remarriage or new cohabitation ends the pension against a lump sum of two years
+      (arts. 62-63). A female partner must have lived with the deceased for two years with
+      common children, five without, and be registered with the IPS (art. 64). Not modified by
+      Ley 7446/2024 (its art. 62 is absent from the 2024 reform).
     date_effet: "1992-12-31"
     portee: etape
     rupture_de: ipsj-1992
@@ -103,12 +107,42 @@ etapes:
           Pensión de sobrevivientes: 60 % de la jubilación que el fallecido percibía o tenía
           derecho a percibir, en un orden excluyente de beneficiarios, condicionada a que el
           fallecido fuera jubilado, tuviera derecho a jubilación, contara con al menos 750
-          semanas de cotizaciones o falleciera por accidente de trabajo o enfermedad profesional. No modificada por la Ley 7446/2024 (su art. 62 está ausente de
-          la reforma de 2024).
+          semanas de cotizaciones o falleciera por accidente de trabajo o enfermedad profesional. La viuda, concubina o viudo comparte la pensión con los
+          hijos, la mitad cada parte; menor de cuarenta años, recibe en su lugar una indemnización
+          de tres anualidades; el matrimonio o el concubinato extingue la pensión contra dos
+          anualidades (arts. 62-63). La concubina debe haber vivido con el causante dos años si
+          tuvieren hijos comunes, cinco si no, y estar inscripta en el Instituto (art. 64). No
+          modificada por la Ley 7446/2024 (su art. 62 está ausente de la reforma de 2024).
     textes:
       - titre: Ley N° 98/1992
-        article: art. 2 (art. 62 del Decreto-Ley N° 1860/50)
+        article: art. 2 (arts. 62-64 del Decreto-Ley N° 1860/50)
         cle: ley98_1992
+
+  - periode: "2003 (survivors)"
+    nature: >
+      Survivors' pension opened to the male partner (concubino): arts. 62-64 rewritten in
+      gender-neutral terms, the 1992 rules otherwise unchanged; the partner must, as the female
+      partner already did, have lived with the deceased in a stable and publicly known union for
+      two years with common children, five without, and be registered with the IPS before the
+      death. No article on entry into force: date of publication.
+    date_effet: "2003-10-22"
+    portee: ajustement
+    regime: sobrevivientes
+    statut: verifie
+    traductions:
+      es:
+        periode: "2003 (sobrevivientes)"
+        nature: >
+          Pensión de sobrevivientes abierta al concubino: arts. 62-64 redactados en términos
+          neutros, sin otro cambio de las reglas de 1992; el concubino debe, como ya la
+          concubina, haber vivido con el causante en relación de pública notoriedad, estable y
+          singular, dos años si tuvieren hijos comunes y cinco si no, y estar inscripto en el
+          Instituto antes del fallecimiento. Sin artículo de vigencia: fecha de publicación.
+    textes:
+      - titre: Ley N° 2263 que modifica parcialmente la Ley N° 98/92
+        article: art. 1 (nuevos arts. 62, 63 y 64)
+        cle: ley2263_2003
+        lecture: texto HTML de la BACN (ficha 4932)
 
   - periode: "2011"
     nature: >

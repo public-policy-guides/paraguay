@@ -8,12 +8,12 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Decreto-Ley N° 11.071/1945, texto no leído `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Decreto-Ley N° 23/1954 (régimen de retiro militar), art. 1, 3 (texto no leído; citado como opción transitoria por la Ley 7633/2026 art. 14) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 2345 de reforma y sostenibilidad de la Caja Fiscal. Sistema de jubilaciones y pensiones del sector público, arts. 1, 3, 5, 8-10, 13-15 [@ley2345_2003] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
-- Ley N° 2527/2004, texto no leído `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
+- Ley N° 222 Orgánica de la Policía Nacional, arts. 55, 72, 75 [@ley222_1993] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
+- Ley N° 1115 del Estatuto del Personal Militar, art. 188 [@ley1115_1997] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
+- Ley N° 4493 que establece los montos de la escala del sueldo básico mensual y otras remuneraciones de los integrantes de las Fuerzas Públicas, arts. 11-13 [@ley4493_2011] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
+- Ley N° 7280 de reforma y modernización de la Policía Nacional, arts. 87, 89, 93, 280, 282 [@ley7280_2024] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
+- Ley N° 2527/2004, art. 1 (decimotercer haber) leído; demás artículos no leídos [@ley2527_2004] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 3856/2009, texto no leído `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
-- Ley N° 4493/2011, texto no leído `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
-- Ley N° 1115/1997 (régimen policial y militar anterior), texto no leído (citado como opción transitoria por la Ley 7633/2026 art. 18) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
-- Ley N° 222/1993, texto no leído `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
-- Ley N° 7280/2024 de Reforma y Modernización de la Policía Nacional, arts. 87, 93, 94 (reescritos por la Ley 7633/2026 art. 17) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 7633 que establece medidas para la reforma del sistema de jubilaciones y pensiones del sector público (de la reforma de la Caja Fiscal), arts. 1-11, 19-24 [@ley7633_2026] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 7633/2026, arts. 12-15 (reglas de jubilación), 13-14 (transición) (Gaceta Oficial N° 67 del 18-03-2026) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment} `traduction manquante : jo`{=comment}
 - Ley N° 7633/2026, art. 17 (nuevo art. 93 de la Ley N° 7280/2024), art. 18 (Gaceta Oficial N° 67 del 18-03-2026) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment} `traduction manquante : jo`{=comment}

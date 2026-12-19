@@ -245,8 +245,9 @@ transitorias se aplican a los docentes y jueces (@sec-cf-docentes) y a las fuerz
 **Entre 2003 y 2026**, la Caja Fiscal fue modificada por varias leyes — la Ley 2527/2004, la Ley
 3856/2009, la Ley 4493/2011 — y el régimen policial fue reescrito por la Ley 7280/2024 sobre la
 reforma y modernización de la Policía Nacional, cuyos artículos 87, 93 y 94 la ley de 2026 reescribe
-a su vez [@ley7633_2026, art. 17]. Los textos de estas leyes no están identificados aquí; el
-registro los enumera con esa reserva.
+a su vez [@ley7633_2026, art. 17]. Las reglas de la policía y de las fuerzas armadas se
+describen en @sec-cf-fuerzas; el texto de la Ley 3856/2009 no está identificado aquí, y el registro la
+enumera con esa reserva.
 
 La reforma de 2026 fue pronto impugnada ante la justicia. El 26 de mayo de 2026, gremios docentes,
 con el patrocinio de la Defensoría del Pueblo, promovieron ante la Corte Suprema de Justicia una
@@ -349,12 +350,19 @@ el MEF, los jueces se jubilaban a los 50 años con 24 años al 94 % [@mef_caja_f
 ## Policía y fuerzas armadas {#sec-cf-fuerzas}
 
 Los miembros de la Policía Nacional y de las fuerzas armadas forman el programa no civil de la Caja
-Fiscal. Sus reglas de jubilación antes de 2026 las fijan la Ley 222/1993, la Ley 1115/1997 y la Ley
-4493/2011, cuyos textos no están identificados aquí; según el MEF, el personal militar podía
-jubilarse a cualquier edad después de 15 a 30 años de servicio al 50 % al 100 %, y la policía
-después de 10 a 30 años al 30 % al 100 %, en ambos casos con una jubilación «equiparado al
-activo» — equiparada a la remuneración del personal en actividad [@mef_caja_fiscal_2026]. La
-reforma de 2026 (@sec-cf-reformes) reemplazó estas reglas.
+Fiscal. **Antes de 2026, su jubilación dependía de los años de servicio, a cualquier edad.** El militar
+tenía derecho al haber de retiro tras 15 años de servicio, al 50 %, que subía al 100 % a los 30 años
+[@ley1115_1997, art. 188]. El policía tenía derecho a él desde los 10 años de servicio, al 30 %, que
+subía al 100 % a los 30 años, y debía acogerse al retiro a los 30 años [@ley222_1993, arts. 72 y
+75]. Desde 2012, los haberes de los retirados se equiparan con el sueldo del personal en actividad
+del grado que ostentaban [@ley4493_2011, arts. 11-13]; el Ministerio de Economía y Finanzas resume
+estas reglas en los mismos términos, una jubilación «equiparado al activo» [@mef_caja_fiscal_2026].
+
+La reforma policial de 2024 derogó la Ley 222/1993 y fijó el haber de retiro «en proporción al
+tiempo de servicio» según la escala de la Ley de Salario de la Fuerza Pública [@ley7280_2024, arts.
+87, 93 y 280]. Esa ley no contiene tal escala [@ley4493_2011]: la tasa aplicada a los policías entre
+junio de 2024 y marzo de 2026 no está identificada en los textos aquí leídos. La reforma de 2026
+(@sec-cf-reformes) reemplazó estas reglas.
 
 Desde el 18 de marzo de 2026, los policías se jubilan a los 55 años con 25 años de aportes, a una
 tasa que va del 75 % (25 años de aportes, 55 años) al 90 % (30 años, 60 años o más), sobre un
@@ -362,7 +370,9 @@ salario de referencia igual al promedio de los últimos cinco años [@ley7633_20
 art. 93 de la Ley 7280/2024)]. Las mismas reglas se aplican a las fuerzas armadas [@ley7633_2026,
 art. 18]. La equiparación de las jubilaciones con la remuneración del personal en actividad queda
 derogada [@ley7633_2026, art. 21]. Los miembros de las fuerzas armadas que ingresaron bajo la Ley
-1115/1997 pueden conservar el beneficio desde los 15 años de servicio [@ley7633_2026, art. 18].
+1115/1997 pueden conservar el beneficio desde los 15 años de servicio, según la escala de esa ley
+[@ley7633_2026, art. 18]; los policías que habían cumplido 10 años de servicio bajo la Ley 222/1993
+conservan su escala de porcentajes [@ley7633_2026, art. 17].
 
 La tasa depende de la edad y de los años de aportes, pero la edad pesa más: con los mismos años de aportes, jubilarse a los 60 años en lugar de a los 55 añade 13 puntos, mientras que cinco años más de aportes a la misma edad añaden de 1,8 a 2,5 puntos (@tbl-cf-fuerzas-tasas).
 
@@ -379,11 +389,11 @@ La tasa depende de la edad y de los años de aportes, pero la edad pesa más: co
 
 Fuente: [@ley7633_2026, art. 17 (nuevo art. 93 de la Ley 7280/2024) y art. 18 (nuevo art. 188 de la Ley 1115/1997)]. Los dos artículos dan la misma escala.
 
-El único cambio leído en los textos aquí identificados es el del [18 de marzo de 2026](#r-cf-2026).
+El registro siguiente enumera los textos leídos, de 1993 a la reforma del [18 de marzo de 2026](#r-cf-2026).
 
 {{< include _gen/cf-fuerzas-registre.md >}}
 
-<!-- TODO (documentaliste) Ley 1115/1997, Ley 222/1993, Ley 4493/2011, Ley 7280/2024 (régimes antérieurs) -->
+<!-- Leyes 1115/1997, 222/1993, 4493/2011, 7280/2024 lues sur la BACN (lot H, docs/notes/recherches-lot-h.md). TODO (documentaliste) taux des policiers de juin 2024 au 17-03-2026 (décrets d'application de la Ley 7280 ?) ; lignes 28-29 ans de l'art. 75 de la Ley 222 ; modifications de la Ley 222 (5757/2016, 5019/2013, 5505/2015, 5029/2013) non lues -->
 
 ## Financiamiento y déficit {#sec-cf-rendement}
 

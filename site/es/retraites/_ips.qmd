@@ -302,8 +302,14 @@ desde el 31 de diciembre de 2024 (% de la remuneración promedio) {#tbl-ipsj-inv
 Fuente: [@ley7446_2024, art. 3 b)].
 
 La escala de la ley fija también tasas para pérdidas parciales de capacidad entre el 30 % y el
-100 %, que no se reproducen aquí. Las condiciones en que se reconoce la invalidez las fija el
-artículo 54 del Decreto-Ley 1860/50, cuyo texto no está identificado aquí.
+100 %, que no se reproducen aquí. Las condiciones en que la invalidez da derecho a una
+jubilación son las del artículo 54 del Decreto-Ley 1860/1950, al que remiten las leyes de 1992 y de
+2024 sin reescribirlo: el asegurado debe ser declarado inválido por una comisión de tres médicos del
+Instituto y tener al menos 150 semanas de cuotas y menos de 55 años al sobrevenir la invalidez, o de
+150 a 250 semanas y menos de 60 años, o de 250 a 400 semanas y menos de 65 años
+[@decreto_ley1860_1950, art. 54; @ley98_1992, art. 2 (art. 61)]. El decreto-ley, aprobado por la
+Ley 375/1956 [@ley375_1956], se lee aquí en una reproducción no oficial, sin consulta de la edición
+oficial de 1950; no se ha encontrado ningún texto que modifique el artículo 54.
 
 La regla ha tenido dos estados. De 1992 a 2024, la jubilación era el 50 % del salario de referencia
 más 1,5 puntos por cada 50 semanas de aportes más allá de 150 semanas, sobre el salario de
@@ -313,25 +319,38 @@ promedio de 120 meses [@ley7446_2024, art. 3].
 
 {{< include _gen/ipsj-invalidez-registre.md >}}
 
-<!-- TODO (documentaliste) art. 54 du DL 1860/50 (conditions) ; (données) saisir la grille art. 3 b) comme paramètre barème pour un bloc tableau_valeurs -->
+<!-- Art. 54 du DL 1860/50 lu sur la copie CEPAL (lot H, docs/notes/recherches-lot-h.md). TODO (documentaliste) édition officielle de 1950 (Gaceta) ; (données) saisir la grille art. 3 b) comme paramètre barème pour un bloc tableau_valeurs -->
 
 ## Pensiones de sobrevivientes {#sec-ipsj-sobrevivientes}
 
 Cuando fallece un asegurado, el IPS paga una [pensión de sobrevivientes](#g-pension-sobrevivientes) a los familiares que designa
-la ley. Su regla data de la Ley 98/1992; el régimen que reemplazó no está identificado aquí. La
+la ley. Su regla data de la Ley 98/1992. En el texto de 1950, leído en una
+reproducción no oficial, la muerte por causa no profesional daba lugar solo a una cuota mortuoria y a
+un capital de defunción, y las pensiones vitalicias a la viuda y a los hijos quedaban reservadas a la
+muerte por accidente de trabajo [@decreto_ley1860_1950, arts. 43 y 62]. La
 pensión es el 60 % de la jubilación que recibía o a la que tenía derecho el fallecido, pagada a los
 sobrevivientes en un orden excluyente de beneficiarios — cada categoría excluye a las siguientes. Se
 debe si el fallecido era jubilado, tenía derecho a una jubilación, tenía al menos 750 semanas de
 aportes sin la edad mínima, o falleció a consecuencia de un accidente de trabajo o enfermedad
 profesional [@ley98_1992, art. 2 (art. 62)].
 
-Las condiciones de edad que se aplican al cónyuge sobreviviente y cualquier pago único en lugar de
-una pensión no están establecidas por los textos aquí identificados. La reforma de 2024 no modifica
-el artículo 62: su regla ha permanecido sin cambios desde 1992 en los textos aquí identificados.
+**La pensión del cónyuge sobreviviente depende de su edad, no de la duración del matrimonio.** La
+viuda, el viudo o el concubino comparte la pensión con los hijos solteros menores de edad y los hijos
+incapacitados, la mitad cada parte; si es menor de cuarenta años, recibe en su lugar una
+indemnización equivalente a tres anualidades de la pensión. El matrimonio o un nuevo concubinato
+extingue la pensión contra una suma de dos anualidades [@ley2263_2003, art. 1 (nuevos arts. 62 y
+63)]. El concubino o la concubina debe haber vivido con el causante en relación de pública
+notoriedad, estable y singular, al menos dos años si tuvieren hijos comunes y cinco si no, y estar
+inscripto en el Instituto antes del fallecimiento [@ley2263_2003, art. 1 (nuevo art. 64)].
+
+Estas reglas datan de 1992, cuando se aplicaban a la viuda, a la concubina y al viudo; la ley de
+2003 reescribió los artículos 62 a 64 en términos neutros para abrirlos al concubino, sin cambiar los
+montos ni las condiciones [@ley98_1992, art. 2 (arts. 62-64); @ley2263_2003, art. 1]. La reforma de
+2024 no modifica el artículo 62.
 
 {{< include _gen/ipsj-sobrevivientes-registre.md >}}
 
-<!-- TODO (documentaliste) règles d'âge et de durée pour le conjoint survivant (texte en vigueur) -->
+<!-- Règles du conjoint survivant : Ley 2263/2003 art. 1 et Ley 98/1992 art. 2, lus sur la BACN (lot H). -->
 
 ## La jubilación mínima {#sec-ipsj-minimo}
 

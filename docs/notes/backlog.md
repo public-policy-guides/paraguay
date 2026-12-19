@@ -633,6 +633,25 @@
       las cajas » : Fiscal 2023 233 892 → 222 688 cotisants ; Municipal 2023 5 862 → 8 474 ; Municipal 2021-2022 vides
       en 2024) ; l'index CDX de mtess.gov.py ne montre aucune autre édition → pas de série par caisse avant 2020 par
       cette voie (annuaires des caisses elles-mêmes, non cherchés).
+- [ ] (36e session, suite) Lot H (juriste, docs/notes/recherches-lot-h.md ; copies BACN + CEPAL au corpus, registre
+      sources 8db323f/5ff6815) intégré, citations recoupées sur les copies : IPS — art. 54 du DL 1860/1950 (copie CEPAL,
+      V-secondaire ; la Ley 7446 renvoie toujours à l'art. 54) et règles du conjoint survivant (40 ans, 3 annuités,
+      remariage 2 annuités, concubin 2/5 ans) ; CORRIGÉ : « art. 62 inchangé depuis 1992 » → Ley 2263/2003 l'ouvre au
+      concubin (dispositif ips-jubilaciones : entrée 2003, date_effet = publication 22-10-2003 faute d'article de
+      vigueur, comme pour la Ley 4290) ; 1950 : décès hors accident du travail = cuota mortuoria + capital seulement.
+      Caja Fiscal — forces avant 2026 lues (Ley 1115 art. 188 ; Ley 222 arts. 72, 75 ; Ley 4493 arts. 11-13 ; Ley 7280
+      arts. 87, 93, 280), 4 entrées au dispositif caja-fiscal, entrée « non classées » réduite à 2527/3856 ; Ley 7633
+      art. 17 maintient l'échelle de l'art. 75 (policiers à 10 ans). Index Retraites — règles des caisses bancaire (Ley
+      4773/2012), ANDE (Ley 6196/2019), parlementaire (Ley 7714/2026, Ley 6112/2018 arts. 12 et 17 — la note disait
+      « 12 et 14 » : c'est 17), Superintendance (Ley 7235/2023). 12 clés nouvelles (×3).
+      RESTE : taux des policiers juin 2024-17 mars 2026 (décrets de la Ley 7280) ; lignes 28-29 ans de l'art. 75 ;
+      Ley 222 modifiée (5757/2016, 5019/2013, 5505/2015, 5029/2013) ; Caja Municipal, CAJUBI, ferroviaires (Ley
+      238/1954, DL 1550 et 10.047), ANDE d'origine (Ley 71/1968, 1042/1983, 1300/1987) : non indexés à la BACN → Gaceta ;
+      DL 1860/1950 édition officielle ; date de la Ley 98/1992 (03-12 BACN / « 31-12 » Leyes 4290, 3404) ; vigueur de la
+      Ley 7714 (pas d'article repéré) ; banques : art. 9 (cotisations) en vigueur (Leyes 5762/2016, 6303/2019) non lu.
+      À CLARIFIER : _ips « Electricity company staff » (pension spéciale ANDE 42,5 % à 60 ans/15 ans, Ley 7446 art. 4,
+      régime IPS) vs caisse de l'ANDE (Ley 6196/2019, 2/3 à 60 ans/25 ans) : deux régimes distincts ? Lire Ley 7446 art. 4
+      et l'article de la Ley 98 qu'il modifie avant d'ajouter un renvoi.
 - [ ] (32e session, 2026-12-19 soir) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
       Caja Fiscal : déficits 2021-2025 forces 822 / Magisterio 597 / net 1 122 (IFP 2025 Tabla 33, p. 67) ; écart avec la
       présentation MEF (801/579/1 380 ≠ sommes de son propre tableau) dit ; cargos vacantes USD 84 M / 98 M (présentation
