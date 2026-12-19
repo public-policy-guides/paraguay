@@ -269,7 +269,7 @@
         (26e) Date d'effet de la Ley 2345 : pas d'article de vigueur, art. 18 (abrogations à la publication) et Código
         Civil art. 1 (lendemain de la publication → 31-12-2003), lus sur BACN ; phrase en + es, clé `ley1183_1985`.
         Gaceta Oficial INJOIGNABLE le 2026-12-19 (curl et reperes-py-gaceta : délai dépassé) → Ley 2527 dans la
-        Gaceta de 2004 à rechercher plus tard (le corpus Gaceta ne couvre que 2019 ; la Ley 2345 y est : getDocumento/22721).
+        Gaceta de 2004 à rechercher plus tard (27e : encore 502 Bad Gateway le 2026-12-19 15:55) (le corpus Gaceta ne couvre que 2019 ; la Ley 2345 y est : getDocumento/22721).
         (26e) Ley 2345 arts. 4 (assiette) et 11 (invalidité) ajoutés à l'historique ; art. 2 : l'interdiction de
         l'aguinaldo date de 2003, la Ley 2527 n'a ajouté que l'exception (lisiados, veteranos) — phrase en + es.
         Reste : art. 12 (survivants des lisiados et veteranos, hors chapitre).
@@ -277,7 +277,9 @@
         page MEF → `cajafiscal.resultado_<secteur>` (138 valeurs, securite-sociale.csv) ; figure `fig-caja-fiscal-secteurs`
         (tracé « secteurs ») et phrases (en + es) dans `sec-cf-rendement` de `_caja_fiscal` (Magisterio premier déficit
         depuis 2020, excédent de l'administration 2022-2023 avec les transferts « cargos vacantes ») ; test : somme des
-        secteurs = Totales (±3). TODO réduit : prix constants (déflateur à choisir).
+        secteurs = Totales (±3). ~~prix constants~~ fait en 27e : figure `fig-caja-fiscal-secteurs-prix-2025`
+        (IPC annuel BCP, cuadro 11 — même déflateur que l'IVA/IRP ; `Figure.prix_de`, `series_figure`) et paragraphe en + es ;
+        test `test_caja_fiscal_secteurs_prix_2025`. Reste : réformes de 2026 à marquer quand la série s'allongera.
       - [ ] Figures d'index, 2e temps (reste ; TODO dans les index) : IPS (cotisations et pensions) — INDÉCIDABLE
         d'ici : corpus/ips vide, portail IPS injoignable → Informe actuarial FCJP / Anuario via navigateur ; parts des dépenses/recettes de l'État
         et du PIB (à calculer = valeur « calculée, non observée », ou % publiés seulement ?). Le générateur est propre au dépôt : à remonter au socle

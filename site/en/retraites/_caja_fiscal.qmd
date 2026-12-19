@@ -194,9 +194,11 @@ In guaraníes, the ministry publishes the revenue, expenditure and balance of ea
 
 {{< include _gen/poids-caja-fiscal-secteurs.md >}}
 
-A series at constant prices, which would allow these figures to be set against the 2003 reform, is not available in this edition.
+Consumer prices almost tripled over the period (× 2.97 between 2003 and 2025) [@bcp-anexo-estadistico-2026-12-16, cuadro 11], so part of these increases is inflation. At 2025 prices, the deficit of the teachers' programme still rose from PYG 200 billion in 2003 to PYG 1,173 billion in 2025, almost six times as much, that of the police from PYG 165 billion to PYG 727 billion, and that of the armed forces from PYG 434 billion to PYG 688 billion, about three fifths more. The surplus of the civil administration peaked at PYG 1,056 billion in 2014 and fell to PYG 115 billion in 2025 (@fig-caja-fiscal-secteurs-prix-2025). For the scheme as a whole, the deficit went from PYG 660 billion in 2003 to PYG 2,560 billion in 2025, after a surplus of PYG 292 billion in 2014; these amounts at 2025 prices are computed here, not published.
 
-<!-- TODO (données) série par secteur en guaraníes constants (déflateur à choisir : IPC BCP ou déflateur du PIB) ; réformes de 2026 à marquer quand la série s'allongera -->
+{{< include _gen/poids-caja-fiscal-secteurs-prix-2025.md >}}
+
+<!-- TODO (données) réformes de 2026 à marquer sur les séries par secteur quand elles s'allongeront -->
 
 **The thirteenth payment is forbidden by law but paid through the budget.** Under article 2 of Ley 2345 of 2003, as worded by Ley 2527 of 2004, a pension of the Caja Fiscal gives right to twelve monthly payments a year, and any [year-end bonus](#g-aguinaldo) is expressly prohibited, except for the disabled and veterans of the Chaco War, who receive an extraordinary annual payment [@ley2527_2004, art. 1]. The ban was already in the text of 2003; Ley 2527 added only this exception [@ley2345_2003, art. 2; @ley2527_2004, art. 1]. A thirteenth payment is nevertheless paid every year: the Treasury transfers it in December under the budget law, and no contribution finances it [@mef_ifp_pgn2021, pp. 38-39; @mef-estudio-actuarial-caja-fiscal-2023, p. 143]. The Caja Fiscal publishes its accounts without this payment, so the annual series in guaraníes leave it out; in 2019, pension payments reached PYG 3,382 billion with it, against PYG 3,141 billion without [@mef_ifp_pgn2021, pp. 38-39].
 

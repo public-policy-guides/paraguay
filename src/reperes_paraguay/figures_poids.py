@@ -17,7 +17,7 @@ from __future__ import annotations
 import argparse
 import csv
 import io
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 LANGUES = ("en", "es")
@@ -57,6 +57,17 @@ def lire_series(chemin: Path) -> dict[str, dict]:
     return series
 
 
+def series_figure(fig: "Figure", racine: Path) -> dict[str, dict]:
+    """Séries de la figure ; si `prix_de`, montants × IPC(prix_de) / IPC(année) — valeurs calculées."""
+    series = lire_series(racine / fig.csv)
+    if fig.prix_de is None:
+        return series
+    ipc = lire_series(racine / CSV_MACRO)["bcp.ipc_1980"]
+    for c in fig.colonnes:
+        series[c.serie] = {a: v * ipc[fig.prix_de] / ipc[a] for a, v in series[c.serie].items()}
+    return series
+
+
 def nombre(x: float, langue: str, decimales: int = 0) -> str:
     """799664 → « 799,664 » (en) / « 799.664 » (es) ; 8.86 → « 8.86 » / « 8,86 »."""
     s = f"{x:,.{decimales}f}"
@@ -86,6 +97,7 @@ class Figure:
     csv: Path = CSV
     prefixe: str = "poids"  # nom des fichiers : _gen/<prefixe>-<slug>.{md,png}
     lacunes: tuple[int, ...] = ()  # « paliers » : années où le niveau n'est pas connu (pas de trait)
+    prix_de: int | None = None  # montants convertis aux prix de cette année (IPC annuel BCP, cuadro 11)
 
     @property
     def nom(self) -> str:
@@ -536,6 +548,30 @@ FIGURES = [
 ]
 
 
+# Résultat par secteur aux prix de 2025 : mêmes séries publiées, déflatées par l'IPC annuel du BCP
+_SECTEURS = next(f for f in FIGURES if f.slug == "caja-fiscal-secteurs")
+FIGURES.insert(FIGURES.index(_SECTEURS) + 1, replace(
+    _SECTEURS, slug="caja-fiscal-secteurs-prix-2025", prix_de=2025,
+    titre={"en": "Financial result of the Caja Fiscal by sector, 2003-2025 (PYG billion, 2025 prices)",
+           "es": "Resultado financiero de la Caja Fiscal por sector, 2003-2025 "
+                 "(miles de millones de PYG, precios de 2025)"},
+    source={"en": _SECTEURS.source["en"] + " Consumer price index: Banco Central del Paraguay, "
+                  "*Anexo Estadístico*, cuadro 11 [@bcp-anexo-estadistico-2026-12-16].",
+            "es": _SECTEURS.source["es"] + " Índice de precios al consumidor: Banco Central del "
+                  "Paraguay, *Anexo Estadístico*, cuadro 11 [@bcp-anexo-estadistico-2026-12-16]."},
+    note={"en": "the published amounts in current guaraníes, multiplied by the ratio of the annual "
+                "average consumer price index of 2025 to that of each year; the amounts at 2025 "
+                "prices are computed here, not observed. Same scope as the figure in current "
+                "guaraníes; a negative value is a deficit.",
+          "es": "los montos publicados en guaraníes corrientes, multiplicados por la razón entre el "
+                "índice de precios al consumidor promedio anual de 2025 y el de cada año; los montos a "
+                "precios de 2025 se calculan aquí, no se observan. Mismo alcance que el gráfico en "
+                "guaraníes corrientes; un valor negativo es un déficit."},
+    etiquettes={"en": {"y": "PYG billion, 2025 prices"},
+                "es": {"y": "Miles de millones de PYG de 2025"}},
+))
+
+
 def _annees(fig: Figure, series) -> list[int]:
     return sorted({a for c in fig.colonnes for a in series[c.serie]})
 
@@ -679,7 +715,7 @@ def _ecrire(chemin: Path, contenu: bytes) -> bool:
 def engendrer(racine: Path) -> list[Path]:
     ecrits = []
     for fig in FIGURES:
-        series = lire_series(racine / fig.csv)
+        series = series_figure(fig, racine)
         for langue in LANGUES:
             dossier = racine / "site" / langue / fig.volume
             for chemin, contenu in (

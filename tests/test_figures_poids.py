@@ -54,7 +54,7 @@ def test_caja_fiscal_flux():
 
 def test_blocs_a_jour():
     for fig in fp.FIGURES:
-        s = fp.lire_series(RACINE / fig.csv)
+        s = fp.series_figure(fig, RACINE)
         for langue in fp.LANGUES:
             md = RACINE / "site" / langue / fig.volume / "_gen" / f"{fig.nom}.md"
             assert md.read_text(encoding="utf-8") == fp.bloc(fig, s, langue), (
@@ -244,3 +244,19 @@ def test_recettes_prix_2025(fichier, ancre):
         for a, courant, constant in lignes:
             entier = lambda x: int(x.replace(",", "").replace(".", ""))
             assert entier(constant) == round(entier(courant) * i[2025] / i[int(a)]), (langue, ancre, a)
+
+
+def test_caja_fiscal_secteurs_prix_2025():
+    """Résultat par secteur aux prix de 2025 = montant publié × IPC 2025 / IPC de l'année (BCP, cuadro 11)."""
+    fig = next(f for f in fp.FIGURES if f.slug == "caja-fiscal-secteurs-prix-2025")
+    s, brut = fp.series_figure(fig, RACINE), fp.lire_series(RACINE / fp.CSV)
+    i = fp.lire_series(RACINE / fp.CSV_MACRO)["bcp.ipc_1980"]
+    for c in fig.colonnes:
+        assert s[c.serie][2025] == brut[c.serie][2025]
+        for a, v in brut[c.serie].items():
+            assert s[c.serie][a] == pytest.approx(v * i[2025] / i[a])
+    assert round(s["cajafiscal.resultado_magisterio"][2003] / 1000) == -200
+    for langue, montants in (("en", ("PYG 200 billion", "PYG 2,560 billion")),
+                             ("es", ("200 mil millones", "2.560 mil millones"))):
+        texte = (RACINE / "site" / langue / "retraites" / "_caja_fiscal.qmd").read_text(encoding="utf-8")
+        assert all(m in texte for m in montants)
