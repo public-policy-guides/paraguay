@@ -92,7 +92,7 @@ The law requires $r_t$ to be fixed on the basis of the year-on-year change in th
 | 2025 | 3.6 | 4.0 |
 | 2026 | 5.0 | 2.1 |
 
-: Rate of adjustment of the minimum wage and year-on-year consumer price inflation in June, 2016-2026 {#tbl-sml-ipc-juin .striped}
+: Rate of adjustment of the minimum wage and year-on-year consumer price inflation in June, 2016-2026 {#tbl-sml-ipc-juin .striped .tableau-prose}
 
 Source: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 December 2026, cuadro 11 (amounts) and cuadro 15 (consumer price index, Área Metropolitana de Asunción, year-on-year change in June) [@bcp-anexo-estadistico-2026-12-16]. Reading note: the rates of adjustment are computed here from the amounts of the central bank (@tbl-sml-bcp); for 2016 to 2023 they equal those published by the MTESS [@mtess_sml_evolucion_2023, p. 3], and for 2026 that computed from the decrees. The adjustment of 2016 took effect in November according to the MTESS, in December according to the central bank. The inflation rates are those published by the central bank.
 
@@ -304,7 +304,7 @@ The same table of the central bank gives, under each year, the periods during wh
 | July 2025 | 2,899,048 | 3.6 |
 | July 2026 | 3,044,000 | 5.0 |
 
-: Legal minimum wage, monthly, by month of change, January 1980 - July 2026 (guaraníes, current prices) {#tbl-sml-bcp .striped}
+: Legal minimum wage, monthly, by month of change, January 1980 - July 2026 (guaraníes, current prices) {#tbl-sml-bcp .striped .controle-source}
 
 Source: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 December 2026, cuadro 11, «Evolución del salario mínimo legal», periods of validity under each year [@bcp-anexo-estadistico-2026-12-16]. Reading note: the month is the first of the period in which the amount appears in the bank's table; it is the month from which the amount enters the bank's annual averages, not necessarily the date of effect of the text that set it, which has not been read before 2016. The rates of change are computed here from the amounts. The amount of April 1996 is published with a half guaraní. The amount of July 2026 is still in force in November 2026, the last month of the table.
 

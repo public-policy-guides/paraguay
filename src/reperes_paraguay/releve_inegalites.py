@@ -34,8 +34,9 @@ ENTETE = """\
 # Engendré par reperes_paraguay.releve_inegalites ; ne pas éditer à la main. Valeurs LUES.
 # ine-diptico-desigualdad-2022-2025 : tableaux « Indicadores de desigualdad de ingresos por área de residencia »
 #   et « … por año, según departamento ». gini = coeficiente de Gini ; gini_topcoding = Gini « top-coding
-#   (suavizado) » ; dlm = desviación logarítmica media ; p90_p10 = razón P90/P10.
-champ,annee,indicateur,valeur,source,localisation
+#   (suavizado) » ; dlm = desviación logarítmica media ; p90_p10 = razón P90/P10. serie = <indicateur>.<champ>,
+#   champ = Total, Urbana, Rural ou le département.
+serie,annee,valeur,unite,source,localisation
 """
 
 
@@ -170,7 +171,7 @@ def ecrire(rows, sortie: Path = SORTIE) -> None:
     with sortie.open("w", encoding="utf-8") as f:
         f.write(ENTETE)
         for r in rows:
-            f.write(f"{r['champ']},{r['annee']},{r['indicateur']},{r['valeur'].replace(',', '.')},"
+            f.write(f"{r['indicateur']}.{r['champ']},{r['annee']},{r['valeur'].replace(',', '.')},indice,"
                     f"ine-diptico-desigualdad-2022-2025,{r['loc']}\n")
 
 

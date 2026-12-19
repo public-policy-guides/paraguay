@@ -390,14 +390,13 @@ Distribución de Ingresos – 2025*, cuadro 4 [@ine_pobreza_monetaria_2025, p. 2
 
 Nota: encuesta estadística oficial (EPHC 2025), ingreso declarado por los hogares. Población de
 referencia: excluidos Boquerón, Alto Paraguay, comunidades indígenas, viviendas colectivas y
-empleados domésticos que residen en el hogar. Quintiles de la distribución del ingreso de los
-hogares tal como los define el INE.
+empleados domésticos que residen en el hogar. Hogares clasificados por quintiles de ingreso per cápita mensual
+[@ine_pobreza_monetaria_2025, p. 20].
 
 La pobreza monetaria, medida por la misma encuesta, es el tema de un capítulo del volumen de Marco
 general ([Pobreza monetaria](../cadre/_pauvrete.html#sec-pauvrete)).
 
 <!-- TODO (données) série py-ine-ingreso-adulto-mayor-part (total, Q1), 2022-2025, si l'INE publie les années antérieures de la nouvelle série -->
-<!-- TODO (documentaliste) quintiles : vérifier dans l'INE (cuadro 4) s'il s'agit de quintiles de revenu par habitant des ménages -->
 
 ## Base legislativa {.unnumbered}
 

@@ -64,7 +64,7 @@ Note: household-survey family (INE). Values rounded to the guaraní, as in the I
 | 2024 | 9.0 | 9.0 | 9.0 | 5.1 | 5.8 | 4.3 | 2.4 |
 | 2025 | 5.3 | 5.3 | 5.3 | 4.0 | 4.2 | 4.0 | 3.4 |
 
-: Yearly rise of the poverty lines and year-on-year consumer price inflation in June, 2023-2025 (%) {#tbl-pauvrete-lignes-ipc .striped}
+: Yearly rise of the poverty lines and year-on-year consumer price inflation in June, 2023-2025 (%) {#tbl-pauvrete-lignes-ipc .striped .tableau-prose}
 
 Source: lines, @tbl-pauvrete-lignes (rates calculated from the INE values); consumer price index, Banco Central del Paraguay, year-on-year changes in June as published [@bcp-anexo-estadistico-2026-12-16, cuadros 14 b and 15].
 
@@ -210,57 +210,38 @@ The INE also measures the inequality of household income by the [Gini index](#g-
 
 The press release summarises a two-page publication of the INE (*díptico*), which gives four indicators for each year from 2022 to 2025, for the country, by area and by department, on the weights revised in 2025 [@ine-diptico-desigualdad-2022-2025]. Besides the Gini index, the INE computes a top-coded Gini index (*suavizado*), in which the incomes of the households in the highest percentile are replaced by the upper limit of the 99th percentile, so as to limit the influence of the most volatile incomes; the [mean log deviation](#g-desviacion-logaritmica-media), a measure of the generalised entropy family that is zero for an equal distribution and grows with inequality; and the [ratio between the 90th and the 10th percentiles](#g-razon-p90-p10) of income (P90/P10), which compares only the two ends of the distribution, the income of the rich as a multiple of that of the poor [@ine-diptico-desigualdad-2022-2025].
 
-| Year | Area | Gini index | Gini index, top-coded | Mean log deviation | P90/P10 ratio |
-|---|---|---:|---:|---:|---:|
-| 2022 | Country | 0.445 | 0.423 | 0.341 | 7.554 |
-| 2023 | Country | 0.438 | 0.417 | 0.331 | 6.934 |
-| 2024 | Country | 0.439 | 0.415 | 0.334 | 6.831 |
-| 2025 | Country | 0.431 | 0.397 | 0.330 | 5.917 |
-| 2022 | Urban | 0.421 | 0.404 | 0.302 | 6.463 |
-| 2023 | Urban | 0.416 | 0.398 | 0.297 | 6.260 |
-| 2024 | Urban | 0.412 | 0.396 | 0.290 | 6.253 |
-| 2025 | Urban | 0.397 | 0.380 | 0.269 | 5.550 |
-| 2022 | Rural | 0.468 | 0.425 | 0.395 | 7.808 |
-| 2023 | Rural | 0.469 | 0.436 | 0.391 | 7.657 |
-| 2024 | Rural | 0.484 | 0.436 | 0.433 | 6.872 |
-| 2025 | Rural | 0.502 | 0.414 | 0.496 | 5.896 |
+{{< include _gen/pauvrete-inegalites.md >}}
 
-: Income inequality indicators by area, Paraguay, 2022-2025 (per capita household income; INE, EPHC, weights revised in 2025) {#tbl-pauvrete-inegalites-aires .striped}
+Nationally, the Gini index went from 0.445 in 2022 to 0.438 in 2023, 0.439 in 2024 and 0.431 in 2025 (@fig-pauvrete-inegalites). The P90/P10 ratio fell from 7.554 to 5.917, most of it between 2024 and 2025 (from 6.831). The movement differs by area. In urban areas, all four indicators fell between 2024 and 2025. In rural areas, the Gini index rose from 0.484 to 0.502 and the mean log deviation from 0.433 to 0.496, which the INE reads as a rise in rural inequality, while the top-coded Gini index fell from 0.436 to 0.414 and the P90/P10 ratio from 6.872 to 5.896 [@ine-diptico-desigualdad-2022-2025]. The indicators thus do not all move in the same direction in rural areas; on the mean log deviation, the INE attributes the slight national improvement to the urban areas.
 
-Source: Instituto Nacional de Estadística, *Desigualdad de ingresos 2022-2025* (díptico), table "Indicadores de desigualdad de ingresos por área de residencia" [@ine-diptico-desigualdad-2022-2025].
+By department, the díptico gives the four indicators for each year; those of 2025 are in @tbl-pauvrete-inegalites-departements. It gives no margin of error. The departmental samples of the same survey are small, as the precision of the departmental poverty rates shows (@tbl-pauvrete-departements), so that a change from one year to the next in a department — Caaguazú's Gini index rose from 0.512 in 2024 to 0.605 in 2025 — is to be read with caution.
 
-Note: household-survey family (INE). Excluding Boquerón and Alto Paraguay, indigenous communities and collective dwellings. Gini indices between 0 and 1; mean log deviation from 0 upwards; P90/P10: ratio of the upper limit of the ninth decile to that of the first decile. Values as published, to three decimals; the díptico gives no margin of error.
+::: {.callout-note collapse="true" title="Table: income inequality by department, 2025"}
 
-Nationally, the Gini index went from 0.445 in 2022 to 0.438 in 2023, 0.439 in 2024 and 0.431 in 2025 (@tbl-pauvrete-inegalites-aires). The P90/P10 ratio fell from 7.554 to 5.917, most of it between 2024 and 2025 (from 6.831). The movement differs by area. In urban areas, all four indicators fell between 2024 and 2025. In rural areas, the Gini index rose from 0.484 to 0.502 and the mean log deviation from 0.433 to 0.496, which the INE reads as a rise in rural inequality, while the top-coded Gini index fell from 0.436 to 0.414 and the P90/P10 ratio from 6.872 to 5.896 [@ine-diptico-desigualdad-2022-2025]. The indicators thus do not all move in the same direction in rural areas; on the mean log deviation, the INE attributes the slight national improvement to the urban areas.
-
-By department, the díptico gives the four indicators for each year (@tbl-pauvrete-inegalites-departements). It gives no margin of error. The departmental samples of the same survey are small, as the precision of the departmental poverty rates shows (@tbl-pauvrete-departements), so that a change from one year to the next in a department — Caaguazú's Gini index rose from 0.512 in 2024 to 0.605 in 2025 — is to be read with caution.
-
-::: {.callout-note collapse="true" title="Table: Gini index by department, 2022-2025"}
-
-| Department | 2022 | 2023 | 2024 | 2025 |
+| Department | Gini index | Gini index, top-coded | Mean log deviation | P90/P10 ratio |
 |---|---:|---:|---:|---:|
-| Caaguazú | 0.496 | 0.484 | 0.512 | 0.605 |
-| Canindeyú | 0.501 | 0.522 | 0.503 | 0.545 |
-| Asunción | 0.442 | 0.463 | 0.438 | 0.447 |
-| San Pedro | 0.505 | 0.470 | 0.455 | 0.441 |
-| Misiones | 0.468 | 0.462 | 0.465 | 0.438 |
-| Presidente Hayes | 0.412 | 0.410 | 0.457 | 0.434 |
-| Caazapá | 0.462 | 0.477 | 0.476 | 0.427 |
-| Guairá | 0.451 | 0.404 | 0.417 | 0.419 |
-| Itapúa | 0.457 | 0.458 | 0.439 | 0.415 |
-| Concepción | 0.476 | 0.459 | 0.437 | 0.415 |
-| Alto Paraná | 0.455 | 0.432 | 0.449 | 0.409 |
-| Paraguarí | 0.394 | 0.421 | 0.408 | 0.406 |
-| Amambay | 0.431 | 0.438 | 0.401 | 0.399 |
-| Ñeembucú | 0.426 | 0.432 | 0.423 | 0.366 |
-| Cordillera | 0.395 | 0.407 | 0.391 | 0.362 |
-| Central | 0.370 | 0.364 | 0.378 | 0.359 |
+| Caaguazú | 0.605 | 0.468 | 0.769 | 6.953 |
+| Canindeyú | 0.545 | 0.441 | 0.585 | 7.130 |
+| Asunción | 0.447 | 0.434 | 0.340 | 6.246 |
+| San Pedro | 0.441 | 0.425 | 0.332 | 7.530 |
+| Misiones | 0.438 | 0.421 | 0.324 | 6.045 |
+| Presidente Hayes | 0.434 | 0.407 | 0.338 | 5.014 |
+| Caazapá | 0.427 | 0.408 | 0.308 | 7.418 |
+| Guairá | 0.419 | 0.398 | 0.299 | 5.875 |
+| Concepción | 0.415 | 0.406 | 0.292 | 6.178 |
+| Itapúa | 0.415 | 0.393 | 0.294 | 7.067 |
+| Alto Paraná | 0.409 | 0.389 | 0.293 | 5.177 |
+| Paraguarí | 0.406 | 0.387 | 0.279 | 6.557 |
+| Amambay | 0.399 | 0.371 | 0.278 | 5.060 |
+| Ñeembucú | 0.366 | 0.354 | 0.221 | 5.220 |
+| Cordillera | 0.362 | 0.354 | 0.216 | 4.681 |
+| Central | 0.359 | 0.345 | 0.218 | 4.665 |
 
-: Gini index of per capita household income by department, Paraguay, 2022-2025 (INE, EPHC, weights revised in 2025), in decreasing order of the 2025 value {#tbl-pauvrete-inegalites-departements .striped}
+: Income inequality indicators by department, Paraguay, 2025 (per capita household income; INE, EPHC, weights revised in 2025), in decreasing order of the Gini index {#tbl-pauvrete-inegalites-departements .striped}
 
 Source: Instituto Nacional de Estadística, *Desigualdad de ingresos 2022-2025* (díptico), table "Indicadores de desigualdad de ingresos por año, según departamento" [@ine-diptico-desigualdad-2022-2025].
 
-Note: household-survey family (INE). Boquerón and Alto Paraguay are not covered. The table of the díptico also gives, for each department and year, the top-coded Gini index, the mean log deviation and the P90/P10 ratio; they are not reproduced here. No margin of error is published.
+Note: household-survey family (INE). Boquerón and Alto Paraguay are not covered. The díptico gives the same four indicators for each year from 2022 to 2024; only 2025 is reproduced here. No margin of error is published.
 
 :::
 

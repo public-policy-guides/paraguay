@@ -3,309 +3,310 @@
 # Engendré par reperes_paraguay.releve_inegalites ; ne pas éditer à la main. Valeurs LUES.
 # ine-diptico-desigualdad-2022-2025 : tableaux « Indicadores de desigualdad de ingresos por área de residencia »
 #   et « … por año, según departamento ». gini = coeficiente de Gini ; gini_topcoding = Gini « top-coding
-#   (suavizado) » ; dlm = desviación logarítmica media ; p90_p10 = razón P90/P10.
-champ,annee,indicateur,valeur,source,localisation
-Total,2022,gini,0.445,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Total,2022,gini_topcoding,0.423,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Total,2022,dlm,0.341,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Total,2022,p90_p10,7.554,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2022,gini,0.421,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2022,gini_topcoding,0.404,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2022,dlm,0.302,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2022,p90_p10,6.463,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2022,gini,0.468,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2022,gini_topcoding,0.425,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2022,dlm,0.395,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2022,p90_p10,7.808,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Total,2023,gini,0.438,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Total,2023,gini_topcoding,0.417,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Total,2023,dlm,0.331,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Total,2023,p90_p10,6.934,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2023,gini,0.416,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2023,gini_topcoding,0.398,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2023,dlm,0.297,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2023,p90_p10,6.260,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2023,gini,0.469,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2023,gini_topcoding,0.436,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2023,dlm,0.391,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2023,p90_p10,7.657,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Total,2024,gini,0.439,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Total,2024,gini_topcoding,0.415,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Total,2024,dlm,0.334,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Total,2024,p90_p10,6.831,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2024,gini,0.412,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2024,gini_topcoding,0.396,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2024,dlm,0.290,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2024,p90_p10,6.253,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2024,gini,0.484,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2024,gini_topcoding,0.436,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2024,dlm,0.433,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2024,p90_p10,6.872,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Total,2025,gini,0.431,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Total,2025,gini_topcoding,0.397,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Total,2025,dlm,0.330,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Total,2025,p90_p10,5.917,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2025,gini,0.397,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2025,gini_topcoding,0.380,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2025,dlm,0.269,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Urbana,2025,p90_p10,5.550,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2025,gini,0.502,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2025,gini_topcoding,0.414,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2025,dlm,0.496,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Rural,2025,p90_p10,5.896,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
-Asunción,2022,gini,0.442,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Asunción,2022,gini_topcoding,0.426,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Asunción,2022,dlm,0.330,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Asunción,2022,p90_p10,6.557,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Asunción,2023,gini,0.463,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Asunción,2023,gini_topcoding,0.422,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Asunción,2023,dlm,0.376,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Asunción,2023,p90_p10,9.061,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Asunción,2024,gini,0.438,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Asunción,2024,gini_topcoding,0.417,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Asunción,2024,dlm,0.322,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Asunción,2024,p90_p10,5.811,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Asunción,2025,gini,0.447,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Asunción,2025,gini_topcoding,0.434,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Asunción,2025,dlm,0.340,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Asunción,2025,p90_p10,6.246,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2022,gini,0.476,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2022,gini_topcoding,0.463,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2022,dlm,0.383,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2022,p90_p10,8.442,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2023,gini,0.459,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2023,gini_topcoding,0.445,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2023,dlm,0.365,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2023,p90_p10,6.755,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2024,gini,0.437,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2024,gini_topcoding,0.417,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2024,dlm,0.325,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2024,p90_p10,7.846,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2025,gini,0.415,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2025,gini_topcoding,0.406,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2025,dlm,0.292,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Concepción,2025,p90_p10,6.178,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2022,gini,0.505,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2022,gini_topcoding,0.462,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2022,dlm,0.452,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2022,p90_p10,10.733,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2023,gini,0.470,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2023,gini_topcoding,0.461,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2023,dlm,0.378,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2023,p90_p10,10.077,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2024,gini,0.455,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2024,gini_topcoding,0.440,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2024,dlm,0.352,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2024,p90_p10,8.889,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2025,gini,0.441,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2025,gini_topcoding,0.425,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2025,dlm,0.332,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-San Pedro,2025,p90_p10,7.530,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2022,gini,0.395,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2022,gini_topcoding,0.373,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2022,dlm,0.264,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2022,p90_p10,5.873,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2023,gini,0.407,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2023,gini_topcoding,0.391,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2023,dlm,0.276,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2023,p90_p10,6.231,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2024,gini,0.391,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2024,gini_topcoding,0.380,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2024,dlm,0.257,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2024,p90_p10,7.722,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2025,gini,0.362,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2025,gini_topcoding,0.354,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2025,dlm,0.216,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Cordillera,2025,p90_p10,4.681,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2022,gini,0.451,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2022,gini_topcoding,0.431,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2022,dlm,0.350,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2022,p90_p10,6.724,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2023,gini,0.404,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2023,gini_topcoding,0.391,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2023,dlm,0.273,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2023,p90_p10,7.060,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2024,gini,0.417,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2024,gini_topcoding,0.398,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2024,dlm,0.296,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2024,p90_p10,5.946,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2025,gini,0.419,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2025,gini_topcoding,0.398,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2025,dlm,0.299,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Guairá,2025,p90_p10,5.875,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2022,gini,0.496,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2022,gini_topcoding,0.443,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2022,dlm,0.457,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2022,p90_p10,7.957,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2023,gini,0.484,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2023,gini_topcoding,0.434,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2023,dlm,0.426,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2023,p90_p10,6.956,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2024,gini,0.512,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2024,gini_topcoding,0.478,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2024,dlm,0.509,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2024,p90_p10,6.606,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2025,gini,0.605,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2025,gini_topcoding,0.468,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2025,dlm,0.769,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caaguazú,2025,p90_p10,6.953,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2022,gini,0.462,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2022,gini_topcoding,0.449,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2022,dlm,0.361,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2022,p90_p10,8.572,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2023,gini,0.477,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2023,gini_topcoding,0.433,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2023,dlm,0.403,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2023,p90_p10,8.442,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2024,gini,0.476,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2024,gini_topcoding,0.432,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2024,dlm,0.400,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2024,p90_p10,8.394,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2025,gini,0.427,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2025,gini_topcoding,0.408,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2025,dlm,0.308,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Caazapá,2025,p90_p10,7.418,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2022,gini,0.457,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2022,gini_topcoding,0.414,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2022,dlm,0.366,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2022,p90_p10,6.837,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2023,gini,0.458,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2023,gini_topcoding,0.444,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2023,dlm,0.356,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2023,p90_p10,9.152,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2024,gini,0.439,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2024,gini_topcoding,0.421,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2024,dlm,0.329,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2024,p90_p10,6.530,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2025,gini,0.415,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2025,gini_topcoding,0.393,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2025,dlm,0.294,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Itapúa,2025,p90_p10,7.067,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2022,gini,0.468,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2022,gini_topcoding,0.428,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2022,dlm,0.394,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2022,p90_p10,6.498,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2023,gini,0.462,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2023,gini_topcoding,0.423,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2023,dlm,0.382,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2023,p90_p10,5.477,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2024,gini,0.465,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2024,gini_topcoding,0.439,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2024,dlm,0.379,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2024,p90_p10,7.649,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2025,gini,0.438,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2025,gini_topcoding,0.421,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2025,dlm,0.324,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Misiones,2025,p90_p10,6.045,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2022,gini,0.394,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2022,gini_topcoding,0.387,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2022,dlm,0.261,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2022,p90_p10,9.811,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2023,gini,0.421,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2023,gini_topcoding,0.406,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2023,dlm,0.301,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2023,p90_p10,8.234,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2024,gini,0.408,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2024,gini_topcoding,0.387,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2024,dlm,0.287,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2024,p90_p10,5.698,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2025,gini,0.406,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2025,gini_topcoding,0.387,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2025,dlm,0.279,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Paraguarí,2025,p90_p10,6.557,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2022,gini,0.455,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2022,gini_topcoding,0.434,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2022,dlm,0.364,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2022,p90_p10,6.948,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2023,gini,0.432,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2023,gini_topcoding,0.411,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2023,dlm,0.322,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2023,p90_p10,5.938,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2024,gini,0.449,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2024,gini_topcoding,0.414,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2024,dlm,0.365,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2024,p90_p10,6.037,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2025,gini,0.409,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2025,gini_topcoding,0.389,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2025,dlm,0.293,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Alto Paraná,2025,p90_p10,5.177,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2022,gini,0.370,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2022,gini_topcoding,0.359,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2022,dlm,0.228,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2022,p90_p10,5.475,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2023,gini,0.364,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2023,gini_topcoding,0.351,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2023,dlm,0.223,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2023,p90_p10,4.855,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2024,gini,0.378,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2024,gini_topcoding,0.367,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2024,dlm,0.242,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2024,p90_p10,5.096,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2025,gini,0.359,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2025,gini_topcoding,0.345,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2025,dlm,0.218,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Central,2025,p90_p10,4.665,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2022,gini,0.426,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2022,gini_topcoding,0.406,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2022,dlm,0.308,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2022,p90_p10,7.534,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2023,gini,0.432,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2023,gini_topcoding,0.416,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2023,dlm,0.319,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2023,p90_p10,5.870,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2024,gini,0.423,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2024,gini_topcoding,0.397,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2024,dlm,0.305,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2024,p90_p10,7.017,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2025,gini,0.366,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2025,gini_topcoding,0.354,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2025,dlm,0.221,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Ñeembucú,2025,p90_p10,5.220,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2022,gini,0.431,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2022,gini_topcoding,0.413,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2022,dlm,0.315,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2022,p90_p10,6.469,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2023,gini,0.438,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2023,gini_topcoding,0.429,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2023,dlm,0.329,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2023,p90_p10,6.485,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2024,gini,0.401,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2024,gini_topcoding,0.368,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2024,dlm,0.282,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2024,p90_p10,4.829,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2025,gini,0.399,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2025,gini_topcoding,0.371,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2025,dlm,0.278,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Amambay,2025,p90_p10,5.060,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2022,gini,0.501,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2022,gini_topcoding,0.465,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2022,dlm,0.450,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2022,p90_p10,10.171,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2023,gini,0.522,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2023,gini_topcoding,0.485,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2023,dlm,0.499,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2023,p90_p10,8.777,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2024,gini,0.503,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2024,gini_topcoding,0.466,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2024,dlm,0.450,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2024,p90_p10,9.451,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2025,gini,0.545,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2025,gini_topcoding,0.441,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2025,dlm,0.585,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Canindeyú,2025,p90_p10,7.130,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2022,gini,0.412,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2022,gini_topcoding,0.393,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2022,dlm,0.294,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2022,p90_p10,6.206,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2023,gini,0.410,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2023,gini_topcoding,0.396,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2023,dlm,0.286,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2023,p90_p10,5.842,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2024,gini,0.457,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2024,gini_topcoding,0.427,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2024,dlm,0.370,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2024,p90_p10,5.866,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2025,gini,0.434,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2025,gini_topcoding,0.407,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2025,dlm,0.338,ine-diptico-desigualdad-2022-2025,cuadro por departamento
-Presidente Hayes,2025,p90_p10,5.014,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+#   (suavizado) » ; dlm = desviación logarítmica media ; p90_p10 = razón P90/P10. serie = <indicateur>.<champ>,
+#   champ = Total, Urbana, Rural ou le département.
+serie,annee,valeur,unite,source,localisation
+gini.Total,2022,0.445,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini_topcoding.Total,2022,0.423,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+dlm.Total,2022,0.341,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+p90_p10.Total,2022,7.554,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini.Urbana,2022,0.421,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini_topcoding.Urbana,2022,0.404,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+dlm.Urbana,2022,0.302,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+p90_p10.Urbana,2022,6.463,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini.Rural,2022,0.468,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini_topcoding.Rural,2022,0.425,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+dlm.Rural,2022,0.395,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+p90_p10.Rural,2022,7.808,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini.Total,2023,0.438,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini_topcoding.Total,2023,0.417,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+dlm.Total,2023,0.331,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+p90_p10.Total,2023,6.934,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini.Urbana,2023,0.416,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini_topcoding.Urbana,2023,0.398,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+dlm.Urbana,2023,0.297,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+p90_p10.Urbana,2023,6.260,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini.Rural,2023,0.469,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini_topcoding.Rural,2023,0.436,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+dlm.Rural,2023,0.391,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+p90_p10.Rural,2023,7.657,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini.Total,2024,0.439,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini_topcoding.Total,2024,0.415,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+dlm.Total,2024,0.334,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+p90_p10.Total,2024,6.831,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini.Urbana,2024,0.412,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini_topcoding.Urbana,2024,0.396,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+dlm.Urbana,2024,0.290,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+p90_p10.Urbana,2024,6.253,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini.Rural,2024,0.484,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini_topcoding.Rural,2024,0.436,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+dlm.Rural,2024,0.433,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+p90_p10.Rural,2024,6.872,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini.Total,2025,0.431,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini_topcoding.Total,2025,0.397,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+dlm.Total,2025,0.330,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+p90_p10.Total,2025,5.917,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini.Urbana,2025,0.397,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini_topcoding.Urbana,2025,0.380,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+dlm.Urbana,2025,0.269,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+p90_p10.Urbana,2025,5.550,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini.Rural,2025,0.502,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini_topcoding.Rural,2025,0.414,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+dlm.Rural,2025,0.496,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+p90_p10.Rural,2025,5.896,indice,ine-diptico-desigualdad-2022-2025,cuadro por área de residencia
+gini.Asunción,2022,0.442,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Asunción,2022,0.426,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Asunción,2022,0.330,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Asunción,2022,6.557,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Asunción,2023,0.463,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Asunción,2023,0.422,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Asunción,2023,0.376,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Asunción,2023,9.061,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Asunción,2024,0.438,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Asunción,2024,0.417,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Asunción,2024,0.322,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Asunción,2024,5.811,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Asunción,2025,0.447,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Asunción,2025,0.434,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Asunción,2025,0.340,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Asunción,2025,6.246,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Concepción,2022,0.476,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Concepción,2022,0.463,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Concepción,2022,0.383,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Concepción,2022,8.442,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Concepción,2023,0.459,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Concepción,2023,0.445,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Concepción,2023,0.365,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Concepción,2023,6.755,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Concepción,2024,0.437,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Concepción,2024,0.417,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Concepción,2024,0.325,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Concepción,2024,7.846,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Concepción,2025,0.415,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Concepción,2025,0.406,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Concepción,2025,0.292,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Concepción,2025,6.178,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.San Pedro,2022,0.505,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.San Pedro,2022,0.462,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.San Pedro,2022,0.452,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.San Pedro,2022,10.733,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.San Pedro,2023,0.470,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.San Pedro,2023,0.461,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.San Pedro,2023,0.378,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.San Pedro,2023,10.077,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.San Pedro,2024,0.455,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.San Pedro,2024,0.440,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.San Pedro,2024,0.352,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.San Pedro,2024,8.889,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.San Pedro,2025,0.441,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.San Pedro,2025,0.425,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.San Pedro,2025,0.332,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.San Pedro,2025,7.530,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Cordillera,2022,0.395,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Cordillera,2022,0.373,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Cordillera,2022,0.264,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Cordillera,2022,5.873,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Cordillera,2023,0.407,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Cordillera,2023,0.391,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Cordillera,2023,0.276,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Cordillera,2023,6.231,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Cordillera,2024,0.391,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Cordillera,2024,0.380,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Cordillera,2024,0.257,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Cordillera,2024,7.722,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Cordillera,2025,0.362,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Cordillera,2025,0.354,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Cordillera,2025,0.216,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Cordillera,2025,4.681,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Guairá,2022,0.451,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Guairá,2022,0.431,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Guairá,2022,0.350,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Guairá,2022,6.724,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Guairá,2023,0.404,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Guairá,2023,0.391,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Guairá,2023,0.273,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Guairá,2023,7.060,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Guairá,2024,0.417,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Guairá,2024,0.398,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Guairá,2024,0.296,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Guairá,2024,5.946,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Guairá,2025,0.419,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Guairá,2025,0.398,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Guairá,2025,0.299,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Guairá,2025,5.875,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Caaguazú,2022,0.496,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Caaguazú,2022,0.443,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Caaguazú,2022,0.457,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Caaguazú,2022,7.957,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Caaguazú,2023,0.484,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Caaguazú,2023,0.434,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Caaguazú,2023,0.426,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Caaguazú,2023,6.956,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Caaguazú,2024,0.512,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Caaguazú,2024,0.478,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Caaguazú,2024,0.509,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Caaguazú,2024,6.606,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Caaguazú,2025,0.605,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Caaguazú,2025,0.468,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Caaguazú,2025,0.769,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Caaguazú,2025,6.953,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Caazapá,2022,0.462,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Caazapá,2022,0.449,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Caazapá,2022,0.361,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Caazapá,2022,8.572,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Caazapá,2023,0.477,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Caazapá,2023,0.433,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Caazapá,2023,0.403,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Caazapá,2023,8.442,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Caazapá,2024,0.476,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Caazapá,2024,0.432,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Caazapá,2024,0.400,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Caazapá,2024,8.394,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Caazapá,2025,0.427,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Caazapá,2025,0.408,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Caazapá,2025,0.308,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Caazapá,2025,7.418,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Itapúa,2022,0.457,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Itapúa,2022,0.414,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Itapúa,2022,0.366,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Itapúa,2022,6.837,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Itapúa,2023,0.458,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Itapúa,2023,0.444,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Itapúa,2023,0.356,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Itapúa,2023,9.152,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Itapúa,2024,0.439,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Itapúa,2024,0.421,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Itapúa,2024,0.329,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Itapúa,2024,6.530,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Itapúa,2025,0.415,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Itapúa,2025,0.393,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Itapúa,2025,0.294,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Itapúa,2025,7.067,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Misiones,2022,0.468,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Misiones,2022,0.428,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Misiones,2022,0.394,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Misiones,2022,6.498,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Misiones,2023,0.462,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Misiones,2023,0.423,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Misiones,2023,0.382,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Misiones,2023,5.477,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Misiones,2024,0.465,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Misiones,2024,0.439,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Misiones,2024,0.379,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Misiones,2024,7.649,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Misiones,2025,0.438,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Misiones,2025,0.421,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Misiones,2025,0.324,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Misiones,2025,6.045,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Paraguarí,2022,0.394,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Paraguarí,2022,0.387,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Paraguarí,2022,0.261,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Paraguarí,2022,9.811,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Paraguarí,2023,0.421,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Paraguarí,2023,0.406,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Paraguarí,2023,0.301,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Paraguarí,2023,8.234,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Paraguarí,2024,0.408,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Paraguarí,2024,0.387,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Paraguarí,2024,0.287,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Paraguarí,2024,5.698,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Paraguarí,2025,0.406,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Paraguarí,2025,0.387,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Paraguarí,2025,0.279,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Paraguarí,2025,6.557,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Alto Paraná,2022,0.455,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Alto Paraná,2022,0.434,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Alto Paraná,2022,0.364,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Alto Paraná,2022,6.948,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Alto Paraná,2023,0.432,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Alto Paraná,2023,0.411,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Alto Paraná,2023,0.322,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Alto Paraná,2023,5.938,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Alto Paraná,2024,0.449,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Alto Paraná,2024,0.414,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Alto Paraná,2024,0.365,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Alto Paraná,2024,6.037,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Alto Paraná,2025,0.409,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Alto Paraná,2025,0.389,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Alto Paraná,2025,0.293,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Alto Paraná,2025,5.177,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Central,2022,0.370,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Central,2022,0.359,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Central,2022,0.228,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Central,2022,5.475,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Central,2023,0.364,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Central,2023,0.351,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Central,2023,0.223,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Central,2023,4.855,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Central,2024,0.378,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Central,2024,0.367,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Central,2024,0.242,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Central,2024,5.096,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Central,2025,0.359,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Central,2025,0.345,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Central,2025,0.218,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Central,2025,4.665,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Ñeembucú,2022,0.426,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Ñeembucú,2022,0.406,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Ñeembucú,2022,0.308,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Ñeembucú,2022,7.534,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Ñeembucú,2023,0.432,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Ñeembucú,2023,0.416,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Ñeembucú,2023,0.319,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Ñeembucú,2023,5.870,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Ñeembucú,2024,0.423,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Ñeembucú,2024,0.397,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Ñeembucú,2024,0.305,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Ñeembucú,2024,7.017,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Ñeembucú,2025,0.366,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Ñeembucú,2025,0.354,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Ñeembucú,2025,0.221,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Ñeembucú,2025,5.220,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Amambay,2022,0.431,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Amambay,2022,0.413,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Amambay,2022,0.315,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Amambay,2022,6.469,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Amambay,2023,0.438,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Amambay,2023,0.429,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Amambay,2023,0.329,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Amambay,2023,6.485,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Amambay,2024,0.401,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Amambay,2024,0.368,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Amambay,2024,0.282,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Amambay,2024,4.829,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Amambay,2025,0.399,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Amambay,2025,0.371,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Amambay,2025,0.278,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Amambay,2025,5.060,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Canindeyú,2022,0.501,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Canindeyú,2022,0.465,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Canindeyú,2022,0.450,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Canindeyú,2022,10.171,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Canindeyú,2023,0.522,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Canindeyú,2023,0.485,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Canindeyú,2023,0.499,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Canindeyú,2023,8.777,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Canindeyú,2024,0.503,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Canindeyú,2024,0.466,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Canindeyú,2024,0.450,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Canindeyú,2024,9.451,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Canindeyú,2025,0.545,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Canindeyú,2025,0.441,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Canindeyú,2025,0.585,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Canindeyú,2025,7.130,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Presidente Hayes,2022,0.412,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Presidente Hayes,2022,0.393,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Presidente Hayes,2022,0.294,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Presidente Hayes,2022,6.206,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Presidente Hayes,2023,0.410,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Presidente Hayes,2023,0.396,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Presidente Hayes,2023,0.286,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Presidente Hayes,2023,5.842,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Presidente Hayes,2024,0.457,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Presidente Hayes,2024,0.427,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Presidente Hayes,2024,0.370,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Presidente Hayes,2024,5.866,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini.Presidente Hayes,2025,0.434,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+gini_topcoding.Presidente Hayes,2025,0.407,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+dlm.Presidente Hayes,2025,0.338,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento
+p90_p10.Presidente Hayes,2025,5.014,indice,ine-diptico-desigualdad-2022-2025,cuadro por departamento

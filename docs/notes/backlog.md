@@ -561,6 +561,15 @@
   - [ ] Socle / éditorial : `figures_riches` (22, non bloquant) signale toutes les figures de `figures_poids.py`
         (onglets « Chart/Data » sans les onglets riches du socle) ; migrer vers `socle.quarto.figure_serie` ou
         faire reconnaître ce bloc par le contrôle (session socle).
+- [ ] (30e session, 2026-12-19) Contrôle `tableaux` (cliquet `tableaux-bruts.lock.yml`) devenu bloquant avec le socle
+      f65bcb3 (reclassement 099056e) : 8 dépassements. Traités sans relever le cliquet : `.tableau-prose` pour les
+      tableaux de calcul (tbl-pauvrete-lignes-ipc, tbl-sml-ipc-juin, tbl-irp-seuil-reel, en + es) ; `.controle-source`
+      pour le registre replié tbl-sml-bcp ; inégalités converties (figure + coupe 2025). Cliquet inchangé (32).
+      RESTE (convention § 11) : convertir les 27 tableaux « serie » admis en composants riches (onglets) ; à faire
+      chapitre par chapitre, en commençant par _macro (5) et _pauvrete (4).
+  - Ressource non exploitée : INE « Población adulta mayor (60 y más años), EPHC 2025 » (doc. 310, avril 2026,
+    corpus/ephc-annuelle/doc/) : 784 803 personnes de 60 ans et plus (12,7 %), activité 45,3 %, occupation 44,3 %,
+    assurance IPS 30,4 % ; ni pauvreté ni pensions. Utile au chapitre pension universelle ou retraites (contexte).
 - [x] Chapitre `site/en/cadre/_pauvrete.qmd` rédigé (en) depuis `cadre-pauvrete-plan.yml` et `cadre-pauvrete-note.md`
       (ancre `sec-pauvrete`). Suites :
   - [x] (vérifié 24e session : 4 clés présentes) Bibliographe : fusionner `docs/notes/references-a-fusionner-pauvrete.json` (4 clés : ine-noticia-desigualdad-2025,
@@ -575,7 +584,7 @@
         `csv`, `prefixe`, tracé « lignes ») et incluses en + es ; extrême 2023 (4,4) confirmé sur tableau (p. 23).
   - [ ] Données (reste) : lignes py-ine-lpe/lpt-urbana/rural (xlsx lu, valeurs déjà en tableau), effectifs par aire,
         py-mef-pobreza-total-ancienne-ponderation (relais) ; blocs `_gen/` restants par la même voie (pas ppg-scaffold).
-  - [ ] Documentaliste : série rétropolée 1997-2021 (INE-POBREZA-SERIE-RETRO) ; ~~rapport Gini (INE-GINI-RAPPORT)~~ (30e : díptico INE doc. 312, copie Common Crawl TRONQUÉE à 5 Mio mais page des tableaux lisible → `releve_inegalites`, `data/series/inegalites.csv` (304 valeurs), `tbl-pauvrete-inegalites-aires` + `-departements` (repliée) en + es, glossaire DLM et P90/P10, test ; RESTE : copie entière du PDF quand ine.gov.py répondra, et relance du relevé) ; ~~méthode EIGCV / Ley 6670 art. 13 h~~ (30e : faits, clés `ine_eigcv_2011_metodologia`, `ley6670_2020`) ; méthode
+  - [ ] Documentaliste : série rétropolée 1997-2021 (INE-POBREZA-SERIE-RETRO) ; ~~rapport Gini (INE-GINI-RAPPORT)~~ (30e : díptico INE doc. 312, copie Common Crawl TRONQUÉE à 5 Mio mais page des tableaux lisible → `releve_inegalites`, `data/series/inegalites.csv` (304 valeurs), `fig-pauvrete-inegalites` (petits multiples, tracé `grille` de figures_poids, onglet Données) + `tbl-pauvrete-inegalites-departements` (coupe 2025, repliée) en + es, glossaire DLM et P90/P10, test ; RESTE : copie entière du PDF quand ine.gov.py répondra, et relance du relevé) ; ~~méthode EIGCV / Ley 6670 art. 13 h~~ (30e : faits, clés `ine_eigcv_2011_metodologia`, `ley6670_2020`) ; méthode
         du contrefactuel (PREST-INE-CONTREF) ; ~~IPC général/alimentaire~~ (29e : p. 32 « IPC de alimentos », vrai pour les lignes extrêmes seulement) ; ~~−0,5/−0,7 pt vs 0,2 pt~~
         (29e : effet conjoint p. 12 ; poids −0,8 à −1,7, almuerzo +0,2 à +1,6, pp. 8, 10 ; série anterior 2022-2024 au tableau) ; ~~extrême 2023~~ (fait) ;
         ~~définitions brecha/severidad~~ (29e : pp. 17-19, 27 ; glossaire sourcé) ; ~~départements complets~~ (29e : Anexo

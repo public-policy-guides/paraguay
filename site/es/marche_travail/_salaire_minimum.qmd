@@ -92,7 +92,7 @@ La ley exige que $r_t$ se fije sobre la base de la variación interanual del ín
 | 2025 | 3,6 | 4,0 |
 | 2026 | 5,0 | 2,1 |
 
-: Tasa de reajuste del salario mínimo e inflación interanual de precios al consumidor en junio, 2016-2026 {#tbl-sml-ipc-juin .striped}
+: Tasa de reajuste del salario mínimo e inflación interanual de precios al consumidor en junio, 2016-2026 {#tbl-sml-ipc-juin .striped .tableau-prose}
 
 Fuente: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 de diciembre de 2026, cuadro 11 (montos) y cuadro 15 (índice de precios al consumidor, Área Metropolitana de Asunción, variación interanual en junio) [@bcp-anexo-estadistico-2026-12-16]. Nota de lectura: las tasas de reajuste se calculan aquí a partir de los montos del banco central (@tbl-sml-bcp); de 2016 a 2023 son iguales a las publicadas por el MTESS [@mtess_sml_evolucion_2023, p. 3], y en 2026 a la calculada a partir de los decretos. El reajuste de 2016 rigió desde noviembre según el MTESS, desde diciembre según el banco central. Las tasas de inflación son las publicadas por el banco central.
 
@@ -304,7 +304,7 @@ El mismo cuadro del banco central da, bajo cada año, los períodos durante los 
 | Julio 2025 | 2.899.048 | 3,6 |
 | Julio 2026 | 3.044.000 | 5,0 |
 
-: Salario mínimo legal mensual, por mes de variación, enero de 1980 - julio de 2026 (guaraníes, precios corrientes) {#tbl-sml-bcp .striped}
+: Salario mínimo legal mensual, por mes de variación, enero de 1980 - julio de 2026 (guaraníes, precios corrientes) {#tbl-sml-bcp .striped .controle-source}
 
 Fuente: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 de diciembre de 2026, cuadro 11, «Evolución del salario mínimo legal», períodos de vigencia bajo cada año [@bcp-anexo-estadistico-2026-12-16]. Nota de lectura: el mes es el primero del período en que el monto figura en el cuadro del banco; es el mes a partir del cual el monto entra en los promedios anuales del banco, no necesariamente la fecha de vigencia del texto que lo fijó, que no se ha leído antes de 2016. Las tasas de variación se calculan aquí a partir de los montos. El monto de abril de 1996 se publica con medio guaraní. El monto de julio de 2026 sigue vigente en noviembre de 2026, último mes del cuadro.
 

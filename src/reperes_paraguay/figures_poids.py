@@ -26,6 +26,7 @@ CSV_PAUVRETE = Path("data/series/pauvrete.csv")
 CSV_SML = Path("data/series/salaire-minimum.csv")
 CSV_MACRO = Path("data/series/macro.csv")  # engendré par reperes_paraguay.releve_macro
 CSV_EMPLOI = Path("data/series/emploi.csv")  # engendré par reperes_paraguay.releve_emploi
+CSV_INEGALITES = Path("data/series/inegalites.csv")  # engendré par reperes_paraguay.releve_inegalites
 
 ONGLETS = {"en": ("Chart", "Data"), "es": ("Gráfico", "Datos")}
 SOURCE = {"en": "Source", "es": "Fuente"}
@@ -98,6 +99,7 @@ class Figure:
     prefixe: str = "poids"  # nom des fichiers : _gen/<prefixe>-<slug>.{md,png}
     lacunes: tuple[int, ...] = ()  # « paliers » : années où le niveau n'est pas connu (pas de trait)
     prix_de: int | None = None  # montants convertis aux prix de cette année (IPC annuel BCP, cuadro 11)
+    panneaux: tuple = ()  # « grille » : ({langue: titre}, (série, …)) par panneau ; légende = etiquettes
 
     @property
     def nom(self) -> str:
@@ -572,6 +574,48 @@ FIGURES.insert(FIGURES.index(_SECTEURS) + 1, replace(
 ))
 
 
+FIGURES.append(Figure(
+    slug="pauvrete-inegalites", volume="cadre", csv=CSV_INEGALITES, prefixe="",
+    titre={"en": "Income inequality indicators by area, Paraguay, 2022-2025 (per capita household income)",
+           "es": "Indicadores de desigualdad de ingresos por área, Paraguay, 2022-2025 (ingreso per cápita del hogar)"},
+    colonnes=[
+        Colonne("gini.Total", {"en": "Gini index, country", "es": "Índice de Gini, Total país"}, 3),
+        Colonne("gini.Urbana", {"en": "Gini index, urban", "es": "Índice de Gini, urbana"}, 3),
+        Colonne("gini.Rural", {"en": "Gini index, rural", "es": "Índice de Gini, rural"}, 3),
+        Colonne("gini_topcoding.Total", {"en": "Gini index, top-coded, country", "es": "Gini top-coding (suavizado), Total país"}, 3),
+        Colonne("gini_topcoding.Urbana", {"en": "Gini index, top-coded, urban", "es": "Gini top-coding (suavizado), urbana"}, 3),
+        Colonne("gini_topcoding.Rural", {"en": "Gini index, top-coded, rural", "es": "Gini top-coding (suavizado), rural"}, 3),
+        Colonne("dlm.Total", {"en": "Mean log deviation, country", "es": "Desviación logarítmica media, Total país"}, 3),
+        Colonne("dlm.Urbana", {"en": "Mean log deviation, urban", "es": "Desviación logarítmica media, urbana"}, 3),
+        Colonne("dlm.Rural", {"en": "Mean log deviation, rural", "es": "Desviación logarítmica media, rural"}, 3),
+        Colonne("p90_p10.Total", {"en": "P90/P10 ratio, country", "es": "Razón P90/P10, Total país"}, 3),
+        Colonne("p90_p10.Urbana", {"en": "P90/P10 ratio, urban", "es": "Razón P90/P10, urbana"}, 3),
+        Colonne("p90_p10.Rural", {"en": "P90/P10 ratio, rural", "es": "Razón P90/P10, rural"}, 3),
+    ],
+    panneaux=(
+        ({"en": "Gini index", "es": "Índice de Gini"}, ("gini.Total", "gini.Urbana", "gini.Rural")),
+        ({"en": "Gini index, top-coded", "es": "Gini top-coding (suavizado)"}, ("gini_topcoding.Total", "gini_topcoding.Urbana", "gini_topcoding.Rural")),
+        ({"en": "Mean log deviation", "es": "Desviación logarítmica media"}, ("dlm.Total", "dlm.Urbana", "dlm.Rural")),
+        ({"en": "P90/P10 ratio", "es": "Razón P90/P10"}, ("p90_p10.Total", "p90_p10.Urbana", "p90_p10.Rural")),
+    ),
+    source={"en": "Instituto Nacional de Estadística (INE), *Desigualdad de ingresos 2022-2025* (díptico), table "
+                  "\"Indicadores de desigualdad de ingresos por área de residencia\" [@ine-diptico-desigualdad-2022-2025].",
+            "es": "Instituto Nacional de Estadística (INE), *Desigualdad de ingresos 2022-2025* (díptico), cuadro "
+                  "«Indicadores de desigualdad de ingresos por área de residencia» [@ine-diptico-desigualdad-2022-2025]."},
+    note={"en": "household-survey family (INE, EPHC, annual), weights revised in 2025. Excluding Boquerón and Alto "
+                "Paraguay, indigenous communities and collective dwellings. Gini indices between 0 and 1; mean log "
+                "deviation from 0 upwards; P90/P10: ratio of the upper limit of the ninth decile to that of the first "
+                "decile. Values as published, to three decimals; the díptico gives no margin of error.",
+          "es": "familia de las encuestas de hogares (INE, EPHC, anual), factores de expansión revisados en 2025. "
+                "Excluye Boquerón y Alto Paraguay, las comunidades indígenas y las viviendas colectivas. Índices de "
+                "Gini entre 0 y 1; desviación logarítmica media desde 0; P90/P10: cociente entre el límite superior "
+                "del noveno decil y el del primer decil. Valores publicados, con tres decimales; el díptico no da "
+                "márgenes de error."},
+    trace="grille",
+    etiquettes={"en": {"Total": "Country", "Urbana": "Urban", "Rural": "Rural"},
+                "es": {"Total": "Total país", "Urbana": "Urbana", "Rural": "Rural"}},
+))
+
 def _annees(fig: Figure, series) -> list[int]:
     return sorted({a for c in fig.colonnes for a in series[c.serie]})
 
@@ -643,6 +687,20 @@ def graphique(fig: Figure, series, langue: str):
         ax.set_ylabel(fig.etiquettes[langue]["y"])
         ax.legend(frameon=False, fontsize=9)
         annees = list(range(annees[0][0], annees[-1][0] + 1))
+    elif fig.trace == "grille":
+        # petits multiples : un panneau par indicateur, mêmes séries (aires) dans chaque panneau
+        n = len(fig.panneaux)
+        f, axes = plt.subplots((n + 1) // 2, 2, figsize=(9, 3.2 * ((n + 1) // 2)))
+        for k, (ax, (titre, ids)) in enumerate(zip(f.axes, fig.panneaux)):
+            for sid, couleur, marque in zip(ids, (gris, bleu, orange), ("o", "s", "^")):
+                s = series[sid]
+                ax.plot(annees, [s[a] for a in annees], marker=marque, color=couleur,
+                        label=fig.etiquettes[langue][sid.split(".", 1)[1]])
+            ax.set_title(titre[langue], fontsize=10)
+            ax.set_ylim(bottom=0)
+            if k == 0:
+                ax.legend(frameon=False, fontsize=9, loc="lower left")
+        sep = (lambda v, _p: nombre(v, langue, 1 if v == 0 or abs(v) >= 1 else 2))
     elif fig.trace == "paliers":
         # niveau constant d'une date d'effet à la suivante ; pas de trait à travers une lacune
         s = series[fig.colonnes[0].serie]

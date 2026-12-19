@@ -2238,5 +2238,26 @@
   "language": "es",
   "URL": "https://www.ine.gov.py/Publicaciones/Biblioteca/documento/312/Diptico%20desigualdad%20de%20ingresos_2022-2025_INE.pdf",
   "note": "Díptico de 2 p. (fecha: Last-Modified del servidor, 08-05-2026; comunicado del 11-05-2026). Copia Common Crawl vía Wayback (20260606023223) truncada a 5 MiB de 7 268 292 bytes: la página de los cuadros (flujo de contenido completo) se leyó por coordenadas el 2026-12-19; ine.gov.py inalcanzable."
+ },
+ {
+  "id": "bcp-nota-prensa-ano-base-2014",
+  "type": "report",
+  "title": "Nota de prensa: Nuevo año base de las cuentas nacionales del Paraguay (periodo base: año 2014)",
+  "author": [
+   {
+    "literal": "Banco Central del Paraguay (BCP)"
+   }
+  ],
+  "publisher": "Banco Central del Paraguay, Estudios Económicos, División Cuentas Nacionales Anuales",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     5
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "PDF de 14 p. (anexo: principales resultados, pp. 9-14). Copia del corpus (nota-prensa-cna-cab-2014-2018-05-29.pdf, descargada de bcp.gov.py por navegador); URL de origen no registrada (bcp.gov.py inalcanzable por curl). Leído el 2026-12-19."
  }
 ]

@@ -141,7 +141,7 @@ On 1 January 2026, the IRP is the tax enacted in 2019 and in force since 1 Janua
 | 2024 | 3.8 | 27.0 | 63.0 |
 | 2025 | 3.1 | 30.9 | 61.1 |
 
-: Threshold of the tax on personal-service income in constant guaraníes, 2020-2025 {#tbl-irp-seuil-reel .striped}
+: Threshold of the tax on personal-service income in constant guaraníes, 2020-2025 {#tbl-irp-seuil-reel .striped .tableau-prose}
 
 Source: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 December 2026, cuadro 15 (consumer price index, Área Metropolitana de Asunción, December values) [@bcp-anexo-estadistico-2026-12-16]; threshold [@ley6380_2019, art. 62]. Reading note: the inflation rates are those published by the central bank; the cumulative change and the deflated threshold are computed here from its index, December 2019 being taken as the starting point because the IRP took effect on 1 January 2020. They are computed values, not observed ones.
 

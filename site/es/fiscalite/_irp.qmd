@@ -348,7 +348,7 @@ cargo queda fuera de su alcance [@ley6380_2019, arts. 65 y 139]. Su valor en gua
 | 2024 | 3,8 | 27,0 | 63,0 |
 | 2025 | 3,1 | 30,9 | 61,1 |
 
-: Umbral del impuesto sobre las rentas de servicios personales en guaraníes constantes, 2020-2025 {#tbl-irp-seuil-reel .striped}
+: Umbral del impuesto sobre las rentas de servicios personales en guaraníes constantes, 2020-2025 {#tbl-irp-seuil-reel .striped .tableau-prose}
 
 Fuente: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 de diciembre de 2026, cuadro 15 (índice de precios al consumidor, Área Metropolitana de Asunción, valores de diciembre) [@bcp-anexo-estadistico-2026-12-16]; umbral [@ley6380_2019, art. 62]. Nota de lectura: las tasas de inflación son las que publica el banco central; la variación acumulada y el umbral deflactado se calculan aquí a partir de su índice, tomando diciembre de 2019 como punto de partida porque el IRP entró en vigor el 1 de enero de 2020. Son valores calculados, no observados.
 
