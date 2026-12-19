@@ -640,3 +640,28 @@ def test_couverture_pensions():
     assert (r("aporte_asal.Urbana", 2022), r("aporte_asal.Rural", 2022)) == (50.9, 29.6)
     assert s["aporte_asal_n.Total"][2022] == 808737
     assert [r(f"aporte_asal60.{c}", 2021) for c in ("Total", "Hombres", "Mujeres")] == [42.8, 38.6, 53.2]
+
+
+def test_cajas_bess():
+    """Sept caisses du MTESS (BESS 2025, cuadros 67-72) : contrôles du relevé rejoués sur le CSV, chiffres de la
+    prose de retraites/index figés, tableau engendré à jour (en + es)."""
+    from reperes_paraguay import releve_cajas as rc
+
+    t = rc.depuis_csv(RACINE / rc.SORTIE)
+    for ind in ("cotizantes", "pasivos"):
+        for a in rc.ANNEES:
+            assert sum(v[a] for c, v in t[ind].items() if c != "total" and a in v) == t[ind]["total"][a]
+    for c, v in t["tasa"].items():
+        for a, r in v.items():
+            assert abs(100 * t["beneficio"][c][a] / t["salario"][c][a] - r) <= 0.05, (c, a)
+    assert 2022 not in t["salario"]["cajubi"]
+    assert [t["cotizantes"][c][2024] for c in ("bancaria", "municipal", "ande", "cajubi", "ferroviaria")] \
+        == [12612, 8807, 4867, 1599, 3]
+    assert (t["ratio"]["cajubi"][2024], t["ratio"]["ande"][2024], t["pasivos"]["ferroviaria"][2020]) == (0.69, 1.82, 373)
+    baisse = [c for c in ("bancaria", "municipal", "ande", "cajubi", "ferroviaria")
+              if t["ratio"][c][2024] < t["ratio"][c][2020]]
+    assert baisse == ["bancaria", "municipal", "ande", "cajubi"]  # « four of the five funds »
+    assert t["salario"]["ferroviaria"][2020] == t["salario"]["ferroviaria"][2022]
+    for langue in rc.TEXTES:
+        assert rc.chemin_tableau(langue, RACINE).read_text(encoding="utf-8") == rc.tableau(t, langue), (
+            "relancer python -m reperes_paraguay.releve_cajas")

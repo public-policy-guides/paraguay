@@ -1,0 +1,232 @@
+# Statistiques comparées des caisses de retraite, décembre 2020-2024, d'après le MTESS, Boletín Estadístico de
+#   Seguridad Social 2025, cuadros 67-72 (corpus/mtess/boletin-seguridad-social-2025.pdf).
+# Engendré par reperes_paraguay.releve_cajas ; ne pas éditer à la main. Valeurs LUES.
+# caja.<indicateur>.<caisse> ; indicateurs : cotizantes (cotisants actifs), pasivos (retraités et pensionnés),
+#   ratio (cotisants par pensionné, publié), salario (salaire moyen des cotisants), beneficio (prestation moyenne),
+#   tasa (prestation moyenne en % du salaire moyen, publiée). Caisses : ips, fiscal, bancaria, municipal, ande,
+#   cajubi, ferroviaria, total (cuadros 67, 68, 70, 71). CAJUBI 2022 : case vide dans la source.
+serie,annee,valeur,unite,source,localisation
+caja.cotizantes.ips,2020,557564,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.ips,2021,608074,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.ips,2022,699728,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.ips,2023,726972,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.ips,2024,799664,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.fiscal,2020,215465,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.fiscal,2021,217420,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.fiscal,2022,219043,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.fiscal,2023,222688,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.fiscal,2024,222795,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.bancaria,2020,12250,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.bancaria,2021,12493,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.bancaria,2022,12522,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.bancaria,2023,12928,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.bancaria,2024,12612,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.municipal,2020,7611,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.municipal,2021,8658,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.municipal,2022,8618,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.municipal,2023,8474,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.municipal,2024,8807,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.ande,2020,4172,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.ande,2021,4903,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.ande,2022,4887,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.ande,2023,4970,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.ande,2024,4867,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.cajubi,2020,1540,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.cajubi,2021,1434,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.cajubi,2023,1631,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.cajubi,2024,1599,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.ferroviaria,2020,4,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.ferroviaria,2021,4,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.ferroviaria,2022,4,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.ferroviaria,2023,3,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.ferroviaria,2024,3,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.total,2020,798606,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.total,2021,852986,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.total,2022,944802,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.total,2023,977666,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.cotizantes.total,2024,1050347,personas,mtess_bess_2025,cuadro 67 p. 122
+caja.pasivos.ips,2020,61962,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.ips,2021,64236,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.ips,2022,69669,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.ips,2023,76105,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.ips,2024,90280,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.fiscal,2020,67339,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.fiscal,2021,67797,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.fiscal,2022,70619,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.fiscal,2023,74330,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.fiscal,2024,78967,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.bancaria,2020,2878,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.bancaria,2021,2990,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.bancaria,2022,2740,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.bancaria,2023,3104,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.bancaria,2024,3167,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.municipal,2020,2062,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.municipal,2021,2154,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.municipal,2022,2300,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.municipal,2023,2430,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.municipal,2024,2521,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.ande,2020,2216,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.ande,2021,2278,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.ande,2022,2458,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.ande,2023,2556,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.ande,2024,2668,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.cajubi,2020,2056,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.cajubi,2021,2151,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.cajubi,2023,2277,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.cajubi,2024,2329,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.ferroviaria,2020,373,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.ferroviaria,2021,373,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.ferroviaria,2022,373,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.ferroviaria,2023,321,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.ferroviaria,2024,279,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.total,2020,138886,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.total,2021,141979,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.total,2022,148159,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.total,2023,161123,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.pasivos.total,2024,180211,personas,mtess_bess_2025,cuadro 68 p. 122
+caja.ratio.ips,2020,9.0,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.ips,2021,9.47,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.ips,2022,10.04,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.ips,2023,9.55,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.ips,2024,8.86,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.bancaria,2020,4.26,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.bancaria,2021,4.18,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.bancaria,2022,4.57,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.bancaria,2023,4.16,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.bancaria,2024,3.98,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.municipal,2020,3.69,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.municipal,2021,4.02,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.municipal,2022,3.75,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.municipal,2023,3.49,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.municipal,2024,3.49,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.fiscal,2020,3.2,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.fiscal,2021,3.21,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.fiscal,2022,3.1,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.fiscal,2023,3.0,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.fiscal,2024,2.82,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.ande,2020,1.88,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.ande,2021,2.15,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.ande,2022,1.99,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.ande,2023,1.94,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.ande,2024,1.82,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.cajubi,2020,0.75,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.cajubi,2021,0.67,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.cajubi,2023,0.72,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.cajubi,2024,0.69,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.ferroviaria,2020,0.01,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.ferroviaria,2021,0.01,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.ferroviaria,2022,0.01,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.ferroviaria,2023,0.01,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.ratio.ferroviaria,2024,0.01,cotizantes por jubilado/pensionado,mtess_bess_2025,cuadro 69 p. 123
+caja.salario.cajubi,2020,23339758,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.cajubi,2021,24982361,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.cajubi,2023,27095496,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.cajubi,2024,29027992,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.ande,2020,11756114,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.ande,2021,11655528,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.ande,2022,12533411,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.ande,2023,13286354,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.ande,2024,13934709,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.ferroviaria,2020,8408648,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.ferroviaria,2021,8408648,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.ferroviaria,2022,8408648,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.ferroviaria,2023,13701023,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.ferroviaria,2024,13701023,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.bancaria,2020,9092517,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.bancaria,2021,9617920,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.bancaria,2022,10179244,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.bancaria,2023,10787522,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.bancaria,2024,11481252,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.fiscal,2020,5726166,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.fiscal,2021,5653611,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.fiscal,2022,5934458,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.fiscal,2023,6453503,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.fiscal,2024,6849978,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.ips,2020,3532499,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.ips,2021,3697058,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.ips,2022,3960430,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.ips,2023,4178516,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.ips,2024,4264630,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.municipal,2020,3380442,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.municipal,2021,4120528,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.municipal,2022,4118994,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.municipal,2023,4208133,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.municipal,2024,4162974,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.total,2020,4295257,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.total,2021,4370855,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.total,2022,4556995,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.total,2023,4877157,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.salario.total,2024,4971777,PYG por mes,mtess_bess_2025,cuadro 70 p. 124
+caja.beneficio.cajubi,2020,17814675,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.cajubi,2021,18340092,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.cajubi,2023,22024338,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.cajubi,2024,23066119,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.bancaria,2020,8127303,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.bancaria,2021,8525387,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.bancaria,2022,6781869,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.bancaria,2023,10514104,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.bancaria,2024,11227880,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.ande,2020,6532497,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.ande,2021,6903458,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.ande,2022,7421268,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.ande,2023,8244799,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.ande,2024,8788684,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.fiscal,2020,4203442,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.fiscal,2021,4362671,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.fiscal,2022,4718119,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.fiscal,2023,5204393,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.fiscal,2024,5519468,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.ips,2020,3567114,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.ips,2021,3709817,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.ips,2022,3961743,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.ips,2023,4279463,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.ips,2024,4453446,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.municipal,2020,2812060,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.municipal,2021,2910336,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.municipal,2022,3007480,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.municipal,2023,3047769,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.municipal,2024,3076494,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.ferroviaria,2020,1952659,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.ferroviaria,2021,1952659,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.ferroviaria,2022,1952659,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.ferroviaria,2023,2238513,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.ferroviaria,2024,2968409,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.total,2020,4212817,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.total,2021,4379123,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.total,2022,4411942,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.total,2023,5117299,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.beneficio.total,2024,5322788,PYG por mes,mtess_bess_2025,cuadro 71 p. 124
+caja.tasa.ips,2020,101.0,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.ips,2021,100.3,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.ips,2022,100.0,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.ips,2023,102.4,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.ips,2024,104.4,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.bancaria,2020,89.4,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.bancaria,2021,88.6,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.bancaria,2022,66.6,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.bancaria,2023,97.5,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.bancaria,2024,97.8,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.fiscal,2020,73.4,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.fiscal,2021,77.2,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.fiscal,2022,79.5,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.fiscal,2023,80.6,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.fiscal,2024,80.6,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.cajubi,2020,76.3,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.cajubi,2021,73.4,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.cajubi,2023,81.3,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.cajubi,2024,79.5,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.municipal,2020,83.2,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.municipal,2021,70.6,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.municipal,2022,73.0,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.municipal,2023,72.4,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.municipal,2024,73.9,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.ande,2020,55.6,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.ande,2021,59.2,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.ande,2022,59.2,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.ande,2023,62.1,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.ande,2024,63.1,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.ferroviaria,2020,23.2,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.ferroviaria,2021,23.2,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.ferroviaria,2022,23.2,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.ferroviaria,2023,16.3,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125
+caja.tasa.ferroviaria,2024,21.7,% del salario promedio,mtess_bess_2025,cuadro 72 p. 125

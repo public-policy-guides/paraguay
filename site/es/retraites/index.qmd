@@ -7,8 +7,8 @@ sector privado y les paga una jubilación ordinaria a los 60 años con 25 años 
 promedio de los últimos 36 meses a los últimos 120 [@ley7446_2024, arts. 2 y 6]. El segundo es la
 [Caja Fiscal](#g-caja-fiscal), el régimen de los funcionarios públicos, docentes, personal
 universitario, jueces, policía y fuerzas armadas, reformado en marzo de 2026 [@ley7633_2026]. Otras
-cajas gremiales — bancaria, municipal, ANDE, Itaipú, parlamentaria, ferroviaria — se tratarán más
-adelante. La pensión no contributiva para personas mayores se describe en el volumen de Prestaciones
+cinco cajas gremiales — bancaria, municipal, ANDE, Itaipú, ferroviaria — se presentan más abajo
+solo por sus cifras; sus reglas, y las de la caja parlamentaria, se tratarán más adelante. La pensión no contributiva para personas mayores se describe en el volumen de Prestaciones
 sociales.
 
 | Régimen | A quién cubre | Administrador | Textos fundacionales vigentes | Capítulo |
@@ -25,9 +25,15 @@ Lo que pesan estos regímenes se conoce solo en parte. **El IPS tiene más de tr
 los cotizantes activos de la Caja Fiscal, pero apenas más jubilados.** En diciembre de 2024, el IPS
 contaba con 799.664 cotizantes activos y 90.280 jubilados y pensionados, es decir 8,86 cotizantes por
 jubilado; la Caja Fiscal contaba con 222.795 y 78.967, es decir 2,82 (@fig-retraites-effectifs)
-[@mtess_bess_2025, p. 122].
+[@mtess_bess_2025, pp. 122-123].
 
 {{< include _gen/poids-retraites-effectifs.md >}}
+
+Cinco cajas más pequeñas completan el panorama trazado por el Ministerio de Trabajo: las de los empleados bancarios (*Caja de Jubilaciones y Pensiones de Empleados de Bancos y Afines*), del personal municipal (*Caja Municipal*), del personal de la empresa nacional de electricidad (ANDE), del personal de la Itaipú Binacional (CAJUBI) y de los trabajadores ferroviarios (*Caja de Seguros Sociales de Empleados y Obreros Ferroviarios*) [@mtess_bess_2025, p. 2]. **Son pequeñas, y dos de ellas tienen ya menos cotizantes que jubilados.** En diciembre de 2024, la caja de los empleados bancarios contaba con 12.612 cotizantes activos, la Caja Municipal con 8.807, la caja de la ANDE con 4.867, la CAJUBI con 1.599 y la caja ferroviaria con 3, frente a 279 jubilados y pensionados; la CAJUBI tenía 0,69 cotizantes por jubilado y la caja de la ANDE 1,82 (@tbl-retraites-cajas) [@mtess_bess_2025, pp. 122-123]. De 2020 a 2024 esta relación bajó en cuatro de las cinco cajas — de 4,26 a 3,98 en la caja bancaria, de 0,75 a 0,69 en la CAJUBI — y se mantuvo en 0,01 en la caja ferroviaria, cuyos jubilados y pensionados pasaron de 373 a 279.
+
+{{< include _gen/cajas-2024.md >}}
+
+**Los salarios y los beneficios promedio difieren mucho de una caja a otra.** El salario promedio de los cotizantes de la CAJUBI, 29,0 millones de guaraníes por mes en diciembre de 2024, es casi siete veces el de los cotizantes del IPS, 4,3 millones, y su beneficio promedio, 23,1 millones, más de cinco veces el del IPS, 4,5 millones [@mtess_bess_2025, p. 124]. Comparado con el salario promedio de los cotizantes activos, el beneficio promedio es más alto en el IPS (104,4 %) y en la caja bancaria (97,8 %), y más bajo en la caja de la ANDE (63,1 %) y en la caja ferroviaria (21,7 %) [@mtess_bess_2025, p. 125]. Estas relaciones comparan promedios de stocks — todos los jubilados y pensionados, sobrevivientes incluidos, frente a todos los cotizantes — y no son tasas de reemplazo. La caja ferroviaria informa el mismo salario y el mismo beneficio promedio para 2020, 2021 y 2022, y la CAJUBI no informó datos para 2022. La caja parlamentaria no está cubierta por el boletín; las reglas de estas cinco cajas no se describen en esta edición.
 
 **El déficit de la Caja Fiscal se duplicó con creces entre 2023 y 2025**, de USD 156 millones a
 USD 379 millones, el 0,8 % del PIB. El programa no civil, el de las Fuerzas Armadas y la Policía,
