@@ -138,3 +138,18 @@ Ingreso, del Gasto, Superávit/Déficit, 6 sectores + total, **2003-2025**. Aucu
 - Restes : périmètre (13e haber, transferts) à confirmer par la DGJP ; étude actuarielle au 31-12-2023 (sept. 2024,
   `corpus/mef/caja-fiscal-estudio-actuarial-2023.pdf`) lue par mots-clés seulement ; projections 2024 en PYG de
   l'Informe actuarial 2026-01-30 (tableaux 26, 31, 32, population fermée) non reprises (projections, pas des flux observés).
+
+## 9. 25e session (2026-12-19, horloge) : 13e haber et étude actuarielle 2023
+
+- **13e haber.** Ley 2527/2004 art. 1 (fiche BACN lue ; copie `corpus/bacn/ley-2527-2004-bacn.html`, sources 8e47c6b) :
+  nouvel art. 2 de la Ley 2345 — douze mensualités, aguinaldo « expresamente prohibido » sauf lisiados et veteranos de
+  la Guerra del Chaco. Étude actuarielle 2023 § 5.4.1 p. 143 : payé « de manera habitual mediante la Ley de
+  Presupuesto », sans source de financement ; hypothèse e) p. 94 : 12 beneficios, sans aguinaldo. IFP-PGN 2021,
+  observation du cuadro 1.8.1 : « La Caja Fiscal publica sin este concepto ». → Le guide dit que les séries annuelles
+  l'excluent (vérifié 2010-2019 ; 2020-2025 : même publication, ratio 2025 6 335 / 5 874 = 1,078 proche de 13/12, NV
+  formellement → TODO résiduel DGJP).
+- **Étude actuarielle 2023** (172 p., relue par le résumé, la table des matières, § 4.3, § 5.4) : aucune série de flux
+  observés (seulement projections 2024-2060, population ouverte) ; repris dans `sec-cf-rendement` (en + es) : réserves
+  mathématiques 16 713 M USD, actifs 741, aportes futurs 2 658, déficit actuariel 13 313 (18 663 avec forces) ; 92 %
+  des ressources à l'Adm. Pública ; extinction du fonds civil 2028 ; scénario de réforme −60,17 % (5 302), +2 ans.
+  Non repris : tableaux par régime (Tablas 10-17), projections (Tablas 18-24), démographie 2019-2023 (Gráficos 5-104).

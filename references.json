@@ -2126,5 +2126,46 @@
   },
   "language": "es",
   "note": "Tablas « Evolución del Ingreso », « Evolución del Gasto », « Superávit/Déficit », 2003-2025."
+ },
+ {
+  "id": "ley2527_2004",
+  "type": "legislation",
+  "title": "Ley N° 2527 que modifica el artículo 2° de la Ley N° 2345/03 « De reforma y sostenibilidad de la Caja Fiscal »",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "2527",
+  "issued": {
+   "date-parts": [
+    [
+     2004,
+     12,
+     6
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/2976/ley-n-2527-modifica-el-articulo-2-de-la-ley-n-234503-de-reforma-y-sostenibilidad-de-la-caja-fiscal",
+  "note": "Promulgada el 06-12-2004, publicada el 30-12-2004 (BACN); sanción del Senado 25-11-2004. Texto leído en la BACN el 2026-12-19."
+ },
+ {
+  "id": "mef-estudio-actuarial-caja-fiscal-2023",
+  "type": "report",
+  "title": "Estudio actuarial al 31.12.2023 — Caja Fiscal",
+  "author": [
+   {
+    "literal": "Víctor Hugo Molinas Gwynn"
+   }
+  ],
+  "publisher": "Ministerio de Economía y Finanzas",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.mef.gov.py/sites/default/files/2026-02/Caja_Fiscal_Est_Actuarial_2023.pdf",
+  "note": "Septiembre de 2024, firmado el 28-10-2024; publicado en el sitio del MEF (2026-02). Copia local: corpus/mef/caja-fiscal-estudio-actuarial-2023.pdf."
  }
 ]

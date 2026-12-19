@@ -260,6 +260,11 @@
         et de `_caja_fiscal` (§ sec-cf-rendement, déficits par secteur) en + es ; référence `mef-situacion-caja-fiscal`
         (×3) ; `Colonne.facteur` dans figures_poids ; test contrôlé par l'IFP-PGN 2021 ; note caja-fiscal-flux § 8 ;
         registre des sources 686995d. Reste : périmètre de la page (13e haber, transferts) à confirmer (DGJP).
+      - [x] (25e session) 13e haber et étude actuarielle 2023 : Ley 2527/2004 (BACN, sources 8e47c6b) + étude actuarielle
+        (pp. i-ii, 94, 143) → deux paragraphes dans `sec-cf-rendement` (en + es) ; références `ley2527_2004`,
+        `mef-estudio-actuarial-caja-fiscal-2023` (×3) ; note caja-fiscal-flux § 9. Reste (TODO dans _caja_fiscal) :
+        confirmation DGJP du périmètre 2020-2025 ; versement du 13e haber après la Ley 7633 ; Ley 2527 dans la Gaceta
+        de 2004 (non cherchée) ; tableaux par régime de l'étude (Tablas 10-17) non repris.
       - [ ] Figures d'index, 2e temps (reste ; TODO dans les index) : IPS (cotisations et pensions) — INDÉCIDABLE
         d'ici : corpus/ips vide, portail IPS injoignable → Informe actuarial FCJP / Anuario via navigateur ; parts des dépenses/recettes de l'État
         et du PIB (à calculer = valeur « calculée, non observée », ou % publiés seulement ?). Le générateur est propre au dépôt : à remonter au socle
