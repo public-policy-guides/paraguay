@@ -571,6 +571,10 @@
       (b) décrets du SML 2021-2024 à citer sur la Gaceta (le seuil IRP en SML s'appuie sur le relevé BCP) ; (c) Gaceta
       toujours injoignable (000 à 19 h le 2026-12-19) ; (d) série IRP DNIT avant 2022 : les IFP-PGN 2019-2023 n'ont pas
       de Tabla 2 comparable (projections, % du PIB à 0,01) — piste close sauf autre pièce.
+      DÉCISION (petite) : la règle du socle « agrégat : jamais de monnaie constante » (editorial.py, 19/12) contredit les
+      colonnes « prix de 2025 » des recettes IVA/IRP (gardées dans l'onglet Données des figures *-recaudacion-*).
+      Options : (A) garder (choix des 22e/27e sessions, déflateur IPC documenté, valeurs dites calculées) ; (B) retirer.
+      Recommandé : A tant que le contrôle ne bloque pas ; B si le socle en fait une erreur.
 - [ ] (30e session, 2026-12-19) Contrôle `tableaux` (cliquet `tableaux-bruts.lock.yml`) devenu bloquant avec le socle
       f65bcb3 (reclassement 099056e) : 8 dépassements. Traités sans relever le cliquet : `.tableau-prose` pour les
       tableaux de calcul (tbl-pauvrete-lignes-ipc, tbl-sml-ipc-juin, tbl-irp-seuil-reel, en + es) ; `.controle-source`
