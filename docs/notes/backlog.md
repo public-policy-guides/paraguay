@@ -590,8 +590,11 @@
       plan de sondage (note des fichiers) → effectifs non comparables ; seuls les % sont repris.
       ÉCARTÉ : Gini par département 1997-98_2022 (corpus/ine/ingresos/gini-dpto-1997-2022.xls) — 6 départements
       seulement chaque année, valeurs très volatiles (Caaguazú 0,634 en 2014, 0,463 en 2015) ; non relevé.
-      RESTE : quintiles (structure des revenus par source, corpus/ine/ingresos/quintiles-estructura-2016-2022.xls,
-      non relevé — utile pour la part des transferts/pensions par quintile ?) ; édition révisée 2022-2025 des déciles
+      Puis (5db9fa2, c7582a3) : structure des revenus par source et quintile 2016-2022 (T4) et 2022-2024 (annuelle)
+      (`releve_inegalites.releve_quintiles`, séries ingreso_<source>_{t4,anual}.<Total|Q1…Q5>, contrôle somme = 100) ;
+      fig-pauvrete-transferts-quintiles (pension adultes âgés et Tekoporã dans Q1, jubilaciones Q5 et Q1, échelle
+      0-10) dans sec-pauvrete-transferts ; renvois depuis _tekopora et _pension_universal ; test_transferts_quintiles.
+      RESTE : édition révisée 2022-2025 des déciles et quintiles
       (introuvable dans l'index) ; éditions « 2017, 2022-2024 » de l'informalité (documento/26) si besoin de 2023-2024
       ancienne pondération par groupe ; Gaceta : 502 à 19 h 47 (Ley 2527/2004, décrets SML).
 - [ ] (32e session, 2026-12-19 soir) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
