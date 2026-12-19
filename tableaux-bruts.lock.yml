@@ -4,10 +4,6 @@ site/en/cotisations_sociales/_gen/ipsa-calcul-tableau-valeurs-2.md:
   serie: 1
 site/en/fiscalite/_gen/irp-etat-du-droit-valeurs.md:
   bareme: 1
-site/en/fiscalite/_irp.qmd:
-  serie: 1
-site/en/fiscalite/_iva.qmd:
-  serie: 2
 site/en/marche_travail/_gen/sml-calcul-tableau-valeurs.md:
   parametre_date: 1
 site/en/marche_travail/_salaire_minimum.qmd:
@@ -16,10 +12,6 @@ site/es/cotisations_sociales/_gen/ipsa-calcul-tableau-valeurs-2.md:
   serie: 1
 site/es/fiscalite/_gen/irp-etat-du-droit-valeurs.md:
   bareme: 1
-site/es/fiscalite/_irp.qmd:
-  serie: 1
-site/es/fiscalite/_iva.qmd:
-  serie: 2
 site/es/marche_travail/_gen/sml-calcul-tableau-valeurs.md:
   parametre_date: 1
 site/es/marche_travail/_salaire_minimum.qmd:

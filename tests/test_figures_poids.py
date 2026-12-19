@@ -229,21 +229,20 @@ def test_irp_seuil_reel():
             assert [float(x.replace(",", ".")) for x in v] == [round(x, 1) for x in attendu[int(a)]], (langue, a)
 
 
-@pytest.mark.parametrize("fichier,ancre", [("_iva", "tbl-iva-recaudacion-ifp"), ("_iva", "tbl-iva-recaudacion-ac"),
-                                           ("_irp", "tbl-irp-recaudacion-ifp")])
-def test_recettes_prix_2025(fichier, ancre):
-    """Colonne « prix de 2025 » = montant courant × IPC 2025 / IPC de l'année (BCP, cuadro 11), en + es."""
-    import re
-
-    i = fp.lire_series(RACINE / fp.CSV_MACRO)["bcp.ipc_1980"]
-    for langue in ("en", "es"):
-        texte = (RACINE / f"site/{langue}/fiscalite/{fichier}.qmd").read_text(encoding="utf-8")
-        bloc = texte.split("{#" + ancre)[0].rsplit("|---|", 1)[1]
-        lignes = re.findall(r"^\| (20\d\d) \| ([\d.,]+) \| ([\d.,]+) \|", bloc, re.M)
-        assert lignes
-        for a, courant, constant in lignes:
-            entier = lambda x: int(x.replace(",", "").replace(".", ""))
-            assert entier(constant) == round(entier(courant) * i[2025] / i[int(a)]), (langue, ancre, a)
+@pytest.mark.parametrize("slug,courant,attendu", [
+    ("iva-recaudacion-ifp", "ifp.iva", {2022: (17156, 50.6), 2023: (18448, 53.8), 2024: (20389, 51.2), 2025: (21587, 52.0)}),
+    ("iva-recaudacion-ac", "ifp_ac.iva", {2017: (15804, 51.4), 2018: (16059, 51.1), 2019: (15467, 49.6),
+                                          2020: (15193, 51.4), 2021: (16912, 51.6), 2022: (17126, 50.6), 2023: (18325, 53.4)}),
+    ("irp-recaudacion-ifp", "ifp.irp", {2022: (489, 1.4), 2023: (492, 1.4), 2024: (524, 1.3), 2025: (555, 1.3)})])
+def test_recettes_prix_2025(slug, courant, attendu):
+    """Figures de recettes (onglet Données) : prix de 2025 = montant courant × IPC 2025 / IPC de l'année (BCP,
+    cuadro 11) et part = montant / total, valeurs des tableaux qu'elles remplacent (31e session)."""
+    fig = next(f for f in fp.FIGURES if f.slug == slug)
+    s = fp.series_figure(fig, RACINE)
+    part = fig.colonnes[0].serie
+    assert sorted(s[courant]) == sorted(attendu)
+    for a, (constant, pct) in attendu.items():
+        assert round(s[courant + "@2025"][a]) == constant and round(s[part][a], 1) == pct, (slug, a)
 
 
 def test_caja_fiscal_secteurs_prix_2025():

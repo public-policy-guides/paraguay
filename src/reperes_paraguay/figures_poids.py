@@ -62,12 +62,24 @@ def lire_series(chemin: Path) -> dict[str, dict]:
 def series_figure(fig: "Figure", racine: Path) -> dict[str, dict]:
     """Séries de la figure ; si `prix_de`, montants × IPC(prix_de) / IPC(année) — valeurs calculées."""
     series = lire_series(racine / fig.csv)
+    for nom, fonction in fig.derivees:
+        series[nom] = fonction(series)
     if fig.prix_de is None:
         return series
     ipc = lire_series(racine / CSV_MACRO)["bcp.ipc_1980"]
     for c in fig.colonnes:
         series[c.serie] = {a: v * ipc[fig.prix_de] / ipc[a] for a, v in series[c.serie].items()}
     return series
+
+
+def part(num: str, den: str):
+    """Série calculée : num / den × 100, années communes."""
+    return lambda s: {a: v / s[den][a] * 100 for a, v in s[num].items() if a in s[den]}
+
+
+def aux_prix(serie: str, annee: int):
+    """Série calculée : montant × IPC(annee) / IPC(année) (IPC annuel BCP, cuadro 11 ; dans macro.csv)."""
+    return lambda s: {a: v * s["bcp.ipc_1980"][annee] / s["bcp.ipc_1980"][a] for a, v in s[serie].items()}
 
 
 def nombre(x: float, langue: str, decimales: int = 0) -> str:
@@ -102,6 +114,7 @@ class Figure:
     prix_de: int | None = None  # montants convertis aux prix de cette année (IPC annuel BCP, cuadro 11)
     panneaux: tuple = ()  # « grille » : ({langue: titre}, (série, …)) par panneau ; légende = etiquettes
     donnees: list[Colonne] = field(default_factory=list)  # colonnes de l'onglet Données seulement (non tracées)
+    derivees: tuple = ()  # (nom, fonction(séries) → {année: valeur}) : séries CALCULÉES ici (parts, prix constants)
 
     @property
     def nom(self) -> str:
@@ -358,6 +371,57 @@ FIGURES = [
         trace="barres-groupees",
         etiquettes={"en": {"ine.pobres_urbana": "Urban", "ine.pobres_rural": "Rural", "y": "Poor persons"},
                     "es": {"ine.pobres_urbana": "Urbana", "ine.pobres_rural": "Rural", "y": "Personas pobres"}},
+    ),
+    Figure(
+        slug='iva-recaudacion-ifp', volume="fiscalite", csv=CSV_MACRO, prefixe="",
+        titre={"en": 'IVA collected and its share of the taxes collected by the tax administration, Paraguay, 2022-2025 (PYG billion, current and 2025 prices, and %)',
+               "es": 'Recaudación del IVA y su participación en los impuestos recaudados por la administración tributaria, Paraguay, 2022-2025 (PYG mil millones, corrientes y a precios de 2025, y %)'},
+        colonnes=[Colonne('ifp.iva_part', {"en": 'Share of the IVA (%)', "es": 'Participación del IVA (%)'}, 1)],
+        donnees=[Colonne('ifp.iva', {"en": 'IVA (PYG billion, current)', "es": 'IVA (PYG mil millones, corrientes)'}, 0),
+                 Colonne('ifp.iva@2025', {"en": 'IVA (PYG billion, 2025 prices)', "es": 'IVA (PYG mil millones, precios de 2025)'}, 0),
+                 Colonne('ifp.impuestos_total', {"en": 'Total taxes collected (PYG billion, current)', "es": 'Total de impuestos recaudados (PYG mil millones, corrientes)'}, 0)],
+        derivees=(('ifp.iva_part', part('ifp.iva', 'ifp.impuestos_total')), ('ifp.iva@2025', aux_prix('ifp.iva', 2025))),
+        source={"en": 'Ministerio de Economía y Finanzas, *Informe de las Finanzas Públicas*, table “Ingresos tributarios directos e indirectos conforme a clasificación de la DNIT” (Tabla 2): 2022-2023 [@mef_ifp_2024, p. 22]; 2024-2025 [@mef_ifp_2025, p. 26].',
+                "es": 'Ministerio de Economía y Finanzas, *Informe de las Finanzas Públicas*, cuadro «Ingresos tributarios directos e indirectos conforme a clasificación de la DNIT» (Tabla 2): 2022-2023 [@mef_ifp_2024, p. 22]; 2024-2025 [@mef_ifp_2025, p. 26].'},
+        note={"en": "budgetary family. Scope: taxes collected by the tax administration (DNIT) for the central administration, as recorded from taxpayers' sworn returns; the total includes taxes on foreign trade, the selective consumption tax (ISC), fines and surcharges. The share is the ratio of the two published amounts. PYG billion: thousand million guaraníes. Amounts in current guaraníes, and in guaraníes of 2025 deflated by the annual consumer price index of the central bank [@bcp-anexo-estadistico-2026-12-16, cuadro 11]; the amounts at 2025 prices are computed here, not observed. The cash-basis figures of the same report (*Administración Central*, Tabla 1) differ slightly and are not combined with these. No change of definition occurs over the period. The two editions join without revision: the growth rates for 2024 published in the 2025 report (total +20.6 %, IVA +14.8 %) match the 2023 amounts of the 2024 report [@mef_ifp_2025, p. 26].",
+              "es": 'familia presupuestaria. Ámbito: impuestos recaudados por la administración tributaria (DNIT) para la administración central, según se registran a partir de las declaraciones juradas de los contribuyentes; el total incluye los impuestos al comercio exterior, el impuesto selectivo al consumo (ISC), las multas y los recargos. La participación es la razón entre los dos montos publicados. PYG mil millones: mil millones de guaraníes. Montos en guaraníes corrientes, y en guaraníes de 2025 deflactados por el índice de precios al consumidor anual del banco central [@bcp-anexo-estadistico-2026-12-16, cuadro 11]; los montos a precios de 2025 se calculan aquí, no se observan. Las cifras en base caja del mismo informe (*Administración Central*, Tabla 1) difieren ligeramente y no se combinan con estas. No se produce ningún cambio de definición durante el período. Las dos ediciones empalman sin revisión: las tasas de crecimiento de 2024 publicadas en el informe de 2025 (total +20,6 %, IVA +14,8 %) coinciden con los montos de 2023 del informe de 2024 [@mef_ifp_2025, p. 26].'},
+        trace="lignes",
+        etiquettes={"en": {'ifp.iva_part': 'Share of the IVA (%)', "y": '% of taxes collected'},
+                    "es": {'ifp.iva_part': 'Participación del IVA (%)', "y": '% de los impuestos recaudados'}},
+    ),
+    Figure(
+        slug='iva-recaudacion-ac', volume="fiscalite", csv=CSV_MACRO, prefixe="",
+        titre={"en": 'IVA in the tax revenue of the central administration, Paraguay, 2017-2023 (PYG billion, current and 2025 prices, and %)',
+               "es": 'El IVA en los ingresos tributarios de la administración central, Paraguay, 2017-2023 (PYG mil millones, corrientes y a precios de 2025, y %)'},
+        colonnes=[Colonne('ifp_ac.iva_part', {"en": 'Share of the IVA (%)', "es": 'Participación del IVA (%)'}, 1)],
+        donnees=[Colonne('ifp_ac.iva', {"en": 'IVA (PYG billion, current)', "es": 'IVA (PYG mil millones, corrientes)'}, 0),
+                 Colonne('ifp_ac.iva@2025', {"en": 'IVA (PYG billion, 2025 prices)', "es": 'IVA (PYG mil millones, precios de 2025)'}, 0),
+                 Colonne('ifp_ac.ingresos_tributarios', {"en": 'Tax revenue of the central administration (PYG billion, current)', "es": 'Ingresos tributarios de la administración central (PYG mil millones, corrientes)'}, 0)],
+        derivees=(('ifp_ac.iva_part', part('ifp_ac.iva', 'ifp_ac.ingresos_tributarios')), ('ifp_ac.iva@2025', aux_prix('ifp_ac.iva', 2025))),
+        source={"en": 'Ministerio de Hacienda (editions accompanying the 2020 to 2023 draft budgets) and Ministerio de Economía y Finanzas (2024 report), *Informe de las Finanzas Públicas*, table “Ingresos fiscales” (Cuadro N° 1.2.1), lines “Ingresos Tributarios” and “Impuesto sobre el valor agregado”: 2017 [@mef_ifp_pgn2020, p. 11]; 2018 [@mef_ifp_pgn2021, p. 13]; 2019 [@mef_ifp_pgn2022, p. 13]; 2020-2021 [@mef_ifp_pgn2023, p. 12]; 2022-2023, table “Ingresos totales de la Administración Central” (Tabla 1) [@mef_ifp_2024, p. 20].',
+                "es": 'Ministerio de Hacienda (ediciones que acompañan los proyectos de presupuesto 2020 a 2023) y Ministerio de Economía y Finanzas (informe 2024), *Informe de las Finanzas Públicas*, cuadro «Ingresos fiscales» (Cuadro N° 1.2.1), líneas «Ingresos Tributarios» e «Impuesto sobre el valor agregado»: 2017 [@mef_ifp_pgn2020, p. 11]; 2018 [@mef_ifp_pgn2021, p. 13]; 2019 [@mef_ifp_pgn2022, p. 13]; 2020-2021 [@mef_ifp_pgn2023, p. 12]; 2022-2023, cuadro «Ingresos totales de la Administración Central» (Tabla 1) [@mef_ifp_2024, p. 20].'},
+        note={"en": "budgetary family; cash basis, central administration. Each year is taken from the most recent edition that publishes it; pages are those of the PDF files. The 2018 amount was revised from 11,827 (draft budget 2020 edition) to 11,812 (draft budget 2021 edition) [@mef_ifp_pgn2020, p. 11; @mef_ifp_pgn2021, p. 13]. The share is the ratio of the two published amounts. Amounts in current guaraníes, and in guaraníes of 2025 deflated by the annual consumer price index of the central bank [@bcp-anexo-estadistico-2026-12-16, cuadro 11]; the amounts at 2025 prices are computed here, not observed. This series and that of @fig-iva-recaudacion-ifp do not join: for 2022 and 2023, the same reports give PYG 15,151 and 16,963 billion here, against 15,178 and 17,077 billion in the tax administration's classification [@mef_ifp_2024, pp. 20, 22]. The edition from which each year is taken is given in the source line.",
+              "es": 'familia presupuestaria; base caja, administración central. Cada año se toma de la edición más reciente que lo publica; las páginas son las de los archivos PDF. El monto de 2018 fue revisado de 11.827 (edición del proyecto de presupuesto 2020) a 11.812 (edición del proyecto de presupuesto 2021) [@mef_ifp_pgn2020, p. 11; @mef_ifp_pgn2021, p. 13]. La participación es la razón entre los dos montos publicados. Montos en guaraníes corrientes, y en guaraníes de 2025 deflactados por el índice de precios al consumidor anual del banco central [@bcp-anexo-estadistico-2026-12-16, cuadro 11]; los montos a precios de 2025 se calculan aquí, no se observan. Esta serie y la del @fig-iva-recaudacion-ifp no empalman: para 2022 y 2023, los mismos informes dan aquí PYG 15.151 y 16.963 mil millones, frente a 15.178 y 17.077 mil millones en la clasificación de la administración tributaria [@mef_ifp_2024, pp. 20, 22]. La edición de la que procede cada año se indica en la línea de la fuente.'},
+        trace="lignes",
+        etiquettes={"en": {'ifp_ac.iva_part': 'Share of the IVA (%)', "y": '% of tax revenue'},
+                    "es": {'ifp_ac.iva_part': 'Participación del IVA (%)', "y": '% de los ingresos tributarios'}},
+    ),
+    Figure(
+        slug='irp-recaudacion-ifp', volume="fiscalite", csv=CSV_MACRO, prefixe="",
+        titre={"en": 'IRP collected and its share of the taxes collected by the tax administration, Paraguay, 2022-2025 (PYG billion, current and 2025 prices, and %)',
+               "es": 'Recaudación del IRP y su participación en los impuestos recaudados por la administración tributaria, Paraguay, 2022-2025 (PYG mil millones, corrientes y a precios de 2025, y %)'},
+        colonnes=[Colonne('ifp.irp_part', {"en": 'Share of the IRP (%)', "es": 'Participación del IRP (%)'}, 1)],
+        donnees=[Colonne('ifp.irp', {"en": 'IRP (PYG billion, current)', "es": 'IRP (PYG mil millones, corrientes)'}, 0),
+                 Colonne('ifp.irp@2025', {"en": 'IRP (PYG billion, 2025 prices)', "es": 'IRP (PYG mil millones, precios de 2025)'}, 0),
+                 Colonne('ifp.impuestos_total', {"en": 'Total taxes collected (PYG billion, current)', "es": 'Total de impuestos recaudados (PYG mil millones, corrientes)'}, 0)],
+        derivees=(('ifp.irp_part', part('ifp.irp', 'ifp.impuestos_total')), ('ifp.irp@2025', aux_prix('ifp.irp', 2025))),
+        source={"en": 'Ministerio de Economía y Finanzas, *Informe de las Finanzas Públicas*, table “Ingresos tributarios directos e indirectos conforme a clasificación de la DNIT” (Tabla 2), line “Impuesto a la renta personal”: 2022-2023 [@mef_ifp_2024, p. 22]; 2024-2025 [@mef_ifp_2025, p. 26].',
+                "es": 'Ministerio de Economía y Finanzas, *Informe de las Finanzas Públicas*, cuadro «Ingresos tributarios directos e indirectos conforme a clasificación de la DNIT» (Tabla 2), línea «Impuesto a la renta personal»: 2022-2023 [@mef_ifp_2024, p. 22]; 2024-2025 [@mef_ifp_2025, p. 26].'},
+        note={"en": 'budgetary family. Scope: as for the IVA (@fig-iva-recaudacion-ifp). The table gives a single line for the IRP and does not separate income from personal services from income and gains from capital; dividends taxed under the IDU are on a separate line. The share is the ratio of the two published amounts. Amounts in current guaraníes, and in guaraníes of 2025 deflated by the annual consumer price index of the central bank [@bcp-anexo-estadistico-2026-12-16, cuadro 11]; the amounts at 2025 prices are computed here, not observed.',
+              "es": 'familia presupuestaria. Ámbito: el mismo que para el IVA (@fig-iva-recaudacion-ifp). El cuadro da una sola línea para el IRP y no separa las rentas de servicios personales de las rentas y ganancias del capital; los dividendos gravados por el IDU figuran en una línea aparte. La participación es la razón entre los dos montos publicados. Montos en guaraníes corrientes, y en guaraníes de 2025 deflactados por el índice de precios al consumidor anual del banco central [@bcp-anexo-estadistico-2026-12-16, cuadro 11]; los montos a precios de 2025 se calculan aquí, no se observan.'},
+        trace="lignes",
+        etiquettes={"en": {'ifp.irp_part': 'Share of the IRP (%)', "y": '% of taxes collected'},
+                    "es": {'ifp.irp_part': 'Participación del IRP (%)', "y": '% de los impuestos recaudados'}},
     ),
     Figure(
         slug="sml-nominal", volume="marche_travail", csv=CSV_SML, prefixe="",

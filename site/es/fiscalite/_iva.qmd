@@ -499,37 +499,13 @@ administración tributaria, publicados por el Ministerio de Economía y Finanzas
 finanzas públicas (*Informe de las Finanzas Públicas*). Entre 2022 y 2025, el IVA aportó entre el
 50,6 % y el 53,8 % de los impuestos recaudados por la administración tributaria, y su recaudación
 pasó de PYG 15.178 mil millones en 2022 a PYG 21.587 mil millones en 2025, en guaraníes corrientes
-(@tbl-iva-recaudacion-ifp). A precios de 2025, el aumento es del 25,8 %, frente al 42,2 % en guaraníes corrientes.
+(@fig-iva-recaudacion-ifp). A precios de 2025, el aumento es del 25,8 %, frente al 42,2 % en guaraníes corrientes.
 
-| Año | IVA<br>(PYG mil millones, corrientes) | IVA<br>(PYG mil millones, precios de 2025) | Total de impuestos recaudados<br>(PYG mil millones, corrientes) | Participación del IVA<br>(%) |
-|---|---:|---:|---:|---:|
-| 2022 | 15.178 | 17.156 | 29.976 | 50,6 |
-| 2023 | 17.077 | 18.448 | 31.723 | 53,8 |
-| 2024 | 19.598 | 20.389 | 38.273 | 51,2 |
-| 2025 | 21.587 | 21.587 | 41.483 | 52,0 |
-
-: Recaudación del IVA y su participación en los impuestos recaudados por la administración
-tributaria, Paraguay, 2022-2025 (PYG mil millones, corrientes y a precios de 2025, y %) {#tbl-iva-recaudacion-ifp .striped}
-
-Fuente: Ministerio de Economía y Finanzas, *Informe de las Finanzas Públicas*, cuadro «Ingresos
-tributarios directos e indirectos conforme a clasificación de la DNIT» (Tabla 2): 2022-2023
-[@mef_ifp_2024, p. 22]; 2024-2025 [@mef_ifp_2025, p. 26].
-
-Nota: familia presupuestaria. Ámbito: impuestos recaudados por la administración tributaria (DNIT)
-para la administración central, según se registran a partir de las declaraciones juradas de los
-contribuyentes; el total incluye los impuestos al comercio exterior, el impuesto selectivo al
-consumo (ISC), las multas y los recargos. La participación es la razón entre los dos montos
-publicados. PYG mil millones: mil millones de guaraníes. Montos en guaraníes corrientes, y en guaraníes de 2025 deflactados por el índice de precios al consumidor anual del banco central [@bcp-anexo-estadistico-2026-12-16, cuadro 11]; los montos a precios de 2025 se calculan aquí, no se observan. Las cifras en base caja del mismo informe (*Administración
-Central*, Tabla 1) difieren ligeramente y no se combinan con estas. No se produce ningún cambio de
-definición durante el período. Las dos ediciones empalman sin revisión: las tasas de crecimiento de
-2024 publicadas en el informe de 2025 (total +20,6 %, IVA +14,8 %) coinciden con los montos de 2023
-del informe de 2024 [@mef_ifp_2025, p. 26].
+{{< include _gen/iva-recaudacion-ifp.md >}}
 
 
 
 El peso del IVA en relación con el PIB — entre el 5,2 % y el 5,8 % del PIB en 2022-2025 según este informe, entre el 5,19 % y el 5,76 % según las cuentas de la Administración Central — se expone, junto con el PIB usado como denominador, en el capítulo [El Paraguay en cifras](../cadre/_macro.html#sec-macro-iva-irp) [@mef_ifp_2024, p. 22; @mef_ifp_2025, p. 26; @mef-mefp2001-administracion-central-2003-2025].
-
-<!-- TODO (données) verser au cache les séries py-dnit-iva et py-dnit-impuestos-total (Mm PYG courants, 2022-2025, IFP 2024 et 2025, Tabla 2), la part calculée en amont (py-dnit-iva-part) et le déflateur IPC ; puis ajouter à cette section un bloc tableau_series (label tbl-iva-recaudacion) et, si la série s'allonge (IFP 2019-2023), un bloc serie (fig-iva-part) -->
 
 ### El IVA en los ingresos de la administración central, 2017-2023 (MEF, *Informe de las Finanzas Públicas*, Cuadro 1.2.1 y Tabla 1) {#sec-iva-rendement-ac}
 
@@ -538,37 +514,11 @@ administración central (*Ingresos fiscales*), publicados cada año con el proye
 esta base, el IVA — sobre las ventas internas y sobre las importaciones en conjunto — aportó entre el
 49,6 % (2019) y el 53,4 % (2023) de los ingresos tributarios en 2017-2023. Su recaudación se mantuvo
 cerca de PYG 11.700 mil millones de 2018 a 2020, y luego subió a PYG 13.631 mil millones en 2021 y a
-PYG 16.963 mil millones en 2023, en guaraníes corrientes (@tbl-iva-recaudacion-ac). A precios de 2025, la recaudación bajó de PYG 16.059 mil millones en 2018 a PYG 15.193 mil millones en 2020, y luego subió a PYG 18.325 mil millones en 2023. En 2021, el
+PYG 16.963 mil millones en 2023, en guaraníes corrientes (@fig-iva-recaudacion-ac). A precios de 2025, la recaudación bajó de PYG 16.059 mil millones en 2018 a PYG 15.193 mil millones en 2020, y luego subió a PYG 18.325 mil millones en 2023. En 2021, el
 informe atribuye el aumento a la recuperación de las importaciones: el IVA recaudado sobre las
 importaciones creció un 28,0 % y el IVA interno un 9,0 % [@mef_ifp_pgn2023, p. 13].
 
-| Año | IVA<br>(PYG mil millones, corrientes) | IVA<br>(PYG mil millones, precios de 2025) | Ingresos tributarios de la administración central<br>(PYG mil millones, corrientes) | Participación del IVA<br>(%) | Edición |
-|---|---:|---:|---:|---:|---|
-| 2017 | 11.180 | 15.804 | 21.730 | 51,4 | proyecto de presupuesto 2020 |
-| 2018 | 11.812 | 16.059 | 23.137 | 51,1 | proyecto de presupuesto 2021 |
-| 2019 | 11.690 | 15.467 | 23.577 | 49,6 | proyecto de presupuesto 2022 |
-| 2020 | 11.686 | 15.193 | 22.739 | 51,4 | proyecto de presupuesto 2023 |
-| 2021 | 13.631 | 16.912 | 26.409 | 51,6 | proyecto de presupuesto 2023 |
-| 2022 | 15.151 | 17.126 | 29.962 | 50,6 | informe 2024 |
-| 2023 | 16.963 | 18.325 | 31.750 | 53,4 | informe 2024 |
-
-: El IVA en los ingresos tributarios de la administración central, Paraguay, 2017-2023 (PYG mil
-millones, corrientes y a precios de 2025, y %) {#tbl-iva-recaudacion-ac .striped}
-
-Fuente: Ministerio de Hacienda (ediciones que acompañan los proyectos de presupuesto 2020 a 2023) y
-Ministerio de Economía y Finanzas (informe 2024), *Informe de las Finanzas Públicas*, cuadro
-«Ingresos fiscales» (Cuadro N° 1.2.1), líneas «Ingresos Tributarios» e «Impuesto sobre el valor
-agregado»: 2017 [@mef_ifp_pgn2020, p. 11]; 2018 [@mef_ifp_pgn2021, p. 13]; 2019 [@mef_ifp_pgn2022,
-p. 13]; 2020-2021 [@mef_ifp_pgn2023, p. 12]; 2022-2023, cuadro «Ingresos totales de la Administración
-Central» (Tabla 1) [@mef_ifp_2024, p. 20].
-
-Nota: familia presupuestaria; base caja, administración central. Cada año se toma de la edición más
-reciente que lo publica; las páginas son las de los archivos PDF. El monto de 2018 fue revisado de
-11.827 (edición del proyecto de presupuesto 2020) a 11.812 (edición del proyecto de presupuesto 2021)
-[@mef_ifp_pgn2020, p. 11; @mef_ifp_pgn2021, p. 13]. La participación es la razón entre los dos montos
-publicados. Montos en guaraníes corrientes, y en guaraníes de 2025 deflactados por el índice de precios al consumidor anual del banco central [@bcp-anexo-estadistico-2026-12-16, cuadro 11]; los montos a precios de 2025 se calculan aquí, no se observan. Esta serie y la del @tbl-iva-recaudacion-ifp no empalman:
-para 2022 y 2023, los mismos informes dan aquí PYG 15.151 y 16.963 mil millones, frente a 15.178 y
-17.077 mil millones en la clasificación de la administración tributaria [@mef_ifp_2024, pp. 20, 22].
+{{< include _gen/iva-recaudacion-ac.md >}}
 
 <!-- TODO (documentaliste) : IVA 2013-2016 (IFP 2014-2018, non téléchargés) ; niveaux IVA intérieur / importation (situfin-1980-2022.xlsx, graphiques IFP) ; IVA 2024-2025 en Tabla 1 (IFP 2025) -->
 

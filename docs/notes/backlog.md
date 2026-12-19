@@ -575,7 +575,12 @@
       data/series/pauvrete-ine.csv, figures fig-pauvrete-lignes et fig-pauvrete-aire (tracé « barres-groupees ») ;
       tbl-pauvrete-national retiré (couvert par fig-pauvrete-total/-extreme) ; tbl-pauvrete-ancienne classé
       `.controle-source` (confrontation des relais). Taux 22,07/13,58 → 22,1/13,6 (figure). Test
-      test_pauvrete_ine_et_macro_donnees. RESTE : 9 « serie » (_iva 2, _irp 1, _salaire_minimum es 1, _gen ipsa 1, ×2 langues).
+      test_pauvrete_ine_et_macro_donnees. Puis _iva (2) et _irp (1), en + es : figures iva-recaudacion-ifp,
+      iva-recaudacion-ac, irp-recaudacion-ifp (part tracée ; montants courants, aux prix de 2025 et total dans l'onglet
+      Données) ; champ `Figure.derivees` (séries CALCULÉES : `part`, `aux_prix`) ; montants IFP (Tabla 2, Cuadro 1.2.1,
+      Tabla 1) dans releve_macro (`ifp.*`, `ifp_ac.*`). Cliquet 32 → 8 (serie 3). RESTE : tbl-ipsa-fondos (bloc
+      engendré par le socle, taux par date d'effet) et tbl-sml-serie (es classé « serie », en « parametre_date » : format
+      de date ; registre des montants) — relèvent du socle ou d'une exemption `.registre-textes`, à juger.
   - Ressource non exploitée : INE « Población adulta mayor (60 y más años), EPHC 2025 » (doc. 310, avril 2026,
     corpus/ephc-annuelle/doc/) : 784 803 personnes de 60 ans et plus (12,7 %), activité 45,3 %, occupation 44,3 %,
     assurance IPS 30,4 % ; ni pauvreté ni pensions. Utile au chapitre pension universelle ou retraites (contexte).

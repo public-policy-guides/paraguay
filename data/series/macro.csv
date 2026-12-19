@@ -13,7 +13,9 @@
 #   onglets « Serie » (miles de millones) et « % PIB » ; cellules arrondies à 3 décimales.
 # dnit-presion-tributaria-2009-2020 : corpus/dnit/presion-tributaria-2009-2020.pdf (PIB 2020 préliminaire).
 #   Recettes (SET et DNA) et PIB en millions de PYG, lus dans la couche texte de la p. 1.
-# mef_ifp_2024, mef_ifp_2025 : Tabla 2 (classification DNIT), IVA en Mm de PYG et % du PIB, 2022-2025.
+# mef_ifp_2024, mef_ifp_2025 : Tabla 2 (classification DNIT), IVA en Mm de PYG et % du PIB, total et IRP, 2022-2025.
+# mef_ifp_pgn2020 à pgn2023, mef_ifp_2024 : recettes de l'administration centrale (Cuadro 1.2.1, Tabla 1), IVA et
+#   ingresos tributarios, 2017-2023 (ifp_ac.*).
 # mtess_bess_2025 : BESS 2025, cuadros 67-68, ligne Total (2022 sans la CAJUBI, case vide) ; cuadro 69,
 #   cotisants actifs par pensionné, IPS et Caja Fiscal (p. 123).
 serie,annee,valeur,unite,source,localisation
@@ -595,6 +597,28 @@ ifp.iva,2024,19598,miles de millones PYG,mef_ifp_2025,"Tabla 2, p. 26"
 ifp.iva_pib,2024,5.8,% PIB,mef_ifp_2025,"Tabla 2, p. 26"
 ifp.iva,2025,21587,miles de millones PYG,mef_ifp_2025,"Tabla 2, p. 26"
 ifp.iva_pib,2025,5.8,% PIB,mef_ifp_2025,"Tabla 2, p. 26"
+ifp.impuestos_total,2022,29976,miles de millones PYG,mef_ifp_2024,"Tabla 2, p. 22"
+ifp.impuestos_total,2023,31723,miles de millones PYG,mef_ifp_2024,"Tabla 2, p. 22"
+ifp.impuestos_total,2024,38273,miles de millones PYG,mef_ifp_2025,"Tabla 2, p. 26"
+ifp.impuestos_total,2025,41483,miles de millones PYG,mef_ifp_2025,"Tabla 2, p. 26"
+ifp.irp,2022,433,miles de millones PYG,mef_ifp_2024,"Tabla 2, p. 22"
+ifp.irp,2023,455,miles de millones PYG,mef_ifp_2024,"Tabla 2, p. 22"
+ifp.irp,2024,504,miles de millones PYG,mef_ifp_2025,"Tabla 2, p. 26"
+ifp.irp,2025,555,miles de millones PYG,mef_ifp_2025,"Tabla 2, p. 26"
+ifp_ac.iva,2017,11180,miles de millones PYG,mef_ifp_pgn2020,"Cuadro 1.2.1, p. 11"
+ifp_ac.ingresos_tributarios,2017,21730,miles de millones PYG,mef_ifp_pgn2020,"Cuadro 1.2.1, p. 11"
+ifp_ac.iva,2018,11812,miles de millones PYG,mef_ifp_pgn2021,"Cuadro 1.2.1, p. 13"
+ifp_ac.ingresos_tributarios,2018,23137,miles de millones PYG,mef_ifp_pgn2021,"Cuadro 1.2.1, p. 13"
+ifp_ac.iva,2019,11690,miles de millones PYG,mef_ifp_pgn2022,"Cuadro 1.2.1, p. 13"
+ifp_ac.ingresos_tributarios,2019,23577,miles de millones PYG,mef_ifp_pgn2022,"Cuadro 1.2.1, p. 13"
+ifp_ac.iva,2020,11686,miles de millones PYG,mef_ifp_pgn2023,"Cuadro 1.2.1, p. 12"
+ifp_ac.ingresos_tributarios,2020,22739,miles de millones PYG,mef_ifp_pgn2023,"Cuadro 1.2.1, p. 12"
+ifp_ac.iva,2021,13631,miles de millones PYG,mef_ifp_pgn2023,"Cuadro 1.2.1, p. 12"
+ifp_ac.ingresos_tributarios,2021,26409,miles de millones PYG,mef_ifp_pgn2023,"Cuadro 1.2.1, p. 12"
+ifp_ac.iva,2022,15151,miles de millones PYG,mef_ifp_2024,"Tabla 1, p. 20"
+ifp_ac.ingresos_tributarios,2022,29962,miles de millones PYG,mef_ifp_2024,"Tabla 1, p. 20"
+ifp_ac.iva,2023,16963,miles de millones PYG,mef_ifp_2024,"Tabla 1, p. 20"
+ifp_ac.ingresos_tributarios,2023,31750,miles de millones PYG,mef_ifp_2024,"Tabla 1, p. 20"
 bess.cotizantes_7cajas,2020,798606,personas,mtess_bess_2025,"cuadro 67, p. 122"
 bess.cotizantes_7cajas,2021,852986,personas,mtess_bess_2025,"cuadro 67, p. 122"
 bess.cotizantes_7cajas,2022,944802,personas,mtess_bess_2025,"cuadro 67, p. 122"

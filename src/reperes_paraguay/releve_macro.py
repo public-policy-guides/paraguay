@@ -47,6 +47,20 @@ DNIT_PRESION = {2009: 8.2, 2010: 8.8, 2011: 9.3, 2012: 9.4, 2013: 8.9, 2014: 9.7
 # agregado » : Mm de PYG et % du PIB, tels que publiés (lus le 2026-12-19).
 IFP_IVA = {2022: (15178, 5.2, "mef_ifp_2024", "Tabla 2, p. 22"), 2023: (17077, 5.4, "mef_ifp_2024", "Tabla 2, p. 22"),
            2024: (19598, 5.8, "mef_ifp_2025", "Tabla 2, p. 26"), 2025: (21587, 5.8, "mef_ifp_2025", "Tabla 2, p. 26")}
+# même Tabla 2 : « Total de impuestos recaudados » et « Impuesto a la renta personal » (Mm de PYG).
+IFP_TABLA2 = {"ifp.impuestos_total": {2022: 29976, 2023: 31723, 2024: 38273, 2025: 41483},
+              "ifp.irp": {2022: 433, 2023: 455, 2024: 504, 2025: 555}}
+
+# Recettes de l'administration centrale (base caisse), IFP : Cuadro N° 1.2.1 « Ingresos fiscales » des éditions des
+# PGN 2020-2023, puis Tabla 1 de l'IFP 2024 ; lignes « Ingresos Tributarios » et « Impuesto sobre el valor
+# agregado » (Mm de PYG). Chaque année vient de l'édition la plus récente qui la publie (pages des PDF).
+IFP_AC = {2017: (11180, 21730, "mef_ifp_pgn2020", "Cuadro 1.2.1, p. 11"),
+          2018: (11812, 23137, "mef_ifp_pgn2021", "Cuadro 1.2.1, p. 13"),
+          2019: (11690, 23577, "mef_ifp_pgn2022", "Cuadro 1.2.1, p. 13"),
+          2020: (11686, 22739, "mef_ifp_pgn2023", "Cuadro 1.2.1, p. 12"),
+          2021: (13631, 26409, "mef_ifp_pgn2023", "Cuadro 1.2.1, p. 12"),
+          2022: (15151, 29962, "mef_ifp_2024", "Tabla 1, p. 20"),
+          2023: (16963, 31750, "mef_ifp_2024", "Tabla 1, p. 20")}
 
 # MTESS, BESS 2025, cuadro 69 (pdf p. 126 ; page imprimée 123) : cotisants actifs par pensionné, publié.
 BESS_RATIO = {
@@ -76,7 +90,9 @@ ENTETE = """\
 #   onglets « Serie » (miles de millones) et « % PIB » ; cellules arrondies à 3 décimales.
 # dnit-presion-tributaria-2009-2020 : corpus/dnit/presion-tributaria-2009-2020.pdf (PIB 2020 préliminaire).
 #   Recettes (SET et DNA) et PIB en millions de PYG, lus dans la couche texte de la p. 1.
-# mef_ifp_2024, mef_ifp_2025 : Tabla 2 (classification DNIT), IVA en Mm de PYG et % du PIB, 2022-2025.
+# mef_ifp_2024, mef_ifp_2025 : Tabla 2 (classification DNIT), IVA en Mm de PYG et % du PIB, total et IRP, 2022-2025.
+# mef_ifp_pgn2020 à pgn2023, mef_ifp_2024 : recettes de l'administration centrale (Cuadro 1.2.1, Tabla 1), IVA et
+#   ingresos tributarios, 2017-2023 (ifp_ac.*).
 # mtess_bess_2025 : BESS 2025, cuadros 67-68, ligne Total (2022 sans la CAJUBI, case vide) ; cuadro 69,
 #   cotisants actifs par pensionné, IPS et Caja Fiscal (p. 123).
 serie,annee,valeur,unite,source,localisation
@@ -237,6 +253,13 @@ def releve() -> str:
     for a, (mm, pct, cle, loc) in IFP_IVA.items():
         out.append(_ligne("ifp.iva", a, mm, "miles de millones PYG", cle, loc))
         out.append(_ligne("ifp.iva_pib", a, pct, "% PIB", cle, loc))
+    for serie, valeurs in IFP_TABLA2.items():
+        for a, v in valeurs.items():
+            cle, loc = IFP_IVA[a][2:]
+            out.append(_ligne(serie, a, v, "miles de millones PYG", cle, loc))
+    for a, (iva, trib, cle, loc) in IFP_AC.items():
+        out.append(_ligne("ifp_ac.iva", a, iva, "miles de millones PYG", cle, loc))
+        out.append(_ligne("ifp_ac.ingresos_tributarios", a, trib, "miles de millones PYG", cle, loc))
     for serie, valeurs in BESS_TOTAL.items():
         cuadro = 67 if "cotizantes" in serie else 68
         for a, v in valeurs.items():

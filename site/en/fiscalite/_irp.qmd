@@ -187,22 +187,11 @@ No amendment to articles 57 to 61 is identified since their entry into force on 
 
 ## Revenue {#sec-irp-rendement}
 
-The figures below are budgetary figures, taken from the same table of the Ministry of Economy and Finance as those of the IVA (@sec-iva-rendement). The IRP is a small tax: over 2022-2025 it brought in between 1.3 % and 1.4 % of the taxes collected by the tax administration, and its yield rose from PYG 433 billion in 2022 to PYG 555 billion in 2025, in current guaraníes (@tbl-irp-recaudacion-ifp). At 2025 prices, it rose by 13.5 %, from PYG 489 billion to PYG 555 billion. In 2025 the IVA brought in about 39 times as much.
+The figures below are budgetary figures, taken from the same table of the Ministry of Economy and Finance as those of the IVA (@sec-iva-rendement). The IRP is a small tax: over 2022-2025 it brought in between 1.3 % and 1.4 % of the taxes collected by the tax administration, and its yield rose from PYG 433 billion in 2022 to PYG 555 billion in 2025, in current guaraníes (@fig-irp-recaudacion-ifp). At 2025 prices, it rose by 13.5 %, from PYG 489 billion to PYG 555 billion. In 2025 the IVA brought in about 39 times as much.
 
-| Year | IRP<br>(PYG billion, current) | IRP<br>(PYG billion, 2025 prices) | Total taxes collected<br>(PYG billion, current) | Share of the IRP<br>(%) |
-|---|---:|---:|---:|---:|
-| 2022 | 433 | 489 | 29,976 | 1.4 |
-| 2023 | 455 | 492 | 31,723 | 1.4 |
-| 2024 | 504 | 524 | 38,273 | 1.3 |
-| 2025 | 555 | 555 | 41,483 | 1.3 |
+{{< include _gen/irp-recaudacion-ifp.md >}}
 
-: IRP collected and its share of the taxes collected by the tax administration, Paraguay, 2022-2025 (PYG billion, current and 2025 prices, and %) {#tbl-irp-recaudacion-ifp .striped}
-
-Source: Ministerio de Economía y Finanzas, *Informe de las Finanzas Públicas*, table “Ingresos tributarios directos e indirectos conforme a clasificación de la DNIT” (Tabla 2), line “Impuesto a la renta personal”: 2022-2023 [@mef_ifp_2024, p. 22]; 2024-2025 [@mef_ifp_2025, p. 26].
-
-Note: budgetary family. Scope: as for the IVA (@tbl-iva-recaudacion-ifp). The table gives a single line for the IRP and does not separate income from personal services from income and gains from capital; dividends taxed under the IDU are on a separate line. The share is the ratio of the two published amounts. Amounts in current guaraníes, and in guaraníes of 2025 deflated by the annual consumer price index of the central bank [@bcp-anexo-estadistico-2026-12-16, cuadro 11]; the amounts at 2025 prices are computed here, not observed.
-
-<!-- TODO (données) séries py-dnit-irp et py-dnit-impuestos-total au cache ; série longue (IFP antérieurs)  -->
+<!-- TODO (données) série longue de l'IRP (IFP antérieurs à 2024, Tabla 2) ; 2022-2025 relevés dans data/series/macro.csv (ifp.irp, ifp.impuestos_total) -->
 
 ## Legal basis {.unnumbered}
 

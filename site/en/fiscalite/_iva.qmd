@@ -238,46 +238,19 @@ The collection of the tax on these services was set to start on [1 July 2020](#r
 
 ## Revenue {#sec-iva-rendement}
 
-The figures below are budgetary figures: they come from the tax administration's records of taxes collected, as published by the Ministry of Economy and Finance in its annual public-finance report (*Informe de las Finanzas Públicas*). Over 2022-2025, the IVA brought in between 50.6 % and 53.8 % of the taxes collected by the tax administration, and its yield rose from PYG 15,178 billion in 2022 to PYG 21,587 billion in 2025, in current guaraníes (@tbl-iva-recaudacion-ifp). At 2025 prices, the rise is 25.8 %, against 42.2 % in current guaraníes.
+The figures below are budgetary figures: they come from the tax administration's records of taxes collected, as published by the Ministry of Economy and Finance in its annual public-finance report (*Informe de las Finanzas Públicas*). Over 2022-2025, the IVA brought in between 50.6 % and 53.8 % of the taxes collected by the tax administration, and its yield rose from PYG 15,178 billion in 2022 to PYG 21,587 billion in 2025, in current guaraníes (@fig-iva-recaudacion-ifp). At 2025 prices, the rise is 25.8 %, against 42.2 % in current guaraníes.
 
-| Year | IVA<br>(PYG billion, current) | IVA<br>(PYG billion, 2025 prices) | Total taxes collected<br>(PYG billion, current) | Share of the IVA<br>(%) |
-|---|---:|---:|---:|---:|
-| 2022 | 15,178 | 17,156 | 29,976 | 50.6 |
-| 2023 | 17,077 | 18,448 | 31,723 | 53.8 |
-| 2024 | 19,598 | 20,389 | 38,273 | 51.2 |
-| 2025 | 21,587 | 21,587 | 41,483 | 52.0 |
-
-: IVA collected and its share of the taxes collected by the tax administration, Paraguay, 2022-2025 (PYG billion, current and 2025 prices, and %) {#tbl-iva-recaudacion-ifp .striped}
-
-Source: Ministerio de Economía y Finanzas, *Informe de las Finanzas Públicas*, table “Ingresos tributarios directos e indirectos conforme a clasificación de la DNIT” (Tabla 2): 2022-2023 [@mef_ifp_2024, p. 22]; 2024-2025 [@mef_ifp_2025, p. 26].
-
-Note: budgetary family. Scope: taxes collected by the tax administration (DNIT) for the central administration, as recorded from taxpayers' sworn returns; the total includes taxes on foreign trade, the selective consumption tax (ISC), fines and surcharges. The share is the ratio of the two published amounts. PYG billion: thousand million guaraníes. Amounts in current guaraníes, and in guaraníes of 2025 deflated by the annual consumer price index of the central bank [@bcp-anexo-estadistico-2026-12-16, cuadro 11]; the amounts at 2025 prices are computed here, not observed. The cash-basis figures of the same report (*Administración Central*, Tabla 1) differ slightly and are not combined with these. No change of definition occurs over the period. The two editions join without revision: the growth rates for 2024 published in the 2025 report (total +20.6 %, IVA +14.8 %) match the 2023 amounts of the 2024 report [@mef_ifp_2025, p. 26].
+{{< include _gen/iva-recaudacion-ifp.md >}}
 
 
 
 The weight of the IVA relative to GDP — between 5.2 % and 5.8 % of GDP over 2022-2025 in this report, between 5.19 % and 5.76 % in the central administration's accounts — is set out, with the GDP used as denominator, in the chapter [Paraguay in figures](../cadre/_macro.html#sec-macro-iva-irp) [@mef_ifp_2024, p. 22; @mef_ifp_2025, p. 26; @mef-mefp2001-administracion-central-2003-2025].
 
-<!-- TODO (données) verser au cache les séries py-dnit-iva et py-dnit-impuestos-total (Mm PYG courants, 2022-2025, IFP 2024 et 2025, Tabla 2), la part calculée en amont (py-dnit-iva-part) et le déflateur IPC ; puis ajouter à cette section un bloc tableau_series (label tbl-iva-recaudacion) et, si la série s'allonge (IFP 2019-2023), un bloc serie (fig-iva-part) -->
-
 ### IVA in the revenue of the central administration, 2017-2023 (MEF, *Informe de las Finanzas Públicas*, Cuadro 1.2.1 and Tabla 1) {#sec-iva-rendement-ac}
 
-A longer series comes from another table of the same reports: the cash revenue of the central administration (*Ingresos fiscales*), published each year with the draft budget. On this basis, the IVA — on domestic sales and on imports together — brought in between 49.6 % (2019) and 53.4 % (2023) of tax revenue over 2017-2023. Its yield stayed close to PYG 11,700 billion from 2018 to 2020, then rose to PYG 13,631 billion in 2021 and PYG 16,963 billion in 2023, in current guaraníes (@tbl-iva-recaudacion-ac). At 2025 prices, the yield fell from PYG 16,059 billion in 2018 to PYG 15,193 billion in 2020, then rose to PYG 18,325 billion in 2023. In 2021, the report attributes the increase to the recovery of imports: the IVA collected on imports rose by 28.0 % and the domestic IVA by 9.0 % [@mef_ifp_pgn2023, p. 13].
+A longer series comes from another table of the same reports: the cash revenue of the central administration (*Ingresos fiscales*), published each year with the draft budget. On this basis, the IVA — on domestic sales and on imports together — brought in between 49.6 % (2019) and 53.4 % (2023) of tax revenue over 2017-2023. Its yield stayed close to PYG 11,700 billion from 2018 to 2020, then rose to PYG 13,631 billion in 2021 and PYG 16,963 billion in 2023, in current guaraníes (@fig-iva-recaudacion-ac). At 2025 prices, the yield fell from PYG 16,059 billion in 2018 to PYG 15,193 billion in 2020, then rose to PYG 18,325 billion in 2023. In 2021, the report attributes the increase to the recovery of imports: the IVA collected on imports rose by 28.0 % and the domestic IVA by 9.0 % [@mef_ifp_pgn2023, p. 13].
 
-| Year | IVA<br>(PYG billion, current) | IVA<br>(PYG billion, 2025 prices) | Tax revenue of the central administration<br>(PYG billion, current) | Share of the IVA<br>(%) | Edition |
-|---|---:|---:|---:|---:|---|
-| 2017 | 11,180 | 15,804 | 21,730 | 51.4 | draft budget 2020 |
-| 2018 | 11,812 | 16,059 | 23,137 | 51.1 | draft budget 2021 |
-| 2019 | 11,690 | 15,467 | 23,577 | 49.6 | draft budget 2022 |
-| 2020 | 11,686 | 15,193 | 22,739 | 51.4 | draft budget 2023 |
-| 2021 | 13,631 | 16,912 | 26,409 | 51.6 | draft budget 2023 |
-| 2022 | 15,151 | 17,126 | 29,962 | 50.6 | report 2024 |
-| 2023 | 16,963 | 18,325 | 31,750 | 53.4 | report 2024 |
-
-: IVA in the tax revenue of the central administration, Paraguay, 2017-2023 (PYG billion, current and 2025 prices, and %) {#tbl-iva-recaudacion-ac .striped}
-
-Source: Ministerio de Hacienda (editions accompanying the 2020 to 2023 draft budgets) and Ministerio de Economía y Finanzas (2024 report), *Informe de las Finanzas Públicas*, table “Ingresos fiscales” (Cuadro N° 1.2.1), lines “Ingresos Tributarios” and “Impuesto sobre el valor agregado”: 2017 [@mef_ifp_pgn2020, p. 11]; 2018 [@mef_ifp_pgn2021, p. 13]; 2019 [@mef_ifp_pgn2022, p. 13]; 2020-2021 [@mef_ifp_pgn2023, p. 12]; 2022-2023, table “Ingresos totales de la Administración Central” (Tabla 1) [@mef_ifp_2024, p. 20].
-
-Note: budgetary family; cash basis, central administration. Each year is taken from the most recent edition that publishes it; pages are those of the PDF files. The 2018 amount was revised from 11,827 (draft budget 2020 edition) to 11,812 (draft budget 2021 edition) [@mef_ifp_pgn2020, p. 11; @mef_ifp_pgn2021, p. 13]. The share is the ratio of the two published amounts. Amounts in current guaraníes, and in guaraníes of 2025 deflated by the annual consumer price index of the central bank [@bcp-anexo-estadistico-2026-12-16, cuadro 11]; the amounts at 2025 prices are computed here, not observed. This series and that of @tbl-iva-recaudacion-ifp do not join: for 2022 and 2023, the same reports give PYG 15,151 and 16,963 billion here, against 15,178 and 17,077 billion in the tax administration's classification [@mef_ifp_2024, pp. 20, 22].
+{{< include _gen/iva-recaudacion-ac.md >}}
 
 <!-- TODO (documentaliste) : IVA 2013-2016 (IFP 2014-2018, non téléchargés) ; niveaux IVA intérieur / importation (situfin-1980-2022.xlsx, graphiques IFP) ; IVA 2024-2025 en Tabla 1 (IFP 2025) -->
 
