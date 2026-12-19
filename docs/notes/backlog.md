@@ -270,6 +270,9 @@
         Civil art. 1 (lendemain de la publication → 31-12-2003), lus sur BACN ; phrase en + es, clé `ley1183_1985`.
         Gaceta Oficial INJOIGNABLE le 2026-12-19 (curl et reperes-py-gaceta : délai dépassé) → Ley 2527 dans la
         Gaceta de 2004 à rechercher plus tard (le corpus Gaceta ne couvre que 2019 ; la Ley 2345 y est : getDocumento/22721).
+        (26e) Ley 2345 arts. 4 (assiette) et 11 (invalidité) ajoutés à l'historique ; art. 2 : l'interdiction de
+        l'aguinaldo date de 2003, la Ley 2527 n'a ajouté que l'exception (lisiados, veteranos) — phrase en + es.
+        Reste : art. 12 (survivants des lisiados et veteranos, hors chapitre).
       - [x] (26e session) Caja Fiscal par secteur en PYG 2003-2025 : six lignes du tableau « Superávit/Déficit » de la
         page MEF → `cajafiscal.resultado_<secteur>` (138 valeurs, securite-sociale.csv) ; figure `fig-caja-fiscal-secteurs`
         (tracé « secteurs ») et phrases (en + es) dans `sec-cf-rendement` de `_caja_fiscal` (Magisterio premier déficit
