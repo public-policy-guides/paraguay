@@ -561,6 +561,16 @@
   - [ ] Socle / éditorial : `figures_riches` (22, non bloquant) signale toutes les figures de `figures_poids.py`
         (onglets « Chart/Data » sans les onglets riches du socle) ; migrer vers `socle.quarto.figure_serie` ou
         faire reconnaître ce bloc par le contrôle (session socle).
+- [ ] (33e session, 2026-12-19 soir) Fait et poussé (guide 73a0511, b0c6738, 96a3060 ; corpus INE complété, PROVENANCE) :
+      pauvreté longue période (fig-pauvrete-longue : ancienne pondération 1997/98-2021 + recalcul 2008-2021 poids 2025
+      + 2022-2025, non raccordés ; tbl-pauvrete-ancienne refaite sur le fichier INE, 2017-2018 connus) ; inégalités
+      1997/98-2022 ancienne pondération (fig-pauvrete-gini-longue, remplace le relais MEF) ; 60 ans et plus 2016-2021
+      ancienne pondération (prose) ; figures_poids : `Figure.autres_csv`, graduations décimales pour les indices.
+      RESTE (index CDX, /tmp/cdx2.txt à refaire si /tmp vidé — commande en 32e) : informalité 2012-2022 « serie
+      comparable » par catégorie, âge, branche, taille d'entreprise, années d'études (documento/50/…, Wayback 20231025)
+      et éditions « 2017, 2022-2024 » (documento/26/…) ; ocupados informales según condición de pobreza 2017-2021
+      (documento/2e213…), 2023-2024, 2025 (318/10_…) ; Ingresos_coeficiente gini_dpto 1997-98_2022 ; quintiles/déciles
+      2016-2022 ; 60 ans et plus édition 2024 (documento/274). Gaceta : 000 à 19 h 32 le 2026-12-19.
 - [ ] (32e session, 2026-12-19 soir) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
       Caja Fiscal : déficits 2021-2025 forces 822 / Magisterio 597 / net 1 122 (IFP 2025 Tabla 33, p. 67) ; écart avec la
       présentation MEF (801/579/1 380 ≠ sommes de son propre tableau) dit ; cargos vacantes USD 84 M / 98 M (présentation
