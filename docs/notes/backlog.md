@@ -597,6 +597,17 @@
       RESTE : édition révisée 2022-2025 des déciles et quintiles
       (introuvable dans l'index) ; éditions « 2017, 2022-2024 » de l'informalité (documento/26) si besoin de 2023-2024
       ancienne pondération par groupe ; Gaceta : 502 à 19 h 47 (Ley 2527/2004, décrets SML).
+- [ ] (35e session, 2026-12-19 soir) Couverture des pensions et des cotisations (INE, Otros temas sociales, ancienne
+      pondération ; corpus/ine/seguridad-social + PROVENANCE ; `reperes_paraguay.releve_couverture` →
+      data/series/couverture.csv, contrôles : types = « alguna » à 0,15, total = urbain + rural) :
+      60 ans et plus percevant une pension par type 2016-2020 (fig-retraites-pension-60, grille par aire, prose en + es
+      dans l'index Retraites : 41,1 % alguna, 8,7 % jubilación, 28,0 % adulto mayor en 2020) ; salariés cotisants
+      1997/98-2022 hors domestiques (fig-emploi-cotisants-longue, prose en + es dans sec-emploi-salaries-cotisants ;
+      « la encuesta da… indirectamente » réattribué au rapport MTESS) ; salariés de 60 ans et plus cotisants 2021 (42,8 %).
+      Clés ine-pension-60-2016-2020, ine-seguridad-social-1997-2022, ine-seguridad-social-60-2021 ; test_couverture_pensions.
+      RESTE : aucune édition 2021-2025 du tableau « tipo de pensión 60 y más » dans l'index CDX ; édition par département
+      1997/98-2021 (documento/69207…, Wayback 20220726093128) non relevée ; le récap. Adultos mayores EPHC 2025 n'a pas
+      de pensions. Les 60+ percevant une pension après 2020 : seulement via microdonnées EPHC (Ernesto). Gaceta : 502 à 20 h 02.
 - [ ] (32e session, 2026-12-19 soir) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
       Caja Fiscal : déficits 2021-2025 forces 822 / Magisterio 597 / net 1 122 (IFP 2025 Tabla 33, p. 67) ; écart avec la
       présentation MEF (801/579/1 380 ≠ sommes de son propre tableau) dit ; cargos vacantes USD 84 M / 98 M (présentation

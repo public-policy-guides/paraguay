@@ -2634,5 +2634,80 @@
    ]
   },
   "note": "Classeur xls, copie Wayback 20250415020157 ; édition antérieure à la révision 2025 ; sha256 e77911ab…"
+ },
+ {
+  "id": "ine-pension-60-2016-2020",
+  "type": "dataset",
+  "title": "Población de 60 y más años de edad por año y área de residencia, según tipo de pensión o jubilación que percibe (%). Periodo 2016-2020",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares 2016, Encuesta Permanente de Hogares Continua 2017-2020 (cuarto trimestre, serie comparable)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/9bca5Otros%20temas%20sociales_tipo%20de%20pension%20o%20jubilacion%2060%20y%20mas_py_EPH%202016_2020.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur xls, copie Wayback 20220726093103 ; pondération antérieure à la révision 2025 ; sha256 28a60e19…"
+ },
+ {
+  "id": "ine-seguridad-social-1997-2022",
+  "type": "dataset",
+  "title": "Población de 10 y más años de edad ocupada asalariada que aporta a un sistema de jubilación por año de la encuesta, según área de residencia, 1997/98 al 2022. Serie comparable",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares 1997/98-2016, Encuesta Permanente de Hogares Continua 2017-2022 (cuarto trimestre, serie comparable)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/39/Otros%20temas%20sociales_seguridad%20social_py_EPH%201997-98_2022.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur xls, copie Wayback 20231027141205 ; pondération antérieure à la révision 2025 ; sha256 218732ff…"
+ },
+ {
+  "id": "ine-seguridad-social-60-2021",
+  "type": "dataset",
+  "title": "Población de 60 y más años de edad ocupada asalariada por sexo, según condición de acceso a un sistema de jubilación (%). Año 2021",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares Continua 2021",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/8df6cPoblacion%20de%2060%20y%20mas%20anos%20de%20edad_otros%20temas%20soc_seguridad%20social_py_EPHC%202021.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur xls, copie Wayback 20220726093113 ; pondération antérieure à la révision 2025 ; sha256 07a39cd1…"
  }
 ]

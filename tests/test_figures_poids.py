@@ -619,3 +619,24 @@ def test_transferts_quintiles():
     j1 = list(s["ingreso_jubilacion_t4.Q1"].values()) + list(s["ingreso_jubilacion_anual.Q1"].values())
     assert sorted(s["ingreso_jubilacion_t4.Q1"]) == [2019, 2020, 2021, 2022] and max(j1) < 1  # 2016-2018 masqués
     assert r("pytyvo", "t4", "Q1", 2020) == 4.3
+
+
+def test_couverture_pensions():
+    """Pensions des 60 ans et plus (2016-2020) et salariés cotisants (1997/98-2022), INE ancienne pondération :
+    chiffres de la prose (retraites/index, marche_travail/_emploi, en + es) figés ; types = « alguna » à l'arrondi."""
+    s = fp.lire_series(RACINE / fp.CSV_COUVERTURE)
+    r = lambda k, a: round(s[k][a], 1)
+    assert [r(f"pension60.{t}.Total", 2020) for t in ("alguna", "jubilacion", "adulto_mayor", "pension")] \
+        == [41.1, 8.7, 28.0, 3.1]
+    assert [r(f"pension60.{t}.Total", 2016) for t in ("alguna", "jubilacion", "adulto_mayor")] == [33.5, 10.8, 18.2]
+    assert (r("pension60.jubilacion.Urbana", 2020), r("pension60.jubilacion.Rural", 2020),
+            r("pension60.adulto_mayor.Rural", 2020)) == (12.3, 2.8, 41.4)
+    for a in range(2016, 2021):
+        for aire in ("Total", "Urbana", "Rural"):
+            somme = sum(s[f"pension60.{t}.{aire}"][a] for t in ("jubilacion", "tekopora", "pension", "divorcio",
+                                                                  "adulto_mayor"))
+            assert abs(somme - s[f"pension60.alguna.{aire}"][a]) < 0.15
+    assert [r("aporte_asal.Total", a) for a in (1997, 2004, 2013, 2019, 2022)] == [33.6, 28.0, 42.7, 45.9, 45.8]
+    assert (r("aporte_asal.Urbana", 2022), r("aporte_asal.Rural", 2022)) == (50.9, 29.6)
+    assert s["aporte_asal_n.Total"][2022] == 808737
+    assert [r(f"aporte_asal60.{c}", 2021) for c in ("Total", "Hombres", "Mujeres")] == [42.8, 38.6, 53.2]

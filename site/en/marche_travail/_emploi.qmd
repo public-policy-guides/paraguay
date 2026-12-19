@@ -238,7 +238,11 @@ The survey and the administrative records answer two different questions. The su
 
 <!-- TODO (documentaliste) RT n° 2 relu (p. 6) : le rapport publie 58,3 % de salariés informels (≈ 966 000) et, à la page 6, 41,5 % (604 164) comme part des salariés payés sous le SML — il ne publie pas la part des salariés cotisants. Le « 41,5 % de salariés non informels » de la note (§ 3) est une erreur de lecture ; le complément (41,7 %) n'est pas un chiffre publié et n'est pas écrit ici. -->
 
-The survey thus gives the share of wage earners who contribute only indirectly, through the share who do not: a contribution here means a contribution to any pension fund, not only to the IPS. The share of wage earners covered by the IPS, by contrast, is not computed here by dividing the IPS's contributors by the survey's wage earners: such a ratio would require a concordance between the two counts — scope, reference month, persons holding several jobs — which is not available.
+The MTESS report thus gives the share of wage earners who contribute only indirectly, through the share who do not: a contribution here means a contribution to any pension fund, not only to the IPS. The share of wage earners covered by the IPS, by contrast, is not computed here by dividing the IPS's contributors by the survey's wage earners: such a ratio would require a concordance between the two counts — scope, reference month, persons holding several jobs — which is not available.
+
+The INE, for its part, published until 2022 the share of wage earners who contribute, on the earlier weighting of the survey and excluding domestic employees. **That share rose from about a third at the turn of the century to 45.8 % in 2022**: 33.6 % in 1997/98, a low of 28.0 % in 2004, 42.7 % in 2013, 45.9 % in 2019 and 45.8 % in 2022, or 808,737 wage earners (@fig-emploi-cotisants-longue) [@ine-seguridad-social-1997-2022]. The gap between urban and rural areas widened: in 2022, 50.9 % of urban wage earners contributed, against 29.6 % of rural ones. Among wage earners aged 60 and over, 42.8 % contributed in 2021, 38.6 % of men and 53.2 % of women [@ine-seguridad-social-60-2021]. These shares are not joined to the MTESS figure for 2023: the field (domestic employees included or not) and the weighting differ.
+
+{{< include _gen/emploi-cotisants-longue.md >}}
 
 <!-- TODO (données) tableau salariés EPHC / cotisants IPS avec note de concordance (champ, mois de référence, pluriactivité) ; Anuario IPS 2025 -->
 

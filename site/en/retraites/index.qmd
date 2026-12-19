@@ -23,6 +23,10 @@ Over a longer period, **the Caja Fiscal moved from surplus to a growing deficit 
 
 {{< include _gen/poids-caja-fiscal-flux.md >}}
 
+Few older persons draw a contributory pension. **In 2020, 41.1 % of persons aged 60 and over received a pension of some kind, but only 8.7 % a retirement pension (*jubilación*)**, against 28.0 % the non-contributory pension for older persons and 3.1 % another pension, according to the household survey of the Instituto Nacional de Estadística (@fig-retraites-pension-60) [@ine-pension-60-2016-2020]. From 2016 to 2020, the share receiving a pension rose from 33.5 % to 41.1 %, driven by the pension for older persons, from 18.2 % to 28.0 %; that of retirement pensions fell from 10.8 % to 8.7 %. Retirement pensions are an urban matter: in 2020, 12.3 % of persons aged 60 and over drew one in urban areas, 2.8 % in rural areas, where the pension for older persons reached 41.4 %. The pension for older persons was then reserved for persons in poverty; it became universal in 2024 ([Universal pension for older persons](../prestations_sociales/_pension_universal.html#sec-pension-universal)). The figures are on the weighting of the survey prior to its 2025 revision, and the INE has published no later edition of the table.
+
+{{< include _gen/poids-retraites-pension-60.md >}}
+
 <!-- TODO (documentaliste) figure « What pensions weigh », suite : dépense des pensions IPS (Informe actuarial FCJP, Anuario IPS ; corpus/ips vide, portail injoignable) ; parts des dépenses de l'État et du PIB — voir docs/notes/donnees-ips-caja-fiscal-note.md et caja-fiscal-flux-note.md -->
 
 The volume has two chapters.

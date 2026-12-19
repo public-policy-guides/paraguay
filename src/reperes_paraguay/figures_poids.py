@@ -27,6 +27,7 @@ CSV_SML = Path("data/series/salaire-minimum.csv")
 CSV_MACRO = Path("data/series/macro.csv")  # engendré par reperes_paraguay.releve_macro
 CSV_EMPLOI = Path("data/series/emploi.csv")  # engendré par reperes_paraguay.releve_emploi
 CSV_INEGALITES = Path("data/series/inegalites.csv")  # engendré par reperes_paraguay.releve_inegalites
+CSV_COUVERTURE = Path("data/series/couverture.csv")  # engendré par reperes_paraguay.releve_couverture
 CSV_PAUVRETE_INE = Path("data/series/pauvrete-ine.csv")  # engendré par reperes_paraguay.releve_pauvrete_ine
 
 ONGLETS = {"en": ("Chart", "Data"), "es": ("Gráfico", "Datos")}
@@ -914,6 +915,54 @@ FIGURES.append(Figure(
           "es": "familia de las encuestas (INE). Cuarto trimestre de cada año, «serie comparable» que enlaza la EPH (2012-2016) y la EPHC (2017-2022), factores de ponderación anteriores a la revisión 2025; misma serie que la línea gris de @fig-emploi-informalite-longue, no empalmada con los cuadros 2022-2025 de @sec-emploi-informalite-qui. Solo algunas clases; todas figuran en la pestaña Datos de este gráfico o en los archivos del INE. Las clases de tamaño difieren de las de los cuadros 2022-2025. El cuadro de pobreza excluye el trabajo doméstico sin retiro y empieza en 2017; la pobreza es la pobreza monetaria del hogar con el método anterior. Excluye los departamentos de Boquerón y Alto Paraguay. Porcentajes tal como se publican, redondeados aquí a un decimal."},
     trace="grille", ymax=100,
 ))
+
+
+# Pensions perçues par les 60 ans et plus, 2016-2020 (INE, ancienne pondération) : un panneau par aire.
+_TYPES_60 = (("alguna", "Any pension", "Alguna pensión"),
+             ("adulto_mayor", "Pension for older persons", "Pensión de adultos mayores"),
+             ("jubilacion", "Retirement pension (jubilación)", "Jubilación"),
+             ("pension", "Other pension (pensión)", "Pensión"))
+_AIRES_60 = (("Total", "Country", "Total país"), ("Urbana", "Urban areas", "Área urbana"),
+             ("Rural", "Rural areas", "Área rural"))
+FIGURES.append(Figure(
+    slug="retraites-pension-60", volume="retraites", csv=CSV_COUVERTURE,
+    titre={"en": "Persons aged 60 and over who receive a pension, by type, Paraguay, 2016-2020, fourth quarter (% of persons aged 60 and over)",
+           "es": "Población de 60 y más años de edad que percibe una pensión o jubilación, por tipo, Paraguay, 2016-2020, cuarto trimestre (% de la población de 60 y más años)"},
+    colonnes=[Colonne(f"pension60.{t}.{a}", {"en": f"{ae}: {te} (%)", "es": f"{aes}: {tes} (%)"}, 1)
+              for a, ae, aes in _AIRES_60 for t, te, tes in _TYPES_60],
+    donnees=[Colonne(f"pension60.{t}.Total", {"en": f"Country: {te} (%)", "es": f"Total país: {tes} (%)"}, 1)
+             for t, te, tes in (("tekopora", "Tekoporã", "Tekoporã"),
+                                ("divorcio", "divorce or child-care allowance", "divorcio o cuidado de hijos"))]
+            + [Colonne("pension60.poblacion.Total", {"en": "Persons aged 60 and over, country", "es": "Población de 60 y más años, total país"})],
+    panneaux=tuple(({"en": ae, "es": aes}, tuple(f"pension60.{t}.{a}" for t, _te, _tes in _TYPES_60))
+                   for a, ae, aes in _AIRES_60),
+    etiquettes={"en": {f"pension60.{t}.{a}": te for a, _ae, _aes in _AIRES_60 for t, te, _tes in _TYPES_60},
+                "es": {f"pension60.{t}.{a}": tes for a, _ae, _aes in _AIRES_60 for t, _te, tes in _TYPES_60}},
+    source={"en": "Instituto Nacional de Estadística (INE), file “Población de 60 y más años de edad por año y área de residencia, según tipo de pensión o jubilación que percibe (%). Periodo 2016-2020” [@ine-pension-60-2016-2020].",
+            "es": "Instituto Nacional de Estadística (INE), archivo «Población de 60 y más años de edad por año y área de residencia, según tipo de pensión o jubilación que percibe (%). Periodo 2016-2020» [@ine-pension-60-2016-2020]."},
+    note={"en": "survey family (INE). Fourth quarter of each year, “serie comparable” (EPH 2016, EPHC 2017-2020), weights prior to the 2025 revision; the INE has published no later edition of this table. What the person declares receiving: *jubilación* is a retirement pension of a contributory scheme, *pensión* another pension (survivors’, disability or other), the pension for older persons is the non-contributory *pensión alimentaria* (“Ley de Adulto mayor”), which then required the person to be poor. The types add up to the share receiving any pension, to the rounding of the file; Tekoporã, the divorce or child-care allowance and the number of persons aged 60 and over are in the Data tab. Excludes Boquerón and Alto Paraguay. Percentages of the file rounded here to one decimal.",
+          "es": "familia de las encuestas (INE). Cuarto trimestre de cada año, «serie comparable» (EPH 2016, EPHC 2017-2020), factores de ponderación anteriores a la revisión 2025; el INE no ha publicado una edición posterior de este cuadro. Lo que la persona declara percibir: la *jubilación* es la de un régimen contributivo, la *pensión* otra pensión (de sobrevivencia, de invalidez u otra), la pensión de adultos mayores es la *pensión alimentaria* no contributiva («Ley de Adulto mayor»), que entonces exigía la condición de pobreza. Los tipos suman la proporción que percibe alguna pensión, al redondeo del archivo; Tekoporã, el divorcio o cuidado de hijos y la población de 60 y más años figuran en la pestaña Datos. Excluye Boquerón y Alto Paraguay. Porcentajes del archivo redondeados aquí a un decimal."},
+    trace="grille", ymax=50,
+))
+
+
+# Salariés qui cotisent à un régime de retraite, 1997/98-2022 (INE, ancienne pondération).
+FIGURES.append(Figure(
+    slug="emploi-cotisants-longue", volume="marche_travail", csv=CSV_COUVERTURE, prefixe="",
+    titre={"en": "Wage earners who contribute to a pension scheme, Paraguay, 1997-2022, fourth quarter, earlier weighting (% of wage earners)",
+           "es": "Población ocupada asalariada que aporta a un sistema de jubilación, Paraguay, 1997-2022, cuarto trimestre, ponderación anterior (% de los asalariados)"},
+    colonnes=[Colonne(f"aporte_asal.{a}", {"en": f"{ae} (%)", "es": f"{aes} (%)"}, 1) for a, ae, aes in _AIRES_60],
+    donnees=[Colonne(f"aporte_asal_n.{a}", {"en": f"{ae}: contributing wage earners (persons)", "es": f"{aes}: asalariados que aportan (personas)"})
+             for a, ae, aes in _AIRES_60],
+    source={"en": "Instituto Nacional de Estadística (INE), file “Población de 10 y más años de edad ocupada asalariada que aporta a un sistema de jubilación por año de la encuesta, según área de residencia, 1997/98 al 2022. Serie comparable” [@ine-seguridad-social-1997-2022].",
+            "es": "Instituto Nacional de Estadística (INE), archivo «Población de 10 y más años de edad ocupada asalariada que aporta a un sistema de jubilación por año de la encuesta, según área de residencia, 1997/98 al 2022. Serie comparable» [@ine-seguridad-social-1997-2022]."},
+    note={"en": "survey family (INE). Employed wage earners aged 10 and over, excluding domestic employees; a contribution to any pension scheme, not only to the IPS. Fourth quarter, “serie comparable” (EPH 1997/98-2016, EPHC 2017-2022), weights prior to the 2025 revision; the 1997/98 and 2000/01 surveys are placed at 1997 and 2000. Not joined to the MTESS figure for 2023, which covers all wage earners. Excludes Boquerón and Alto Paraguay. Percentages of the file rounded here to one decimal; numbers of persons in the Data tab.",
+          "es": "familia de las encuestas (INE). Ocupados asalariados de 10 y más años, sin los empleados domésticos; aporte a cualquier sistema de jubilación, no solo al IPS. Cuarto trimestre, «serie comparable» (EPH 1997/98-2016, EPHC 2017-2022), factores de ponderación anteriores a la revisión 2025; las encuestas 1997/98 y 2000/01 se sitúan en 1997 y 2000. No se empalma con la cifra del MTESS para 2023, que abarca a todos los asalariados. Excluye Boquerón y Alto Paraguay. Porcentajes del archivo redondeados aquí a un decimal; número de personas en la pestaña Datos."},
+    trace="lignes",
+    etiquettes={"en": {"aporte_asal.Total": "Country", "aporte_asal.Urbana": "Urban areas", "aporte_asal.Rural": "Rural areas", "y": "% of wage earners"},
+                "es": {"aporte_asal.Total": "Total país", "aporte_asal.Urbana": "Área urbana", "aporte_asal.Rural": "Área rural", "y": "% de los asalariados"}},
+))
+
 
 def _annees(fig: Figure, series) -> list[int]:
     return sorted({a for c in fig.colonnes for a in series[c.serie]})

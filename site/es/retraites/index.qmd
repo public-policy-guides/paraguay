@@ -43,6 +43,10 @@ En un período más largo, **la Caja Fiscal pasó del superávit a un déficit c
 
 {{< include _gen/poids-caja-fiscal-flux.md >}}
 
+Pocas personas mayores perciben una jubilación contributiva. **En 2020, el 41,1 % de la población de 60 y más años de edad percibía alguna pensión, pero solo el 8,7 % una jubilación**, frente al 28,0 % que percibía la pensión no contributiva de adultos mayores y el 3,1 % otra pensión, según la encuesta de hogares del Instituto Nacional de Estadística (@fig-retraites-pension-60) [@ine-pension-60-2016-2020]. De 2016 a 2020, la proporción que percibía una pensión subió del 33,5 % al 41,1 %, impulsada por la pensión de adultos mayores, del 18,2 % al 28,0 %; la de las jubilaciones bajó del 10,8 % al 8,7 %. La jubilación es un hecho urbano: en 2020, el 12,3 % de la población de 60 y más años la percibía en el área urbana, el 2,8 % en el área rural, donde la pensión de adultos mayores alcanzaba el 41,4 %. La pensión de adultos mayores estaba entonces reservada a las personas en situación de pobreza; se volvió universal en 2024 ([Pensión universal para personas adultas mayores](../prestations_sociales/_pension_universal.html#sec-pension-universal)). Las cifras usan la ponderación de la encuesta anterior a su revisión de 2025, y el INE no ha publicado una edición posterior del cuadro.
+
+{{< include _gen/poids-retraites-pension-60.md >}}
+
 <!-- TODO (documentaliste) figure « What pensions weigh », suite : dépense des pensions IPS (Informe actuarial FCJP, Anuario IPS ; corpus/ips vide, portail injoignable) ; parts des dépenses de l'État et du PIB — voir docs/notes/donnees-ips-caja-fiscal-note.md et caja-fiscal-flux-note.md -->
 
 El volumen tiene dos capítulos.

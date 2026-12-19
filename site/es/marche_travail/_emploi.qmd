@@ -238,7 +238,11 @@ La encuesta y los registros administrativos responden a dos preguntas distintas.
 
 <!-- TODO (documentaliste) RT n° 2 relu (p. 6) : le rapport publie 58,3 % de salariés informels (≈ 966 000) et, à la page 6, 41,5 % (604 164) comme part des salariés payés sous le SML — il ne publie pas la part des salariés cotisants. Le « 41,5 % de salariés non informels » de la note (§ 3) est une erreur de lecture ; le complément (41,7 %) n'est pas un chiffre publié et n'est pas écrit ici. -->
 
-La encuesta da así la proporción de asalariados que aportan solo de manera indirecta, a través de la de quienes no aportan: un aporte significa aquí un aporte a cualquier caja de jubilación, no solo al IPS. La proporción de asalariados cubiertos por el IPS, en cambio, no se calcula aquí dividiendo los cotizantes del IPS por los asalariados de la encuesta: esa razón exigiría una concordancia entre los dos recuentos —ámbito, mes de referencia, personas con varios empleos— de la que no se dispone.
+El informe del MTESS da así la proporción de asalariados que aportan solo de manera indirecta, a través de la de quienes no aportan: un aporte significa aquí un aporte a cualquier caja de jubilación, no solo al IPS. La proporción de asalariados cubiertos por el IPS, en cambio, no se calcula aquí dividiendo los cotizantes del IPS por los asalariados de la encuesta: esa razón exigiría una concordancia entre los dos recuentos —ámbito, mes de referencia, personas con varios empleos— de la que no se dispone.
+
+El INE, por su parte, publicó hasta 2022 la proporción de asalariados que aportan, con la ponderación anterior de la encuesta y sin los empleados domésticos. **Esa proporción pasó de alrededor de un tercio a fines del siglo pasado al 45,8 % en 2022**: 33,6 % en 1997/98, un mínimo del 28,0 % en 2004, 42,7 % en 2013, 45,9 % en 2019 y 45,8 % en 2022, es decir 808.737 asalariados (@fig-emploi-cotisants-longue) [@ine-seguridad-social-1997-2022]. La brecha entre áreas urbana y rural se amplió: en 2022, aportaba el 50,9 % de los asalariados urbanos, frente al 29,6 % de los rurales. Entre los asalariados de 60 y más años, el 42,8 % aportaba en 2021, el 38,6 % de los hombres y el 53,2 % de las mujeres [@ine-seguridad-social-60-2021]. Estas proporciones no se empalman con la cifra del MTESS para 2023: el ámbito (con o sin empleados domésticos) y la ponderación difieren.
+
+{{< include _gen/emploi-cotisants-longue.md >}}
 
 <!-- TODO (données) tableau salariés EPHC / cotisants IPS avec note de concordance (champ, mois de référence, pluriactivité) ; Anuario IPS 2025 -->
 
