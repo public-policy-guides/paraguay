@@ -652,6 +652,19 @@
       ANDE : deux régimes en vigueur pour le même personnel — IPS (Ley 98 art. 6, rédaction Ley 7446 art. 4 : 42,5 %
       à 60 ans/750 semaines ; cotisations 6 %/12 %, Ley 98 art. 17 ll-m) et caisse de l'ANDE (Ley 6196/2019) ; renvoi
       ajouté dans l'index, articulation (cumul ? complément ?) NON établie : à chercher (Ley 71/1968, IPS).
+- [ ] (37e session, 2026-12-19 soir) Lot I (juriste, docs/notes/recherches-lot-i.md ; copies BACN 2102/2003, 3856/2009
+      au corpus) intégré dans l'index Retraites (en + es), recoupé sur les fiches : Caja Municipal = Ley 122/1993 (titre
+      cité par la Ley 2102/2003, qui ne modifie que les arts. 5, 17, 27 : affiliés, conseil) ; ferroviaires = Ley 238/1954
+      (titre cité par la Ley 2179/2003, art. 8 : directorio) ; ANDE : la Ley 6196 ne mentionne pas l'IPS ; Ley 3856/2009
+      arts. 4 a) (simultanéité divisée) et 5 (un seul bénéfice par accumulation) ; cumul ANDE + IPS ni permis ni exclu
+      par les textes lus. 3 clés (×3).
+      RESTE (Gaceta ou autre poste) : texte de la Ley 122/1993 (art. 43 : 55 ans / 15 ans d'après un extrait, NV ; PDF
+      cjppm.gov.py injoignable) et Ley 1226/1986 ; loi de création de CAJUBI (« Ley 1361/88 » de la presse = n° faux à la
+      BACN ; Última Hora : 60 ans/10 ans, 80 % des 36 mois, V-secondaire) ; date de la Ley 238/1954 et Decreto 17.713 ;
+      écart 279 (BESS) / 321 (presse) retraités ferroviaires ; Ley 71/1968, 1042/1983, 1300/1987 (ANDE) ; décrets de
+      la Ley 7280 (non trouvés ; la loi ne fixe aucun taux, art. 80 renvoie à la Ley de Salario de la Fuerza Pública) ;
+      Ley 7633 : promulgation et publication 18-03-2026 d'après la BACN (17-03 = sanction des Députés) ; vérifié : le
+      guide et le dispositif caja-fiscal prennent effet le 18-03, les entrées antérieures finissent le 17-03 (cohérent).
 - [ ] (37e session, 2026-12-19 soir) Lot J (juriste, docs/notes/recherches-lot-j.md ; 6 copies BACN au corpus,
       registre des sources) intégré dans sec-irp-mise-en-place (en + es), citations recoupées sur les copies : Ley
       125/1991 livre I = impôt sur l'activité d'entreprise seulement, services « que no sean de carácter personal »
