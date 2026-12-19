@@ -1890,6 +1890,31 @@
   "note": "Classeur « 1. Tasas.xlsx », page Empleo de l'INE ; copie Wayback 20261024000959 ; trimestres 2017-T1 à 2026-T2 ; pondération révisée 2025 ; sha256 fa4c7fd3…"
  },
  {
+  "id": "ine-ephc-tasas-2017-2023-ed2023",
+  "type": "dataset",
+  "title": "Cuadro N° 1. Tasa de la Fuerza de Trabajo, Ocupación, Desocupación, Subocupación por Insuficiencia de tiempo de trabajo y Subocupación combinada de subocupación y desocupación por año y trimestre, según área de residencia y sexo (edición anterior a la revisión 2025)",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares Continua (EPHC)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/0/1.Tasas.xlsx",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur « 1.Tasas.xlsx », copie Wayback 20231025191506 ; trimestres 2017-T1 à 2023-T2, un bloc par année ; pondération antérieure à la révision 2025 ; sha256 5856926c…"
+ },
+ {
   "id": "ine-ephc-ocupados-formales-2017-2026",
   "type": "dataset",
   "title": "Cuadro N° 14. Población ocupada por año y ocupación formal no agropecuaria, según categoría ocupacional en la ocupación principal. Año 2017 - 2026",

@@ -41,9 +41,9 @@ The INE states its criteria in its quarterly bulletin, following the recommendat
 
 <!-- TODO (documentaliste) minima d'heures de l'occupé selon le questionnaire T3 2025 (1 h hors agriculture, 7 h agriculture, 15 h aide familial non rémunéré, p. « Mínimo de horas trabajadas ») : copie reçue avec le rapport (registre : statut « annonce ») — à vérifier sur l'édition INE avant de l'écrire ; ce qui compte comme « búsqueda activa » (liste des démarches, questionnaire Partie A) -->
 
-For its annual poverty estimates, the INE has recalibrated the survey's weights to new population projections derived from the 2022 census (see the chapter [Monetary poverty](../cadre/_pauvrete.html#sec-pauvrete)); whether the quarterly labour-market series are affected is not established.
+For its annual poverty estimates, the INE has recalibrated the survey's weights to new population projections derived from the 2022 census (see the chapter [Monetary poverty](../cadre/_pauvrete.html#sec-pauvrete)); the quarterly labour-market series are affected too. The current tables state that their weights are “ajustados a las nuevas estimaciones y proyecciones (revisión 2025)”, for every quarter since 2017 [@ine-ephc-tasas-2017-2026]; the series used in this guide is therefore homogeneous, but its earlier editions are not comparable with it. Compared here with the edition archived in October 2023, which covers 2017 to the second quarter of 2023, the revision moves the national unemployment rate by at most 0.4 point in either direction (0.1 point on average); outside 2020, it moves the labour-force and employment rates by less than 0.6 point, and in 2020 by up to 1.2 points [@ine-ephc-tasas-2017-2023-ed2023; @ine-ephc-tasas-2017-2026]. These differences are computed here, not published by the INE.
 
-<!-- TODO (documentaliste) effet de la révision des projections (Censo 2022) sur les séries EPHC du marché du travail -->
+<!-- Comparaison : édition Wayback 20231025 (corpus/ine/empleo/tasas-2023-10.xlsx, releve_emploi.edition_2023) contre data/series/emploi.csv, total pays, 26 trimestres communs ; chiffres figés par tests/test_figures_poids.py::test_emploi_revision_2025. Sous-emploi non comparé (deux définitions dans l'édition actuelle, notes 2/ et 3/). -->
 
 ## Employment, unemployment and underemployment {#sec-emploi-emploi-chomage}
 

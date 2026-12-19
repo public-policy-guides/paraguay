@@ -132,6 +132,26 @@ def test_emploi_releve():
     assert round(f[(2025, 3)], 1) == 41.5 and round(f[(2017, 1)], 1) == 36.2
     assert "ephc.informalidad_no_agro_trimestral" not in s
 
+def test_emploi_revision_2025():
+    """Effet de la révision 2025 des pondérations (texte de sec-emploi-definitions) : édition du Cuadro 1
+    archivée en octobre 2023 contre la série relevée ; chiffres du texte (en, es) figés ici."""
+    pytest.importorskip("openpyxl")
+    from reperes_paraguay import releve_emploi as re_
+    if not (re_.CORPUS / re_.EDITION_2023).exists():
+        pytest.skip("corpus absent")
+    ancien = re_.edition_2023()
+    s = fp.lire_series(RACINE / fp.CSV_EMPLOI)
+    ecarts = {}
+    for serie, vals in ancien.items():
+        assert len(vals) == 26  # 2017-T1 à 2023-T2
+        ecarts[serie] = {p: s[serie][tuple(map(int, p.split("-T")))] - v for p, v in vals.items()}
+    d = ecarts["ephc.tasa_desocupacion"]
+    assert max(map(abs, d.values())) < 0.4 and round(sum(map(abs, d.values())) / len(d), 1) == 0.1
+    for serie in ("ephc.tasa_fuerza_trabajo", "ephc.tasa_ocupacion"):
+        e = ecarts[serie]
+        assert max(abs(v) for p, v in e.items() if not p.startswith("2020")) < 0.6
+        assert round(max(abs(v) for p, v in e.items() if p.startswith("2020")), 1) <= 1.2
+
 
 # tbl-emploi-qui : libellé de ligne (en) → série de data/series/emploi.csv (Cuadros 1, 2, 4, 6 de l'INE).
 _QUI = {

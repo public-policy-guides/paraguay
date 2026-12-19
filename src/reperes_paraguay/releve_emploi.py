@@ -103,6 +103,43 @@ def _taux(out: list[str]) -> None:
                                   f"Cuadro 1, Total país, {lib}"))
 
 
+# ine-ephc-tasas-2017-2023-ed2023 : édition du Cuadro N° 1 archivée le 25-10-2023 (Wayback), avant la
+# révision 2025 des pondérations ; un bloc par année, 2017-T1 à 2023-T2. Sert seulement à mesurer l'effet
+# de la révision (texte de sec-emploi-definitions) ; le sous-emploi n'est pas comparé (deux définitions
+# dans l'édition actuelle, notes 2/ et 3/).
+EDITION_2023 = "ine/empleo/tasas-2023-10.xlsx"
+TAUX_2023 = {"Tasa de la Fuerza de Trabajo": "ephc.tasa_fuerza_trabajo",
+             "Tasa de Ocupados": "ephc.tasa_ocupacion",
+             "Tasa de Desocupados": "ephc.tasa_desocupacion"}
+
+
+def edition_2023() -> dict[str, dict[str, float]]:
+    """Taux nationaux de l'édition 2023 du Cuadro 1 : {série: {« AAAA-Tn »: valeur}} (bloc « Total país »)."""
+    import openpyxl
+
+    ws = openpyxl.load_workbook(CORPUS / EDITION_2023, read_only=True, data_only=True).worksheets[0]
+    out: dict[str, dict[str, float]] = {s: {} for s in TAUX_2023.values()}
+    annee, total = None, False
+    for r in ws.iter_rows(values_only=True):
+        c = [x for x in r if x is not None]
+        if not c:
+            continue
+        lib = str(c[0]).strip()
+        if lib.startswith("Área de Residencia"):
+            annee = int(re.search(r"\d{4}", str(c[1])).group())
+        elif lib.startswith("Total país"):
+            total = True
+        elif lib in ("Urbana", "Rural"):
+            total = False
+        elif total:
+            serie = next((s for k, s in TAUX_2023.items() if lib.startswith(k)), None)
+            if serie:
+                vals = [v for v in c[1:] if isinstance(v, (int, float))]
+                for q, v in enumerate(vals, 1):
+                    out[serie][f"{annee}-T{q}"] = float(v)
+    return out
+
+
 # Cuadros annuels « Ocupación informal 2022-2025 » : fichier, n° de Cuadro, source, libellé → série.
 # Seule la colonne « % » des Ocupados informales est relevée ; pour un libellé répété (Hombres, Mujeres
 # sous Urbana/Rural), seule la première occurrence (total du pays) l'est.
