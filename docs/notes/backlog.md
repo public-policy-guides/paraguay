@@ -629,6 +629,10 @@
       CAJUBI, Ferroviaria, Parlementaire (lois fondatrices à identifier sur la BACN — juriste) ; cuadros 21-66 (détail
       par caisse : type de prestation, âge, sexe) non relevés, à reprendre si un chapitre leur est ouvert ; Ferroviaria :
       salaire et prestation moyens identiques 2020-2022 (report de valeur probable, dit au texte sans interprétation).
+      BESS 2024 (corpus) : mêmes années 2020-2023, pas de 2019 ; valeurs révisées par l'édition 2025 (« actualización de
+      las cajas » : Fiscal 2023 233 892 → 222 688 cotisants ; Municipal 2023 5 862 → 8 474 ; Municipal 2021-2022 vides
+      en 2024) ; l'index CDX de mtess.gov.py ne montre aucune autre édition → pas de série par caisse avant 2020 par
+      cette voie (annuaires des caisses elles-mêmes, non cherchés).
 - [ ] (32e session, 2026-12-19 soir) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
       Caja Fiscal : déficits 2021-2025 forces 822 / Magisterio 597 / net 1 122 (IFP 2025 Tabla 33, p. 67) ; écart avec la
       présentation MEF (801/579/1 380 ≠ sommes de son propre tableau) dit ; cargos vacantes USD 84 M / 98 M (présentation

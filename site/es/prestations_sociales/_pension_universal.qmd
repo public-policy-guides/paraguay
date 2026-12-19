@@ -352,7 +352,7 @@ de la Ley 7322/2024, es decir, el piso del monto y el mínimo de 30.000 nuevos b
 propio presupuesto.
 
 <!-- RECHERCHE PREST-MEF-1 : exécution annuelle de la pension (PAM) et de Tekoporã (2024-2025), PGN 2024 et série longue, famille budgétaire (voir docs/notes/prestations-note.md, « Reports et lacunes ») -->
-<!-- TODO (documentaliste) MEF : exécution du Fondo de Pensión Universal 2024-2026 (IFP 2026 graphique 92 ; rapport d'exécution ; presse : G 2,4 billones à septembre 2026, NV), PGN 2024-2025 (Ley 7408/2024 : montant PAM non lu), série longue de la pension alimentaire 2010-2023 ; puis séries au cache en monnaie courante et constante (déflateur IPC du module unique) -->
+<!-- TODO (documentaliste) MEF : exécution du Fondo de Pensión Universal 2024-2026 (IFP 2026 graphique 92, p. 90 : barres sans étiquettes de valeurs, illisible au chiffre près — vérifié le 2026-12-19 ; données DGPMF à demander ; rapport d'exécution ; presse : G 2,4 billones à septembre 2026, NV), PGN 2024-2025 (Ley 7408/2024 : montant PAM non lu), série longue de la pension alimentaire 2010-2023 ; puis séries au cache en monnaie courante et constante (déflateur IPC du module unique) -->
 <!-- TODO (rédacteur) part du PIB (MEF : Tekoporã + Adultos Mayores + Hambre Cero = 1,6 % du PIB en 2025, 1,8 % prévu en 2026, IFP 2026) : à n'écrire qu'avec la base du PIB et le renvoi à l'annexe PIB -->
 
 ### En el ingreso de los hogares (encuesta de hogares del INE) {#sec-pu-chiffres-ephc}
