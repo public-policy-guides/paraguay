@@ -663,9 +663,8 @@
       RESTE : texte consolidé de l'art. 17 DL 1860/50 (digestolegislativo, 522) ; prorogations de la Ley 432/1973 après 1979
       (Digeste IPS, portal.ips.gov.py injoignable) ; DL 103/1956 (Gaceta) ; R.G. 69/2020 arts. 8-40 et Decreto 3184 (Gaceta
       n° 253) ; nombre d'affiliés volontaires IPS ; Ley 1405/1999 (art. 30 Ley 1265/1987).
-      DÉCISION (petite) pour l'utilisateur : traitement IRP des pensions IPS — (A) garder « non établi » tant que le décret
-      officiel et la R.G. 69 ne sont pas lus (choisi) ; (B) écrire « exonérées selon l'administration » sur relais.
-      Recommandé A ; passer à B dès lecture d'une pièce DNIT/Gaceta.
+      DÉCIDÉ (utilisateur, 2026-12-19) : traitement IRP des pensions IPS — option A, « non établi » tant que le décret
+      officiel et la R.G. 69 ne sont pas lus ; à revoir dès lecture d'une pièce DNIT/Gaceta.
 - [ ] (37e session, 2026-12-19 soir) Lot I (juriste, docs/notes/recherches-lot-i.md ; copies BACN 2102/2003, 3856/2009
       au corpus) intégré dans l'index Retraites (en + es), recoupé sur les fiches : Caja Municipal = Ley 122/1993 (titre
       cité par la Ley 2102/2003, qui ne modifie que les arts. 5, 17, 27 : affiliés, conseil) ; ferroviaires = Ley 238/1954
