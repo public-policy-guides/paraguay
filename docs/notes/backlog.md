@@ -571,6 +571,29 @@
       et éditions « 2017, 2022-2024 » (documento/26/…) ; ocupados informales según condición de pobreza 2017-2021
       (documento/2e213…), 2023-2024, 2025 (318/10_…) ; Ingresos_coeficiente gini_dpto 1997-98_2022 ; quintiles/déciles
       2016-2022 ; 60 ans et plus édition 2024 (documento/274). Gaceta : 000 à 19 h 32 le 2026-12-19.
+      → TRAITÉ en 34e (voir ci-dessous), sauf Gini par département (écarté) et éditions « 2017, 2022-2024 » (documento/26).
+- [ ] (34e session, 2026-12-19 soir) Fait et poussé (guide 926db97, f6bda15, 9bb62da ; corpus INE empleo, ingresos,
+      pobreza + PROVENANCE) :
+      Emploi : informalité 2012-2022 T4 ancienne pondération par catégorie, âge, études, taille, branche
+      (`releve_emploi.CUADROS_ANCIENS`, séries `ephc.informalidad_no_agro_t4_2012_*`, contrôle total = Cuadro área y
+      sexo à 0,05 car colonne 2022 arrondie à 1 déc.) et selon la pauvreté 2017-2022 (T4) et 2023-2024 (annuelle,
+      `ephc.informalidad_no_agro_anual_ant_*`) ; figure fig-emploi-informalite-groupes-longue (grille, 6 panneaux) ;
+      prose en + es dans sec-emploi-longue-periode ; clés ine-ocupacion-informal-2012-2022-cuadros,
+      ine-ocupacion-informal-pobreza-2017-2022, -2023-2024 ; test_informalite_groupes_2012_2022.
+      Inégalités : parts des déciles 1 et 10, 2016-2022 (T4) et 2022-2024 (annuelle), ancienne pondération
+      (`releve_inegalites.releve_deciles`, séries decil_<k>_part_{t4,anual}.<aire>, contrôle somme = 100) ;
+      fig-pauvrete-deciles ; clés ine-deciles-2016-2022, ine-deciles-2022-2024 ; test_deciles.
+      60 ans et plus 2024 ancienne pondération (14,4 % contre 13,7 % révisé) : clé ine-poblacion-60-pobreza-2024-ed2025.
+      figures_poids « grille » : groupes propres à chaque panneau (étiquettes par identifiant complet, légende sous
+      chaque panneau, trous pour années absentes, 4 couleurs), `Figure.ymax`, graduations 1-2-5.
+      Constat : les éditions « Anual » 2023-2024 antérieures à la révision estiment les totaux avec le seul facteur du
+      plan de sondage (note des fichiers) → effectifs non comparables ; seuls les % sont repris.
+      ÉCARTÉ : Gini par département 1997-98_2022 (corpus/ine/ingresos/gini-dpto-1997-2022.xls) — 6 départements
+      seulement chaque année, valeurs très volatiles (Caaguazú 0,634 en 2014, 0,463 en 2015) ; non relevé.
+      RESTE : quintiles (structure des revenus par source, corpus/ine/ingresos/quintiles-estructura-2016-2022.xls,
+      non relevé — utile pour la part des transferts/pensions par quintile ?) ; édition révisée 2022-2025 des déciles
+      (introuvable dans l'index) ; éditions « 2017, 2022-2024 » de l'informalité (documento/26) si besoin de 2023-2024
+      ancienne pondération par groupe ; Gaceta : 502 à 19 h 47 (Ley 2527/2004, décrets SML).
 - [ ] (32e session, 2026-12-19 soir) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
       Caja Fiscal : déficits 2021-2025 forces 822 / Magisterio 597 / net 1 122 (IFP 2025 Tabla 33, p. 67) ; écart avec la
       présentation MEF (801/579/1 380 ≠ sommes de son propre tableau) dit ; cargos vacantes USD 84 M / 98 M (présentation
