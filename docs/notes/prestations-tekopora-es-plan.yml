@@ -4,7 +4,7 @@
 # Fiche : docs/notes/prestations-plan.md. Matière : docs/notes/prestations-note.md (V / V-off / NV).
 # Seuls les faits V entrent au premier plan ; les montants de la page MDS (V-off) sont dits comme
 # tels, datés de la consultation ; le NV reste en TODO. Le dispositif dispositifs/tekopora.yml
-# n'existe pas encore : à créer d'après la fiche (§ 4) avant socle-squelette.
+# n'existe pas encore : à créer d'après la fiche (§ 4) avant ppg-scaffold.
 # Régimes : « general » ; « indigena » (montant unique des familles indigènes).
 chapitre:
   titre: 'Tekoporã: conditional cash transfers'

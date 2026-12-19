@@ -3,7 +3,7 @@
 Rôle : architecte. Plans : `fiscalite-irp-plan.yml` (→ `site/en/fiscalite/_irp.qmd`),
 `fiscalite-iva-plan.yml` (→ `site/en/fiscalite/_iva.qmd`). Matière : `fiscalite-irp-note.md`,
 `fiscalite-iva-note.md` ; aucun dispositif, registre, série ni chapitre existant dans le dépôt.
-Contrôle : `socle-squelette` passe sans avertissement sur les deux plans, avec une **maquette** de
+Contrôle : `ppg-scaffold` passe sans avertissement sur les deux plans, avec une **maquette** de
 dispositif hors dépôt (`/tmp/plantest/`, non versée) qui porte le classement du § 4. Une seule
 langue (en) ; l'édition `es` suivra par traduction.
 

@@ -1,8 +1,8 @@
-# Manifeste du corpus Gaceta Oficial du Paraguay pour `socle-corpus` (socle.corpus).
+# Manifeste du corpus Gaceta Oficial du Paraguay pour `ppg-corpus` (socle.corpus).
 # Pas d'URL devinable : le connecteur balaye la liste paginée des gacetas de l'année
 # (/index/buscarGacetas), ouvre la page de chaque gaceta et en extrait le « Registro Oficial »
 # (/index/getDocumento/<id>, livré en ZIP contenant le PDF — géré par socle.collecte).
-# Les PDF anciens sont des scans : OCR en espagnol (`socle-corpus ocr`, langue_ocr: spa).
+# Les PDF anciens sont des scans : OCR en espagnol (`ppg-corpus ocr`, langue_ocr: spa).
 # Le moissonnage complet est une décision humaine : ne lancer que par années bornées (--de/--a).
 pays: paraguay
 source:

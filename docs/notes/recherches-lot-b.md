@@ -53,7 +53,7 @@ IRP » → Decreto 4661/2020 ; (3) « Decreto 3667/2020 retención premios juego
 à juin 2026 ne serait pas vu. Gaceta Oficial non ouverte (n° de Gaceta des deux décrets non relevés).
 
 **Clés proposées** : `decreto4661_2020`, `decreto7047_2022`, `decreto3667_2020` (cette dernière déjà utilisée dans le
-chapitre : conserver). Entrées CSL-JSON à verser par `socle-bibliographie` : voir « Références candidates ».
+chapitre : conserver). Entrées CSL-JSON à verser par `ppg-bibliography` : voir « Références candidates ».
 
 **Changement proposé pour `site/en/fiscalite/_irp.qmd`.**
 - Ligne ~115, phrase actuelle : « **Between 2020 and 2026**, the tax has been adjusted by regulation only: Decreto 3184/2019 … Resolución General N° 69/2020 … ; Decreto 3667/2020 postponed the withholding on game winnings from 30 June 2020 to 1 January 2021 [@decreto3667_2020, art. 1]. »

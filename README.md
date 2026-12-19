@@ -11,10 +11,10 @@ Volumes : `cadre`, `marche_travail`, `fiscalite`, `cotisations_sociales`, `retra
 
 ```bash
 uv sync --extra site
-uv run socle-structurer --manifeste structure-en.yml --racine site
-uv run socle-assembler --manifeste structure-en.yml --racine site
-uv run socle-structurer --manifeste structure-es.yml --racine site
-uv run socle-assembler --manifeste structure-es.yml --racine site
+uv run ppg-structure --manifest structure-en.yml --root site
+uv run ppg-assemble --manifest structure-en.yml --root site
+uv run ppg-structure --manifest structure-es.yml --root site
+uv run ppg-assemble --manifest structure-es.yml --root site
 ```
 
 Le site assemblé est dans `local_site/`.

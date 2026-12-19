@@ -281,7 +281,7 @@ article 9 was found (search of 2026-12-18) ».
  {"id":"ips-preguntas-respuestas-aporte-obrero-patronal","type":"report","title":"Preguntas y respuestas de los trabajadores y empleadores (Aporte Obrero Patronal)","author":[{"literal":"Instituto de Previsión Social"}],"URL":"https://web.archive.org/web/2025/https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1516730167.pdf","note":"brochure non datée (SML cité G 2.041.123, ~2017-2018) ; capture Wayback ; sert la répartition 1,5 %/1 % du 2,5 %"}
 ]
 ```
-Déjà présentes (à vérifier par `socle-bibliographie`) : `ley98_1992`, `ley7446_2024`, `ley5407_2015`, `ley6380_2019`, `ley7633_2026`.
+Déjà présentes (à vérifier par `ppg-bibliography`) : `ley98_1992`, `ley7446_2024`, `ley5407_2015`, `ley6380_2019`, `ley7633_2026`.
 
 ## Reports et lacunes
 1. **Table IPS 2025 (plafond/plancher/aguinaldo)** : toujours non lue ; plancher SML et aguinaldo exclu : seulement dans une brochure ancienne (V). Rejouer Wayback `contenu.php?c=466` quand IA est en ligne, ou demander la Res. C.A.

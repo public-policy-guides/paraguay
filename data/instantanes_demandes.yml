@@ -3,7 +3,7 @@
 # Le site ne lit que data/instantanes.yml (aucun import du modèle au rendu).
 # Régénération (seulement quand le modèle openfisca-paraguay change) :
 #   uv run --with-editable ../../socle-socio-fiscal --with-editable ../../openfisca-paraguay \
-#       socle-instantanes --module openfisca_paraguay.paraguay_taxbenefitsystem:ParaguayTaxBenefitSystem \
+#       ppg-snapshots --module openfisca_paraguay.paraguay_taxbenefitsystem:ParaguayTaxBenefitSystem \
 #       --demandes data/instantanes_demandes.yml --sortie data/instantanes.yml
 # Une valeur du modèle n'entre dans une page que si le texte primaire la confirme
 # (notes docs/notes/fiscalite-irp-note.md et fiscalite-iva-note.md).

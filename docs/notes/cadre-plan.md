@@ -3,7 +3,7 @@
 Rôle : architecte. Plan : `cadre-macro-plan.yml` (→ `site/en/cadre/_macro.qmd`). Matière :
 `sources-macro-note.md` (seule source des faits) ; séries déjà au dépôt : `data/series/securite-sociale.csv`
 (MTESS, IFP 2025 Tabla 33), dont le domicile reste les volumes Contributions et Pensions. Contrôle :
-`uv run ppg-scaffold --plan docs/notes/cadre-macro-plan.yml --sortie /tmp/sc/x.qmd` passe sans
+`uv run ppg-scaffold --plan docs/notes/cadre-macro-plan.yml --output /tmp/sc/x.qmd` passe sans
 avertissement (28 emplacements de prose ; aucun bloc engendré, faute de dispositif et de cache).
 Édition principale en ; le plan es (`cadre-macro-es-plan.yml`) se dérive après traduction, comme pour les autres volumes.
 
@@ -108,7 +108,7 @@ Les séries de `data/series/securite-sociale.csv` ne passent pas par le cache (g
 # Chapitre « Monetary poverty » (`_pauvrete.qmd`)
 
 Rôle : architecte (2026-12-18). Plan : `cadre-pauvrete-plan.yml` ; matière : `cadre-pauvrete-note.md` (addendum
-compris). Contrôle : `uv run ppg-scaffold --plan docs/notes/cadre-pauvrete-plan.yml --sortie /tmp/sc/p.qmd` passe
+compris). Contrôle : `uv run ppg-scaffold --plan docs/notes/cadre-pauvrete-plan.yml --output /tmp/sc/p.qmd` passe
 sans avertissement (25 emplacements de prose). Ancre du chapitre **`sec-pauvrete`** : à poser ensuite dans
 `_pension_universal.qmd` (l. 187, renvoi en clair ; TODO l. 190) et à cocher au backlog (l. 357). Ordre du volume :
 après `_macro.qmd` ; `structure-*.yml` à la création du fichier.

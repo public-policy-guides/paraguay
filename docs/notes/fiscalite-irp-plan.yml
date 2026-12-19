@@ -2,7 +2,7 @@
 # Fiche : docs/notes/fiscalite-plan.md. Matière : docs/notes/fiscalite-irp-note.md (V / NV).
 # Seuls les faits V entrent au premier plan ; le NV reste en TODO ou au backlog.
 # Le dispositif dispositifs/irp.yml n'existe pas encore : à créer d'après la fiche (§ 4,
-# classement des étapes, ids d'étapes et de paramètres ci-dessous) avant socle-squelette.
+# classement des étapes, ids d'étapes et de paramètres ci-dessous) avant ppg-scaffold.
 # Régimes du dispositif : « rsp » (servicios personales, et ancien impuesto a la renta del
 # servicio de carácter personal) et « rgc » (rentas y ganancias del capital, depuis 2020).
 chapitre:

@@ -4,7 +4,7 @@ Rôle : architecte. Plans : `prestations-pension_universal-plan.yml` (→
 `site/en/prestations_sociales/_pension_universal.qmd`, dispositif `dispositifs/pension_universal.yml`)
 et `prestations-tekopora-plan.yml` (→ `_tekopora.qmd`, `dispositifs/tekopora.yml`). Matière :
 `prestations-note.md` (V / V-off / NV) ; aucun dispositif, série ni chapitre existant. Contrôle :
-`socle-squelette` passe sans avertissement sur les deux plans, avec une **maquette** hors dépôt
+`ppg-scaffold` passe sans avertissement sur les deux plans, avec une **maquette** hors dépôt
 (`/tmp/plantest-prest/dispositifs/`, non versée) qui porte le classement du § 4. Une seule langue
 (en) ; es par traduction. `date_etat` = 1-1-2026, comme le volume fiscalité.
 

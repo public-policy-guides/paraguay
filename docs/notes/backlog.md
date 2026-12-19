@@ -1,13 +1,13 @@
 # Backlog — repères socio-fiscaux : Paraguay
 
-## Ouverture du dépôt (socle-amorcer)
+## Ouverture du dépôt (ppg-init)
 
 - [ ] Relire les titres et chapôs génériques des volumes et des parties ; écrire l'objet de l'accueil (`site.objet`).
 - [ ] Premières pages : n'y porter que des chiffres de source vérifiée.
 - [ ] Relire les titres en es (propositions du socle) pour le vocabulaire du pays, sur pièce (textes officiels dans la langue).
 - [ ] Dépôt distant : à créer avec l'accord de l'humain.
 - [ ] Édition espagnole complète : volumes propres dans `structure-es.yml` (ajout manuel après
-      `socle-amorcer`, qui ne crée les volumes que dans la langue principale). Les deux éditions sont
+      `ppg-init`, qui ne crée les volumes que dans la langue principale). Les deux éditions sont
       à tenir en parallèle (traduction : `[traduction]` du `socle.toml`, en → es).
 - [ ] Vocabulaire paraguayen à substituer aux formes génériques du socle (ex. « aportes » plutôt que
       « cotizaciones » pour l'IPS ; « jubilaciones » ; « Impuesto a la Renta Personal »), sur pièce.
@@ -24,7 +24,7 @@
       variables, tableur 22-I à 25-III (même dossier) → volume `marche_travail`.
 - [ ] Modèle OpenFisca (`../../openfisca-paraguay`) : IRP (servicios, capital), IVA, IPS, salario
       mínimo, Tekoporã, pensión adultos mayores, Hambre Cero → `dispositifs/*.yml` +
-      `data/instantanes.yml` (`socle-instantanes`, recette dans `pyproject.toml`).
+      `data/instantanes.yml` (`ppg-snapshots`, recette dans `pyproject.toml`).
 - [x] Dépôt de sources : `~/data/policy-guides-sources/paraguay` (option B, 2026-12-18) — registre, catalogue
       Gaceta, copies (`corpus/`, hors git) ; `~/data/policy-guides-sources/official-gazettes/paraguay` et lui ajoutés à la sauvegarde
       restic (`tunisia-data/scripts/sauvegarde/inclusions-A.txt`, non commité).
@@ -45,8 +45,8 @@
 - [x] Plans (architecte) `docs/notes/fiscalite-{irp,iva}-plan.yml` + `fiscalite-plan.md` ;
       dispositifs `dispositifs/{irp,iva}.yml` ; squelettes ; rédaction en `site/en/fiscalite/_irp.qmd`,
       `_iva.qmd`, index du volume ; glossaire (16 entrées en+es, provisoires) ; `references.json`
-      (19 réf., table des clés : `docs/notes/fiscalite-cles.md`). `socle-verifier-tout` : OK.
-- [ ] Revue humaine des deux chapitres en ; puis traduction es (`socle-traduire`, en → es) et
+      (19 réf., table des clés : `docs/notes/fiscalite-cles.md`). `ppg-verify-all` : OK.
+- [ ] Revue humaine des deux chapitres en ; puis traduction es (`ppg-translate`, en → es) et
       ajout à `structure-es.yml`.
 - [x] IVA : raccord des deux éditions des IFP vérifié (2026-12-18) : les taux 2024 de l'IFP 2025
       (total +20,6 %, IVA +14,8 %, IRP +10,8 %) retrouvent les montants 2023 de l'IFP 2024 ; pas de
@@ -192,7 +192,7 @@
       (clés, ancres, renvois, includes identiques, contrôlé par script) ; `structure-es.yml` (résumé, chapitres) ;
       plans `docs/notes/fiscalite-{irp,iva}-es-plan.yml` (variantes es : chemin site/es, légendes des blocs ;
       **à tenir à jour avec les plans en**) ; `traductions: {es: …}` dans `dispositifs/{irp,iva}.yml` (21 objets)
-      et `langue_origine: en` ; `socle-verifier-tout` OK pour la fiscalité (assemblage en et es).
+      et `langue_origine: en` ; `ppg-verify-all` OK pour la fiscalité (assemblage en et es).
       - [ ] **Dépend du socle non poussé** : branche `gen-es` (9d167e5, worktree `~/projets/wt-socle-gen-es`) :
         générateurs de blocs en es (dates, nombres, tranches, libellés) et clé `langue_origine` des dispositifs.
         Sans elle, le socle de `main` refuse ou ignore `langue_origine` → engendrer avec
@@ -203,10 +203,10 @@
 - [ ] Volumes cotisations, retraites, prestations (ouverts le 2026-12-18, 3e session) :
       - [x] Plans de l'architecte : `cotisations-retraites-plan.md` (+ `cotisations_sociales-ips`,
         `retraites-ips`, `retraites-caja_fiscal`-plan.yml) et `prestations-plan.md` (+ `prestations-pension_universal`,
-        `prestations-tekopora`-plan.yml) ; socle-squelette passe sur maquettes hors dépôt.
+        `prestations-tekopora`-plan.yml) ; ppg-scaffold passe sur maquettes hors dépôt.
       - [x] Dispositifs `ips-aportes`, `ips-jubilaciones`, `caja-fiscal`, `pension_universal`, `tekopora` (NV omis
         ou `annonce`/`a_reconstituer` ; 2029 pour le 2,5 %) ; glossaire passe « termes » : 41 entrées `provisoire`.
-      - [x] references.json : 20 clés (44 entrées ; copié à la main dans site/en et site/es, `socle-structurer`
+      - [x] references.json : 20 clés (44 entrées ; copié à la main dans site/en et site/es, `ppg-structure`
         ne le fait pas) ; `cle:` dans les dispositifs ; 21 `source_definition` au glossaire.
       - [x] Squelettes en (`cotisations_sociales/_ips`, `retraites/_ips`, `retraites/_caja_fiscal`,
         `prestations_sociales/_pension_universal`, `_tekopora`) ; chapitres ajoutés à `structure-en.yml`.
@@ -215,8 +215,8 @@
       - [x] Terminologue « définitions » : 27 entrées validées ; 5 nouvelles provisoires (afiliacion-voluntaria,
         pension-sobrevivientes, ipc, revalorizacion, fondo-pension-universal) ; seguro-social-obligatorio supprimée.
       - [x] Traduction es : 8 fichiers (clés/ancres identiques), 5 plans `-es-plan.yml`, `traductions.es` dans les
-        5 dispositifs, `structure-es.yml`. **`socle-verifier-tout` : BILAN OK** (en et es, 14 plans).
-      - [x] (2026-12-18, 4e session) Ancres posées en ET es (17 liens) ; `socle-verifier-tout` BILAN OK. Reste : passer
+        5 dispositifs, `structure-es.yml`. **`ppg-verify-all` : BILAN OK** (en et es, 14 plans).
+      - [x] (2026-12-18, 4e session) Ancres posées en ET es (17 liens) ; `ppg-verify-all` BILAN OK. Reste : passer
         les 5 provisoires (afiliacion-voluntaria, pension-sobrevivientes, ipc, revalorizacion, fondo-pension-universal)
         en validées après relecture (terminologue). Liste d'origine : cotisations `_ips` « Voluntary affiliation »→g-afiliacion-voluntaria,
         renvoi IRP→g-irp ; retraites `_ips` « Survivors' pensions »→g-pension-sobrevivientes, « consumer price index »→g-ipc ;
@@ -224,7 +224,7 @@
         « A fund of its own »→g-fondo-pension-universal, « DNIT »→g-dnit ; `_tekopora` « G 50,000 for each child »→g-bono-familiar.
         Entrées inutilisées : icv, pobreza-monetaria, linea-de-pobreza, canasta-basica, fonae (garder pour le volume cadre ?).
       - [x] (5e session) Terminologue : afiliacion-voluntaria, ipc, fondo-pension-universal → `valide` (23 valides) ;
-        glossaires régénérés (`socle-assembler --sans-rendu`, en+es) ; BILAN OK.
+        glossaires régénérés (`ppg-assemble --no-render`, en+es) ; BILAN OK.
       - [x] (7e session) `pension-sobrevivientes` et `revalorizacion` → `valide` après lecture BACN (art. 62 via
         Ley 98 ; art. 6 Ley 7633). Art. 62 : 4e cas ouvrant droit (décès par accident du travail ou maladie
         professionnelle) ajouté au glossaire, aux chapitres `retraites/_ips` en/es et au dispositif
@@ -233,7 +233,7 @@
       - [ ] Glossaire, points restants : `afiliacion-voluntaria` : glossaire es
         « Incorporación voluntaria » (titre Ley 4933/2013) vs titre du chapitre es « Afiliación voluntaria » — aligner ou
         synonyme. `ipc` : la forme es développée est le nom BCP de l'indice, la loi dit « IPC (BCP) ».
-        Note : `socle-structurer` ne régénère pas les `_glossaire.qmd` ; c'est `socle-assembler` (`--sans-rendu` suffit).
+        Note : `ppg-structure` ne régénère pas les `_glossaire.qmd` ; c'est `ppg-assemble` (`--sans-rendu` suffit).
       - [x] (5e session) Fiches RECHERCHE créées : `docs/notes/recherches.md` (21 ids ancrés + 2 sans ancre,
         trace rejouable, prochaine requête). Reste : mener les recherches (fiche par fiche) et retirer les ancres closes.
       - [x] (5e session) Note `docs/notes/donnees-ips-caja-fiscal-note.md` : effectifs IPS et Caja Fiscal 2020-2024
@@ -292,7 +292,7 @@
       - [ ] Tekoporã : la CEPAL dit 4 participants par ménage, le barème MDS en compte jusqu'à 7 — à trancher au manuel.
       - [ ] Relecture es par un locuteur : incorporación gradual, acceso anticipado, sectores deficitarios/superavitarios,
         equiparación, titres de section (En resumen, Recaudación, Gasto, Base legislativa).
-      - [ ] À reporter au socle (session socle) : `socle-structurer` ne recopie pas `references.json` dans site/<l>/ ;
+      - [ ] À reporter au socle (session socle) : `ppg-structure` ne recopie pas `references.json` dans site/<l>/ ;
         `ppg-check-references` absent ; champ « constaté au » (montants Tekoporã) ; `bareme.tranches_markdown` en es ;
         les blocs es marquent `traduction manquante : periode` sur des années nues (« 1992 ») — ne pas marquer un
         champ purement numérique.
@@ -348,9 +348,9 @@
 
 - [x] Créer `dispositifs/irp.yml` et `dispositifs/iva.yml` d'après la fiche (§ 4 : ids `irp-2012`,
       `irp-2020`, `iva-1992`, `iva-2004`, `iva-2020` ; régimes ; paramètres `irp_rsp_bareme`,
-      `irp_rsp_mna`, `irp_rgc_tasa`, `iva_tasa_general`, `iva_tasa_reducida`), puis `socle-squelette`.
+      `irp_rsp_mna`, `irp_rgc_tasa`, `iva_tasa_general`, `iva_tasa_reducida`), puis `ppg-scaffold`.
 - [x] (9e session) Instantané : clé renommée `irp.irp_rsp_bareme` dans `data/instantanes{,_demandes}.yml` (le barème
-      art. 69 était déjà saisi dans le dispositif, qui fait foi) ; socle-engendrer : 0 bloc changé ; BILAN OK.
+      art. 69 était déjà saisi dans le dispositif, qui fait foi) ; ppg-generate : 0 bloc changé ; BILAN OK.
 - [ ] Données : séries `py-dnit-iva`, `py-dnit-impuestos-total`, `py-dnit-iva-part` (IFP 2024 p. 22,
       IFP 2025 p. 26), ligne IRP de la même Tabla 2, déflateur IPC ; IFP 2015-2021 pour la série longue.
 - [x] (9e session) Lot E (`docs/notes/recherches-lot-e.md`, non intégré aux pages) : Ley 2421 (BACN 2275,
@@ -378,7 +378,7 @@
       textes es encore à relire. Lien lab à ajouter quand lab-paraguay sera derrière Keycloak.
 - [x] (11e session) Socle : `gen-es` rebasée sur origin/main 68c327e sans conflit (cb82e7c) + 66a5e55 (doublon de la clé
       `"es"` dans `repere.LIBELLES` retiré — version de main gardée : « por encima de », « Ámbito », « derogación » ;
-      docstring de `squelette`). Tests socle 999 OK ; guide : socle-engendrer (1 bloc es : « más de » → « por encima de »),
+      docstring de `squelette`). Tests socle 999 OK ; guide : ppg-generate (1 bloc es : « más de » → « por encima de »),
       BILAN OK. Fusionnée (ff) et poussée : socle main 66a5e55 ; worktree et branche retirés ; uv.lock du guide sur 66a5e55,
       le guide se lance sans `--with-editable`.
 - [ ] Suites du lot E : décret de mise en vigueur de l'IVA en
@@ -393,7 +393,7 @@
 - [x] Nettoyé le 2026-12-18 à 07:51 : dossier au nom littéral `${POLICY_GUIDES_SOURCES}/…/cache-gaceta`
       créé dans le guide (07:25-07:31). 14 pages déplacées vers le vrai cache. 1 page en double, de même
       taille que celle du cache, mise à part dans `/tmp/gaceta-litteral/`.
-- [ ] **Règle tant que le socle n'est pas commité** : lancer `reperes-py-gaceta` et `socle-corpus`
+- [ ] **Règle tant que le socle n'est pas commité** : lancer `reperes-py-gaceta` et `ppg-corpus`
       **avec** `--with-editable ../../socle-socio-fiscal`. Le socle `main` ne développe pas
       `${POLICY_GUIDES_SOURCES}` dans `corpus.yml` : c'est la cause de l'incident. Point fermé au commit
       du §3.1 du socle.
@@ -427,7 +427,7 @@
       RG 69/2020 sans date) ; `iva` (1952-1956 DL 5/Ley 344, 1969 Ley 69, régime `general` pour sortir de l'état du
       droit) ; `tekopora` (tek-2015, tek-2023 [MEF IFP 2024 p. 23, sans date], tek-2024 lu ; ancres liées en/es,
       TODO rédacteur retiré) ; `pension_universal` (2026, Ley 7609 arts. 175, 271) ; `caja-fiscal` (action CSJ du
-      26-05-2026, ligne sans effet, statut annonce). socle-engendrer + socle-verifier-tout : BILAN OK.
+      26-05-2026, ligne sans effet, statut annonce). ppg-generate + ppg-verify-all : BILAN OK.
       Provenance : 5 copies versées à `~/data/policy-guides-sources/paraguay/sources/registre.yml` (IFP 2026 dans
       l'entrée IFP ; nouvelles entrées MEF PGN/gasto social, MDS biblioteca, INE noticias) ; URL de
       `gasto-social-2026-02.pdf` retrouvée et inscrite au registre (sha256 identique) ; horodatage Wayback de
@@ -476,7 +476,7 @@
 - [x] Rédaction (2026-12-18) : `cadre/_macro.qmd`, `cadre/_pauvrete.qmd`, `marche_travail/_emploi.qmd`,
       `marche_travail/_salaire_minimum.qmd`, en + es (es traduit à la main par agent : pas de GEMINI_API_KEY) ;
       glossaire (≈ 30 entrées `provisoire`), manifestes en/es, références fusionnées (91), liens depuis les
-      prestations et l'IPS. `socle-verifier-tout` : BILAN OK ; site re-rendu (en, es).
+      prestations et l'IPS. `ppg-verify-all` : BILAN OK ; site re-rendu (en, es).
 - [ ] Relecture humaine des 4 nouveaux chapitres (en) puis es (toutes les figures sont versées : pauvreté 15e,
       SML et macro 16e, emploi 17e) ; TODO commentés ≈ 80 au total.
 - [x] Emploi (17e session, 2026-12-19, option A) : tableaux INE de la page Empleo récupérés via Wayback (capture
@@ -513,9 +513,9 @@
       donne aussi les effectifs formels/informels non agropecuaires par trimestre (2025-T3 à 2026-T3) : piste pour le
       TODO « taux trimestriel d'informalité » (non calculé tant que l'INE ne publie pas le %) ;
       [ ] les valeurs 2026-T1/T2 ne sont pas commentées dans la notice : relire à la parution du T3 2026.
-- [ ] Socle (à reporter en session socle) : après ajout de chapitres au manifeste, `socle-verifier-tout` /
-      `socle-assembler` ne relancent pas `socle-structurer` (« aucune entrée changée ») : les `_quarto.yml` restent
-      périmés et les nouveaux chapitres ne sont pas rendus. Lancer `socle-structurer --manifest structure-<l>.yml
+- [ ] Socle (à reporter en session socle) : après ajout de chapitres au manifeste, `ppg-verify-all` /
+      `ppg-assemble` ne relancent pas `ppg-structure` (« aucune entrée changée ») : les `_quarto.yml` restent
+      périmés et les nouveaux chapitres ne sont pas rendus. Lancer `ppg-structure --manifest structure-<l>.yml
       --root site` à la main, ou faire suivre le manifeste par l'assemblage.
 - [ ] Socle : la recette refuse « openfisca » même dans les commentaires HTML des .qmd (TODO de chemins locaux) —
       voulu ? sinon retirer les commentaires du rendu.
@@ -844,7 +844,7 @@
       `marche_travail-salaire_minimum-es-plan.yml` ; chapitres es `_emploi.qmd`, `_salaire_minimum.qmd` traduits (2026-12-18).
 - [ ] Socle : `CeQueCherche.texte` n'est pas traduisible (pas `Traduisible`) — « (title of the law) » reste en anglais
       dans le tableau es des ruptures SML ; rendre le champ traduisible ou saisir `texte` par langue.
-- [ ] Registre de traduction : `socle-traduire recaler` inscrit le modèle par défaut (gemini-2.5-flash) pour une
+- [ ] Registre de traduction : `ppg-translate realign` inscrit le modèle par défaut (gemini-2.5-flash) pour une
       traduction manuelle (marche_travail, comme cadre) ; colonne `modele` à corriger ou option `--modele manuel`.
 - [ ] Parité es marche_travail : 6 écarts de terminologie non bloquants (casse : « Salario mínimo legal »,
       « Desocupación », « Índice de precios al consumidor », « Actividades diversas no especificadas », « Ocupación

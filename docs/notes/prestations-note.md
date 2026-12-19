@@ -178,7 +178,7 @@ n.l. = non lu. **Méthode** : ligne de pauvreté (canasta básica de consumo) ; 
 ]
 ```
 
-Aucune de ces clés n'a été comparée à `references.json` dans cette passe : à dédoublonner par `socle-bibliographie` (clés de lois à aligner sur le motif existant).
+Aucune de ces clés n'a été comparée à `references.json` dans cette passe : à dédoublonner par `ppg-bibliography` (clés de lois à aligner sur le motif existant).
 
 ## Notions à glossaire
 

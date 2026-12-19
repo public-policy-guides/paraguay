@@ -29,7 +29,7 @@ socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.g
 # Le modèle OpenFisca du Paraguay (../../openfisca-paraguay) n'est PAS une dépendance du site :
 # ses barèmes et valeurs sont figés dans data/instantanes.yml (socle.instantanes), lu au rendu
 # SANS le modèle. Pour régénérer l'instantané après un changement du modèle :
-#   uv run --with-editable ../../openfisca-paraguay socle-instantanes \
+#   uv run --with-editable ../../openfisca-paraguay ppg-snapshots \
 #       --module openfisca_paraguay:CountryTaxBenefitSystem \
 #       --demandes data/instantanes_demandes.yml --depuis-dispositifs dispositifs \
 #       --sortie data/instantanes.yml

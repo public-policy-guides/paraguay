@@ -4,7 +4,7 @@ Rôle : architecte. Plans : `cotisations_sociales-ips-plan.yml` (→ `site/en/co
 `retraites-ips-plan.yml` (→ `site/en/retraites/_ips.qmd`), `retraites-caja_fiscal-plan.yml`
 (→ `site/en/retraites/_caja_fiscal.qmd`). Matière : `cotisations-retraites-note.md` (V / V-sec / NV ;
 seuls les faits V au premier plan, V-sec cité comme tel), `arbitrage-irp-ips.md`. Aucun dispositif,
-série ni chapitre existant. Contrôle : `socle-squelette` passe **sans avertissement** sur les trois
+série ni chapitre existant. Contrôle : `ppg-scaffold` passe **sans avertissement** sur les trois
 plans avec une maquette hors dépôt (`/tmp/plantest-cot/dispositifs/{ips-aportes,ips-jubilaciones,caja-fiscal}.yml`,
 non versée), qui porte le classement du § 4. Édition `en` seule ; `es` par traduction.
 

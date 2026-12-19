@@ -130,7 +130,7 @@ Recettes SET/DNIT : famille **budgétaire/administrative (caisse, par impôt)**.
 
 ## 10. Références candidates (CSL-JSON)
 
-Aucune entrée existante vérifiée : `references.json` / `sources/registre.yml` n'existent pas dans le dépôt à ce jour (seuls `docs/notes/` et le site). À verser via `socle-bibliographie`.
+Aucune entrée existante vérifiée : `references.json` / `sources/registre.yml` n'existent pas dans le dépôt à ce jour (seuls `docs/notes/` et le site). À verser via `ppg-bibliography`.
 
 ```json
 [

@@ -5,7 +5,7 @@
 # (V / V-sec / NV) et docs/notes/arbitrage-irp-ips.md. Seuls les faits V entrent au premier plan ;
 # le NV reste en TODO ou au backlog.
 # Le dispositif dispositifs/ips-aportes.yml n'existe pas encore : à créer d'après la fiche (§ 5,
-# étapes, ids et paramètres) avant socle-squelette. Régimes du dispositif : (aucun) régime général ;
+# étapes, ids et paramètres) avant ppg-scaffold. Régimes du dispositif : (aucun) régime général ;
 # « adicional » (2,5 % patronal additionnel) ; « jubilados » (6 % des retraités) ; « voluntarios »
 # (affiliation volontaire, continuité) ; « especiales » (ANDE, enseignants, rachat).
 chapitre:

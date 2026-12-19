@@ -2,7 +2,7 @@
 # Fiche : docs/notes/prestations-plan.md. Matière : docs/notes/prestations-note.md (V / V-off / NV).
 # Seuls les faits V entrent au premier plan ; V-off et V-secondaire sont dits comme tels ; le NV
 # reste en TODO ou au backlog. Le dispositif dispositifs/pension_universal.yml n'existe pas
-# encore : à créer d'après la fiche (§ 4 : étapes, ids, régimes, paramètres) avant socle-squelette.
+# encore : à créer d'après la fiche (§ 4 : étapes, ids, régimes, paramètres) avant ppg-scaffold.
 # Régimes : « general » ; « acceso_anticipado » (60 ans handicap sévère, 55 ans communautés
 # indigènes) ; « beneficios » (art. 16).
 chapitre:

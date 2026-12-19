@@ -1,27 +1,27 @@
-# Déclaration des socles suivis par ce dépôt (lue par `socle-agents --configurer`).
+# Déclaration des socles suivis par ce dépôt (lue par `ppg-agents --configure`).
 # Convention : socle-socio-fiscal/docs/conventions/socle-et-surcharges.md.
 [agents]
 socles = ["../../socle-socio-fiscal"]
 ecartes = []
 
-# Démarrage de session (lu par `socle-session demarrer`).
+# Démarrage de session (lu par `ppg-session start`).
 [session]
 voisins = ["../../socle-socio-fiscal", "../../openfisca-paraguay", "${POLICY_GUIDES_SOURCES}/paraguay"]
 relais = "docs/notes/backlog*.md"
 nb_relais = 2
 nb_fichiers = 10
 
-# Langue de l'édition principale (lue par `socle-rendre`).
+# Langue de l'édition principale (lue par `ppg-render`).
 [rendu]
 langue = "en"
 
-# Dépôt GitHub du repère (lu par `socle-deployer publier`).
+# Dépôt GitHub du repère (lu par `ppg-deploy publish`).
 [publication]
 depot = "public-policy-guides/paraguay"
 # Post-traitement HTML (ppg-optimize) : auto-héberge le polyfill cdnjs des pages à formules, sinon la recette échoue.
 optimiser = true
 
-# Traduction (lue par `socle-traduire`) ; clé du modèle dans l'environnement, jamais ici.
+# Traduction (lue par `ppg-translate`) ; clé du modèle dans l'environnement, jamais ici.
 [traduction]
 source = "en"
 cible = "es"

@@ -7,7 +7,7 @@ ici) ; pour chaque figure et chaque langue, la commande écrit :
 - ``site/<l>/<volume>/_gen/poids-<slug>.md`` : le bloc à onglets (graphique, données), la ligne
   Source et la note de lecture, que le ``index.qmd`` inclut par ``{{< include _gen/poids-<slug>.md >}}``.
 
-Aucun noyau Jupyter au rendu (comme ``socle-engendrer``) ; un fichier n'est réécrit que s'il change.
+Aucun noyau Jupyter au rendu (comme ``ppg-generate``) ; un fichier n'est réécrit que s'il change.
 
 Usage : ``uv run python -m reperes_paraguay.figures_poids [--racine .]``
 """
