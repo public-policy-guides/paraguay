@@ -2559,5 +2559,30 @@
    ]
   },
   "note": "Classeur xls, copie Wayback 20250415020703 ; édition antérieure à la révision 2025 (volumes du plan de sondage) ; sha256 d1601c65…"
+ },
+ {
+  "id": "ine-poblacion-60-pobreza-2024-ed2025",
+  "type": "dataset",
+  "title": "Población de 60 y más años de edad por sexo, según área de residencia y estatus de pobreza (%). Año 2024",
+  "author": [
+   {
+    "literal": "Instituto Nacional de Estadística (INE)"
+   }
+  ],
+  "container-title": "Encuesta Permanente de Hogares Continua 2024 (anual)",
+  "publisher": "Instituto Nacional de Estadística",
+  "publisher-place": "Asunción",
+  "language": "es",
+  "URL": "https://www.ine.gov.py/assets/documento/274/Poblaci%C3%B3n%20de%2060%20y%20m%C3%A1s%20a%C3%B1os%20de%20edad%20por%20sexo,%20seg%C3%BAn%20%C3%A1rea%20y%20estatus%20de%20pobreza_py_2024.xls",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     19
+    ]
+   ]
+  },
+  "note": "Classeur xls, copie Wayback 20250902233534 ; édition de mars 2025, antérieure à la révision 2025 ; sha256 0fa77124…"
  }
 ]
