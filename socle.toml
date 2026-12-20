@@ -17,6 +17,7 @@ langue = "en"
 
 # Dépôt GitHub du repère (lu par `ppg-deploy publish`).
 [publication]
+manifestes = ["structure-es.yml", "structure-en.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut
 depot = "public-policy-guides/paraguay"
 # Post-traitement HTML (ppg-optimize) : auto-héberge le polyfill cdnjs des pages à formules, sinon la recette échoue.
 optimiser = true
