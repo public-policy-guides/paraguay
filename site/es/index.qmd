@@ -35,3 +35,11 @@ format:
 - [Las prestaciones sociales](./prestations_sociales/)
 
 :::
+
+## Otras páginas
+
+::: {.pages-generales}
+
+- [Contribuir](contribute.html)
+
+:::

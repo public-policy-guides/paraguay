@@ -10,7 +10,7 @@ book:
   - issue
   page-footer:
     center: '[Public Policy Guide — Paraguay](../index.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en)
-      · [All countries](https://public-policy-guides.github.io/)'
+      · [All countries](https://tax-benefit.org/)'
   chapters:
   - index.qmd
   - _pension_universal.qmd

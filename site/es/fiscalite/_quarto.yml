@@ -10,7 +10,7 @@ book:
   - issue
   page-footer:
     center: '[Guía de políticas públicas — Paraguay](../index.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)
-      · [Todos los países](https://public-policy-guides.github.io/)'
+      · [Todos los países](https://tax-benefit.org/)'
   chapters:
   - index.qmd
   - _irp.qmd
