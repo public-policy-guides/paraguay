@@ -6,16 +6,23 @@ the centre of the taxation of Paraguayan households: the personal income tax
 ([*Impuesto a la Renta Personal*, IRP](#g-irp)) and the value added tax
 ([*Impuesto al Valor Agregado*, IVA](#g-iva)).
 
+{{< include _gen/overview-policies.md >}}
+
 The two taxes weigh very differently. The IVA yielded between 50.6 % and 53.8 % of the taxes
 collected by the tax administration each year from 2022 to 2025 [@mef_ifp_2024; @mef_ifp_2025];
 the IRP, between 1.3 % and 1.4 % [@mef_ifp_2024; @mef_ifp_2025]. The IRP on income from personal
 services only applies once a person's gross annual income from that source exceeds G 80,000,000
 [@ley6380_2019, art. 62].
 
-- [Personal income tax (IRP)](_irp.qmd): its two categories — income from personal services and
-  income and gains from capital —, the 2012 and 2020 reforms, the schedule and the threshold.
-- [Value added tax (IVA)](_iva.qmd): from its creation by the 1991 tax reform to the 2019 law, the
-  10 % and 5 % rates, exemptions, and the rules for self-employed service providers.
+<!-- TODO (rédacteur) : figure « What … weighs » (yield as a share of GDP and revenue) : aucun plan-macro.yml ni série de recettes au cache ; les parts du PIB de l'IVA et de l'IRP sont au chapitre @sec-macro (volume « The framework ») -->
 
-The business income tax (IRE), the dividend tax (IDU), excise taxes (ISC) and local taxes will
-have their own chapters.
+## How this volume is organised {#sec-fiscalite-plan}
+
+- @sec-irp — The personal income tax from its creation in 2004 and its first application under the regime of 2012 to the 2020 reform, which gave it its present form: a tax on personal-service income above a threshold of G 80,000,000 of gross income, at marginal rates of 8 %, 9 % and 10 %. The chapter states the law on 1 January 2026, describes the separate category of capital income and gains, and closes on a revenue of PYG 555 billion in 2025.
+- @sec-iva — The value added tax from its creation by the 1991 tax reform, with the monthly calculation common to all rates and the reforms of 2004 and 2020, which kept the two rates of 10 % and 5 %. The chapter then follows the reduced rate, exemptions and the exporters' credit, the credit rules of independent professionals and digital services supplied from abroad, and closes on a yield of about half of the taxes collected.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
+
+<!-- TODO (architecte) : l'ancienne présentation annonçait des chapitres à venir (impuesto a la renta empresarial IRE, impuesto a los dividendos y a las utilidades IDU, impuestos selectivos al consumo ISC, impuestos locaux) ; retiré du texte rendu (on annonce ce que l'on présente) — à inscrire au plan du volume quand ils existent -->

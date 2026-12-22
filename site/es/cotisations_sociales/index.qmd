@@ -1,4 +1,4 @@
-# En resumen {#sec-cotisations-sociales-presentation}
+# Presentación {#sec-cotisations-sociales-presentation}
 
 Este volumen trata los [aportes a la seguridad social](#g-aportes) pagados al
 [Instituto de Previsión Social](#g-ips) (*Instituto de Previsión Social*, IPS) por los empleados del
@@ -9,6 +9,8 @@ incorporaron al régimen general en 2015 [@ley5407_2015, arts. 18-20], de los ju
 afiliados voluntarios. Los aportes a la caja de jubilaciones del sector público, la
 [Caja Fiscal](#g-caja-fiscal), se presentan junto con sus jubilaciones, en el volumen de
 Jubilaciones.
+
+{{< include _gen/overview-policies.md >}}
 
 | Aporte | Quién paga | Tasa al 1 de enero de 2026 | Capítulo |
 |---|---|---|---|
@@ -23,23 +25,17 @@ Jubilaciones.
 Fuente: [@ley98_1992, art. 2; @ley3404_2007, art. 1; @ley4933_2013, art. 5; @ley5407_2015, art. 20;
 @ley7446_2024, arts. 5 y 7-9].
 
-**El IPS contaba con 799.664 cotizantes activos en diciembre de 2024, frente a 557.564 en 2020**
-(@fig-ips-cotizantes) [@mtess_bess_2025, p. 122]. Lo que recaudan sus aportes no se establece aquí:
+**El IPS contaba con 799.664 cotizantes activos en diciembre de 2024, frente a 557.564 en 2020** (@fig-ips-cotizantes)
+[@mtess_bess_2025, p. 122]. Lo que recaudan sus aportes no se establece aquí:
 ninguna serie de ingresos por aportes del IPS se ha leído en una fuente primaria para esta edición.
 
 {{< include _gen/poids-ips-cotizantes.md >}}
 
 <!-- TODO (documentaliste) figure « What IPS contributions weigh », 2e temps : recettes de cotisations de l'IPS (Informe actuarial FCJP, Anuario estadístico), en part des recettes publiques puis du PIB — voir docs/notes/donnees-ips-caja-fiscal-note.md -->
 
-El volumen tiene, por ahora, un único capítulo.
+## El plan del volumen {#sec-cotisations-sociales-plan}
 
-- [Aportes a la seguridad social (IPS)](_ips.qmd) traza los aportes desde la creación del IPS en
-  1943 hasta el régimen unificado de 1992, explica cómo se calculan y se reparten entre la caja de
-  jubilaciones, la caja de enfermedad y maternidad y la administración, y presenta las dos
-  reformas que cambiaron el régimen general: el ingreso de los trabajadores domésticos en 2015 y el
-  retorno del adicional del 2,5 % al IPS a partir de 2025. Tres aportes secundarios — el adicional
-  del 2,5 %, el aporte de salud de los jubilados y la afiliación voluntaria — tienen sus propias
-  secciones (@sec-ips-aportes).
+- @sec-ips-aportes — Los aportes desde la creación del IPS en 1943 hasta el régimen unificado de 1992, cómo se calculan y se reparten entre la caja de jubilaciones, la caja de enfermedad y maternidad y la administración, y las dos reformas que cambiaron el régimen general: el ingreso de los trabajadores domésticos en 2015 y el retorno del adicional del 2,5 % al IPS a partir de 2025. Tres aportes secundarios — el adicional del 2,5 %, el aporte de salud de los jubilados y la afiliación voluntaria — tienen sus propias secciones.
 
 ::: {.callout-note title="Convenciones utilizadas en este volumen"}
 
@@ -51,10 +47,6 @@ cita ese título. La gradualidad del 2,5 % entre 2025 y 2029 sigue la redacción
 
 :::
 
-| Tema relacionado | Dónde se trata |
-|---|---|
-| Jubilaciones del IPS (ordinaria, invalidez, sobrevivientes) | Volumen de Jubilaciones, [Jubilaciones del IPS](../retraites/_ips.html#sec-ips-jubilaciones) |
-| Aportes y jubilaciones del sector público | Volumen de Jubilaciones, [Jubilaciones del sector público (Caja Fiscal)](../retraites/_caja_fiscal.html#sec-caja-fiscal) |
-| Tratamiento de los aportes en el impuesto a la renta personal | Volumen de Fiscalidad, [Impuesto a la renta personal (IRP)](../fiscalite/_irp.html#sec-irp-calcul) |
+{{< include _gen/overview-families.md >}}
 
-: Temas relacionados con este volumen y dónde se tratan {#tbl-cotisations-sociales-limitrophes .striped}
+{{< include _gen/overview-adjacent.md >}}

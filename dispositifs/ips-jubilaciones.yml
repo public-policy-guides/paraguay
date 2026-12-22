@@ -20,6 +20,7 @@
 langue_origine: en  # champs saisis en anglais (socle gen-es) ; es par traductions
 id: ips-jubilaciones
 titre: IPS pensions
+traductions: {es: {titre: Jubilaciones del IPS}}
 
 etapes:
   - periode: "1973 (complementary scheme)"

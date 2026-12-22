@@ -20,6 +20,7 @@
 langue_origine: en  # champs saisis en anglais (socle gen-es) ; es par traductions
 id: ips-aportes
 titre: IPS contributions
+traductions: {es: {titre: Aportes al IPS}}
 
 etapes:
   - periode: "1943"

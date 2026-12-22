@@ -37,6 +37,11 @@ parties:
     - index.qmd
     - _macro.qmd
     - _pauvrete.qmd
+    figure_families: [budget, national_accounts, external_reports]
+    adjacent_topics:
+    - {topic: The value added tax and the personal income tax, volume: fiscalite}
+    - {topic: The pension funds and their contributors, volume: retraites}
+    - {topic: The cash benefits counted in household income, volume: prestations_sociales}
     annexes:
     - _glossaire.qmd
 - titre: III. Income from work and activity
@@ -50,6 +55,12 @@ parties:
     - index.qmd
     - _emploi.qmd
     - _salaire_minimum.qmd
+    policies: [salaire_minimum]
+    figure_families: [studies]  # TODO (socle) : ni « enquêtes » ni « registres administratifs » parmi les familles (INE EPHC, MTESS)
+    adjacent_topics:
+    - {topic: Contributions to the IPS on wages, volume: cotisations_sociales, chapter: _ips.qmd}
+    - {topic: The universal pension, whose floor is a share of the minimum wage, volume: prestations_sociales, chapter: _pension_universal.qmd}
+    - {topic: Personal income tax on income from personal services, volume: fiscalite, chapter: _irp.qmd}
     annexes:
     - _glossaire.qmd
 - titre: IV. Taxes, contributions and benefits
@@ -65,6 +76,12 @@ parties:
     - index.qmd
     - _irp.qmd
     - _iva.qmd
+    policies: [irp, iva]
+    founding: {irp: irp-2012, iva: iva-1992}
+    figure_families: [budget, national_accounts]
+    adjacent_topics:
+    - {topic: Tax revenue of the central administration and the tax burden, volume: cadre, chapter: _macro.qmd}
+    - {topic: Contributions to the IPS, volume: cotisations_sociales, chapter: _ips.qmd}
     annexes:
     - _glossaire.qmd
   - slug: cotisations_sociales
@@ -73,6 +90,13 @@ parties:
     chapitres:
     - index.qmd
     - _ips.qmd
+    policies: [ips-aportes]
+    founding: {ips-aportes: ips-1992}
+    figure_families: [budget, national_accounts]
+    adjacent_topics:
+    - {topic: 'IPS pensions (retirement, disability, survivors)', volume: retraites, chapter: _ips.qmd}
+    - {topic: Contributions and pensions of the public sector, volume: retraites, chapter: _caja_fiscal.qmd}
+    - {topic: Treatment of contributions in the personal income tax, volume: fiscalite, chapter: _irp.qmd}
     annexes:
     - _glossaire.qmd
   - slug: retraites
@@ -82,6 +106,13 @@ parties:
     - index.qmd
     - _ips.qmd
     - _caja_fiscal.qmd
+    policies: [ips-jubilaciones, caja-fiscal]
+    founding: {ips-jubilaciones: ipsj-1992, caja-fiscal: cf-2003}
+    figure_families: [budget, national_accounts]
+    adjacent_topics:
+    - {topic: 'IPS contributions of employees, employers, pensioners and voluntary members', volume: cotisations_sociales, chapter: _ips.qmd}
+    - {topic: Non-contributory pension for older persons, volume: prestations_sociales, chapter: _pension_universal.qmd}
+    - {topic: Personal income tax and social contributions, volume: fiscalite, chapter: _irp.qmd}
     annexes:
     - _glossaire.qmd
   - slug: prestations_sociales
@@ -91,5 +122,12 @@ parties:
     - index.qmd
     - _pension_universal.qmd
     - _tekopora.qmd
+    policies: [pension_universal, tekopora]
+    founding: {pension_universal: pu-2024}
+    figure_families: [budget, national_accounts]
+    adjacent_topics:
+    - {topic: 'Contributory retirement pensions (IPS, Caja Fiscal)', volume: retraites}
+    - {topic: Monetary poverty (INE household survey), volume: cadre, chapter: _pauvrete.qmd}
+    - {topic: The legal minimum wage, to which the floor of the universal pension is tied, volume: marche_travail, chapter: _salaire_minimum.qmd}
     annexes:
     - _glossaire.qmd

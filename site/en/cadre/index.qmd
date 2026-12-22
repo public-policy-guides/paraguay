@@ -1,3 +1,22 @@
 # Overview {#sec-cadre-presentation}
 
-<!-- TODO (documentaliste) : périmètre du volume « The framework » pour Paraguay ; chapô générique du socle à réécrire ; n'y porter que des chiffres sourcés. -->
+This volume gives, once for the whole guide, the magnitudes and the measures to which the other
+volumes relate their figures. It sets out the size of the Paraguayan economy, measured by nominal
+gross domestic product, what the central government collects in taxes, the weight of the value
+added tax and of the personal income tax, and the number of contributors and pensioners of the
+public pension funds; it then presents the official measurement of monetary poverty by the
+National Institute of Statistics, which the chapters on social benefits use as their yardstick. It
+presents no scheme and no reform.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « What … weighs » : sans objet pour un volume de cadrage sans dispositif ; le cas échéant, une figure de synthèse (pression fiscale, PIB) reprise du chapitre @sec-macro -->
+
+## How this volume is organised {#sec-cadre-plan}
+
+- @sec-macro — The nominal GDP of the Banco Central del Paraguay in base year 2014 and its revisions, the tax revenue of the central administration and three measures of the tax burden, about 10 to 11 % of GDP from 2022 to 2025. The chapter also gives the weight of the IVA and the IRP, the contributors and pensioners of the public pension funds, and what is known over the long period.
+- @sec-pauvrete — How the INE measures monetary poverty, by comparing household income per person recorded by its continuous household survey with the cost of a basket of goods, and the level of poverty from 2022 to 2025, the only comparable series: 16.0 % of the population below the total poverty line and 2.4 % below the extreme poverty line in 2025. The chapter also sets out the breaks in the series before 2022, income inequality and what the INE says of the weight of social transfers.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

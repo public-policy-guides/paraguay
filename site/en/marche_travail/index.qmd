@@ -1,3 +1,22 @@
 # Overview {#sec-marche-travail-presentation}
 
-<!-- TODO (documentaliste) : périmètre du volume « The labour market » pour Paraguay ; chapô générique du socle à réécrire ; n'y porter que des chiffres sourcés. -->
+This volume covers the Paraguayan labour market: what the household surveys of the National
+Institute of Statistics measure — employment, unemployment, underemployment and informality — and
+the floor that the law sets on the pay of private-sector employees, the [legal minimum
+wage](#g-sml), whose adjustment the Executive must consider once a year since Ley 5764/2016
+[@ley5764_2016, art. 1 (new art. 255)]. The minimum wage also serves as a unit for other schemes
+of the guide, among them the universal pension and the base of voluntary affiliates of the social
+insurance institute.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « What … weighs » : le salaire minimum n'est ni une recette ni une dépense publique ; à définir (p. ex. salaire minimum en guaraníes constants, ou part des salariés au voisinage du minimum), d'après une série du cache -->
+
+## How this volume is organised {#sec-marche-travail-plan}
+
+- @sec-emploi — What the words of the labour market cover in the INE household survey — employed, unemployed, wage earner, informal worker — and their orders of magnitude: an unemployment rate of 3.6 % in the fourth quarter of 2025 and 60.1 % of persons employed outside agriculture in informal jobs over the year 2025. The chapter sets out the three measures of informality, what is known of wage earners' contributions to social insurance, and the long period.
+- @sec-sml — The legal minimum wage before 2016, how its amount is fixed, the law of 2016 that ties its yearly adjustment to the change in consumer prices in June, and the yearly decrees since: G. 3,044,000 a month since [1 July 2026]{.insecable}. The chapter also follows the minimum wage of domestic workers, the minimum wages differentiated by activity and the schemes that use the minimum wage as a unit.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

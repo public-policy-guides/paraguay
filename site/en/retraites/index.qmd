@@ -2,6 +2,8 @@
 
 This volume covers Paraguay's two main contributory pension schemes. The first is that of the Instituto de Previsión Social ([IPS](#g-ips)), which insures private-sector employees and pays them an ordinary pension at 60 with 25 years of contributions, equal to 100 % of their average wage; its reform of 2024 lengthens the period over which that average is taken from the last 36 months to the last 120 [@ley7446_2024, arts. 2 and 6]. The second is the [Caja Fiscal](#g-caja-fiscal), the scheme of civil servants, teachers, university staff, judges, the police and the armed forces, reformed in March 2026 [@ley7633_2026]. Five other occupational funds — banking, municipal, ANDE, Itaipú, railway — and the parliamentary fund are presented below in a few figures and rules; they have no chapter of their own. The non-contributory pension for older persons is described in the Social benefits volume.
 
+{{< include _gen/overview-policies.md >}}
+
 | Scheme | Who is covered | Manager | Founding texts in force | Chapter |
 |---|---|---|---|---|
 | IPS pensions | Private-sector employees, domestic workers, voluntary members | Instituto de Previsión Social | Ley 98/1992; Ley 4426/2011; Ley 7446/2024 | @sec-ips-jubilaciones |
@@ -37,10 +39,10 @@ Few older persons draw a contributory pension. **In 2020, 41.1 % of persons aged
 
 <!-- TODO (documentaliste) figure « What pensions weigh », suite : dépense des pensions IPS (Informe actuarial FCJP, Anuario IPS ; corpus/ips vide, portail injoignable) ; parts des dépenses de l'État et du PIB — voir docs/notes/donnees-ips-caja-fiscal-note.md et caja-fiscal-flux-note.md -->
 
-The volume has two chapters.
+## How this volume is organised {#sec-retraites-plan}
 
-- **IPS pensions** (@sec-ips-jubilaciones). The unified scheme of 1992, the calculation of the ordinary, early and proportional pensions, the 2024 reform that lengthens the reference wage, and the disability, survivors' and minimum pensions.
-- **Public-sector pensions (Caja Fiscal)** (@sec-caja-fiscal). The 2003 sustainability reform, the financing of the scheme by members and, since 2026, by the State as employer, the 2026 reform, the rules of teachers, judges and the uniformed forces, and the deficit by sector.
+- @sec-ips-jubilaciones — The unified scheme of 1992, the calculation of the ordinary, early and proportional pensions, and the 2024 reform that lengthens the reference wage from the last 36 to the last 120 months. The chapter also sets out the disability, survivors' and minimum pensions.
+- @sec-caja-fiscal — The 2003 sustainability reform, the financing of the scheme by members and, since 2026, by the State as employer, and the reform of March 2026. The chapter gives the rules of teachers, judges and the uniformed forces, and the deficit by sector.
 
 ::: {.callout-note title="Reading conventions"}
 
@@ -51,10 +53,6 @@ The volume has two chapters.
 
 :::
 
-| Related topic | Where it is covered |
-|---|---|
-| IPS contributions of employees, employers, pensioners and voluntary members | Social contributions volume, [IPS contributions](../cotisations_sociales/_ips.html#sec-ips-aportes) |
-| Non-contributory pension for older persons | Social benefits volume, [Universal pension for older persons](../prestations_sociales/_pension_universal.html#sec-pension-universal) |
-| Personal income tax and social contributions | Taxation volume, [Personal income tax (IRP)](../fiscalite/_irp.html#sec-irp) |
+{{< include _gen/overview-families.md >}}
 
-: Topics bordering the volume {#tbl-retraites-limitrophes .striped}
+{{< include _gen/overview-adjacent.md >}}

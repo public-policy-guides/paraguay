@@ -1,3 +1,22 @@
 # Presentación {#sec-marche-travail-presentation}
 
-<!-- TODO (documentaliste) : périmètre du volume « El mercado de trabajo » pour Paraguay ; chapô générique du socle à réécrire ; n'y porter que des chiffres sourcés. -->
+Este volumen trata el mercado de trabajo paraguayo: lo que miden las encuestas de hogares del
+Instituto Nacional de Estadística — ocupación, desocupación, subocupación e informalidad — y el piso
+que la ley fija a la remuneración de los asalariados del sector privado, el [salario mínimo
+legal](#g-sml), cuyo reajuste el Poder Ejecutivo debe considerar una vez al año desde la Ley 5764/2016
+[@ley5764_2016, art. 1 (nuevo art. 255)]. El salario mínimo sirve también de unidad a otros
+dispositivos de la guía, entre ellos la pensión universal y la base de los afiliados voluntarios del
+Instituto de Previsión Social.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Lo que pesa … » : le salaire minimum n'est ni une recette ni une dépense publique ; à définir (p. ex. salaire minimum en guaraníes constants, ou part des salariés au voisinage du minimum), d'après une série du cache -->
+
+## El plan del volumen {#sec-marche-travail-plan}
+
+- @sec-emploi — Lo que abarcan las palabras del mercado de trabajo en la encuesta de hogares del INE — ocupado, desocupado, asalariado, ocupado informal — y sus órdenes de magnitud: una tasa de desocupación del 3,6 % en el cuarto trimestre de 2025 y el 60,1 % de las personas ocupadas fuera de la agricultura en un empleo informal en el conjunto de 2025. El capítulo expone las tres medidas de la informalidad, lo que se sabe de los aportes de los asalariados a la seguridad social y el período largo.
+- @sec-sml — El salario mínimo legal antes de 2016, cómo se fija su monto, la ley de 2016 que vincula su reajuste anual a la variación de los precios al consumidor en junio, y los decretos anuales posteriores: G. 3.044.000 por mes desde el [1 de julio de 2026]{.insecable}. El capítulo sigue también el salario mínimo de las trabajadoras y los trabajadores domésticos, los salarios mínimos diferenciados por actividad y los dispositivos que usan el salario mínimo como unidad.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

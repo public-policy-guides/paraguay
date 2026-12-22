@@ -1,3 +1,22 @@
 # Presentación {#sec-cadre-presentation}
 
-<!-- TODO (documentaliste) : périmètre du volume « El marco » pour Paraguay ; chapô générique du socle à réécrire ; n'y porter que des chiffres sourcés. -->
+Este volumen da, una sola vez para toda la guía, las magnitudes y las medidas a las que los demás
+volúmenes refieren sus cifras. Expone el tamaño de la economía paraguaya, medido por el producto
+interno bruto nominal, lo que la Administración Central recauda en impuestos, el peso del impuesto
+al valor agregado y del impuesto a la renta personal, y el número de cotizantes y de jubilados de
+las cajas públicas de jubilaciones; presenta luego la medición oficial de la pobreza monetaria por
+el Instituto Nacional de Estadística, que los capítulos sobre las prestaciones sociales usan como
+referencia. No presenta ningún dispositivo ni ninguna reforma.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Lo que pesa … » : sans objet pour un volume de cadrage sans dispositif ; le cas échéant, une figure de synthèse (presión tributaria, PIB) reprise du chapitre @sec-macro -->
+
+## El plan del volumen {#sec-cadre-plan}
+
+- @sec-macro — El PIB nominal del Banco Central del Paraguay en año base 2014 y sus revisiones, los ingresos tributarios de la Administración Central y tres medidas de la presión tributaria, de alrededor del 10 al 11 % del PIB entre 2022 y 2025. El capítulo da también el peso del IVA y del IRP, los cotizantes y jubilados de las cajas públicas de jubilaciones, y lo que se sabe del período largo.
+- @sec-pauvrete — Cómo mide el INE la pobreza monetaria, comparando el ingreso per cápita de los hogares registrado por su encuesta permanente de hogares continua con el costo de una canasta de bienes, y el nivel de la pobreza de 2022 a 2025, la única serie comparable: el 16,0 % de la población bajo la línea de pobreza total y el 2,4 % bajo la línea de pobreza extrema en 2025. El capítulo expone también las rupturas de la serie anteriores a 2022, la desigualdad de ingresos y lo que dice el INE del peso de las transferencias sociales.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

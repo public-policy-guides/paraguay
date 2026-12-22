@@ -1,4 +1,4 @@
-# En resumen {#sec-retraites-presentation}
+# Presentación {#sec-retraites-presentation}
 
 Este volumen trata los dos principales regímenes contributivos de jubilación del Paraguay. El
 primero es el del Instituto de Previsión Social ([IPS](#g-ips)), que asegura a los empleados del
@@ -10,6 +10,8 @@ universitario, jueces, policía y fuerzas armadas, reformado en marzo de 2026 [@
 cinco cajas gremiales — bancaria, municipal, ANDE, Itaipú, ferroviaria — y la caja parlamentaria se
 presentan más abajo en algunas cifras y reglas; no tienen capítulo propio. La pensión no contributiva para personas mayores se describe en el volumen de Prestaciones
 sociales.
+
+{{< include _gen/overview-policies.md >}}
 
 | Régimen | A quién cubre | Administrador | Textos fundacionales vigentes | Capítulo |
 |---|---|---|---|---|
@@ -57,15 +59,10 @@ Pocas personas mayores perciben una jubilación contributiva. **En 2020, el 41,1
 
 <!-- TODO (documentaliste) figure « What pensions weigh », suite : dépense des pensions IPS (Informe actuarial FCJP, Anuario IPS ; corpus/ips vide, portail injoignable) ; parts des dépenses de l'État et du PIB — voir docs/notes/donnees-ips-caja-fiscal-note.md et caja-fiscal-flux-note.md -->
 
-El volumen tiene dos capítulos.
+## El plan del volumen {#sec-retraites-plan}
 
-- **Jubilaciones del IPS** (@sec-ips-jubilaciones). El régimen unificado de 1992, el cálculo de las
-  jubilaciones ordinaria, anticipada y proporcional, la reforma de 2024 que alarga el salario de
-  referencia, y las jubilaciones por invalidez, sobrevivientes y la jubilación mínima.
-- **Jubilaciones del sector público (Caja Fiscal)** (@sec-caja-fiscal). La reforma de sostenibilidad
-  de 2003, el financiamiento del régimen por los afiliados y, desde 2026, por el Estado como
-  empleador, la reforma de 2026, las reglas de los docentes, jueces y fuerzas uniformadas, y el
-  déficit por sector.
+- @sec-ips-jubilaciones — El régimen unificado de 1992, el cálculo de las jubilaciones ordinaria, anticipada y proporcional, y la reforma de 2024 que alarga el salario de referencia de los últimos 36 a los últimos 120 meses. El capítulo expone también las jubilaciones por invalidez, las pensiones de sobrevivientes y la jubilación mínima.
+- @sec-caja-fiscal — La reforma de sostenibilidad de 2003, el financiamiento del régimen por los afiliados y, desde 2026, por el Estado como empleador, y la reforma de marzo de 2026. El capítulo da las reglas de los docentes, los jueces y las fuerzas uniformadas, y el déficit por sector.
 
 ::: {.callout-note title="Convenciones de lectura"}
 
@@ -82,10 +79,6 @@ El volumen tiene dos capítulos.
 
 :::
 
-| Tema relacionado | Dónde se trata |
-|---|---|
-| Aportes al IPS de empleados, empleadores, jubilados y afiliados voluntarios | Volumen de aportes a la seguridad social, [Aportes al IPS](../cotisations_sociales/_ips.html#sec-ips-aportes) |
-| Pensión no contributiva para personas mayores | Volumen de Prestaciones sociales, [Pensión universal para personas adultas mayores](../prestations_sociales/_pension_universal.html#sec-pension-universal) |
-| Impuesto a la renta personal y aportes a la seguridad social | Volumen de Fiscalidad, [Impuesto a la renta personal (IRP)](../fiscalite/_irp.html#sec-irp) |
+{{< include _gen/overview-families.md >}}
 
-: Temas limítrofes con el volumen {#tbl-retraites-limitrophes .striped}
+{{< include _gen/overview-adjacent.md >}}

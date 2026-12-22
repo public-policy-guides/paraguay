@@ -9,6 +9,8 @@ It also covers the contributions of domestic workers, who joined the general sch
 public-sector pension fund, the [Caja Fiscal](#g-caja-fiscal), are presented with its pensions, in
 the Pensions volume.
 
+{{< include _gen/overview-policies.md >}}
+
 | Contribution | Who pays | Rate on 1 January 2026 | Chapter |
 |---|---|---|---|
 | General scheme | Private-sector employees and domestic workers; their employers | 9 % (employee) + 14 % (employer) of the wage | @sec-ipsa-calcul |
@@ -22,23 +24,17 @@ the Pensions volume.
 Source: [@ley98_1992, art. 2; @ley3404_2007, art. 1; @ley4933_2013, art. 5; @ley5407_2015, art. 20;
 @ley7446_2024, arts. 5 and 7-9].
 
-**The IPS counted 799,664 active contributors in December 2024, against 557,564 in 2020**
-(@fig-ips-cotizantes) [@mtess_bess_2025, p. 122]. What their contributions yield is not established
+**The IPS counted 799,664 active contributors in December 2024, against 557,564 in 2020** (@fig-ips-cotizantes)
+[@mtess_bess_2025, p. 122]. What their contributions yield is not established
 here: no series of IPS contribution revenue has been read in a primary source for this edition.
 
 {{< include _gen/poids-ips-cotizantes.md >}}
 
 <!-- TODO (documentaliste) figure « What IPS contributions weigh », 2e temps : recettes de cotisations de l'IPS (Informe actuarial FCJP, Anuario estadístico), en part des recettes publiques puis du PIB — voir docs/notes/donnees-ips-caja-fiscal-note.md -->
 
-The volume has, so far, a single chapter.
+## How this volume is organised {#sec-cotisations-sociales-plan}
 
-- [Social insurance contributions (IPS)](_ips.qmd) traces the contributions from the creation of
-  the IPS in 1943 to the unified scheme of 1992, explains how they are calculated and shared
-  between the pension fund, the sickness and maternity fund and administration, and presents the
-  two reforms that changed the general scheme: the entry of domestic workers in 2015 and the
-  return of the additional 2.5 % to the IPS from 2025. Three secondary contributions — the
-  additional 2.5 %, the health contribution of pensioners and voluntary affiliation — have their
-  own sections (@sec-ips-aportes).
+- @sec-ips-aportes — The contributions from the creation of the IPS in 1943 to the unified scheme of 1992, how they are calculated and shared between the pension fund, the sickness and maternity fund and administration, and the two reforms that changed the general scheme: the entry of domestic workers in 2015 and the return of the additional 2.5 % to the IPS from 2025. Three secondary contributions — the additional 2.5 %, the health contribution of pensioners and voluntary affiliation — have their own sections.
 
 ::: {.callout-note title="Conventions used in this volume"}
 
@@ -49,10 +45,6 @@ title. The phase-in of the 2.5 % from 2025 to 2029 follows the literal wording o
 
 :::
 
-| Related subject | Where it is covered |
-|---|---|
-| IPS pensions (retirement, disability, survivors) | Pensions volume, [IPS pensions](../retraites/_ips.html#sec-ips-jubilaciones) |
-| Contributions and pensions of the public sector | Pensions volume, [Public-sector pensions (Caja Fiscal)](../retraites/_caja_fiscal.html#sec-caja-fiscal) |
-| Treatment of contributions in the personal income tax | Taxation volume, [Personal income tax (IRP)](../fiscalite/_irp.html#sec-irp-calcul) |
+{{< include _gen/overview-families.md >}}
 
-: Subjects related to this volume and where they are covered {#tbl-cotisations-sociales-limitrophes .striped}
+{{< include _gen/overview-adjacent.md >}}
