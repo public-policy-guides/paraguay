@@ -27,3 +27,7 @@ optimiser = true
 source = "en"
 cible = "es"
 terminologie = ["glossaire.yml"]
+
+[verifier]
+# Notes de travail (« por reconstruir », « no consultado », OCR) purgées le 23/12/2026 : bloquantes.
+working_notes_blocking = true

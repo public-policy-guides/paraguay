@@ -11,4 +11,4 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 
 : Universal pension — conditions and amount set by Ley 7322/2024 {#tbl-pu-parametros .striped}
 
-Source: Ley N° 7322/2024 que establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión, arts. 3-19 [@ley7322_2024] ; Decreto N° 2519/2024 por el cual el Poder Ejecutivo observa parcialmente el proyecto de ley que establece la pensión universal, contenido no leído; la parte observada no está establecida.
+Source: Ley N° 7322/2024 que establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión, arts. 3-19 [@ley7322_2024] ; Decreto N° 2519/2024 por el cual el Poder Ejecutivo observa parcialmente el proyecto de ley que establece la pensión universal, la parte observada no está identificada aquí.
