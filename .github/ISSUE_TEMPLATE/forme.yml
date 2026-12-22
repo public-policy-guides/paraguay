@@ -1,41 +1,41 @@
 # Déposé par le socle (ppg-issue-templates) : à modifier dans le socle, pas ici.
-name: Give feedback on the form
-description: Structure, readability, level of detail, what is missing for the guide to serve you — puede
-  escribir en español
-title: 'Feedback: '
+name: Opinar sobre la forma
+description: Estructura, legibilidad, nivel de detalle, lo que falta para que la guía le sea útil — you
+  may write in English
+title: 'Opinión: '
 labels:
 - retour-lecteur
 - forme
 body:
 - type: markdown
   attributes:
-    value: Tell us what helped you and what got in your way. No remark is too small.
+    value: Díganos lo que le ayudó y lo que le estorbó. Ninguna observación es demasiado pequeña.
 - type: dropdown
   id: lecteur
   attributes:
-    label: In what capacity do you read the guide?
+    label: ¿En qué calidad lee la guía?
     options:
-    - Government or social security fund
-    - Teaching or research
-    - Development agency or donor
-    - Consulting, business or trade union
-    - Press or civil society
-    - Other
+    - Administración o caja de seguridad social
+    - Docencia o investigación
+    - Agencia de desarrollo o donante
+    - Consultoría, empresa o sindicato
+    - Prensa o sociedad civil
+    - Otro
 - type: textarea
   id: recherche
   attributes:
-    label: What you were looking for
+    label: Lo que buscaba
   validations:
     required: true
 - type: textarea
   id: avis
   attributes:
-    label: What was missing, or what got in your way
-    description: An unclear structure, an obscure passage, a hard-to-read table, a missing topic.
+    label: Lo que faltaba o lo que le estorbó
+    description: Una estructura poco clara, un pasaje oscuro, un cuadro difícil de leer, un tema ausente.
   validations:
     required: true
 - type: input
   id: citation
   attributes:
-    label: Would you like to be thanked in the acknowledgements?
-    description: If so, under which name. No one is named without their consent.
+    label: ¿Desea figurar en los agradecimientos?
+    description: Si es así, con qué nombre. No se nombra a nadie sin su consentimiento.

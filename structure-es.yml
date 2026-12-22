@@ -13,6 +13,7 @@ site:
   - en
   - es
   langue_defaut: en
+  forms_language: es   # issue forms in Spanish (one set per repository)
   glossaire: ../glossaire.yml
   glossaire_annexe: par_volume
   couleur_principale: '#1b6b4f'

@@ -1,6 +1,6 @@
 # Déposé par le socle (ppg-issue-templates) : à modifier dans le socle, pas ici.
 blank_issues_enabled: true
 contact_links:
-- name: Read the guide
-  url: https://public-policy-guides.github.io/paraguay/
-  about: The guide's website.
+- name: Leer la guía
+  url: https://tax-benefit.org/paraguay/
+  about: El sitio web de la guía.
