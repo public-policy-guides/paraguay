@@ -20,13 +20,13 @@ format:
 
 - [The framework](./cadre/)
 
-### II. Income from work and activity {#partie-2}
+### III. Income from work and activity {#partie-2}
 
 [Generation and allocation of primary income accounts]{.etiquette-compte}
 
 - [The labour market](./marche_travail/)
 
-### III. Taxes, contributions and benefits {#partie-3}
+### IV. Taxes, contributions and benefits {#partie-3}
 
 [Secondary distribution of income account]{.etiquette-compte}
 

@@ -39,7 +39,7 @@ parties:
     - _pauvrete.qmd
     annexes:
     - _glossaire.qmd
-- titre: II. Income from work and activity
+- titre: III. Income from work and activity
   compte: revenus_primaires
   resume: ''
   volumes:
@@ -52,7 +52,7 @@ parties:
     - _salaire_minimum.qmd
     annexes:
     - _glossaire.qmd
-- titre: III. Taxes, contributions and benefits
+- titre: IV. Taxes, contributions and benefits
   compte: distribution_secondaire
   resume: ''
   volumes:

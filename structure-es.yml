@@ -41,7 +41,7 @@ parties:
     - _pauvrete.qmd
     annexes:
     - _glossaire.qmd
-- titre: II. Los ingresos del trabajo y de la actividad
+- titre: III. Los ingresos del trabajo y de la actividad
   compte: revenus_primaires
   resume: ''
   volumes:
@@ -54,7 +54,7 @@ parties:
     - _salaire_minimum.qmd
     annexes:
     - _glossaire.qmd
-- titre: III. Impuestos, cotizaciones y prestaciones
+- titre: IV. Impuestos, cotizaciones y prestaciones
   compte: distribution_secondaire
   resume: ''
   volumes:

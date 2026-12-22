@@ -18,11 +18,11 @@ format:
 
 - [El marco](./cadre/)
 
-### II. Los ingresos del trabajo y de la actividad {#partie-2}
+### III. Los ingresos del trabajo y de la actividad {#partie-2}
 
 - [El mercado de trabajo](./marche_travail/)
 
-### III. Impuestos, cotizaciones y prestaciones {#partie-3}
+### IV. Impuestos, cotizaciones y prestaciones {#partie-3}
 
 - [La tributación](./fiscalite/)
 
