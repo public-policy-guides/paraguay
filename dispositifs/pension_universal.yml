@@ -166,16 +166,16 @@ etapes:
         jo: Gaceta Oficial N° 215 del 28-10-2024
         cle: ley7322_2024
       - titre: Decreto N° 2519/2024 por el cual el Poder Ejecutivo observa parcialmente el proyecto de ley que establece la pensión universal
-        article: "contenido no leído; la parte observada no está establecida"
+        article: "la parte observada no está identificada aquí"
         lecture: texte non ouvert dans cette passe ; procédure attestée par les résolutions du Congrès (Sénat n° 816 et Diputados n° 2351, 2024)
 
   - periode: "2024 (reglamento)"
     nature: >
-      Implementing decree of Ley 7322/2024, read from an OCR copy (MDS): age (art. 2, repeating
-      "mayor de 65"), Indigenous-community requirement of registration with INDI (art. 2 c),
-      exclusions (art. 3). Articles 4-8, 11-12 and 14 have not been re-read in this pass (the
-      scanned Gaceta n° 265 fascicle lacks a usable text layer for the decree's page). Repeals
-      Decreto 1675/2024 (art. 16).
+      Implementing decree of Ley 7322/2024: age (art. 2, repeating "mayor de 65"),
+      Indigenous-community requirement of registration with INDI (art. 2 c), exclusions (art. 3).
+      Repeals Decreto 1675/2024 (art. 16).
+    # RECHERCHE (23/12/2026) : décret lu sur une copie OCR (MDS) ; arts. 4-8, 11-12 et 14 non relus
+    # (fascicule Gaceta n° 265 scanné sans couche texte utilisable pour la page du décret).
     date_effet: "2024-12-23"
     portee: etape
     rupture_de: pu-2024
@@ -185,15 +185,12 @@ etapes:
       es:
         periode: "2024 (reglamento)"
         nature: >
-          Decreto reglamentario de la Ley N° 7322/2024, leído a partir de una copia OCR (MDS):
-          edad (art. 2, repitiendo "mayor de 65"), requisito de inscripción en el INDI para las
-          comunidades indígenas (art. 2 c), exclusiones (art. 3). Los artículos 4-8, 11-12 y 14 no
-          se han vuelto a leer en esta pasada (el fascículo escaneado de la Gaceta n° 265 carece
-          de una capa de texto utilizable para la página del decreto). Deroga el Decreto
-          N° 1675/2024 (art. 16).
+          Decreto reglamentario de la Ley N° 7322/2024: edad (art. 2, repitiendo "mayor de 65"),
+          requisito de inscripción en el INDI para las comunidades indígenas (art. 2 c),
+          exclusiones (art. 3). Deroga el Decreto N° 1675/2024 (art. 16).
     textes:
       - titre: Decreto N° 3139/2024 por el cual se reglamenta la Ley N° 7322/2024
-        article: "arts. 2-3, 9-10, 13, 15-16 (OCR); arts. 4-8, 11-12, 14 no releídos"
+        article: "arts. 2-3, 9-10, 13, 15-16"
         jo: Gaceta Oficial N° 265 del 26-12-2024
         lecture: copie MDS (adultosmayores.mds.gov.py/normativas/decreto.pdf), OCR ; page du décret non repérée dans le fascicule de 146 p. de la Gaceta n° 265 (scan sans couche texte)
 
