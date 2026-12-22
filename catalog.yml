@@ -1,0 +1,256 @@
+# Catalogue des séries du Paraguay (comptes nationaux). Validé par socle.serie.charger_catalogue().
+# Écrit avec scripts/series_py_cna.py ; fichiers bruts dans ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bcp/.
+
+- id: py.bcp_cna_b12
+  titre: Solde courant avec le reste du monde (B.12), par édition des CNA de la BCP
+  unite: millions de guaraníes courants
+  perimetre: Paraguay, économie totale (CEI)
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: &id001
+  - nom: BCP — Informe de cierre, Cuentas Nacionales Anuales 2022 (informe-cna-2022.pdf)
+    url: https://www.bcp.gov.py/cuentas-nacionales-anuales-i631
+    consulte_le: '2026-12-22'
+  - nom: BCP — Informe de cierre CNA 2023 (informe-cna-2023.pdf)
+    url: https://www.bcp.gov.py/cuentas-nacionales-anuales-i631
+    consulte_le: '2026-12-22'
+  - nom: BCP — Informe de cierre CNA 2024, préliminaire (informe-cna-2024.pdf)
+    url: https://www.bcp.gov.py/cuentas-nacionales-anuales-i631
+    consulte_le: '2026-12-22'
+  - nom: BCP — Informe de cierre CNA 2025, préliminaire (informe-cna-2025.pdf)
+    url: https://www.bcp.gov.py/cuentas-nacionales-anuales-i631
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : B.12.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+- id: py.bcp_cna_b1g
+  titre: Produit intérieur brut (PIB) (B.1*g), par édition des CNA de la BCP
+  unite: millions de guaraníes courants
+  perimetre: Paraguay, économie totale (CEI)
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : B.1*g.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+- id: py.bcp_cna_b1g_s11
+  titre: Part du VAB par secteur institutionnel — sociétés non financières (B.1g), par édition des CNA de la BCP
+  unite: '% du total'
+  perimetre: Paraguay, secteur S.11
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : B.1g.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+  - 'Part en % arrondie à 0,1 point par le BCP (somme à 100 ± 0,1) ; communiquée en texte/graphique, pas en niveau. Excédent
+    brut : S.13 sans objet (non imprimé).'
+- id: py.bcp_cna_b1g_s12
+  titre: Part du VAB par secteur institutionnel — sociétés financières (B.1g), par édition des CNA de la BCP
+  unite: '% du total'
+  perimetre: Paraguay, secteur S.12
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : B.1g.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+  - 'Part en % arrondie à 0,1 point par le BCP (somme à 100 ± 0,1) ; communiquée en texte/graphique, pas en niveau. Excédent
+    brut : S.13 sans objet (non imprimé).'
+- id: py.bcp_cna_b1g_s13
+  titre: Part du VAB par secteur institutionnel — administrations publiques (Gobierno) (B.1g), par édition des CNA de la BCP
+  unite: '% du total'
+  perimetre: Paraguay, secteur S.13
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : B.1g.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+  - 'Part en % arrondie à 0,1 point par le BCP (somme à 100 ± 0,1) ; communiquée en texte/graphique, pas en niveau. Excédent
+    brut : S.13 sans objet (non imprimé).'
+- id: py.bcp_cna_b1g_s14
+  titre: Part du VAB par secteur institutionnel — ménages (Hogares) (B.1g), par édition des CNA de la BCP
+  unite: '% du total'
+  perimetre: Paraguay, secteur S.14
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : B.1g.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+  - 'Part en % arrondie à 0,1 point par le BCP (somme à 100 ± 0,1) ; communiquée en texte/graphique, pas en niveau. Excédent
+    brut : S.13 sans objet (non imprimé).'
+- id: py.bcp_cna_b2g_s11
+  titre: Part de l'excédent brut d'exploitation, par secteur — sociétés non financières (B.2g), par édition des CNA de la
+    BCP
+  unite: '% du total'
+  perimetre: Paraguay, secteur S.11
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : B.2g.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+  - 'Part en % arrondie à 0,1 point par le BCP (somme à 100 ± 0,1) ; communiquée en texte/graphique, pas en niveau. Excédent
+    brut : S.13 sans objet (non imprimé).'
+- id: py.bcp_cna_b2g_s12
+  titre: Part de l'excédent brut d'exploitation, par secteur — sociétés financières (B.2g), par édition des CNA de la BCP
+  unite: '% du total'
+  perimetre: Paraguay, secteur S.12
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : B.2g.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+  - 'Part en % arrondie à 0,1 point par le BCP (somme à 100 ± 0,1) ; communiquée en texte/graphique, pas en niveau. Excédent
+    brut : S.13 sans objet (non imprimé).'
+- id: py.bcp_cna_b2g_s14
+  titre: Part de l'excédent brut d'exploitation, par secteur — ménages (Hogares) (B.2g), par édition des CNA de la BCP
+  unite: '% du total'
+  perimetre: Paraguay, secteur S.14
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : B.2g.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+  - 'Part en % arrondie à 0,1 point par le BCP (somme à 100 ± 0,1) ; communiquée en texte/graphique, pas en niveau. Excédent
+    brut : S.13 sans objet (non imprimé).'
+- id: py.bcp_cna_b5g
+  titre: Revenu national brut (INB) (B.5*g), par édition des CNA de la BCP
+  unite: millions de guaraníes courants
+  perimetre: Paraguay, économie totale (CEI)
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : B.5*g.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+- id: py.bcp_cna_b6
+  titre: Revenu disponible brut (IDB) (B.6), par édition des CNA de la BCP
+  unite: millions de guaraníes courants
+  perimetre: Paraguay, économie totale (CEI)
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : B.6.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+- id: py.bcp_cna_b8g
+  titre: Épargne brute (B.8g), par édition des CNA de la BCP
+  unite: millions de guaraníes courants
+  perimetre: Paraguay, économie totale (CEI)
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : B.8g.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+- id: py.bcp_cna_d1_s11
+  titre: Part de la rémunération des salariés payée, par secteur — sociétés non financières (D.1), par édition des CNA de
+    la BCP
+  unite: '% du total'
+  perimetre: Paraguay, secteur S.11
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : D.1.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+  - 'Part en % arrondie à 0,1 point par le BCP (somme à 100 ± 0,1) ; communiquée en texte/graphique, pas en niveau. Excédent
+    brut : S.13 sans objet (non imprimé).'
+- id: py.bcp_cna_d1_s12
+  titre: Part de la rémunération des salariés payée, par secteur — sociétés financières (D.1), par édition des CNA de la BCP
+  unite: '% du total'
+  perimetre: Paraguay, secteur S.12
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : D.1.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+  - 'Part en % arrondie à 0,1 point par le BCP (somme à 100 ± 0,1) ; communiquée en texte/graphique, pas en niveau. Excédent
+    brut : S.13 sans objet (non imprimé).'
+- id: py.bcp_cna_d1_s13
+  titre: Part de la rémunération des salariés payée, par secteur — administrations publiques (Gobierno) (D.1), par édition
+    des CNA de la BCP
+  unite: '% du total'
+  perimetre: Paraguay, secteur S.13
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : D.1.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+  - 'Part en % arrondie à 0,1 point par le BCP (somme à 100 ± 0,1) ; communiquée en texte/graphique, pas en niveau. Excédent
+    brut : S.13 sans objet (non imprimé).'
+- id: py.bcp_cna_d1_s14
+  titre: Part de la rémunération des salariés payée, par secteur — ménages (Hogares) (D.1), par édition des CNA de la BCP
+  unite: '% du total'
+  perimetre: Paraguay, secteur S.14
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : D.1.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+  - 'Part en % arrondie à 0,1 point par le BCP (somme à 100 ± 0,1) ; communiquée en texte/graphique, pas en niveau. Excédent
+    brut : S.13 sans objet (non imprimé).'
+- id: py.bcp_cna_p3
+  titre: Consommation finale (P.3), par édition des CNA de la BCP
+  unite: millions de guaraníes courants
+  perimetre: Paraguay, économie totale (CEI)
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : P.3.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.
+- id: py.bcp_cna_p5
+  titre: Formation brute de capital (P.5), par édition des CNA de la BCP
+  unite: millions de guaraníes courants
+  perimetre: Paraguay, économie totale (CEI)
+  frequence: A
+  base: 2014 (SCN 2008) ; CNA 2022-2023 ; 2024 et 2025 préliminaires
+  sources: *id001
+  caveats:
+  - 'Un informe de cierre ne publie que son année : une valeur par édition, base de la ligne = édition ; aucun raccord entre
+    éditions (niveaux révisés d''une édition à l''autre : voir data/series/bcp-cna-controles.csv).'
+  - 'Valeurs lues dans le PDF (page indiquée dans la colonne source du cache), jamais calculées ; code SCN 2008 : P.5.'
+  - Instantané long data/series/bcp-cna-editions.csv ; écrit par scripts/series_py_cna.py.

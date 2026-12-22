@@ -1,0 +1,29 @@
+edition,annee,controle,ecart,tolerance,resultat
+CNA 2022,2022,B.6 = P.3 + B.8g,0,1.5,ok
+CNA 2022,2022,B.12 = B.8g - P.5,1,1.5,ok
+CNA 2022,2022,somme des parts B.1g = 100,-0.1,0.2,ok
+CNA 2022,2022,somme des parts D.1 = 100,0.1,0.2,ok
+CNA 2022,2022,somme des parts B.2g = 100,0.1,0.15,ok
+CNA 2022,2022,B.5*g <= B.1*g (rentes nettes versées),-9494171,,info
+CNA 2023,2023,B.6 = P.3 + B.8g,1,1.5,ok
+CNA 2023,2023,B.12 = B.8g - P.5,0,1.5,ok
+CNA 2023,2023,somme des parts B.1g = 100,0.0,0.2,ok
+CNA 2023,2023,somme des parts D.1 = 100,0.0,0.2,ok
+CNA 2023,2023,somme des parts B.2g = 100,0.0,0.15,ok
+CNA 2023,2023,B.5*g <= B.1*g (rentes nettes versées),-11619630,,info
+CNA 2024 (préliminaire),2024,B.6 = P.3 + B.8g,0,1.5,ok
+CNA 2024 (préliminaire),2024,B.12 = B.8g - P.5,0,1.5,ok
+CNA 2024 (préliminaire),2024,somme des parts B.1g = 100,0.1,0.2,ok
+CNA 2024 (préliminaire),2024,somme des parts D.1 = 100,0.0,0.2,ok
+CNA 2024 (préliminaire),2024,somme des parts B.2g = 100,0.1,0.15,ok
+CNA 2024 (préliminaire),2024,B.5*g <= B.1*g (rentes nettes versées),-13160661,,info
+CNA 2025 (préliminaire),2025,B.6 = P.3 + B.8g,-1,1.5,ok
+CNA 2025 (préliminaire),2025,B.12 = B.8g - P.5,0,1.5,ok
+CNA 2025 (préliminaire),2025,somme des parts B.1g = 100,0.0,0.2,ok
+CNA 2025 (préliminaire),2025,somme des parts D.1 = 100,-0.1,0.2,ok
+CNA 2025 (préliminaire),2025,somme des parts B.2g = 100,0.0,0.15,ok
+CNA 2025 (préliminaire),2025,B.5*g <= B.1*g (rentes nettes versées),-14217682,,info
+CNA 2022,2022,PIB édition − PIB Anexo 2026-12-16 (révision de millésime),780038,1,révision (informatif)
+CNA 2023,2023,PIB édition − PIB Anexo 2026-12-16 (révision de millésime),-163361,1,révision (informatif)
+CNA 2024 (préliminaire),2024,PIB édition − PIB Anexo 2026-12-16 (révision de millésime),0,1,ok
+CNA 2025 (préliminaire),2025,PIB édition − PIB Anexo 2026-12-16 (révision de millésime),-845318,1,révision (informatif)
