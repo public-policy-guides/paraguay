@@ -41,3 +41,11 @@ format:
 - [Social benefits](./prestations_sociales/)
 
 :::
+
+## Other pages
+
+::: {.pages-generales}
+
+- [Contribute](contribute.html)
+
+:::

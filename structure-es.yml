@@ -27,6 +27,7 @@ site:
   comptes_vides: masquer
   pages_generales:
   - index
+  - {id: contribute, menu: true}
 parties:
 - titre: I. El marco
   compte: cadre
