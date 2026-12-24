@@ -10,7 +10,7 @@ Usage : uv run --with-editable ../../socle-socio-fiscal python scripts/series_py
 import csv, os, re, subprocess
 from pathlib import Path
 
-from socle import cache
+from ppg_core import cache
 
 RACINE = Path(__file__).resolve().parent.parent
 CORPUS = Path(os.environ.get("POLICY_GUIDES_SOURCES", Path.home() / "data/policy-guides-sources")) / "paraguay/corpus/bcp"
