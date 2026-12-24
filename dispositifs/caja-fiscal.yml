@@ -242,8 +242,10 @@ etapes:
           no clasificadas ni leídas individualmente en esta pasada: Ley 2527/2004 y Ley 3856/2009.
     textes:
       - titre: Ley N° 2527/2004
-        article: art. 1 (decimotercer haber) leído; demás artículos no leídos
+        article: art. 1 (decimotercer haber), único artículo de fondo (art. 2 de forma)
+        jo: Gaceta Oficial N° 112 del 30-12-2004
         cle: ley2527_2004
+        lecture: texto nativo de la Gaceta (lote M)
       - titre: Ley N° 3856/2009
         article: texto no leído
 

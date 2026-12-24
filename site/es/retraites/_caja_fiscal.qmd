@@ -96,7 +96,7 @@ precios al consumidor [@ley2345_2003, art. 8]. Los docentes se jubilaban con 25 
 un cónyuge sin hijos, 45 % más 20 % repartido entre los hijos, y 25 % para cada ascendiente
 [@ley2345_2003, art. 6]. Los aportes se calculaban sobre la totalidad de la remuneración imponible —remuneración ordinaria, bonificación, gratificación, horas extraordinarias y gastos de representación—, sin los viáticos, el subsidio familiar ni el subsidio para la salud [@ley2345_2003, art. 4]. La pensión de invalidez se abría a los aportantes menores de 62 años con al menos 10 años de servicio, con una tasa de sustitución del 47 % de la remuneración base entre 10 y 20 años de servicio, más 2,7 puntos por cada año adicional hasta el 100 %; la invalidez debía certificarla una Junta Médica del Ministerio de Salud [@ley2345_2003, art. 11].
 
-<!-- TODO (documentaliste) date d'effet de la Ley 2345 : pas d'article de vigueur (art. 18 lu sur BACN, 2026-12-19) ; règle générale : Código Civil art. 1 (BACN, lu) → 31-12-2003 ; Ley 2527/2004 dans la Gaceta de 2004 (site injoignable le 2026-12-19) ; contexte de 2003 (sources primaires) -->
+<!-- TODO (documentaliste) date d'effet de la Ley 2345 : pas d'article de vigueur (art. 18 lu sur BACN, 2026-12-19) ; règle générale : Código Civil art. 1 (BACN, lu) → 31-12-2003 ; Ley 2527/2004 lue dans la Gaceta n° 112 du 30-12-2004 (art. 1 seul, ni taux ni âge, lot M) ; Ley 2345 = Gaceta n° 250 du 30-12-2003 (index ; texte et décret réglementaire du 30-01-2004 non lus) ; contexte de 2003 (sources primaires) -->
 
 ## Cómo se financia la Caja Fiscal, y cómo se calculan las jubilaciones {#sec-cf-calcul}
 
@@ -185,7 +185,7 @@ Cuatro puntos completan el panorama.
 
 {{< include _gen/cf-calcul-registre.md >}}
 
-<!-- TODO (documentaliste) décret réglementaire de la Ley 7633 (art. 23) et liste officielle des secteurs déficitaires 2026 ; circulaire DGJP sur la date d'application -->
+<!-- TODO (documentaliste) décret réglementaire de la Ley 7633 (art. 23) et liste officielle des secteurs déficitaires 2026 [Gaceta, index des intitulés, 2026-12-26 (lot M) : aucun décret trouvé ; catalogue 2024 en HTTP 500, 2026 incomplet ; sommaires 2024-2026 non parcourus] ; circulaire DGJP sur la date d'application -->
 
 <!-- TODO (documentaliste) Ley 2345 art. 12 (pension des survivants des lisiados et veteranos, hors chapitre) non repris ; arts. 2, 4, 11 lus sur BACN le 2026-12-19 -->
 
@@ -393,7 +393,7 @@ El registro siguiente enumera los textos leídos, de 1993 a la reforma del [18 d
 
 {{< include _gen/cf-fuerzas-registre.md >}}
 
-<!-- Leyes 1115/1997, 222/1993, 4493/2011, 7280/2024 lues sur la BACN (lot H, docs/notes/recherches-lot-h.md). TODO (documentaliste) taux des policiers de juin 2024 au 17-03-2026 (décrets d'application de la Ley 7280 ?) ; lignes 28-29 ans de l'art. 75 de la Ley 222 ; modifications de la Ley 222 (5757/2016, 5019/2013, 5505/2015, 5029/2013) non lues -->
+<!-- Leyes 1115/1997, 222/1993, 4493/2011, 7280/2024 lues sur la BACN (lot H, docs/notes/recherches-lot-h.md). TODO (documentaliste) taux des policiers de juin 2024 au 17-03-2026 (décrets d'application de la Ley 7280 ? [Gaceta, index des intitulés, 2026-12-26 (lot M) : aucun décret trouvé ; catalogue 2024 en HTTP 500, 2026 incomplet ; sommaires 2024-2026 non parcourus]) ; lignes 28-29 ans de l'art. 75 de la Ley 222 ; modifications de la Ley 222 (5757/2016, 5019/2013, 5505/2015, 5029/2013) non lues -->
 
 ## Financiamiento y déficit {#sec-cf-rendement}
 

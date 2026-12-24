@@ -12,7 +12,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Ley N° 1115 del Estatuto del Personal Militar, art. 188 [@ley1115_1997] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 4493 que establece los montos de la escala del sueldo básico mensual y otras remuneraciones de los integrantes de las Fuerzas Públicas, arts. 11-13 [@ley4493_2011] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 7280 de reforma y modernización de la Policía Nacional, arts. 87, 89, 93, 280, 282 [@ley7280_2024] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
-- Ley N° 2527/2004, art. 1 (decimotercer haber) leído; demás artículos no leídos [@ley2527_2004] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
+- Ley N° 2527/2004, art. 1 (decimotercer haber), único artículo de fondo (art. 2 de forma) [@ley2527_2004] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 3856/2009, texto no leído `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 7633 que establece medidas para la reforma del sistema de jubilaciones y pensiones del sector público (de la reforma de la Caja Fiscal), arts. 1-11, 19-24 [@ley7633_2026] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 7633/2026, arts. 12-15 (reglas de jubilación), 13-14 (transición) (Gaceta Oficial N° 67 del 18-03-2026) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment} `traduction manquante : jo`{=comment}

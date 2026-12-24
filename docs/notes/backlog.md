@@ -691,6 +691,31 @@
       DNIT/SET (injoignables le 2026-12-19) ou Gaceta ; seuils 2012-2017 en guaraníes = nombre × SML de janvier
       (sml-bcp.csv suffit peut-être : à calculer seulement si le décret officiel est lu) ; modifications de la Ley 125
       1992-2004 non revues ; écart de date de la Ley 3307 (25-10 dans la Ley 3712, 27-10 BACN).
+- [ ] (38e session, 2026-12-26, chantier TXT-03 / jalon py-j8) Gaceta de nouveau joignable (HTTP 200 ; BACN 522,
+      DNIT/SET/SILpy/portal.ips 000). Deux lots juriste (40 min chacun), copies au corpus `sources-paraguay/corpus/gaceta/`
+      (14 PDF, hors git, registre dfaace4 ; PAS dans ~/data, où vont d'ordinaire les fascicules entiers).
+      Lot L (docs/notes/recherches-lot-l.md) → _irp en + es : Decreto 3184 lu sur la Gaceta n° 253 (art. 10 = liste
+      d'entités + « Reglamenta: Num. 8 del Art. 56 », aucune clause d'exonération ; pensions contributives : option A
+      « non établi » MAINTENUE, il manque la R.G. 69/2020, absente de la Gaceta) ; aucun agent de retenue sur salaires
+      dans l'Anexo (arts. 45-50, 64 ; property managers depuis 4661 art. 9) ; Decreto 9371/2012 (Gaceta 145 : art. 63
+      vigueur 1-08-2012 relu sur l'image, art. 38 120 → 36 SML, art. 39 SML de janvier) et 6560/2016 (Gaceta 250) ; seuils
+      2012/2016/2019 calculés (≈ G 199 M, 131 M, 76 M ; valeurs secondaires 2016-2017 recoupées au guaraní) ; 4661/2020
+      (Gaceta 9 de 2022) et 7047/2022 (Gaceta 91) ; décrets SML 2021-2025 lus (5562/2021 rectifie à 2 289 324) ;
+      dispositif irp (entrée 2012-2019 verifie, date_effet 2012-08-01 ; lectures Gaceta) ; notes de 8 clés.
+      Lot M (docs/notes/recherches-lot-m.md) → pension_universal en + es : date d'effet Ley 6381 (Gaceta n° 10 : six mois
+      après promulgation → 02-07-2020, lecture retenue) ; Decretos 3816/2020 (¼ SML, ICV-AM, arts. 9, 10, 13) et 6578/2022
+      (procédure) ; clés decreto3816_2020, decreto6578_2022 (×3) ; index Retraites : Ley 7714 cotisations 24 %/16 %
+      (art. 6), publication incomplète Gaceta 269 puis republication 275 ; Ley 2527 (Gaceta 112 : art. 1 seul) ;
+      Ley 98/1992 datée du 31-12-1992 par l'intitulé de la Ley 3404 (TODO seulement).
+      RESTE (Gaceta) : sommaires 2024-2026 à parcourir (décrets de taux des policiers, Ley 7280 ; décret de la Ley 7633,
+      secteurs déficitaires ; décret art. 9 Ley 7446 ; Decreto 2519/2024 — catalogue 2024 HTTP 500 ; Decreto 1909/2024 SML) ;
+      Ley 2345 (Gaceta 250 de 2003) et son décret du 30-01-2004 ; Ley 7280 (Gaceta 113) ; arts. 55-62 de l'Anexo 3184
+      (art. 57 : cotisations IPS ?) ; 4661 arts. 4-8 ; 6560 arts. 2-7 ; art. 56 n° 8 Ley 6380 sur Gaceta 186.
+      RESTE (hors Gaceta) : R.G. 69/2020 (DNIT) ; Ley 3728/2009, 98/1992, 122/1993, 238/1954, ANDE 1968-1987, CAJUBI
+      (Registro Oficial antérieur à l'index) ; liste MEF des secteurs déficitaires.
+      À VÉRIFIER : dispositif irp, entrée 2022 (7047) date_effet 2022-05-10 = signature ; sans clause de vigueur, la
+      publication est du 12-05-2022 (règle à appliquer comme pour les lois). Salaire minimum : 2023 (Decreto 9584 lu,
+      G 2 680 373) peut entrer au tableau et aux paramètres (TODO rédacteur/données, l. 142).
 - [ ] (32e session, 2026-12-19 soir) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
       Caja Fiscal : déficits 2021-2025 forces 822 / Magisterio 597 / net 1 122 (IFP 2025 Tabla 33, p. 67) ; écart avec la
       présentation MEF (801/579/1 380 ≠ sommes de son propre tableau) dit ; cargos vacantes USD 84 M / 98 M (présentation

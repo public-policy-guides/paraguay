@@ -99,10 +99,10 @@
    ]
   },
   "language": "es",
-  "URL": "https://impuestospy.com/impuestos/decreto-n-3-184-2019",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/61714",
   "container-title": "Gaceta Oficial de la República del Paraguay",
   "issue": "253",
-  "note": "Gaceta Oficial N° 253 del 30-12-2019. Texto leído en relais no oficial (impuestospy.com). Gaceta: p. 379; PDF https://www.csj.gov.py/cache/lederes/G-253-30122019-D-3184.pdf (no abierto)."
+  "note": "Gaceta Oficial N° 253 del 30-12-2019, pp. 379-380 (decreto) y 381-404 (Anexo), escaneado; leído por OCR el 2026-12-26 (lote L, docs/notes/recherches-lot-l.md), documento https://www.gacetaoficial.gov.py/index/getDocumento/61716. Antes leído en relais no oficial (impuestospy.com)."
  },
  {
   "id": "decreto3667_2020",
@@ -192,12 +192,17 @@
   "issued": {
    "date-parts": [
     [
-     2016
+     2016,
+     12,
+     23
     ]
    ]
   },
   "language": "es",
-  "note": "No abierto; citado por artículo SciELO (UNA, 2018). TODO: fecha y texto."
+  "note": "Asunción, 23-12-2016; Gaceta Oficial N° 250 del 27-12-2016, pp. 218-242 (escaneado, OCR, lote L, 2026-12-26; pp. 218-219 y 242 leídas): art. 1 modifica 34 artículos del Decreto N° 9371/2012 (no los arts. 38-43 ni 63); art. 8: vigencia al día siguiente de la publicación, arts. 24, 29 y 48 desde el 1-01-2017.",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/40390",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "250"
  },
  {
   "id": "decreto6738_2022",
@@ -275,7 +280,10 @@
    ]
   },
   "language": "es",
-  "note": "No abierto; fecha según extracto de búsqueda. TODO: texto y Gaceta."
+  "note": "Fecha según el índice de la Gaceta; Gaceta Oficial N° 145 del 31-07-2012 (PDF escaneado, documento https://www.gacetaoficial.gov.py/index/getDocumento/5865), leído por OCR el 2026-12-26 (lote L): arts. 38, 39, 40, 43 y 63 (art. 63 releído en la imagen: vigencia 1-08-2012).",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/5857",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "145"
  },
  {
   "id": "ine_pobreza_monetaria_2025",
@@ -589,7 +597,7 @@
   "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/61953",
   "container-title": "Gaceta Oficial de la República del Paraguay",
   "issue": "10",
-  "note": "Promulgación 02-01-2020, publicación 15-01-2020 en la Gaceta N° 10; sanción de Diputados 16-09-2019 (BACN, ficha 9312). Texto completo leído en la BACN el 2026-12-19."
+  "note": "Promulgación 02-01-2020, publicación 15-01-2020 en la Gaceta N° 10; sanción de Diputados 16-09-2019 (BACN, ficha 9312). Texto completo leído en la BACN el 2026-12-19. Art. 2 (nuevo art. 9 de la Ley 3728, vigencia a los seis meses de la promulgación) releído por OCR en la Gaceta N° 10, p. 4 (https://www.gacetaoficial.gov.py/index/getDocumento/61955), el 2026-12-26."
  },
  {
   "id": "ley7067_2023",
@@ -949,8 +957,10 @@
    ]
   },
   "language": "es",
-  "URL": "https://impuestospy.com/impuestos/decreto-n-4-661-2020/",
-  "note": "Texto leído en relais no oficial (impuestospy.com); título confirmado en la lista «Decretos» de la DNIT (Wayback 15-06-2026). Art. 3: retención del 8 %; arts. 9-10: nuevos arts. 16 y 50 del Anexo; art. 11: vigencia 1-01-2021 (art. 9: día siguiente a la publicación). Gaceta no identificada."
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/72847",
+  "note": "Asunción, 31-12-2020; publicado en la Gaceta Oficial N° 9 del 13-01-2022, pp. 31-39 (escaneado, OCR, lote L, 2026-12-26; pp. 31, 34, 37-39 leídas). Art. 2: agentes de retención para premios en dinero ≥ G 500.000; arts. 9-10: nuevos arts. 16 y 50 del Anexo; art. 11: vigencia 1-01-2021 (art. 9: día siguiente a la publicación). Arts. 4-8 leídos antes en relais (impuestospy.com).",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "9"
  },
  {
   "id": "decreto7047_2022",
@@ -968,8 +978,10 @@
    ]
   },
   "language": "es",
-  "URL": "https://impuestospy.com/impuestos/decreto-n-7-047-2022",
-  "note": "Texto leído en relais no oficial (impuestospy.com); Expediente M.H. SIME N° 37.068/2022. Art. 1: nuevo art. 9 del Anexo (indemnizaciones). Gaceta no identificada."
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/74388",
+  "note": "Asunción, 10-05-2022; Gaceta Oficial N° 91 del 12-05-2022, pp. 67-70 (escaneado, OCR, lote L, 2026-12-26). Un solo artículo de fondo (art. 1) que reescribe los arts. 9, 31, 40 y 54 del Anexo al Decreto N° 3184/2019; sin cláusula de vigencia. Expediente M.H. SIME N° 37.068/2022.",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "91"
  },
  {
   "id": "dnit_decretos_2026",
@@ -1744,7 +1756,7 @@
   "issue": "130",
   "language": "es",
   "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/69355",
-  "note": "Gaceta N° 130 del 30-06-2021. Rectificado parcialmente por el Decreto N° 5562/2021 (misma Gaceta). Texto no leído."
+  "note": "Gaceta N° 130 del 30-06-2021, pp. 134-136. Leído por OCR el 2026-12-26 (lote L): art. 1 fija G 2.286.324; el Decreto N° 5562/2021 (misma fecha y Gaceta) rectifica el monto a G 2.289.324 (jornal G 88.051)."
  },
  {
   "id": "decreto7270_2022",
@@ -1765,7 +1777,7 @@
   "issue": "120",
   "language": "es",
   "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/74897",
-  "note": "Gaceta N° 120 del 22-06-2022. Existencia e intitulado según el catálogo; art. 1 leído solo en un relevo (impuestospy)."
+  "note": "Gaceta N° 120 del 22-06-2022, pp. 68-69. Leído por OCR el 2026-12-26 (lote L): G 2.550.307 mensuales, jornal G 98.089, desde el 1-07-2022."
  },
  {
   "id": "decreto9584_2023",
@@ -1786,7 +1798,7 @@
   "issue": "124",
   "language": "es",
   "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/83808",
-  "note": "Gaceta N° 124 del 30-06-2023. Existencia e intitulado según el catálogo; texto no leído."
+  "note": "Gaceta N° 124 del 30-06-2023, pp. 124-125. Leído por OCR el 2026-12-26 (lote L): G 2.680.373 mensuales, jornal G 103.091, desde el 1-07-2023."
  },
  {
   "id": "mtess_sml_historial_oficio",
@@ -2219,7 +2231,7 @@
   },
   "language": "es",
   "URL": "https://www.bacn.gov.py/leyes-paraguayas/2976/ley-n-2527-modifica-el-articulo-2-de-la-ley-n-234503-de-reforma-y-sostenibilidad-de-la-caja-fiscal",
-  "note": "Promulgada el 06-12-2004, publicada el 30-12-2004 (BACN); sanción del Senado 25-11-2004. Texto leído en la BACN el 2026-12-19."
+  "note": "Promulgada el 06-12-2004, publicada el 30-12-2004 (BACN); sanción del Senado 25-11-2004. Texto leído en la BACN el 2026-12-19. Gaceta Oficial N° 112 del 30-12-2004 (https://www.gacetaoficial.gov.py/index/getDocumento/22135, texto nativo, leído el 2026-12-26, lote M): art. 1 es el único artículo de fondo (art. 2: de forma)."
  },
  {
   "id": "mef-estudio-actuarial-caja-fiscal-2023",
@@ -2985,7 +2997,7 @@
   "language": "es",
   "URL": "https://www.bacn.gov.py/leyes-paraguayas/13356",
   "container-title": "Biblioteca y Archivo Central del Congreso de la Nación (BACN)",
-  "note": "Promulgación 08-10-2026, publicación 09-10-2026 (BACN, ficha 13356); texto leído en la BACN el 2026-12-19 (lote H, docs/notes/recherches-lot-h.md). Deroga las Leyes N° 6112/2018, 6496/2020 y 7118/2023 (art. 38)."
+  "note": "Promulgación 08-10-2026, publicación 09-10-2026 (BACN, ficha 13356); texto leído en la BACN el 2026-12-19 (lote H, docs/notes/recherches-lot-h.md). Deroga las Leyes N° 6112/2018, 6496/2020 y 7118/2023 (art. 38). Gaceta Oficial: publicación incompleta en la Gaceta N° 269 del 09-10-2026 (pp. 8-9 omitidas), republicada íntegra en la Gaceta N° 275 del 15-10-2026 (https://www.gacetaoficial.gov.py/index/detalle_publicacion/97638), leída por OCR el 2026-12-26 (lote M): arts. 6, 14, 15, 17, 38; sin artículo de vigencia."
  },
  {
   "id": "ley6112_2018",
@@ -3253,5 +3265,47 @@
   "language": "es",
   "URL": "https://www.bacn.gov.py/leyes-paraguayas/9115/x",
   "note": "Promulgación 02-01-2020, publicación 06-01-2020 (BACN). Art. 76: el IPS transfiere el 0,50 % del aporte patronal al MSPyBS para el SENEPA. Texto leído en BACN (lote K)."
+ },
+ {
+  "id": "decreto3816_2020",
+  "type": "legislation",
+  "title": "Decreto N° 3816/2020 por el cual se reglamenta la Ley N° 6381/2020, «Que modifica y amplía la Ley N° 3728/2009, que establece el derecho a la pensión alimentaria para las personas adultas mayores en situación de pobreza»",
+  "authority": "Poder Ejecutivo",
+  "number": "3816",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     7,
+     13
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/63400",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "138",
+  "note": "Gaceta N° 138 del 21-07-2020, pp. 12-24 (escaneado; leído por OCR el 2026-12-26, lote M, docs/notes/recherches-lot-m.md): arts. 4-10, 13-14, 37 (deroga el Decreto N° 4542/2010). Documento: https://www.gacetaoficial.gov.py/index/getDocumento/63402."
+ },
+ {
+  "id": "decreto6578_2022",
+  "type": "legislation",
+  "title": "Decreto N° 6578/2022 por el cual se reglamenta y aclara aspectos para la aplicación de la Ley N° 6795/2021",
+  "authority": "Poder Ejecutivo",
+  "number": "6578",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     1,
+     18
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/72931",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "14",
+  "note": "Gaceta N° 14 del 20-01-2022, pp. 48-53 (escaneado; leído por OCR el 2026-12-26, lote M): 14 artículos, procedimiento de suspensión, exclusión y reconsideración; sin monto ni focalización. Documento: https://www.gacetaoficial.gov.py/index/getDocumento/72933."
  }
 ]
