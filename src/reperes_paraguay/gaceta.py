@@ -314,7 +314,7 @@ def telecharger_gaceta(manifeste, anho: int, numero: int | None = None,
                        gaceta_id: int | None = None, site: Site | None = None) -> dict:
     """Rapatrie une gaceta (par n° + année, ou par id) vers la destination du corpus, via
     `socle.corpus` (ZIP→PDF, provenance, sha256). Enregistre la gaceta dans le cache du corpus."""
-    from socle import corpus
+    from ppg_core import corpus
     site = site or Site(_dossier_cache(manifeste), manifeste.delai_s)
     if gaceta_id is None:
         g = next((g for g in gacetas_annee(site, anho) if g["numero"] == numero), None)
@@ -367,7 +367,7 @@ def main(argv: list[str] | None = None) -> None:
     d.add_argument("--gaceta-id", type=int)
     args = p.parse_args(argv)
 
-    from socle.corpus import charger_manifeste
+    from ppg_core.corpus import charger_manifeste
     man = charger_manifeste(args.manifeste)
     site = Site(_dossier_cache(man), args.delai if args.delai is not None else
                 max(man.delai_s, DELAI_DEFAUT), rafraichir=getattr(args, "rafraichir", False))

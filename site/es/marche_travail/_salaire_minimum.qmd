@@ -4,8 +4,8 @@
 
 ```{python}
 #| echo: false
-from socle import dispositif
-from socle.quarto import racine
+from ppg_core import dispositif
+from ppg_core.quarto import racine
 disp = dispositif.charger(racine() / "dispositifs" / "salaire_minimum.yml")
 ```
 

@@ -5,7 +5,7 @@ description = "Public Policy Guide — Paraguay (English and Spanish editions). 
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "socle-socio-fiscal",
+    "ppg-core",
 ]
 
 [project.optional-dependencies]
@@ -25,7 +25,7 @@ packages = ["src/reperes_paraguay"]
 
 [tool.uv.sources]
 # Le cœur est un dépôt privé : on le tire par git (SSH).
-socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+ppg-core = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
 # Le modèle OpenFisca du Paraguay (../../openfisca-paraguay) n'est PAS une dépendance du site :
 # ses barèmes et valeurs sont figés dans data/instantanes.yml (socle.instantanes), lu au rendu
 # SANS le modèle. Pour régénérer l'instantané après un changement du modèle :

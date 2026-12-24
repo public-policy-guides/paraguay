@@ -6,8 +6,8 @@
 
 ```{python}
 #| echo: false
-from socle import dispositif
-from socle.quarto import racine
+from ppg_core import dispositif
+from ppg_core.quarto import racine
 ```
 
 ## Overview {#sec-emploi-vue-ensemble}
