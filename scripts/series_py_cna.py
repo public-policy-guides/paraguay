@@ -5,7 +5,7 @@ calculées. Chaque valeur est retrouvée sur sa page du PDF (pdftotext) ; les id
 Écrit : data/series/bcp-cna-editions.csv (instantané long) et data/seriescache/<id>.csv ;
 contrôles : data/series/bcp-cna-controles.csv. Une édition = une année (l'informe de l'année N
 ne publie que N) ; aucune édition n'est raccordée à une autre.
-Usage : uv run --with-editable ../../socle-socio-fiscal python scripts/series_py_cna.py
+Usage : uv run --with-editable ../core python scripts/series_py_cna.py
 """
 import csv, os, re, subprocess
 from pathlib import Path
