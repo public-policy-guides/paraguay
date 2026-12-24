@@ -94,7 +94,7 @@ The universal pension dates from the [2024](#r-pu-2024) reform, the only break i
 
 Its passage went through a partial veto. The Chamber of Deputies approved the bill on 7 August 2024 and the Senate passed it on 14 August 2024. By Decreto 2519 of 12 September 2024, the Executive objected to part of it; the objection was accepted, and the part not objected to was passed again by the Senate on 25 September 2024 and by the Chamber of Deputies on 15 October 2024. The law was promulgated and published on [28 October 2024]{.insecable}, in the Gaceta Oficial n° 215 [@ley7322_2024]. Which provisions the Executive objected to is not established by the texts identified here.
 
-<!-- TODO (documentaliste) Decreto 2519/2024 : quelle partie de la loi a été objetée (absent de l'index de la Gaceta le 2026-12-26 : seul un Decreto 2519/2014 sans rapport ; catalogue 2024 en HTTP 500 ; piste SILpy) -->
+<!-- TODO (documentaliste) Decreto 2519/2024 : quelle partie de la loi a été objetée (absent de l'index de la Gaceta le 2026-12-26 : seul un Decreto 2519/2014 sans rapport ; lot N : absent des sommaires du Registro Oficial 06-2024 → 12-2026, place attendue mi-septembre 2024 entre les Decretos 2491 et 2606 ; pistes SILpy, éditions « bis ») -->
 
 What the law seeks is stated, in its own words, by its title: it "establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión". Beyond the title, its purpose is not stated in the texts identified here, and the economic and political context of its adoption is not documented in this edition.
 

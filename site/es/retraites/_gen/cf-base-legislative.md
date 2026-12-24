@@ -8,6 +8,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Decreto-Ley N° 11.071/1945, texto no leído `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Decreto-Ley N° 23/1954 (régimen de retiro militar), art. 1, 3 (texto no leído; citado como opción transitoria por la Ley 7633/2026 art. 14) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 2345 de reforma y sostenibilidad de la Caja Fiscal. Sistema de jubilaciones y pensiones del sector público, arts. 1, 3, 5, 8-10, 13-15 [@ley2345_2003] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
+- Decreto N° 1579 por el cual se reglamenta la Ley N° 2345, arts. 2-4, 6-8 (Asunción, 30-01-2004) [@decreto1579_2004] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 222 Orgánica de la Policía Nacional, arts. 55, 72, 75 [@ley222_1993] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 1115 del Estatuto del Personal Militar, art. 188 [@ley1115_1997] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 4493 que establece los montos de la escala del sueldo básico mensual y otras remuneraciones de los integrantes de las Fuerzas Públicas, arts. 11-13 [@ley4493_2011] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}

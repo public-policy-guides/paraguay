@@ -12,11 +12,12 @@
 #
 # Reports (laissés hors de ce fichier, faute de pièce V) : ajustement de mars 2014 (Res. MTESS
 # 84/2014, montant 1 824 055 : relais seuls) et série antérieure (Wikipédia) ; décrets de nov. 2016
-# et de juil. 2017 ; objet du Decreto 5562/2021 ; texte Gaceta du Decreto 1909/2024 ; art. 10
+# et de juil. 2017 ; texte Gaceta du Decreto 1909/2024 ; art. 10
 # d'origine de la Ley 5407/2015 (le chapitre IPS publie 60 % : divergence, voir backlog) ;
 # règle jornal = mensuel / 26 (article non relevé). Paramètres : seuls les montants V (Oficio
 # MTESS, nov. 2016 → juil. 2022, sans la ligne de nov. 2016 faute de jour d'effet ; Decretos
-# 4122/2025 et 6225/2026). 2023 et 2024 : montants V-relais, hors paramètres.
+# 4122/2025 et 6225/2026 ; Decreto 9584/2023 lu sur la Gaceta, 2026-12-26). 2024 : montant V-relais,
+# hors paramètres.
 # Traductions es : saisies avec le plan es (docs/notes/marche_travail-salaire_minimum-es-plan.yml).
 
 langue_origine: en  # champs saisis en anglais (socle gen-es) ; es par traductions
@@ -159,9 +160,10 @@ etapes:
   - periode: "2021"
     id: sml-2021
     nature: >
-      Adjustment of 4.4 %: G. 2,289,324 a month, G. 88,051 a day from July 2021 (MTESS record,
+      Adjustment of 4.4 %: G. 2,289,324 a month, G. 88,051 a day from 1 July 2021 (MTESS record,
       which lists no change between July 2019 and July 2021). Decreto 5562/2021, in the same
-      Gazette, partially rectifies Decreto 5561/2021; what it rectifies is not established.
+      Gazette, rewrites article 1 of Decreto 5561/2021, which had fixed G. 2,286,324, and sets
+      the amounts above.
     date_effet: "2021-07-01"
     portee: ajustement
     statut: verifie
@@ -172,22 +174,23 @@ etapes:
         nature: >-
           Reajuste del 4,4 %: G. 2.289.324 mensuales, G. 88.051 diarios desde julio de 2021
           (registro del MTESS, que no registra ningún cambio entre julio de 2019 y julio de 2021).
-          El Decreto 5562/2021, en la misma Gaceta, rectifica parcialmente el Decreto 5561/2021; lo
-          que rectifica no está establecido.
+          El Decreto 5562/2021, en la misma Gaceta, reescribe el artículo 1 del Decreto 5561/2021,
+          que había fijado G. 2.286.324, y fija los montos indicados.
     textes:
       - titre: Decreto N° 5561/2021 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado
         jo: Gaceta Oficial N° 130 del 30-06-2021
         cle: decreto5561_2021
-        lecture: "existence et intitulé (catalogue Gaceta) ; texte non lu"
+        article: art. 1
+        lecture: "Gaceta n° 130, pp. 134-135, OCR relu (2026-12-26) : 4,4 %, G 2 286 324 (montant rectifié par le 5562)"
       - titre: Decreto N° 5562/2021 que rectifica parcialmente el Decreto N° 5561/2021
         jo: Gaceta Oficial N° 130 del 30-06-2021
-        lecture: "existence et intitulé (catalogue Gaceta) ; objet de la rectification NV"
+        article: art. 1
+        lecture: "Gaceta n° 130, p. 136, OCR relu (2026-12-26) : réécrit l'art. 1 du 5561 ; G 2 289 324, jornal G 88 051"
 
   - periode: "2022"
     id: sml-2022
     nature: >
-      Adjustment of 11.4 %: G. 2,550,307 a month, G. 98,089 a day from July 2022 (MTESS record).
-      Decree known by its title; its articles have not been read in the Gazette.
+      Adjustment of 11.4 %: G. 2,550,307 a month, G. 98,089 a day from 1 July 2022 (art. 1).
     date_effet: "2022-07-01"
     portee: ajustement
     statut: verifie
@@ -196,20 +199,20 @@ etapes:
       es:
         periode: "2022"
         nature: >-
-          Reajuste del 11,4 %: G. 2.550.307 mensuales, G. 98.089 diarios desde julio de 2022
-          (registro del MTESS). Decreto conocido por su título; sus artículos no han sido leídos en
-          la Gaceta.
+          Reajuste del 11,4 %: G. 2.550.307 mensuales, G. 98.089 diarios desde el 1 de julio de
+          2022 (art. 1).
     textes:
       - titre: Decreto N° 7270/2022 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado
         jo: Gaceta Oficial N° 120 del 22-06-2022
         cle: decreto7270_2022
-        lecture: "existence et intitulé (catalogue Gaceta) ; art. 1 lu sur relais (impuestospy)"
+        article: art. 1
+        lecture: "Gaceta n° 120, pp. 68-69, OCR relu (2026-12-26) : 11,4 %, G 2 550 307, jornal G 98 089"
 
   - periode: "2023"
     id: sml-2023
     nature: >
-      Annual adjustment from July 2023. Decree known by its title; its articles, and the amount
-      it fixes, have not been read in the Gazette.
+      Adjustment of 5.1 % (art. 1): G. 2,680,373 a month, G. 103,091 a day, in force from
+      1 July 2023 (art. 2).
     date_effet: "2023-07-01"
     portee: ajustement
     statut: verifie
@@ -218,13 +221,14 @@ etapes:
       es:
         periode: "2023"
         nature: >-
-          Reajuste anual desde julio de 2023. Decreto conocido por su título; sus artículos, y el
-          monto que fija, no han sido leídos en la Gaceta.
+          Reajuste del 5,1 % (art. 1): G. 2.680.373 mensuales, G. 103.091 diarios, vigente desde
+          el 1 de julio de 2023 (art. 2).
     textes:
       - titre: Decreto N° 9584/2023 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado
         jo: Gaceta Oficial N° 124 del 30-06-2023
         cle: decreto9584_2023
-        lecture: "existence et intitulé (catalogue Gaceta) ; montant V-relais (RT n° 2 fig. 2)"
+        article: arts. 1-2
+        lecture: "Gaceta n° 124, pp. 124-125, OCR relu (2026-12-26)"
 
   - periode: "2024"
     id: sml-2024
@@ -363,6 +367,7 @@ parametres:
       "2019-07-01": 2192839
       "2021-07-01": 2289324
       "2022-07-01": 2550307
+      "2023-07-01": 2680373
       "2025-07-01": 2899048
       "2026-07-01": 3044000
     etapes:
@@ -371,6 +376,7 @@ parametres:
       "2019-07-01": sml-2019
       "2021-07-01": sml-2021#1
       "2022-07-01": sml-2022
+      "2023-07-01": sml-2023
       "2025-07-01": sml-2025
       "2026-07-01": sml-2026
 
@@ -386,6 +392,7 @@ parametres:
       "2019-07-01": 84340
       "2021-07-01": 88051
       "2022-07-01": 98089
+      "2023-07-01": 103091
       "2025-07-01": 111502
       "2026-07-01": 117077
     etapes:
@@ -394,5 +401,6 @@ parametres:
       "2019-07-01": sml-2019
       "2021-07-01": sml-2021#1
       "2022-07-01": sml-2022
+      "2023-07-01": sml-2023
       "2025-07-01": sml-2025
       "2026-07-01": sml-2026
