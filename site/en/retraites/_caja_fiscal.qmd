@@ -31,7 +31,7 @@ Ley 2345/2003, passed by the Chamber of Deputies on 9 December 2003 and by the S
 
 The law organised the scheme in programmes kept in separate accounts: contributory programmes for the civil administration, teachers (the *Magisterio*), teaching staff of national universities, judges, the State's printing staff, the armed forces and the police; and non-contributory programmes for the Chaco War veterans, their heirs and *pensiones graciables* [@ley2345_2003, art. 3]. For the civil administration, it set a pension base equal to the average taxable pay of the last five years [@ley2345_2003, art. 5]; compulsory retirement at 62 with at least 10 years of service, at a replacement rate of 20 % for 10 years, increased by 2.7 points per additional year up to 100 % [@ley2345_2003, art. 9]; and an optional retirement at 50 with 20 years of service, the rate being multiplied by the ratio of age to 62 [@ley2345_2003, art. 10]. Pensions were to be revalued each year on the average increase in public-sector pay, without exceeding the consumer price index [@ley2345_2003, art. 8]. Teachers retired with 25 years of service at 83 % and with 28 years at 87 % [@ley2345_2003, art. 13]; the survivors' pension was 65 % for a spouse without children, 45 % plus 20 % shared among the children, and 25 % for each ascendant [@ley2345_2003, art. 6]. Contributions were due on the whole taxable pay — ordinary pay, bonuses, gratuities, overtime and representation allowances, but not travel allowances, the family allowance or the health allowance [@ley2345_2003, art. 4]. An invalidity pension was open to contributors under 62 with at least 10 years of service, at 47 % of the pension base for 10 to 20 years of service, plus 2.7 points per additional year up to 100 %, the invalidity being certified by a medical board of the health ministry [@ley2345_2003, art. 11].
 
-<!-- TODO (documentaliste) date d'effet de la Ley 2345 : pas d'article de vigueur (art. 18 lu sur BACN, 2026-12-19) ; règle générale : Código Civil art. 1 (BACN, lu) → 31-12-2003 ; Ley 2527/2004 dans la Gaceta de 2004 (site injoignable le 2026-12-19) ; contexte de 2003 (sources primaires) -->
+<!-- TODO (documentaliste) date d'effet de la Ley 2345 : pas d'article de vigueur (art. 18 lu sur BACN, 2026-12-19) ; règle générale : Código Civil art. 1 (BACN, lu) → 31-12-2003 ; Ley 2527/2004 lue dans la Gaceta n° 112 du 30-12-2004 (art. 1 seul, ni taux ni âge, lot M) ; Ley 2345 = Gaceta n° 250 du 30-12-2003 (index ; texte et décret réglementaire du 30-01-2004 non lus) ; contexte de 2003 (sources primaires) -->
 
 ## How the Caja Fiscal is financed, and how pensions are calculated {#sec-cf-calcul}
 
@@ -71,7 +71,7 @@ Four points complete the picture.
 
 {{< include _gen/cf-calcul-registre.md >}}
 
-<!-- TODO (documentaliste) décret réglementaire de la Ley 7633 (art. 23) et liste officielle des secteurs déficitaires 2026 ; circulaire DGJP sur la date d'application -->
+<!-- TODO (documentaliste) décret réglementaire de la Ley 7633 (art. 23) et liste officielle des secteurs déficitaires 2026 [Gaceta, index des intitulés, 2026-12-26 (lot M) : aucun décret trouvé ; catalogue 2024 en HTTP 500, 2026 incomplet ; sommaires 2024-2026 non parcourus] ; circulaire DGJP sur la date d'application -->
 
 <!-- TODO (documentaliste) Ley 2345 art. 12 (pension des survivants des lisiados et veteranos, hors chapitre) non repris ; arts. 2, 4, 11 lus sur BACN le 2026-12-19 -->
 
@@ -184,7 +184,7 @@ The register below lists the texts read, from 1993 to the reform of [18 March 20
 
 {{< include _gen/cf-fuerzas-registre.md >}}
 
-<!-- Leyes 1115/1997, 222/1993, 4493/2011, 7280/2024 lues sur la BACN (lot H, docs/notes/recherches-lot-h.md). TODO (documentaliste) taux des policiers de juin 2024 au 17-03-2026 (décrets d'application de la Ley 7280 ?) ; lignes 28-29 ans de l'art. 75 de la Ley 222 ; modifications de la Ley 222 (5757/2016, 5019/2013, 5505/2015, 5029/2013) non lues -->
+<!-- Leyes 1115/1997, 222/1993, 4493/2011, 7280/2024 lues sur la BACN (lot H, docs/notes/recherches-lot-h.md). TODO (documentaliste) taux des policiers de juin 2024 au 17-03-2026 (décrets d'application de la Ley 7280 ? [Gaceta, index des intitulés, 2026-12-26 (lot M) : aucun décret trouvé ; catalogue 2024 en HTTP 500, 2026 incomplet ; sommaires 2024-2026 non parcourus]) ; lignes 28-29 ans de l'art. 75 de la Ley 222 ; modifications de la Ley 222 (5757/2016, 5019/2013, 5505/2015, 5029/2013) non lues -->
 
 ## Financing and deficit {#sec-cf-rendement}
 

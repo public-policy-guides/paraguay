@@ -110,26 +110,38 @@ etapes:
 
   - periode: "2012-2019 (règlement et ajustements)"
     nature: >
-      Implementing decree of the 2012 regime and a later amending decree; dates and precise scope
-      not read in this pass (Decreto 9371/2012; entry into force commonly cited as 1 August 2012
-      in secondary literature, not confirmed against the decree itself; Decreto 6560/2016 amends
-      several articles).
+      Implementing decree of the 2012 regime (Decreto 9371/2012, Gaceta Oficial N° 145 of
+      31-07-2012): law and decree in force from 1 August 2012 (art. 63); untaxed range of 120
+      monthly minimum wages in 2012 falling to 36 in 2019 (art. 38), minimum wage of January
+      (art. 39); rate 10 % above 120 monthly minimum wages of income, 8 % otherwise (art. 43).
+      Decreto 6560/2016 (Gaceta N° 250 of 27-12-2016) amends 34 articles, none of arts. 38-43 or
+      63; in force the day after publication, arts. 24, 29 and 48 from 1 January 2017 (art. 8).
+    date_effet: "2012-08-01"
     portee: ajustement
-    statut: a_reconstituer
+    statut: verifie
     regime: rsp
     traductions:
       es:
         periode: "2012-2019 (reglamento y ajustes)"
         nature: >
-          Decreto reglamentario del régimen de 2012 y un decreto modificatorio posterior; fechas
-          y alcance preciso no leídos en esta pasada (Decreto 9371/2012; entrada en vigencia
-          comúnmente citada como el 1 de agosto de 2012 en literatura secundaria, no confirmada
-          contra el propio decreto; el Decreto 6560/2016 modifica varios artículos).
+          Decreto reglamentario del régimen de 2012 (Decreto 9371/2012, Gaceta Oficial N° 145 del
+          31-07-2012): ley y decreto vigentes desde el 1 de agosto de 2012 (art. 63); rango no
+          incidido de 120 salarios mínimos mensuales en 2012, que baja a 36 en 2019 (art. 38),
+          salario mínimo de enero (art. 39); tasa del 10 % por encima de 120 salarios mínimos
+          mensuales de ingresos, 8 % en otro caso (art. 43). El Decreto 6560/2016 (Gaceta N° 250
+          del 27-12-2016) modifica 34 artículos, ninguno de los arts. 38-43 ni 63; vigente desde el
+          día siguiente a su publicación, arts. 24, 29 y 48 desde el 1 de enero de 2017 (art. 8).
     textes:
       - titre: Decreto N° 9371/2012 reglamentario del Impuesto a la Renta del Servicio de Carácter Personal
-        article: texto no leído
+        article: arts. 38, 39, 43 y 63
+        jo: Gaceta Oficial N° 145 del 31-07-2012
+        cle: decreto9371_2012
+        lecture: OCR de la Gaceta (pp. 29-31, 38); art. 63 releído en la imagen
       - titre: Decreto N° 6560/2016 modificatorio del Decreto N° 9371/2012
-        article: texto no leído
+        article: arts. 1 y 8
+        jo: Gaceta Oficial N° 250 del 27-12-2016
+        cle: decreto6560_2016
+        lecture: OCR de la Gaceta (pp. 218-219, 242)
 
   - periode: "2020"
     id: irp-2020
@@ -209,8 +221,8 @@ etapes:
       - titre: Decreto N° 3184/2019 por el cual se reglamenta el Impuesto a la Renta Personal (IRP) establecido en la Ley N° 6380/2019
         article: Anexo (64 artículos)
         jo: Gaceta Oficial N° 253 del 30-12-2019
-        url: https://impuestospy.com/impuestos/decreto-n-3-184-2019
-        lecture: texte lu sur relais non officiel (impuestospy.com)
+        url: https://www.gacetaoficial.gov.py/index/detalle_publicacion/61714
+        lecture: OCR de la Gaceta (pp. 379-404, lote L); antes, relais impuestospy.com
 
   - periode: "2020 rgc"
     id: irp-2020-rgc
@@ -291,9 +303,10 @@ etapes:
     textes:
       - titre: Decreto N° 4661/2020 por el cual se reglamenta la retención del IRP sobre los premios en dinero provenientes de los juegos de azar y se modifican los artículos 16 y 50 del Anexo al Decreto N° 3184/2019
         article: arts. 3, 9-11 (Asunción, 31-12-2020)
+        jo: Gaceta Oficial N° 9 del 13-01-2022
         cle: decreto4661_2020
-        url: https://impuestospy.com/impuestos/decreto-n-4-661-2020/
-        lecture: texte lu sur relais non officiel (impuestospy.com)
+        url: https://www.gacetaoficial.gov.py/index/detalle_publicacion/72847
+        lecture: OCR de la Gaceta (pp. 31, 34, 37-39, lote L); arts. 4-8 en relais impuestospy.com
 
   - periode: "2022 (regulation)"
     nature: >
@@ -316,8 +329,10 @@ etapes:
     textes:
       - titre: Decreto N° 7047/2022 por el cual se modifican los artículos 9°, 31, 40 y 54 del Anexo al Decreto N° 3184/2019
         article: art. 1 (Asunción, 10-05-2022)
+        jo: Gaceta Oficial N° 91 del 12-05-2022
         cle: decreto7047_2022
-        lecture: texte lu sur relais non officiel (impuestospy.com)
+        url: https://www.gacetaoficial.gov.py/index/detalle_publicacion/74388
+        lecture: OCR de la Gaceta (pp. 67-70, lote L)
 
   - periode: "2020 (filing forms)"
     nature: >
