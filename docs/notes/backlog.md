@@ -732,10 +732,12 @@
       NON TROUVÉ (sommaires 06-2024 → 12-2026) : décrets de taux des policiers (Ley 7280) ; décret de la Ley 7633 ;
       décret/règlement de l'art. 9 Ley 7446 ; Decreto 2519/2024 (attendu mi-sept. 2024, entre 2491 et 2606) ;
       Decreto 1909/2024 (absent des Gaceta 117-124 : probablement non publié au Registro Oficial).
-      RESTE : Ley 7280 (84 p., copie au corpus) à lire par OCR (taux des policiers dans la loi elle-même ? art. 80) ;
+      SUITE (même session) : Decretos SML 9088/2018 (Gaceta 119 p. 7) et 2046/2019 (Gaceta 125 p. 76) relus par OCR →
+      tous les décrets SML 2018-2026 sauf 2024 sont lus (texte et tableau en + es, dispositif, notes de références).
+      RESTE : Ley 7280 déjà lue sur la BACN (lot H : aucun taux dans la loi) — OCR de la copie Gaceta inutile ;
       Ley 7633 arts. 3-4 à contrôler sur l'image ; résolution MEF (art. 9.2 Ley 7446) ; pistes DGJP/MEF, SILpy, éditions
       « bis » ; Res. MTESS 507/2024 ; 4661 arts. 4-8 ; 6560 arts. 2-7 ; art. 56 n° 8 Ley 6380 sur Gaceta 186 ;
-      R.G. 69/2020 (DNIT) ; Decretos 9088/2018, 2046/2019 à relire par OCR.
+      R.G. 69/2020 (DNIT).
 - [ ] (32e session, 2026-12-19 soir) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
       Caja Fiscal : déficits 2021-2025 forces 822 / Magisterio 597 / net 1 122 (IFP 2025 Tabla 33, p. 67) ; écart avec la
       présentation MEF (801/579/1 380 ≠ sommes de son propre tableau) dit ; cargos vacantes USD 84 M / 98 M (présentation

@@ -117,8 +117,7 @@ etapes:
   - periode: "2018"
     id: sml-2018
     nature: >
-      Adjustment of 3.5 %: G. 2,112,562 a month, G. 81,252 a day from July 2018 (MTESS record).
-      Decree known by its title; its articles have not been read.
+      Adjustment of 3.5 %: G. 2,112,562 a month, G. 81,252 a day from 1 July 2018 (art. 1).
     date_effet: "2018-07-01"
     portee: ajustement
     statut: verifie
@@ -127,19 +126,19 @@ etapes:
       es:
         periode: "2018"
         nature: >-
-          Reajuste del 3,5 %: G. 2.112.562 mensuales, G. 81.252 diarios desde julio de 2018
-          (registro del MTESS). Decreto conocido por su título; sus artículos no han sido leídos.
+          Reajuste del 3,5 %: G. 2.112.562 mensuales, G. 81.252 diarios desde el 1 de julio de 2018
+          (art. 1).
     textes:
       - titre: Decreto N° 9088/2018 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado
         jo: Gaceta Oficial N° 119 del 27-06-2018
         cle: decreto9088_2018
-        lecture: "existence et intitulé (catalogue Gaceta) ; texte non lu"
+        article: art. 1
+        lecture: "Gaceta n° 119, p. 7, OCR relu (2026-12-26)"
 
   - periode: "2019"
     id: sml-2019
     nature: >
-      Adjustment of 3.8 % from 1 July 2019 (art. 1): G. 2,192,839 a month, G. 84,340 a day
-      (MTESS record).
+      Adjustment of 3.8 % from 1 July 2019: G. 2,192,839 a month, G. 84,340 a day (art. 1).
     date_effet: "2019-07-01"
     portee: ajustement
     statut: verifie
@@ -148,14 +147,14 @@ etapes:
       es:
         periode: "2019"
         nature: >-
-          Reajuste del 3,8 % desde el 1 de julio de 2019 (art. 1): G. 2.192.839 mensuales, G. 84.340
-          diarios (registro del MTESS).
+          Reajuste del 3,8 % desde el 1 de julio de 2019: G. 2.192.839 mensuales, G. 84.340 diarios
+          (art. 1).
     textes:
       - titre: Decreto N° 2046/2019 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado
         article: art. 1
         jo: Gaceta Oficial N° 125 del 04-07-2019
         cle: decreto2046_2019
-        lecture: "catalogue Gaceta + extrait de l'art. 1 (PDF informacionpublica 1021396)"
+        lecture: "Gaceta n° 125, p. 76, OCR relu (2026-12-26) : 3,8 %, G 2 192 839, jornal G 84 340"
 
   - periode: "2021"
     id: sml-2021
