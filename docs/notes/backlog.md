@@ -716,6 +716,26 @@
       À VÉRIFIER : dispositif irp, entrée 2022 (7047) date_effet 2022-05-10 = signature ; sans clause de vigueur, la
       publication est du 12-05-2022 (règle à appliquer comme pour les lois). Salaire minimum : 2023 (Decreto 9584 lu,
       G 2 680 373) peut entrer au tableau et aux paramètres (TODO rédacteur/données, l. 142).
+- [ ] (39e session, 2026-12-26, chantier TXT-03 / jalon py-j8) Lot N (juriste, docs/notes/recherches-lot-n.md ;
+      balayage des pages d'édition de la Gaceta, ids 88890-98040 = 06-2024 → 12-2026, sommaires du Registro Oficial) :
+      FAIT → SML 2021-2023 relus sur la Gaceta (OCR des Decretos 5561/5562, 7270, 9584 ; arts. cités) : 2023 au tableau
+      tbl-sml-serie, aux paramètres sml_mensual/sml_jornal (jornal 103 091) et à salaire-minimum.csv ; légende de
+      fig-sml-nominal ; Ley 2345 lue (Gaceta 250 bis) + Decreto 1579/2004 (Gaceta 11, 05-02-2004 ; clé decreto1579_2004
+      ×3 ; phrase en + es dans _caja_fiscal ; dispositif) ; cf-2003 date_effet 2003-12-30 → 2003-12-31 (Código Civil
+      art. 1, comme le texte) ; irp 2022 (7047) date_effet = publication 12-05-2022 (aucune clause de vigueur ; phrase
+      en + es) ; Anexo 3184 arts. 55-62 : aucune cotisation IPS (art. 57 = dons 5 %) ; Ley 7633 art. 23 = simple renvoi
+      au règlement, secteurs déficitaires par critère annuel (art. 3) ; Ley 7446 art. 9.2 = procédures MEF, pas des taux.
+      5 copies versées dans sources-paraguay/corpus/gaceta + registre (Leyes 7280, 7633, 7446, 2345 ; Decreto 1579).
+      NB : ~/projets/sources-paraguay est un lien vers ~/data/policy-guides-sources/paraguay : les copies Gaceta (lots
+      L, M, N) sont donc DÉJÀ sous ~/data ; la décision « emplacement » porte sur corpus/gaceta du dépôt de sources vs
+      ~/data/official-gazettes/paraguay (fascicules entiers).
+      NON TROUVÉ (sommaires 06-2024 → 12-2026) : décrets de taux des policiers (Ley 7280) ; décret de la Ley 7633 ;
+      décret/règlement de l'art. 9 Ley 7446 ; Decreto 2519/2024 (attendu mi-sept. 2024, entre 2491 et 2606) ;
+      Decreto 1909/2024 (absent des Gaceta 117-124 : probablement non publié au Registro Oficial).
+      RESTE : Ley 7280 (84 p., copie au corpus) à lire par OCR (taux des policiers dans la loi elle-même ? art. 80) ;
+      Ley 7633 arts. 3-4 à contrôler sur l'image ; résolution MEF (art. 9.2 Ley 7446) ; pistes DGJP/MEF, SILpy, éditions
+      « bis » ; Res. MTESS 507/2024 ; 4661 arts. 4-8 ; 6560 arts. 2-7 ; art. 56 n° 8 Ley 6380 sur Gaceta 186 ;
+      R.G. 69/2020 (DNIT) ; Decretos 9088/2018, 2046/2019 à relire par OCR.
 - [ ] (32e session, 2026-12-19 soir) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
       Caja Fiscal : déficits 2021-2025 forces 822 / Magisterio 597 / net 1 122 (IFP 2025 Tabla 33, p. 67) ; écart avec la
       présentation MEF (801/579/1 380 ≠ sommes de son propre tableau) dit ; cargos vacantes USD 84 M / 98 M (présentation

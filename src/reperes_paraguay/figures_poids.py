@@ -467,21 +467,21 @@ FIGURES = [
             Colonne("sml.jornal", {"en": "Daily, jornal (guaraníes)", "es": "Diario, jornal (guaraníes)"}),
         ],
         source={"en": "MTESS record of the minimum wage for 2016-2022 [@mtess_sml_historial_oficio]; "
-                      "MTESS report for 2023 [@mtess_reporte_tecnico_2_2024, p. 7]; decrees for 2025 "
-                      "and 2026 [@decreto4122_2025, art. 2; @decreto6225_2026, art. 2].",
+                      "decrees for 2023, 2025 and 2026 [@decreto9584_2023, art. 2; @decreto4122_2025, art. 2; "
+                      "@decreto6225_2026, art. 2].",
                 "es": "Registro del MTESS del salario mínimo para 2016-2022 [@mtess_sml_historial_oficio]; "
-                      "informe del MTESS para 2023 [@mtess_reporte_tecnico_2_2024, p. 7]; decretos para "
-                      "2025 y 2026 [@decreto4122_2025, art. 2; @decreto6225_2026, art. 2]."},
+                      "decretos para 2023, 2025 y 2026 [@decreto9584_2023, art. 2; @decreto4122_2025, art. 2; "
+                      "@decreto6225_2026, art. 2]."},
         note={"en": "family of texts and administrative records; amounts in current guaraníes, by year of "
                     "the date of effect (November in 2016, 1 July from 2017). Each amount applies until the "
                     "next adjustment; there was none in 2020. The amount of July 2024 is not established "
-                    "from an official text, hence the break in the line between 2023 and 2025; the daily "
-                    "amount of 2023 has not been read. Amounts before 2016 are not shown.",
+                    "from an official text, hence the break in the line between 2023 and 2025. "
+                    "Amounts before 2016 are not shown.",
               "es": "familia de los textos y registros administrativos; montos en guaraníes corrientes, por "
                     "año de la fecha de vigencia (noviembre en 2016, 1 de julio desde 2017). Cada monto rige "
                     "hasta el reajuste siguiente; no lo hubo en 2020. El monto de julio de 2024 no está "
                     "establecido a partir de un texto oficial, de ahí el corte de la línea entre 2023 y "
-                    "2025; el monto diario de 2023 no se ha leído. No se muestran los montos anteriores "
+                    "2025. No se muestran los montos anteriores "
                     "a 2016."},
         trace="paliers",
         lacunes=(2024,),

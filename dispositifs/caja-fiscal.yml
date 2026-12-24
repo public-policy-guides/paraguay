@@ -85,7 +85,7 @@ etapes:
       the 5.5 % IPS health insurance (art. 13); base of 10 years if turnos/horas cátedra
       increased (art. 14); extraordinary disability retirement for teachers, 15-24 years of
       service, 40 % (art. 15).
-    date_effet: "2003-12-30"
+    date_effet: "2003-12-31"  # Código Civil art. 1 : lendemain de la publication (30-12-2003, Gaceta n° 250 bis) ; voir _caja_fiscal
     portee: rupture
     statut: verifie
     ce_que_cherche: "de reforma y sostenibilidad de la Caja Fiscal"
@@ -120,6 +120,11 @@ etapes:
         article: arts. 1, 3, 5, 8-10, 13-15
         jo: Gaceta Oficial N° 250 bis del 30-12-2003
         cle: ley2345_2003
+      - titre: Decreto N° 1579 por el cual se reglamenta la Ley N° 2345
+        article: arts. 2-4, 6-8 (Asunción, 30-01-2004)
+        jo: Gaceta Oficial N° 11 del 05-02-2004
+        cle: decreto1579_2004
+        lecture: texte de la Gaceta (lot N) ; aucun article sur les cotisations
 
   - periode: "1993 (police)"
     nature: >
@@ -396,8 +401,8 @@ parametres:
   - id: cf_aporte_afiliado
     libelle: Member, surplus sectors (all members before 2026)
     unite: "%"
-    valeurs: {"2003-12-30": 0.16}
-    etapes: {"2003-12-30": "cf-2003"}
+    valeurs: {"2003-12-31": 0.16}
+    etapes: {"2003-12-31": "cf-2003"}
     traductions:
       es:
         libelle: Afiliado, sectores superavitarios (todos los afiliados antes de 2026)
@@ -420,32 +425,32 @@ parametres:
   - id: cf_edad_obligatoria
     libelle: Compulsory retirement age (public administration)
     unite: years
-    valeurs: {"2003-12-30": 62}
-    etapes: {"2003-12-30": "cf-2003"}
+    valeurs: {"2003-12-31": 62}
+    etapes: {"2003-12-31": "cf-2003"}
     traductions:
       es:
         libelle: Edad obligatoria de jubilación (administración pública)
   - id: cf_tasa_10_anios
     libelle: Replacement rate at 10 years (public administration)
     unite: "%"
-    valeurs: {"2003-12-30": 0.20}
-    etapes: {"2003-12-30": "cf-2003"}
+    valeurs: {"2003-12-31": 0.20}
+    etapes: {"2003-12-31": "cf-2003"}
     traductions:
       es:
         libelle: Tasa de reemplazo a los 10 años (administración pública)
   - id: cf_tasa_por_anio
     libelle: Additional rate per year beyond 10 (public administration)
     unite: "%"
-    valeurs: {"2003-12-30": 0.027}
-    etapes: {"2003-12-30": "cf-2003"}
+    valeurs: {"2003-12-31": 0.027}
+    etapes: {"2003-12-31": "cf-2003"}
     traductions:
       es:
         libelle: Tasa adicional por año más allá de 10 (administración pública)
   - id: cf_anios_base
     libelle: Base years (reference wage)
     unite: years
-    valeurs: {"2003-12-30": 5}
-    etapes: {"2003-12-30": "cf-2003"}
+    valeurs: {"2003-12-31": 5}
+    etapes: {"2003-12-31": "cf-2003"}
     traductions:
       es:
         libelle: Años base (salario de referencia)

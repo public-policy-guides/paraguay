@@ -314,7 +314,7 @@ etapes:
       exceeding the legal limit is taxable (art. 9); taxable base on the sale of movable property
       (lesser of 30 % of the price or the gain, art. 31); registration within 30 working days
       (art. 40); other personal-service income (art. 54).
-    date_effet: "2022-05-10"
+    date_effet: "2022-05-12"  # publication (Gaceta n° 91) ; le décret n'a pas de clause de vigueur ; signé le 10-05-2022
     portee: ajustement
     statut: verifie
     traductions:
@@ -332,7 +332,7 @@ etapes:
         jo: Gaceta Oficial N° 91 del 12-05-2022
         cle: decreto7047_2022
         url: https://www.gacetaoficial.gov.py/index/detalle_publicacion/74388
-        lecture: OCR de la Gaceta (pp. 67-70, lote L)
+        lecture: OCR de la Gaceta (pp. 67-70, lote L) ; signature relue sur l'image (lote N) ; aucune clause de vigueur
 
   - periode: "2020 (filing forms)"
     nature: >

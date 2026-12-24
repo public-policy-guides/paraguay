@@ -320,7 +320,7 @@ individual sea igual o superior a quinientos mil guaraníes (G. 500.000.-)» (nu
 Anexo) y designa como agentes de retención a las administradoras de inmuebles y a las sociedades de
 mandato (nuevo artículo 16). Rige desde el 1 de enero de 2021, salvo el nuevo artículo 16, vigente
 desde el día siguiente al de su publicación [@decreto4661_2020, arts. 9-11]. El Decreto 7047/2022 del
-[10 de mayo de 2022]{.insecable} reescribe los artículos 9, 31, 40 y 54 del Anexo — indemnizaciones,
+[10 de mayo de 2022]{.insecable}, publicado el 12 de mayo sin cláusula sobre su entrada en vigencia, reescribe los artículos 9, 31, 40 y 54 del Anexo — indemnizaciones,
 base imponible de la venta de bienes muebles, inscripción y otras rentas de servicios personales
 [@decreto7047_2022]. Según el nuevo artículo 9, solo «el monto que excediera el límite legal
 establecido en la legislación laboral, en concepto de indemnización por falta de preaviso y por
@@ -340,7 +340,7 @@ sancionadas en 2019. El registro a continuación enumera estos textos fecha por 
 
 <!-- TODO (documentaliste) exposé des motifs de la Ley 6380 (Mensaje n° 188) et sources de l'époque (presse, FMI) pour le contexte -->
 
-<!-- Lot L (Gaceta) : Decreto 4661/2020 (31-12-2020) = Gaceta n° 9 du 13-01-2022, pp. 31-39 ; Decreto 7047/2022 (10-05-2022) = Gaceta n° 91 du 12-05-2022, pp. 67-70, un seul article de fond (art. 1) qui réécrit les arts. 9, 31, 40 et 54 de l'Anexo ; art. 54 en vigueur = rédaction 2022 (vouchers, food cards ; déjà dans la rédaction 2019). TODO (documentaliste) 7047 sans clause de vigueur : date_effet du dispositif (10-05, signature) à confronter à la publication (12-05) ; 4661 arts. 4-8 non relus sur la Gaceta -->
+<!-- Lot L (Gaceta) : Decreto 4661/2020 (31-12-2020) = Gaceta n° 9 du 13-01-2022, pp. 31-39 ; Decreto 7047/2022 (10-05-2022) = Gaceta n° 91 du 12-05-2022, pp. 67-70, un seul article de fond (art. 1) qui réécrit les arts. 9, 31, 40 et 54 de l'Anexo ; art. 54 en vigueur = rédaction 2022 (vouchers, food cards ; déjà dans la rédaction 2019). 7047 sans clause de vigueur : date_effet du dispositif = publication (12-05-2022), signature relue sur l'image (10-05, lot N) ; 4661 arts. 4-8 non relus sur la Gaceta -->
 
 ## El IRP al 1 de enero de 2026 {#sec-irp-etat-du-droit}
 
@@ -400,7 +400,7 @@ una extensión de la exoneración a las jubilaciones contributivas, pero la ley 
 jubilaciones graciables o no contributivas, y la resolución general de la administración tributaria
 no se ha leído aquí; su tratamiento no queda, por tanto, establecido aquí.
 
-<!-- Lot K (docs/notes/recherches-lot-k.md, Q4) : Decreto 3184 Anexo art. 10 lu sur relais (impuestospy) ; lecture « exonérées » = cabinet RSA (V-secondaire). Gaceta n° 253 lue (OCR, pp. 379-404, lot L, docs/notes/recherches-lot-l.md) : art. 10 = liste d'entités + « Reglamenta: Num. 8 del Art. 56 de la Ley », aucune formule d'exonération ; art. 12 (jubilación privada avant 55 ans) et art. 54 n° 3 (2022, retrait anticipé) seuls autres passages. Option A « non établi » maintenue (décision utilisateur 2026-12-19). TODO (documentaliste) R.G. 69/2020 arts. 8-40 (DNIT, injoignable ; absente de la Gaceta) ; arts. 55-62 de l'Anexo à relire en entier (art. 57 : cotisations IPS ?) -->
+<!-- Lot K (docs/notes/recherches-lot-k.md, Q4) : Decreto 3184 Anexo art. 10 lu sur relais (impuestospy) ; lecture « exonérées » = cabinet RSA (V-secondaire). Gaceta n° 253 lue (OCR, pp. 379-404, lot L, docs/notes/recherches-lot-l.md) : art. 10 = liste d'entités + « Reglamenta: Num. 8 del Art. 56 de la Ley », aucune formule d'exonération ; art. 12 (jubilación privada avant 55 ans) et art. 54 n° 3 (2022, retrait anticipé) seuls autres passages. Option A « non établi » maintenue (décision utilisateur 2026-12-19). TODO (documentaliste) R.G. 69/2020 arts. 8-40 (DNIT, injoignable ; absente de la Gaceta) ; arts. 55-62 de l'Anexo relus (lot N) : l'art. 57 vise les dons (5 %), aucune cotisation IPS ; l'IPS n'apparaît qu'à l'art. 10 -->
 
 El número de personas alcanzadas por el IRP no se mide en esta edición: no se publica aquí ninguna
 serie primaria de contribuyentes o de declaraciones.
@@ -415,7 +415,7 @@ decretos.
 
 A lo largo de toda la vida del impuesto, la misma comparación puede hacerse con el salario mínimo vigente al 1 de enero de cada año según el registro del banco central, que publica el monto mensual de cada periodo de vigencia [@bcp-anexo-estadistico-2026-12-16, cuadro 11]. El umbral equivalía a 36,5 salarios mínimos mensuales en 2020 y 2021 (G 2.192.839, sin reajuste en 2020), 34,9 en 2022, 31,4 en 2023, 29,8 en 2024 y 28,6 en 2025, antes de los 27,6 de 2026: en seis años, perdió una cuarta parte de su valor en salarios mínimos. Estas proporciones se calculan aquí; el cuadro del banco central es un registro estadístico, no los decretos que fijan los montos (véase el capítulo [El salario mínimo legal](../marche_travail/_salaire_minimum.html#sec-sml-bcp)).
 
-<!-- Lot L (Gaceta) : Decretos 5561 et 5562/2021 (G 2 289 324 après rectification), 7270/2022 (G 2 550 307), 9584/2023 (G 2 680 373), 4122/2025 (G 2 899 048) lus ; Decreto 1909/2024 (17-06-2024) cité par le 4122 mais non localisé dans la Gaceta. TODO (rédacteur) citer ces décrets à côté du relevé BCP (chapitre salaire minimum) ; TODO (documentaliste) Gaceta du Decreto 1909/2024. -->
+<!-- Lot L (Gaceta) : Decretos 5561 et 5562/2021 (G 2 289 324 après rectification), 7270/2022 (G 2 550 307), 9584/2023 (G 2 680 373), 4122/2025 (G 2 899 048) lus ; Decreto 1909/2024 (17-06-2024) cité par le 4122 mais non localisé dans la Gaceta. TODO (rédacteur) citer ces décrets à côté du relevé BCP (chapitre salaire minimum) ; Decreto 1909/2024 absent des sommaires des Gaceta n° 117 à 124 (17-25/06/2024) et du balayage 06-2024 → 12-2026 (lot N) : probablement non publié au Registro Oficial. -->
 
 <!-- TODO (documentaliste) nombre de contribuables et de déclarations IRP (DNIT, primaire), 2020-2025 -->
 

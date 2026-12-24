@@ -3,7 +3,7 @@
 # dispositifs/salaire_minimum.yml (paramètres sml_mensual, sml_jornal) ; jamais calculées.
 # annee = année de la date d'effet (date_effet donnée en clair). 2016 : date d'effet non établie (nov. 2016).
 # Lacunes : 2020 = aucune révision (MTESS) ; 2024 = montant non lu dans un texte officiel (décret non identifié).
-# 2023 : montant mensuel lu dans le rapport du MTESS (RT n° 2, p. 7), texte du décret non lu ; jornal non lu.
+# 2023 : Decreto 9584/2023 art. 2 (Gaceta n° 124, lu le 2026-12-26).
 # Pré-2016 (dont 2014) : aucune pièce primaire lue, hors série.
 serie,annee,date_effet,valeur,unite,source,localisation
 sml.mensual,2016,2016-11,1964507,guaraníes,mtess_sml_historial_oficio,historial
@@ -12,7 +12,7 @@ sml.mensual,2018,2018-07-01,2112562,guaraníes,mtess_sml_historial_oficio,histor
 sml.mensual,2019,2019-07-01,2192839,guaraníes,mtess_sml_historial_oficio,historial ; decreto2046_2019 art. 1
 sml.mensual,2021,2021-07-01,2289324,guaraníes,mtess_sml_historial_oficio,historial
 sml.mensual,2022,2022-07-01,2550307,guaraníes,mtess_sml_historial_oficio,historial
-sml.mensual,2023,2023-07-01,2680373,guaraníes,mtess_reporte_tecnico_2_2024,p. 7
+sml.mensual,2023,2023-07-01,2680373,guaraníes,decreto9584_2023,art. 2
 sml.mensual,2025,2025-07-01,2899048,guaraníes,decreto4122_2025,art. 2
 sml.mensual,2026,2026-07-01,3044000,guaraníes,decreto6225_2026,art. 2
 sml.jornal,2016,2016-11,75558,guaraníes,mtess_sml_historial_oficio,historial
@@ -21,5 +21,6 @@ sml.jornal,2018,2018-07-01,81252,guaraníes,mtess_sml_historial_oficio,historial
 sml.jornal,2019,2019-07-01,84340,guaraníes,mtess_sml_historial_oficio,historial
 sml.jornal,2021,2021-07-01,88051,guaraníes,mtess_sml_historial_oficio,historial
 sml.jornal,2022,2022-07-01,98089,guaraníes,mtess_sml_historial_oficio,historial
+sml.jornal,2023,2023-07-01,103091,guaraníes,decreto9584_2023,art. 2
 sml.jornal,2025,2025-07-01,111502,guaraníes,decreto4122_2025,art. 2
 sml.jornal,2026,2026-07-01,117077,guaraníes,decreto6225_2026,art. 2

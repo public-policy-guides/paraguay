@@ -7,10 +7,10 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Historial de variación del Salario Mínimo (MTESS, Dirección del Trabajo), line "Julio de 2017" [@mtess_sml_historial_oficio]
 - Decreto N° 9088/2018 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado [@decreto9088_2018]
 - Decreto N° 2046/2019 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado, art. 1 [@decreto2046_2019]
-- Decreto N° 5561/2021 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado [@decreto5561_2021]
-- Decreto N° 5562/2021 que rectifica parcialmente el Decreto N° 5561/2021 (Gaceta Oficial N° 130 del 30-06-2021)
-- Decreto N° 7270/2022 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado [@decreto7270_2022]
-- Decreto N° 9584/2023 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado [@decreto9584_2023]
+- Decreto N° 5561/2021 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado, art. 1 [@decreto5561_2021]
+- Decreto N° 5562/2021 que rectifica parcialmente el Decreto N° 5561/2021, art. 1 (Gaceta Oficial N° 130 del 30-06-2021)
+- Decreto N° 7270/2022 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado, art. 1 [@decreto7270_2022]
+- Decreto N° 9584/2023 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado, arts. 1-2 [@decreto9584_2023]
 - Decreto N° 1909/2024 (sueldos y jornales mínimos del sector privado), Gazette text not identified
 - Decreto N° 4122/2025 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado, art. 2 [@decreto4122_2025]
 - Decreto N° 6225/2026 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado, art. 2 [@decreto6225_2026]
