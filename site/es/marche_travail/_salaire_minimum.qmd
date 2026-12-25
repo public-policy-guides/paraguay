@@ -198,7 +198,43 @@ La regla general de reajuste, presentada en @sec-sml-reformes, se aplica tambié
 
 Junto al monto de referencia para *actividades diversas no especificadas*, el Paraguay tiene más de noventa salarios mínimos fijados para actividades, ocupaciones y formas de trabajo particulares: aprendices, trabajo a tiempo parcial, trabajo doméstico, trabajo agrícola, ganadero y yerbatero, la prensa, las panaderías, el transporte y la hotelería, entre otros, así como los salarios mínimos de los trabajadores clasificados en un escalafón, los [*escalafonados*](#g-escalafonado) [@mtess_reporte_tecnico_2_2024, p. 2]. Un salario mínimo diferenciado es un piso propio de una actividad o categoría de trabajador. Todos se reajustan cada año según la misma inflación de junio que el salario mínimo de referencia [@mtess_reporte_tecnico_2_2024, p. 2]. El MTESS los fija mediante una resolución que reglamenta el decreto anual. La resolución de 2024, leída aquí, los fija desde el 1 de julio de 2024 en un anexo que abarca las actividades especificadas y las profesiones escalafonadas; toda actividad sin salario mínimo propio en ese anexo queda en el monto de referencia [@mtess-res-507-2024, arts. 5-6]. La misma resolución fija G. 1.678.986 mensuales para los aprendices del aprendizaje dual y de los contratos de aprendizaje, el 60 % del monto de referencia, y un salario mínimo por hora diurna de G. 13.453 para el empleo a tiempo parcial [@mtess-res-507-2024, arts. 2-3]. Las resoluciones de 2025 y 2026 no han sido leídas aquí.
 
-<!-- TODO (documentaliste) Res. MTESS 677/2025, 670/2026 (texte) ; tableau replié des minima différenciés d'après l'annexe de la Res. 507/2024 (pp. 6-23, à relever) -->
+El anexo de la resolución de 2024 ocupa dieciocho páginas [@mtess-res-507-2024, anexo, pp. 6-23]. La mayoría de sus montos se sitúan apenas por encima del monto de referencia: G. 2.826.302 mensuales, un 1,0 % más, para los estibadores del comercio, las empresas yerbateras, los peones de la construcción o los conductores de ómnibus y camiones [@mtess-res-507-2024, anexo, pp. 6, 9, 12 y 13]. Los más altos son los del sector bancario, donde el sueldo mínimo de los funcionarios crece con la antigüedad, de G. 4.520.804 al ingreso a G. 5.894.855 entre los 23 y los 25 años [@mtess-res-507-2024, anexo, pp. 11-12], y los de los oficios calificados y de la prensa. El de la seguridad privada, G. 4.197.464 mensuales, rige para una jornada de hasta 12 horas diurnas, de conformidad con el artículo 205, inciso b), del Código del Trabajo, y se reduce en proporción cuando la jornada es más corta [@mtess-res-507-2024, anexo, p. 10]; equivale a 1,5 veces el monto de referencia, la razón de 12 a 8 horas. Un solo monto del cuadro siguiente queda por debajo del de referencia: el de los establecimientos ganaderos, G. 1.958.816 mensuales, el 70 % del monto de referencia [@mtess-res-507-2024, anexo, p. 12]. La resolución no explica esa diferencia, y su fundamento no está establecido aquí. El anexo fija además pagos por viaje, por embarque o por maniobra para los capitanes y prácticos de la navegación fluvial, y jornales por cuadrilla para los obreros panaderos y galleteros [@mtess-res-507-2024, anexo, pp. 8 y 13-23]. Sus jornales son los montos mensuales divididos entre 26, la regla del artículo 2 del anexo [@mtess-res-507-2024, anexo, art. 2].
+
+::: {.callout-note collapse="true" title="Cuadro: salarios mínimos diferenciados por actividad, selección, desde el 1 de julio de 2024"}
+
+| Sector | Actividad u ocupación | Mensual<br>(guaraníes) | Diario (jornal)<br>(guaraníes) | Diferencia con el monto de referencia<br>(%) | Página del anexo |
+|---|---|---:|---:|---:|---:|
+| Comercio | Estibadores | 2.826.302 | 108.704 | +1,0 | 6 |
+| Comercio | Escritorios comerciales, industriales y particulares | 2.840.402 | 109.246 | +1,5 | 6 |
+| Industria y manufactura | Vestidos e industrias textiles | 2.832.940 | 108.959 | +1,2 | 6 |
+| Industria y manufactura | Zapateros, primera categoría | 3.140.653 | 120.794 | +12,2 | 7 |
+| Industria y manufactura | Empresas yerbateras | 2.826.302 | 108.704 | +1,0 | 9 |
+| Servicios | Talleres mecánicos, oficial de 1º | 3.642.847 | 140.110 | +30,2 | 9 |
+| Servicios | Seguridad y vigilancia privada (jornada de 12 horas) | 4.197.464 | 161.441 | +50,0 | 10 |
+| Servicios | Prensa, jefe de redacción | 4.144.569 | — | +48,1 | 10 |
+| Servicios | Prensa, reportero | 3.034.359 | — | +8,4 | 10 |
+| Bancario | Funcionarios, sueldo inicial | 4.520.804 | — | +61,6 | 11 |
+| Bancario | Funcionarios, 23 a 25 años de antigüedad | 5.894.855 | — | +110,7 | 12 |
+| Bancario | Personal de servicio, sueldo inicial | 3.636.555 | — | +30,0 | 11 |
+| Construcción | Albañiles y carpinteros, oficial de 1º | 3.272.760 | 125.875 | +17,0 | 12 |
+| Construcción | Edificaciones y obras, peones | 2.826.302 | 108.704 | +1,0 | 12 |
+| Agrícola | Establecimientos agrícolas | 2.896.250 | 111.394 | +3,5 | 12 |
+| Agrícola | Establecimientos ganaderos | 1.958.816 | 75.339 | −30,0 | 12 |
+| Transporte terrestre | Conductores de ómnibus, camiones y autos | 2.826.302 | 108.703 | +1,0 | 13 |
+| Transporte terrestre | Chofer cobrador, transporte público | 3.674.194 | 141.315 | +31,3 | 13 |
+| Transporte terrestre | Cobrador y/o guarda | 2.798.309 | 107.627 | 0,0 | 13 |
+| Transporte fluvial | Timoneles | 2.798.309 | — | 0,0 | 16 |
+| Transporte fluvial | Marineros en cubierta | 2.798.309 | — | 0,0 | 17 |
+
+: Salarios mínimos de actividades especificadas y escalafonados, selección de dos o tres puestos por sector del anexo, vigentes desde el 1 de julio de 2024 (guaraníes corrientes) {#tbl-sml-diferenciados .striped}
+
+Fuente: Resolución MTESS 507/2024, anexo [@mtess-res-507-2024, anexo, pp. 6-17].
+
+Nota: monto de referencia para actividades diversas no especificadas: G. 2.798.309 mensuales [@mtess-res-507-2024, art. 1]. Las diferencias en porcentaje se calculan aquí. «—»: el anexo no fija jornal para el puesto. La selección no reproduce el anexo entero, que incluye también las tarifas de la navegación fluvial y las de las panaderías.
+
+:::
+
+<!-- TODO (documentaliste) Res. MTESS 677/2025, 670/2026 (texte). Annexe de la Res. 507/2024 relevée le 2026-12-26 (sélection : data/series/sml-diferenciados.csv) -->
 
 Según el MTESS, la competencia del ministerio en la política salarial del sector privado descansa en el artículo 40, numeral 15, de la Ley 5115/2013, modificada por la Ley 6320/2019 [@mtess_reporte_tecnico_2_2024, p. 2].
 
