@@ -764,6 +764,17 @@
       Gaceta (tipo 1220, 2022), site MTESS. Restent à trouver : décrets SML de 2014, de juillet 2017, Decreto 1909/2024 ;
       catalogue gaceta-textes.csv à étendre à 2016 (construire_catalogue --tipo decreto --anho 2016).
       App public-policy-labs/paraguay montée à openfisca-paraguay 0.5.2 (PR #1, c306e16 ; sans redéploiement, changement doc).
+- [x] (46e session, 25-12, horloge) Socle b0c3045 : guide PR #32 (ppg-core, golden/contenu.json sur sortie --optimize,
+      pages.yml régénéré : les PR sont désormais contrôlées en CI) ; sources PR #10 (opencode.json). INF-13 (roadmap) :
+      microdonnées EIGCV 2011-12 et EPHC trimestrielle déplacées vers ~/data/paraguay (SHA256, PROVENANCE.md, MANIFEST,
+      raw_data.ini) ; sources PR #11 (registre, .gitignore) ; note docs/notes/microdonnees-microsimulation.md (guide PR #33).
+      Écart à la consigne : ephc-annuelle/doc (publications INE, lues par releve_pauvrete/inegalites) laissé au corpus.
+- [ ] (46e session) RESTE INF-13 : EPHC annuelle « factor revisión 2025 » (REG01/REG02/INGREFAM + dictionnaires) ;
+      dictionnaire des E01 (lectures probables seulement : E01KDE pension universelle, E01IDE Tekoporã ?, E01HDE retraite) ;
+      brut/net des salaires ; fichier Agregado de l'EIGCV (IVA par produit). ppg-doctor --data : 2 échecs ceq-tunisie
+      (form sur nature non sources), hors chantier.
+- [ ] (46e session) Réseau 25-12 : xlsx DNIT par r.jina.ai → 000 ; dnit.gov.py et contraloria.gov.py 000 ; Wayback sans
+      capture de la Res. MTESS 196/2022. Inchangé.
 - [ ] (45e session) RESTE autonomes, essais du 26-12 : IRP 2023-2025 — la page DNIT « Estadísticas » (r.jina.ai, format html)
       donne les xlsx annuels « Recaudación por Impuesto - Departamento - Distrito - Actividad Económica » 2016-2025
       (/documents/20123/3872761/5.+Recaudaci%C3%B3n_Por_Impuesto_..._<année>.xlsx/<uuid>, liste dans la session) : r.jina.ai
