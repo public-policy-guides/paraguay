@@ -52,19 +52,19 @@ Esta sección describe cómo se fija cada año el monto del salario mínimo de r
 
 {{< include _gen/sml-calcul-tableau-valeurs.md >}}
 
-El cuadro enumera solo los montos leídos en un documento oficial: el registro del ministerio de 2017 a 2022 y los decretos de 2025 y 2026. Faltan en él las líneas de noviembre de 2016, julio de 2023 y julio de 2024: la primera porque su fecha de vigencia no está establecida, las otras dos porque el monto que fijan no ha sido leído en el decreto; la serie decreto por decreto de @sec-sml-longue-periode las completa donde un documento oficial lo permite.
+El cuadro enumera solo los montos leídos en un documento oficial: el registro del ministerio de 2017 a 2022, los decretos de 2023, 2025 y 2026 y, para 2024, la resolución del MTESS que reglamenta el decreto de ese año, ya que el decreto mismo no está identificado en la Gaceta Oficial [@mtess-res-507-2024, art. 1]. Falta la línea de noviembre de 2016, cuya fecha de vigencia no está establecida; la serie decreto por decreto de @sec-sml-longue-periode da su monto.
 
-<!-- TODO (rédacteur) 2023 et 2024 entrent au tableau quand le montant est lu dans le décret (2023 : RT n° 2 seul ; 2024 : relais seuls) ; la date d'effet de nov. 2016 (rétroactive) est à fixer d'après le décret -->
+<!-- TODO (rédacteur) la date d'effet de nov. 2016 (rétroactive) est à fixer d'après le décret ; 2024 lu dans la Res. MTESS 507/2024 (lot P), le Decreto 1909/2024 restant introuvable à la Gaceta -->
 
 El monto se fija en cinco pasos.
 
 1. **El criterio de precios.** El reajuste se considera «sobre la base de la variación interanual del Índice de Precios al Consumidor (IPC) y su impacto en la economía nacional, al mes de junio de cada año» [@ley5764_2016, art. 1 (nuevo art. 255, párr. 1)]. El criterio tiene dos partes: la variación de los precios al consumidor en los doce meses hasta junio, y su impacto en la economía nacional.
 2. **La propuesta.** El CONASAM propone el reajuste; la autoridad laboral eleva la propuesta al Poder Ejecutivo antes del 30 de junio de cada año [@ley5764_2016, art. 1 (nuevo art. 255, párrs. 1-2)].
 3. **El decreto.** El Poder Ejecutivo fija los nuevos montos por decreto. La ley no da fecha de vigencia; el decreto sí. El decreto de 2025 fija G. 2.899.048 mensuales y G. 111.502 diarios desde el 1 de julio de 2025, el de 2026 G. 3.044.000 y G. 117.077 desde el 1 de julio de 2026 [@decreto4122_2025, art. 2; @decreto6225_2026, art. 2].
-4. **La resolución ministerial.** Una resolución del MTESS reglamenta luego el decreto y fija los salarios mínimos diferenciados por actividad [@mtess_reporte_tecnico_2_2024, p. 2] (@sec-sml-diferenciados).
+4. **La resolución ministerial.** Una resolución del MTESS reglamenta luego el decreto y fija los salarios mínimos diferenciados por actividad [@mtess_reporte_tecnico_2_2024, p. 2] (@sec-sml-diferenciados). La resolución de 2024, la única leída aquí, reproduce el monto mensual y el jornal fijados por el decreto, deriva de ellos los demás — el jornal del trabajador a jornal es el monto mensual dividido entre 26, la jornada nocturna suma el recargo del 30 % del Código del Trabajo — y fija en un anexo los salarios mínimos de las actividades especificadas y de los escalafonados [@mtess-res-507-2024, arts. 1 y 5-6].
 5. **La reunión extraordinaria.** Fuera de este calendario, el CONASAM puede reunirse cuando se produce una «profunda alteración de las condiciones macroeconómicas y financieras» o «elevadas tasas de inflación» [@ley5764_2016, art. 1 (nuevo art. 255, párr. 3)].
 
-<!-- TODO (documentaliste) Res. MTESS 507/2024 (« REGLAMENTAR el Decreto N° 1909… », V-relais) et Res. 677/2025, 670/2026 : texte complet, pour citer l'étape 4 sur pièce -->
+<!-- Res. MTESS 507/2024 lue (copie relais ARP, PDF signé ; lot P). TODO (documentaliste) Res. MTESS 677/2025 et 670/2026 (texte) -->
 
 ::: {.callout-note title="El reajuste anual en símbolos"}
 Sea $S_t$ el salario mínimo mensual fijado por el decreto del año $t$ y $r_t$ la tasa de reajuste que aplica ese decreto. Entonces
@@ -111,7 +111,7 @@ Dos rasgos completan el cuadro:
 
 Esta sección presenta la única reforma que cambió la regla del salario mínimo, la ley de [2016](#r-sml-2016), y luego los decretos anuales que la han aplicado. La ley convirtió la revisión del salario mínimo en un ejercicio anual vinculado a los precios de junio y confió la propuesta al CONASAM; fue promulgada el [28 de noviembre de 2016]{.insecable} y publicada al día siguiente [@ley5764_2016]. Desde entonces, un decreto ha reajustado el monto casi todos los años, con tasas que van del 3,5 % al 11,4 % [@mtess_sml_evolucion_2023, p. 3].
 
-Entre 2016 y 2026 se sucedieron los decretos: el Decreto 9088 para [2018](#r-sml-2018), el 2046 para [2019](#r-sml-2019), el 5561 —cuyo artículo 1, que había fijado G. 2.286.324, fue reescrito por el Decreto 5562 de la misma Gaceta— para [2021](#r-sml-2021), el 7270 para [2022](#r-sml-2022), el 9584 para [2023](#r-sml-2023), el 4122 para [2025](#r-sml-2025) y el 6225 para [2026](#r-sml-2026) [@decreto9088_2018; @decreto2046_2019; @decreto5561_2021; @decreto7270_2022; @decreto9584_2023; @decreto4122_2025; @decreto6225_2026]. Los artículos de todos ellos han sido leídos en la Gaceta Oficial [@decreto9088_2018, art. 1; @decreto2046_2019, art. 1; @decreto5561_2021, art. 1; @decreto7270_2022, art. 1; @decreto9584_2023, arts. 1-2; @decreto4122_2025, art. 2; @decreto6225_2026, art. 2]. El decreto de [2024](#r-sml-2024), del 17 de junio de 2024, no está identificado en la Gaceta Oficial. El registro siguiente da, texto por texto, lo que cambia cada decreto y en qué medida su contenido está establecido.
+Entre 2016 y 2026 se sucedieron los decretos: el Decreto 9088 para [2018](#r-sml-2018), el 2046 para [2019](#r-sml-2019), el 5561 —cuyo artículo 1, que había fijado G. 2.286.324, fue reescrito por el Decreto 5562 de la misma Gaceta— para [2021](#r-sml-2021), el 7270 para [2022](#r-sml-2022), el 9584 para [2023](#r-sml-2023), el 4122 para [2025](#r-sml-2025) y el 6225 para [2026](#r-sml-2026) [@decreto9088_2018; @decreto2046_2019; @decreto5561_2021; @decreto7270_2022; @decreto9584_2023; @decreto4122_2025; @decreto6225_2026]. Los artículos de todos ellos han sido leídos en la Gaceta Oficial [@decreto9088_2018, art. 1; @decreto2046_2019, art. 1; @decreto5561_2021, art. 1; @decreto7270_2022, art. 1; @decreto9584_2023, arts. 1-2; @decreto4122_2025, art. 2; @decreto6225_2026, art. 2]. El decreto de [2024](#r-sml-2024), el Decreto 1909 del 17 de junio de 2024, no está identificado en la Gaceta Oficial; su contenido — un reajuste del 4,4 % desde el 1 de julio de 2024, a G. 2.798.309 mensuales y G. 107.627 diarios — se conoce por la resolución del MTESS que lo reglamenta [@mtess-res-507-2024, art. 1]. El registro siguiente da, texto por texto, lo que cambia cada decreto y en qué medida su contenido está establecido.
 
 <!-- RECHERCHE TRAV-SML-DECRETS : décrets de 2014, 2016, 2017 et Decreto 1909/2024 (voir docs/notes/marche_travail-note.md § 6, fiche TRAV-SML-DECRETS ; docs/notes/recherches.md) -->
 
@@ -196,9 +196,9 @@ La ley de [2019](#r-dom-2019) es una ruptura propia, distinta de la reforma de 2
 
 La regla general de reajuste, presentada en @sec-sml-reformes, se aplica también a estos salarios mínimos; esta sección describe lo que los distingue.
 
-Junto al monto de referencia para *actividades diversas no especificadas*, el Paraguay tiene más de noventa salarios mínimos fijados para actividades, ocupaciones y formas de trabajo particulares: aprendices, trabajo a tiempo parcial, trabajo doméstico, trabajo agrícola, ganadero y yerbatero, la prensa, las panaderías, el transporte y la hotelería, entre otros, así como los salarios mínimos de los trabajadores clasificados en un escalafón, los [*escalafonados*](#g-escalafonado) [@mtess_reporte_tecnico_2_2024, p. 2]. Un salario mínimo diferenciado es un piso propio de una actividad o categoría de trabajador. Todos se reajustan cada año según la misma inflación de junio que el salario mínimo de referencia [@mtess_reporte_tecnico_2_2024, p. 2]. El MTESS los fija mediante una resolución que reglamenta el decreto anual; la lista vigente, con sus montos, figura en esas resoluciones, que no han sido leídas aquí.
+Junto al monto de referencia para *actividades diversas no especificadas*, el Paraguay tiene más de noventa salarios mínimos fijados para actividades, ocupaciones y formas de trabajo particulares: aprendices, trabajo a tiempo parcial, trabajo doméstico, trabajo agrícola, ganadero y yerbatero, la prensa, las panaderías, el transporte y la hotelería, entre otros, así como los salarios mínimos de los trabajadores clasificados en un escalafón, los [*escalafonados*](#g-escalafonado) [@mtess_reporte_tecnico_2_2024, p. 2]. Un salario mínimo diferenciado es un piso propio de una actividad o categoría de trabajador. Todos se reajustan cada año según la misma inflación de junio que el salario mínimo de referencia [@mtess_reporte_tecnico_2_2024, p. 2]. El MTESS los fija mediante una resolución que reglamenta el decreto anual. La resolución de 2024, leída aquí, los fija desde el 1 de julio de 2024 en un anexo que abarca las actividades especificadas y las profesiones escalafonadas; toda actividad sin salario mínimo propio en ese anexo queda en el monto de referencia [@mtess-res-507-2024, arts. 5-6]. La misma resolución fija G. 1.678.986 mensuales para los aprendices del aprendizaje dual y de los contratos de aprendizaje, el 60 % del monto de referencia, y un salario mínimo por hora diurna de G. 13.453 para el empleo a tiempo parcial [@mtess-res-507-2024, arts. 2-3]. Las resoluciones de 2025 y 2026 no han sido leídas aquí.
 
-<!-- TODO (documentaliste) Res. MTESS 507/2024, 677/2025, 670/2026 (texte complet ; tableau des minima différenciés) ; tableau replié de la liste quand une résolution est lue -->
+<!-- TODO (documentaliste) Res. MTESS 677/2025, 670/2026 (texte) ; tableau replié des minima différenciés d'après l'annexe de la Res. 507/2024 (pp. 6-23, à relever) -->
 
 Según el MTESS, la competencia del ministerio en la política salarial del sector privado descansa en el artículo 40, numeral 15, de la Ley 5115/2013, modificada por la Ley 6320/2019 [@mtess_reporte_tecnico_2_2024, p. 2].
 
@@ -235,13 +235,13 @@ Esta sección sigue el salario mínimo en el tiempo en dos familias de cifras, m
 | Julio de 2021 | 2.289.324 | 88.051 | 4,4 | Registro del MTESS [@mtess_sml_historial_oficio]; [@decreto5561_2021, art. 1, rectificado por el Decreto 5562/2021] |
 | Julio de 2022 | 2.550.307 | 98.089 | 11,4 | Registro del MTESS [@mtess_sml_historial_oficio]; [@decreto7270_2022, art. 1] |
 | Julio de 2023 | 2.680.373 | 103.091 | 5,1 | [@decreto9584_2023, arts. 1-2] |
-| Julio de 2024 | — | — | — | no establecido a partir de un texto oficial |
-| [1 de julio de 2025]{.insecable} | 2.899.048 | 111.502 | — | [@decreto4122_2025, art. 2] |
+| Julio de 2024 | 2.798.309 | 107.627 | 4,4 | Decreto 1909/2024, reproducido por el MTESS [@mtess-res-507-2024, art. 1] |
+| [1 de julio de 2025]{.insecable} | 2.899.048 | 111.502 | 3,6 | [@decreto4122_2025, art. 2] |
 | [1 de julio de 2026]{.insecable} | 3.044.000 | 117.077 | 5,0 | [@decreto6225_2026, art. 2] |
 
 : Salario mínimo legal para «actividades diversas no especificadas», sector privado, noviembre de 2016 - julio de 2026 (guaraníes, precios corrientes) {#tbl-sml-serie .striped}
 
-Nota de lectura: montos en guaraníes corrientes. Las tasas de variación de 2016 a 2023 son las publicadas por el MTESS [@mtess_sml_evolucion_2023, p. 3]; la de 2026 se calcula a partir de los montos de los decretos de 2025 y 2026. No se registra ningún cambio entre julio de 2019 y julio de 2021. El monto de julio de 2024 y la tasa de 2025, que depende de él, no se muestran, al no estar identificado el decreto de 2024 en la Gaceta Oficial.
+Nota de lectura: montos en guaraníes corrientes. Las tasas de variación de 2016 a 2023 son las publicadas por el MTESS [@mtess_sml_evolucion_2023, p. 3]; la de 2024 la enuncia la resolución que reglamenta el decreto [@mtess-res-507-2024, art. 1]; las de 2025 y 2026 se calculan a partir de los montos de dos líneas sucesivas. No se registra ningún cambio entre julio de 2019 y julio de 2021.
 
 {{< include _gen/sml-nominal.md >}}
 

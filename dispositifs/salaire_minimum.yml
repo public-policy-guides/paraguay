@@ -16,8 +16,8 @@
 # d'origine de la Ley 5407/2015 (le chapitre IPS publie 60 % : divergence, voir backlog) ;
 # règle jornal = mensuel / 26 (article non relevé). Paramètres : seuls les montants V (Oficio
 # MTESS, nov. 2016 → juil. 2022, sans la ligne de nov. 2016 faute de jour d'effet ; Decretos
-# 4122/2025 et 6225/2026 ; Decreto 9584/2023 lu sur la Gaceta, 2026-12-26). 2024 : montant V-relais,
-# hors paramètres.
+# 4122/2025 et 6225/2026 ; Decreto 9584/2023 lu sur la Gaceta, 2026-12-26). 2024 : montants lus dans la
+# Res. MTESS 507/2024 (art. 1), qui reglamenta le Decreto 1909/2024 (texte de la Gaceta non identifié).
 # Traductions es : saisies avec le plan es (docs/notes/marche_travail-salaire_minimum-es-plan.yml).
 
 langue_origine: en  # champs saisis en anglais (socle gen-es) ; es par traductions
@@ -232,23 +232,28 @@ etapes:
   - periode: "2024"
     id: sml-2024
     nature: >
-      Annual adjustment from July 2024 by a decree of 17 June 2024 (N° 1909), known from the
-      MTESS and the press only; its Gazette text is not identified.
+      Adjustment of 4.4 % to G. 2,798,309 a month and G. 107,627 a day, in force from 1 July 2024,
+      by Decreto 1909 of 17 June 2024, as restated by the resolution of the MTESS that regulates it.
     date_effet: "2024-07-01"
     portee: ajustement
-    statut: annonce
+    statut: verifie
     regime: general
     traductions:
       es:
         periode: "2024"
         nature: >-
-          Reajuste anual desde julio de 2024 por un decreto del 17 de junio de 2024 (N° 1909),
-          conocido solo por el MTESS y la prensa; su texto en la Gaceta no está identificado.
+          Reajuste del 4,4 % a G. 2.798.309 mensuales y G. 107.627 diarios, vigente desde el 1 de
+          julio de 2024, por el Decreto 1909 del 17 de junio de 2024, según lo reproduce la
+          resolución del MTESS que lo reglamenta.
     textes:
       - titre: Decreto N° 1909/2024 (sueldos y jornales mínimos del sector privado)
         article: Gazette text not identified
         traductions: {es: {article: "texto de la Gaceta no identificado"}}
-        lecture: "V-relais (Última Hora 17-06-2024 ; MTESS ?p=6537) ; absent du catalogue Gaceta"
+        lecture: "contenu (taux, montants, vigueur) lu dans les considerandos et l'art. 1 de la Res. MTESS 507/2024 ; absent des sommaires de la Gaceta"
+      - titre: Resolución MTESS N° 507/2024 que reglamenta el Decreto N° 1909/2024
+        article: art. 1
+        cle: mtess-res-507-2024
+        lecture: "PDF signé (copie relais ARP), lu le 2026-12-26"
 
   - periode: "2025"
     id: sml-2025
@@ -367,6 +372,7 @@ parametres:
       "2021-07-01": 2289324
       "2022-07-01": 2550307
       "2023-07-01": 2680373
+      "2024-07-01": 2798309
       "2025-07-01": 2899048
       "2026-07-01": 3044000
     etapes:
@@ -376,6 +382,7 @@ parametres:
       "2021-07-01": sml-2021#1
       "2022-07-01": sml-2022
       "2023-07-01": sml-2023
+      "2024-07-01": sml-2024
       "2025-07-01": sml-2025
       "2026-07-01": sml-2026
 
@@ -392,6 +399,7 @@ parametres:
       "2021-07-01": 88051
       "2022-07-01": 98089
       "2023-07-01": 103091
+      "2024-07-01": 107627
       "2025-07-01": 111502
       "2026-07-01": 117077
     etapes:
@@ -401,5 +409,6 @@ parametres:
       "2021-07-01": sml-2021#1
       "2022-07-01": sml-2022
       "2023-07-01": sml-2023
+      "2024-07-01": sml-2024
       "2025-07-01": sml-2025
       "2026-07-01": sml-2026

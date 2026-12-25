@@ -12,6 +12,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Decreto N° 7270/2022 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado, art. 1 [@decreto7270_2022]
 - Decreto N° 9584/2023 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado, arts. 1-2 [@decreto9584_2023]
 - Decreto N° 1909/2024 (sueldos y jornales mínimos del sector privado), Gazette text not identified
+- Resolución MTESS N° 507/2024 que reglamenta el Decreto N° 1909/2024, art. 1 [@mtess-res-507-2024]
 - Decreto N° 4122/2025 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado, art. 2 [@decreto4122_2025]
 - Decreto N° 6225/2026 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado, art. 2 [@decreto6225_2026]
 - Ley N° 5407/2015 del trabajo doméstico, art. 10 (original wording not established) [@ley5407_2015]

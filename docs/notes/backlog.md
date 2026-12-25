@@ -716,7 +716,22 @@
       À VÉRIFIER : dispositif irp, entrée 2022 (7047) date_effet 2022-05-10 = signature ; sans clause de vigueur, la
       publication est du 12-05-2022 (règle à appliquer comme pour les lois). Salaire minimum : 2023 (Decreto 9584 lu,
       G 2 680 373) peut entrer au tableau et aux paramètres (TODO rédacteur/données, l. 142).
-- [ ] (41e session, suite) Lot P (documentaliste, docs/notes/recherches-lot-p.md ; IPS + MTESS par r.jina.ai ; copies
+- [ ] (42e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) Lot P INTÉGRÉ. FAIT : registre des sources
+      (sources-paraguay 1714f56 : entrée IPS complétée + « MTESS — normativa », Res. 507/2024) ; guide PR #19 (_ips en + es) :
+      compilation IPS → taux d'avant 1992 (charte 5/10/1,5, date 1950 ou 1965 non tranchée ; Ley 427/1973 : 6/12 + 2,5 % groupé
+      dans l'art. 17 b) + État 1,5 ; avec Ley 430/1973 3/2 → 9/14), plancher de l'art. 20 (SML ; retenue ≤ 6 % du salaire,
+      texte de 1973 non réécrit en 1992), aguinaldo exclu (art. 76 a)) ; tabla 2026 ; cotisants et cotisations (Anuarios),
+      figures fig-ipsa-cotizantes et fig-ipsa-recettes (séries ips_anuario.* dans data/series/securite-sociale.csv) ;
+      volontaires déc. 2025 ; 2,5 % : groupé en 1973, absent de l'art. 17 en 1992 (corrige « aucune loi avant 2024 »).
+      PR #20 : SML 2024 (Res. MTESS 507/2024 : 2 798 309 / 107 627, 4,4 %, 1-07-2024 ; jornal = mensuel/26 ; nuit +30 % ;
+      apprentis 1 678 986 ; temps partiel 13 453/h) au tableau, aux paramètres, à la série et à la figure (lacune 2024 levée) ;
+      retraites/_ips : dépense de l'Actividad 3 (2016-2025) et 112 637 bénéfices (déc. 2025).
+      RESTE : dispositifs ips (registres _gen) à compléter des étapes 1973 (Ley 427 : taux, 2,5 %) et 1965 (Ley 1085) — choix
+      de l'architecte (le registre ouvre en 1992) ; Ley 444/1967 et DL 103/1956 (composition du 1,5 %) ; annexe de la Res.
+      507/2024 (minima différenciés, pp. 6-23) → tableau replié de sec-sml-diferenciados ; Res. 677/2025 et 670/2026 ;
+      concordance cotisants IPS/MTESS et bénéfices 112 637 / pensions 90 280 ; baisse 2021 du poste 5.1.2 ; 5.1.2 de 2016
+      (Anuarios 2018-2022) ; Fondo de Reserva (Anuario 2025 p. 139).
+- [x] (41e session, suite) Lot P (documentaliste — INTÉGRÉ en 42e session, voir ci-dessus, docs/notes/recherches-lot-p.md ; IPS + MTESS par r.jina.ai ; copies
       sources-paraguay/corpus/ips + PROVENANCE, NON INSCRITES au registre) — À INTÉGRER dans cotisations_sociales/_ips en + es
       après contrôle sur les copies : tabla de aportes 2026 (c=372, 4 images : 9 % + 16,5 % = 25,5 % ; plancher SML
       G 3 044 000 ; pas de plafond vu ; volontaires 13 %, continuité 12,5 %, micro-entrepreneur 23 % ; aguinaldo exclu DL

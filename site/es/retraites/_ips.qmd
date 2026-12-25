@@ -53,9 +53,11 @@ Cuatro puntos resumen las jubilaciones del IPS al 1 de enero de 2026.
 - **Un piso de un tercio del salario mínimo.** Desde 2011, ninguna jubilación del IPS puede ser
   inferior al 33 % del salario mínimo legal, actualizado cada año según los precios al consumidor
   [@ley4426_2011, art. 1].
-- **90.280 jubilaciones y pensiones, el gasto aún no medido.** En diciembre de 2024, el IPS pagaba
-  90.280 jubilaciones y pensiones, 64.845 de ellas por vejez, con un beneficio promedio de G 4.453.446
-  mensuales [@mtess_bess_2025, pp. 13 y 124]; el monto que la caja paga cada año no se establece aquí
+- **90.280 jubilaciones y pensiones; 5.482 miles de millones de PYG obligados en 2025.** En diciembre
+  de 2024, el IPS pagaba 90.280 jubilaciones y pensiones, 64.845 de ellas por vejez, con un beneficio
+  promedio de G 4.453.446 mensuales [@mtess_bess_2025, pp. 13 y 124]. Su propio anuario registra 5.482
+  miles de millones de PYG obligados en 2025 en su actividad presupuestaria para jubilados, frente a
+  2.288 miles de millones en 2016, en guaraníes corrientes [@ips-anuario-estadistico-2025, p. 138]
   (@sec-ipsj-rendement).
 
 El capítulo presenta primero el régimen unificado de 1992 (@sec-ipsj-mise-en-place), explica luego
@@ -378,13 +380,22 @@ No se identifica aquí ninguna modificación de la Ley 4426/2011: el piso ha con
 
 ## Gasto {#sec-ipsj-rendement}
 
-Lo que cuestan cada año las jubilaciones del IPS, y el equilibrio entre los aportes que ingresan a
-la caja común de jubilaciones y las jubilaciones que de ella se pagan, no se establecen aquí: ninguna
-serie de gasto en jubilaciones del IPS se presenta en esta edición. El número de jubilados y
-pensionados —90.280 en diciembre de 2024, frente a 61.962 en 2020— figura en la presentación del
+El anuario estadístico del IPS da el gasto presupuestario de su actividad «Gestión para jubilados y
+pensionados»: 2.288 miles de millones de PYG obligados en 2016 y 5.482 miles de millones en 2025, en
+guaraníes corrientes [@ips-anuario-estadistico-2025, p. 138]. La serie se presenta, junto a los
+aportes, en el volumen sobre los aportes sociales ([Aportes al IPS: recaudación](../cotisations_sociales/_ips.html#sec-ipsa-rendement)).
+En diciembre de 2025, el IPS contaba 112.637 beneficios de jubilación y pensión, por un monto mensual
+de 434,5 miles de millones de PYG [@ips-anuario-estadistico-2025, pp. 28-30]. Ese recuento es propio
+del instituto; no se empalma con el número de jubilados y pensionados que publica el Ministerio de
+Trabajo —90.280 en diciembre de 2024, frente a 61.962 en 2020—, que figura en la presentación del
 volumen (@fig-retraites-effectifs) [@mtess_bess_2025, p. 122].
 
-<!-- TODO (documentaliste) états financiers IPS (fonds commun de jubilaciones : cotisations, prestations, réserves), étude actuarielle si publiée → séries py-ips-jubilaciones-gasto, py-ips-jubilados ; monnaie constante ; bloc serie (fig-ipsj-gasto, réforme 2024 marquée) -->
+El equilibrio de la caja común de jubilaciones —los aportes que ingresan a ella frente a las
+jubilaciones que de ella se pagan— no se establece aquí: el anuario no desglosa los aportes por fondo
+en sus cuentas. Solo da el destino de la recaudación de 2024, del que el 44,26 % fue al Fondo de
+Jubilaciones [@ips-anuario-estadistico-2024, p. 27].
+
+<!-- Lot P (recherches-lot-p.md, § 2) : dépense de l'Actividad 3 (série ips_anuario.gasto_jubilados, figure au chapitre cotisations IPS). TODO (documentaliste) états financiers IPS (fonds commun : cotisations, prestations, réserves ; Fondo de Reserva p. 139 de l'Anuario 2025 à relire), étude actuarielle ; concordance 112 637 bénéfices (IPS) / 90 280 pensions (MTESS) -->
 
 ## Base legislativa {.unnumbered}
 

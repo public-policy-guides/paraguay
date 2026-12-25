@@ -52,19 +52,19 @@ This section describes how the amount of the reference minimum wage, that of the
 
 {{< include _gen/sml-calcul-tableau-valeurs.md >}}
 
-The table lists only the amounts read in an official document: the ministry's record for 2017 to 2022 and the decrees of 2025 and 2026. The lines of November 2016, July 2023 and July 2024 are missing from it, the first because its date of effect is not established, the other two because the amount they fix has not been read in the decree; the decree-by-decree series in @sec-sml-longue-periode completes them where an official document allows.
+The table lists only the amounts read in an official document: the ministry's record for 2017 to 2022, the decrees of 2023, 2025 and 2026, and, for 2024, the resolution of the MTESS that regulates the decree of that year, the decree itself not being identified in the Official Gazette [@mtess-res-507-2024, art. 1]. The line of November 2016 is missing, its date of effect not being established; the decree-by-decree series in @sec-sml-longue-periode gives its amount.
 
-<!-- TODO (rédacteur) 2023 et 2024 entrent au tableau quand le montant est lu dans le décret (2023 : RT n° 2 seul ; 2024 : relais seuls) ; la date d'effet de nov. 2016 (rétroactive) est à fixer d'après le décret -->
+<!-- TODO (rédacteur) la date d'effet de nov. 2016 (rétroactive) est à fixer d'après le décret ; 2024 lu dans la Res. MTESS 507/2024 (lot P), le Decreto 1909/2024 restant introuvable à la Gaceta -->
 
 The amount is fixed in five steps.
 
 1. **The price criterion.** The adjustment is considered "sobre la base de la variación interanual del Índice de Precios al Consumidor (IPC) y su impacto en la economía nacional, al mes de junio de cada año" [@ley5764_2016, art. 1 (new art. 255, para. 1)]. The criterion has two parts: the change in consumer prices over the twelve months to June, and its impact on the national economy.
 2. **The proposal.** CONASAM, the national minimum-wage council, proposes the adjustment; the labour authority submits the proposal to the Executive before 30 June of each year [@ley5764_2016, art. 1 (new art. 255, paras. 1-2)].
 3. **The decree.** The Executive fixes the new amounts by decree. The law gives no date of effect; the decree does. The decree of 2025 sets G. 2,899,048 a month and G. 111,502 a day from 1 July 2025, that of 2026 G. 3,044,000 and G. 117,077 from 1 July 2026 [@decreto4122_2025, art. 2; @decreto6225_2026, art. 2].
-4. **The ministerial resolution.** A resolution of the MTESS then regulates the decree and fixes the differentiated minimum wages by activity [@mtess_reporte_tecnico_2_2024, p. 2] (@sec-sml-diferenciados).
+4. **The ministerial resolution.** A resolution of the MTESS then regulates the decree and fixes the differentiated minimum wages by activity [@mtess_reporte_tecnico_2_2024, p. 2] (@sec-sml-diferenciados). The resolution of 2024, the only one read here, restates the monthly amount and the daily wage set by the decree, derives the others from them — the daily wage of a worker paid by the day is the monthly amount divided by 26, the night rate adds the 30 % surcharge of the Labour Code — and fixes in an annex the minimum wages of the specified activities and of the *escalafonados* [@mtess-res-507-2024, arts. 1 and 5-6].
 5. **The extraordinary meeting.** Outside this calendar, CONASAM may meet when there is a "profunda alteración de las condiciones macroeconómicas y financieras" or "elevadas tasas de inflación" [@ley5764_2016, art. 1 (new art. 255, para. 3)].
 
-<!-- TODO (documentaliste) Res. MTESS 507/2024 (« REGLAMENTAR el Decreto N° 1909… », V-relais) et Res. 677/2025, 670/2026 : texte complet, pour citer l'étape 4 sur pièce -->
+<!-- Res. MTESS 507/2024 lue (copie relais ARP, PDF signé ; lot P). TODO (documentaliste) Res. MTESS 677/2025 et 670/2026 (texte) -->
 
 ::: {.callout-note title="The yearly adjustment in symbols"}
 Let $S_t$ be the monthly minimum wage set by the decree of year $t$ and $r_t$ the rate of adjustment that this decree applies. Then
@@ -111,7 +111,7 @@ Two features complete the picture:
 
 This section presents the one reform that changed the rule of the minimum wage, the law of [2016](#r-sml-2016), and then the yearly decrees that have applied it. The law turned the revision of the minimum wage into a yearly exercise tied to June prices and entrusted the proposal to CONASAM; it was promulgated on [28 November 2016]{.insecable} and published the next day [@ley5764_2016]. Since then, a decree has adjusted the amount almost every year, by rates ranging from 3.5 % to 11.4 % [@mtess_sml_evolucion_2023, p. 3].
 
-Between 2016 and 2026, one decree followed another: Decreto 9088 for [2018](#r-sml-2018), 2046 for [2019](#r-sml-2019), 5561 — whose article 1, which had fixed G. 2,286,324, Decreto 5562 of the same day's Gazette rewrote — for [2021](#r-sml-2021), 7270 for [2022](#r-sml-2022), 9584 for [2023](#r-sml-2023), 4122 for [2025](#r-sml-2025) and 6225 for [2026](#r-sml-2026) [@decreto9088_2018; @decreto2046_2019; @decreto5561_2021; @decreto7270_2022; @decreto9584_2023; @decreto4122_2025; @decreto6225_2026]. The articles of all of them have been read in the Official Gazette [@decreto9088_2018, art. 1; @decreto2046_2019, art. 1; @decreto5561_2021, art. 1; @decreto7270_2022, art. 1; @decreto9584_2023, arts. 1-2; @decreto4122_2025, art. 2; @decreto6225_2026, art. 2]. The decree of [2024](#r-sml-2024), dated 17 June 2024, is not identified in the Official Gazette. The register below gives, text by text, what each decree changes and how far its content is established.
+Between 2016 and 2026, one decree followed another: Decreto 9088 for [2018](#r-sml-2018), 2046 for [2019](#r-sml-2019), 5561 — whose article 1, which had fixed G. 2,286,324, Decreto 5562 of the same day's Gazette rewrote — for [2021](#r-sml-2021), 7270 for [2022](#r-sml-2022), 9584 for [2023](#r-sml-2023), 4122 for [2025](#r-sml-2025) and 6225 for [2026](#r-sml-2026) [@decreto9088_2018; @decreto2046_2019; @decreto5561_2021; @decreto7270_2022; @decreto9584_2023; @decreto4122_2025; @decreto6225_2026]. The articles of all of them have been read in the Official Gazette [@decreto9088_2018, art. 1; @decreto2046_2019, art. 1; @decreto5561_2021, art. 1; @decreto7270_2022, art. 1; @decreto9584_2023, arts. 1-2; @decreto4122_2025, art. 2; @decreto6225_2026, art. 2]. The decree of [2024](#r-sml-2024), Decreto 1909 of 17 June 2024, is not identified in the Official Gazette; its content — an adjustment of 4.4 % from 1 July 2024, to G. 2,798,309 a month and G. 107,627 a day — is known from the resolution of the MTESS that regulates it [@mtess-res-507-2024, art. 1]. The register below gives, text by text, what each decree changes and how far its content is established.
 
 <!-- RECHERCHE TRAV-SML-DECRETS : décrets de 2014, 2016, 2017 et Decreto 1909/2024 (voir docs/notes/marche_travail-note.md § 6, fiche TRAV-SML-DECRETS ; docs/notes/recherches.md) -->
 
@@ -196,9 +196,9 @@ The law of [2019](#r-dom-2019) is a break of its own, distinct from the reform o
 
 The general rule of adjustment, presented in @sec-sml-reformes, applies to these minimum wages as well; this section describes what distinguishes them.
 
-Beside the reference amount for *actividades diversas no especificadas*, Paraguay has more than ninety minimum wages set for particular activities, occupations and forms of work: apprentices, part-time work, domestic work, agricultural, livestock (*ganadero*) and yerba-mate (*yerbatero*) work, the press, bakeries, transport and hotels, among others, as well as the minimum wages of workers classified in a pay scale, the [*escalafonados*](#g-escalafonado) [@mtess_reporte_tecnico_2_2024, p. 2]. A differentiated minimum wage is a floor proper to one activity or category of worker. All of them are adjusted each year on the same June inflation as the reference minimum wage [@mtess_reporte_tecnico_2_2024, p. 2]. The MTESS fixes them by a resolution that regulates the yearly decree; the list in force, with its amounts, is in these resolutions, which have not been read here.
+Beside the reference amount for *actividades diversas no especificadas*, Paraguay has more than ninety minimum wages set for particular activities, occupations and forms of work: apprentices, part-time work, domestic work, agricultural, livestock (*ganadero*) and yerba-mate (*yerbatero*) work, the press, bakeries, transport and hotels, among others, as well as the minimum wages of workers classified in a pay scale, the [*escalafonados*](#g-escalafonado) [@mtess_reporte_tecnico_2_2024, p. 2]. A differentiated minimum wage is a floor proper to one activity or category of worker. All of them are adjusted each year on the same June inflation as the reference minimum wage [@mtess_reporte_tecnico_2_2024, p. 2]. The MTESS fixes them by a resolution that regulates the yearly decree. The resolution of 2024, read here, sets them from 1 July 2024 in an annex covering the specified activities and the professions in a pay scale; any activity without a minimum of its own in that annex falls under the reference amount [@mtess-res-507-2024, arts. 5-6]. The same resolution sets G. 1,678,986 a month for apprentices under the dual-training and apprenticeship contracts, 60 % of the reference amount, and an hourly minimum of G. 13,453 by day for part-time work [@mtess-res-507-2024, arts. 2-3]. The resolutions of 2025 and 2026 have not been read here.
 
-<!-- TODO (documentaliste) Res. MTESS 507/2024, 677/2025, 670/2026 (texte complet ; tableau des minima différenciés) ; tableau replié de la liste quand une résolution est lue -->
+<!-- TODO (documentaliste) Res. MTESS 677/2025, 670/2026 (texte) ; tableau replié des minima différenciés d'après l'annexe de la Res. 507/2024 (pp. 6-23, à relever) -->
 
 According to the MTESS, the ministry's competence in the wage policy of the private sector rests on article 40, item 15, of Ley 5115/2013, as amended by Ley 6320/2019 [@mtess_reporte_tecnico_2_2024, p. 2].
 
@@ -235,13 +235,13 @@ This section follows the minimum wage over time in two families of figures, kept
 | July 2021 | 2,289,324 | 88,051 | 4.4 | MTESS record [@mtess_sml_historial_oficio]; [@decreto5561_2021, art. 1, as rectified by Decreto 5562/2021] |
 | July 2022 | 2,550,307 | 98,089 | 11.4 | MTESS record [@mtess_sml_historial_oficio]; [@decreto7270_2022, art. 1] |
 | July 2023 | 2,680,373 | 103,091 | 5.1 | [@decreto9584_2023, arts. 1-2] |
-| July 2024 | — | — | — | not established from an official text |
-| [1 July 2025]{.insecable} | 2,899,048 | 111,502 | — | [@decreto4122_2025, art. 2] |
+| July 2024 | 2,798,309 | 107,627 | 4.4 | Decreto 1909/2024, restated by the MTESS [@mtess-res-507-2024, art. 1] |
+| [1 July 2025]{.insecable} | 2,899,048 | 111,502 | 3.6 | [@decreto4122_2025, art. 2] |
 | [1 July 2026]{.insecable} | 3,044,000 | 117,077 | 5.0 | [@decreto6225_2026, art. 2] |
 
 : Legal minimum wage for "actividades diversas no especificadas", private sector, November 2016 - July 2026 (guaraníes, current prices) {#tbl-sml-serie .striped}
 
-Reading note: amounts in current guaraníes. The rates of change for 2016 to 2023 are those published by the MTESS [@mtess_sml_evolucion_2023, p. 3]; that of 2026 is computed from the amounts of the 2025 and 2026 decrees. No change is recorded between July 2019 and July 2021. The amount for July 2024 and the rate of 2025, which depends on it, are not shown, the 2024 decree not being identified in the Official Gazette.
+Reading note: amounts in current guaraníes. The rates of change for 2016 to 2023 are those published by the MTESS [@mtess_sml_evolucion_2023, p. 3]; that of 2024 is stated by the resolution that regulates the decree [@mtess-res-507-2024, art. 1]; those of 2025 and 2026 are computed from the amounts of two successive lines. No change is recorded between July 2019 and July 2021.
 
 {{< include _gen/sml-nominal.md >}}
 

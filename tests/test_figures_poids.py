@@ -74,7 +74,8 @@ def test_sml_releve():
     s = fp.lire_series(RACINE / fp.CSV_SML)
     assert s["sml.mensual"][2026] == 3044000  # Decreto 6225/2026, art. 2
     assert s["sml.jornal"][2025] == 111502  # Decreto 4122/2025, art. 2
-    assert 2024 not in s["sml.mensual"] and 2020 not in s["sml.mensual"]  # lacune, pas de révision
+    assert 2020 not in s["sml.mensual"]  # pas de révision en 2020
+    assert (s["sml.mensual"][2024], s["sml.jornal"][2024]) == (2798309, 107627)  # Res. MTESS 507/2024, art. 1
     # les montants retenus par le dispositif sont ceux de la série
     import yaml
     disp = yaml.safe_load((RACINE / "dispositifs" / "salaire_minimum.yml").read_text(encoding="utf-8"))
