@@ -71,8 +71,8 @@
 - [ ] Glossaire : DNIT sans loi de création sourcée (TODO en commentaire) ; entrées `provisoire`
       → passe « définitions » du terminologue après revue.
 - [x] Clés de référence unifiées (`ley6380_2019`…) : `docs/notes/fiscalite-cles.md`.
-- [ ] R.G. 69/2020 (IRP) : texte complet non lu ; décrets modificatifs du Decreto 3184/2019 à
-      identifier (Gaceta).
+- [x] R.G. 69/2020 (IRP) : texte complet lu (40e session, lot O, via r.jina.ai) ; décrets modificatifs du Decreto
+      3184/2019 identifiés aux lots L et N (4661/2020, 7047/2022).
 - [x] Recettes de l'IRP 2022-2025 : ligne « Impuesto a la renta personal » de la Tabla 2 (433, 455,
       504, 555 Mm PYG ; 1,3-1,4 % du total) → tableau `tbl-irp-recaudacion-ifp`, point clé et index.
 - [ ] Recettes IRP 2020-2021 et série IVA avant 2022 (IFP antérieurs) ; ligne IRP non ventilée
@@ -716,6 +716,15 @@
       À VÉRIFIER : dispositif irp, entrée 2022 (7047) date_effet 2022-05-10 = signature ; sans clause de vigueur, la
       publication est du 12-05-2022 (règle à appliquer comme pour les lois). Salaire minimum : 2023 (Decreto 9584 lu,
       G 2 680 373) peut entrer au tableau et aux paramètres (TODO rédacteur/données, l. 142).
+- [ ] (40e session, 2026-12-26, chantier TXT-03 / jalon py-j8) Lot O (docs/notes/recherches-lot-o.md) : R.G. 69/2020
+      LUE EN ENTIER (arts. 1-42) : PDF officiel de la DNIT converti par la passerelle r.jina.ai (site DNIT 000 en direct ;
+      Wayback hors service) ; copie sources-paraguay/corpus/dnit/rg-69-2020-irp-dnit.jina.md + entrée « DNIT — normativa »
+      au registre. FAIT en + es dans _irp : pensions contributives — la R.G. ne les traite pas (arts. 27, 35 seulement) ;
+      « non établi » maintenu, mais la réserve « R.G. 69 non lue » de py-j8 est LEVÉE : aucun des trois textes (Ley 6380
+      art. 56 n° 8, Decreto 3184 art. 10, R.G. 69) ne tranche ; aucun agent de retenue sur salaires (arts. 6, 30, 31) ;
+      formulaires 515/516, vigueur art. 41 ; loyers RGC art. 3 ; dispositif irp et note rg69_2020 (×3) mis à jour.
+      RESTE : consultas vinculantes / FAQ DNIT sur l'IRP des pensions (r.jina.ai) ; date de publication de la R.G. 69 ;
+      statistiques DNIT des contribuables IRP (TODO de _irp) par r.jina.ai ; autres pistes hors Gaceta inchangées (lot N).
 - [ ] (39e session, 2026-12-26, chantier TXT-03 / jalon py-j8) Lot N (juriste, docs/notes/recherches-lot-n.md ;
       balayage des pages d'édition de la Gaceta, ids 88890-98040 = 06-2024 → 12-2026, sommaires du Registro Oficial) :
       FAIT → SML 2021-2023 relus sur la Gaceta (OCR des Decretos 5561/5562, 7270, 9584 ; arts. cités) : 2023 au tableau
@@ -845,7 +854,7 @@
         (Gaceta n° 269) crée le 2,5 % additionnel (art. 7, art. 17 bis) et l'affecte au fonds Enfermedad-Maternidad
         (art. 9, +0,5 point par an) : réponse au « NV bloquant : fondement du 2,5 % ».
   - [x] (23e, cité dans le modèle) IRP : l'art. 41 de la Ley 6380 (V, BACN) rend l'IDU « único y definitivo » aussi pour le non-résident.
-  - [ ] R.G. 69/2020 : arts. 8 et suivants non lus (PDF DNIT injoignable) ; IVA 8 → 10 % toujours indécidable.
+  - [x] R.G. 69/2020 : lue en entier (40e session, lot O). — IVA 8 → 10 % toujours indécidable (point distinct).
 - [ ] Pauvreté, série 2017-2021 : xlsx INE « Factor Revision 2025 » non archivé (8 essais en 404) → Ernesto / VPN.
 
 ## Salaire minimum légal — rédaction (`marche_travail/_salaire_minimum.qmd`, 2026-12-18)
