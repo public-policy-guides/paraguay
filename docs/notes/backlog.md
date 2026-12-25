@@ -769,6 +769,7 @@
       microdonnées EIGCV 2011-12 et EPHC trimestrielle déplacées vers ~/data/paraguay (SHA256, PROVENANCE.md, MANIFEST,
       raw_data.ini) ; sources PR #11 (registre, .gitignore) ; note docs/notes/microdonnees-microsimulation.md (guide PR #33).
       Écart à la consigne : ephc-annuelle/doc (publications INE, lues par releve_pauvrete/inegalites) laissé au corpus.
+      Validé par roadmap (25-12) : ne pas les déplacer avant INF-17 (core) / INF-19 (cible ~/sources/statistics/paraguay/ine).
 - [ ] (46e session) RESTE INF-13 : EPHC annuelle « factor revisión 2025 » (REG01/REG02/INGREFAM + dictionnaires) ;
       dictionnaire des E01 (lectures probables seulement : E01KDE pension universelle, E01IDE Tekoporã ?, E01HDE retraite) ;
       brut/net des salaires ; fichier Agregado de l'EIGCV (IVA par produit). ppg-doctor --data : 2 échecs ceq-tunisie
