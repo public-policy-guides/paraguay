@@ -775,7 +775,11 @@
       guide PR #36, #37. Non appariés faute de même concept : ips_aporte_patronal (14 % ; modèle 16,5 % avec l'adicional),
       Tekoporã (montants 2025 du modèle, autre structure), pu_monto_minimo_sml (part du SML ; modèle en guaraníes) ;
       les 30 autres paramètres n'ont pas de feuille dans le modèle.
-- [ ] (46e session) SOC-10, corrections du MODÈLE (modeliste, PR openfisca-paraguay) d'après /tmp/agreement-py.csv
+- [ ] (46e session) SOC-10, suite : modèle openfisca/openfisca-paraguay#14 (0.5.3, CI verte) à fusionner et publier
+      PAR ROADMAP ; puis fusionner le guide #39 (socle 79b87b5, lock 29/29, 29/29, 25/27). Restes text : « 1860/50 » ≠
+      « 1860/1950 » (signalé à core) ; Decreto 2519/2024 non lu (volontairement absent du modèle). Outil core :
+      `ppg-agreement --suggest --parameters ../../openfisca-paraguay/openfisca_paraguay/parameters` (30 sans candidat).
+- [x] (46e session) SOC-10, corrections du MODÈLE (modeliste, PR openfisca-paraguay) d'après /tmp/agreement-py.csv
       (à refaire par `ppg-agreement --csv`) : historique du SML 2016-2023 et 2026 (3 044 000 / 117 077), décrets cités
       (Decreto 1909/2024, 4122/2025…) ; IVA depuis 2004-07-05 ; dates conventionnelles 2024-01-01 (IPS obrero) et
       2025-01-01 (âge pension universelle) → historique ou `attestee_le` ; puis recapturer l'instantané et relever le lock.
