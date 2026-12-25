@@ -78,6 +78,66 @@ etapes:
       - titre: Ley N° 537/1958
         article: texto no leído (citado por el título de la Ley 98/1992)
 
+  - periode: "1965"
+    id: ips-1965
+    nature: >
+      Ley 1085/1965 rewrote, among others, art. 17 of Decreto-Ley 1860/50. In the charter as
+      consolidated by the IPS (amendments merged without being marked), the resources of the base
+      scheme are contributions of 5 % of wages from workers and 10 % from employers, 5 % of
+      pensions from pensioners, and a State contribution of "uno y medio por ciento" of wages.
+      Whether these rates date from 1950 or from 1965 is not established. Read in a compilation
+      published by the IPS (January 2025), not in an official edition.
+    date_effet: "1965-09-08"  # date de la loi (compilation IPS) ; vigueur des taux non établie
+    portee: etape
+    statut: verifie
+    traductions:
+      es:
+        nature: >
+          La Ley 1085/1965 reescribió, entre otros, el art. 17 del Decreto-Ley 1860/50. En la
+          carta orgánica tal como la reproduce el IPS (modificaciones fundidas sin señalarlas),
+          los recursos del régimen de base son cuotas del 5 % de los salarios a cargo de los
+          trabajadores y del 10 % a cargo de los patrones, el 5 % de su pensión a cargo de los
+          pensionados y un aporte del Estado de «uno y medio por ciento» de los salarios. No está
+          establecido si esas tasas datan de 1950 o de 1965. Leído en una compilación publicada
+          por el IPS (enero de 2025), no en una edición oficial.
+    textes:
+      - titre: Ley N° 1085/1965 que modifica y amplía disposiciones del Decreto-Ley N° 1860 aprobado por Ley N° 375 del 26 de agosto de 1957
+        article: "art. 17 del Decreto-Ley 1860/50 (compilación IPS, pp. 13-14, 52)"
+        cle: ips-compilacion-leyes-2025
+        lecture: compilación publicada por el IPS (enero de 2025), edición no oficial
+
+  - periode: "1973 (base scheme)"
+    id: ips-1973-base
+    nature: >
+      Ley 427/1973 (sanctioned 12 December 1973) rewrote art. 17 again: workers 6 % of wages,
+      employers 12 %, the State 1.5 % of the wages on which employers contribute; art. 17 b)
+      adds to the employer contribution "un dos y medio por ciento" of wages, 1.5 % for the
+      Ministry of Public Health and 1 % for the Ministry of Justice and Labour, the IPS acting
+      "solamente como agente de retención". With the complementary contributions of Ley 430/1973
+      (3 % and 2 %), the 1973 rates add up to 9 % and 14 %. Read in a compilation published by
+      the IPS (January 2025), not in an official edition.
+    date_effet: "1973-12-12"
+    fin: "1992-12-30"  # art. 17 réécrit par la Ley 98/1992
+    portee: etape
+    statut: verifie
+    traductions:
+      es:
+        periode: "1973 (régimen de base)"
+        nature: >
+          La Ley 427/1973 (sancionada el 12 de diciembre de 1973) reescribió de nuevo el art. 17:
+          trabajadores 6 % de sus salarios, empleadores 12 %, el Estado 1,5 % de los salarios
+          sobre los cuales imponen los empleadores; el art. 17 b) añade a la cuota patronal «un
+          dos y medio por ciento» de los salarios, el 1,5 % para el Ministerio de Salud Pública y
+          el 1 % para el Ministerio de Justicia y Trabajo, y el IPS actúa «solamente como agente
+          de retención». Con los aportes complementarios de la Ley 430/1973 (3 % y 2 %), las
+          tasas de 1973 suman el 9 % y el 14 %. Leído en una compilación publicada por el IPS
+          (enero de 2025), no en una edición oficial.
+    textes:
+      - titre: Ley N° 427/1973 que modifica y amplía las Leyes N° 375 del 27 de agosto de 1956 y 1085 del 8 de septiembre de 1965, del Instituto de Previsión Social
+        article: "art. 1 (nueva redacción del art. 17; compilación IPS, pp. 62-66)"
+        cle: ips-compilacion-leyes-2025
+        lecture: compilación publicada por el IPS (enero de 2025), edición no oficial
+
   - periode: "1973 (complementary scheme)"
     id: ips-1973
     nature: >
@@ -144,7 +204,7 @@ etapes:
     portee: rupture
     statut: verifie
     ce_que_cherche: "régimen unificado de jubilaciones y pensiones"
-    avant: "rates under Decreto-Ley 1860/50 (1950-1956), not read in this pass"
+    avant: "base scheme under Ley 427/1973: 6 % worker + 12 % employer (+ 2.5 % collected for two ministries), 1.5 % State; plus 3 % + 2 % complementary (Ley 430/1973)"
     apres: "unified general scheme: 9 % worker + 14 % employer, allocated 12.5 % pension fund / 9 % sickness-maternity fund / 1.5 % administration; 1.5 % State contribution"
     traductions:
       es:
@@ -157,7 +217,8 @@ etapes:
           regímenes especiales. El art. 4 reescribe los arts. 14, 23, 25 de la Ley 430/1973
           (rescate de servicios anteriores, continuación voluntaria).
         avant: >-
-          tasas bajo el Decreto-Ley 1860/50 (1950-1956), no leídas en esta pasada
+          régimen de base según la Ley 427/1973: 6 % obrero + 12 % patronal (+ 2,5 % cobrado por
+          cuenta de dos ministerios), 1,5 % el Estado; más 3 % + 2 % complementarios (Ley 430/1973)
         apres: >-
           régimen general unificado: 9 % obrero + 14 % patronal, asignado 12,5 % fondo de
           jubilaciones / 9 % fondo de enfermedad-maternidad / 1,5 % administración; 1,5 % de

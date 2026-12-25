@@ -3489,6 +3489,36 @@
   "note": "Lu par la passerelle r.jina.ai (conversion texte ; copie corpus/ips du dépôt de sources, PROVENANCE.md) ; pages = numéros imprimés repérés dans le texte. Année de publication non imprimée dans la copie texte."
  },
  {
+  "id": "ips-anuario-estadistico-2021",
+  "type": "report",
+  "title": "Anuario Estadístico Institucional 2021",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social, Dirección de Planificación"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1684953108.pdf",
+  "language": "es",
+  "note": "Lu par la passerelle r.jina.ai (conversion texte ; copie corpus/ips du dépôt de sources, PROVENANCE.md) ; pages = numéros imprimés repérés dans le texte. Année de publication non imprimée dans la copie texte."
+ },
+ {
+  "id": "ips-anuario-estadistico-2022",
+  "type": "report",
+  "title": "Anuario Estadístico Institucional 2022",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social, Dirección de Planificación"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1689606864.pdf",
+  "language": "es",
+  "note": "Lu par la passerelle r.jina.ai (conversion texte ; copie corpus/ips du dépôt de sources, PROVENANCE.md) ; pages = numéros imprimés repérés dans le texte. Année de publication non imprimée dans la copie texte."
+ },
+ {
   "id": "ips-anuario-estadistico-2025",
   "type": "report",
   "title": "Anuario Estadístico Institucional 2025",

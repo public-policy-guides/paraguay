@@ -722,6 +722,16 @@
       1 958 816 = 70 % du SML, motif NON ÉTABLI ; tarifs fluviaux et panaderías) + tableau replié tbl-sml-diferenciados
       (21 postes ; série data/series/sml-diferenciados.csv ; test_sml_diferenciados : jornal = mensuel/26 ± 1) — PR #21.
       RESTE (SML) : motif du minimum ganadero à 70 % (Code du travail, régime rural ? texte non lu) ; Res. 677/2025, 670/2026.
+      DÉCISIONS TRANCHÉES le 2026-12-26 par l'utilisateur (« je suis tes recommandations ») : étapes 1965/1973 au dispositif
+      ips (A, FAIT : ips-1965 Ley 1085, ips-1973-base Ley 427, statut verifie, lecture « compilación IPS, edición no oficial »,
+      titres lus dans la compilation ; liens r-ips-1965 / r-ips-1973-base dans la prose en + es ; « avant » de ips-1992 corrigé) ;
+      py-j8 atteint avec réserves (roadmap/jalons.yml le dit déjà « atteint ») ; pensions contributives IRP : option A
+      maintenue ; agrégats du modèle A ; prix de 2025 A ; IVA A.
+      FAIT aussi : Anuarios IPS 2018, 2019, 2021, 2022 lus (r.jina.ai ; copies corpus/ips + PROVENANCE ; registre sources PR #2
+      → 005a9cd ; clés ips-anuario-estadistico-2021/2022 ×3). 5.1.2 de 2016 : ABSENT des Anuarios 2016-2022 (ER à une colonne
+      en 2017-2018 ; comparatifs depuis 2018) → lacune définitive d'ici. Baisse 2021 (7 408 → 6 837 Mm) : NON EXPLIQUÉE
+      dans les Anuarios 2021-2022 ; recaudado total budgétaire en hausse (7 950 → 8 316 Mm, Anuario 2022 p. 133) — dit en
+      + es dans _ips. Piste : estados financieros auditados IPS 2020-2021 (notes aux comptes), non cherchés.
 - [ ] (42e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) Lot P INTÉGRÉ. FAIT : registre des sources
       (sources-paraguay 1714f56 : entrée IPS complétée + « MTESS — normativa », Res. 507/2024) ; guide PR #19 (_ips en + es) :
       compilation IPS → taux d'avant 1992 (charte 5/10/1,5, date 1950 ou 1965 non tranchée ; Ley 427/1973 : 6/12 + 2,5 % groupé
