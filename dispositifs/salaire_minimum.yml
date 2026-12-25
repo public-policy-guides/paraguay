@@ -380,6 +380,7 @@ etapes:
 
 parametres:
   - id: sml_mensual
+    chemin: laboral.salario_minimo.mensual
     libelle: Legal minimum wage, monthly
     regime: general
     unite: guaraníes
@@ -410,6 +411,7 @@ parametres:
       "2026-07-01": sml-2026
 
   - id: sml_jornal
+    chemin: laboral.salario_minimo.diario
     libelle: Legal minimum wage, daily (jornal)
     regime: general
     unite: guaraníes

@@ -1,7 +1,68 @@
+_metadonnees:
+  ips-aportes.ips_aporte_obrero:
+    reference:
+      '2024-01-01':
+      - href: https://www.bacn.gov.py/leyes-paraguayas/4394/ley-n-98
+        title: Ley N° 98/1992, art. 2 (art. 17 a) del Decreto-Ley N° 1860/1950) -
+          aporte obrero 9 %
+  irp.irp_rgc_tasa:
+    reference:
+      '2020-01-01':
+      - href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+        title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario
+          Nacional, art. 60 (tasa IRP-RGC)
+  irp.irp_rsp_bareme:
+    reference:
+      '2020-01-01':
+      - href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+        title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario
+          Nacional, art. 69 (escala RSP)
+  irp.irp_rsp_mna:
+    reference:
+      '2020-01-01':
+      - href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+        title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario
+          Nacional, arts. 62 y 69 (MNA)
+  iva.iva_tasa_general:
+    reference:
+      '2020-01-01':
+      - href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+        title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario
+          Nacional, art. 90 inc. g) (tasa general 10 %)
+  iva.iva_tasa_reducida:
+    reference:
+      '2020-01-01':
+      - href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+        title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario
+          Nacional, art. 90 inc. a) a f) (tasa reducida 5 %)
+  salaire_minimum.sml_mensual:
+    reference:
+      '2024-07-01':
+      - title: Decreto del Poder Ejecutivo (Julio 2024)
+      '2025-07-01':
+      - title: Decreto del Poder Ejecutivo (Julio 2025)
+ips-aportes.ips_aporte_obrero:
+  '2024-01-01': 0.09
+irp.irp_rgc_tasa:
+  '2020-01-01': 0.08
 irp.irp_rsp_bareme:
-- - 0
-  - 0.08
-- - 50000000
-  - 0.09
-- - 150000000
-  - 0.1
+  '2020-01-01':
+  - - 0
+    - 0.08
+  - - 50000000
+    - 0.09
+  - - 150000000
+    - 0.1
+irp.irp_rsp_mna:
+  '2020-01-01': 80000000
+iva.iva_tasa_general:
+  '2020-01-01': 0.1
+iva.iva_tasa_reducida:
+  '2020-01-01': 0.05
+pension_universal.pu_edad:
+  '2025-01-01': 65
+salaire_minimum.sml_jornal:
+  '2025-07-01': 111502
+salaire_minimum.sml_mensual:
+  '2024-07-01': 2798309
+  '2025-07-01': 2899048

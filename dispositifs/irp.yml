@@ -356,6 +356,7 @@ etapes:
 
 parametres:
   - id: irp_rsp_bareme
+    chemin: impuestos.irp.rentas_servicios.bareme
     type: bareme
     libelle: Barème IRP-RSP (revenu net annuel, taux marginal)
     unite: "%"
@@ -368,6 +369,7 @@ parametres:
         libelle: Escala IRP-RSP (renta neta anual, tasa marginal)
 
   - id: irp_rsp_mna
+    chemin: impuestos.irp.rentas_servicios.mna
     libelle: Monto no alcanzado (seuil d'assujettissement, revenu brut annuel)
     unite: guaraníes
     glossaire: monto-no-alcanzado
@@ -379,6 +381,7 @@ parametres:
         libelle: Monto no alcanzado (umbral de sujeción, renta bruta anual)
 
   - id: irp_rgc_tasa
+    chemin: impuestos.irp.rentas_capital.tasa
     libelle: Taux IRP-RGC
     unite: "%"
     valeurs:

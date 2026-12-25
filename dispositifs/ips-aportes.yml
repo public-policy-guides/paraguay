@@ -484,6 +484,7 @@ etapes:
 
 parametres:
   - id: ips_aporte_obrero
+    chemin: seguridad_social.ips.tasa_empleado_general
     libelle: Employee
     unite: "%"
     valeurs: {"1992-12-31": 0.09}
