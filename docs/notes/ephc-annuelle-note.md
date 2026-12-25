@@ -18,18 +18,18 @@ Source : INE, *Principales Resultados de Pobreza Monetaria y Distribución de In
 - Lignes mensuelles (G/personne, cuadro 1) : 2025 urbain LPE 412 618 / LPT 933 108 ; rural LPE 376 816 / LPT 681 839. 2024 urbain 391 894 / 897 168 ; rural 357 891 / 654 657.
 - Communiqué : `https://www.ine.gov.py/noticias/2806/en-paraguay-la-pobreza-monetaria-total-se-ubico-en-160-en-el-ano-2025` (Wayback 20260929163206) ; presse 27-03-2026 : ABC Color, EFE/swissinfo (19,6 % en 2024 « ya con el ajuste »). Date 27-03-2026 confirmée par la presse, pas par la page INE (non lue).
 
-## 3. Fichiers obtenus (`~/data/policy-guides-sources/paraguay/corpus/`)
+## 3. Fichiers obtenus (`~/data/policy-guides-sources/paraguay/corpus/` ; EIGCV déplacée le 25-12-2026 dans `~/data/paraguay/`, INF-13, voir `microdonnees-microsimulation.md`)
 Provenance : Wayback (copie d'ine.gov.py), récupérés le 18-12-2026. Accès libre, sans condition.
 | fichier | octets | sha256 |
 |---|---|---|
 | ephc-annuelle/doc/Pobreza_Monetaria_EPHC_2025_INE.pdf | 676 026 | d80591d6da811c3de95a26f8098bc75415e5aa8e0651166601d246515c331767 |
-| eigcv-2011-12/Datos_de_la_vivienda_y_del_Hogar_reg01.dta (5 417 × 128, `fex`) | 2 574 199 | bc9a54cc2bb0d1ced6341ba8d39ab301e161d47603fb457231754cc1ce9066eb |
-| eigcv-2011-12/Datos_de_la_poblacion_reg02t.dta (21 130 × 263, `fex`) | 16 127 794 | 4485e1c0db22f82132de4dde02e71dfec5449c31f72e2f6fe365540d5f128afd |
-| eigcv-2011-12/Gastos_a_nivel_de_hogar_sumaria_hogar.dta (5 417 × 105, `fex`) | 4 167 456 | 5663c8e735101449be54167d67864128a039a59bd2e64ae4c0a3d21fa468fe7a |
-| eigcv-2011-12/Metodologia_EIG_y_CV.pdf | 200 963 | 2273eb92830325cf66e9f01ff6d054bf2deae15baafefabfcba27d3a7c933748 |
-| eigcv-2011-12/reg01.pdf (dictionnaire) | 391 633 | ccc0e85cf51f0459140afc70f7f1abd4c6981dddcbb8be17b219f036b9b55d3b |
-| eigcv-2011-12/REG02t.pdf (dictionnaire) | 581 214 | 543feb2fb2c40a63c64295f0dca4a355102b893bad49637da43291270722c3f3 |
-| eigcv-2011-12/diccionario_sumaria_hogar_.pdf | 439 314 | e7edcda666931570f72535a9d11628f3f72be2394a4f60fe6af966703f74fc28 |
+| ~/data/paraguay/eigcv-2011-12/Datos_de_la_vivienda_y_del_Hogar_reg01.dta (5 417 × 128, `fex`) | 2 574 199 | bc9a54cc2bb0d1ced6341ba8d39ab301e161d47603fb457231754cc1ce9066eb |
+| ~/data/paraguay/eigcv-2011-12/Datos_de_la_poblacion_reg02t.dta (21 130 × 263, `fex`) | 16 127 794 | 4485e1c0db22f82132de4dde02e71dfec5449c31f72e2f6fe365540d5f128afd |
+| ~/data/paraguay/eigcv-2011-12/Gastos_a_nivel_de_hogar_sumaria_hogar.dta (5 417 × 105, `fex`) | 4 167 456 | 5663c8e735101449be54167d67864128a039a59bd2e64ae4c0a3d21fa468fe7a |
+| ~/data/paraguay/eigcv-2011-12/Metodologia_EIG_y_CV.pdf | 200 963 | 2273eb92830325cf66e9f01ff6d054bf2deae15baafefabfcba27d3a7c933748 |
+| ~/data/paraguay/eigcv-2011-12/reg01.pdf (dictionnaire) | 391 633 | ccc0e85cf51f0459140afc70f7f1abd4c6981dddcbb8be17b219f036b9b55d3b |
+| ~/data/paraguay/eigcv-2011-12/REG02t.pdf (dictionnaire) | 581 214 | 543feb2fb2c40a63c64295f0dca4a355102b893bad49637da43291270722c3f3 |
+| ~/data/paraguay/eigcv-2011-12/diccionario_sumaria_hogar_.pdf | 439 314 | e7edcda666931570f72535a9d11628f3f72be2394a4f60fe6af966703f74fc28 |
 
 URL d'origine EIGCV : `https://www.ine.gov.py/microdatos/register/eig/<Bases de datos|Diccionarios>/…` (Wayback `2025id_`). Non récupérés : `Agregado_a_nivel_de_transaccion_agregado.dta`, questionnaires (4 PDF), dictionnaire Agregado. Aucune variable `pobre*` dans les 3 .dta (sumaria_hogar : agrégats de dépense ; pas de contrôle de taux fait). Fichiers texte ou `.dta` lus via pandas seulement pour dimensions.
 
