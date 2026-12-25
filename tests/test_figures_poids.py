@@ -707,3 +707,14 @@ def test_sml_diferenciados():
             qmd = (RACINE / "site" / lang / "marche_travail" / "_salaire_minimum.qmd").read_text(encoding="utf-8")
             bloc = qmd.split("{#tbl-sml-diferenciados")[0].rsplit("::: {.callout-note", 1)[1]
             assert fp.nombre(m, lang) in bloc, (p, lang)
+
+
+def test_sml_diferenciados_2025_2026():
+    """Res. MTESS 677/2025 et 670/2026 : chaque minimum mensuel de la sélection suit le taux du monto de référence
+    (3,6 % puis 5 %), à l'arrondi au guaraní près."""
+    s = fp.lire_series(RACINE / "data/series/sml-diferenciados.csv")
+    sml = fp.lire_series(RACINE / fp.CSV_SML)["sml.mensual"]
+    for k, v in s.items():
+        if k.endswith(".mensual"):
+            for a in (2025, 2026):
+                assert abs(v[a - 1] * sml[a] / sml[a - 1] - v[a]) <= 1.5, (k, a)

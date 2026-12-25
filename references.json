@@ -3646,5 +3646,49 @@
   "URL": "https://www.arp.org.py/images/ima2022/Resolucin_MTESS_N_507_Salarios_Mnimos.pdf",
   "language": "es",
   "note": "Reglamenta el Decreto N° 1909 del 17-06-2024. PDF à signatures numériques MTESS des 30-06-2024 et 01-07-2024 (23 p.), copie relais de l'Asociación Rural del Paraguay ; lien sur mtess.gov.py non obtenu. Copie corpus/mtess du dépôt de sources."
+ },
+ {
+  "id": "mtess-res-677-2025",
+  "type": "legislation",
+  "title": "Resolución MTESS N° 677/2025 por la cual se reglamenta el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado en todo el territorio de la República",
+  "author": [
+   {
+    "literal": "Ministerio de Trabajo, Empleo y Seguridad Social"
+   }
+  ],
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     7
+    ]
+   ]
+  },
+  "URL": "https://www.arp.org.py/images/ima2022/Resolucion_MTESS_N_677_-__SALARIOS_-_Con_ANEXO_2025_modificado.pdf",
+  "language": "es",
+  "note": "Reglamenta el Decreto N° 4122 del 27-06-2025. PDF à signatures numériques MTESS du 10-07-2025 (23 p.), copie relais de l'Asociación Rural del Paraguay (« Con ANEXO 2025 modificado ») ; copie en attente de versement au corpus du dépôt de sources (sha256 992a3e34…)."
+ },
+ {
+  "id": "mtess-res-670-2026",
+  "type": "legislation",
+  "title": "Resolución MTESS N° 670/2026 por la cual se reglamenta el Decreto N° 6.225 de fecha 17 de junio de 2026 y se establecen los sueldos, jornales y demás valores mínimos resultantes del reajuste dispuesto para actividades diversas no especificadas, actividades especificadas y profesiones escalafonadas de trabajadores del sector privado en todo el territorio de la República",
+  "author": [
+   {
+    "literal": "Ministerio de Trabajo, Empleo y Seguridad Social"
+   }
+  ],
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     7
+    ]
+   ]
+  },
+  "URL": "https://www.mtess.gov.py/wp-content/uploads/2026/07/Resolucion-MTESS-N%C2%B0-670-REGLAMENTACION-SALARIO-2026.pdf",
+  "language": "es",
+  "note": "29 p. ; PDF du site du MTESS lu par la passerelle r.jina.ai (conversion texte, en-tête « Published Time » 07-07-2026) ; copie en attente de versement au corpus du dépôt de sources (sha256 595c7b9d…)."
  }
 ]
