@@ -689,3 +689,21 @@ def test_ips_anuario():
         texte = (corpus / f"{source}.jina.md").read_text(encoding="utf-8")
         lu = re.sub(r"(?<=\d)(?=(\d{3})+$)", ".", valeur)
         assert lu in texte, (serie, annee, lu, source)
+
+
+def test_sml_diferenciados():
+    """Annexe de la Res. MTESS 507/2024 (sélection) : jornal = mensual / 26 (art. 2), montants repris par
+    tbl-sml-diferenciados (en + es)."""
+    s = fp.lire_series(RACINE / "data/series/sml-diferenciados.csv")
+    assert s["smldif.agricola.ganaderos.mensual"][2024] == 1958816  # anexo, p. 12
+    assert s["smldif.servicios.seguridad.mensual"][2024] == 4197464  # anexo, p. 10
+    postes = {k.rsplit(".", 1)[0] for k in s}
+    assert len(postes) == 21
+    for p in postes:
+        m = s[f"{p}.mensual"][2024]
+        if f"{p}.jornal" in s:
+            assert abs(m / 26 - s[f"{p}.jornal"][2024]) <= 1, p
+        for lang in ("en", "es"):
+            qmd = (RACINE / "site" / lang / "marche_travail" / "_salaire_minimum.qmd").read_text(encoding="utf-8")
+            bloc = qmd.split("{#tbl-sml-diferenciados")[0].rsplit("::: {.callout-note", 1)[1]
+            assert fp.nombre(m, lang) in bloc, (p, lang)

@@ -198,7 +198,43 @@ The general rule of adjustment, presented in @sec-sml-reformes, applies to these
 
 Beside the reference amount for *actividades diversas no especificadas*, Paraguay has more than ninety minimum wages set for particular activities, occupations and forms of work: apprentices, part-time work, domestic work, agricultural, livestock (*ganadero*) and yerba-mate (*yerbatero*) work, the press, bakeries, transport and hotels, among others, as well as the minimum wages of workers classified in a pay scale, the [*escalafonados*](#g-escalafonado) [@mtess_reporte_tecnico_2_2024, p. 2]. A differentiated minimum wage is a floor proper to one activity or category of worker. All of them are adjusted each year on the same June inflation as the reference minimum wage [@mtess_reporte_tecnico_2_2024, p. 2]. The MTESS fixes them by a resolution that regulates the yearly decree. The resolution of 2024, read here, sets them from 1 July 2024 in an annex covering the specified activities and the professions in a pay scale; any activity without a minimum of its own in that annex falls under the reference amount [@mtess-res-507-2024, arts. 5-6]. The same resolution sets G. 1,678,986 a month for apprentices under the dual-training and apprenticeship contracts, 60 % of the reference amount, and an hourly minimum of G. 13,453 by day for part-time work [@mtess-res-507-2024, arts. 2-3]. The resolutions of 2025 and 2026 have not been read here.
 
-<!-- TODO (documentaliste) Res. MTESS 677/2025, 670/2026 (texte) ; tableau replié des minima différenciés d'après l'annexe de la Res. 507/2024 (pp. 6-23, à relever) -->
+The annex of the 2024 resolution runs to eighteen pages [@mtess-res-507-2024, anexo, pp. 6-23]. Most of its amounts lie just above the reference amount: G. 2,826,302 a month, 1.0% more, for stevedores in commerce, yerba-mate companies, construction labourers or bus and lorry drivers [@mtess-res-507-2024, anexo, pp. 6, 9, 12 and 13]. The highest are those of the banking sector, where the minimum salary of staff rises with seniority, from G. 4,520,804 on entry to G. 5,894,855 between 23 and 25 years [@mtess-res-507-2024, anexo, pp. 11-12], and those of skilled trades and the press. That of private security, G. 4,197,464 a month, applies to a day of up to 12 daytime hours, in accordance with article 205, item b), of the Labour Code, and is reduced proportionally for a shorter day [@mtess-res-507-2024, anexo, p. 10]; it equals 1.5 times the reference amount, the ratio of 12 to 8 hours. Only one amount in the table below lies under the reference amount: that of livestock establishments (*establecimientos ganaderos*), G. 1,958,816 a month, 70% of the reference amount [@mtess-res-507-2024, anexo, p. 12]. The resolution does not explain this difference, and its basis is not established here. The annex also sets payments per voyage, per call or per manoeuvre for the captains and pilots of river navigation, and daily wages per crew for bakery and biscuit workers [@mtess-res-507-2024, anexo, pp. 8 and 13-23]. Its daily wages (*jornales*) are the monthly amounts divided by 26, the rule of article 2 of the annex [@mtess-res-507-2024, anexo, art. 2].
+
+::: {.callout-note collapse="true" title="Table: minimum wages differentiated by activity, selection, from 1 July 2024"}
+
+| Sector | Activity or occupation | Monthly<br>(guaraníes) | Daily (jornal)<br>(guaraníes) | Difference from the reference amount<br>(%) | Page of the annex |
+|---|---|---:|---:|---:|---:|
+| Commerce | Stevedores | 2,826,302 | 108,704 | +1.0 | 6 |
+| Commerce | Commercial, industrial and private offices | 2,840,402 | 109,246 | +1.5 | 6 |
+| Industry and manufacturing | Clothing and textile industries | 2,832,940 | 108,959 | +1.2 | 6 |
+| Industry and manufacturing | Shoemakers, first category | 3,140,653 | 120,794 | +12.2 | 7 |
+| Industry and manufacturing | Yerba-mate companies | 2,826,302 | 108,704 | +1.0 | 9 |
+| Services | Mechanical workshops, *oficial de 1º* | 3,642,847 | 140,110 | +30.2 | 9 |
+| Services | Private security and surveillance (12-hour day) | 4,197,464 | 161,441 | +50.0 | 10 |
+| Services | Press, editor-in-chief (*jefe de redacción*) | 4,144,569 | — | +48.1 | 10 |
+| Services | Press, reporter | 3,034,359 | — | +8.4 | 10 |
+| Banking | Staff (*funcionarios*), starting salary | 4,520,804 | — | +61.6 | 11 |
+| Banking | Staff (*funcionarios*), 23 to 25 years of seniority | 5,894,855 | — | +110.7 | 12 |
+| Banking | Service staff, starting salary | 3,636,555 | — | +30.0 | 11 |
+| Construction | Masons and carpenters, *oficial de 1º* | 3,272,760 | 125,875 | +17.0 | 12 |
+| Construction | Building works, labourers (*peones*) | 2,826,302 | 108,704 | +1.0 | 12 |
+| Agriculture | Agricultural establishments | 2,896,250 | 111,394 | +3.5 | 12 |
+| Agriculture | Livestock establishments (*ganaderos*) | 1,958,816 | 75,339 | −30.0 | 12 |
+| Land transport | Drivers of buses, lorries and cars | 2,826,302 | 108,703 | +1.0 | 13 |
+| Land transport | Driver-conductor (*chofer cobrador*), public transport | 3,674,194 | 141,315 | +31.3 | 13 |
+| Land transport | Fare collector or guard (*cobrador y/o guarda*) | 2,798,309 | 107,627 | 0.0 | 13 |
+| River transport | Helmsmen (*timoneles*) | 2,798,309 | — | 0.0 | 16 |
+| River transport | Deck sailors | 2,798,309 | — | 0.0 | 17 |
+
+: Minimum wages of specified activities and graded occupations (*escalafonados*), selection of two or three posts per sector of the annex, in force from 1 July 2024 (current guaraníes) {#tbl-sml-diferenciados .striped}
+
+Source: Resolución MTESS 507/2024, annex [@mtess-res-507-2024, anexo, pp. 6-17].
+
+Note: reference amount for *actividades diversas no especificadas*: G. 2,798,309 a month [@mtess-res-507-2024, art. 1]. Percentage differences are calculated here. "—": the annex sets no daily wage for the post. The selection does not reproduce the whole annex, which also includes the tariffs of river navigation and of bakeries.
+
+:::
+
+<!-- TODO (documentaliste) Res. MTESS 677/2025, 670/2026 (texte). Annexe de la Res. 507/2024 relevée le 2026-12-26 (sélection : data/series/sml-diferenciados.csv) -->
 
 According to the MTESS, the ministry's competence in the wage policy of the private sector rests on article 40, item 15, of Ley 5115/2013, as amended by Ley 6320/2019 [@mtess_reporte_tecnico_2_2024, p. 2].
 
