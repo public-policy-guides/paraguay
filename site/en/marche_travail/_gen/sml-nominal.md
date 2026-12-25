@@ -4,7 +4,7 @@
 
 ## Chart
 
-![Legal minimum wage for "actividades diversas no especificadas", monthly, November 2016 - July 2026 (guaraníes, current prices)](_gen/sml-nominal.png){#fig-sml-nominal}
+![Legal minimum wage for "actividades diversas no especificadas", monthly, December 2016 - July 2026 (guaraníes, current prices)](_gen/sml-nominal.png){#fig-sml-nominal}
 
 ## Data
 
@@ -23,6 +23,6 @@
 
 :::
 
-Source: MTESS record of the minimum wage for 2016-2022 [@mtess_sml_historial_oficio]; decrees for 2023, 2025 and 2026 [@decreto9584_2023, art. 2; @decreto4122_2025, art. 2; @decreto6225_2026, art. 2]; for 2024, resolution of the MTESS regulating the decree [@mtess-res-507-2024, art. 1].
+Source: decree of 2016 [@decreto6414_2016, art. 1]; MTESS record of the minimum wage for 2017-2022 [@mtess_sml_historial_oficio]; decrees for 2023, 2025 and 2026 [@decreto9584_2023, art. 2; @decreto4122_2025, art. 2; @decreto6225_2026, art. 2]; for 2024, resolution of the MTESS regulating the decree [@mtess-res-507-2024, art. 1].
 
-Note: family of texts and administrative records; amounts in current guaraníes, by year of the date of effect (November in 2016, 1 July from 2017). Each amount applies until the next adjustment; there was none in 2020. The amount of July 2024 is read in the resolution of the MTESS that regulates the decree, the decree itself not being identified in the Official Gazette. Amounts before 2016 are not shown.
+Note: family of texts and administrative records; amounts in current guaraníes, by year of the date of effect (1 December in 2016, 1 July from 2017). Each amount applies until the next adjustment; there was none in 2020. The amount of July 2024 is read in the resolution of the MTESS that regulates the decree, the decree itself not being identified in the Official Gazette. Amounts before 2016 are not shown.

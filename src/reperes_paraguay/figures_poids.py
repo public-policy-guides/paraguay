@@ -532,28 +532,28 @@ FIGURES = [
     Figure(
         slug="sml-nominal", volume="marche_travail", csv=CSV_SML, prefixe="",
         titre={"en": 'Legal minimum wage for "actividades diversas no especificadas", monthly, '
-                     'November 2016 - July 2026 (guaraníes, current prices)',
+                     'December 2016 - July 2026 (guaraníes, current prices)',
                "es": 'Salario mínimo legal para «actividades diversas no especificadas», mensual, '
-                     'noviembre de 2016 - julio de 2026 (guaraníes, precios corrientes)'},
+                     'diciembre de 2016 - julio de 2026 (guaraníes, precios corrientes)'},
         colonnes=[
             Colonne("sml.mensual", {"en": "Monthly (guaraníes)", "es": "Mensual (guaraníes)"}),
             Colonne("sml.jornal", {"en": "Daily, jornal (guaraníes)", "es": "Diario, jornal (guaraníes)"}),
         ],
-        source={"en": "MTESS record of the minimum wage for 2016-2022 [@mtess_sml_historial_oficio]; "
-                      "decrees for 2023, 2025 and 2026 [@decreto9584_2023, art. 2; @decreto4122_2025, art. 2; "
+        source={"en": "decree of 2016 [@decreto6414_2016, art. 1]; MTESS record of the minimum wage for 2017-2022 "
+                      "[@mtess_sml_historial_oficio]; decrees for 2023, 2025 and 2026 [@decreto9584_2023, art. 2; @decreto4122_2025, art. 2; "
                       "@decreto6225_2026, art. 2]; for 2024, resolution of the MTESS regulating the decree "
                       "[@mtess-res-507-2024, art. 1].",
-                "es": "Registro del MTESS del salario mínimo para 2016-2022 [@mtess_sml_historial_oficio]; "
-                      "decretos para 2023, 2025 y 2026 [@decreto9584_2023, art. 2; @decreto4122_2025, art. 2; "
+                "es": "decreto de 2016 [@decreto6414_2016, art. 1]; registro del MTESS del salario mínimo para 2017-2022 "
+                      "[@mtess_sml_historial_oficio]; decretos para 2023, 2025 y 2026 [@decreto9584_2023, art. 2; @decreto4122_2025, art. 2; "
                       "@decreto6225_2026, art. 2]; para 2024, resolución del MTESS que reglamenta el decreto "
                       "[@mtess-res-507-2024, art. 1]."},
         note={"en": "family of texts and administrative records; amounts in current guaraníes, by year of "
-                    "the date of effect (November in 2016, 1 July from 2017). Each amount applies until the "
+                    "the date of effect (1 December in 2016, 1 July from 2017). Each amount applies until the "
                     "next adjustment; there was none in 2020. The amount of July 2024 is read in the "
                     "resolution of the MTESS that regulates the decree, the decree itself not being "
                     "identified in the Official Gazette. Amounts before 2016 are not shown.",
               "es": "familia de los textos y registros administrativos; montos en guaraníes corrientes, por "
-                    "año de la fecha de vigencia (noviembre en 2016, 1 de julio desde 2017). Cada monto rige "
+                    "año de la fecha de vigencia (1 de diciembre en 2016, 1 de julio desde 2017). Cada monto rige "
                     "hasta el reajuste siguiente; no lo hubo en 2020. El monto de julio de 2024 se lee en la "
                     "resolución del MTESS que reglamenta el decreto, ya que el decreto mismo no está "
                     "identificado en la Gaceta Oficial. No se muestran los montos anteriores "
