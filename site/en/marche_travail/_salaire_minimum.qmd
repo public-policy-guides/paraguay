@@ -234,7 +234,7 @@ Note: reference amount for *actividades diversas no especificadas*: G. 2,798,309
 
 :::
 
-<!-- Annexes des Res. MTESS 507/2024, 677/2025 (copie ARP) et 670/2026 (mtess.gov.py par r.jina.ai) relevées le 2026-12-26 (sélection : data/series/sml-diferenciados.csv ; copies 2025-2026 en attente de versement au corpus). motif du minimum ganadero à 70 % : Res. MTESS 240/2022 et 948/2022 (Impuestos Py, copies Wayback, en attente de versement) ; Res. 127/2022 et 196/2022 non lues (montant 100 % SML) -->
+<!-- Annexes des Res. MTESS 507/2024, 677/2025 (copie ARP) et 670/2026 (mtess.gov.py par r.jina.ai) relevées le 2026-12-26 (sélection : data/series/sml-diferenciados.csv ; copies 2025-2026 versées au corpus le 2026-12-26). motif du minimum ganadero à 70 % : Res. MTESS 240/2022 et 948/2022 (Impuestos Py, copies Wayback versées au corpus) ; Res. 127/2022 et 196/2022 non lues (montant 100 % SML) -->
 
 According to the MTESS, the ministry's competence in the wage policy of the private sector rests on article 40, item 15, of Ley 5115/2013, as amended by Ley 6320/2019 [@mtess_reporte_tecnico_2_2024, p. 2].
 

@@ -716,6 +716,10 @@
       À VÉRIFIER : dispositif irp, entrée 2022 (7047) date_effet 2022-05-10 = signature ; sans clause de vigueur, la
       publication est du 12-05-2022 (règle à appliquer comme pour les lois). Salaire minimum : 2023 (Decreto 9584 lu,
       G 2 680 373) peut entrer au tableau et aux paramètres (TODO rédacteur/données, l. 142).
+- [x] (44e session, suite) DÉCISION de l'utilisateur (« je suis tes recos ») : copies en attente VERSÉES au corpus
+      (~/data/policy-guides-sources/paraguay/corpus/{dnit,mtess,ips}, 18 fichiers, cp sans écrasement, garde désactivé le temps
+      de la copie puis rétabli ; 17 sha256 contrôlés = registre) ; registre PR #8 → d49c9ba ; notes des références du guide
+      mises à jour. ~/projets/attente-corpus-paraguay/ peut être supprimé (doublon).
 - [ ] (44e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) FAIT : Balances anuales de gestión pública
       (BAGP) DNIT 2014-2019, 2021, 2022, 2024 lus par r.jina.ai (2020 sans IRP ; 2025 : page vide, deux moteurs essayés) →
       _irp en + es : série IRP en un seul concept (efectiva + créditos fiscales, hors Aduanas) 2016-2022 : 141 268, 200 799,

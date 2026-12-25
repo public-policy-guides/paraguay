@@ -234,7 +234,7 @@ Nota: monto de referencia para actividades diversas no especificadas: G. 2.798.3
 
 :::
 
-<!-- Annexes des Res. MTESS 507/2024, 677/2025 (copie ARP) et 670/2026 (mtess.gov.py par r.jina.ai) relevées le 2026-12-26 (sélection : data/series/sml-diferenciados.csv ; copies 2025-2026 en attente de versement au corpus). motif du minimum ganadero à 70 % : Res. MTESS 240/2022 et 948/2022 (Impuestos Py, copies Wayback, en attente de versement) ; Res. 127/2022 et 196/2022 non lues (montant 100 % SML) -->
+<!-- Annexes des Res. MTESS 507/2024, 677/2025 (copie ARP) et 670/2026 (mtess.gov.py par r.jina.ai) relevées le 2026-12-26 (sélection : data/series/sml-diferenciados.csv ; copies 2025-2026 versées au corpus le 2026-12-26). motif du minimum ganadero à 70 % : Res. MTESS 240/2022 et 948/2022 (Impuestos Py, copies Wayback versées au corpus) ; Res. 127/2022 et 196/2022 non lues (montant 100 % SML) -->
 
 Según el MTESS, la competencia del ministerio en la política salarial del sector privado descansa en el artículo 40, numeral 15, de la Ley 5115/2013, modificada por la Ley 6320/2019 [@mtess_reporte_tecnico_2_2024, p. 2].
 
