@@ -1045,6 +1045,26 @@
   "note": "Sanción 19-12-1968, promulgación 26-12-1968 (BACN); vigencia 1-02-1969 (art. 61). Texto leído en BACN."
  },
  {
+  "id": "mef_ifp_pgn2019",
+  "type": "report",
+  "title": "Informe de Finanzas Públicas de la República del Paraguay — Proyecto de Presupuesto General de la Nación 2019",
+  "author": [
+   {
+    "literal": "Ministerio de Hacienda"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2019.pdf",
+  "note": "§ 4.2.1.2 «Impuesto a la Renta Personal (IRP)», pp. 103-104 impresas (pp. 110-111 del PDF): historia (Ley 248/71, Ley 125/91, Ley 2421/04, Ley 4673/12) y Gráfico 4.2.1.2.1 (recaudación y contribuyentes 2012-2017). Copia local: corpus/mef/ifp-pgn2019.pdf."
+ },
+ {
   "id": "mef_ifp_pgn2020",
   "type": "report",
   "title": "Informe de Finanzas Públicas de la República del Paraguay — Proyecto de Presupuesto General de la Nación 2020",
@@ -1062,7 +1082,7 @@
   },
   "language": "es",
   "URL": "https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2020.pdf",
-  "note": "Cuadro N° 1.2.1 «Ingresos Fiscales 2017-2018» (p. 11 del PDF). Copia local: corpus/mef/ifp-pgn2020.pdf."
+  "note": "Cuadro N° 1.2.1 «Ingresos Fiscales 2017-2018» (p. 11 del PDF). Copia local: corpus/mef/ifp-pgn2020.pdf. § «Un IRP no recaudador y no progresivo», pp. 110-112 impresas (pp. 117-119 del PDF); IRP 2018, p. 5."
  },
  {
   "id": "mef_ifp_pgn2021",
@@ -1082,7 +1102,7 @@
   },
   "language": "es",
   "URL": "https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2021.pdf",
-  "note": "Cuadro N° 1.2.1 «Ingresos Fiscales 2018-2019» (p. 13 del PDF). Copia local: corpus/mef/ifp-pgn2021.pdf."
+  "note": "Cuadro N° 1.2.1 «Ingresos Fiscales 2018-2019» (p. 13 del PDF). Copia local: corpus/mef/ifp-pgn2021.pdf. IRP 2019 (+9,8 %), p. 6."
  },
  {
   "id": "mef_ifp_pgn2022",
@@ -1102,7 +1122,7 @@
   },
   "language": "es",
   "URL": "https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2022.pdf",
-  "note": "Cuadro N° 1.2.1 «Ingresos Fiscales 2019-2020» (p. 13 del PDF). Copia local: corpus/mef/ifp-pgn2022.pdf."
+  "note": "Cuadro N° 1.2.1 «Ingresos Fiscales 2019-2020» (p. 13 del PDF). Copia local: corpus/mef/ifp-pgn2022.pdf. IRP 2020 (−11,4 %), p. 5; objetivos e impacto de la Ley 6380/19 (2020), pp. 133-134 impresas (pp. 141-142 del PDF)."
  },
  {
   "id": "mef_ifp_pgn2023",
@@ -1122,7 +1142,7 @@
   },
   "language": "es",
   "URL": "https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2023.pdf",
-  "note": "Cuadro N° 1.2.1 «Ingresos Fiscales 2020-2021» (p. 12 del PDF); IVA interno e importaciones 2021 (p. 13). Copia local: corpus/mef/ifp-2023.pdf. Autor (Hacienda o MEF) a confirmar en la portada."
+  "note": "Cuadro N° 1.2.1 «Ingresos Fiscales 2020-2021» (p. 12 del PDF); IVA interno e importaciones 2021 (p. 13). Copia local: corpus/mef/ifp-2023.pdf. Autor (Hacienda o MEF) a confirmar en la portada. IRP 2021 (+35,5 %), p. 13; impacto de la Ley 6380/19 (2021), pp. 131-132."
  },
  {
   "id": "lanacion_veto_iva_2022",
