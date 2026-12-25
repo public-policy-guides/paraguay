@@ -3826,5 +3826,19 @@
   "URL": "http://web.archive.org/web/20260818053718/https://impuestospy.com/impuestos/resolucion-mtess-n-948-2022/",
   "language": "es",
   "note": "Texte lu sur la compilation privée Impuestos Py (copie Wayback du 18-08-2026), édition non officielle ; copie en attente de versement au corpus du dépôt de sources."
+ },
+ {
+  "id": "cgr-ips-auditoria-2022",
+  "type": "report",
+  "title": "Informe final de la auditoría financiera y de cumplimiento al Instituto de Previsión Social, ejercicio fiscal 2022 (Resolución CGR N° 758/22, artículo 1°, numeral 6)",
+  "author": [
+   {
+    "literal": "Contraloría General de la República"
+   }
+  ],
+  "publisher-place": "Asunción",
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1697214573.pdf",
+  "language": "es",
+  "note": "122 p. (PDF numérisé, publié sur le portail de l'IPS le 13-10-2023) ; « Análisis de los Estados Financieros », cuadro comparativo del estado de resultados 2022-2021 (cuenta 512). Lu par la passerelle r.jina.ai (copie en attente de versement au corpus du dépôt de sources)."
  }
 ]

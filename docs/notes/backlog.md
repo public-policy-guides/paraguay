@@ -732,6 +732,10 @@
       du SML 2 550 307, Acta CONASAM 005/2022 « a propuesta del sector empleador » ; catégories A/B par têtes de bétail
       supprimées). Textes lus sur Impuestos Py (Wayback ; édition non officielle) ; clés mtess-res-240-2022, -948-2022 ×3 ;
       registre sources PR #6 → 9d0a1a4. RESTE : Res. 127/2022 et 196/2022 non lues ; texte officiel MTESS (moteur en POST).
+      FAIT aussi : IPS, baisse 2021 du compte 512 : audit CGR de l'exercice 2022 (portail IPS, archivo 1697214573, comparatif
+      2022-2021 : 8 459 539 / 6 836 644 M) confirme le montant 2021 sans l'expliquer → phrase en + es dans _ips ; clé
+      cgr-ips-auditoria-2022 ×3 ; registre PR #7 → d522b41. INDECIDABLE d'ici : audit CGR de l'exercice 2021 (comparatif 2020)
+      — contraloria.gov.py injoignable (direct, r.jina.ai, web_fetch) ; transparence IPS t=12 : dictámenes 2013-2014 seulement.
 - [ ] (43e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) FAIT : annexe de la Res. MTESS 507/2024
       relevée (pp. 6-23, pdftotext) → sec-sml-diferenciados en + es : prose (la plupart des minima à +1,0 % du SML ; banque
       4 520 804 → 5 894 855 selon l'ancienneté ; sécurité privée 4 197 464 = 1,5 × SML pour 12 h, art. 205 b) ; ganaderos
