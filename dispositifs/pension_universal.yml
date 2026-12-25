@@ -293,6 +293,7 @@ etapes:
 
 parametres:
   - id: pu_edad
+    chemin: beneficios_sociales.adultos_mayores.pension_alimentaria.edad_minima
     libelle: Age, general eligibility
     regime: general
     unite: years

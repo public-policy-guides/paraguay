@@ -346,6 +346,7 @@ etapes:
 
 parametres:
   - id: iva_tasa_general
+    chemin: impuestos.iva.tasa_general
     libelle: Taux général
     unite: "%"
     valeurs:
@@ -359,6 +360,7 @@ parametres:
         libelle: Tasa general
 
   - id: iva_tasa_reducida
+    chemin: impuestos.iva.tasa_reducida
     libelle: Taux réduit
     unite: "%"
     glossaire: canasta-familiar
