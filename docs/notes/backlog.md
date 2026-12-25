@@ -788,6 +788,11 @@
       dictionnaire des E01 (lectures probables seulement : E01KDE pension universelle, E01IDE Tekoporã ?, E01HDE retraite) ;
       brut/net des salaires ; fichier Agregado de l'EIGCV (IVA par produit). ppg-doctor --data : 2 échecs ceq-tunisie
       (form sur nature non sources), hors chantier.
+- [x] (48e session, horloge 25-12) Socle monté à core 2ef557e (#164 : « 1860/50 » = « 1860/1950 ») : lock text 25 → 26/27
+      (guide PR #41 fusionnée, main 4208d22). Seul écart restant : pu_edad (Decreto 2519/2024 non lu, absent du modèle, assumé).
+- [ ] (48e session) Réseau : dnit.gov.py, contraloria.gov.py, mtess.gov.py toujours 000 ; Wayback CDX renvoie la page
+      d'erreur « Internet Archive » (mtess, dnit, contraloria). Restes inchangés (xlsx DNIT IRP 2023-2025, audit CGR 2021,
+      Res. MTESS 196/2022).
 - [ ] (47e session) Réseau : dnit.gov.py, contraloria.gov.py, mtess.gov.py 000 ; r.jina.ai 422 ; Wayback intermittent
       (CDX dnit.gov.py/documents/* : 5 000 premières entrées sans xlsx « Recaudación », puis « Temporarily Offline »).
       Modèle openfisca-paraguay#14 fusionné et 0.5.3 publiée par roadmap (main = tête de branche, instantané inchangé) → guide #39 fusionné.
