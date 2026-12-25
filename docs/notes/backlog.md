@@ -716,6 +716,18 @@
       À VÉRIFIER : dispositif irp, entrée 2022 (7047) date_effet 2022-05-10 = signature ; sans clause de vigueur, la
       publication est du 12-05-2022 (règle à appliquer comme pour les lois). Salaire minimum : 2023 (Decreto 9584 lu,
       G 2 680 373) peut entrer au tableau et aux paramètres (TODO rédacteur/données, l. 142).
+- [ ] (41e session, suite) Lot P (documentaliste, docs/notes/recherches-lot-p.md ; IPS + MTESS par r.jina.ai ; copies
+      sources-paraguay/corpus/ips + PROVENANCE, NON INSCRITES au registre) — À INTÉGRER dans cotisations_sociales/_ips en + es
+      après contrôle sur les copies : tabla de aportes 2026 (c=372, 4 images : 9 % + 16,5 % = 25,5 % ; plancher SML
+      G 3 044 000 ; pas de plafond vu ; volontaires 13 %, continuité 12,5 %, micro-entrepreneur 23 % ; aguinaldo exclu DL
+      1860 art. 76 a)) ; Anuarios IPS 2014-2025 (c=289 ; 8 lus) : cotisants 743 852 (2016) → 1 043 644 (2025), pensions
+      112 637 (déc. 2025, 434,5 Mm/mois), « Cont. a la Seguridad Social » 11 157 Mm (2025), dépense de pensions 2016-2025
+      (2024 : 4 965 Mm) → séries py-ips-* (TODO l. 184 de _ips) ; affiliés volontaires déc. 2025 (Ley 4933/2013, pas 3404) ;
+      compilation IPS 412 p. (dates des textes) ; Res. MTESS 507/2024 = reglamenta Decreto 1909/2024 (relais ARP) — utile au
+      chapitre SML (Decreto 1909 non trouvé à la Gaceta). Accès nouveau : wsrv.nl/?url=… pour les images IPS.
+      Reports du lot : BESS antérieurs à 2024 ; Anuarios 2018, 2019, 2021, 2022 ; pages imprimées à recontrôler ; Res. MTESS
+      670/2026 ; résolutions du Consejo ; Ley 1652/2000 ; Observatorio IPS ; cotisations 2010-2013 ; ventilation par fonds ;
+      nombre d'employeurs ; plafond ; informe actuarial FCJP. Consultas no vinculantes DNIT parcourues : rien sur les pensions.
 - [ ] (41e session, 2026-12-26, chantier TXT-03 / jalon py-j8) Pistes r.jina.ai + IFP du corpus. FAIT en + es dans _irp :
       (a) Ley 248/1971 : premier impôt sur le revenu des personnes, bref, suspendu puis abrogé par la Ley 125/1991, d'après
       le Ministerio de Hacienda (IFP PGN 2019, p. 103 ; clé mef_ifp_pgn2019 nouvelle ×3) — texte de la Ley 248/1971 NON LU
