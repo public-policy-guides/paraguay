@@ -716,6 +716,16 @@
       À VÉRIFIER : dispositif irp, entrée 2022 (7047) date_effet 2022-05-10 = signature ; sans clause de vigueur, la
       publication est du 12-05-2022 (règle à appliquer comme pour les lois). Salaire minimum : 2023 (Decreto 9584 lu,
       G 2 680 373) peut entrer au tableau et aux paramètres (TODO rédacteur/données, l. 142).
+- [ ] (44e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) FAIT : Balances anuales de gestión pública
+      (BAGP) DNIT 2014-2019, 2021, 2022, 2024 lus par r.jina.ai (2020 sans IRP ; 2025 : page vide, deux moteurs essayés) →
+      _irp en + es : série IRP en un seul concept (efectiva + créditos fiscales, hors Aduanas) 2016-2022 : 141 268, 200 799,
+      277 655, 304 154, 259 916, 352 412, 434 302 M (BAGP 2017, informe 2019, informe 2021, BAGP 2022 p. 15 ; années communes
+      concordantes) ; montants IFP 2012-2017 = recaudación efectiva des BAGP (2018 : 264 999 M, +32,4 % = 200 150 × 1,324) ;
+      inscrits IRP cumulés (BAGP) = comptes du RUC 2014-2017, légèrement inférieurs en 2018-2019 ; déclarations IRP absentes
+      des BAGP. Clés dnit-bagp-2014/15/16/17/18/22 ×3 ; registre sources PR #5 → 44f80e0 (copies EN ATTENTE,
+      ~/projets/attente-corpus-paraguay/dnit/balance-*.jina.md).
+      RESTE IRP : 2023-2025 dans le même concept (xlsx DNIT « Recaudación por impuesto » ; BAGP 2025 illisible) ; nombre de
+      déclarations IRP (non publié dans les BAGP ni les informes lus).
 - [ ] (43e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) FAIT : annexe de la Res. MTESS 507/2024
       relevée (pp. 6-23, pdftotext) → sec-sml-diferenciados en + es : prose (la plupart des minima à +1,0 % du SML ; banque
       4 520 804 → 5 894 855 selon l'ancienneté ; sécurité privée 4 197 464 = 1,5 × SML pour 12 h, art. 205 b) ; ganaderos
