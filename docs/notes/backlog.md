@@ -726,6 +726,12 @@
       ~/projets/attente-corpus-paraguay/dnit/balance-*.jina.md).
       RESTE IRP : 2023-2025 dans le même concept (xlsx DNIT « Recaudación por impuesto » ; BAGP 2025 illisible) ; nombre de
       déclarations IRP (non publié dans les BAGP ni les informes lus).
+      FAIT aussi : motif du minimum ganadero à 70 % → sec-sml-diferenciados en + es : Res. MTESS 240/2022 (25-02-2022, retrait
+      des Res. 127 et 196/2022 qui égalaient le SML ; demande patronale 70 % au CONASAM, « casa, habitación y alimentos » ;
+      contre-proposition ouvrière 100 % dont 30 % en espèces possible) et Res. 948/2022 (24-06-2022 : 1 785 215 G = 70,0 %
+      du SML 2 550 307, Acta CONASAM 005/2022 « a propuesta del sector empleador » ; catégories A/B par têtes de bétail
+      supprimées). Textes lus sur Impuestos Py (Wayback ; édition non officielle) ; clés mtess-res-240-2022, -948-2022 ×3 ;
+      registre sources PR #6 → 9d0a1a4. RESTE : Res. 127/2022 et 196/2022 non lues ; texte officiel MTESS (moteur en POST).
 - [ ] (43e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) FAIT : annexe de la Res. MTESS 507/2024
       relevée (pp. 6-23, pdftotext) → sec-sml-diferenciados en + es : prose (la plupart des minima à +1,0 % du SML ; banque
       4 520 804 → 5 894 855 selon l'ancienneté ; sécurité privée 4 197 464 = 1,5 × SML pour 12 h, art. 205 b) ; ganaderos
