@@ -208,12 +208,15 @@ El impuesto a pagar resulta de seis pasos.
    administración tributaria designar agentes de retención [@ley6380_2019, art. 54]. El decreto
    reglamentario los designa para los dividendos, las regalías, la venta de inmuebles y los premios de
    juegos de azar, y desde 2021 para los administradores de inmuebles, pero ninguno para los salarios
-   ordinarios [@decreto3184_2019, Anexo arts. 45-50; @decreto4661_2020, art. 9]; no se ha leído aquí si
-   la administración tributaria designó alguno por resolución general. Se aplica un
+   ordinarios [@decreto3184_2019, Anexo arts. 45-50; @decreto4661_2020, art. 9]. La resolución general
+   de 2020 de la administración tributaria tampoco designa ninguno: sus disposiciones sobre retención
+   solo atañen a los excedentes que distribuyen las mutuales y, para los trabajadores independientes,
+   a los pagos a no residentes [@rg69_2020, arts. 6 y 30]. La declaración se presenta con el
+   Formulario N° 515 [@rg69_2020, art. 28]. Se aplica un
    régimen especial al personal diplomático y militar en el exterior, gravado mediante un pago único y
    definitivo sobre una base presunta [@decreto3184_2019, Anexo arts. 63-64].
 
-<!-- Lot L : l'Anexo du Decreto 3184 (Gaceta) ne désigne aucun agent de retenue sur salaires (arts. 45-50, 64 seulement). TODO (documentaliste) : R.G. 69/2020 — désignation éventuelle d'agents de retenue sur salaires ; ne rien affirmer sur la pratique avant lecture. Lot K : arts. 1-7 lus sur relais, aucune retenue générale sur salaires ; cartilla DNIT IRP-RSP (relais) : aucun employeur général parmi les agents ; arts. 8-40 non lus. -->
+<!-- Lot L : l'Anexo du Decreto 3184 (Gaceta) ne désigne aucun agent de retenue sur salaires (arts. 45-50, 64 seulement). Lot O : R.G. 69/2020 lue en entier (texte DNIT via r.jina.ai, docs/notes/recherches-lot-o.md) : aucun agent de retenue sur salaires (arts. 6 mutuales, 30 INR, 31 aguinaldo des diplomates = art. 63-64 de l'Anexo). Lot K : arts. 1-7 lus sur relais, aucune retenue générale sur salaires ; cartilla DNIT IRP-RSP (relais) : aucun employeur général parmi les agents ; arts. 8-40 non lus. -->
 
 ::: {.callout-note title="Fórmula: el impuesto sobre las rentas de servicios personales"}
 
@@ -259,7 +262,7 @@ De esta cadena se desprenden cuatro características.
 
 {{< include _gen/irp-calcul-registre.md >}}
 
-<!-- TODO (documentaliste) R.G. 69/2020 : retenues sur salaires éventuelles, retraites contributives (IPS) imposables ou non (art. 56 n° 8 ne vise que les pensions « graciables o no contributivas »), plafonds et formulaires — rien de cela au premier plan avant lecture -->
+<!-- Lot O : R.G. 69/2020 lue (docs/notes/recherches-lot-o.md) : pas de retenue sur salaires ; pensions contributives non traitées (arts. 27, 35 seulement) ; formulaires 515/516 (art. 40) ; aucun plafond nouveau. -->
 
 <!-- TODO (rédacteur) le barème est un tableau court non replié ; la liste des dépenses (arts. 64-68) va dans le registre replié -->
 
@@ -307,8 +310,11 @@ sujetos al IDU, dejaron de estarlo [@decreto3184_2019, art. 3].
 
 **Entre 2020 y 2026**, el impuesto solo se ajustó por vía reglamentaria: el Decreto 3184/2019 del 30
 de diciembre de 2019 reglamenta ambas categorías [@decreto3184_2019]; la Resolución General N°
-69/2020 de la administración tributaria, del 5 de noviembre de 2020, reglamenta el IRP y aprueba los
-formularios de declaración [@rg69_2020, art. 1]; el Decreto 3667/2020 del [5 de junio de 2020]{.insecable},
+69/2020 de la administración tributaria, del 5 de noviembre de 2020, reglamenta el IRP — los
+documentos que respaldan ingresos y egresos, la declaración anual con el Formulario N° 515 para las
+rentas de servicios personales y el N° 516 para las rentas del capital, disponibles desde el 1 de
+diciembre de 2020 — y entra en vigencia al día siguiente de su publicación [@rg69_2020, arts. 7,
+27-28, 40-41]; el Decreto 3667/2020 del [5 de junio de 2020]{.insecable},
 dictado en el marco de la emergencia del COVID-19, postergó la retención sobre los premios de juegos
 de azar del 30 de junio de 2020 al 1 de enero de 2021 [@decreto3667_2020, art. 1].
 
@@ -397,10 +403,14 @@ Gaceta Oficial, ese artículo cierra indicando que reglamenta el numeral 8 del a
 pero no contiene ninguna cláusula de exoneración propia, y ningún otro artículo del anexo trata de
 esas jubilaciones [@decreto3184_2019, Anexo art. 10]. Asesores tributarios leen esa definición como
 una extensión de la exoneración a las jubilaciones contributivas, pero la ley misma solo exonera las
-jubilaciones graciables o no contributivas, y la resolución general de la administración tributaria
-no se ha leído aquí; su tratamiento no queda, por tanto, establecido aquí.
+jubilaciones graciables o no contributivas. La resolución general de 2020 de la administración
+tributaria tampoco trata las jubilaciones como renta: solo menciona la jubilación para excluir los
+aportes del trabajador de los sueldos que los empleadores le informan, y no cuenta ningún documento
+de jubilación entre los que respaldan las rentas de servicios personales [@rg69_2020, arts. 27 y
+35]. Ningún texto leído aquí dice, pues, si las jubilaciones contributivas están gravadas o
+exoneradas; su tratamiento no queda, por tanto, establecido aquí.
 
-<!-- Lot K (docs/notes/recherches-lot-k.md, Q4) : Decreto 3184 Anexo art. 10 lu sur relais (impuestospy) ; lecture « exonérées » = cabinet RSA (V-secondaire). Gaceta n° 253 lue (OCR, pp. 379-404, lot L, docs/notes/recherches-lot-l.md) : art. 10 = liste d'entités + « Reglamenta: Num. 8 del Art. 56 de la Ley », aucune formule d'exonération ; art. 12 (jubilación privada avant 55 ans) et art. 54 n° 3 (2022, retrait anticipé) seuls autres passages. Option A « non établi » maintenue (décision utilisateur 2026-12-19). TODO (documentaliste) R.G. 69/2020 arts. 8-40 (DNIT, injoignable ; absente de la Gaceta) ; arts. 55-62 de l'Anexo relus (lot N) : l'art. 57 vise les dons (5 %), aucune cotisation IPS ; l'IPS n'apparaît qu'à l'art. 10 -->
+<!-- Lot K (docs/notes/recherches-lot-k.md, Q4) : Decreto 3184 Anexo art. 10 lu sur relais (impuestospy) ; lecture « exonérées » = cabinet RSA (V-secondaire). Gaceta n° 253 lue (OCR, pp. 379-404, lot L, docs/notes/recherches-lot-l.md) : art. 10 = liste d'entités + « Reglamenta: Num. 8 del Art. 56 de la Ley », aucune formule d'exonération ; art. 12 (jubilación privada avant 55 ans) et art. 54 n° 3 (2022, retrait anticipé) seuls autres passages. Option A « non établi » maintenue (décision utilisateur 2026-12-19). R.G. 69/2020 lue en entier (lot O) : aucune clause sur les pensions comme revenu (art. 27 : documents de revenus sans pension ; art. 35 : cotisations exclues du sueldo déclaré) → « non établi » maintenu, réserve désormais : aucun texte lu ne tranche ; arts. 55-62 de l'Anexo relus (lot N) : l'art. 57 vise les dons (5 %), aucune cotisation IPS ; l'IPS n'apparaît qu'à l'art. 10 -->
 
 El número de personas alcanzadas por el IRP no se mide en esta edición: no se publica aquí ninguna
 serie primaria de contribuyentes o de declaraciones.
@@ -442,7 +452,8 @@ inmuebles, bienes muebles, acciones o participaciones, o en la cesión de derech
 gravada es la menor entre el 30 % del precio de venta y la ganancia real — precio menos costo de
 adquisición y gastos —, cuando esta última está respaldada por documentos. En los alquileres, el
 contribuyente elige entre el 50 % de la renta percibida y la renta neta del impuesto inmobiliario,
-mantenimiento y gastos de administración documentados. Las regalías, intereses y dividendos no
+mantenimiento y gastos de administración documentados; se computan las cuotas efectivamente cobradas
+en el ejercicio, excluido el IVA [@rg69_2020, art. 3]. Las regalías, intereses y dividendos no
 sujetos al IDU se gravan sobre su monto total. Las ventas de bienes muebles están exoneradas hasta un
 acumulado de G 20.000.000 al año [@ley6380_2019, art. 56 n° 3].
 
@@ -465,7 +476,7 @@ enero de 2020.
 
 {{< include _gen/irp-rgc-registre.md >}}
 
-<!-- Lot L (Gaceta n° 253) : « treinta (30) días hábiles » aux arts. 60 (inscription, services personnels), 40 (inscription, revenus de capital ; rédaction 2022) et 3 (décès, succession indivise) de l'Anexo ; loyers = arts. 13-16 (art. 15 : base = le moindre de 50 % du loyer ou du loyer net des frais). TODO (documentaliste) R.G. 69/2020 pour les loyers (DNIT, absente de la Gaceta) -->
+<!-- Lot L (Gaceta n° 253) : « treinta (30) días hábiles » aux arts. 60 (inscription, services personnels), 40 (inscription, revenus de capital ; rédaction 2022) et 3 (décès, succession indivise) de l'Anexo ; loyers = arts. 13-16 (art. 15 : base = le moindre de 50 % du loyer ou du loyer net des frais). R.G. 69/2020 art. 3 (loyers : cuotas efectivamente cobradas, hors IVA) intégré (lot O) -->
 
 ## Recaudación {#sec-irp-rendement}
 

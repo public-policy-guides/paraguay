@@ -350,9 +350,9 @@ etapes:
           formularios de declaración, del 5 de noviembre de 2020.
     textes:
       - titre: Resolución General N° 69/2020 (SET) por la cual se reglamentan las disposiciones relativas al IRP y se aprueban los formularios de declaraciones juradas
-        article: encabezado y art. 1 (contenido ulterior no leído)
+        article: arts. 1-42 (retenciones arts. 6 y 30; documentación arts. 7 y 27; formularios 515 y 516, art. 40; vigencia art. 41)
         cle: rg69_2020
-        lecture: texte lu sur relais non officiel (baselegal.com.py) jusqu'à l'art. 1 seulement
+        lecture: texte entier lu sur le site de la DNIT (conversion r.jina.ai du PDF officiel, 18 p.), 2026-12-26
 
 parametres:
   - id: irp_rsp_bareme
