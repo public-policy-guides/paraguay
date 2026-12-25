@@ -716,6 +716,12 @@
       À VÉRIFIER : dispositif irp, entrée 2022 (7047) date_effet 2022-05-10 = signature ; sans clause de vigueur, la
       publication est du 12-05-2022 (règle à appliquer comme pour les lois). Salaire minimum : 2023 (Decreto 9584 lu,
       G 2 680 373) peut entrer au tableau et aux paramètres (TODO rédacteur/données, l. 142).
+- [ ] (43e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) FAIT : annexe de la Res. MTESS 507/2024
+      relevée (pp. 6-23, pdftotext) → sec-sml-diferenciados en + es : prose (la plupart des minima à +1,0 % du SML ; banque
+      4 520 804 → 5 894 855 selon l'ancienneté ; sécurité privée 4 197 464 = 1,5 × SML pour 12 h, art. 205 b) ; ganaderos
+      1 958 816 = 70 % du SML, motif NON ÉTABLI ; tarifs fluviaux et panaderías) + tableau replié tbl-sml-diferenciados
+      (21 postes ; série data/series/sml-diferenciados.csv ; test_sml_diferenciados : jornal = mensuel/26 ± 1) — PR #21.
+      RESTE (SML) : motif du minimum ganadero à 70 % (Code du travail, régime rural ? texte non lu) ; Res. 677/2025, 670/2026.
 - [ ] (42e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) Lot P INTÉGRÉ. FAIT : registre des sources
       (sources-paraguay 1714f56 : entrée IPS complétée + « MTESS — normativa », Res. 507/2024) ; guide PR #19 (_ips en + es) :
       compilation IPS → taux d'avant 1992 (charte 5/10/1,5, date 1950 ou 1965 non tranchée ; Ley 427/1973 : 6/12 + 2,5 % groupé
