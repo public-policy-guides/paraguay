@@ -188,9 +188,12 @@ El impuesto a pagar resulta de seis pasos.
    [@decreto3184_2019, Anexo art. 62]. Como el umbral cuenta el ingreso bruto *gravado* [@ley6380_2019,
    art. 62] y el aporte propio del trabajador queda excluido de él [@ley6380_2019, art. 63], un
    empleado que paga el aporte IPS del 9 % solo supera el umbral cuando su salario anual excede
-   aproximadamente G 87,9 millones (G 80.000.000 / 0,91 = G 87.912.088). Ningún texto aquí
-   identificado lo afirma de manera explícita: es la lectura de los artículos 62 y 63 adoptada en
-   esta guía.
+   aproximadamente G 87,9 millones (G 80.000.000 / 0,91 = G 87.912.088). Ninguna ley ni decreto lo
+   afirma de manera explícita, pero la administración tributaria aplicó esta lectura en una consulta
+   vinculante: para un salario de G 7.200.000 mensuales, descontó el aporte jubilatorio de 9 %,
+   obtuvo G 78.624.000 en el año, menos de G 80.000.000, y concluyó que el umbral se aprecia sobre
+   los ingresos una vez excluido el aporte [@dnit-cv-irp-ingresos-aporte]. Una consulta vinculante
+   obliga a la administración solo respecto de quien consulta y de los hechos expuestos.
 4. **Renta neta.** La renta neta es el ingreso bruto menos los gastos de la actividad y los gastos
    personales del contribuyente y de los [*familiares a cargo*](#g-familiares-a-cargo), los
    dependientes que enumera la ley [@ley6380_2019, arts. 64-66]. Los gastos deben estar documentados,
@@ -423,7 +426,14 @@ tributaria tampoco trata las jubilaciones como renta: solo menciona la jubilaci�
 aportes del trabajador de los sueldos que los empleadores le informan, y no cuenta ningún documento
 de jubilación entre los que respaldan las rentas de servicios personales [@rg69_2020, arts. 27 y
 35]. Ningún texto leído aquí dice, pues, si las jubilaciones contributivas están gravadas o
-exoneradas; su tratamiento no queda, por tanto, establecido aquí.
+exoneradas. Una consulta vinculante de la administración tributaria, del primer semestre de 2021,
+apunta a una lectura amplia: aplicó la exoneración del art. 56 n° 8, leída con la definición del
+art. 10 del anexo, a los excedentes acreditados a las cuentas individuales de una mutual de
+jubilación voluntaria, cuyos fondos se forman con los aportes de los asociados y sus rendimientos, y
+la eximió de retener el IRP sobre rentas del capital por esos excedentes
+[@dnit-cv-irp-rgc-excedentes-jubilatorios]. Tal consulta obliga a la administración solo respecto
+de quien consulta, y no se refiere a las jubilaciones del IPS ni de la Caja Fiscal; el tratamiento de
+las jubilaciones contributivas no queda, por tanto, establecido aquí.
 
 <!-- Lot K (docs/notes/recherches-lot-k.md, Q4) : Decreto 3184 Anexo art. 10 lu sur relais (impuestospy) ; lecture « exonérées » = cabinet RSA (V-secondaire). Gaceta n° 253 lue (OCR, pp. 379-404, lot L, docs/notes/recherches-lot-l.md) : art. 10 = liste d'entités + « Reglamenta: Num. 8 del Art. 56 de la Ley », aucune formule d'exonération ; art. 12 (jubilación privada avant 55 ans) et art. 54 n° 3 (2022, retrait anticipé) seuls autres passages. Option A « non établi » maintenue (décision utilisateur 2026-12-19). R.G. 69/2020 lue en entier (lot O) : aucune clause sur les pensions comme revenu (art. 27 : documents de revenus sans pension ; art. 35 : cotisations exclues du sueldo déclaré) → « non établi » maintenu, réserve désormais : aucun texte lu ne tranche ; arts. 55-62 de l'Anexo relus (lot N) : l'art. 57 vise les dons (5 %), aucune cotisation IPS ; l'IPS n'apparaît qu'à l'art. 10 -->
 
