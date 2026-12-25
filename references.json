@@ -3780,5 +3780,51 @@
   "URL": "https://www.dnit.gov.py/documents/20123/373880/Balance+Anual+de+Gesti%C3%B3n+P%C3%BAblica_2022.pdf/453af365-d2ea-2ad5-fddb-0c5e459429f3?t=1686187487051",
   "language": "es",
   "note": "17 p. ; « Reporte de Recaudación Total » (efectivo + crédito fiscal, Marangatu), p. 15. Lu par la passerelle r.jina.ai (copie en attente de versement au corpus du dépôt de sources)."
+ },
+ {
+  "id": "mtess-res-240-2022",
+  "type": "legislation",
+  "title": "Resolución MTESS N° 240/2022 por la cual se deja sin efecto las Resoluciones MTESS N° 127/2022 de fecha 01 de febrero de 2022, y N° 196/2022 de fecha 17 de febrero de 2022",
+  "author": [
+   {
+    "literal": "Ministerio de Trabajo, Empleo y Seguridad Social"
+   }
+  ],
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     2,
+     25
+    ]
+   ]
+  },
+  "URL": "http://web.archive.org/web/20260608181614/https://impuestospy.com/impuestos/resolucion-mtess-n-240-2022/",
+  "language": "es",
+  "note": "Texte lu sur la compilation privée Impuestos Py (copie Wayback du 08-06-2026), édition non officielle ; copie en attente de versement au corpus du dépôt de sources."
+ },
+ {
+  "id": "mtess-res-948-2022",
+  "type": "legislation",
+  "title": "Resolución MTESS N° 948/2022 por la cual se reglamenta los sueldos y jornales mínimos de trabajadores rurales de establecimientos ganaderos en todo el territorio de la República",
+  "author": [
+   {
+    "literal": "Ministerio de Trabajo, Empleo y Seguridad Social"
+   }
+  ],
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     6,
+     24
+    ]
+   ]
+  },
+  "URL": "http://web.archive.org/web/20260818053718/https://impuestospy.com/impuestos/resolucion-mtess-n-948-2022/",
+  "language": "es",
+  "note": "Texte lu sur la compilation privée Impuestos Py (copie Wayback du 18-08-2026), édition non officielle ; copie en attente de versement au corpus du dépôt de sources."
  }
 ]
