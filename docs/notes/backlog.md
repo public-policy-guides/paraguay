@@ -723,8 +723,14 @@
       « non établi » maintenu, mais la réserve « R.G. 69 non lue » de py-j8 est LEVÉE : aucun des trois textes (Ley 6380
       art. 56 n° 8, Decreto 3184 art. 10, R.G. 69) ne tranche ; aucun agent de retenue sur salaires (arts. 6, 30, 31) ;
       formulaires 515/516, vigueur art. 41 ; loyers RGC art. 3 ; dispositif irp et note rg69_2020 (×3) mis à jour.
-      RESTE : consultas vinculantes / FAQ DNIT sur l'IRP des pensions (r.jina.ai) ; date de publication de la R.G. 69 ;
-      statistiques DNIT des contribuables IRP (TODO de _irp) par r.jina.ai ; autres pistes hors Gaceta inchangées (lot N).
+      SUITE : contribuables par obligation (DNIT, Marangatu, PDF 19-11-2026 lu par r.jina.ai, texte + capture) en prose
+      en + es dans _irp (IRP ancien 2013-2019 ; IRP personal/capital 2020-2024 et 31-10-2026 ; pas de colonne 2025 ;
+      obligations inscrites, pas des déclarations) ; clé dnit-contribuyentes-obligacion-2010-2026 (×3) ; copies au corpus.
+      RESTE : nombre de déclarations IRP ; consultas vinculantes / FAQ DNIT sur l'IRP des pensions (r.jina.ai) ; date de
+      publication de la R.G. 69 ; fichiers DNIT « Impuestos a la Renta 2024 » (lien non relevé) et recaudación par impôt
+      (série IRP longue, TODO données de _irp) ; autres pistes hors Gaceta inchangées (lot N) ; tester r.jina.ai sur
+      SILpy, BACN, IPS, MTESS.
+      NB : avertissement ppg-generate « py-mef-pobreza-total-ancienne-ponderation absente du cache » (antérieur, non bloquant).
 - [ ] (39e session, 2026-12-26, chantier TXT-03 / jalon py-j8) Lot N (juriste, docs/notes/recherches-lot-n.md ;
       balayage des pages d'édition de la Gaceta, ids 88890-98040 = 06-2024 → 12-2026, sommaires du Registro Oficial) :
       FAIT → SML 2021-2023 relus sur la Gaceta (OCR des Decretos 5561/5562, 7270, 9584 ; arts. cités) : 2023 au tableau
