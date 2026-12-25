@@ -93,11 +93,11 @@ rige, y los de la Ley 375/1956, quedaron obligados a aportar mensualmente al IPS
 jubilación o pensión «como recurso de los riesgos» de enfermedad, maternidad y accidentes
 [@ley1286_1987, art. 5]. La misma compilación da las tasas anteriores del régimen de base. En la carta orgánica tal como la
 reproduce — un texto en el que el IPS ha fundido, sin señalarlas, las modificaciones de la Ley
-1085/1965, que reescribió entre otros el artículo 17 —, los recursos eran cuotas del 5 % de los
+1085/1965 ([1965](#r-ips-1965)), que reescribió entre otros el artículo 17 —, los recursos eran cuotas del 5 % de los
 salarios a cargo de los trabajadores y del 10 % a cargo de los patrones, el 5 % de su pensión a cargo
 de los pensionados, y un aporte del Estado de «uno y medio por ciento» de los salarios
 [@ips-compilacion-leyes-2025, pp. 13-14, 52]; no está establecido, por tanto, si esas tasas datan de
-1950 o de 1965. La Ley N° 427, sancionada el [12 de diciembre de 1973]{.insecable}, reescribió de
+1950 o de 1965. La Ley N° 427, sancionada el [12 de diciembre de 1973]{.insecable} ([1973](#r-ips-1973-base)), reescribió de
 nuevo el artículo 17: los trabajadores pagaban el 6 % de sus salarios, los empleadores el 12 % y el
 Estado el 1,5 % de los salarios sobre los cuales imponen los empleadores
 [@ips-compilacion-leyes-2025, pp. 62-66 (Ley 427/1973, art. 1)]. La misma redacción añadía a la cuota
@@ -535,8 +535,8 @@ millones en 2025, en guaraníes corrientes [@ips-anuario-estadistico-2014;
 efectivamente recaudado: 4.023 miles de millones de PYG en 2014, de los cuales 2.276 de los
 empleadores y 1.747 de los asegurados [@ips-anuario-estadistico-2015]. La diferencia de unos 390 miles
 de millones en 2014 muestra que se trata de dos conceptos distintos. La serie del estado de
-resultados cae en 2021 (de 7.408 a 6.837 miles de millones) antes de volver a subir; el anuario no
-explica esa caída, y el año 2016 no se ha relevado aquí.
+resultados cae en 2021 (de 7.408 a 6.837 miles de millones) antes de volver a subir; ni el anuario de 2021
+ni el de 2022, que repite la cifra, explican esa caída [@ips-anuario-estadistico-2021, estado de resultados de ingresos 2018-2021; @ips-anuario-estadistico-2022, estado de resultados, ingresos], mientras que los ingresos totales recaudados según las cuentas presupuestarias siguen subiendo, de 7.950 miles de millones en 2020 a 8.316 miles de millones en 2021 [@ips-anuario-estadistico-2022, p. 133]. El estado de resultados de 2016 no figura en ninguno de los anuarios de 2016 a 2022 consultados aquí: los de 2017 y 2018 presentan un solo año, y las columnas comparativas comienzan en 2018.
 
 {{< include _gen/poids-ipsa-recettes.md >}}
 
@@ -551,7 +551,7 @@ jubilación y pensión, por un monto mensual de 434,5 miles de millones de PYG
 Jubilaciones ([Jubilaciones del IPS](../retraites/_ips.html#sec-ips-jubilaciones)). La recaudación por
 cotizante y en relación con la masa salarial no se mide en esta edición.
 
-<!-- Lot P (recherches-lot-p.md, § 2.2) : séries ips_anuario.* dans data/series/securite-sociale.csv. TODO (documentaliste) Anuarios 2018, 2019, 2021, 2022 (5.1.2 de 2016, explication de la baisse 2021) ; recettes par fonds dans les estados financieros ; cotisations 2010-2013 (anuarios absents du site) ; masse salariale -->
+<!-- Lot P (recherches-lot-p.md, § 2.2) : séries ips_anuario.* dans data/series/securite-sociale.csv. Anuarios 2018, 2019, 2021, 2022 lus le 2026-12-26 (5.1.2 de 2016 absent ; baisse 2021 non expliquée). TODO (documentaliste) recettes par fonds dans les estados financieros ; cotisations 2010-2013 (anuarios absents du site) ; masse salariale -->
 
 <!-- TODO (documentaliste) cotisations sociales dans les comptes nationaux (BCP) : base, opération — pour une éventuelle section « In the national accounts », pas avant -->
 
