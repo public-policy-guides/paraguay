@@ -731,8 +731,16 @@
       ÉCHECS : xlsx DNIT (« Recaudación por impuesto » 2016-2026) par r.jina.ai (524 / reset) ; BACN (422).
       NOUVEAU : r.jina.ai ouvre portal.ips.gov.py et www.mtess.gov.py (accueil lu) → pistes IPS (cotisations, pensions,
       memorias) et Res. MTESS 507/2024.
-      RESTE : niveaux IRP 2018-2021 ; nombre de déclarations IRP ; consultas vinculantes sur les pensions ; date de
+      RESTE : niveaux IRP 2018-2021 ; nombre de déclarations IRP ; date de
       publication R.G. 69 ; Ley 248/1971.
+      SUITE (même session) : consultas vinculantes DNIT (page lue en HTML par r.jina.ai, ~590 PDF) → _irp en + es :
+      (i) seuil de 80 M testé APRÈS exclusion de l'aporte de 9 % (consulta « Ingresos percibidos… », en ligne 2-05-2023 ;
+      clé dnit-cv-irp-ingresos-aporte ; lecture A de docs/notes/arbitrage-irp-ips.md confirmée) ; (ii) pensions : une
+      consulta (1er sem. 2021) applique l'exonération art. 56 n° 8 + art. 10 Anexo aux excédents d'une mutuelle de retraite
+      volontaire (clé dnit-cv-irp-rgc-excedentes-jubilatorios) → indice d'une lecture large, « non établi » MAINTENU
+      (option A ; à signaler à l'utilisateur : l'indice pourrait justifier de rouvrir la décision). Copies corpus/dnit/consultas.
+      Non intégrées (secondaires) : cotisations remboursées par la Caja Fiscal / Caja Bancaria non imposables (exercice 2018) ;
+      aportes retirés par anticipation non exclus (art. 63). Consultas NON VINCULANTES pas encore parcourues.
 - [ ] (40e session, 2026-12-26, chantier TXT-03 / jalon py-j8) Lot O (docs/notes/recherches-lot-o.md) : R.G. 69/2020
       LUE EN ENTIER (arts. 1-42) : PDF officiel de la DNIT converti par la passerelle r.jina.ai (site DNIT 000 en direct ;
       Wayback hors service) ; copie sources-paraguay/corpus/dnit/rg-69-2020-irp-dnit.jina.md + entrée « DNIT — normativa »

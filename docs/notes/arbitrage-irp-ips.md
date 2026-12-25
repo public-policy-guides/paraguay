@@ -35,3 +35,11 @@ Le texte est explicite : le num. 5 de l'art. 64 ne vise que le « aporte patrona
 - Chercher la doctrine DNIT sur « ingresos brutos » du seuil (consulta vinculante).
 - Corriger MICROPAR (§3 : IPS en num. 5) via retour au projet.
 - Vérifier le plafond des dons (Decreto art. 57) : base renta bruta ou ingresos ?
+
+## Mise à jour du 2026-12-26 (41e session)
+
+Lecture A **confirmée par l'administration** : consulta vinculante « IRP — Ingresos percibidos considerados para el IRP »
+(SET, PDF mis en ligne le 2-05-2023 ; clé `dnit-cv-irp-ingresos-aporte`) : salaire G 7 200 000 × 12 − aporte 9 %
+= G 78 624 000 < G 80 000 000 → pas d'inscription ; le seuil se teste après exclusion de l'aporte (arts. 62-63 Ley 6380 ;
+art. 60 Anexo 3184). Portée : vincule l'administration envers le seul consultant. Certitude : moyenne → forte.
+Copie : sources-paraguay/corpus/dnit/consultas/cv-irp-ingresos-percibidos-aporte.jina.md.

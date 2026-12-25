@@ -3370,5 +3370,47 @@
   "language": "es",
   "URL": "https://www.dnit.gov.py/documents/20123/286840/Cantidad+de+Contribuyentes+por+Obligaci%C3%B3n+y+Estado_A%C3%B1o+2010_Oct_2026.pdf/33579e76-a51f-a7e0-5212-24e94c744e92?t=1795087173635",
   "note": "Fuente: Sistema Marangatu. Cuenta las obligaciones activas, bloqueadas y en suspensión temporal en el RUC (no declaraciones). Sin columna 2025 en el cuadro por obligaciones. PDF de una página leído por r.jina.ai (texto y captura, 2026-12-26; sitio inaccesible en directo); copia en el corpus de fuentes (corpus/dnit)."
+ },
+ {
+  "id": "dnit-cv-irp-ingresos-aporte",
+  "type": "document",
+  "title": "Consulta vinculante: IRP — Ingresos percibidos considerados para el IRP",
+  "author": [
+   {
+    "literal": "Subsecretaría de Estado de Tributación, Departamento de Elaboración e Interpretación de Normas Tributarias"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     2
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.dnit.gov.py/documents/20123/215475/IRP_+Ingresos+percibidos+considerados+para+el+IRP.pdf/c4f1bb7a-ef93-a102-ee4d-f3688df70567?t=1683061718848",
+  "note": "Dictamen anonimizado y sin fecha propia; fecha = puesta en línea del PDF (2-05-2023). Salario de G 7.200.000 mensuales menos el aporte jubilatorio de 9 % = G 78.624.000 anuales, inferior a G 80.000.000: inscripción no exigible (Ley 6380 arts. 62-63; Decreto 3184 Anexo art. 60). Vincula solo respecto del consultante. Leído por r.jina.ai (2026-12-26); copia en el corpus de fuentes (corpus/dnit/consultas)."
+ },
+ {
+  "id": "dnit-cv-irp-rgc-excedentes-jubilatorios",
+  "type": "document",
+  "title": "Consulta vinculante: IRP-RGC — Tratamiento de excedentes que integran fondos jubilatorios",
+  "author": [
+   {
+    "literal": "Subsecretaría de Estado de Tributación, Departamento de Elaboración e Interpretación de Normas Tributarias"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.dnit.gov.py/documents/20123/218007/IRP-RGC_tratamiento+de+excedentes+que+integran+fondos+jubilatorios+N%C2%B01.pdf/ea10367b-bcb2-d1a8-d66d-19d160b3cfa6?t=1683071645029",
+  "note": "Dictamen anonimizado; la página de la DNIT lo clasifica entre las consultas vinculantes de enero a junio de 2021 (publicado dos veces, N° 1 y N° 2, mismo texto). Los excedentes acreditados a los fondos de capitalización individual de una mutual de jubilación voluntaria quedan comprendidos en la exoneración del art. 56 n° 8 de la Ley 6380/2019, leída con el art. 10 del Anexo del Decreto 3184/2019; sin retención del IRP-RGC (R.G. 69/2020 art. 6). Leído por r.jina.ai (2026-12-26); copia en el corpus de fuentes (corpus/dnit/consultas)."
  }
 ]
