@@ -3549,5 +3549,27 @@
   "URL": "https://portal.ips.gov.py/sistemas/ipsportal/contenido.php?c=372",
   "language": "es",
   "note": "Quatre images de la page c=372 (date = en-tête HTTP des images) ; copies corpus/ips par le proxy wsrv.nl. Document de vulgarisation, pas une norme."
+ },
+ {
+  "id": "mtess-res-507-2024",
+  "type": "legislation",
+  "title": "Resolución MTESS N° 507/2024 por la cual se reglamenta el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado en todo el territorio de la República",
+  "author": [
+   {
+    "literal": "Ministerio de Trabajo, Empleo y Seguridad Social"
+   }
+  ],
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     6
+    ]
+   ]
+  },
+  "URL": "https://www.arp.org.py/images/ima2022/Resolucin_MTESS_N_507_Salarios_Mnimos.pdf",
+  "language": "es",
+  "note": "Reglamenta el Decreto N° 1909 del 17-06-2024. PDF à signatures numériques MTESS des 30-06-2024 et 01-07-2024 (23 p.), copie relais de l'Asociación Rural del Paraguay ; lien sur mtess.gov.py non obtenu. Copie corpus/mtess du dépôt de sources."
  }
 ]
