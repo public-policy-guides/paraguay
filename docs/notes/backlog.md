@@ -791,6 +791,8 @@
 - [ ] (47e session) Réseau : dnit.gov.py, contraloria.gov.py, mtess.gov.py 000 ; r.jina.ai 422 ; Wayback intermittent
       (CDX dnit.gov.py/documents/* : 5 000 premières entrées sans xlsx « Recaudación », puis « Temporarily Offline »).
       Modèle openfisca-paraguay#14 fusionné et 0.5.3 publiée par roadmap (main = tête de branche, instantané inchangé) → guide #39 fusionné.
+      Modèle : deploy_parameters (main) cassé par legislation-parameters-explorer amont (PUBLIC_LANGUAGES requis) → PR #15
+      (PUBLIC_LANGUAGES="es,en") fusionnée, run main vert. Signalé à roadmap (autres pays probablement touchés).
 - [ ] (46e session) Réseau 25-12 : xlsx DNIT par r.jina.ai → 000 ; dnit.gov.py et contraloria.gov.py 000 ; Wayback sans
       capture de la Res. MTESS 196/2022. Inchangé.
 - [ ] (45e session) RESTE autonomes, essais du 26-12 : IRP 2023-2025 — la page DNIT « Estadísticas » (r.jina.ai, format html)
