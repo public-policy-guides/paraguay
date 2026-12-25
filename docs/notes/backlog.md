@@ -740,6 +740,12 @@
       le même jour par un cp en boucle que le garde n'a pas intercepté (contournement involontaire, signalé à l'utilisateur).
       RESTE IRP : série homogène (xlsx DNIT) ; nombre de déclarations IRP (DDJJ par impôt non trouvé dans les informes) ;
       informes de gestión 2005-2018 et Balances anuales 2017-2025 (liens dans la page, non lus).
+      FAIT aussi : Res. MTESS 677/2025 (copie ARP) et 670/2026 (mtess.gov.py par r.jina.ai) lues → sec-sml-diferenciados
+      en + es : tableau 2024-2026 (21 postes ; chaque minimum mensuel suit le taux du SML, écart au SML inchangé ;
+      ganaderos 70 % en 2024-2026, motif non dit) ; règle de la sécurité privée (proportion SML × heures, 8-12 h) sourcée
+      par la Res. 677/2025 ; test_sml_diferenciados_2025_2026 ; tableau marqué .tableau-prose (coupe par poste) ; clés
+      mtess-res-677-2025, mtess-res-670-2026 ×3 ; registre sources PR #4 → 2a1333a (copies EN ATTENTE de versement,
+      ~/projets/attente-corpus-paraguay/mtess/). NB : l'annexe 2025 ne donne plus de jornal pour la plupart des postes.
 - [ ] (42e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) Lot P INTÉGRÉ. FAIT : registre des sources
       (sources-paraguay 1714f56 : entrée IPS complétée + « MTESS — normativa », Res. 507/2024) ; guide PR #19 (_ips en + es) :
       compilation IPS → taux d'avant 1992 (charte 5/10/1,5, date 1950 ou 1965 non tranchée ; Ley 427/1973 : 6/12 + 2,5 % groupé

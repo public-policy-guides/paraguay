@@ -1,6 +1,8 @@
-# Salaires minimums différenciés (actividades especificadas, escalafonados), en vigueur au 1er juillet 2024.
+# Salaires minimums différenciés (actividades especificadas, escalafonados), en vigueur au 1er juillet 2024, 2025 et 2026.
 # Valeurs LUES dans l'annexe de la Res. MTESS 507/2024 (corpus/mtess/resolucion-mtess-507-2024-arp.pdf, pdftotext -layout,
 # relevé le 2026-12-26) ; localisation = page du PDF. SÉLECTION (deux à trois postes par secteur de l'annexe), pas l'annexe entière.
+# 2025 : annexe de la Res. MTESS 677/2025 (copie ARP, PDF Word signé le 10-07-2025) ; 2026 : annexe de la Res. MTESS 670/2026
+# (mtess.gov.py, lu par r.jina.ai) ; mensuels seulement, relus en contexte le 2026-12-26.
 # Contrôle (tests) : jornal = mensual / 26 à 1 guaraní près (art. 2 de l'annexe). Repris par tbl-sml-diferenciados (en + es).
 serie,annee,date_effet,valeur,unite,source,localisation
 smldif.comercio.estibadores.mensual,2024,2024-07-01,2826302,guaraníes,mtess-res-507-2024,"anexo, p. 6"
@@ -38,3 +40,45 @@ smldif.transporte.cobrador_guarda.mensual,2024,2024-07-01,2798309,guaraníes,mte
 smldif.transporte.cobrador_guarda.jornal,2024,2024-07-01,107627,guaraníes,mtess-res-507-2024,"anexo, p. 13"
 smldif.fluvial.timoneles.mensual,2024,2024-07-01,2798309,guaraníes,mtess-res-507-2024,"anexo, p. 16"
 smldif.fluvial.marineros_cubierta.mensual,2024,2024-07-01,2798309,guaraníes,mtess-res-507-2024,"anexo, p. 17"
+smldif.comercio.estibadores.mensual,2025,2025-07-01,2928049,guaraníes,mtess-res-677-2025,anexo
+smldif.comercio.estibadores.mensual,2026,2026-07-01,3074451,guaraníes,mtess-res-670-2026,anexo
+smldif.comercio.escritorios.mensual,2025,2025-07-01,2942656,guaraníes,mtess-res-677-2025,anexo
+smldif.comercio.escritorios.mensual,2026,2026-07-01,3089789,guaraníes,mtess-res-670-2026,anexo
+smldif.industria.textiles.mensual,2025,2025-07-01,2934926,guaraníes,mtess-res-677-2025,anexo
+smldif.industria.textiles.mensual,2026,2026-07-01,3081672,guaraníes,mtess-res-670-2026,anexo
+smldif.industria.zapateros_1.mensual,2025,2025-07-01,3253717,guaraníes,mtess-res-677-2025,anexo
+smldif.industria.zapateros_1.mensual,2026,2026-07-01,3416403,guaraníes,mtess-res-670-2026,anexo
+smldif.industria.yerbateras.mensual,2025,2025-07-01,2928049,guaraníes,mtess-res-677-2025,anexo
+smldif.industria.yerbateras.mensual,2026,2026-07-01,3074451,guaraníes,mtess-res-670-2026,anexo
+smldif.servicios.talleres_oficial_1.mensual,2025,2025-07-01,3773989,guaraníes,mtess-res-677-2025,anexo
+smldif.servicios.talleres_oficial_1.mensual,2026,2026-07-01,3962688,guaraníes,mtess-res-670-2026,anexo
+smldif.servicios.seguridad.mensual,2025,2025-07-01,4348572,guaraníes,mtess-res-677-2025,anexo
+smldif.servicios.seguridad.mensual,2026,2026-07-01,4566001,guaraníes,mtess-res-670-2026,anexo
+smldif.servicios.prensa_jefe_redaccion.mensual,2025,2025-07-01,4293773,guaraníes,mtess-res-677-2025,anexo
+smldif.servicios.prensa_jefe_redaccion.mensual,2026,2026-07-01,4508462,guaraníes,mtess-res-670-2026,anexo
+smldif.servicios.prensa_reportero.mensual,2025,2025-07-01,3143596,guaraníes,mtess-res-677-2025,anexo
+smldif.servicios.prensa_reportero.mensual,2026,2026-07-01,3300776,guaraníes,mtess-res-670-2026,anexo
+smldif.bancario.funcionarios_inicial.mensual,2025,2025-07-01,4683553,guaraníes,mtess-res-677-2025,anexo
+smldif.bancario.funcionarios_inicial.mensual,2026,2026-07-01,4917731,guaraníes,mtess-res-670-2026,anexo
+smldif.bancario.funcionarios_23_25.mensual,2025,2025-07-01,6107070,guaraníes,mtess-res-677-2025,anexo
+smldif.bancario.funcionarios_23_25.mensual,2026,2026-07-01,6412423,guaraníes,mtess-res-670-2026,anexo
+smldif.bancario.servicio_inicial.mensual,2025,2025-07-01,3767471,guaraníes,mtess-res-677-2025,anexo
+smldif.bancario.servicio_inicial.mensual,2026,2026-07-01,3955845,guaraníes,mtess-res-670-2026,anexo
+smldif.construccion.oficial_1.mensual,2025,2025-07-01,3390579,guaraníes,mtess-res-677-2025,anexo
+smldif.construccion.oficial_1.mensual,2026,2026-07-01,3560108,guaraníes,mtess-res-670-2026,anexo
+smldif.construccion.peones.mensual,2025,2025-07-01,2928049,guaraníes,mtess-res-677-2025,anexo
+smldif.construccion.peones.mensual,2026,2026-07-01,3074451,guaraníes,mtess-res-670-2026,anexo
+smldif.agricola.agricolas.mensual,2025,2025-07-01,3000515,guaraníes,mtess-res-677-2025,anexo
+smldif.agricola.agricolas.mensual,2026,2026-07-01,3150541,guaraníes,mtess-res-670-2026,anexo
+smldif.agricola.ganaderos.mensual,2025,2025-07-01,2029333,guaraníes,mtess-res-677-2025,anexo
+smldif.agricola.ganaderos.mensual,2026,2026-07-01,2130800,guaraníes,mtess-res-670-2026,anexo
+smldif.transporte.conductores.mensual,2025,2025-07-01,2928049,guaraníes,mtess-res-677-2025,anexo
+smldif.transporte.conductores.mensual,2026,2026-07-01,3074451,guaraníes,mtess-res-670-2026,anexo
+smldif.transporte.chofer_cobrador.mensual,2025,2025-07-01,3806465,guaraníes,mtess-res-677-2025,anexo
+smldif.transporte.chofer_cobrador.mensual,2026,2026-07-01,3996788,guaraníes,mtess-res-670-2026,anexo
+smldif.transporte.cobrador_guarda.mensual,2025,2025-07-01,2899048,guaraníes,mtess-res-677-2025,anexo
+smldif.transporte.cobrador_guarda.mensual,2026,2026-07-01,3044000,guaraníes,mtess-res-670-2026,anexo
+smldif.fluvial.timoneles.mensual,2025,2025-07-01,2899048,guaraníes,mtess-res-677-2025,anexo
+smldif.fluvial.timoneles.mensual,2026,2026-07-01,3044000,guaraníes,mtess-res-670-2026,anexo
+smldif.fluvial.marineros_cubierta.mensual,2025,2025-07-01,2899048,guaraníes,mtess-res-677-2025,anexo
+smldif.fluvial.marineros_cubierta.mensual,2026,2026-07-01,3044000,guaraníes,mtess-res-670-2026,anexo
