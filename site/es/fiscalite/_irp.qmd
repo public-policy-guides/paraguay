@@ -57,7 +57,7 @@ actual (@sec-irp-reformes), expone el estado del derecho al 1 de enero de 2026
 (@sec-irp-etat-du-droit), describe la categoría separada de rentas y ganancias del capital
 (@sec-irp-rgc), y cierra con la recaudación (@sec-irp-rendement).
 
-<!-- TODO (documentaliste) ce que la Ley 6380 cherche : son intitulé (« modernización y simplificación ») est V ; l'exposé des motifs (Mensaje n° 188 du 9-05-2019, SILpy) est NV — à lire pour la colonne « ce que la loi cherche » au-delà de l'intitulé -->
+<!-- Diagnostic du Ministerio de Hacienda (IFP PGN 2020, pp. 110-112) et objectifs déclarés (IFP PGN 2022, p. 133) intégrés le 2026-12-26. TODO (documentaliste) l'exposé des motifs (Mensaje n° 188 du 9-05-2019, SILpy) reste NV — à lire pour la colonne « ce que la loi cherche » au-delà de l'intitulé -->
 
 ## Orígenes: el impuesto a la renta de servicios de carácter personal, 2004-2019 {#sec-irp-mise-en-place}
 
@@ -69,9 +69,13 @@ servicios y agropecuarias», y limitaba los servicios gravados a los «que no se
 personal» [@ley125_1991, arts. 1 y 2]. Los sueldos y salarios eran un gasto deducible de la empresa,
 no una renta gravada del trabajador [@ley125_1991, art. 8 c)]. Hasta 2004, por tanto, ningún impuesto
 alcanzaba los salarios de las personas físicas; las modificaciones de la Ley 125/1991 entre 1992 y
-2004 no se han revisado aquí.
+2004 no se han revisado aquí. El Ministerio de Hacienda recuerda un intento anterior: un impuesto a
+la renta de las personas físicas entró en vigencia por un corto período con la Ley 248/1971, fue
+luego suspendido indefinidamente y finalmente derogado por la Ley 125/1991 [@mef_ifp_pgn2019,
+p. 103]. El texto de la Ley 248/1971 no se ha leído aquí.
 
-Un impuesto a la renta personal aparece por primera vez en la Ley 2421/2004, cuyo Capítulo III lleva
+En la legislación posterior a la Ley 125/1991, un impuesto a la renta personal aparece por primera
+vez en la Ley 2421/2004, cuyo Capítulo III lleva
 el título «De la creación del Impuesto a la Renta del Servicio de Carácter Personal» — el
 [*Impuesto a la Renta del Servicio de Carácter Personal*](#g-renta-servicio-personal), un impuesto
 sobre las rentas de servicios personales [@ley2421_2004; @ley4673_2012]. El capítulo fue derogado con
@@ -280,9 +284,20 @@ la ley de 2019 derogó los Capítulos III y IV de la Ley 2421/2004 y los artícu
 4673/2012 [@ley6380_2019, art. 153].
 
 Lo que la ley busca está enunciado, en sus propios términos, por su título: la «modernización y
-simplificación del sistema tributario nacional». Más allá del título, su propósito para el IRP no
-está enunciado en los textos aquí identificados, y el contexto económico y político de su adopción no
-está documentado en esta edición.
+simplificación del sistema tributario nacional». La exposición de motivos del proyecto no se ha leído
+aquí. El Ministerio de Hacienda expuso su propio diagnóstico del IRP entonces vigente en el informe
+de finanzas públicas que acompañó el proyecto de presupuesto 2020, publicado en 2019, bajo el título
+«Un IRP no recaudador y no progresivo» [@mef_ifp_pgn2020, pp. 110-112]. Da tres razones. La
+recaudación era baja: 0,1 % del PIB en 2017, frente a un promedio de 1,7 % en América Latina y de
+8,2 % en la OCDE, con datos de la OCDE y del CIAT. La tasa se aplicaba a toda la renta neta según el
+nivel del ingreso bruto: un contribuyente cuyo ingreso bruto alcanzaba 120 salarios mínimos al año
+pagaba 10 % en lugar de 8 % sobre toda ella, de modo que, para una misma renta neta de G 100
+millones, un millón más de ingreso bruto elevaba el impuesto de G 8 millones a G 10 millones. Y las
+deducciones personales no tenían un tope explícito, lo que erosionaba la base y limitaba la
+progresividad del impuesto. El informe del proyecto de presupuesto 2022 resume los objetivos
+declarados de la ley: modernizar y simplificar el sistema tributario, y mejorar la equidad, la
+competitividad, la formalización, el apoyo a las familias de ingresos medios y los objetivos de salud
+[@mef_ifp_pgn2022, p. 133].
 
 Comparado con el régimen de 2012, la reforma cambia cinco cosas [@ley4673_2012, art. 1;
 @ley6380_2019].
@@ -496,7 +511,21 @@ veces más.
 
 {{< include _gen/irp-recaudacion-ifp.md >}}
 
-<!-- TODO (données) série longue de l'IRP (IFP antérieurs à 2024, Tabla 2) ; 2022-2025 relevés dans data/series/macro.csv (ifp.irp, ifp.impuestos_total) -->
+Los años anteriores no figuran en ese cuadro, y las cifras siguientes provienen de otros informes del
+ministerio, cuyo ámbito puede diferir. En su informe del proyecto de presupuesto 2019, el ministerio
+dio la recaudación del impuesto desde su entrada en vigencia: PYG 507 millones en 2012, 13.375
+millones en 2013, 83.921 millones en 2014, 125.837 millones en 2015, 140.554 millones en 2016 y
+200.150 millones en 2017 [@mef_ifp_pgn2019, p. 104]. Los números de contribuyentes que publica al
+lado, de 2.469 en 2012 a 63.070 en 2017, son, de 2013 a 2017, los de los conteos del registro de la
+administración tributaria dados en @sec-irp-etat-du-droit. De 2018 a 2021, los informes solo dan
+tasas de crecimiento: más de 30 % en 2018, 9,8 % en 2019, −11,4 % en 2020 y 35,5 % en 2021
+[@mef_ifp_pgn2020, p. 5; @mef_ifp_pgn2021, p. 6; @mef_ifp_pgn2022, p. 5; @mef_ifp_pgn2023, p. 13].
+La administración tributaria estimó la recaudación adicional debida a la ley de 2019 en PYG 600.204
+millones en 2020, de los cuales 54.975 millones (9 %) del IRP y la mayor parte del resto del IDU, y
+en PYG 495.614 millones en 2021, de los cuales 21.396 millones del IRP [@mef_ifp_pgn2022,
+pp. 133-134; @mef_ifp_pgn2023, pp. 131-132].
+
+<!-- 2012-2017 : IFP PGN 2019 Gráfico 4.2.1.2.1 (relu sur l'image, p. 104) ; 2018-2021 : taux seulement (IFP PGN 2020-2023). Rapports DNIT de recaudación (Reporte anual 2024, Reporte Recaudación 2023, Reporte extenso déc. 2025, via r.jina.ai) : hausse de l'IRP +24 986 M (2023), +49 069 M (2024), +50 769 M (2025), cohérente avec Tabla 2 (+22, +49, +51 Mm). TODO (données) niveaux 2018-2021 (xlsx DNIT « Recaudación por impuesto » 2016-2025 : r.jina.ai échoue sur les xlsx) ; 2022-2025 relevés dans data/series/macro.csv (ifp.irp, ifp.impuestos_total) -->
 
 ## Base legislativa {.unnumbered}
 

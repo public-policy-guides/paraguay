@@ -716,6 +716,23 @@
       À VÉRIFIER : dispositif irp, entrée 2022 (7047) date_effet 2022-05-10 = signature ; sans clause de vigueur, la
       publication est du 12-05-2022 (règle à appliquer comme pour les lois). Salaire minimum : 2023 (Decreto 9584 lu,
       G 2 680 373) peut entrer au tableau et aux paramètres (TODO rédacteur/données, l. 142).
+- [ ] (41e session, 2026-12-26, chantier TXT-03 / jalon py-j8) Pistes r.jina.ai + IFP du corpus. FAIT en + es dans _irp :
+      (a) Ley 248/1971 : premier impôt sur le revenu des personnes, bref, suspendu puis abrogé par la Ley 125/1991, d'après
+      le Ministerio de Hacienda (IFP PGN 2019, p. 103 ; clé mef_ifp_pgn2019 nouvelle ×3) — texte de la Ley 248/1971 NON LU
+      (BACN injoignable, y compris par r.jina.ai) : à lire puis, si confirmé, entrée au dispositif irp ;
+      (b) sec-irp-reformes : diagnostic du MH « Un IRP no recaudador y no progresivo » (IFP PGN 2020, pp. 110-112 : 0,1 % du
+      PIB vs 1,7 % AL et 8,2 % OCDE ; saut de taux 8/10 % ; déductions sans plafond) et objectifs déclarés (IFP PGN 2022,
+      p. 133) remplacent « contexte non documenté » ; Mensaje n° 188 toujours NV (SILpy = appli JS, r.jina.ai rend « Cargando… ») ;
+      (c) sec-irp-rendement : recettes 2012-2017 (IFP PGN 2019 Gráfico 4.2.1.2.1, relu sur l'image : 507 M → 200 150 M),
+      contribuables 2013-2017 identiques au registre DNIT, taux 2018-2021 (>30 %, 9,8 %, −11,4 %, 35,5 %), effet estimé
+      de la Ley 6380 (IRP 54 975 M en 2020, 21 396 M en 2021). Notes des clés mef_ifp_pgn2020-2023 complétées.
+      DNIT par r.jina.ai : rapports de recaudación (page Informes Económicos, liens en mode X-Return-Format: html) —
+      hausses IRP 2023-2025 cohérentes avec Tabla 2 ; copies au corpus + entrée « DNIT — informes económicos » au registre.
+      ÉCHECS : xlsx DNIT (« Recaudación por impuesto » 2016-2026) par r.jina.ai (524 / reset) ; BACN (422).
+      NOUVEAU : r.jina.ai ouvre portal.ips.gov.py et www.mtess.gov.py (accueil lu) → pistes IPS (cotisations, pensions,
+      memorias) et Res. MTESS 507/2024.
+      RESTE : niveaux IRP 2018-2021 ; nombre de déclarations IRP ; consultas vinculantes sur les pensions ; date de
+      publication R.G. 69 ; Ley 248/1971.
 - [ ] (40e session, 2026-12-26, chantier TXT-03 / jalon py-j8) Lot O (docs/notes/recherches-lot-o.md) : R.G. 69/2020
       LUE EN ENTIER (arts. 1-42) : PDF officiel de la DNIT converti par la passerelle r.jina.ai (site DNIT 000 en direct ;
       Wayback hors service) ; copie sources-paraguay/corpus/dnit/rg-69-2020-irp-dnit.jina.md + entrée « DNIT — normativa »
