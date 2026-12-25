@@ -3412,5 +3412,142 @@
   "language": "es",
   "URL": "https://www.dnit.gov.py/documents/20123/218007/IRP-RGC_tratamiento+de+excedentes+que+integran+fondos+jubilatorios+N%C2%B01.pdf/ea10367b-bcb2-d1a8-d66d-19d160b3cfa6?t=1683071645029",
   "note": "Dictamen anonimizado; la página de la DNIT lo clasifica entre las consultas vinculantes de enero a junio de 2021 (publicado dos veces, N° 1 y N° 2, mismo texto). Los excedentes acreditados a los fondos de capitalización individual de una mutual de jubilación voluntaria quedan comprendidos en la exoneración del art. 56 n° 8 de la Ley 6380/2019, leída con el art. 10 del Anexo del Decreto 3184/2019; sin retención del IRP-RGC (R.G. 69/2020 art. 6). Leído por r.jina.ai (2026-12-26); copia en el corpus de fuentes (corpus/dnit/consultas)."
+ },
+ {
+  "id": "ips-anuario-estadistico-2014",
+  "type": "report",
+  "title": "Anuario Estadístico Institucional 2014",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social, Dirección de Planificación"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1513090343.pdf",
+  "language": "es",
+  "note": "Lu par la passerelle r.jina.ai (conversion texte ; copie corpus/ips du dépôt de sources, PROVENANCE.md) ; pages = numéros imprimés repérés dans le texte. Année de publication non imprimée dans la copie texte."
+ },
+ {
+  "id": "ips-anuario-estadistico-2015",
+  "type": "report",
+  "title": "Anuario Estadístico Institucional 2015",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social, Dirección de Planificación"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1507725700.pdf",
+  "language": "es",
+  "note": "Lu par la passerelle r.jina.ai (conversion texte ; copie corpus/ips du dépôt de sources, PROVENANCE.md) ; pages = numéros imprimés repérés dans le texte. Année de publication non imprimée dans la copie texte."
+ },
+ {
+  "id": "ips-anuario-estadistico-2017",
+  "type": "report",
+  "title": "Anuario Estadístico Institucional 2017",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social, Dirección de Planificación"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1578909687.pdf",
+  "language": "es",
+  "note": "Lu par la passerelle r.jina.ai (conversion texte ; copie corpus/ips du dépôt de sources, PROVENANCE.md) ; pages = numéros imprimés repérés dans le texte. Année de publication non imprimée dans la copie texte."
+ },
+ {
+  "id": "ips-anuario-estadistico-2020",
+  "type": "report",
+  "title": "Anuario Estadístico Institucional 2020",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social, Dirección de Planificación"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1622049341.pdf",
+  "language": "es",
+  "note": "Lu par la passerelle r.jina.ai (conversion texte ; copie corpus/ips du dépôt de sources, PROVENANCE.md) ; pages = numéros imprimés repérés dans le texte. Année de publication non imprimée dans la copie texte."
+ },
+ {
+  "id": "ips-anuario-estadistico-2024",
+  "type": "report",
+  "title": "Anuario Estadístico Institucional 2024",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social, Dirección de Planificación"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1761226734.pdf",
+  "language": "es",
+  "note": "Lu par la passerelle r.jina.ai (conversion texte ; copie corpus/ips du dépôt de sources, PROVENANCE.md) ; pages = numéros imprimés repérés dans le texte. Année de publication non imprimée dans la copie texte."
+ },
+ {
+  "id": "ips-anuario-estadistico-2025",
+  "type": "report",
+  "title": "Anuario Estadístico Institucional 2025",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social, Dirección de Planificación"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1778069942.pdf",
+  "language": "es",
+  "note": "Lu par la passerelle r.jina.ai (conversion texte ; copie corpus/ips du dépôt de sources, PROVENANCE.md) ; pages = numéros imprimés repérés dans le texte. Année de publication non imprimée dans la copie texte."
+ },
+ {
+  "id": "ips-compilacion-leyes-2025",
+  "type": "book",
+  "title": "Índice – Decretos y leyes (compilación del régimen legal del Instituto de Previsión Social)",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     20
+    ]
+   ]
+  },
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1737376516.pdf",
+  "language": "es",
+  "note": "Compilation IPS de 412 p. (mise en ligne le 20-01-2025), textes intégraux du DL 1860/1950 à la Ley 7446/2024 ; reproduit le DL 1860/50 avec les modifications de la Ley 1085/1965 intégrées sans les distinguer. Édition non officielle. Lue par r.jina.ai (copie corpus/ips)."
+ },
+ {
+  "id": "ips-tabla-aportes-2026",
+  "type": "webpage",
+  "title": "Tabla N° 1-4 de bases mínimas imponibles y porcentajes de aportes al IPS (Base mínima imponible, Resolución MTESS N° 670/2026)",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social, Dirección de Aporte Obrero Patronal"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     7
+    ]
+   ]
+  },
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/contenido.php?c=372",
+  "language": "es",
+  "note": "Quatre images de la page c=372 (date = en-tête HTTP des images) ; copies corpus/ips par le proxy wsrv.nl. Document de vulgarisation, pas une norme."
  }
 ]

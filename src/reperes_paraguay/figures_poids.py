@@ -139,13 +139,86 @@ FIGURES = [
                       "de Seguridad Social 2025*, cuadro 67 [@mtess_bess_2025, p. 122]."},
         note={"en": "persons with at least one contribution, stock in December of each year, from the "
                     "administrative records of the IPS as harmonised by the MTESS; the figures may differ "
-                    "from those published by the IPS. The revenue those contributions yield is not "
-                    "shown: no series of it has been read in a primary source for this edition.",
+                    "from those published by the IPS. The revenue those contributions yield is "
+                    "given in the chapter on IPS contributions, from the yearbook of the IPS.",
               "es": "personas con al menos un aporte, stock de diciembre de cada año, a partir de los "
                     "registros administrativos del IPS armonizados por el MTESS; las cifras pueden "
-                    "diferir de las que publica el IPS. No se muestra lo que recaudan esos aportes: "
-                    "ninguna serie se ha leído en una fuente primaria para esta edición."},
+                    "diferir de las que publica el IPS. Lo que recaudan esos aportes figura en el "
+                    "capítulo sobre los aportes al IPS, según el anuario del IPS."},
         trace="barres",
+    ),
+    Figure(
+        slug="ipsa-cotizantes", volume="cotisations_sociales",
+        titre={"en": "Contributors to the IPS according to the institute, 2016-2025 (thousands, December)",
+               "es": "Cotizantes del IPS según el instituto, 2016-2025 (miles, diciembre)"},
+        colonnes=[
+            Colonne("ips_anuario.titulares", {"en": "All contributors (thousands)",
+                                              "es": "Total de cotizantes (miles)"}, 1, facteur=1e-3),
+            Colonne("ips_anuario.regimen_general", {"en": "General scheme (thousands)",
+                                                    "es": "Régimen general (miles)"}, 1, facteur=1e-3),
+        ],
+        source={"en": "Instituto de Previsión Social (IPS), *Anuario Estadístico Institucional 2025* "
+                      "[@ips-anuario-estadistico-2025, pp. 21-22].",
+                "es": "Instituto de Previsión Social (IPS), *Anuario Estadístico Institucional 2025* "
+                      "[@ips-anuario-estadistico-2025, pp. 21-22]."},
+        note={"en": "stocks in December of each year, from the contribution records of the IPS. "
+                    "“All contributors” (*titulares*) adds to the general scheme the special scheme — "
+                    "which includes teachers, voluntary affiliates and pensioners who contribute for "
+                    "health — and a small non-contributory scheme; dependants (*beneficiarios*) are not "
+                    "counted. These counts differ from the active contributors published by the "
+                    "Ministry of Labour, shown in the introduction to this volume, and are not joined to them.",
+              "es": "stocks de diciembre de cada año, según los registros de aportes del IPS. El "
+                    "« total de cotizantes » (titulares) suma al régimen general el régimen especial "
+                    "— que incluye a docentes, afiliados voluntarios y jubilados que aportan para la "
+                    "salud — y un pequeño régimen no contributivo; no se cuentan los beneficiarios "
+                    "(familiares). Estos recuentos difieren de los cotizantes activos que publica el "
+                    "Ministerio de Trabajo, presentados en la introducción de este volumen, y no se empalman con ellos."},
+        trace="lignes",
+        etiquettes={"en": {"ips_anuario.titulares": "All contributors",
+                           "ips_anuario.regimen_general": "General scheme", "y": "Thousands"},
+                    "es": {"ips_anuario.titulares": "Total de cotizantes",
+                           "ips_anuario.regimen_general": "Régimen general", "y": "Miles"}},
+    ),
+    Figure(
+        slug="ipsa-recettes", volume="cotisations_sociales",
+        titre={"en": "Contribution revenue and pension expenditure of the IPS, 2014-2025 (PYG billion)",
+               "es": "Ingresos por aportes y gasto en jubilaciones del IPS, 2014-2025 "
+                     "(miles de millones de PYG)"},
+        colonnes=[
+            Colonne("ips_anuario.cont_ss", {"en": "Contributions, income statement (PYG billion)",
+                                            "es": "Aportes, estado de resultados (miles de millones de PYG)"},
+                    facteur=1e-9),
+            Colonne("ips_anuario.gasto_jubilados", {"en": "Pensions, budget obligations (PYG billion)",
+                                                    "es": "Jubilaciones, monto obligado (miles de millones de PYG)"},
+                    facteur=1e-9),
+        ],
+        source={"en": "IPS, *Anuario Estadístico Institucional* 2014, 2015, 2017, 2020 and 2025 "
+                      "[@ips-anuario-estadistico-2014; @ips-anuario-estadistico-2015; "
+                      "@ips-anuario-estadistico-2017, p. 125; @ips-anuario-estadistico-2020, p. 124; "
+                      "@ips-anuario-estadistico-2025, pp. 138, 140].",
+                "es": "IPS, *Anuario Estadístico Institucional* 2014, 2015, 2017, 2020 y 2025 "
+                      "[@ips-anuario-estadistico-2014; @ips-anuario-estadistico-2015; "
+                      "@ips-anuario-estadistico-2017, p. 125; @ips-anuario-estadistico-2020, p. 124; "
+                      "@ips-anuario-estadistico-2025, pp. 138, 140]."},
+        note={"en": "published in current guaraníes, shown here in billions (no price adjustment). "
+                    "The two lines come from two different accounts and are not a balance. "
+                    "Contributions: item 5.1.2 “Cont. a la Seguridad Social” of the income statement, "
+                    "all funds together (pensions, health, administration); 2016 not read. Pensions: "
+                    "amount committed (*obligado*) under the budget activity “Gestión para jubilados "
+                    "y pensionados”, from 2016.",
+              "es": "publicado en guaraníes corrientes, presentado aquí en miles de millones (sin "
+                    "ajuste por precios). Las dos líneas provienen de dos cuentas distintas y no "
+                    "forman un saldo. Aportes: rubro 5.1.2 « Cont. a la Seguridad Social » del estado "
+                    "de resultados, todos los fondos juntos (jubilaciones, salud, administración); "
+                    "2016 no relevado. Jubilaciones: monto obligado de la actividad presupuestaria "
+                    "« Gestión para jubilados y pensionados », desde 2016."},
+        trace="lignes",
+        etiquettes={"en": {"ips_anuario.cont_ss": "Contributions (income statement)",
+                           "ips_anuario.gasto_jubilados": "Pensions (obligations)",
+                           "y": "PYG billion"},
+                    "es": {"ips_anuario.cont_ss": "Aportes (estado de resultados)",
+                           "ips_anuario.gasto_jubilados": "Jubilaciones (obligado)",
+                           "y": "Miles de millones de PYG"}},
     ),
     Figure(
         slug="retraites-effectifs", volume="retraites",

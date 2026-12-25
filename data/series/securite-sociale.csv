@@ -8,6 +8,13 @@
 # mef-situacion-caja-fiscal : corpus/mef/mef-situacion-caja-fiscal-2026-12.html (page MEF « Situación de la Caja
 #   Fiscal », lignes TOTAL / Totales des trois tableaux, millions de PYG, 2003-2025) ; enregistrée le 2026-12-19.
 #   Séries resultado_<secteur> : six lignes du tableau « Superávit/Déficit » (relevées le 2026-12-19).
+# ips-anuario-estadistico-AAAA : IPS, Anuario Estadístico Institucional, copies texte r.jina.ai (corpus/ips,
+#   PROVENANCE.md) ; relevé le 2026-12-26 (lot P, docs/notes/recherches-lot-p.md). Pages = numéros imprimés.
+#   ips_anuario.titulares : cotisants « Titular », décembre (Anuario 2025 p. 21) ; .regimen_general : cotisants du
+#   régime général, décembre (p. 22) ; .cont_ss : Estado de resultados, poste 5.1.2 « Cont. a la Seguridad Social »
+#   (guaraníes ; 2014 et 2015 : Anuarios 2014-2015 ; 2017 : Anuario 2017 p. 125 ; 2018-2020 : Anuario 2020 p. 124 ;
+#   2021-2025 : Anuario 2025 p. 140 ; 2016 non relevé) ; .gasto_jubilados : Actividad 3 « Gestión para jubilados y
+#   pensionados », montant obligado (guaraníes, Anuario 2025 p. 138).
 serie,annee,valeur,unite,source,localisation
 ips.cotizantes,2020,557564,personas,mtess_bess_2025,cuadro 67
 ips.cotizantes,2021,608074,personas,mtess_bess_2025,cuadro 67
@@ -286,3 +293,44 @@ cajafiscal.resultado_policia,2022,-449319,m_PYG,mef-situacion-caja-fiscal,Super�
 cajafiscal.resultado_policia,2023,-575435,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (Fuerzas Policiales)
 cajafiscal.resultado_policia,2024,-703498,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (Fuerzas Policiales)
 cajafiscal.resultado_policia,2025,-727443,m_PYG,mef-situacion-caja-fiscal,Superávit/Déficit (Fuerzas Policiales)
+ips_anuario.titulares,2016,743852,personas,ips-anuario-estadistico-2025,p. 21
+ips_anuario.titulares,2017,783321,personas,ips-anuario-estadistico-2025,p. 21
+ips_anuario.titulares,2018,792121,personas,ips-anuario-estadistico-2025,p. 21
+ips_anuario.titulares,2019,818910,personas,ips-anuario-estadistico-2025,p. 21
+ips_anuario.titulares,2020,813250,personas,ips-anuario-estadistico-2025,p. 21
+ips_anuario.titulares,2021,843605,personas,ips-anuario-estadistico-2025,p. 21
+ips_anuario.titulares,2022,888736,personas,ips-anuario-estadistico-2025,p. 21
+ips_anuario.titulares,2023,914151,personas,ips-anuario-estadistico-2025,p. 21
+ips_anuario.titulares,2024,983803,personas,ips-anuario-estadistico-2025,p. 21
+ips_anuario.titulares,2025,1043644,personas,ips-anuario-estadistico-2025,p. 21
+ips_anuario.regimen_general,2016,556056,personas,ips-anuario-estadistico-2025,p. 22
+ips_anuario.regimen_general,2017,591413,personas,ips-anuario-estadistico-2025,p. 22
+ips_anuario.regimen_general,2018,593867,personas,ips-anuario-estadistico-2025,p. 22
+ips_anuario.regimen_general,2019,616925,personas,ips-anuario-estadistico-2025,p. 22
+ips_anuario.regimen_general,2020,609699,personas,ips-anuario-estadistico-2025,p. 22
+ips_anuario.regimen_general,2021,643435,personas,ips-anuario-estadistico-2025,p. 22
+ips_anuario.regimen_general,2022,698322,personas,ips-anuario-estadistico-2025,p. 22
+ips_anuario.regimen_general,2023,722440,personas,ips-anuario-estadistico-2025,p. 22
+ips_anuario.regimen_general,2024,754837,personas,ips-anuario-estadistico-2025,p. 22
+ips_anuario.regimen_general,2025,801982,personas,ips-anuario-estadistico-2025,p. 22
+ips_anuario.cont_ss,2014,4413394902063,guaraníes,ips-anuario-estadistico-2014,Estado de resultados 5.1.2
+ips_anuario.cont_ss,2015,4611403884592,guaraníes,ips-anuario-estadistico-2015,Estado de resultados 5.1.2
+ips_anuario.cont_ss,2017,5201379090528,guaraníes,ips-anuario-estadistico-2017,p. 125
+ips_anuario.cont_ss,2018,6171744837248,guaraníes,ips-anuario-estadistico-2020,p. 124
+ips_anuario.cont_ss,2019,6274311342476,guaraníes,ips-anuario-estadistico-2020,p. 124
+ips_anuario.cont_ss,2020,7407996307305,guaraníes,ips-anuario-estadistico-2020,p. 124
+ips_anuario.cont_ss,2021,6836644311057,guaraníes,ips-anuario-estadistico-2025,p. 140
+ips_anuario.cont_ss,2022,8459539488184,guaraníes,ips-anuario-estadistico-2025,p. 140
+ips_anuario.cont_ss,2023,9190697388591,guaraníes,ips-anuario-estadistico-2025,p. 140
+ips_anuario.cont_ss,2024,9396993953666,guaraníes,ips-anuario-estadistico-2025,p. 140
+ips_anuario.cont_ss,2025,11156921870150,guaraníes,ips-anuario-estadistico-2025,p. 140
+ips_anuario.gasto_jubilados,2016,2288487890760,guaraníes,ips-anuario-estadistico-2025,p. 138
+ips_anuario.gasto_jubilados,2017,2114241720276,guaraníes,ips-anuario-estadistico-2025,p. 138
+ips_anuario.gasto_jubilados,2018,2409619746834,guaraníes,ips-anuario-estadistico-2025,p. 138
+ips_anuario.gasto_jubilados,2019,2679510465158,guaraníes,ips-anuario-estadistico-2025,p. 138
+ips_anuario.gasto_jubilados,2020,3020456692027,guaraníes,ips-anuario-estadistico-2025,p. 138
+ips_anuario.gasto_jubilados,2021,3361559107044,guaraníes,ips-anuario-estadistico-2025,p. 138
+ips_anuario.gasto_jubilados,2022,3845031283661,guaraníes,ips-anuario-estadistico-2025,p. 138
+ips_anuario.gasto_jubilados,2023,4480348541717,guaraníes,ips-anuario-estadistico-2025,p. 138
+ips_anuario.gasto_jubilados,2024,4965329869707,guaraníes,ips-anuario-estadistico-2025,p. 138
+ips_anuario.gasto_jubilados,2025,5482135995671,guaraníes,ips-anuario-estadistico-2025,p. 138
