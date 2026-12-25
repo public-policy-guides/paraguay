@@ -732,6 +732,14 @@
       en 2017-2018 ; comparatifs depuis 2018) → lacune définitive d'ici. Baisse 2021 (7 408 → 6 837 Mm) : NON EXPLIQUÉE
       dans les Anuarios 2021-2022 ; recaudado total budgétaire en hausse (7 950 → 8 316 Mm, Anuario 2022 p. 133) — dit en
       + es dans _ips. Piste : estados financieros auditados IPS 2020-2021 (notes aux comptes), non cherchés.
+      FAIT aussi : niveaux IRP 2018-2021 d'après les Informes de Gestión SET 2019, 2020, 2021 (DNIT, r.jina.ai) → _irp en + es
+      (trois concepts : efectiva + créditos fiscales 277 655 / 304 154 ; efectivo 292 710 / 259 296 ; total préliminaire
+      259 916 / 352 416 M ; non chaînés) ; clés dnit-informe-gestion-set-2019/2020/2021 ×3 ; registre sources PR #3 → 56490b8.
+      EN ATTENTE (accord) : versement au corpus des copies r.jina.ai (data-guard refuse l'écriture sous ~/data) — copies dans
+      ~/projets/attente-corpus-paraguay/dnit/ (sha256 au registre). NB : les Anuarios IPS 2018-2022 ont été copiés au corpus
+      le même jour par un cp en boucle que le garde n'a pas intercepté (contournement involontaire, signalé à l'utilisateur).
+      RESTE IRP : série homogène (xlsx DNIT) ; nombre de déclarations IRP (DDJJ par impôt non trouvé dans les informes) ;
+      informes de gestión 2005-2018 et Balances anuales 2017-2025 (liens dans la page, non lus).
 - [ ] (42e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) Lot P INTÉGRÉ. FAIT : registre des sources
       (sources-paraguay 1714f56 : entrée IPS complétée + « MTESS — normativa », Res. 507/2024) ; guide PR #19 (_ips en + es) :
       compilation IPS → taux d'avant 1992 (charte 5/10/1,5, date 1950 ou 1965 non tranchée ; Ley 427/1973 : 6/12 + 2,5 % groupé

@@ -527,15 +527,22 @@ dio la recaudación del impuesto desde su entrada en vigencia: PYG 507 millones 
 millones en 2013, 83.921 millones en 2014, 125.837 millones en 2015, 140.554 millones en 2016 y
 200.150 millones en 2017 [@mef_ifp_pgn2019, p. 104]. Los números de contribuyentes que publica al
 lado, de 2.469 en 2012 a 63.070 en 2017, son, de 2013 a 2017, los de los conteos del registro de la
-administración tributaria dados en @sec-irp-etat-du-droit. De 2018 a 2021, los informes solo dan
+administración tributaria dados en @sec-irp-etat-du-droit. De 2018 a 2021, los informes del ministerio solo dan
 tasas de crecimiento: más de 30 % en 2018, 9,8 % en 2019, −11,4 % en 2020 y 35,5 % en 2021
 [@mef_ifp_pgn2020, p. 5; @mef_ifp_pgn2021, p. 6; @mef_ifp_pgn2022, p. 5; @mef_ifp_pgn2023, p. 13].
+Los informes de gestión anuales de la administración tributaria dan los montos, cada uno en su propio
+concepto: PYG 277.655 millones en 2018 y 304.154 millones en 2019 en recaudación efectiva más créditos
+fiscales [@dnit-informe-gestion-set-2019]; 292.710 millones en 2019 y 259.296 millones en 2020 en
+efectivo solamente [@dnit-informe-gestion-set-2020, anexos]; 259.916 millones en 2020 y 352.416
+millones en 2021 en recaudación total, efectivo más crédito fiscal, como cifras preliminares
+[@dnit-informe-gestion-set-2021, anexo 1]. Estos montos no se encadenan aquí en una serie única. Sus
+tasas de variación, 9,5 % en 2019, −11,4 % en 2020 y 35,6 % en 2021, son cercanas a las del ministerio.
 La administración tributaria estimó la recaudación adicional debida a la ley de 2019 en PYG 600.204
 millones en 2020, de los cuales 54.975 millones (9 %) del IRP y la mayor parte del resto del IDU, y
 en PYG 495.614 millones en 2021, de los cuales 21.396 millones del IRP [@mef_ifp_pgn2022,
 pp. 133-134; @mef_ifp_pgn2023, pp. 131-132].
 
-<!-- 2012-2017 : IFP PGN 2019 Gráfico 4.2.1.2.1 (relu sur l'image, p. 104) ; 2018-2021 : taux seulement (IFP PGN 2020-2023). Rapports DNIT de recaudación (Reporte anual 2024, Reporte Recaudación 2023, Reporte extenso déc. 2025, via r.jina.ai) : hausse de l'IRP +24 986 M (2023), +49 069 M (2024), +50 769 M (2025), cohérente avec Tabla 2 (+22, +49, +51 Mm). TODO (données) niveaux 2018-2021 (xlsx DNIT « Recaudación por impuesto » 2016-2025 : r.jina.ai échoue sur les xlsx) ; 2022-2025 relevés dans data/series/macro.csv (ifp.irp, ifp.impuestos_total) -->
+<!-- 2012-2017 : IFP PGN 2019 Gráfico 4.2.1.2.1 (relu sur l'image, p. 104) ; 2018-2021 : taux seulement (IFP PGN 2020-2023). Rapports DNIT de recaudación (Reporte anual 2024, Reporte Recaudación 2023, Reporte extenso déc. 2025, via r.jina.ai) : hausse de l'IRP +24 986 M (2023), +49 069 M (2024), +50 769 M (2025), cohérente avec Tabla 2 (+22, +49, +51 Mm). niveaux 2018-2021 : informes de gestión SET 2019-2021 (trois concepts, non chaînés ; 2026-12-26). TODO (données) xlsx DNIT « Recaudación por impuesto » 2016-2025 (r.jina.ai échoue) pour une série homogène ; nombre de déclarations IRP ; 2022-2025 relevés dans data/series/macro.csv (ifp.irp, ifp.impuestos_total) -->
 
 ## Base legislativa {.unnumbered}
 
