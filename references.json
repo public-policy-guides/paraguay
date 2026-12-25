@@ -3863,5 +3863,26 @@
   "URL": "http://web.archive.org/web/20260515202046/https://impuestospy.com/impuestos/resolucion-mtess-n-127-2022/",
   "language": "es",
   "note": "Texte lu sur la compilation privée Impuestos Py (copie Wayback du 15-05-2026), édition non officielle ; copie en attente de versement au corpus du dépôt de sources."
+ },
+ {
+  "id": "decreto6414_2016",
+  "type": "legislation",
+  "title": "Decreto N° 6414 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado",
+  "authority": "Poder Ejecutivo",
+  "number": "6414",
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     11,
+     29
+    ]
+   ]
+  },
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "234",
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/39202",
+  "note": "Gaceta N° 234 del 02-12-2016, Sección Registro Oficial, p. 19 (getDocumento/39204, PDF escaneado, sha256 ff10f022…bd6). Leído por OCR el 2026-12-26: art. 1, reajuste de 7,7 % «a partir del 1 de diciembre de 2016», G 1.964.507 mensuales, jornal G 75.558."
  }
 ]

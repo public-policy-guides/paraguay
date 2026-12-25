@@ -716,6 +716,54 @@
       À VÉRIFIER : dispositif irp, entrée 2022 (7047) date_effet 2022-05-10 = signature ; sans clause de vigueur, la
       publication est du 12-05-2022 (règle à appliquer comme pour les lois). Salaire minimum : 2023 (Decreto 9584 lu,
       G 2 680 373) peut entrer au tableau et aux paramètres (TODO rédacteur/données, l. 142).
+- [ ] (45e session, 2026-12-26 [horloge : 25-12]) DÉCISIONS EN ATTENTE — options et recommandations formulées :
+      1. Tekoporã (datation des montants) : (A) montants MDS à la date d'état 2026-01-01, statut a_reconstituer,
+         hausse 2023 sans paramètre daté — DÉJÀ APPLIQUÉ (dispositifs/tekopora.yml) ; (B) dater 2023-09-01 d'après la presse
+         (NV) ; (C) retirer les montants. Recommandé : A (rien n'est inventé, le lecteur a les montants) ; changerait si le
+         texte de la hausse 2023 est trouvé.
+      2. Plan d'envoi à Ernesto (plan-paraguay-ernesto.md § 7) : (A) envoyer le bloc complet (guide publié + modèle 0.5.x +
+         lab) dès que Keycloak/DNS du lab sont en place ; (B) envoyer tout de suite le lien du guide seul ; (C) attendre la
+         pauvreté INE reproduite dans OpenFisca. Recommandé : A (une seule prise de contact, démonstration jouable) ; B si le
+         lab tarde encore de plusieurs semaines. Envoi = accord de l'utilisateur requis dans tous les cas.
+      3. Licence du guide (dépôt sans LICENSE) : (A) comme les 7 autres guides : AGPL-3.0 pour le code (LICENSE) + CC BY-SA
+         4.0 pour le contenu (LICENSE-content.txt), fichiers identiques ; (B) CC BY 4.0 pour le contenu ; (C) rien.
+         Recommandé : A (cohérence, modèle déjà AGPL) ; MICROPAR reste à part : tout portage de son code exige l'accord écrit
+         d'Ernesto (licence inconnue).
+      4. Cuadro 9 INE (salariés privés informels « según sexo y sector formal », 551 193 sur 1 087 754 « Formal ») : (A) ne
+         pas le reprendre tant que la note méthodologique INE n'explique pas le champ ; (B) le reprendre avec une note
+         d'ambiguïté. Recommandé : A (chiffre contre-intuitif, risque d'erreur de lecture) ; changerait à la lecture de la
+         méthodologie INE.
+      5. PR tbs/href-ley7446 : N'EST PLUS UNE DÉCISION (autorisation PR des dépôts voisins) → PR #13 ouverte sur
+         openfisca/openfisca-paraguay le 26-12 ; fusion à la CI verte.
+      6. Parts « calculées » (dépenses/recettes de l'État et PIB dans les figures d'index) : (A) % publiés seulement ;
+         (B) parts calculées (numérateur et dénominateur publiés, marquées « calculées, non observées », comme les prix de
+         2025) ; (C) mixte : publié quand il existe, sinon calculé et marqué. Recommandé : C (cohérent avec la pratique du
+         guide, aucune lacune masquée) ; A si le socle durcit la règle sur les valeurs dérivées.
+      7. Date de la hausse du SML 2016 : RÉSOLUE (fait, plus une décision) — Decreto 6414/2016 (signé 29-11-2016, Gaceta 234
+         du 02-12-2016 p. 19, lu par OCR et sur l'image) : vigueur « a partir del 1 de diciembre de 2016 » ; le BCP a raison,
+         le « novembre » du MTESS = mois de signature. Intégré (lot Q, docs/notes/recherches-lot-q.md) : clé decreto6414_2016
+         (×3), étape sml-2016-decreto et paramètres 2016-12-01, salaire-minimum.csv, prose et tableaux en + es.
+      8. Emplacement des copies Gaceta : (A) laisser corpus/gaceta du dépôt de sources (145 Mo, inscrites au registre avec
+         sha256, déjà sous ~/data) ; (B) les déplacer dans ~/data/policy-guides-sources/official-gazettes/paraguay (cache de
+         la collecte, 43 Mo) via ppg-corpus. Recommandé : A (le registre y pointe ; B réécrit les chemins pour un gain nul) ;
+         B si une collecte systématique de la Gaceta est lancée.
+      9. NOUVELLE (accord ~/data) : verser au corpus deux copies — Res. MTESS 127/2022 (~/projets/attente-corpus-paraguay/mtess/
+         resolucion-mtess-127-2022-impuestospy-wayback20260515.html, sha256 7faf2625…6b16) et Gaceta 234/2016 (~/projets/attente-corpus-paraguay/gaceta/gaceta-234-2016-12-02-decreto-6414.pdf,
+         sha256 ff10f022…bd6) ; recommandé : oui, comme les 18 copies du 26-12 ; puis
+         supprimer ~/projets/attente-corpus-paraguay/ (doublon).
+      Guide PR #29 (Res. MTESS 127/2022 : catégories ganaderas A/B 35,5 % / 48,9 %, équiparation 1-02-2022) FUSIONNÉE.
+      Res. 196/2022 : indécidable aujourd'hui (pas de capture Wayback ; impuestospy injoignable ; leyes.com.py 403). Pistes :
+      Gaceta (tipo 1220, 2022), site MTESS. Restent à trouver : décrets SML de 2014, de juillet 2017, Decreto 1909/2024 ;
+      catalogue gaceta-textes.csv à étendre à 2016 (construire_catalogue --tipo decreto --anho 2016).
+      App public-policy-labs/paraguay montée à openfisca-paraguay 0.5.2 (PR #1, c306e16 ; sans redéploiement, changement doc).
+- [ ] (45e session) RESTE autonomes, essais du 26-12 : IRP 2023-2025 — la page DNIT « Estadísticas » (r.jina.ai, format html)
+      donne les xlsx annuels « Recaudación por Impuesto - Departamento - Distrito - Actividad Económica » 2016-2025
+      (/documents/20123/3872761/5.+Recaudaci%C3%B3n_Por_Impuesto_..._<année>.xlsx/<uuid>, liste dans la session) : r.jina.ai
+      rend 503 sur les xlsx ; www.dnit.gov.py injoignable en direct (DNS local en échec ; IP 201.131.51.21 par 8.8.8.8, sans
+      réponse) → à retenter (autre réseau, navigateur de l'utilisateur). Le PDF « Recaudación Mensual GGII 2010-2025 »
+      (lu) ne donne que le total GGII (2022 : 17 867 677 M ; 2025 : 24 386 897 M), pas l'IRP. Audit CGR 2021 :
+      contraloria.gov.py toujours 000. Wayback « Temporarily Offline » le 26-12.
+      Modèle : PR #13 (tbs/href-ley7446, 0.5.2) FUSIONNÉE, CI verte ; publication PyPI et repointage app/deploy à suivre.
 - [x] (44e session, suite) DÉCISION de l'utilisateur (« je suis tes recos ») : copies en attente VERSÉES au corpus
       (~/data/policy-guides-sources/paraguay/corpus/{dnit,mtess,ips}, 18 fichiers, cp sans écrasement, garde désactivé le temps
       de la copie puis rétabli ; 17 sha256 contrôlés = registre) ; registre PR #8 → d49c9ba ; notes des références du guide

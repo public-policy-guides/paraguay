@@ -1,13 +1,13 @@
 # Salaire minimum légal (« actividades diversas no especificadas », secteur privé), guaraníes courants.
 # Valeurs LUES dans les pièces citées par marche_travail/_salaire_minimum.qmd (tbl-sml-serie) et
 # dispositifs/salaire_minimum.yml (paramètres sml_mensual, sml_jornal) ; jamais calculées.
-# annee = année de la date d'effet (date_effet donnée en clair). 2016 : date d'effet non établie (nov. 2016).
+# annee = année de la date d'effet (date_effet donnée en clair). 2016 : Decreto 6414/2016 art. 1 (vigueur 1-12-2016, Gaceta n° 234, lu le 2026-12-26).
 # Lacunes : 2020 = aucune révision (MTESS).
 # 2024 : Decreto 1909/2024 non identifié à la Gaceta ; montants lus dans la Res. MTESS 507/2024 qui le reglamenta (art. 1).
 # 2023 : Decreto 9584/2023 art. 2 (Gaceta n° 124, lu le 2026-12-26).
 # Pré-2016 (dont 2014) : aucune pièce primaire lue, hors série.
 serie,annee,date_effet,valeur,unite,source,localisation
-sml.mensual,2016,2016-11,1964507,guaraníes,mtess_sml_historial_oficio,historial
+sml.mensual,2016,2016-12-01,1964507,guaraníes,decreto6414_2016,art. 1
 sml.mensual,2017,2017-07-01,2041123,guaraníes,mtess_sml_historial_oficio,historial
 sml.mensual,2018,2018-07-01,2112562,guaraníes,mtess_sml_historial_oficio,historial
 sml.mensual,2019,2019-07-01,2192839,guaraníes,mtess_sml_historial_oficio,historial ; decreto2046_2019 art. 1
@@ -17,7 +17,7 @@ sml.mensual,2023,2023-07-01,2680373,guaraníes,decreto9584_2023,art. 2
 sml.mensual,2024,2024-07-01,2798309,guaraníes,mtess-res-507-2024,art. 1
 sml.mensual,2025,2025-07-01,2899048,guaraníes,decreto4122_2025,art. 2
 sml.mensual,2026,2026-07-01,3044000,guaraníes,decreto6225_2026,art. 2
-sml.jornal,2016,2016-11,75558,guaraníes,mtess_sml_historial_oficio,historial
+sml.jornal,2016,2016-12-01,75558,guaraníes,decreto6414_2016,art. 1
 sml.jornal,2017,2017-07-01,78505,guaraníes,mtess_sml_historial_oficio,historial
 sml.jornal,2018,2018-07-01,81252,guaraníes,mtess_sml_historial_oficio,historial
 sml.jornal,2019,2019-07-01,84340,guaraníes,mtess_sml_historial_oficio,historial

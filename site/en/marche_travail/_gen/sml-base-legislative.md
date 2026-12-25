@@ -4,6 +4,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 
 - Ley N° 213/1993 que establece el Código del Trabajo, arts. 255-256 (original wording not established)
 - [Ley N° 5764/2016 que modifica el artículo 255 de la Ley N° 213/93 «Que establece el Código del Trabajo» y deroga el artículo 256 del mismo, art. 1 (new art. 255), art. 2](https://www.bacn.gov.py/leyes-paraguayas/8310/ley-n-5764-modifica-el-articulo-255-de-la-ley-n-21393-que-establece-el-codigo-del-trabajo-y-deroga-el-articulo-256-del-mismo) [@ley5764_2016]
+- Decreto N° 6414/2016 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado, art. 1 [@decreto6414_2016]
 - Historial de variación del Salario Mínimo (MTESS, Dirección del Trabajo), line "Julio de 2017" [@mtess_sml_historial_oficio]
 - Decreto N° 9088/2018 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado, art. 1 [@decreto9088_2018]
 - Decreto N° 2046/2019 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado, art. 1 [@decreto2046_2019]

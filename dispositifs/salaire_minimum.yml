@@ -11,11 +11,10 @@
 # docs/notes/marche_travail-plan.md § 4. Ids repris de la maquette /tmp/plantest-mt/.
 #
 # Reports (laissés hors de ce fichier, faute de pièce V) : ajustement de mars 2014 (Res. MTESS
-# 84/2014, montant 1 824 055 : relais seuls) et série antérieure (Wikipédia) ; décrets de nov. 2016
-# et de juil. 2017 ; texte Gaceta du Decreto 1909/2024 ; art. 10
+# 84/2014, montant 1 824 055 : relais seuls) et série antérieure (Wikipédia) ; décret de juil. 2017 ; texte Gaceta du Decreto 1909/2024 ; art. 10
 # d'origine de la Ley 5407/2015 (le chapitre IPS publie 60 % : divergence, voir backlog) ;
 # règle jornal = mensuel / 26 (article non relevé). Paramètres : seuls les montants V (Oficio
-# MTESS, nov. 2016 → juil. 2022, sans la ligne de nov. 2016 faute de jour d'effet ; Decretos
+# MTESS, juil. 2017 → juil. 2022 ; Decreto 6414/2016 (1-12-2016, Gaceta 234, lu le 2026-12-26) ; Decretos
 # 4122/2025 et 6225/2026 ; Decreto 9584/2023 lu sur la Gaceta, 2026-12-26). 2024 : montants lus dans la
 # Res. MTESS 507/2024 (art. 1), qui reglamenta le Decreto 1909/2024 (texte de la Gaceta non identifié).
 # Traductions es : saisies avec le plan es (docs/notes/marche_travail-salaire_minimum-es-plan.yml).
@@ -55,8 +54,7 @@ etapes:
       30 June (para. 2); CONASAM may meet outside this calendar in case of a deep alteration of
       macroeconomic and financial conditions or high inflation (para. 3). Art. 256 is repealed.
       Promulgated 28-11-2016, published 29-11-2016. First application: the minimum wage rises to
-      G. 1,964,507 a month in November 2016 (MTESS record); the implementing decree is not
-      identified.
+      G. 1,964,507 a month from 1 December 2016 (Decreto 6414/2016, next entry).
     date_effet: "2016-11-29"
     portee: rupture
     ce_que_cherche:
@@ -78,8 +76,7 @@ etapes:
           macroeconómicas y financieras o de elevadas tasas de inflación», el CONASAM puede reunirse
           fuera de este calendario (párr. 3). Se deroga el art. 256. Promulgada el 28-11-2016,
           publicada el 29-11-2016. Primera aplicación: el salario mínimo sube a G. 1.964.507
-          mensuales en noviembre de 2016 (registro del MTESS); el decreto de aplicación no está
-          identificado.
+          mensuales desde el 1 de diciembre de 2016 (Decreto 6414/2016, entrada siguiente).
         avant: >-
           revisiones del Poder Ejecutivo a intervalos irregulares (tres variaciones en 2008-2013,
           MTESS); redacción original de los arts. 255-256 no establecida
@@ -92,6 +89,30 @@ etapes:
         traductions: {es: {article: "art. 1 (nuevo art. 255), art. 2"}}
         cle: ley5764_2016
         url: https://www.bacn.gov.py/leyes-paraguayas/8310/ley-n-5764-modifica-el-articulo-255-de-la-ley-n-21393-que-establece-el-codigo-del-trabajo-y-deroga-el-articulo-256-del-mismo
+
+  - periode: "2016"
+    id: sml-2016-decreto
+    nature: >
+      Adjustment of 7.7 %, the first under Ley 5764/2016: G. 1,964,507 a month, G. 75,558 a day
+      from 1 December 2016 (art. 1). Signed on 29-11-2016; the MTESS record dates the amount to
+      November 2016, the month of signature.
+    date_effet: "2016-12-01"
+    portee: ajustement
+    statut: verifie
+    regime: general
+    traductions:
+      es:
+        periode: "2016"
+        nature: >-
+          Reajuste del 7,7 %, el primero bajo la Ley 5764/2016: G. 1.964.507 mensuales, G. 75.558
+          diarios desde el 1 de diciembre de 2016 (art. 1). Firmado el 29-11-2016; el registro del
+          MTESS fecha el monto en noviembre de 2016, mes de la firma.
+    textes:
+      - titre: Decreto N° 6414/2016 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado
+        jo: Gaceta Oficial N° 234 del 02-12-2016
+        cle: decreto6414_2016
+        article: art. 1
+        lecture: "Gaceta n° 234, p. 19, OCR relu sur l'image (2026-12-26)"
 
   - periode: "2017"
     id: sml-2017
@@ -366,6 +387,7 @@ parametres:
     champ: actividades diversas no especificadas, private sector
     traductions: {es: {libelle: "Salario mínimo legal, mensual", champ: "actividades diversas no especificadas, sector privado"}}
     valeurs:
+      "2016-12-01": 1964507
       "2017-07-01": 2041123
       "2018-07-01": 2112562
       "2019-07-01": 2192839
@@ -376,6 +398,7 @@ parametres:
       "2025-07-01": 2899048
       "2026-07-01": 3044000
     etapes:
+      "2016-12-01": sml-2016-decreto
       "2017-07-01": sml-2017
       "2018-07-01": sml-2018
       "2019-07-01": sml-2019
@@ -393,6 +416,7 @@ parametres:
     champ: actividades diversas no especificadas, private sector
     traductions: {es: {libelle: "Salario mínimo legal, diario (jornal)", champ: "actividades diversas no especificadas, sector privado"}}
     valeurs:
+      "2016-12-01": 75558
       "2017-07-01": 78505
       "2018-07-01": 81252
       "2019-07-01": 84340
@@ -403,6 +427,7 @@ parametres:
       "2025-07-01": 111502
       "2026-07-01": 117077
     etapes:
+      "2016-12-01": sml-2016-decreto
       "2017-07-01": sml-2017
       "2018-07-01": sml-2018
       "2019-07-01": sml-2019
