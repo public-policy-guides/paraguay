@@ -716,7 +716,15 @@
       À VÉRIFIER : dispositif irp, entrée 2022 (7047) date_effet 2022-05-10 = signature ; sans clause de vigueur, la
       publication est du 12-05-2022 (règle à appliquer comme pour les lois). Salaire minimum : 2023 (Decreto 9584 lu,
       G 2 680 373) peut entrer au tableau et aux paramètres (TODO rédacteur/données, l. 142).
-- [ ] (45e session, 2026-12-26 [horloge : 25-12]) DÉCISIONS EN ATTENTE — options et recommandations formulées :
+- [x] (45e session, suite) DÉCISIONS TRANCHÉES par l'utilisateur (« je suis tes recos ») : 1 Tekoporã A (en place) ;
+      2 Ernesto A (envoi groupé quand l'accès au lab sera ouvert ; l'envoi reste à faire avec son accord) ; 3 licence A
+      (LICENSE AGPL + LICENSE-content.txt CC BY-SA 4.0 ajoutés, README ; le pied de page portait déjà CC BY-SA 4.0) ;
+      4 Cuadro 9 A (non repris ; à revoir à la lecture de la méthodologie INE) ; 6 parts C (publié si disponible, sinon
+      calculé et marqué « calculé » — à appliquer aux figures d'index de cotisations et pensions) ; 8 copies Gaceta A
+      (restent dans corpus/gaceta) ; 9 versement FAIT (Res. 127/2022 et Decreto 6414/2016 au corpus, PROVENANCE et
+      SHA256SUMS mtess, registre PR #9 → 2f2a39a) ; ~/projets/attente-corpus-paraguay SUPPRIMÉ (20 fichiers, tous
+      présents au corpus avec le même sha256, contrôlé).
+- [x] (45e session) DÉCISIONS — options et recommandations formulées (historique) :
       1. Tekoporã (datation des montants) : (A) montants MDS à la date d'état 2026-01-01, statut a_reconstituer,
          hausse 2023 sans paramètre daté — DÉJÀ APPLIQUÉ (dispositifs/tekopora.yml) ; (B) dater 2023-09-01 d'après la presse
          (NV) ; (C) retirer les montants. Recommandé : A (rien n'est inventé, le lecteur a les montants) ; changerait si le
