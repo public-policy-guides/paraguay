@@ -7,6 +7,14 @@ Site : <https://public-policy-guides.github.io/paraguay/> · sources : <https://
 
 Volumes : `cadre`, `marche_travail`, `fiscalite`, `cotisations_sociales`, `retraites`, `prestations_sociales`.
 
+## License
+
+- **Code** (scripts, generators): [GNU AGPL v3 or later](LICENSE). If you run a modified version as a service, you must offer its source code to its users.
+- **Content** (texts, tables, series compiled for the guide): [Creative Commons Attribution-ShareAlike 4.0](LICENSE-content.txt) (CC BY-SA 4.0).
+- Official texts quoted or reproduced remain subject to their own terms.
+
+Licence : code sous AGPL v3 ou ultérieure, contenu sous CC BY-SA 4.0 (comme les autres guides ; décision de l'utilisateur du 2026-12-26).
+
 ## Rendu
 
 ```bash
