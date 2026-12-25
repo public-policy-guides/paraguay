@@ -770,6 +770,16 @@
       raw_data.ini) ; sources PR #11 (registre, .gitignore) ; note docs/notes/microdonnees-microsimulation.md (guide PR #33).
       Écart à la consigne : ephc-annuelle/doc (publications INE, lues par releve_pauvrete/inegalites) laissé au corpus.
       Validé par roadmap (25-12) : ne pas les déplacer avant INF-17 (core) / INF-19 (cible ~/sources/statistics/paraguay/ine).
+- [x] (46e session) SOC-10 : 9 `chemin` vers openfisca-paraguay (IRP ×3, IVA ×2, SML ×2, IPS obrero, âge pension
+      universelle), instantané `ppg-snapshots --from-measures`, agreement.lock.yml (valeur 10/31, date 8/10, texte 0/8) ;
+      guide PR #36, #37. Non appariés faute de même concept : ips_aporte_patronal (14 % ; modèle 16,5 % avec l'adicional),
+      Tekoporã (montants 2025 du modèle, autre structure), pu_monto_minimo_sml (part du SML ; modèle en guaraníes) ;
+      les 30 autres paramètres n'ont pas de feuille dans le modèle.
+- [ ] (46e session) SOC-10, corrections du MODÈLE (modeliste, PR openfisca-paraguay) d'après /tmp/agreement-py.csv
+      (à refaire par `ppg-agreement --csv`) : historique du SML 2016-2023 et 2026 (3 044 000 / 117 077), décrets cités
+      (Decreto 1909/2024, 4122/2025…) ; IVA depuis 2004-07-05 ; dates conventionnelles 2024-01-01 (IPS obrero) et
+      2025-01-01 (âge pension universelle) → historique ou `attestee_le` ; puis recapturer l'instantané et relever le lock.
+      Texte 0/8 : « ley 6380 » (guide) ≠ « ley 6380/2019 » (modèle) → normalisation signalée à core.
 - [ ] (46e session) RESTE INF-13 : EPHC annuelle « factor revisión 2025 » (REG01/REG02/INGREFAM + dictionnaires) ;
       dictionnaire des E01 (lectures probables seulement : E01KDE pension universelle, E01IDE Tekoporã ?, E01HDE retraite) ;
       brut/net des salaires ; fichier Agregado de l'EIGCV (IVA par produit). ppg-doctor --data : 2 échecs ceq-tunisie
