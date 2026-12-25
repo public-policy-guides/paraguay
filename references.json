@@ -3840,5 +3840,28 @@
   "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1697214573.pdf",
   "language": "es",
   "note": "122 p. (PDF numérisé, publié sur le portail de l'IPS le 13-10-2023) ; « Análisis de los Estados Financieros », cuadro comparativo del estado de resultados 2022-2021 (cuenta 512). Lu par la passerelle r.jina.ai (copie au corpus du dépôt de sources, versée le 2026-12-26)."
+ },
+ {
+  "id": "mtess-res-127-2022",
+  "type": "legislation",
+  "title": "Resolución MTESS N° 127/2022 por la cual se fija el salario mínimo y el jornal mínimo para los trabajadores rurales de establecimientos ganaderos, de acuerdo a lo establecido en el Decreto N° 5561/2021, rectificado parcialmente por el Decreto N° 5562/2021",
+  "author": [
+   {
+    "literal": "Ministerio de Trabajo, Empleo y Seguridad Social"
+   }
+  ],
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     2,
+     1
+    ]
+   ]
+  },
+  "URL": "http://web.archive.org/web/20260515202046/https://impuestospy.com/impuestos/resolucion-mtess-n-127-2022/",
+  "language": "es",
+  "note": "Texte lu sur la compilation privée Impuestos Py (copie Wayback du 15-05-2026), édition non officielle ; copie en attente de versement au corpus du dépôt de sources."
  }
 ]
