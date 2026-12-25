@@ -665,3 +665,26 @@ def test_cajas_bess():
     for langue in rc.TEXTES:
         assert rc.chemin_tableau(langue, RACINE).read_text(encoding="utf-8") == rc.tableau(t, langue), (
             "relancer python -m reperes_paraguay.releve_cajas")
+
+
+def test_ips_anuario():
+    """Séries ips_anuario.* (lot P) : chiffres de la prose de _ips figés, et, si le
+    corpus est présent, chaque valeur retrouvée telle quelle (format 1.234.567) dans la copie texte citée."""
+    import os
+    import re
+
+    s = fp.lire_series(RACINE / fp.CSV)
+    tit, rg = s["ips_anuario.titulares"], s["ips_anuario.regimen_general"]
+    assert (tit[2025], rg[2025], tit[2016]) == (1043644, 801982, 743852)
+    assert round(s["ips_anuario.cont_ss"][2025] / 1e9) == 11157
+    assert round(s["ips_anuario.gasto_jubilados"][2016] / 1e9) == 2288
+    assert 2016 not in s["ips_anuario.cont_ss"]
+    corpus = Path(os.environ.get("PY_CORPUS", Path.home() / "data/policy-guides-sources/paraguay/corpus")) / "ips"
+    if not corpus.exists():
+        pytest.skip("corpus absent")
+    lignes = [l for l in (RACINE / fp.CSV).read_text(encoding="utf-8").splitlines() if l.startswith("ips_anuario.")]
+    for l in lignes:
+        serie, annee, valeur, _, source, _ = l.split(",", 5)
+        texte = (corpus / f"{source}.jina.md").read_text(encoding="utf-8")
+        lu = re.sub(r"(?<=\d)(?=(\d{3})+$)", ".", valeur)
+        assert lu in texte, (serie, annee, lu, source)

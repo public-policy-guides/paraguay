@@ -20,4 +20,4 @@
 
 Fuente: Ministerio de Trabajo, Empleo y Seguridad Social (MTESS), *Boletín Estadístico de Seguridad Social 2025*, cuadro 67 [@mtess_bess_2025, p. 122].
 
-Nota: personas con al menos un aporte, stock de diciembre de cada año, a partir de los registros administrativos del IPS armonizados por el MTESS; las cifras pueden diferir de las que publica el IPS. No se muestra lo que recaudan esos aportes: ninguna serie se ha leído en una fuente primaria para esta edición.
+Nota: personas con al menos un aporte, stock de diciembre de cada año, a partir de los registros administrativos del IPS armonizados por el MTESS; las cifras pueden diferir de las que publica el IPS. Lo que recaudan esos aportes figura en el capítulo sobre los aportes al IPS, según el anuario del IPS.

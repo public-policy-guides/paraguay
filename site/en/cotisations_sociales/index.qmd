@@ -25,8 +25,7 @@ Source: [@ley98_1992, art. 2; @ley3404_2007, art. 1; @ley4933_2013, art. 5; @ley
 @ley7446_2024, arts. 5 and 7-9].
 
 **The IPS counted 799,664 active contributors in December 2024, against 557,564 in 2020** (@fig-ips-cotizantes)
-[@mtess_bess_2025, p. 122]. What their contributions yield is not established
-here: no series of IPS contribution revenue has been read in a primary source for this edition.
+[@mtess_bess_2025, p. 122]. The IPS's own yearbook counts more contributors, on a wider scope, and records PYG 11,157 billion of contributions in its 2025 income statement ([Revenue](_ips.html#sec-ipsa-rendement)).
 
 {{< include _gen/poids-ips-cotizantes.md >}}
 
