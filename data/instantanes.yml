@@ -1,7 +1,7 @@
 _metadonnees:
   ips-aportes.ips_aporte_obrero:
     reference:
-      '2024-01-01':
+      '1992-12-31':
       - href: https://www.bacn.gov.py/leyes-paraguayas/4394/ley-n-98
         title: Ley N° 98/1992, art. 2 (art. 17 a) del Decreto-Ley N° 1860/1950) -
           aporte obrero 9 %
@@ -17,32 +17,95 @@ _metadonnees:
       - href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
         title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario
           Nacional, art. 69 (escala RSP)
+      - href: https://impuestospy.com/impuestos/decreto-n-2-787-2019
+        title: Decreto N° 2787/2019, art. 1 n° 4 (vigencia del IRP al 1-1-2020; Gaceta
+          Oficial N° 214, 04-11-2019)
   irp.irp_rsp_mna:
     reference:
       '2020-01-01':
       - href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
         title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario
           Nacional, arts. 62 y 69 (MNA)
+      - href: https://impuestospy.com/impuestos/decreto-n-2-787-2019
+        title: Decreto N° 2787/2019, art. 1 n° 4 (vigencia del IRP al 1-1-2020; Gaceta
+          Oficial N° 214, 04-11-2019)
   iva.iva_tasa_general:
     reference:
+      '2004-07-05':
+      - href: https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/
+        title: Ley N° 2421/2004 De reordenamiento administrativo y de adecuación fiscal,
+          art. 6 (nuevo art. 91 de la Ley N° 125/1991 (tasa general 10 %))
       '2020-01-01':
       - href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
         title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario
           Nacional, art. 90 inc. g) (tasa general 10 %)
   iva.iva_tasa_reducida:
     reference:
+      '2004-07-05':
+      - href: https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/
+        title: Ley N° 2421/2004 De reordenamiento administrativo y de adecuación fiscal,
+          art. 6 (nuevo art. 91 de la Ley N° 125/1991 (tasa reducida 5 %))
       '2020-01-01':
       - href: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
         title: Ley N° 6380/2019 - De Modernización y Simplificación del Sistema Tributario
           Nacional, art. 90 inc. a) a f) (tasa reducida 5 %)
+  pension_universal.pu_edad:
+    reference:
+      '2024-10-28':
+      - title: Ley N° 7322/2024 que establece la pensión universal para las personas
+          adultas mayores, arts. 3 y 6 (Gaceta Oficial N° 215, 28-10-2024)
+  salaire_minimum.sml_jornal:
+    reference:
+      '2016-12-01':
+      - title: Decreto N° 6414/2016, art. 1 (Gaceta Oficial N° 234, 02-12-2016)
+      '2017-07-01':
+      - title: Historial de variación del Salario Mínimo (MTESS, Dirección del Trabajo),
+          línea « Julio de 2017 » (decreto no identificado)
+      '2018-07-01':
+      - title: Decreto N° 9088/2018, art. 1 (Gaceta Oficial N° 119, 27-06-2018)
+      '2019-07-01':
+      - title: Decreto N° 2046/2019, art. 1 (Gaceta Oficial N° 125, 04-07-2019)
+      '2021-07-01':
+      - title: Decreto N° 5561/2021, art. 1, rectificado por el Decreto N° 5562/2021
+          (Gaceta Oficial N° 130, 30-06-2021)
+      '2022-07-01':
+      - title: Decreto N° 7270/2022, art. 1 (Gaceta Oficial N° 120, 22-06-2022)
+      '2023-07-01':
+      - title: Decreto N° 9584/2023, arts. 1-2 (Gaceta Oficial N° 124, 30-06-2023)
+      '2024-07-01':
+      - title: Decreto N° 1909/2024 (texto de la Gaceta no identificado); Resolución
+          MTESS N° 507/2024, art. 1
+      '2025-07-01':
+      - title: Decreto N° 4122/2025, art. 2
+      '2026-07-01':
+      - title: Decreto N° 6225/2026, art. 2
   salaire_minimum.sml_mensual:
     reference:
+      '2016-12-01':
+      - title: Decreto N° 6414/2016, art. 1 (Gaceta Oficial N° 234, 02-12-2016)
+      '2017-07-01':
+      - title: Historial de variación del Salario Mínimo (MTESS, Dirección del Trabajo),
+          línea « Julio de 2017 » (decreto no identificado)
+      '2018-07-01':
+      - title: Decreto N° 9088/2018, art. 1 (Gaceta Oficial N° 119, 27-06-2018)
+      '2019-07-01':
+      - title: Decreto N° 2046/2019, art. 1 (Gaceta Oficial N° 125, 04-07-2019)
+      '2021-07-01':
+      - title: Decreto N° 5561/2021, art. 1, rectificado por el Decreto N° 5562/2021
+          (Gaceta Oficial N° 130, 30-06-2021)
+      '2022-07-01':
+      - title: Decreto N° 7270/2022, art. 1 (Gaceta Oficial N° 120, 22-06-2022)
+      '2023-07-01':
+      - title: Decreto N° 9584/2023, arts. 1-2 (Gaceta Oficial N° 124, 30-06-2023)
       '2024-07-01':
-      - title: Decreto del Poder Ejecutivo (Julio 2024)
+      - title: Decreto N° 1909/2024 (texto de la Gaceta no identificado); Resolución
+          MTESS N° 507/2024, art. 1
       '2025-07-01':
-      - title: Decreto del Poder Ejecutivo (Julio 2025)
+      - title: Decreto N° 4122/2025, art. 2
+      '2026-07-01':
+      - title: Decreto N° 6225/2026, art. 2
 ips-aportes.ips_aporte_obrero:
-  '2024-01-01': 0.09
+  '1992-12-31': 0.09
 irp.irp_rgc_tasa:
   '2020-01-01': 0.08
 irp.irp_rsp_bareme:
@@ -56,13 +119,32 @@ irp.irp_rsp_bareme:
 irp.irp_rsp_mna:
   '2020-01-01': 80000000
 iva.iva_tasa_general:
+  '2004-07-05': 0.1
   '2020-01-01': 0.1
 iva.iva_tasa_reducida:
+  '2004-07-05': 0.05
   '2020-01-01': 0.05
 pension_universal.pu_edad:
-  '2025-01-01': 65
+  '2024-10-28': 65
 salaire_minimum.sml_jornal:
+  '2016-12-01': 75558
+  '2017-07-01': 78505
+  '2018-07-01': 81252
+  '2019-07-01': 84340
+  '2021-07-01': 88051
+  '2022-07-01': 98089
+  '2023-07-01': 103091
+  '2024-07-01': 107627
   '2025-07-01': 111502
+  '2026-07-01': 117077
 salaire_minimum.sml_mensual:
+  '2016-12-01': 1964507
+  '2017-07-01': 2041123
+  '2018-07-01': 2112562
+  '2019-07-01': 2192839
+  '2021-07-01': 2289324
+  '2022-07-01': 2550307
+  '2023-07-01': 2680373
   '2024-07-01': 2798309
   '2025-07-01': 2899048
+  '2026-07-01': 3044000
