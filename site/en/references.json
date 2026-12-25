@@ -1579,6 +1579,51 @@
   "language": "es"
  },
  {
+  "id": "dnit-informe-gestion-set-2019",
+  "type": "report",
+  "title": "Informe de Gestión SET 2019",
+  "author": [
+   {
+    "literal": "Subsecretaría de Estado de Tributación (SET), Ministerio de Hacienda"
+   }
+  ],
+  "publisher": "Dirección Nacional de Ingresos Tributarios",
+  "publisher-place": "Asunción",
+  "URL": "https://www.dnit.gov.py/documents/20123/371221/Informe+de+Gesti%C3%B3n+SET_2019.pdf/c3258b37-988a-81a6-bfba-f823eac74538?t=1686096229194",
+  "language": "es",
+  "note": "14 p. ; « Ingresos tributarios por impuestos » (recaudación efectiva + créditos fiscales, sin Aduanas). Lu par la passerelle r.jina.ai (copie en attente de versement au corpus du dépôt de sources ; registre « DNIT — informes de gestión de la SET »)."
+ },
+ {
+  "id": "dnit-informe-gestion-set-2020",
+  "type": "report",
+  "title": "Informe de Gestión Anual SET 2020",
+  "author": [
+   {
+    "literal": "Subsecretaría de Estado de Tributación (SET), Ministerio de Hacienda"
+   }
+  ],
+  "publisher": "Dirección Nacional de Ingresos Tributarios",
+  "publisher-place": "Asunción",
+  "URL": "https://www.dnit.gov.py/documents/20123/371221/Informe+de+Gesti%C3%B3n+SET+2020.pdf/7155ab79-cc22-472c-15f0-96d6dced4b01?t=1686085442491",
+  "language": "es",
+  "note": "14 p. ; Anexos, « Reporte de Recaudación » (recaudación en efectivo). Lu par la passerelle r.jina.ai (copie en attente de versement au corpus du dépôt de sources)."
+ },
+ {
+  "id": "dnit-informe-gestion-set-2021",
+  "type": "report",
+  "title": "Informe de Gestión Anual SET — Año 2021",
+  "author": [
+   {
+    "literal": "Subsecretaría de Estado de Tributación (SET), Ministerio de Hacienda"
+   }
+  ],
+  "publisher": "Dirección Nacional de Ingresos Tributarios",
+  "publisher-place": "Asunción",
+  "URL": "https://www.dnit.gov.py/documents/47797/47809/Informe+de+Gesti%C3%B3n+Anual+SET-+A%C3%B1o+2021.pdf/a3be5e8f-8d84-efd1-47d9-a7394c92a84a?t=1680541405695",
+  "language": "es",
+  "note": "23 p. ; Anexo 1, « Reporte de Recaudación Total » (efectivo + crédito fiscal, cifras preliminares). Lu par la passerelle r.jina.ai (copie en attente de versement au corpus du dépôt de sources)."
+ },
+ {
   "id": "ocde-revenue-statistics-lac-2026-paraguay",
   "type": "report",
   "title": "Revenue Statistics in Latin America and the Caribbean 2026: Paraguay",
