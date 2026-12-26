@@ -81,7 +81,8 @@ Pas de dépense, pas de revenu du ménage agrégé (INGREFAM), pas d'indicateur 
 
 1. **EPHC annuelle « factor revisión 2025 »** (REG01, REG02, INGREFAM, dictionnaires 2024-2025) : base naturelle
    d'un modèle (revenu du ménage, poids révisés, contrôle des 16,0 % de pauvreté) ; non obtenue (ine.gov.py
-   injoignable, pas d'archive Wayback ; demande à Ernesto ou téléchargement depuis un autre réseau).
+   injoignable ; demande à Ernesto ou téléchargement depuis un autre réseau). MàJ 26-12 : la Wayback a REG01 2023-2025 et
+   INGREFAM 2022 entiers, mais REG02 2022-2025 tronqués à 5 Mio (copies en attente, voir `enquetes-genealogie.md`).
 2. **Dictionnaire des E01** de l'EPHC : les lectures du § 2 sont des inférences ; le dictionnaire de l'EPHC annuelle
    (`diccionario_INGREFAM_EPHC_ANUAL_<A>.doc`) les trancherait.
 3. **Brut ou net** : les salaires déclarés sont-ils nets de la cotisation IPS ? À établir sur le questionnaire avant
