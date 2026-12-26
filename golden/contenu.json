@@ -489,11 +489,11 @@
    ]
   },
   "en/retraites/_glossaire.html": {
-   "empreinte": "618acaeb7683908754a8b5e900f42f4316e0ca1b",
+   "empreinte": "d46620f9b37bb4c973612f9ecef29e87559ec552",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "6c14dedd33c703396bc078ef5c4747cbddec32b7",
+   "empreinte_titres": "53b2a4a070577ae1253385b1ab1de38be9e2eee9",
    "figures": 0,
-   "mots_prose": 2164,
+   "mots_prose": 2227,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -514,8 +514,8 @@
     "Pension aligned on active pay (military and police)",
     "Pension amount (haber jubilatorio)",
     "Proportional retirement pension",
-    "Reference wage",
-    "Replacement rate",
+    "Reference wage (base reguladora, analytical term)",
+    "Replacement rate (tasa de sustitución, analytical term)",
     "Revaluation of pensions (Caja Fiscal)",
     "Social Insurance Institute (IPS) (IPS)",
     "State contribution as employer",
@@ -1048,11 +1048,11 @@
    ]
   },
   "es/retraites/_glossaire.html": {
-   "empreinte": "8c922d7a67908b5449c415905eb73db3a72e297c",
+   "empreinte": "f4057c5304806f7ab18834b9acecbe459f272517",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "4c984a891232fe0f28dcb41c514dc71114627a91",
+   "empreinte_titres": "323f5f18cc86f8aa01e77a63d725bcc9bbc99fc5",
    "figures": 0,
-   "mots_prose": 2212,
+   "mots_prose": 2254,
    "n_cellules": 0,
    "titres": [
     "Tabla de contenidos",
@@ -1060,6 +1060,7 @@
     "Actualización anual de las prestaciones previsionales",
     "Aguinaldo",
     "Aporte del Estado en carácter de contribución patronal",
+    "Base reguladora (término analítico)",
     "Caja Fiscal",
     "Déficit actuarial",
     "Derecho adquirido y mera expectativa",
@@ -1075,11 +1076,10 @@
     "Jubilación por invalidez",
     "Jubilación proporcional",
     "Pensión de sobrevivientes",
-    "Porcentaje del promedio de salarios",
-    "Promedio de los salarios declarados y registrados",
     "Remuneración imponible",
     "Salario mínimo legal (SML)",
-    "Sectores deficitarios y superavitarios"
+    "Sectores deficitarios y superavitarios",
+    "Tasa de sustitución (término analítico)"
    ]
   },
   "es/retraites/_ips.html": {
