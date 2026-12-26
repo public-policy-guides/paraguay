@@ -2,7 +2,7 @@
 
 ## Synthèse des points ouverts (réconciliée le 2026-12-26)
 
-- **(a) Décisions / relectures de l'auteur** : revue humaine des chapitres en puis es, ≈ 80 TODO (« Volume fiscalité », « Prestations », « Volumes cadre et marché du travail ») ; relectures es par un locuteur paraguayen (« Volume fiscalité », « Volumes cotisations… ») ; arbitrages « à trancher » (Caja Fiscal/Pensions, 2,5 %, 2029, date d'état ; « Volumes cotisations… ») ; titres et chapôs, objet de l'accueil (« Ouverture ») ; retrait des liens `~/projets/{jo,sources}-paraguay` (échéance 25-12 dépassée, « Matière première ») ; accord ~/data pour verser les fascicules et copies listés aux lots R-U et décisions 10-11 (« Lots R-U », « Volumes cadre… ») ; envoi/suivi Ernesto, erreurs du rapport 2026 (« MICROPAR ») ; message à Emmanuel pour le lab (« Lab Paraguay »).
+- **(a) Décisions / relectures de l'auteur** : revue humaine des chapitres en puis es, ≈ 80 TODO (« Volume fiscalité », « Prestations », « Volumes cadre et marché du travail ») ; relectures es par un locuteur paraguayen (« Volume fiscalité », « Volumes cotisations… ») ; arbitrages « à trancher » (Caja Fiscal/Pensions, 2,5 %, 2029, date d'état ; « Volumes cotisations… ») ; titres et chapôs, objet de l'accueil (« Ouverture ») ; retrait des liens `~/projets/{jo,sources}-paraguay` (échéance 25-12 dépassée, « Matière première ») ; ~~accord ~/data pour les copies des lots R-V~~ (donné et versé 26-12) ; décisions 10-11 (« Lots R-U », « Volumes cadre… ») ; envoi/suivi Ernesto, erreurs du rapport 2026 (« MICROPAR ») ; message à Emmanuel pour le lab (« Lab Paraguay »).
 - **(b) Bloqués par le réseau / un organisme** : xlsx DNIT IRP 2023-2025, déclarations IRP, R.G. 69 (date), SILpy, Mensaje 188 (« Volume fiscalité », 41e-49e) ; INE (REG02 entiers, INGREFAM, xlsx « Factor Revision 2025 ») et microdonnées (« MICROPAR », 8e, 46e, 49e) ; MTESS/IPS (Anuario 2023-2025, informe actuarial, décrets SML 2014 ; « Volumes cotisations… », « Salaire minimum ») ; MDS (texte de la hausse Tekoporã 2023, barème 2022-2024) ; CSJ (recours contre la Ley 7633) ; BCP (Anexo aligné CNA 2025, ≈ mars-avril 2027) ; Gaceta 2024-2026 (Decreto 2519/2024, décrets de la Ley 7280/7633/7446) et Registro Oficial antérieur à l'index (38e, lots I-J, S-U) ; Res. MTESS 127/2022 et 196/2022 (non lues), audit CGR de l'exercice 2021, informes de gestión SET 2005-2018 et BAGP 2025 (illisible), dictionnaire des E01 de l'EPHC et fichier Agregado de l'EIGCV (46e-49e), fichiers « Factor Revisión 2025 » de pauvreté par département/brecha/severidad (aucun dans l'index CDX, 32e), Ley 248/1971 (BACN injoignable ; 41e).
 - **(c) Socle / autres dépôts** : `ppg-structure` ne recopie pas `references.json` et ne se relance pas après ajout au manifeste ; contrôle « openfisca » dans les .qmd ; `figures_riches` ; `CeQueCherche.texte` non traduisible ; registre de traduction ; `bareme.tranches_markdown` en es ; filtre `regime` (« Volumes cadre… », « Salaire minimum », « Reports du socle ») ; modèle : agrégat `impuestos_directos` (décidé A), exonérations IRP-RGC, dons, IDU non-résidents (« Volume fiscalité ») ; app : Hambre Cero, réforme (« App »).
 - **(d) Faisables en autonomie (estimation)** : Ley 5115/2013 d'origine (non lue, lot V ; la Ley 6320/2019, la date de la Ley 6338/2019, TRAV-SML-JORNAL-26, 4661, 6560, art. 56 n° 8, Ley 7633 arts. 3-4 et MICROPAR F2 sont faits : lot V, vérifié 26-12) ; modifications de la Ley 125 1992-2004 (index Gaceta pauvre) ; début effectif des retenues du Decreto 6560 ; Fondo de Reserva IPS (Anuario 2025 p. 139), composition du 1,5 % (Ley 444/1967, DL 103/1956), estados financieros IPS 2020-2021 (43e) ; pièces INE de l'index CDX (Pobreza_dpto, gini_dpto, minima d'heures du questionnaire) et Tabla 10 de l'IFP 2025 (32e) ; écart de date de la Ley 3307 : indécidable sur le JO (lot V) ; Ley 7264 au corpus (après accord) ; glossaire : Comité Técnico, lien Gini, termes es douteux (≈ 45 min) ; `ppg-check-backlog` hebdomadaire. Le reste dépend d'un accord, du réseau ou d'une source non encore localisée.
@@ -1252,7 +1252,7 @@
 - [x] (lot S, PR #58) Decreto 1675/2024, Decreto 1928/2009, Código del Trabajo arts. 255-256, Decreto 3667/2020 : voir ci-dessous.
 - [x] (lot T, PR #59) Leyes 344/1956, 537/1958, DL 17.071/1943, 1909, DL 1937-54 : voir « Lot T ».
 - [ ] DL 1860/1950 : édition officielle non identifiée (copie CEPAL seulement).
-- [ ] Corpus (accord ~/data) : Gaceta n° 124 du 03-07-2017 (getDocumento/43707), n° 195 du 13-10-2015 (29931),
+- [x] (versé 26-12, accord de l'auteur, ppg-capture → policy-guides-sources/paraguay/corpus/{gaceta,mef,bacn,csj,siteal,baselegal}, provenance.csv) Corpus (accord ~/data) : Gaceta n° 124 du 03-07-2017 (getDocumento/43707), n° 195 du 13-10-2015 (29931),
       n° 153 du 14-08-2018 (55948, 307 p.) ; PDF DNIT de la RG 69/2020.
 - [ ] Outil : `reperes-py-gaceta catalogue --tipo decreto --anho 2017` → HTTP 500 (`buscarContenidos` fonctionne).
 
@@ -1269,7 +1269,7 @@
       article de dérogation et jour de signature à relire sur l'image (pp. 13-14) ; CT 1993 : Gaceta d'octobre 1993 et
       Ley 496/1995 (modification éventuelle des arts. 255-256) ; Decretos 3107/2019 et 3181/2019 non rouverts ; n° du
       Decreto 3667 illisible sur le scan (identifié par intitulé et sommaire).
-- [ ] Corpus (accord ~/data, s'ajoute à la question du lot R) : Gaceta n° 109 du 10-06-2020 (getDocumento/63077) ; n° 92 du
+- [x] (versé 26-12, accord de l'auteur, ppg-capture → policy-guides-sources/paraguay/corpus/{gaceta,mef,bacn,csj,siteal,baselegal}, provenance.csv) Corpus (accord ~/data, s'ajoute à la question du lot R) : Gaceta n° 109 du 10-06-2020 (getDocumento/63077) ; n° 92 du
       13-05-2024 (getDocumento/88588, ZIP) ; SITEAL Decreto 1928/2009 ; BACN archivée Ley 213/1993 et Ley 3728/2009 (Wayback).
 
 ## Lot T — dernières étapes en attente (53e session, 26-12 ; docs/notes/recherches-lot-t.md ; PR #59)
@@ -1289,7 +1289,7 @@
       lu ; DL 17.071 art. 1 d'origine et DL 20.632/1947 (PDF informacionpublica.paraguay.gov.py/public/38726-…) ; Ley 537 :
       promulgation 19 ou 20-09-1958 ; DL 5/1952 (taux) et Ley 347/1956 non lus ; publication au Registro Oficial des textes
       1909-1958 ; Decreto 1675/2024 : article d'abrogation (Gaceta 92, pp. 13-14).
-- [ ] Corpus (accord ~/data) : PDF MEF (Ley 1/1909 ; compilation « Jubilaciones y Pensiones » ; Ley 2345/2003) ; BACN via
+- [x] (versé 26-12, accord de l'auteur, ppg-capture → policy-guides-sources/paraguay/corpus/{gaceta,mef,bacn,csj,siteal,baselegal}, provenance.csv) Corpus (accord ~/data) : PDF MEF (Ley 1/1909 ; compilation « Jubilaciones y Pensiones » ; Ley 2345/2003) ; BACN via
       Wayback (Ley 537/1958, 344/1956, 496/1995) ; Baselegal DL 17.071 ; presse ABC 26-05-2026 et 30-08-2023.
 - Nouvel accès : les PDF de mef.gov.py/sites/default/files/ sont joignables (textes du Congrès et de Hacienda).
 
@@ -1300,7 +1300,7 @@
 - [ ] Indécidables : Tekoporã Mbarete (aucun texte à la Gaceta 2023 ; aucune résolution citée par la presse) ; recours contre la
       Ley 7633 (aucune décision trouvée jusqu'au 19-12-2026 ; csj.gov.py désormais joignable : chercher l'expediente) ; DL 17.071
       art. 1 d'origine (informacionpublica injoignable, Wayback aussi).
-- [ ] Corpus (accord ~/data) : fac-similé DL 23/1954 (csj.gov.py), recueil PJ « legislación jubilación en el Poder Judicial ».
+- [x] (versé 26-12, accord de l'auteur, ppg-capture → policy-guides-sources/paraguay/corpus/{gaceta,mef,bacn,csj,siteal,baselegal}, provenance.csv) Corpus (accord ~/data) : fac-similé DL 23/1954 (csj.gov.py), recueil PJ « legislación jubilación en el Poder Judicial ».
 
 - [x] 2026-12-26 — Nettoyage du backlog : 14 cases cochées (preuve en ligne), 23 resserrées ou scindées (reste seul gardé), 1 contradiction tranchée (Ley 3728/2009, glossaire macro : faits, retirés des « NV »/« Restent »), journaux 42e-51e et 30e-32e non réconciliés ligne à ligne ; synthèse en tête.
 
@@ -1313,5 +1313,5 @@
       Rien à corriger : Ley 6380 art. 56 n° 8 ; Ley 7633 arts. 3-4. MICROPAR F2 déjà vérifié (micropar-verif-fiscal.md).
 - [ ] Reports : Ley 3307 promulgation 25 ou 27-10-2007 (indécidable sur le JO) ; modifications de la Ley 125/1991 en 1992-2004
       (index Gaceta pauvre) ; début effectif des retenues du Decreto 6560 (R.G. 2016-2017) ; Ley 5115/2013 d'origine non lue.
-- [ ] Corpus (accord ~/data) : Gaceta n° 210 du 01-11-2007 (getDocumento/16416), n° 123 du 02-07-2019 (59690), n° 116 du
+- [x] (versé 26-12, accord de l'auteur, ppg-capture → policy-guides-sources/paraguay/corpus/{gaceta,mef,bacn,csj,siteal,baselegal}, provenance.csv) Corpus (accord ~/data) : Gaceta n° 210 du 01-11-2007 (getDocumento/16416), n° 123 du 02-07-2019 (59690), n° 116 du
       21-06-2019 (59653).
