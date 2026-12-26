@@ -33,9 +33,10 @@ arts. 1, 5 y 8-10]. En [2026](#r-cf-2026), la Ley 7633/2026 diferenció los apor
 un aporte del Estado como empleador, indexó las jubilaciones al salario mínimo, introdujo edades
 mínimas para docentes, jueces y fuerzas uniformadas y terminó la equiparación de las jubilaciones de
 las fuerzas al salario del personal en actividad [@ley7633_2026, arts. 3-6, 12 y 17-18]. Textos
-anteriores — la Ley de Organización Administrativa del 22 de junio de 1909 y decretos-leyes de 1937
-a 1954 — se conocen solo a través de su derogación por estas dos leyes; figuran, señalados como
-tales, en el registro de @sec-cf-reformes.
+anteriores — la Ley de Organización Administrativa y Financiera del Estado del 22 de junio de 1909,
+que organizó por primera vez las jubilaciones de los funcionarios, y los decretos-leyes de 1937 a
+1954 que la modificaron o ampliaron — fueron derogados por estas dos leyes; se presentan en
+@sec-cf-mise-en-place y figuran en el registro de @sec-cf-reformes.
 
 Cuatro puntos resumen la Caja Fiscal en marzo de 2026.
 
@@ -63,15 +64,47 @@ universitario y los jueces (@sec-cf-docentes) y sobre la policía y las fuerzas 
 
 ## Orígenes: la reforma de sostenibilidad de 2003 {#sec-cf-mise-en-place}
 
-Las jubilaciones del sector público en el Paraguay preceden a la ley de 2003 en casi un siglo. La
-Ley de Organización Administrativa del 22 de junio de 1909 contenía disposiciones jubilatorias
-(arts. 241, 248, 260-262 y 264), derogadas por la Ley 2345/2003, y una disposición adicional
-(art. 246 n° 5) derogada por la Ley 7633/2026; decretos-leyes de 1937 (11.308), 1945 (7.648 y
-11.071) y 1954 (23/1954, sobre el retiro militar) se citan en las mismas derogaciones
-[@ley2345_2003; @ley7633_2026, art. 21]. Su contenido no está identificado aquí: lo que la reforma
-de 2003 tomó del régimen anterior, y lo que dejó de lado, no puede por tanto afirmarse.
+Las jubilaciones del sector público en el Paraguay preceden a la ley de 2003 en casi un siglo. Su
+primer marco general es la Ley de Organización Administrativa y Financiera del Estado, sancionada
+por el Congreso el 9 de junio y promulgada el [22 de junio de 1909]{.insecable}, cuyo capítulo de
+jubilaciones y pensiones sustituyó a «la Ley del 29 de julio de 1902 y la del 24 de octubre de 1887
+sobre jubilaciones y pensiones», que derogó [@ley_organizacion_administrativa_1909, arts. 240-269,
+282]. La ley de 1909 distinguía dos clases de jubilación del funcionario: «La jubilación es
+ordinaria o extraordinaria, equivaliendo respectivamente al 3% y 4% del último sueldo multiplicado
+por los años de servicio del que solicita» [@ley_organizacion_administrativa_1909, art. 241]. La
+jubilación ordinaria se acordaba con al menos treinta años de servicios — es decir, el 90 % del
+último sueldo — o, después de diez años, al empleado declarado física o intelectualmente
+imposibilitado [@ley_organizacion_administrativa_1909, art. 248]. A la muerte de un funcionario
+que gozaba de jubilación o tenía derecho a ella, la viuda y los hijos, o a falta de ellos los
+padres, recibían una pensión de «las tres cuartas partes de la jubilación que gozaba o a que había
+tenido derecho el causante» [@ley_organizacion_administrativa_1909, arts. 260, 262]. Entre los
+recursos del fondo de jubilaciones, la ley contaba los sueldos de los empleos vacantes y de los
+empleados suspendidos o con licencia sin goce de sueldo [@ley_organizacion_administrativa_1909,
+art. 246 n° 5].
 
-<!-- TODO (documentaliste) Ley de Organización Administrativa (1909) et décrets-lois 11.308/1937, 7.648/1945, 11.071/1945, 23/1954 : textes non lus ; contexte de 2003 (sources primaires) -->
+Cuatro decretos-leyes modificaron o ampliaron ese régimen, según la compilación de la legislación
+jubilatoria publicada por el Ministerio de Hacienda [@mef_compilacion_jubilaciones]. El
+Decreto-Ley 11.308 del [19 de mayo de 1937]{.insecable} es el decreto «por el cual se derogan,
+modifican y crean diversas disposiciones legales sobre Jubilaciones y Pensiones»; su artículo 1
+modificó las condiciones de la jubilación ordinaria del artículo 248 [@ley2345_2003, art. 18 g]. El
+Decreto-Ley 7.648 del [8 de marzo de 1945]{.insecable} modificó ese decreto y el Decreto-Ley 6.436,
+que regía las jubilaciones del magisterio, de modo que alcanzó a la vez a los funcionarios
+administrativos y a los miembros del Magisterio Nacional. El Decreto-Ley 11.071 del [29 de
+noviembre de 1945]{.insecable} incluyó a los empleados de las imprentas del Estado en la ley de 1909
+y en el estatuto del funcionario. El Decreto-Ley 23 de 1954 estableció nuevas normas para la
+jubilación de los magistrados y funcionarios del Poder Judicial: una jubilación ordinaria con 24
+años de servicio y 50 años de edad, igual al 94 % del último sueldo [@mef_compilacion_jubilaciones,
+DL 23/1954, art. 1]. La Ley 2345/2003 derogó los artículos jubilatorios de la ley de 1909 (arts.
+241, 248 según su modificación de 1937, 260-262 y 264) y los principales artículos de los cuatro
+decretos-leyes [@ley2345_2003, art. 18]; la Ley 7633/2026 derogó el artículo 246 n° 5
+[@ley7633_2026, art. 21]. El régimen judicial de 1954 subsiste, sin embargo, como opción
+transitoria para los magistrados (@sec-cf-docentes) [@ley7633_2026, art. 14].
+
+La reforma de 2003 rompió así con la base de la ley de 1909: donde esta calculaba la jubilación
+sobre el último sueldo, la Ley 2345/2003 la calcula sobre el promedio de los últimos cinco años de
+remuneración [@ley2345_2003, art. 5].
+
+<!-- TODO (documentaliste) Ley de 1909 et DL 11.308/1937, 7.648/1945, 11.071/1945, 23/1954 : publication au Registro Oficial / Gaceta non établie ; textes lus sur copies du MEF (V-secondaire) ; DL 23/1954 daté du 11 mai 1954 par la compilation du MEF, du 11 mars 1954 par la Ley 7633 art. 14 — écart à trancher ; DL 6.436 (magisterio) non lu ; contexte de 2003 (sources primaires) -->
 
 La Ley 2345/2003, sancionada por la Cámara de Diputados el 9 de diciembre de 2003 y por el Senado el
 17 de diciembre, fue promulgada por el presidente Nicanor Duarte Frutos el 24 de diciembre de 2003 y
@@ -339,12 +372,14 @@ la Ley 2345/2003 [@ley2345_2003, art. 5; @ley7633_2026, art. 15].
 Opciones transitorias protegen las carreras ya avanzadas. Un docente con 20 o más años de aportes al
 18 de marzo de 2026 puede elegir entre las nuevas reglas y las de la Ley 2345/2003 [@ley7633_2026,
 art. 13]. Un juez con 20 años de aportes y 58 años de edad en esa fecha puede elegir entre la nueva
-ley y el régimen del Decreto-Ley 23/1954; la opción caduca si no se ejerce dentro de los seis meses
+ley y el régimen del Decreto-Ley 23/1954, las normas jubilatorias del Poder Judicial (jubilación
+ordinaria al 94 % del último sueldo con 24 años de servicio y 50 de edad); la opción caduca si no se ejerce dentro de los seis meses
 [@ley7633_2026, art. 14].
 
 Estas reglas han tenido dos estados. De 2003 a 2026, los docentes se jubilaban con 25 años de
 servicio al 83 % y con 28 años al 87 % [@ley2345_2003, art. 13], sin edad mínima según el MEF; según
-el MEF, los jueces se jubilaban a los 50 años con 24 años al 94 % [@mef_caja_fiscal_2026]. Desde el
+el MEF, los jueces se jubilaban a los 50 años con 24 años al 94 % [@mef_caja_fiscal_2026], las condiciones fijadas
+para el Poder Judicial por el Decreto-Ley 23/1954 [@mef_compilacion_jubilaciones, DL 23/1954, art. 1]. Desde el
 [18 de marzo de 2026](#r-cf-2026), la escala de la ley de 2026 se aplica a los cuatro grupos.
 
 {{< include _gen/cf-docentes-registre.md >}}

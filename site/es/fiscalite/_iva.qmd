@@ -82,7 +82,10 @@ Decreto-Ley N° 5 del [12 de enero de 1952]{.insecable} «y sus modificaciones»
 transitorio 118 de la misma ley asocia con un impuesto a la producción, junto con otros
 decretos-leyes [@ley125_1991, arts. 118, 254]. Ese decreto-ley lleva el título «De impuestos internos
 al consumo»: es el decreto-ley de los impuestos internos al consumo, que el Congreso aprobó cuatro
-años después de su dictado, por la Ley 344 del [6 de junio de 1956]{.insecable} [@ley344_1956, art. 1].
+años después de su dictado, por la Ley 344 del [6 de junio de 1956]{.insecable} [@ley344_1956, art. 1]: sancionada por la Cámara de
+Representantes el 4 de junio de 1956, esa ley tiene un solo artículo sustantivo, «Apruébase el
+Decreto-Ley Nº 5 del 12 de Enero de 1.952, "DE IMPUESTOS INTERNOS AL CONSUMO"», y aprueba el
+decreto-ley sin modificarlo [@ley344_1956, arts. 1-2].
 
 Un impuesto general a las ventas precedió al IVA. La Ley 69, promulgada el [26 de diciembre de
 1968]{.insecable} y vigente desde el [1 de febrero de 1969]{.insecable}, estableció «un Impuesto a las

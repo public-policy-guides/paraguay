@@ -102,18 +102,16 @@
    ]
   },
   "en/contribute.html": {
-   "empreinte": "6635139a8070bc6140edaedeb62c7bab462fc2df",
+   "empreinte": "dbab095082166799de702f39799e5ec7162cc9df",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "1ca40b4c6913c97ecf1858859676754b2b7458b5",
+   "empreinte_titres": "2e37ba3e45099dea5e2b06c00fb215e02de28880",
    "figures": 0,
-   "mots_prose": 538,
+   "mots_prose": 338,
    "n_cellules": 0,
    "titres": [
     "Contribute",
     "How to contribute",
     "Texts looked for",
-    "Impuesto al Valor Agregado (IVA)",
-    "IPS contributions",
     "Caja Fiscal",
     "Tekoporã"
    ]
@@ -141,11 +139,11 @@
    ]
   },
   "en/cotisations_sociales/_ips.html": {
-   "empreinte": "6db055a1306daea6156ff0d4e9d50e1db36b6986",
-   "empreinte_cellules": "16bb73cac489daf40b67481c7697ab65e86c12a1",
+   "empreinte": "c6f1765101c231ad437729eb5604959f7f9e53fb",
+   "empreinte_cellules": "26772c911f9b117b1b240c86ee1116c3a83527d3",
    "empreinte_titres": "b392cfef64123c5265aef67a5b90ba4cb11765d8",
    "figures": 2,
-   "mots_prose": 9448,
+   "mots_prose": 9829,
    "n_cellules": 312,
    "titres": [
     "Table of contents",
@@ -469,11 +467,11 @@
    ]
   },
   "en/retraites/_caja_fiscal.html": {
-   "empreinte": "170e8cdc495bc958d6d34e1d2701a5180bfcf784",
-   "empreinte_cellules": "cfacb10e2631b5f8603101be785b48ba0fea8eff",
+   "empreinte": "ffe15b5e18e2ce20e5f3d558d9ace6864a24ca00",
+   "empreinte_cellules": "534a99cd237c19618accf357570fa46ea214560b",
    "empreinte_titres": "5992f02109f3de71564ad98b345f9ab74958c55c",
    "figures": 2,
-   "mots_prose": 8544,
+   "mots_prose": 9188,
    "n_cellules": 707,
    "titres": [
     "Table of contents",
@@ -662,18 +660,16 @@
    ]
   },
   "es/contribute.html": {
-   "empreinte": "c50faca2b7be69eaa8b16b01536f9057468bc537",
+   "empreinte": "2137149625481d81dd93306c5186c9ec3bd2be9c",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "ba77eac5d8e76c46e8e6cbee21185065fbaccedc",
+   "empreinte_titres": "d6d830cbb8e7318825b3aeec4a3c254d37626b52",
    "figures": 0,
-   "mots_prose": 541,
+   "mots_prose": 336,
    "n_cellules": 0,
    "titres": [
     "Contribuir",
     "Cómo contribuir",
     "Los textos buscados",
-    "Impuesto al Valor Agregado (IVA)",
-    "Aportes al IPS",
     "Caja Fiscal",
     "Tekoporã"
    ]
@@ -701,11 +697,11 @@
    ]
   },
   "es/cotisations_sociales/_ips.html": {
-   "empreinte": "aeb96e131467d5ef77c6a0d85b9525819137b377",
-   "empreinte_cellules": "69c1a04295e334337135f6b6d16ac6daebac190b",
+   "empreinte": "cfb376cbbb3d24dc6d4986e53268a6ea69993c00",
+   "empreinte_cellules": "9c1e6ae74930ba067c3008e668db171839457911",
    "empreinte_titres": "17533314b497b57d4f0a9b8234d701624975bb2b",
    "figures": 2,
-   "mots_prose": 9882,
+   "mots_prose": 10274,
    "n_cellules": 312,
    "titres": [
     "Tabla de contenidos",
@@ -1029,11 +1025,11 @@
    ]
   },
   "es/retraites/_caja_fiscal.html": {
-   "empreinte": "e0d0c60d19d9831695c551a58942eac1ccf6abd9",
-   "empreinte_cellules": "4d5bb3250d1a3353cb25a1fb2e7ae5c8c2826f6b",
+   "empreinte": "05269afdf9c23e37d4a272a38a1029f09a6ed8e3",
+   "empreinte_cellules": "161a0e26483c5ec56e1cd289ba023e92e29ed878",
    "empreinte_titres": "bf68506c34ab62b67946e12281dff447cb02fb90",
    "figures": 2,
-   "mots_prose": 8971,
+   "mots_prose": 9649,
    "n_cellules": 707,
    "titres": [
     "Tabla de contenidos",

@@ -2,11 +2,11 @@
 Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
-- Ley de Organización Administrativa, arts. 241, 246 n° 5, 248, 260-262, 264 (texto no leído; conocido por sus derogaciones)
-- Decreto-Ley N° 11.308/1937, texto no leído
-- Decreto-Ley N° 7.648/1945, texto no leído
-- Decreto-Ley N° 11.071/1945, texto no leído
-- Decreto-Ley N° 23/1954 (régimen de retiro militar), art. 1, 3 (texto no leído; citado como opción transitoria por la Ley 7633/2026 art. 14)
+- Ley de Organización Administrativa y Financiera del Estado (1909), arts. 241, 246 n° 5, 248, 260-262, 264 [@ley_organizacion_administrativa_1909]
+- Decreto-Ley N° 11.308/1937 por el cual se derogan, modifican y crean diversas disposiciones legales sobre Jubilaciones y Pensiones, título y fecha (19-05-1937) [@mef_compilacion_jubilaciones]
+- Decreto-Ley N° 7.648/1945, título y fecha (08-03-1945) [@mef_compilacion_jubilaciones]
+- Decreto-Ley N° 11.071/1945, título y fecha (29-11-1945) [@mef_compilacion_jubilaciones]
+- Decreto-Ley N° 23/1954 por el cual se establece nuevas normas para la jubilación de Magistrados y Funcionarios del Poder Judicial, arts. 1, 3 (opción transitoria según la Ley 7633/2026 art. 14) [@mef_compilacion_jubilaciones]
 - Ley N° 2345 de reforma y sostenibilidad de la Caja Fiscal. Sistema de jubilaciones y pensiones del sector público, arts. 1, 3, 5, 8-10, 13-15 [@ley2345_2003]
 - Decreto N° 1579 por el cual se reglamenta la Ley N° 2345, arts. 2-4, 6-8 (Asunción, 30-01-2004) [@decreto1579_2004]
 - Ley N° 222 Orgánica de la Policía Nacional, arts. 55, 72, 75 [@ley222_1993]

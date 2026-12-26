@@ -4,19 +4,8 @@ Written by ppg-contributing: do not edit.
 
 For each policy, the steps whose text has not been found yet, then those not yet based on an official text of the country. The link opens a form already filled in.
 
-### Impuesto al Valor Agregado (IVA)
-
-- *Official text to be found* — **1952-1956**: Decreto-Ley N° 5 of 12 January 1952 "De impuestos internos al consumo" (internal consumption taxes), approved by Congress through Ley 344/1956. ([send a document](https://github.com/public-policy-guides/paraguay/issues/new?template=document.yml&title=Document%3A+Impuesto+al+Valor+Agregado+%28IVA%29+%E2%80%94+1952-1956&interet=Text+sought+for+%22Impuesto+al+Valor+Agregado+%28IVA%29%22%2C+1952-1956.))
-
-### IPS contributions
-
-- *Official text to be found* — **1943**: Creation of the Instituto de Previsión Social (title as cited by Ley 7446/2024, art. 1: "Decreto Ley N° 17.071, del 18 de febrero de 1943 de creación del Instituto de Previsión Social"). ([send a document](https://github.com/public-policy-guides/paraguay/issues/new?template=document.yml&title=Document%3A+IPS+contributions+%E2%80%94+1943&interet=Text+sought+for+%22IPS+contributions%22%2C+1943.))
-- *Official text to be found* — **1958**: Ley 537/1958, cited by the title of Ley 98/1992 (which amends it). ([send a document](https://github.com/public-policy-guides/paraguay/issues/new?template=document.yml&title=Document%3A+IPS+contributions+%E2%80%94+1958&interet=Text+sought+for+%22IPS+contributions%22%2C+1958.))
-
 ### Caja Fiscal
 
-- *Official text to be found* — **1909**: Ley de Organización Administrativa (arts. 241, 248, 260-262, 264), cited only through its later repeals (art. 246 n° 5 repealed by Ley 7633 art. 21 i; other articles by Ley 2345 art. 18 g). ([send a document](https://github.com/public-policy-guides/paraguay/issues/new?template=document.yml&title=Document%3A+Caja+Fiscal+%E2%80%94+1909&interet=Text+sought+for+%22Caja+Fiscal%22%2C+1909.))
-- *Official text to be found* — **1937-1954**: Decrees-laws cited only through their repeal by Ley 2345/2003 art. 18 and Ley 7633/2026 art. 21: DL 11.308/1937, DL 7.648/1945, DL 11.071/1945, DL 23/1954 (the latter on the military pension regime, partly surviving as a transitional… ([send a document](https://github.com/public-policy-guides/paraguay/issues/new?template=document.yml&title=Document%3A+Caja+Fiscal+%E2%80%94+1937-1954&interet=Text+sought+for+%22Caja+Fiscal%22%2C+1937-1954.))
 - *Official text to be found* — **2026 (constitutional challenge)**: Action of unconstitutionality against Ley 7633/2026 filed before the Supreme Court of Justice by teachers' unions, with the sponsorship of the Defensoría del Pueblo, together with a request for a precautionary measure suspending the law… ([send a document](https://github.com/public-policy-guides/paraguay/issues/new?template=document.yml&title=Document%3A+Caja+Fiscal+%E2%80%94+2026+%28constitutional+challenge%29&interet=Text+sought+for+%22Caja+Fiscal%22%2C+2026+%28constitutional+challenge%29.))
 
 ### Tekoporã

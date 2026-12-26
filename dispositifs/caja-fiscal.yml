@@ -29,45 +29,67 @@ titre: Caja Fiscal
 etapes:
   - periode: "1909"
     nature: >
-      Ley de Organización Administrativa (arts. 241, 248, 260-262, 264), cited only through its
-      later repeals (art. 246 n° 5 repealed by Ley 7633 art. 21 i; other articles by Ley 2345 art.
-      18 g). Text not read in this pass.
+      Ley de Organización Administrativa y Financiera del Estado (sanctioned 9 June, promulgated
+      22 June 1909), chapter on civil-service pensions: retirement pension of 3 % (ordinary) or
+      4 % (extraordinary) of the last salary per year of service (art. 241), after thirty years of
+      service, or ten years and incapacity (art. 248); survivors' pension of three quarters of
+      the retirement pension (art. 262). Arts. 241, 248, 260-262 and 264 were repealed by Ley 2345
+      art. 18 g (art. 248 as amended by DL 11.308/1937), art. 246 n° 5 by Ley 7633 art. 21 i.
     date_effet: "1909-06-22"
-    statut: annonce
+    statut: verifie
     traductions:
       es:
         nature: >
-          Ley de Organización Administrativa (arts. 241, 248, 260-262, 264), citada solamente a
-          través de sus derogaciones posteriores (art. 246 n° 5 derogado por la Ley 7633 art. 21
-          i; otros artículos por la Ley 2345 art. 18 g). Texto no leído en esta pasada.
+          Ley de Organización Administrativa y Financiera del Estado (sancionada el 9 y
+          promulgada el 22 de junio de 1909), capítulo de jubilaciones y pensiones de los
+          funcionarios: jubilación del 3 % (ordinaria) o del 4 % (extraordinaria) del último sueldo
+          por año de servicio (art. 241), con treinta años de servicios, o diez años e incapacidad
+          (art. 248); pensión de las tres cuartas partes de la jubilación (art. 262). Los arts.
+          241, 248, 260-262 y 264 fueron derogados por la Ley 2345 art. 18 g (el art. 248 según su
+          modificación por el DL 11.308/1937), el art. 246 n° 5 por la Ley 7633 art. 21 i.
     textes:
-      - titre: Ley de Organización Administrativa
-        article: arts. 241, 246 n° 5, 248, 260-262, 264 (texto no leído; conocido por sus derogaciones)
+      - titre: Ley de Organización Administrativa y Financiera del Estado (1909)
+        article: arts. 241, 246 n° 5, 248, 260-262, 264
+        cle: ley_organizacion_administrativa_1909
+        citation: "La jubilación es ordinaria o extraordinaria, equivaliendo respectivamente al 3% y 4% del último sueldo multiplicado por los años de servicio del que solicita."
+        lecture: copie PDF du Sénat publiée par le MEF (V-secondaire) ; publication au Registro Oficial non établie
 
   - periode: "1937-1954"
     nature: >
-      Decrees-laws cited only through their repeal by Ley 2345/2003 art. 18 and Ley 7633/2026
-      art. 21: DL 11.308/1937, DL 7.648/1945, DL 11.071/1945, DL 23/1954 (the latter on the
-      military pension regime, partly surviving as a transitional option under Ley 7633 art. 14).
-      Texts not read.
+      Decrees-laws on civil-service pensions, repealed by Ley 2345/2003 art. 18 and Ley 7633/2026
+      art. 21: DL 11.308 of 19 May 1937 (amends and creates pension provisions), DL 7.648 of
+      8 March 1945 (pensions of administrative staff and teachers), DL 11.071 of 29 November 1945
+      (State printing-house employees) and DL 23/1954 (new pension rules for judges and officials
+      of the judiciary: ordinary pension after 24 years of service and age 50, at 94 % of the last
+      salary, art. 1), which survives as a transitional option for judges under Ley 7633 art. 14.
     date_effet: "1954-01-01"
-    statut: annonce
+    statut: verifie
     traductions:
       es:
         nature: >
-          Decretos-leyes citados solamente a través de su derogación por la Ley 2345/2003 art. 18
-          y la Ley 7633/2026 art. 21: DL 11.308/1937, DL 7.648/1945, DL 11.071/1945, DL 23/1954
-          (este último sobre el régimen de retiro militar, parcialmente vigente como opción
-          transitoria según la Ley 7633 art. 14). Textos no leídos.
+          Decretos-leyes sobre jubilaciones de los funcionarios, derogados por la Ley 2345/2003
+          art. 18 y la Ley 7633/2026 art. 21: DL 11.308 del 19 de mayo de 1937 (deroga, modifica y
+          crea disposiciones sobre jubilaciones y pensiones), DL 7.648 del 8 de marzo de 1945
+          (funcionarios administrativos y magisterio), DL 11.071 del 29 de noviembre de 1945
+          (empleados de las imprentas del Estado) y DL 23/1954 (nuevas normas para la jubilación de
+          magistrados y funcionarios del Poder Judicial: jubilación ordinaria con 24 años de
+          servicio y 50 de edad, al 94 % del último sueldo, art. 1), que subsiste como opción
+          transitoria para los magistrados según la Ley 7633 art. 14.
     textes:
-      - titre: Decreto-Ley N° 11.308/1937
-        article: texto no leído
+      - titre: Decreto-Ley N° 11.308/1937 por el cual se derogan, modifican y crean diversas disposiciones legales sobre Jubilaciones y Pensiones
+        article: título y fecha (19-05-1937)
+        cle: mef_compilacion_jubilaciones
       - titre: Decreto-Ley N° 7.648/1945
-        article: texto no leído
+        article: título y fecha (08-03-1945)
+        cle: mef_compilacion_jubilaciones
       - titre: Decreto-Ley N° 11.071/1945
-        article: texto no leído
-      - titre: Decreto-Ley N° 23/1954 (régimen de retiro militar)
-        article: art. 1, 3 (texto no leído; citado como opción transitoria por la Ley 7633/2026 art. 14)
+        article: título y fecha (29-11-1945)
+        cle: mef_compilacion_jubilaciones
+      - titre: Decreto-Ley N° 23/1954 por el cual se establece nuevas normas para la jubilación de Magistrados y Funcionarios del Poder Judicial
+        article: arts. 1, 3 (opción transitoria según la Ley 7633/2026 art. 14)
+        cle: mef_compilacion_jubilaciones
+        citation: "Por el cual se establece nuevas normas para la jubilación de Magistrados y Funcionarios del Poder Judicial."
+        lecture: compilation du MEF (« Asunción, 11 de mayo de 1954 ») ; la Ley 7633 art. 14 le date du 11 de marzo de 1954 — écart non tranché
 
   - periode: "2003"
     id: cf-2003

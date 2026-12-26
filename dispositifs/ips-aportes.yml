@@ -28,18 +28,23 @@ etapes:
     nature: >
       Creation of the Instituto de Previsión Social (title as cited by Ley 7446/2024, art. 1:
       "Decreto Ley N° 17.071, del 18 de febrero de 1943 de creación del Instituto de Previsión
-      Social"). Text itself not read in this pass.
+      Social"). Title and date read on a non-official copy and confirmed by DL 1860/1950, art. 1;
+      the original wording of art. 1 (later amended in 1947) is not read.
     date_effet: "1943-02-18"
-    statut: annonce
+    statut: verifie
     traductions:
       es:
         nature: >
           Creación del Instituto de Previsión Social (título citado por la Ley 7446/2024, art. 1:
           «Decreto Ley N° 17.071, del 18 de febrero de 1943 de creación del Instituto de Previsión
-          Social»). Texto no leído en esta pasada.
+          Social»). Título y fecha leídos en una copia no oficial y confirmados por el DL
+          1860/1950, art. 1; la redacción original del art. 1 (modificado en 1947) no se ha leído.
     textes:
       - titre: Decreto-Ley N° 17.071/1943 de creación del Instituto de Previsión Social
-        article: texto no leído (citado por la Ley 7446/2024, art. 1)
+        article: título y fecha (citado por la Ley 7446/2024, art. 1)
+        cle: dl17071_1943
+        citation: "DECRETO-LEY Nº 17.071 POR EL CUAL SE CREA EL INSTITUTO DE PREVISIÓN SOCIAL Asunción, Febrero 18 de 1943"
+        lecture: copie Baselegal (V-secondaire) ; DL 1860/1950 art. 1, « que creó el Decreto-Ley Nº 17.071 del 18 de febrero de 1943 »
 
   - periode: "1950-1956"
     nature: >
@@ -72,17 +77,26 @@ etapes:
 
   - periode: "1958"
     nature: >
-      Ley 537/1958, cited by the title of Ley 98/1992 (which amends it). Text not read; its
-      subject is not established here.
-    statut: annonce
+      Compulsory IPS insurance for public primary and normal-school teachers (Ministerio de
+      Educación y Culto) (art. 1), financed by an insured contribution of 5.5 % of their salary
+      (art. 4); promulgated 19 September 1958, in force from 1 January 1959 (art. 11). Amended by
+      Ley 98/1992.
+    date_effet: "1959-01-01"
+    statut: verifie
     traductions:
       es:
         nature: >
-          Ley 537/1958, citada por el título de la Ley 98/1992 (que la modifica). Texto no leído;
-          su objeto no está establecido aquí.
+          Inclusión obligatoria en el seguro del IPS de los maestros y catedráticos del magisterio
+          primario y normal dependientes del Ministerio de Educación y Culto (art. 1), financiada
+          por un aporte de los asegurados del 5,5 % de sus sueldos (art. 4); promulgada el 19 de
+          septiembre de 1958, rige desde el 1 de enero de 1959 (art. 11). Modificada por la Ley
+          98/1992.
     textes:
-      - titre: Ley N° 537/1958
-        article: texto no leído (citado por el título de la Ley 98/1992)
+      - titre: Ley N° 537/1958 que declara obligatoria la inclusión del seguro del Instituto de Previsión Social a todos los maestros y catedráticos del magisterio primario y normal de la República
+        article: arts. 1, 4 y 11
+        cle: ley537_1958
+        citation: "…serán solventados por la contribución de los asegurados, quienes al efecto aportarán el 5 1/2% (Cinco y medio por ciento) de los sueldos que perciban en el Magisterio Nacional…"
+        lecture: texte HTML de la BACN (copie archivée, Wayback 12-06-2025) ; promulgation 19-09-1958 (BACN), « 20 de setiembre » selon la Ley 98/1992
 
   - periode: "1965"
     id: ips-1965

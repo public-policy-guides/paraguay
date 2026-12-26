@@ -4,19 +4,8 @@ Written by ppg-contributing: do not edit.
 
 Para cada dispositivo, las etapas cuyo texto aún no se ha encontrado, luego las que todavía no se apoyan en un texto oficial del país. El enlace abre un formulario ya llenado.
 
-### Impuesto al Valor Agregado (IVA)
-
-- *Texto oficial por encontrar* — **desde 1956**: Decreto-Ley N° 5 del 12 de enero de 1952 «De impuestos internos al consumo», aprobado por el Congreso mediante la Ley 344/1956. ([enviar un documento](https://github.com/public-policy-guides/paraguay/issues/new?template=document.yml&title=Documento%3A+Impuesto+al+Valor+Agregado+%28IVA%29+%E2%80%94+desde+1956&interet=Texto+buscado+para+%C2%AB+Impuesto+al+Valor+Agregado+%28IVA%29+%C2%BB%2C+desde+1956.))
-
-### Aportes al IPS
-
-- *Texto oficial por encontrar* — **desde 1943**: Creación del Instituto de Previsión Social (título citado por la Ley 7446/2024, art. 1: «Decreto Ley N° 17.071, del 18 de febrero de 1943 de creación del Instituto de Previsión Social»). ([enviar un documento](https://github.com/public-policy-guides/paraguay/issues/new?template=document.yml&title=Documento%3A+Aportes+al+IPS+%E2%80%94+desde+1943&interet=Texto+buscado+para+%C2%AB+Aportes+al+IPS+%C2%BB%2C+desde+1943.))
-- *Texto oficial por encontrar* — **1958**: Ley 537/1958, citada por el título de la Ley 98/1992 (que la modifica). ([enviar un documento](https://github.com/public-policy-guides/paraguay/issues/new?template=document.yml&title=Documento%3A+Aportes+al+IPS+%E2%80%94+1958&interet=Texto+buscado+para+%C2%AB+Aportes+al+IPS+%C2%BB%2C+1958.))
-
 ### Caja Fiscal
 
-- *Texto oficial por encontrar* — **desde 1909**: Ley de Organización Administrativa (arts. 241, 248, 260-262, 264), citada solamente a través de sus derogaciones posteriores (art. 246 n° 5 derogado por la Ley 7633 art. 21 i; otros artículos por la Ley 2345 art. 18 g). ([enviar un documento](https://github.com/public-policy-guides/paraguay/issues/new?template=document.yml&title=Documento%3A+Caja+Fiscal+%E2%80%94+desde+1909&interet=Texto+buscado+para+%C2%AB+Caja+Fiscal+%C2%BB%2C+desde+1909.))
-- *Texto oficial por encontrar* — **desde 1954**: Decretos-leyes citados solamente a través de su derogación por la Ley 2345/2003 art. 18 y la Ley 7633/2026 art. 21: DL 11.308/1937, DL 7.648/1945, DL 11.071/1945, DL 23/1954 (este último sobre el régimen de retiro militar, parcialmente… ([enviar un documento](https://github.com/public-policy-guides/paraguay/issues/new?template=document.yml&title=Documento%3A+Caja+Fiscal+%E2%80%94+desde+1954&interet=Texto+buscado+para+%C2%AB+Caja+Fiscal+%C2%BB%2C+desde+1954.))
 - *Texto oficial por encontrar* — **2026 (acción de inconstitucionalidad)**: Acción de inconstitucionalidad contra la Ley 7633/2026 presentada ante la Corte Suprema de Justicia por gremios docentes, con el patrocinio de la Defensoría del Pueblo, junto con un pedido de medida cautelar de suspensión de la ley (se… ([enviar un documento](https://github.com/public-policy-guides/paraguay/issues/new?template=document.yml&title=Documento%3A+Caja+Fiscal+%E2%80%94+2026+%28acci%C3%B3n+de+inconstitucionalidad%29&interet=Texto+buscado+para+%C2%AB+Caja+Fiscal+%C2%BB%2C+2026+%28acci%C3%B3n+de+inconstitucionalidad%29.))
 
 ### Tekoporã

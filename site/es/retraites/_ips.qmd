@@ -71,7 +71,7 @@ mínima (@sec-ipsj-minimo); la última sección trata el gasto (@sec-ipsj-rendem
 
 ## Orígenes: el régimen unificado de jubilaciones de 1992 {#sec-ipsj-mise-en-place}
 
-El IPS fue creado por el Decreto-Ley 17.071 del 18 de febrero de 1943 [@ley7446_2024, art. 1]; su
+El IPS fue creado por el Decreto-Ley 17.071 del 18 de febrero de 1943 [@dl17071_1943; @ley7446_2024, art. 1]; su
 carta orgánica es el Decreto-Ley 1860 del 1 de diciembre de 1950, aprobado por la Ley 375 de 1956
 [@ley98_1992, art. 2]. Las jubilaciones se organizaban entonces por estos textos y por leyes
 complementarias, que la Ley 98/1992 modificó. Las reglas de la jubilación de base según la carta

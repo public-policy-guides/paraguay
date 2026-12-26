@@ -1249,7 +1249,7 @@
       « absent from the volume's references.json » devrait être bloquant, ou un outil devrait synchroniser racine → site/<langue>.
 - [ ] Question ~/data envoyée à roadmap (26-12) : verser les 3 fascicules ci-dessous ; reco : oui (pièces primaires).
 - [x] (lot S, PR #58) Decreto 1675/2024, Decreto 1928/2009, Código del Trabajo arts. 255-256, Decreto 3667/2020 : voir ci-dessous.
-- [ ] Leyes 344/1956, 537/1958, DL 17.071/1943, 1909, DL 1937-54 hors Gaceta en ligne.
+- [x] (lot T, PR #59) Leyes 344/1956, 537/1958, DL 17.071/1943, 1909, DL 1937-54 : voir « Lot T ».
 - [ ] DL 1860/1950 : édition officielle non identifiée (copie CEPAL seulement).
 - [ ] Corpus (accord ~/data) : Gaceta n° 124 du 03-07-2017 (getDocumento/43707), n° 195 du 13-10-2015 (29931),
       n° 153 du 14-08-2018 (55948, 307 p.) ; PDF DNIT de la RG 69/2020.
@@ -1270,3 +1270,23 @@
       Decreto 3667 illisible sur le scan (identifié par intitulé et sommaire).
 - [ ] Corpus (accord ~/data, s'ajoute à la question du lot R) : Gaceta n° 109 du 10-06-2020 (getDocumento/63077) ; n° 92 du
       13-05-2024 (getDocumento/88588, ZIP) ; SITEAL Decreto 1928/2009 ; BACN archivée Ley 213/1993 et Ley 3728/2009 (Wayback).
+
+## Lot T — dernières étapes en attente (53e session, 26-12 ; docs/notes/recherches-lot-t.md ; PR #59)
+
+- [x] Intégré (verifie) : caja-fiscal 1909 (Ley de Organización Administrativa y Financiera, 22-06-1909, arts. 241/248/262 ; copie
+      MEF du Sénat, V-secondaire) ; caja-fiscal 1937-1954 (DL 11.308, 7.648, 11.071, 23/1954 : titres et dates, compilation
+      Hacienda) — ERREUR corrigée : le DL 23/1954 vise les magistrats du Pouvoir judiciaire, pas le régime militaire (Ley 7633
+      art. 14 relue au corpus) ; ips 1943 (DL 17.071, titre et date, Baselegal + DL 1860/1950 art. 1) ; ips 1958 (Ley 537/1958 :
+      enseignants, 5,5 %, vigueur 01-01-1959) ; iva 1952-1956 (Ley 344/1956 art. 1). Ley 496/1995 : ne touche pas les arts.
+      255-256 (réserve du lot S levée). Clés nouvelles ×3 : ley_organizacion_administrativa_1909, mef_compilacion_jubilaciones,
+      dl17071_1943, ley537_1958. Étapes annonce/a_reconstituer : 9 → 4 (caja-fiscal 2026 recours ; tekopora ×3).
+- [ ] Restent : recours d'inconstitutionnalité contre la Ley 7633 (déposé le 26-05-2026, aucune décision trouvée ; csj.gov.py
+      injoignable) ; Tekoporã hausse de 25 % (annonce 30-08-2023, rétroactive à juillet) et montants MDS : aucun texte primaire
+      (Gaceta 2023 juillet-septembre à interroger ; mds.gov.py injoignable).
+- [ ] Reports : DL 23/1954 daté du 11 mai (compilation MEF) ou du 11 mars 1954 (Ley 7633 art. 14) ; DL 6.436 (magisterio) non
+      lu ; DL 17.071 art. 1 d'origine et DL 20.632/1947 (PDF informacionpublica.paraguay.gov.py/public/38726-…) ; Ley 537 :
+      promulgation 19 ou 20-09-1958 ; DL 5/1952 (taux) et Ley 347/1956 non lus ; publication au Registro Oficial des textes
+      1909-1958 ; Decreto 1675/2024 : article d'abrogation (Gaceta 92, pp. 13-14).
+- [ ] Corpus (accord ~/data) : PDF MEF (Ley 1/1909 ; compilation « Jubilaciones y Pensiones » ; Ley 2345/2003) ; BACN via
+      Wayback (Ley 537/1958, 344/1956, 496/1995) ; Baselegal DL 17.071 ; presse ABC 26-05-2026 et 30-08-2023.
+- Nouvel accès : les PDF de mef.gov.py/sites/default/files/ sont joignables (textes du Congrès et de Hacienda).

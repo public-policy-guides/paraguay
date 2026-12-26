@@ -17,7 +17,7 @@ etapes:
       tributación") are not established; it was repealed by Ley 125/1991 (art. 254).
     date_effet: "1956-06-06"
     portee: etape
-    statut: annonce
+    statut: verifie
     regime: general
     traductions:
       es:
@@ -29,6 +29,8 @@ etapes:
       - titre: Ley N° 344 que aprueba el Decreto-Ley N° 5 del 12 de enero de 1952, de impuestos internos al consumo
         article: art. 1 (texto del Decreto-Ley no leído)
         cle: ley344_1956
+        citation: "Apruébase el Decreto-Ley Nº 5 del 12 de Enero de 1.952, \"DE IMPUESTOS INTERNOS AL CONSUMO\"."
+        lecture: texte HTML de la BACN (copie archivée, Wayback 23-09-2019) ; le Decreto-Ley lui-même n'est pas lu
 
   - periode: "1969"
     id: iva-1969

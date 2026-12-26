@@ -1024,8 +1024,8 @@
    ]
   },
   "language": "es",
-  "URL": "http://www.bacn.gov.py/leyes-paraguayas/2581/ley-n-344-aprueba-el-decreto-ley-n-5-del-12-de-enero-de-1952-de-impuestos-internos-al-consumo",
-  "note": "Promulgación 06-06-1956 (BACN); sanción 04-06-1956. Texto del Decreto-Ley 5/1952 (tasas) no leído."
+  "URL": "https://web.archive.org/web/20190923012112/http://www.bacn.gov.py/leyes-paraguayas/2581/ley-n-344-aprueba-el-decreto-ley-n-5-del-12-de-enero-de-1-952-de-impuestos-internos-al-consumo",
+  "note": "Promulgación 06-06-1956, sanción 04-06-1956 (ficha BACN, archivada en Wayback el 23-09-2019; art. 1 leído). Texto del Decreto-Ley 5/1952 (tasas) no leído."
  },
  {
   "id": "ley69_1968",
@@ -4113,5 +4113,74 @@
   "container-title": "Gaceta Oficial de la República del Paraguay",
   "issue": "92",
   "note": "Gaceta N° 92 del 13-05-2024 (fascículo escaneado, OCR p. 5: título, fecha y considerandos); artículo de derogación no localizado. Derogado por el Decreto N° 3139/2024 (art. 16). Ver docs/notes/recherches-lot-s.md."
+ },
+ {
+  "id": "ley_organizacion_administrativa_1909",
+  "type": "legislation",
+  "title": "Ley de Organización Administrativa y Financiera del Estado",
+  "authority": "Congreso Legislativo",
+  "issued": {
+   "date-parts": [
+    [
+     1909,
+     6,
+     22
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.mef.gov.py/sites/default/files/2025-08/Ley%201-1909%20De%20Organizzaci%C3%B3n%20Administrativa%20y%20Financiera%20del%20Estado.pdf",
+  "note": "Sanción 09-06-1909, promulgación 22-06-1909. Copia PDF del Senado publicada por el Ministerio de Economía y Finanzas (la ficha del Senado indica por error 1899-01-01). Cap. XIV, arts. 240-269: jubilaciones y pensiones. Ver docs/notes/recherches-lot-t.md."
+ },
+ {
+  "id": "mef_compilacion_jubilaciones",
+  "type": "book",
+  "title": "Jubilaciones y Pensiones (compilación de leyes y decretos-leyes)",
+  "author": [
+   {
+    "literal": "Ministerio de Hacienda del Paraguay"
+   }
+  ],
+  "language": "es",
+  "URL": "https://www.mef.gov.py/sites/default/files/2024-11/Jubilaciones%20y%20Pensiones.pdf",
+  "note": "Compilación oficial del Ministerio de Hacienda, publicada en el sitio del MEF: DL 11.308/1937, DL 7.648/1945, DL 11.071/1945, DL 23/1954 (fecha impresa: 11 de mayo de 1954; la Ley 7633/2026 art. 14 indica 11 de marzo). Ver docs/notes/recherches-lot-t.md."
+ },
+ {
+  "id": "dl17071_1943",
+  "type": "legislation",
+  "title": "Decreto-Ley N° 17.071 por el cual se crea el Instituto de Previsión Social",
+  "authority": "Poder Ejecutivo",
+  "number": "17071",
+  "issued": {
+   "date-parts": [
+    [
+     1943,
+     2,
+     18
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://baselegal.com.py/docs/f3411389-b18e-11eb-8314-525400c761ca",
+  "note": "Copia no oficial (Baselegal); título y fecha confirmados por el DL 1860/1950, art. 1. Art. 1 leído en su versión modificada (DL 20.632/1947). Publicación no establecida."
+ },
+ {
+  "id": "ley537_1958",
+  "type": "legislation",
+  "title": "Ley N° 537 que declara obligatoria la inclusión del seguro del Instituto de Previsión Social a todos los maestros y catedráticos del magisterio primario y normal de la República",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "537",
+  "issued": {
+   "date-parts": [
+    [
+     1958,
+     9,
+     19
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://web.archive.org/web/20250612164507/https://www.bacn.gov.py/leyes-paraguayas/4403/ley-n-537-declara-obligatoria-la-inclu-",
+  "note": "Sanción 12-09-1958, promulgación 19-09-1958 (ficha BACN, archivada en Wayback el 12-06-2025); vigencia 01-01-1959 (art. 11). La Ley 98/1992 la cita «del 20 de setiembre de 1958». Ver docs/notes/recherches-lot-t.md."
  }
 ]
