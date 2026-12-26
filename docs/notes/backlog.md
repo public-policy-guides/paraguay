@@ -846,6 +846,28 @@
       112 500/50 000 par participant en 2026 → texte de la hausse 2023, résolution des montants ; réaligner ou corriger).
       Question ouverte : Decreto 3816/2020 encore en vigueur après Ley 7322 ? décalage « exercice suivant » (art. 13)
       non modélisé.
+      Suite (même jour) : 3 juristes ; openfisca-paraguay 0.5.6 (PR #18, PyPI ; paraguay-data #3 monté) :
+      tasa_empleador_general 16,5 % daté 2020-01-01 (composantes du 2,5 % : MSPyBS 1 % Ley 446/1957 + Ley 1429/1999 ;
+      paludisme 0,5 % Ley 432/1973 prorogée, Ley 6469/2019 art. 76 ; SNPP 1 % Ley 1265/1987 + Ley 1652/2000 ; lois de
+      budget 2021-2023 non lues) ; Hambre Cero 0 dès 2022-01-01 (programme créé par Ley 7264/2024 ; pilote 08-2024, tous
+      districts 02-2025, presse). Instantané du guide inchangé. KNOWN_GAPS : seules les 4 variables Tekoporã restent.
+      DÉCISION 14 (Tekoporã) : aucun texte primaire des montants (Res. MDS 433/2024 OCR : structure sans montants ;
+      Ley 4087/2011 art. 8+ non lus ; ni Decreto 1928/2009 ni texte de la hausse de 25 % de 2023). Indices : avant 09-2023
+      90 000 alimentaire / 40 000 participant / 150 000 handicap sévère / 225 000 indigène (CEPAL) ; dès 09-2023 112 500 /
+      50 000 / 187 500 / 281 250 (presse ABC 30-08-2023, page MDS) ; plafond foyer 430 000 → 537 500 (ministre, presse) ;
+      unité mensuelle ou bimestrielle INDÉCIDABLE. Options : (a) refondre le modèle sur ces indices (structure MDS :
+      bono alimentario fixe + par participant dans les plafonds de composition), valeurs marquées « presse / page MDS »,
+      unité à choisir — avantage : modèle cohérent avec le MDS, test 2022-2026 vert ; inconvénient : valeurs non
+      « vérifiées », risque d'erreur d'un facteur 2 sur l'unité ; (b) garder le modèle actuel, documenté comme non sourcé
+      — avantage : rien d'inventé ; inconvénient : montants faux connus (450 000 contre 112 500) ; (c) neutraliser
+      Tekoporã (0) jusqu'à un texte — avantage : honnête ; inconvénient : le lab perd le dispositif. RECOMMANDÉ : (a)
+      avec unité mensuelle (EPHC 2025 : 226 000 G/mois en moyenne déclarés, compatible avec 112 500 + plusieurs
+      participants) et avertissement ; changerait si un texte bimestriel est trouvé (Gaceta 09-2023, anexo de gastos
+      objet 846).
+      DÉCISION 15 (Hambre Cero) : 15 000 G/jour depuis 2025 sans source. Options : (a) garder 15 000 documenté non
+      sourcé ; (b) 18 000 G/plat (déclaration MDS, presse 02-11-2026) ; (c) dériver du budget/adjudications. RECOMMANDÉ :
+      (a) tant que Ley 7264 et Decreto 1584 ne sont pas lus (Gaceta 66 et 80 : à ouvrir quand le réseau répond).
+      Côté guide : chapitre IPS cohérent avec ce constat (§ cotisation additionnelle), rien à corriger.
 - [ ] (48e session) Réseau : dnit.gov.py, contraloria.gov.py, mtess.gov.py toujours 000 ; Wayback CDX renvoie la page
       d'erreur « Internet Archive » (mtess, dnit, contraloria). Restes inchangés (xlsx DNIT IRP 2023-2025, audit CGR 2021,
       Res. MTESS 196/2022).
