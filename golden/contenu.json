@@ -382,15 +382,16 @@
    ]
   },
   "en/prestations_sociales/_glossaire.html": {
-   "empreinte": "64dc70b2f43a7c822bc789c24ce1c24f160cd042",
+   "empreinte": "f6ce4a547ff0686b0ee9473687cc92013426b5b1",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "9cf4bdb1ea0e3877e52a033d2d904b75d96317a3",
+   "empreinte_titres": "f3862afc020aabf3a397a4ca45278e4125510ae6",
    "figures": 0,
-   "mots_prose": 1516,
+   "mots_prose": 1934,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
     "Glossary",
+    "ceiling price (per ration)",
     "Co-responsibilities",
     "Conditional cash transfers (TMC)",
     "Family bonus",
@@ -401,8 +402,11 @@
     "Ministry of Social Development (MDS) (MDS)",
     "Monthly allowance",
     "National Directorate of Tax Revenue (DNIT) (DNIT)",
-    "National School Feeding Fund (FONAE) (FONAE)",
+    "National School Feeding Council (CONAE)",
+    "National School Feeding Fund (FONAE)",
+    "ration",
     "Tekoporã (Tekoporã Mbarete)",
+    "total energy intake (VCT)",
     "Universal pension for older persons",
     "Universal Pension Fund",
     "Zero Hunger"
@@ -413,7 +417,7 @@
    "empreinte_cellules": "0629cfeb3994683afee149f5009d4de1cefe3d4f",
    "empreinte_titres": "5629311adc1bac1c5e20d737562e10e196f911ba",
    "figures": 0,
-   "mots_prose": 5780,
+   "mots_prose": 5783,
    "n_cellules": 159,
    "titres": [
     "Table of contents",
@@ -965,11 +969,11 @@
    ]
   },
   "es/prestations_sociales/_glossaire.html": {
-   "empreinte": "89c95e2a3fb5f3d504da5c8a3298d00f84a23da1",
+   "empreinte": "7a0786e8c48e14d9b60b4741983aca3c405108de",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "8d75c7e46137677eff9e28327630adb27fa32a3e",
+   "empreinte_titres": "34cd53594398b956aca6eb329c181d9f002c4d4e",
    "figures": 0,
-   "mots_prose": 1563,
+   "mots_prose": 1990,
    "n_cellules": 0,
    "titres": [
     "Tabla de contenidos",
@@ -977,6 +981,7 @@
     "Asignación mensual",
     "Bono alimentario",
     "Bono familiar",
+    "Consejo Nacional de Alimentación Escolar (CONAE)",
     "Corresponsabilidades",
     "Dirección Nacional de Ingresos Tributarios (DNIT)",
     "Fondo de Pensión Universal",
@@ -986,9 +991,12 @@
     "Ministerio de Desarrollo Social (MDS)",
     "Pensión alimentaria para las personas adultas mayores",
     "Pensión universal para las personas adultas mayores",
+    "precio tope",
+    "ración",
     "Salario mínimo legal (SML)",
     "Tekoporã",
-    "Transferencias monetarias condicionadas (TMC)"
+    "Transferencias monetarias condicionadas (TMC)",
+    "valor calórico total (VCT)"
    ]
   },
   "es/prestations_sociales/_hambre_cero.html": {
@@ -996,7 +1004,7 @@
    "empreinte_cellules": "7f151313bf16dda828cbc5f48daaf3398689549b",
    "empreinte_titres": "0c19e74a16132413c1a697429d42d42617354c94",
    "figures": 0,
-   "mots_prose": 5909,
+   "mots_prose": 5913,
    "n_cellules": 159,
    "titres": [
     "Tabla de contenidos",
