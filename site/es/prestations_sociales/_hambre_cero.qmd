@@ -79,7 +79,7 @@ Ningún texto oficial identificado aquí fija un monto de Hambre Cero por estudi
 
 <!-- TODO (documentaliste) prix adjugés par gouvernorat (Res. CONAE 055-072/2024, 011-021/2025) ; « Diseño Hambre Cero » -->
 
-<!-- TODO (modéliste) écarts entre le droit et la valeur de microsimulation, hors chapitre : voir docs/notes/prestations-hambre-cero-plan.md, § 10. Rien de cela ne s'écrit au chapitre -->
+<!-- TODO (modéliste) écarts restants entre le droit et la valeur de microsimulation, hors chapitre : montant journalier de 18 000 G sans texte (la loi ne fixe que des prix plafonds par ration) ; public défini par l'âge (5-18 ans) au lieu de l'inscription (Decreto 1584, art. 4), faute du module éducation dans l'EPHC du pipeline. Corrigés dans le modèle de microsimulation le 27-12 (décision Q129 du 26-12) : 180 jours de classe par an (moyenne mensuelle), valeur dès avril 2024, référence de 2022 redatée. Rien de cela ne s'écrit au chapitre ; voir la fiche, § 10 -->
 
 ## La ley de 2024 y sus primeros pasos {#sec-hc-reformes}
 
