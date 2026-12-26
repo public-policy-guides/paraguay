@@ -106,10 +106,10 @@ etapes:
     nature: >
       Institutional change only: the non-contributory pension programme is transferred from the
       Ministry of Economy and Finance (Dirección de Pensiones No Contributivas) to the Ministry of
-      Social Development (MDS). Known only by its title; its implementing decree (1675/2024) was
-      later repealed by Decreto 3139/2024 (art. 16).
+      Social Development (MDS) (art. 1). Promulgated 15-01-2024, published 16-01-2024; its
+      implementing decree (1675/2024) was later repealed by Decreto 3139/2024 (art. 16).
     date_effet: "2024-01-15"
-    statut: annonce
+    statut: verifie
     regime: general
     traductions:
       es:
@@ -117,13 +117,14 @@ etapes:
         nature: >
           Cambio solo institucional: el programa de pensión no contributiva se traslada del
           Ministerio de Economía y Finanzas (Dirección de Pensiones No Contributivas) al
-          Ministerio de Desarrollo Social (MDS). Conocido solo por su título; su decreto
-          reglamentario (1675/2024) fue luego derogado por el Decreto 3139/2024 (art. 16).
+          Ministerio de Desarrollo Social (MDS) (art. 1). Promulgada el 15-01-2024, publicada el
+          16-01-2024; su decreto reglamentario (1675/2024) fue luego derogado por el Decreto 3139/2024 (art. 16).
     textes:
       - titre: Ley N° 7232/2024 que transfiere el programa de pensión alimentaria para adultos mayores al Ministerio de Desarrollo Social
-        article: texto no leído
+        article: art. 1
         jo: Gaceta Oficial N° 11 del 16-01-2024
         cle: ley7232_2024
+        lecture: texto HTML de la BACN
       - titre: Decreto N° 1675/2024 reglamentario de la Ley N° 7232/2024
         article: "texto no leído; derogado por el Decreto N° 3139/2024 (art. 16)"
         jo: Gaceta Oficial N° 92 del 13-05-2024

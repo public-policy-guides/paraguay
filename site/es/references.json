@@ -3884,5 +3884,154 @@
   "language": "es",
   "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/39202",
   "note": "Gaceta N° 234 del 02-12-2016, Sección Registro Oficial, p. 19 (getDocumento/39204, PDF escaneado, sha256 ff10f022…bd6). Leído por OCR el 2026-12-26: art. 1, reajuste de 7,7 % «a partir del 1 de diciembre de 2016», G 1.964.507 mensuales, jornal G 75.558."
+ },
+ {
+  "id": "decreto7351_2017",
+  "type": "legislation",
+  "title": "Decreto N° 7351 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado",
+  "authority": "Poder Ejecutivo",
+  "number": "7351",
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     6,
+     27
+    ]
+   ]
+  },
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "124",
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/43707",
+  "note": "Gaceta N° 124 del 03-07-2017, p. 64 (getDocumento/43707, detalle 43705, PDF escaneado). Leído por OCR el 2026-12-26: art. 1, reajuste de 3,9 % que «regirá a partir del 1° de julio de 2017», G 2.041.123 mensuales, jornal G 78.505."
+ },
+ {
+  "id": "abc_tekopora_mbarete_2023_08_30",
+  "type": "article-newspaper",
+  "title": "Tekoporã Mbarete: Gobierno aumenta el subsidio en un 25%",
+  "author": [
+   {
+    "literal": "ABC Color"
+   }
+  ],
+  "container-title": "ABC Color",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     8,
+     30
+    ]
+   ]
+  },
+  "URL": "https://www.abc.com.py/politica/2023/08/30/tekopora-mbarete-gobierno-aumenta-el-subsidio-en-un-25/",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     26
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Prensa; anuncio del aumento del 25 % (bono familiar G 112.500; «los montos máximos quedan en G. 537.500»), no fuente de derecho."
+ },
+ {
+  "id": "hoy_tekopora_tarjetas_2024_03_22",
+  "type": "article-newspaper",
+  "title": "Tekoporâ Mbarete: otras mil familias cobrarán con tarjetas",
+  "author": [
+   {
+    "literal": "Diario Hoy"
+   }
+  ],
+  "container-title": "Hoy",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     22
+    ]
+   ]
+  },
+  "URL": "https://www.hoy.com.py/nacionales/2024/03/22/tekopora-mbarete-otras-mil-familias-cobraran-con-tarjetas",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     26
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Prensa; pagos antes cada dos meses y luego mensuales; montos de G 430.000 a G 537.500. No fuente de derecho."
+ },
+ {
+  "id": "abc_veto_ley7322_2024_09_18",
+  "type": "article-newspaper",
+  "title": "Senado aceptará veto parcial a ley de adultos mayores",
+  "author": [
+   {
+    "literal": "ABC Color"
+   }
+  ],
+  "container-title": "ABC Color",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     18
+    ]
+   ]
+  },
+  "URL": "https://www.abc.com.py/politica/2024/09/18/aceptaran-veto-parcial-a-ley-de-adultos-mayores/",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     26
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Prensa; el Ejecutivo objeta parcialmente el artículo 16 de la Ley 7322/2024: el plazo de 90 días para el medio pasaje de los mayores de 65 años. No fuente de derecho."
+ },
+ {
+  "id": "ciss_objecion_ley7322_2024_09_26",
+  "type": "article-newspaper",
+  "title": "Senado aprueba objeción del Ejecutivo sobre artículo de la pensión universal",
+  "author": [
+   {
+    "literal": "CISS"
+   }
+  ],
+  "container-title": "CISS",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     26
+    ]
+   ]
+  },
+  "URL": "https://ciss-bienestar.org/2024/09/26/senado-aprueba-objecion-del-ejecutivo-sobre-articulo-de-la-pension-universal/",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     26
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Prensa; Mensaje N° 147 del Poder Ejecutivo que remite el Decreto N° 2519/24; la objeción se refiere al medio pasaje. No fuente de derecho."
  }
 ]

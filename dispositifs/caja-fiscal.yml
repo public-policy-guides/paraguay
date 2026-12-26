@@ -233,26 +233,51 @@ etapes:
         cle: ley7280_2024
         lecture: texto HTML de la BACN (ficha 12364)
 
-  - periode: "2004-2009 (laws not classified)"
+  - periode: "2004 (Ley 2527)"
     nature: >
-      Laws cited in secondary sources as amending the Caja Fiscal regime, not individually
-      classified or read in this pass: Ley 2527/2004 and Ley 3856/2009.
-    date_effet: "2009-01-01"
-    statut: a_reconstituer
+      Rewrites art. 2 of Ley 2345/2003: retirement and other pensions of the Caja Fiscal are paid
+      in twelve monthly instalments a year, and payment of an aguinaldo (thirteenth payment) on
+      them is prohibited (art. 1). Promulgated 06-12-2004, published 30-12-2004.
+    date_effet: "2004-12-30"
+    portee: ajustement
+    statut: verifie
     traductions:
       es:
-        periode: "2004-2009 (leyes no clasificadas)"
+        periode: "2004 (Ley 2527)"
         nature: >
-          Leyes citadas en fuentes secundarias como modificatorias del régimen de la Caja Fiscal,
-          no clasificadas ni leídas individualmente en esta pasada: Ley 2527/2004 y Ley 3856/2009.
+          Modifica el art. 2 de la Ley 2345/2003: las jubilaciones y pensiones de la Caja Fiscal
+          se pagan en doce mensualidades anuales y queda prohibido el pago de aguinaldo sobre
+          ellas (art. 1). Promulgada el 06-12-2004, publicada el 30-12-2004.
     textes:
       - titre: Ley N° 2527/2004
-        article: art. 1 (decimotercer haber), único artículo de fondo (art. 2 de forma)
+        article: art. 1 (new art. 2 of Ley 2345/2003), the only substantive article (art. 2 procedural)
+        traductions: {es: {article: "art. 1 (nuevo art. 2 de la Ley 2345/2003), único artículo de fondo (art. 2 de forma)"}}
         jo: Gaceta Oficial N° 112 del 30-12-2004
         cle: ley2527_2004
-        lecture: texto nativo de la Gaceta (lote M)
-      - titre: Ley N° 3856/2009
-        article: texto no leído
+        lecture: texto nativo de la Gaceta (lote M) ; texto HTML de la BACN
+
+  - periode: "2009 (Ley 3856)"
+    nature: >
+      Accumulation of service between the funds of the Paraguayan retirement system: periods
+      contributed to different funds are added together, each fund paying its share prorata
+      témpore, for members aged at least 65 (art. 2). The law does not modify the Caja Fiscal
+      regime itself. Promulgated 09-10-2009, published 21-10-2009.
+    date_effet: "2009-10-21"
+    portee: ajustement
+    statut: verifie
+    traductions:
+      es:
+        periode: "2009 (Ley 3856)"
+        nature: >
+          Acumulación del tiempo de servicios entre las cajas del sistema de jubilación paraguayo:
+          los períodos aportados a distintas cajas se suman y cada caja paga su parte prorrata
+          témpore, para afiliados de al menos 65 años de edad (art. 2). La ley no modifica el
+          régimen de la Caja Fiscal en sí. Promulgada el 09-10-2009, publicada el 21-10-2009.
+    textes:
+      - titre: Ley N° 3856/2009 que establece la acumulación del tiempo de servicios en las cajas del sistema de jubilación y pensión paraguayo
+        article: art. 2
+        cle: ley3856_2009
+        lecture: texto HTML de la BACN
 
   - periode: "2026"
     id: cf-2026

@@ -52,7 +52,7 @@ This section describes how the amount of the reference minimum wage, that of the
 
 {{< include _gen/sml-calcul-tableau-valeurs.md >}}
 
-The table lists only the amounts read in an official document: the decree of 2016, the ministry's record for 2017 to 2022, the decrees of 2023, 2025 and 2026, and, for 2024, the resolution of the MTESS that regulates the decree of that year, the decree itself not being identified in the Official Gazette [@mtess-res-507-2024, art. 1]. The adjustment of December 2016, the first under the 2016 law, is set out in @sec-sml-reformes and in the decree-by-decree series of @sec-sml-longue-periode [@decreto6414_2016, art. 1].
+The table lists only the amounts read in an official document: the decrees of 2016 and 2017, the ministry's record for 2017 to 2022, the decrees of 2023, 2025 and 2026, and, for 2024, the resolution of the MTESS that regulates the decree of that year, the decree itself not being identified in the Official Gazette [@mtess-res-507-2024, art. 1]. The adjustment of December 2016, the first under the 2016 law, is set out in @sec-sml-reformes and in the decree-by-decree series of @sec-sml-longue-periode [@decreto6414_2016, art. 1].
 
 <!-- 2016 : Decreto 6414/2016 lu (Gaceta 234, lot Q, 2026-12-26), vigueur 1-12-2016 ; 2024 lu dans la Res. MTESS 507/2024 (lot P), le Decreto 1909/2024 restant introuvable à la Gaceta -->
 
@@ -111,9 +111,9 @@ Two features complete the picture:
 
 This section presents the one reform that changed the rule of the minimum wage, the law of [2016](#r-sml-2016), and then the yearly decrees that have applied it. The law turned the revision of the minimum wage into a yearly exercise tied to June prices and entrusted the proposal to CONASAM; it was promulgated on [28 November 2016]{.insecable} and published the next day [@ley5764_2016]. Since then, a decree has adjusted the amount almost every year, by rates ranging from 3.5 % to 11.4 % [@mtess_sml_evolucion_2023, p. 3].
 
-Between 2016 and 2026, one decree followed another: Decreto 9088 for [2018](#r-sml-2018), 2046 for [2019](#r-sml-2019), 5561 — whose article 1, which had fixed G. 2,286,324, Decreto 5562 of the same day's Gazette rewrote — for [2021](#r-sml-2021), 7270 for [2022](#r-sml-2022), 9584 for [2023](#r-sml-2023), 4122 for [2025](#r-sml-2025) and 6225 for [2026](#r-sml-2026) [@decreto9088_2018; @decreto2046_2019; @decreto5561_2021; @decreto7270_2022; @decreto9584_2023; @decreto4122_2025; @decreto6225_2026]. The articles of all of them have been read in the Official Gazette [@decreto9088_2018, art. 1; @decreto2046_2019, art. 1; @decreto5561_2021, art. 1; @decreto7270_2022, art. 1; @decreto9584_2023, arts. 1-2; @decreto4122_2025, art. 2; @decreto6225_2026, art. 2]. The decree of [2024](#r-sml-2024), Decreto 1909 of 17 June 2024, is not identified in the Official Gazette; its content — an adjustment of 4.4 % from 1 July 2024, to G. 2,798,309 a month and G. 107,627 a day — is known from the resolution of the MTESS that regulates it [@mtess-res-507-2024, art. 1]. The register below gives, text by text, what each decree changes and how far its content is established.
+Between 2016 and 2026, one decree followed another: Decreto 7351 for [2017](#r-sml-2017), 9088 for [2018](#r-sml-2018), 2046 for [2019](#r-sml-2019), 5561 — whose article 1, which had fixed G. 2,286,324, Decreto 5562 of the same day's Gazette rewrote — for [2021](#r-sml-2021), 7270 for [2022](#r-sml-2022), 9584 for [2023](#r-sml-2023), 4122 for [2025](#r-sml-2025) and 6225 for [2026](#r-sml-2026) [@decreto7351_2017; @decreto9088_2018; @decreto2046_2019; @decreto5561_2021; @decreto7270_2022; @decreto9584_2023; @decreto4122_2025; @decreto6225_2026]. The articles of all of them have been read in the Official Gazette [@decreto7351_2017, art. 1; @decreto9088_2018, art. 1; @decreto2046_2019, art. 1; @decreto5561_2021, art. 1; @decreto7270_2022, art. 1; @decreto9584_2023, arts. 1-2; @decreto4122_2025, art. 2; @decreto6225_2026, art. 2]. The decree of [2024](#r-sml-2024), Decreto 1909 of 17 June 2024, is not identified in the Official Gazette; its content — an adjustment of 4.4 % from 1 July 2024, to G. 2,798,309 a month and G. 107,627 a day — is known from the resolution of the MTESS that regulates it [@mtess-res-507-2024, art. 1]. The register below gives, text by text, what each decree changes and how far its content is established.
 
-<!-- RECHERCHE TRAV-SML-DECRETS : décrets de 2014, 2016, 2017 et Decreto 1909/2024 (voir docs/notes/marche_travail-note.md § 6, fiche TRAV-SML-DECRETS ; docs/notes/recherches.md) -->
+<!-- RECHERCHE TRAV-SML-DECRETS : décret de 2014 et Decreto 1909/2024 (voir docs/notes/marche_travail-note.md § 6, fiche TRAV-SML-DECRETS ; docs/notes/recherches.md) -->
 
 {{< include _gen/sml-reformes-registre.md >}}
 
@@ -125,7 +125,7 @@ Before the law, the Executive revised the minimum wage at irregular intervals: t
 
 The first application followed at once. Decreto 6414, signed on 29 November 2016, raised wages in the private sector by 7.7 % "a partir del 1 de diciembre de 2016" and set the minimum wage at G. 1,964,507 a month and G. 75,558 a day [@decreto6414_2016, art. 1] — the amount that the Minister of Labour had announced for the implementing decree on the day the law was promulgated [@ip_2016_11_28_ley5764]. The decree was published in the Official Gazette of 2 December 2016. The ministry's record dates this amount to November 2016, the month of the decree's signature [@mtess_sml_historial_oficio; @mtess_sml_evolucion_2023, p. 3].
 
-<!-- Decreto 6414/2016 lu (Gaceta 234 du 2-12-2016, p. 19, OCR ; docs/notes/recherches-lot-q.md). TODO (documentaliste) décret de juillet 2017 (Res. MTESS 438/17 et 440/17 connues par impuestospy) -->
+<!-- Decreto 6414/2016 lu (Gaceta 234 du 2-12-2016, p. 19, OCR ; docs/notes/recherches-lot-q.md). Decreto 7351/2017 lu (Gaceta 124 du 3-07-2017, p. 64, OCR ; docs/notes/recherches-lot-r.md) -->
 
 <!-- TODO (documentaliste) lecture de l'art. 255 permettant un ajustement supérieur à l'IPC (« su impacto en la economía nacional ») : Última Hora (V-relais) ; ne rien écrire avant une source primaire ou une étude citée -->
 
@@ -133,7 +133,7 @@ The first application followed at once. Decreto 6414, signed on 29 November 2016
 
 From 2017, the calendar set by the law took a regular form: a decree signed between 17 and 29 June, published in the Gazette between mid-June and the first days of July, and taking effect in July [@decreto9088_2018; @decreto2046_2019; @decreto5561_2021; @decreto7270_2022; @decreto9584_2023; @decreto4122_2025; @decreto6225_2026]. The decree of [2019](#r-sml-2019) states the pattern in its first article, which raises the minimum wage by 3.8 % "a partir del 1 de julio" [@decreto2046_2019, art. 1]; those of 2025 and 2026 fix their amounts from 1 July as well [@decreto4122_2025, art. 2; @decreto6225_2026, art. 2].
 
-The rates of the first three years were modest and close to one another: 3.9 % in [2017](#r-sml-2017), 3.5 % in [2018](#r-sml-2018) and 3.8 % in [2019](#r-sml-2019), taking the minimum wage from G. 1,964,507 to G. 2,192,839 [@mtess_sml_historial_oficio; @mtess_sml_evolucion_2023, p. 3]. The ministry's record lists no change between July 2019 and July 2021: the minimum wage stayed at G. 2,192,839 throughout 2020, then rose by 4.4 % to G. 2,289,324 in July [2021](#r-sml-2021) [@mtess_sml_historial_oficio]. The reasons for the absence of an adjustment in 2020 are not established in the documents identified here. In 2021, a second decree published in the same Gazette partially rectified the first [@decreto5561_2021]; what it rectifies is not established here.
+The rates of the first three years were modest and close to one another: 3.9 % in [2017](#r-sml-2017), 3.5 % in [2018](#r-sml-2018) and 3.8 % in [2019](#r-sml-2019), taking the minimum wage from G. 1,964,507 to G. 2,192,839 [@decreto7351_2017, art. 1; @mtess_sml_historial_oficio; @mtess_sml_evolucion_2023, p. 3]. The ministry's record lists no change between July 2019 and July 2021: the minimum wage stayed at G. 2,192,839 throughout 2020, then rose by 4.4 % to G. 2,289,324 in July [2021](#r-sml-2021) [@mtess_sml_historial_oficio]. The reasons for the absence of an adjustment in 2020 are not established in the documents identified here. In 2021, a second decree published in the same Gazette partially rectified the first [@decreto5561_2021]; what it rectifies is not established here.
 
 <!-- TODO (documentaliste) ABC 13-07-2020 (absence de révision en 2020 et ses motifs) — aucune explication (pandémie) sans pièce -->
 
@@ -265,7 +265,7 @@ This section follows the minimum wage over time in two families of figures, kept
 | Date of effect | Monthly<br>(guaraníes) | Daily (jornal)<br>(guaraníes) | Change<br>(%) | Source of the amount |
 |---|---:|---:|---:|---|
 | December 2016 | 1,964,507 | 75,558 | 7.7 | Decreto 6414/2016, art. 1 [@decreto6414_2016] |
-| July 2017 | 2,041,123 | 78,505 | 3.9 | MTESS record [@mtess_sml_historial_oficio] |
+| July 2017 | 2,041,123 | 78,505 | 3.9 | MTESS record [@mtess_sml_historial_oficio]; [@decreto7351_2017, art. 1] |
 | July 2018 | 2,112,562 | 81,252 | 3.5 | MTESS record [@mtess_sml_historial_oficio]; [@decreto9088_2018, art. 1] |
 | July 2019 | 2,192,839 | 84,340 | 3.8 | MTESS record [@mtess_sml_historial_oficio]; [@decreto2046_2019, art. 1] |
 | July 2021 | 2,289,324 | 88,051 | 4.4 | MTESS record [@mtess_sml_historial_oficio]; [@decreto5561_2021, art. 1, as rectified by Decreto 5562/2021] |

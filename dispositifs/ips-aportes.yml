@@ -44,25 +44,31 @@ etapes:
   - periode: "1950-1956"
     nature: >
       Organic charter of the IPS (Decreto-Ley N° 1860/1950, "por el cual se modifica el Decreto
-      Ley N° 17.071"), approved by Ley N° 375/1956 (27 August 1956, per Ley 98/1992 art. 2). Its
-      arts. 17 (resources), 23-24 (funds) and 59-62 (benefits) are known only through their later
-      rewriting by Ley 98/1992; the original text (Ley 375/1956 in particular) was not found in
-      the Gaceta catalogue and was not read.
+      Ley N° 17.071"), approved by Ley N° 375/1956 (27 August 1956, per Ley 98/1992 art. 2).
+      Ley 375/1956, promulgated 27-08-1956, has two articles: it approves the decree-law of
+      1 December 1950 without reproducing it. The text of the decree-law itself (arts. 17 on
+      resources, 23-24 on funds, 59-62 on benefits) is known from an unofficial copy (CEPAL), the
+      official 1950 edition not being identified.
     date_effet: "1956-08-27"
-    statut: annonce
+    statut: verifie
     traductions:
       es:
         nature: >
           Carta orgánica del IPS (Decreto-Ley N° 1860/1950, «por el cual se modifica el Decreto
           Ley N° 17.071»), aprobada por la Ley N° 375/1956 (27 de agosto de 1956, según la Ley
-          98/1992 art. 2). Sus arts. 17 (recursos), 23-24 (fondos) y 59-62 (prestaciones) solo se
-          conocen por su reescritura posterior por la Ley 98/1992; el texto original (en
-          particular la Ley 375/1956) no fue hallado en el catálogo de la Gaceta y no fue leído.
+          98/1992 art. 2). La Ley 375/1956, promulgada el 27-08-1956, consta de dos artículos:
+          aprueba el decreto-ley del 1 de diciembre de 1950 sin reproducirlo. El texto del
+          decreto-ley mismo (arts. 17 sobre recursos, 23-24 sobre fondos, 59-62 sobre prestaciones)
+          se conoce por una copia no oficial (CEPAL), sin identificar la edición oficial de 1950.
     textes:
       - titre: Decreto-Ley N° 1860/1950 que modifica el Decreto-Ley N° 17.071
-        article: arts. 17, 23-24, 59-62 (texto no leído; conocido por su reescritura posterior)
+        article: arts. 17, 23-24, 59-62
+        cle: decreto_ley1860_1950
+        lecture: copia no oficial de la CEPAL (fuente secundaria, lote H)
       - titre: Ley N° 375/1956 que aprueba el Decreto-Ley N° 1860/1950
-        article: texto no leído (ausente del catálogo de la Gaceta)
+        article: arts. 1-2
+        cle: ley375_1956
+        lecture: texto HTML de la BACN (ficha 2600, lote H)
 
   - periode: "1958"
     nature: >

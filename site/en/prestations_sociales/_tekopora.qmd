@@ -31,7 +31,7 @@ Ley 4087/2011, "De regulación de transferencias monetarias condicionadas", prom
 - **Purpose of the money.** The transfers are intended for food and clothing [@ley4087_2011, art. 6].
 - **Register.** The law provides for a register of beneficiaries [@ley4087_2011, art. 7].
 
-The programme has since changed ministry: in 2018 the Social Action Secretariat (SAS), which ran it, was raised to ministerial rank as the Ministry of Social Development [@ley6137_2018].
+The programme has since changed ministry: in 2018 the Social Action Secretariat (SAS), which ran it, was raised to ministerial rank as the Ministry of Social Development [@ley6137_2018, art. 1], which the same law makes the enforcement authority of the 2011 law on conditional cash transfers [@ley6137_2018, art. 2].
 
 ## Who receives Tekoporã, and how much {#sec-tek-calcul}
 
@@ -91,7 +91,7 @@ What the law of 2011 seeks is stated, in its own words, by its title: "De regula
 
 <!-- TODO (documentaliste) contexte de 2011 : sources de l'époque (presse, SAS, exposé des motifs de la Ley 4087) ; Decreto 1928/2009 pour l'« avant » -->
 
-**Between 2011 and 2026**, four steps are established. In [2015](#r-tek-2015), Decreto 4615/2015 amended Decreto 7743/2011, under which the operating rules of the programme are approved by resolution, to limit the stay of a family to six years, extendable up to ten if it remains eligible [@mds_res433_2024, p. 4]. In 2018, Ley 6137/2018 raised the Social Action Secretariat to ministerial rank as the Ministry of Social Development, which has run the programme since [@ley6137_2018]. In [2023](#r-tek-2023), under the name Tekoporã Mbarete, the transfers were raised uniformly by 25 %, the first update since 2015 according to the Ministry of Economy and Finance [@mef_ifp_2024, p. 23], reaching the [amounts published by the MDS](#r-tek-mds-2026) [@mds_tekopora; @cepal_bpsnc_tekopora]; the text of the measure and its date of effect are not identified here. On [18 April 2024](#r-tek-2024), Resolución MDS 433/2024 approved a new operating manual of the programme, repealing Resolución 563/2016, which had itself replaced Resolución 595/2012 [@mds_res433_2024, p. 1]. The register below lists these texts date by date.
+**Between 2011 and 2026**, four steps are established. In [2015](#r-tek-2015), Decreto 4615/2015 amended Decreto 7743/2011, under which the operating rules of the programme are approved by resolution, to limit the stay of a family to six years, extendable up to ten if it remains eligible [@mds_res433_2024, p. 4]. In 2018, Ley 6137/2018 raised the Social Action Secretariat to ministerial rank as the Ministry of Social Development, which has run the programme since [@ley6137_2018, arts. 1-2]. In [2023](#r-tek-2023), under the name Tekoporã Mbarete, the transfers were raised uniformly by 25 %, the first update since 2015 according to the Ministry of Economy and Finance [@mef_ifp_2024, p. 23], reaching the [amounts published by the MDS](#r-tek-mds-2026) [@mds_tekopora; @cepal_bpsnc_tekopora]; the text of the measure and its date of effect are not identified here. On [18 April 2024](#r-tek-2024), Resolución MDS 433/2024 approved a new operating manual of the programme, repealing Resolución 563/2016, which had itself replaced Resolución 595/2012 [@mds_res433_2024, p. 1]. The register below lists these texts date by date.
 
 <!-- TODO (documentaliste) Leyes 5189/2014, 5282/2014, 7089/2023 (objet, lien avec Tekoporã) — citées par le MDS comme « normativa » -->
 
