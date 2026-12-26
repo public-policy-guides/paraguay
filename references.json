@@ -3886,6 +3886,27 @@
   "note": "Gaceta N° 234 del 02-12-2016, Sección Registro Oficial, p. 19 (getDocumento/39204, PDF escaneado, sha256 ff10f022…bd6). Leído por OCR el 2026-12-26: art. 1, reajuste de 7,7 % «a partir del 1 de diciembre de 2016», G 1.964.507 mensuales, jornal G 75.558."
  },
  {
+  "id": "decreto7351_2017",
+  "type": "legislation",
+  "title": "Decreto N° 7351 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado",
+  "authority": "Poder Ejecutivo",
+  "number": "7351",
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     6,
+     27
+    ]
+   ]
+  },
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "124",
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/43707",
+  "note": "Gaceta N° 124 del 03-07-2017, p. 64 (getDocumento/43707, detalle 43705, PDF escaneado). Leído por OCR el 2026-12-26: art. 1, reajuste de 3,9 % que «regirá a partir del 1° de julio de 2017», G 2.041.123 mensuales, jornal G 78.505."
+ },
+ {
   "id": "abc_tekopora_mbarete_2023_08_30",
   "type": "article-newspaper",
   "title": "Tekoporã Mbarete: Gobierno aumenta el subsidio en un 25%",

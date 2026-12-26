@@ -3,8 +3,8 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
 - Decreto-Ley N° 17.071/1943 de creación del Instituto de Previsión Social, texto no leído (citado por la Ley 7446/2024, art. 1) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
-- Decreto-Ley N° 1860/1950 que modifica el Decreto-Ley N° 17.071, arts. 17, 23-24, 59-62 (texto no leído; conocido por su reescritura posterior) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
-- Ley N° 375/1956 que aprueba el Decreto-Ley N° 1860/1950, texto no leído (ausente del catálogo de la Gaceta) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
+- Decreto-Ley N° 1860/1950 que modifica el Decreto-Ley N° 17.071, arts. 17, 23-24, 59-62 [@decreto_ley1860_1950] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
+- Ley N° 375/1956 que aprueba el Decreto-Ley N° 1860/1950, arts. 1-2 [@ley375_1956] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 537/1958, texto no leído (citado por el título de la Ley 98/1992) `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 1085/1965 que modifica y amplía disposiciones del Decreto-Ley N° 1860 aprobado por Ley N° 375 del 26 de agosto de 1957, art. 17 del Decreto-Ley 1860/50 (compilación IPS, pp. 13-14, 52) [@ips-compilacion-leyes-2025] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}
 - Ley N° 427/1973 que modifica y amplía las Leyes N° 375 del 27 de agosto de 1956 y 1085 del 8 de septiembre de 1965, del Instituto de Previsión Social, art. 1 (nueva redacción del art. 17; compilación IPS, pp. 62-66) [@ips-compilacion-leyes-2025] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment}

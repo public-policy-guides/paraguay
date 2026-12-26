@@ -117,19 +117,24 @@ etapes:
   - periode: "2017"
     id: sml-2017
     nature: >
-      Adjustment of 3.9 % (MTESS): G. 2,041,123 a month, G. 78,505 a day from July 2017 (MTESS record).
-      The decree is not identified.
+      Adjustment of 3.9 % by Decreto 7351/2017 of 27-06-2017: G. 2,041,123 a month, G. 78,505 a
+      day from 1 July 2017 (art. 1), the amounts of the MTESS record.
     date_effet: "2017-07-01"
     portee: ajustement
-    statut: a_reconstituer
+    statut: verifie
     regime: general
     traductions:
       es:
         periode: "2017"
         nature: >-
-          Reajuste del 3,9 % (MTESS): G. 2.041.123 mensuales, G. 78.505 diarios desde julio de 2017
-          (registro del MTESS). El decreto no está identificado.
+          Reajuste del 3,9 % por el Decreto 7351/2017 del 27-06-2017: G. 2.041.123 mensuales,
+          G. 78.505 diarios desde el 1 de julio de 2017 (art. 1), los montos del registro del MTESS.
     textes:
+      - titre: Decreto N° 7351/2017 por el cual se dispone el reajuste de los sueldos y jornales mínimos de trabajadores del sector privado
+        jo: Gaceta Oficial N° 124 del 03-07-2017
+        cle: decreto7351_2017
+        article: art. 1
+        lecture: "Gaceta n° 124, p. 64, OCR (2026-12-26)"
       - titre: Historial de variación del Salario Mínimo (MTESS, Dirección del Trabajo)
         article: line "Julio de 2017"
         traductions: {es: {article: "línea «Julio de 2017»"}}
@@ -319,26 +324,30 @@ etapes:
   - periode: "2015"
     id: dom-2015
     nature: >
-      Law on domestic work, promulgated 12-10-2015 and published 13-10-2015; its art. 10 sets a
-      minimum wage specific to domestic workers. The original wording of art. 10 is not
-      established here.
+      Law on domestic work, promulgated 12-10-2015 and published 13-10-2015; its original art. 10
+      sets the pay of domestic workers at no less than 60 % of the legal minimum wage "para
+      actividades diversas no especificadas". The law was re-sanctioned on 20-08-2015 after a
+      partial objection by the Executive (Decreto 3458/2015).
     date_effet: "2015-10-13"
     portee: etape
-    statut: a_reconstituer
+    statut: verifie
     regime: domestico
     traductions:
       es:
         periode: "2015"
         nature: >-
           Ley del trabajo doméstico, promulgada el 12-10-2015 y publicada el 13-10-2015; su art. 10
-          fija un salario mínimo propio de las trabajadoras y los trabajadores domésticos. La
-          redacción original del art. 10 no está establecida aquí.
+          original fija la remuneración de las trabajadoras y los trabajadores domésticos en no
+          menos del 60 % del salario mínimo legal «para actividades diversas no especificadas». La
+          ley fue resancionada el 20-08-2015 tras una objeción parcial del Ejecutivo (Decreto
+          3458/2015).
     textes:
       - titre: Ley N° 5407/2015 del trabajo doméstico
-        article: art. 10 (original wording not established)
-        traductions: {es: {article: "art. 10 (redacción original no establecida)"}}
+        jo: Gaceta Oficial N° 195 del 13-10-2015
+        article: art. 10 (original wording)
+        traductions: {es: {article: "art. 10 (redacción original)"}}
         cle: ley5407_2015
-        lecture: "en-tête lu (BACN) ; art. 10 d'origine NV (le chapitre IPS publie 60 % : divergence)"
+        lecture: "Gaceta n° 195, p. 5, OCR (2026-12-26)"
 
   - periode: "2019"
     id: dom-2019
@@ -352,7 +361,7 @@ etapes:
     ce_que_cherche:
       citation: "modifica el artículo 10 de la Ley N° 5407/15"
       texte: title of the law
-    avant: "a minimum wage specific to domestic workers (original art. 10, wording not established)"
+    avant: "at least 60 % of the minimum wage for actividades diversas no especificadas (original art. 10)"
     apres: "the general minimum wage for actividades diversas no especificadas, pro rata for part-time work"
     statut: verifie
     regime: domestico
@@ -365,8 +374,8 @@ etapes:
           discontinuas o por debajo de la jornada máxima legal no pueden percibir remuneraciones
           «proporcionalmente inferiores» a ese mínimo (nuevo art. 10). Promulgada el 01-07-2019.
         avant: >-
-          un salario mínimo propio de las trabajadoras y los trabajadores domésticos (art. 10
-          original, redacción no establecida)
+          al menos el 60 % del salario mínimo para actividades diversas no especificadas (art. 10
+          original)
         apres: >-
           el salario mínimo general para actividades diversas no especificadas, a prorrata para el
           trabajo a tiempo parcial

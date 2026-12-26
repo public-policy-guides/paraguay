@@ -1233,3 +1233,25 @@
 
 - [x] (52e : golden/contenu.json commité le 25-12) Capturer un golden (`uv run ppg-golden capture`, puis commiter `golden/contenu.json`) : sans lui la CI saute le garde-fou de contenu, et `ppg-doctor` passera ce contrôle en `fail` (D12 b).
 - [x] (52e : FAIT, `/.claude/` retiré, `.claude/agents/` suivi ; reprise.md ignoré par le gitignore global) `.gitignore` : la ligne `/.claude/` a été retirée du gabarit du socle (les variantes `.claude/agents/` engendrées par `ppg-agents` sont suivies dans CI, ML, SN, TN). La retirer ici aussi et commiter `.claude/agents/` (garder `.claude/settings.local.json` ignoré), ou dire pourquoi ce guide fait exception.
+
+## Lot R — étapes `annonce` / `a_reconstituer` (52e session, 26-12 ; docs/notes/recherches-lot-r.md)
+
+- [x] Intégré (verifie) : sml-2017 (Decreto 7351/2017, clé decreto7351_2017 ×3), dom-2015 (art. 10 d'origine, 60 %),
+      caja-fiscal 2004-2009 scindée (Ley 2527/2004 ; Ley 3856/2009, hors régime Caja Fiscal), ips-aportes 1950-1956
+      (Ley 375/1956), irp-2004 (Ley 2421/2004), irp RG 69/2020, pension_universal 2024 (Ley 7232/2024), tekopora 2018
+      (Ley 6137/2018, art. 2). Prose en + es corrigée. Statuts annonce/a_reconstituer : 21 → 13.
+- [x] Titre et date du Decreto 7351/2017 relus sur l'image (Gaceta n° 124 p. 64 : « por el cual se dispone el reajuste de los
+      sueldos y jornales mínimos de trabajadores del sector privado », 27-06-2017, art. 1 3,9 %, G 2.041.123 / 78.505).
+      Ley 6137/2018 relue sur l'image (Gaceta n° 153 p. 10 : promulguée le 10-08-2018 ; art. 2 autorité d'application Ley 4087/2011).
+- [x] BUG corrigé : les clés de presse des PR #50 et #56 (abc_tekopora_mbarete_2023_08_30, hoy_tekopora_tarjetas_2024_03_22,
+      abc_veto_ley7322_2024_09_18, ciss_objecion_ley7322_2024_09_26) n'étaient que dans references.json racine ; les volumes lisent
+      site/{en,es}/references.json → citations rendues « ? ». Copiées dans les deux. RESTE (socle) : l'avertissement de verify-all
+      « absent from the volume's references.json » devrait être bloquant, ou un outil devrait synchroniser racine → site/<langue>.
+- [ ] Question ~/data envoyée à roadmap (26-12) : verser les 3 fascicules ci-dessous ; reco : oui (pièces primaires).
+- [ ] Decreto 1675/2024 (règlement de la Ley 7232/2024) non lu ; Decreto 1928/2009 (Gaceta 2009, SILpy) ;
+      Código del Trabajo arts. 255-256 (Wayback BACN) ; Decreto 3667/2020 (discordance, Gaceta juin 2020) ;
+      Leyes 344/1956, 537/1958, DL 17.071/1943, 1909, DL 1937-54 hors Gaceta en ligne.
+- [ ] DL 1860/1950 : édition officielle non identifiée (copie CEPAL seulement).
+- [ ] Corpus (accord ~/data) : Gaceta n° 124 du 03-07-2017 (getDocumento/43707), n° 195 du 13-10-2015 (29931),
+      n° 153 du 14-08-2018 (55948, 307 p.) ; PDF DNIT de la RG 69/2020.
+- [ ] Outil : `reperes-py-gaceta catalogue --tipo decreto --anho 2017` → HTTP 500 (`buscarContenidos` fonctionne).

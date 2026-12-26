@@ -75,7 +75,8 @@ condiciones.
 
 El programa ha cambiado de ministerio desde entonces: en 2018 la Secretaría de Acción Social (SAS),
 que lo administraba, fue elevada a rango ministerial como Ministerio de Desarrollo Social
-[@ley6137_2018].
+[@ley6137_2018, art. 1], al que la misma ley confía la aplicación de la ley de 2011 sobre las
+transferencias monetarias condicionadas [@ley6137_2018, art. 2].
 
 ## Quién recibe Tekoporã, y cuánto {#sec-tek-calcul}
 
@@ -196,7 +197,7 @@ Decreto 7743/2011, conforme al cual las reglas operativas del programa se aprueb
 para limitar la permanencia de una familia a seis años, ampliables hasta diez si sigue siendo
 elegible [@mds_res433_2024, p. 4]. En 2018, la Ley 6137/2018 elevó la Secretaría de Acción Social a
 rango ministerial como Ministerio de Desarrollo Social, que administra el programa desde entonces
-[@ley6137_2018]. En [2023](#r-tek-2023), bajo el nombre de Tekoporã Mbarete, las transferencias se elevaron de
+[@ley6137_2018, arts. 1-2]. En [2023](#r-tek-2023), bajo el nombre de Tekoporã Mbarete, las transferencias se elevaron de
 manera uniforme en un 25 %, la primera actualización desde 2015 según el Ministerio de Economía y
 Finanzas [@mef_ifp_2024, p. 23], hasta alcanzar los [montos publicados por el MDS](#r-tek-mds-2026)
 [@mds_tekopora; @cepal_bpsnc_tekopora]; el texto de la medida y su fecha de entrada en vigencia no

@@ -90,10 +90,11 @@ etapes:
   - periode: "2018 (transfer to the MDS)"
     nature: >
       Institutional change only: the Secretaría de Acción Social (SAS), which ran Tekoporã, is
-      elevated to ministerial rank and renamed Ministerio de Desarrollo Social (MDS). Known only
-      by its title; content not read in this pass.
+      elevated to ministerial rank and renamed Ministerio de Desarrollo Social (MDS) (art. 1); the
+      MDS becomes the enforcement authority of Ley 4087/2011 on conditional cash transfers
+      (art. 2).
     date_effet: "2018-08-14"
-    statut: annonce
+    statut: verifie
     regime: general
     traductions:
       es:
@@ -101,12 +102,14 @@ etapes:
         nature: >
           Cambio solo institucional: la Secretaría de Acción Social (SAS), que administraba
           Tekoporã, se eleva a rango ministerial y pasa a llamarse Ministerio de Desarrollo Social
-          (MDS). Conocida solo por su título; contenido no leído en esta pasada.
+          (MDS) (art. 1); el MDS pasa a ser la autoridad de aplicación de la Ley 4087/2011 de
+          regulación de transferencias monetarias condicionadas (art. 2).
     textes:
       - titre: Ley N° 6137/2018 que eleva al rango de Ministerio a la Secretaría de Acción Social y pasa a denominarse Ministerio de Desarrollo Social
-        article: texto no leído
-        jo: Gaceta Oficial N° 153 del 14-08-2018
+        article: arts. 1-2
+        jo: Gaceta Oficial N° 153 del 14-08-2018, p. 10
         cle: ley6137_2018
+        lecture: "Gaceta n° 153, p. 10, OCR (2026-12-26)"
 
   - periode: "2015"
     id: tek-2015

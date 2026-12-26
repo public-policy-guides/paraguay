@@ -84,10 +84,10 @@ Las exclusiones de la ley de 2024 —sin sueldo, sin jubilación, sin impuesto a
 
 En enero de 2024, el Estado cambió el organismo a cargo de la pensión. La Ley 7232/2024, publicada
 en la Gaceta Oficial del 16 de enero de 2024, traspasa el programa de la *pensión alimentaria* para
-personas mayores al Ministerio de Desarrollo Social [@ley7232_2024]; hasta entonces, lo administraba
+personas mayores al Ministerio de Desarrollo Social [@ley7232_2024, art. 1]; hasta entonces, lo administraba
 la Dirección de Pensiones No Contributivas del Ministerio de Economía y Finanzas. Su decreto
 reglamentario, el Decreto 1675/2024, fue derogado en diciembre de 2024 por el decreto que reglamenta
-la pensión universal [@decreto3139_2024, art. 16]. El traspaso se conoce por su título: cambia el
+la pensión universal [@decreto3139_2024, art. 16]. El traspaso cambia el
 organismo a cargo del programa, no, en la medida en que lo establecen los textos aquí identificados,
 sus reglas.
 

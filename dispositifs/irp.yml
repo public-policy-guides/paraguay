@@ -14,11 +14,11 @@ etapes:
     nature: >
       Creation of the personal-service income tax (Capítulo III, "De la creación del Impuesto a
       la Renta del Servicio de Carácter Personal") within the broader tax-administration reform
-      law (arts. 10-19); original art. 38 sets the tax's entry into force on 1 January 2006.
-      Postponed four times by 2006-2010 laws rewriting art. 38, never levied before 2012;
+      law (arts. 10-19), promulgated 05-07-2004 and published 07-07-2004; original art. 38 sets
+      the tax's entry into force on 1 January 2006. Postponed four times by 2006-2010 laws rewriting art. 38, never levied before 2012;
       repealed in 2020 (Ley 6380/2019 art. 153).
     date_effet: "2004-07-05"
-    statut: annonce
+    statut: verifie
     regime: rsp
     traductions:
       es:
@@ -26,14 +26,15 @@ etapes:
         nature: >
           Creación del impuesto sobre la renta de los servicios personales (Capítulo III, «De la
           creación del Impuesto a la Renta del Servicio de Carácter Personal») dentro de la ley
-          más amplia de reordenamiento administrativo y de adecuación fiscal (arts. 10-19); el
-          art. 38 de origen fija la entrada en vigencia del impuesto el 1 de enero de 2006.
+          más amplia de reordenamiento administrativo y de adecuación fiscal (arts. 10-19),
+          promulgada el 05-07-2004 y publicada el 07-07-2004; el art. 38 de origen fija la entrada en vigencia del impuesto el 1 de enero de 2006.
           Aplazado cuatro veces por leyes de 2006-2010 que reescriben el art. 38, nunca cobrado
           antes de 2012; derogado en 2020 (Ley 6380/2019 art. 153).
     textes:
       - titre: Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal
         article: Capítulo III (arts. 10-19) y art. 38 de origen
         cle: ley2421_2004
+        lecture: texto HTML de la BACN
 
   - periode: "2006-2010 (postponements)"
     id: irp-2006-2010-reports
@@ -340,7 +341,7 @@ etapes:
       dated 5 November 2020.
     date_effet: "2020-11-05"
     portee: ajustement
-    statut: annonce
+    statut: verifie
     regime: rsp
     traductions:
       es:
