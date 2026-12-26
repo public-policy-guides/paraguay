@@ -456,19 +456,21 @@ entries:
   statut: valide
   source_definition: {ref: ley7446_2024, locator: "arts. 2 a) y 6"}
   voir_aussi: [haber-jubilatorio, tasa-de-sustitucion]
-  # Décision de l'auteur du 26-12 (option C) : en = terme analytique du guide ; es = formule de la loi
+  # Décision de l'auteur du 26-12 (Q124 c) : terme ANALYTIQUE gardé et signalé comme tel ; es = formule exacte de la loi
   # (Ley 7446/2024, art. 2, OCR Gaceta 269 : « promedio de los últimos 120 meses de salarios declarados y
   # registrados, anteriores al último aporte ») ; « base reguladora » n'est attesté dans aucun texte officiel.
   en:
-    terme: Reference wage
+    terme: Reference wage (base reguladora, analytical term)
     definition: >
-      Average of the wages declared and recorded over the last N months before the last contribution,
+      Analytical term of this guide; the law speaks of the "promedio de los últimos 120 meses de salarios
+      declarados y registrados" (Ley 7446/2024, art. 2). Average of the wages declared and recorded over the last N months before the last contribution,
       the 36 most recent months at face value and earlier months revalued on consumer prices; N rises
       from 36 to 120, one month for each month the law is in force (Ley 7446/2024, arts. 2 a and 6).
   es:
-    terme: Promedio de los salarios declarados y registrados
+    terme: Base reguladora (término analítico)
     definition: >
-      Promedio de los salarios declarados y registrados en los últimos N meses anteriores al último
+      Término analítico de esta guía; la ley dice «promedio de los últimos 120 meses de salarios
+      declarados y registrados, anteriores al último aporte» (Ley 7446/2024, art. 2). Promedio de los salarios declarados y registrados en los últimos N meses anteriores al último
       aporte, los 36 meses más recientes a valor nominal y los anteriores actualizados según el índice de
       precios al consumidor; N pasa de 36 a 120, a razón de un mes por cada mes de vigencia de la ley
       (Ley 7446/2024, arts. 2 a) y 6).
@@ -477,18 +479,20 @@ entries:
   statut: valide
   source_definition: {ref: ley7446_2024, locator: "art. 2"}
   voir_aussi: [haber-jubilatorio, base-reguladora]
-  # Décision de l'auteur du 26-12 (option C) : en = terme analytique ; es = terme de la loi, « porcentaje »
+  # Décision de l'auteur du 26-12 (Q124 c) : terme ANALYTIQUE gardé et signalé ; es = terme de la loi, « porcentaje »
   # (Ley 7446/2024, art. 2 : « el 100 % / 80 % / 60 % del promedio … », « este porcentaje aumentará … ») ;
   # « tasa de sustitución » non attesté.
   en:
-    terme: Replacement rate
+    terme: Replacement rate (tasa de sustitución, analytical term)
     definition: >
-      Share of the reference wage that the pension represents: 100 % for the ordinary pension, 80 % plus
+      Analytical term of this guide; the law speaks of a "porcentaje" of the average wage (Ley 7446/2024,
+      art. 2). Share of the reference wage that the pension represents: 100 % for the ordinary pension, 80 % plus
       4 points a year from 55 to 59 for the early pension, 60 % for the proportional pension at 15 years
       of contributions (Ley 7446/2024, art. 2).
   es:
-    terme: Porcentaje del promedio de salarios
+    terme: Tasa de sustitución (término analítico)
     definition: >
+      Término analítico de esta guía; la ley dice «porcentaje» del promedio (Ley 7446/2024, art. 2).
       Porcentaje del promedio de los salarios declarados y registrados que representa la jubilación:
       100 % en la ordinaria, 80 % más 4 puntos por año de los 55 a los 59 en la anticipada, 60 % en la
       proporcional con 15 años de aportes (Ley 7446/2024, art. 2).
