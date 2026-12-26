@@ -207,11 +207,11 @@
    ]
   },
   "en/fiscalite/_irp.html": {
-   "empreinte": "ebd4e24f0ebefe50df83cbd1018de41b26cb94c6",
-   "empreinte_cellules": "4de61c812e0c33732327cd37d79035c91f1fa64b",
+   "empreinte": "6dc9eec83efc2d70f5ef0c97987d9a9c606f0425",
+   "empreinte_cellules": "0784080f9b98485487fc5ca17efce701e7c225f1",
    "empreinte_titres": "4b3e7644ec8db3e4275c6f7d42479e9b4ed7c330",
    "figures": 1,
-   "mots_prose": 9904,
+   "mots_prose": 10076,
    "n_cellules": 213,
    "titres": [
     "Table of contents",
@@ -765,11 +765,11 @@
    ]
   },
   "es/fiscalite/_irp.html": {
-   "empreinte": "e8f9600bc683265fe56e5733a2c34bf9abca92d5",
-   "empreinte_cellules": "76572bc68329983387612ad3dd1af37cdd56760a",
+   "empreinte": "37b7e75be7aa9efc4c1ad65ff4e9394c5e7abd7e",
+   "empreinte_cellules": "1c5fe725e7548782ed2c9b4eb1b7df6c29c8fe3f",
    "empreinte_titres": "dd1ba19129e1ce04e01d08e18ac0cf18ed252087",
    "figures": 1,
-   "mots_prose": 10486,
+   "mots_prose": 10649,
    "n_cellules": 213,
    "titres": [
     "Tabla de contenidos",
