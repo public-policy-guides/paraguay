@@ -16,6 +16,7 @@ book:
   - index.qmd
   - _pension_universal.qmd
   - _tekopora.qmd
+  - _hambre_cero.qmd
   appendices:
   - _glossaire.qmd
 bibliography:

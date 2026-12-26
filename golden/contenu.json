@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 51,
+ "n_pages": 53,
  "pages": {
   "en/cadre/_glossaire.html": {
    "empreinte": "169107d2d73af990dbb2066a912ea0d387034396",
@@ -103,18 +103,19 @@
    ]
   },
   "en/contribute.html": {
-   "empreinte": "dbab095082166799de702f39799e5ec7162cc9df",
+   "empreinte": "534a0aded3882fd536562d3be7ca7168384c8a3c",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "2e37ba3e45099dea5e2b06c00fb215e02de28880",
+   "empreinte_titres": "eb6b0de8aa7b840ef1b52c3c1d982f89a3860f5b",
    "figures": 0,
-   "mots_prose": 338,
+   "mots_prose": 486,
    "n_cellules": 0,
    "titres": [
     "Contribute",
     "How to contribute",
     "Texts looked for",
     "Caja Fiscal",
-    "Tekoporã"
+    "Tekoporã",
+    "Hambre Cero"
    ]
   },
   "en/cotisations_sociales/_glossaire.html": {
@@ -381,11 +382,11 @@
    ]
   },
   "en/prestations_sociales/_glossaire.html": {
-   "empreinte": "c9d5ea7b1b9002da55f19a94861f1585be0fe161",
+   "empreinte": "64dc70b2f43a7c822bc789c24ce1c24f160cd042",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "b00b2c7a2b8ab49a05741660a9bc8faddb58a574",
+   "empreinte_titres": "9cf4bdb1ea0e3877e52a033d2d904b75d96317a3",
    "figures": 0,
-   "mots_prose": 1174,
+   "mots_prose": 1516,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -400,10 +401,33 @@
     "Ministry of Social Development (MDS) (MDS)",
     "Monthly allowance",
     "National Directorate of Tax Revenue (DNIT) (DNIT)",
+    "National School Feeding Fund (FONAE) (FONAE)",
     "Tekoporã (Tekoporã Mbarete)",
     "Universal pension for older persons",
     "Universal Pension Fund",
     "Zero Hunger"
+   ]
+  },
+  "en/prestations_sociales/_hambre_cero.html": {
+   "empreinte": "5eb331fa9d4372495e2cf9b8d83fd98b9129e464",
+   "empreinte_cellules": "0629cfeb3994683afee149f5009d4de1cefe3d4f",
+   "empreinte_titres": "5629311adc1bac1c5e20d737562e10e196f911ba",
+   "figures": 0,
+   "mots_prose": 5780,
+   "n_cellules": 159,
+   "titres": [
+    "Table of contents",
+    "4 School meals: Hambre Cero",
+    "4.1 Overview",
+    "4.2 Origins: from the 2014 school-feeding law to a ring-fenced fund, 2014-2024",
+    "4.3 Who is served, what is served, and how the money is shared",
+    "4.4 The 2024 law and its first steps",
+    "4.5 Hambre Cero on 1 January 2026",
+    "4.6 The other 20 %: Itaipú resources for municipal infrastructure",
+    "4.7 Appropriations, pupils and rations",
+    "4.7.1 In the budget",
+    "4.7.2 Pupils and rations (MDS)",
+    "Legal basis"
    ]
   },
   "en/prestations_sociales/_pension_universal.html": {
@@ -452,12 +476,12 @@
    ]
   },
   "en/prestations_sociales/index.html": {
-   "empreinte": "6051091131b9455dc1b4a4da2a7637e94eed5cd8",
-   "empreinte_cellules": "5f1c235cf5991ed0004422d51b4d3bbf9aa834d3",
+   "empreinte": "bad77e8f0f3358fff20a9c905b4688678c780a43",
+   "empreinte_cellules": "b7d0ca08cf83ac31dfc36891519a1eee978b3bda",
    "empreinte_titres": "3923b734486e4a8159037a78238fc37ad058cb21",
    "figures": 0,
-   "mots_prose": 763,
-   "n_cellules": 41,
+   "mots_prose": 803,
+   "n_cellules": 45,
    "titres": [
     "Table of contents",
     "Social benefits",
@@ -662,18 +686,19 @@
    ]
   },
   "es/contribute.html": {
-   "empreinte": "2137149625481d81dd93306c5186c9ec3bd2be9c",
+   "empreinte": "2e63a72b077adcaec2e37799782c32af9a7dc624",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "d6d830cbb8e7318825b3aeec4a3c254d37626b52",
+   "empreinte_titres": "ce9afab8201cbf4a167531a5640561472b43a7ca",
    "figures": 0,
-   "mots_prose": 336,
+   "mots_prose": 495,
    "n_cellules": 0,
    "titres": [
     "Contribuir",
     "Cómo contribuir",
     "Los textos buscados",
     "Caja Fiscal",
-    "Tekoporã"
+    "Tekoporã",
+    "Hambre Cero"
    ]
   },
   "es/cotisations_sociales/_glossaire.html": {
@@ -940,11 +965,11 @@
    ]
   },
   "es/prestations_sociales/_glossaire.html": {
-   "empreinte": "4d025fef3d4ba1cebbd0200c0cfc9a53b32afa9b",
+   "empreinte": "89c95e2a3fb5f3d504da5c8a3298d00f84a23da1",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "4991c8fb3c3d841cce134763589dc4c21edfef99",
+   "empreinte_titres": "8d75c7e46137677eff9e28327630adb27fa32a3e",
    "figures": 0,
-   "mots_prose": 1202,
+   "mots_prose": 1563,
    "n_cellules": 0,
    "titres": [
     "Tabla de contenidos",
@@ -955,6 +980,7 @@
     "Corresponsabilidades",
     "Dirección Nacional de Ingresos Tributarios (DNIT)",
     "Fondo de Pensión Universal",
+    "Fondo Nacional de Alimentación Escolar (FONAE)",
     "Hambre Cero",
     "Incorporación gradual",
     "Ministerio de Desarrollo Social (MDS)",
@@ -963,6 +989,28 @@
     "Salario mínimo legal (SML)",
     "Tekoporã",
     "Transferencias monetarias condicionadas (TMC)"
+   ]
+  },
+  "es/prestations_sociales/_hambre_cero.html": {
+   "empreinte": "5883f9c262fcf370acaf368b45690d2ee1ff0237",
+   "empreinte_cellules": "7f151313bf16dda828cbc5f48daaf3398689549b",
+   "empreinte_titres": "0c19e74a16132413c1a697429d42d42617354c94",
+   "figures": 0,
+   "mots_prose": 5909,
+   "n_cellules": 159,
+   "titres": [
+    "Tabla de contenidos",
+    "4 Alimentación escolar: Hambre Cero",
+    "4.1 Visión de conjunto",
+    "4.2 Orígenes: de la ley de alimentación escolar de 2014 a un fondo blindado, 2014-2024",
+    "4.3 A quién se sirve, qué se sirve y cómo se reparte el dinero",
+    "4.4 La ley de 2024 y sus primeros pasos",
+    "4.5 Hambre Cero al 1 de enero de 2026",
+    "4.6 El otro 20 %: recursos de Itaipú para infraestructura municipal",
+    "4.7 Asignaciones, estudiantes y raciones",
+    "4.7.1 En el presupuesto",
+    "4.7.2 Estudiantes y raciones (MDS)",
+    "Base legislativa"
    ]
   },
   "es/prestations_sociales/_pension_universal.html": {
@@ -1011,12 +1059,12 @@
    ]
   },
   "es/prestations_sociales/index.html": {
-   "empreinte": "71d4c50bb56ce4e59d6c610fa5ba5d03686c09cf",
-   "empreinte_cellules": "572c44655f0d9b908befc6857320aa937e440542",
+   "empreinte": "d2fea3f01861d60e592a5ae79cbc33bd51b14b68",
+   "empreinte_cellules": "0753f125059be7d085adac5f52a3aedba98fa13d",
    "empreinte_titres": "184c111d4e83ebb17af9804c91a7e73213417b28",
    "figures": 0,
-   "mots_prose": 819,
-   "n_cellules": 41,
+   "mots_prose": 862,
+   "n_cellules": 45,
    "titres": [
     "Tabla de contenidos",
     "Las prestaciones sociales",

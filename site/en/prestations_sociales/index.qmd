@@ -24,7 +24,7 @@ Source: Instituto Nacional de Estadística, *Principales Resultados de Pobreza M
 
 Note: official statistical survey (EPHC 2025), income declared by households. Reference population: excluding Boquerón, Alto Paraguay, Indigenous communities, collective dwellings and live-in domestic employees [@ine_pobreza_monetaria_2025, pp. 15-17].
 
-The INE also estimates the effect of the main social programmes on poverty. According to its release of 27 March 2026, the two benefits of this volume and the school-meal programme [Hambre Cero](#g-hambre-cero), taken together, kept total monetary poverty from reaching 19.9 % in 2025, against 16.0 % observed, and extreme poverty from reaching 4.8 %, against 2.4 % observed [@ine_noticia_pobreza_2025]. The release does not state the method of the calculation, and the effect cannot be split between the three programmes.
+The INE also estimates the effect of the main social programmes on poverty. According to its release of 27 March 2026, the three programmes of this volume — the two cash benefits and the school-meal programme [Hambre Cero](#g-hambre-cero) — taken together, kept total monetary poverty from reaching 19.9 % in 2025, against 16.0 % observed, and extreme poverty from reaching 4.8 %, against 2.4 % observed [@ine_noticia_pobreza_2025]. The release does not state the method of the calculation, and the effect cannot be split between the three programmes.
 
 In the general budget for 2026, the pension is allocated G 3,200 billion and Tekoporã Mbarete G 586 billion; these are appropriations, not executed expenditure [@mef_ifp_2025, p. 51]. Each chapter gives these figures with their sources and the draft for 2027. Over a longer period, the MEF measures the spending on Tekoporã, the pension for older persons and the school-meal programme together: it rose from 0.1 % of GDP in 2006 to 1.6 % in 2025, and the ministry projects 1.8 % for 2026 [@mef_ifp_2026, p. 90, Gráfico 93]. The share of each programme is drawn but not printed in that chart.
 
@@ -32,6 +32,7 @@ In the general budget for 2026, the pension is allocated G 3,200 billion and Tek
 
 - @sec-pension-universal — The 2024 law that replaced the *pensión alimentaria* created in 2009, the conditions of entry and the exclusions, the floor tied to the minimum wage and the gradual incorporation of beneficiaries from the oldest to the youngest. The chapter also sets out the earlier access granted to persons with a severe disability and to Indigenous communities.
 - @sec-tekopora — The programme from its start in 2005 to its law of 2011, its conditions and the scale of the transfer as published by the MDS, and the single amount paid to Indigenous families.
+- @sec-hambre-cero — The school-meal programme financed since 2024 by a fund reserved by law (FONAE), its recipients, the content and ceiling price of a ration, and the municipal share of the same Itaipú resources.
 
 ::: {.callout-note title="Reading conventions"}
 
@@ -46,4 +47,4 @@ In the general budget for 2026, the pension is allocated G 3,200 billion and Tek
 
 {{< include _gen/overview-adjacent.md >}}
 
-<!-- TODO (architecte) : sujets annoncés comme chapitres futurs du volume, retirés des sujets limitrophes (r. 34 : on annonce ce que l'on présente) : School meals (Hambre Cero); Social electricity tariff (ANDE) — à rouvrir quand le chapitre existe -->
+<!-- TODO (architecte) : sujets annoncés comme chapitres futurs du volume, retirés des sujets limitrophes (r. 34 : on annonce ce que l'on présente) : Social electricity tariff (ANDE) — à rouvrir quand le chapitre existe -->

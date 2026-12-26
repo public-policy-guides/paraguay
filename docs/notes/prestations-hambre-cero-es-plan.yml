@@ -1,0 +1,302 @@
+# Variante es (engendrée de prestations-hambre-cero-plan.yml : chemin site/es, légendes et titres des blocs
+# en espagnol ; le reste du plan suit la version en — la tenir à jour avec elle).
+# Plan de l'architecte — « School meals: Hambre Cero » (site/en/prestations_sociales/_hambre_cero.qmd).
+# Décision de l'auteur du 26-12 (option A) : chapitre ouvert dans le volume prestations_sociales.
+# Fiche : docs/notes/prestations-hambre-cero-plan.md (frontière, classement des textes, figures, questions).
+# Matière : docs/notes/recherches-lot-x.md (Ley 7264/2024, Decreto 1584/2024, lignée) et
+# docs/notes/recherches-lot-y.md (Res. CONAE 053/2024, 001/2025, 022/2025 ; fiche MDS 2025 ; IFP 2025-2026).
+# Seuls les textes lus à l'article portent une rupture ou une étape ; les textes connus par leur seul
+# intitulé (Ley 5210/2014, Ley 6628/2020, Ley 5404/2015, Decretos 2366/2014 et 1820/2019, Res. CONAE
+# 054/2024, Res. MDS 289/2025) sont des lignes signalées du registre, sans paramètre.
+# Une seule rupture lue (Ley 7264/2024) : tableau « loi fondatrice et principales étapes » (r. 15).
+# AUCUN montant par élève n'est fixé par un texte officiel lu : ni prose, ni tableau, ni figure ne
+# calcule de coût par élève ou par ration (les dérivés du lot Y restent hors chapitre).
+# Le dispositif dispositifs/hambre-cero.yml n'existe pas encore : à créer d'après la fiche (§ 5)
+# avant ppg-scaffold (modèle : dispositifs/tekopora.yml, langue_origine: en ; régime unique « general »).
+# Familles de chiffres : budgétaire (PGN, IFP du MEF, Res. CONAE 022/2025), administrative (fiche MDS),
+# étude statistique (INE, renvoi au chapitre pauvreté) — jamais mêlées.
+# Raccord au modèle (Q125 a ; fiche § 10) : le modèle de microsimulation du pays porte une variable
+# hambre_cero_valor_mensual (Persona, MONTH) = valor_diario × 20 jours si 5 ≤ edad ≤ 18, et un paramètre
+# beneficios_sociales.escolar.hambre_cero.valor_diario (0 dès 2022-01-01 ; 18 000 G dès 2025-01-01,
+# source : déclaration MDS dans la presse, valeur provisoire). Aucun texte officiel ne porte ce montant.
+# Il n'entre donc ni au dispositif (aucun « chemin » vers ce paramètre), ni dans data/instantanes_demandes.yml,
+# ni dans le chapitre. Les prix plafonds de la Res. CONAE 053/2024 sont saisis d'après la loi, sans
+# « chemin », car le modèle ne les a pas. Les écarts loi/modèle (montant, population, jours, date) vont au
+# backlog et à une PR du modéliste. Le chapitre ne nomme pas le modèle (règle 1 ; ppg-check-model).
+chapitre:
+  titre: 'School meals: Hambre Cero'
+  ancre: sec-hambre-cero
+  prefixe: hc
+dispositif: dispositifs/hambre-cero.yml
+qmd: site/es/prestations_sociales/_hambre_cero.qmd
+date_etat: '2026-01-01'
+sections:
+- id: vue-ensemble
+  type: en_bref
+  titre: Overview
+  etablit: >-
+    depuis 2024, l'alimentation scolaire est financée par un fonds affecté, le FONAE (Ley 7264/2024,
+    art. 1), alimenté par les crédits du budget et 80 % des ressources d'Itaipú de la Nota Reversal
+    N° 4 (art. 2) ; le programme « Hambre Cero en Nuestras Escuelas » (Decreto 1584/2024, art. 3)
+    s'adresse à tous les élèves inscrits du niveau initial à la media, du public et du privé
+    subventionné (art. 4), tous les jours de classe (art. 5) ; il sert des rations, pas d'argent ;
+    en 2025, 977 262 élèves et 175 907 160 rations selon le MDS
+  prose:
+  - >-
+    l'essentiel en une phrase : prestation en nature (une ration par jour de classe), pour qui (élèves
+    inscrits, Decreto 1584 art. 4), financée par qui (FONAE : budget + 80 % de la Nota Reversal N° 4,
+    Ley 7264 art. 2), gérée par qui (CONAE présidé par le MDS, arts. 3-4 ; exécution par le MDS et les
+    gouvernorats) ; liens glossaire #g-hambre-cero, #g-fonae à la première occurrence ; dire d'emblée
+    qu'aucun texte ne fixe de montant par élève
+  - >-
+    tableau « loi fondatrice et principales étapes » (r. 15, une seule rupture lue) : Ley 7264/2024
+    (promulgation et publication 05-04-2024) ; Decreto 1584/2024 (24-04-2024, Gaceta 25-04-2024) ;
+    Res. CONAE 053/2024 (23-10-2024) ; Res. CONAE 001/2025 (29-01-2025) ; l'antécédent Ley 5210/2014
+    en ligne signalée (objet non relu)
+  - >-
+    deux à quatre points, l'économique d'abord : (1) la ressource est affectée et protégée — « no
+    podrán ser disminuidos, reprogramados » (art. 2) — et tirée en partie d'Itaipú ; (2) le public :
+    977 262 élèves et 175 907 160 rations en 2025, soit une ration par jour sur 180 jours de classe
+    (fiche MDS ; famille administrative) ; (3) l'ordre de grandeur budgétaire : FONAE doté de
+    G 2,9 billones au PGN 2026 (IFP 2025, Tabla 23), à rapporter à la dépense de l'État et au PIB
+    (TODO données) ; (4) l'écart entre la cible de la loi (élèves « de escasos recursos ») et celle du
+    décret (tous les élèves inscrits), dit sans le juger, renvoi #sec-hc-calcul
+  - >-
+    une phrase : le repas est valorisé dans le revenu des ménages par l'INE et compte dans l'effet des
+    trois programmes sur la pauvreté — renvois #sec-pauvrete-mesure et #sec-pauvrete-transferts, sans
+    redire les chiffres
+  - plan du chapitre en une phrase
+  blocs:
+  - type: reformes
+    legende: 'Hambre Cero: ley fundacional y principales etapas, 2024-2025'
+- id: mise-en-place
+  type: mise_en_place
+  titre: 'Origins: from the 2014 school-feeding law to a ring-fenced fund, 2014-2024'
+  etablit: >-
+    la Ley 7264/2024 ne part pas de rien : elle « modifica y amplía » la Ley 5210/2014 (dont elle
+    réécrit l'art. 5 : MDS órgano rector) et abroge ses arts. 4 et 8 ; elle modifie la Ley 6628/2020 ;
+    elle reprend les ressources d'Itaipú jusque-là régies par la Ley 4758/2012 (FONACIDE), dont elle
+    abroge les arts. 1-8 (art. 14) ; le décret abroge les Decretos 2366/2014 et 1820/2019 (art. 35)
+  prose:
+  - >-
+    l'antécédent, dit par ce qui est établi : une loi d'alimentation scolaire existait (Ley 5210/2014,
+    citée par l'intitulé de la Ley 7264) ; son contenu d'origine n'est pas relu — constat sans récit,
+    ancre RECHERCHE ; pas de chiffre de couverture d'avant 2024 hormis celui du MDS pour 2024
+    (« al menos 408.000 estudiantes, en 2.627 instituciones … 90 distritos »), dit comme tel
+  - >-
+    la ressource d'Itaipú : la Nota Reversal N° 4 du 01-09-2009, approuvée par la Ley 3923/2009, et
+    son ancienne affectation par le FONACIDE (Ley 4758/2012) ; la Ley 7264 la répartit 80 % FONAE /
+    20 % municipalités (arts. 2 et 13) ; l'ancienne clé de répartition du FONACIDE n'est pas relue :
+    ne rien en dire de chiffré (TODO)
+  - >-
+    ce que la loi de 2024 reprend et écarte, par ses propres mots : son intitulé (« para la
+    Universalización Equitativa de la Alimentación Escolar ») ; FONAE « patrimonio de afectación
+    fiscal blindado » (art. 1) ; CONAE (arts. 3-4) ; entrée en vigueur à la promulgation et
+    publication (art. 11) ; abrogations (art. 14) en une phrase, renvoi au registre
+  todo:
+  - (documentaliste) Ley 5210/2014 et Ley 6628/2020 — intitulés complets et objet (articles lus) ; sans eux, pas d'« avant » détaillé
+  - (documentaliste) Ley 4758/2012 (FONACIDE) — clé d'affectation de la Nota Reversal N° 4 avant 2024 et part de l'alimentation scolaire ; contradiction apparente à lever entre l'intitulé de la Ley 7264 (« modifica los artículos 3°, 5° y 6° de la Ley N° 4758/2012 ») et son art. 14 (abroge les arts. 1-8)
+  - (documentaliste) Decretos 2366/2014 et 1820/2019 et Ley 5404/2015 — objets (intitulés seuls connus par les abrogations)
+- id: calcul
+  type: calcul
+  titre: Who is served, what is served, and how the money is shared
+  etablit: >-
+    destinataires : élèves inscrits en initial, EEB et media, public et privé subventionné
+    (Decreto 1584, art. 4) ; tous les jours de l'année scolaire (art. 5) ; la ration : l'almuerzo
+    couvre 25 % de l'apport énergétique total, desayuno et merienda 20 % (Res. CONAE 053/2024,
+    cuadro 1) ; prix plafonds par ration selon le département (12 236 à 18 924 G pour almuerzo ou
+    cena ; 2 300 G pour desayuno ou merienda ; anexo 1), adjudication au plus 5 % au-dessus du prix
+    de référence (Res. CONAE 001/2025, art. 1) ; répartition des fonds selon la pauvreté (INE) et la
+    micro-planification du MEC (Decreto 1584, art. 16)
+  prose:
+  - >-
+    objet : prestation en nature, sans barème individuel ; ce que le droit fixe est le public, la
+    ration et le prix plafond de la ration, pas une somme par élève
+  - >-
+    la chaîne en étapes numérotées, chacune à son article : (1) budget : le CONAE approuve
+    l'anteproyecto du FONAE au plus tard le 10 juin (Decreto 1584, art. 15) ; (2) répartition entre
+    exécutants selon deux critères (art. 16 : pauvreté INE ; micro-planification MEC) ; (3) le MEC
+    transmet la matrícula de l'exercice suivant (art. 22, non relu au lot Y : citer avec réserve ou
+    TODO) ; (4) les gouvernorats et le MDS achètent les rations par appel d'offres, au prix plafond
+    du département (Res. 053, anexo 1) majoré de 5 % au plus (Res. 001/2025) ; (5) service tous les
+    jours de classe (art. 5)
+  - >-
+    la cible, deux textes, deux mots : la loi vise la « población estudiantil de escasos recursos »
+    et prévoit des critères de « focalización y priorización » (nouvel art. 5 et art. 9 de la
+    Ley 5210/2014) ; le décret désigne « los estudiantes matriculados » (art. 4) ; citer les deux,
+    sans arbitrer ; la fiche MDS 2025 décrit la couverture effective (« todas las instituciones del
+    sector oficial del nivel inicial hasta el noveno grado ») : la dire, avec sa date, sans en tirer
+    que la media n'est pas servie (TODO)
+  - >-
+    la ration : répartition de l'apport énergétique par repas (cuadro 1, source OMS 1985 citée par
+    la résolution) et apport par niveau (cuadro 2), ±10 % ; deux modalités de service (« Cocinando
+    en las Escuelas », catering) nommées ; le prix plafond est un plafond, pas un prix payé (les prix
+    adjugés ne sont pas lus)
+  - >-
+    note de lecture : pas de valeur monétaire par élève dans le droit ; ne pas multiplier un prix
+    plafond par 180 jours au texte (règle : pas de calcul maison présenté comme montant)
+  blocs:
+  - type: tableau_valeurs
+    ids: [hc_tope_alto_paraguay, hc_tope_alto_parana, hc_tope_amambay, hc_tope_boqueron,
+          hc_tope_caaguazu, hc_tope_caazapa, hc_tope_canindeyu, hc_tope_central,
+          hc_tope_concepcion, hc_tope_cordillera, hc_tope_guaira, hc_tope_itapua,
+          hc_tope_neembucu, hc_tope_misiones, hc_tope_paraguari, hc_tope_presidente_hayes,
+          hc_tope_san_pedro, hc_tope_desayuno]
+    orientation: parametres_en_lignes
+    legende: 'Precios topes por ración por departamento, almuerzo o cena, y para desayuno o merienda (Resolución CONAE 053/2024, anexo 1)'
+    label: tbl-hc-topes
+    unite: guaraníes por ración
+    entete: Precio tope
+    libelles:
+      hc_tope_alto_paraguay: Alto Paraguay
+      hc_tope_alto_parana: Alto Paraná
+      hc_tope_amambay: Amambay
+      hc_tope_boqueron: Boquerón
+      hc_tope_caaguazu: Caaguazú
+      hc_tope_caazapa: Caazapá
+      hc_tope_canindeyu: Canindeyú
+      hc_tope_central: Central
+      hc_tope_concepcion: Concepción
+      hc_tope_cordillera: Cordillera
+      hc_tope_guaira: Guairá
+      hc_tope_itapua: Itapúa
+      hc_tope_neembucu: Ñeembucú
+      hc_tope_misiones: Misiones
+      hc_tope_paraguari: Paraguarí
+      hc_tope_presidente_hayes: Presidente Hayes
+      hc_tope_san_pedro: San Pedro
+      hc_tope_desayuno: 'Desayuno o merienda, ciudades en general'
+  - type: registre
+    titre: 'Destinatarios, días de clase, raciones y precios topes: Decreto 1584/2024 y resoluciones del CONAE, 2024-2025'
+    regime: general
+  todo:
+  - (documentaliste) Res. CONAE 053/2024 pp. 5-6 — formule exacte du lien prix de référence / anexo 1 (OCR coupé) ; Res. CONAE 054/2024 (« se amplía la Res. 053 ») — PDF réel
+  - (documentaliste) Decreto 1584 art. 22 (matrícula transmise par le MEC) — relire à l'image avant citation
+  - (documentaliste) prix adjugés par gouvernorat (Res. CONAE 055-072/2024, 011-021/2025) ; « Diseño Hambre Cero »
+  - (documentaliste) couverture de l'educación media en 2025-2026 (le décret l'inclut, la fiche MDS dit « hasta el noveno grado »)
+  - >-
+    (modéliste) écarts entre le droit et la valeur de microsimulation, hors chapitre : montant journalier
+    de 18 000 G sans texte (la loi ne fixe que des prix plafonds par ration) ; public défini par l'âge
+    (5-18 ans) au lieu de l'inscription (Decreto 1584, art. 4) ; 20 jours chaque mois, vacances comprises,
+    au lieu des jours de classe (art. 5 ; 180 jours selon le MDS) ; valeur nulle en 2024 malgré la loi
+    du 05-04-2024 et le décret du 24-04-2024 ; référence de la Ley 7264/2024 datée du 2022-01-01.
+    Rien de cela ne s'écrit au chapitre ; voir la fiche, § 10
+- id: reformes
+  type: reformes
+  titre: 'The 2024 law and its first steps'
+  etablit: >-
+    la Ley 7264/2024 crée un fonds affecté à l'alimentation scolaire, avec un nouveau financeur
+    (80 % de la Nota Reversal N° 4 d'Itaipú) et un nouvel organe (CONAE) ; son décret crée le
+    programme et le donne à tous les élèves inscrits ; deux résolutions du CONAE fixent la ration,
+    les prix plafonds et la marge d'adjudication
+  prose:
+  - >-
+    ce que la loi cherche, par ses mots : son intitulé (« Universalización Equitativa de la
+    Alimentación Escolar ») et le principe « Universalidad en la equidad » (nouvel art. 9 a) de la
+    Ley 5210/2014) ; contexte de 2024 non réuni (TODO, pas de récit de presse) ; avant → après :
+    alimentation scolaire régie par la Ley 5210/2014 et ressources d'Itaipú par le FONACIDE → fonds
+    affecté FONAE, CONAE, MDS órgano rector ; dates en liens vers les ancres #r-
+  - >-
+    naissances groupées dans la loi, une ligne chacune avec renvoi : FONAE (art. 1) ; CONAE (art. 3) ;
+    affectation de 20 % de la Nota Reversal N° 4 aux municipalités (art. 13, renvoi #sec-hc-municipios)
+  - >-
+    entre-temps 2024-2026, une phrase et renvoi au registre : Decreto 1584 (24-04-2024), Res. CONAE
+    053/2024, Res. CONAE 001/2025 ; les autres textes de la page « Normativas » du programme
+    (Decretos 3899, 4365, 5601, 6414 ; Res. MDS 289/2025) ne sont pas mentionnés avant lecture
+  blocs:
+  - type: registre
+    titre: 'Hambre Cero y el FONAE: textos fecha por fecha, con su alcance, 2012-2025'
+    ancres: true
+  todo:
+  - (documentaliste) contexte de la Ley 7264 (exposé des motifs officiel, débats) — sans lui, « contexte non réuni »
+  - (documentaliste) Decretos 3899, 4365, 5601, 6414 et Res. MDS 289/2025 (« modificación de las cantidades de raciones autorizadas ») — objet et lien avec le programme
+- id: etat-du-droit
+  type: etat_du_droit
+  titre: Hambre Cero on 1 January 2026
+  etablit: >-
+    au 1-1-2026 : Ley 7264/2024, Decreto 1584/2024, Res. CONAE 053/2024 et 001/2025 ; en 2025,
+    977 262 élèves inscrits servis dans 7 038 établissements, 175 907 160 rations (fiche MDS)
+  prose:
+  - l'état du droit, dit par sa date
+  - >-
+    population couverte : chiffres MDS 2025 (famille administrative, document de présentation du
+    ministère : le dire), rapportés à la population de référence — matrícula totale des niveaux visés
+    (MEC) — quand elle est versée (TODO ; pas de rapport calculé sans elle) ; le chiffre de 2024
+    (≥ 408 000 élèves) donné pour mémoire, périmètre différent (90 districts)
+  - >-
+    le projet de PGN 2027 annonce 986 194 élèves et 335 millions de rations (IFP 2026, Tabla 27) :
+    projet, non loi — à donner en section chiffres, pas ici
+  blocs:
+  - type: etat_du_droit
+  todo:
+  - (données) matrícula MEC par niveau (initial, EEB, media ; public et privé subventionné) 2024-2026, population de référence de la couverture
+- id: municipios
+  type: secondaire
+  titre: 'The other 20 %: Itaipú resources for municipal infrastructure'
+  etablit: >-
+    la même loi affecte 20 % des ressources de la Nota Reversal N° 4 aux gouvernements municipaux
+    pour l'infrastructure publique, dont au moins 70 % à l'infrastructure éducative (Ley 7264/2024,
+    art. 13), en remplacement des articles abrogés de la Ley 4758/2012 (art. 14)
+  prose:
+  - 'née de… : Ley 7264/2024, art. 13 (même jour que le FONAE) ; une phrase'
+  - >-
+    le mécanisme : part des ressources d'Itaipú, destination infrastructure, plancher de 70 % pour
+    l'éducatif ; aucune clé de répartition entre municipalités lue : ne rien chiffrer
+  - >-
+    domicile : section brève ici, car née du même article de financement ; le détail des finances
+    municipales n'a pas de chapitre (renvoi futur à un chapitre de finances publiques locales, s'il
+    s'ouvre)
+  blocs:
+  - type: registre
+    titre: 'Parte municipal de los recursos de Itaipú: textos, 2012-2024'
+    regime: municipios
+  todo:
+  - (documentaliste) répartition de la part municipale entre municipalités et montants transférés (MEF) ; ancien régime FONACIDE (Ley 4758/2012)
+- id: chiffres
+  type: rendement
+  titre: Appropriations, pupils and rations
+  etablit: >-
+    famille budgétaire : FONAE G 2,9 billones au PGN 2026, 62 % gouvernorats, 38 % MDS (IFP 2025,
+    Tabla 23) ; projet de PGN 2027 : G 3,2 billones (IFP 2026, Tabla 27) ; budget CONAE 2025 des
+    173 districts G 1 529 100 249 050, dont ampliación demandée G 387 180 231 879 (Res. CONAE
+    022/2025) ; famille administrative : 977 262 élèves, 175 907 160 rations (2025)
+  prose:
+  - >-
+    ordre des familles (règle 10) : budgétaire d'abord, administrative ensuite ; les crédits sont des
+    dotations, pas des dépenses exécutées ; le budget CONAE 2025 a un périmètre propre (173 districts,
+    volet gouvernorats) : ne pas le comparer au total FONAE ; le projet 2027 est un projet
+  - >-
+    rapports : part des dépenses de l'État (périmètre dit) puis du PIB (py.bcp_cna_b1g) pour les
+    dotations ; pas de monnaie constante pour un agrégat ; aucun montant par élève ni par ration
+    (ni officiel, ni calculé)
+  - >-
+    temps long : la série MEF des trois programmes ensemble (0,1 % du PIB en 2006 → 1,6 % en 2025,
+    IFP 2026, Gráfico 93) est déjà au chapitre d'introduction du volume : renvoi, pas de redite ;
+    l'estimation MDS en dollars (USD 69 M 2024, 375 M 2025) n'entre pas (estimation de présentation,
+    autre unité) sauf décision de la revue
+  sous_sections:
+  - id: chiffres-budget
+    type: rendement
+    titre: In the budget
+    etablit: dotations FONAE / Hambre Cero au PGN (2026 loi, 2027 projet) et budget CONAE 2025 des districts
+    prose:
+    - >-
+      tableau des dotations (une colonne par source, pas de raccord), rapportées à la dépense de
+      l'État et au PIB quand les séries sont versées ; part gouvernorats / MDS en 2026
+    todo:
+    - '(données) verser py-mef-fonae-asignacion (PGN 2026 loi : 2,9 billones ; projet 2027 : 3,2 billones, marqué « proyecto ») et une série de dépense totale de l''État (PGN ou exécution, périmètre dit) ; puis bloc tableau_series riche avec pib: py.bcp_cna_b1g et total'
+    - (documentaliste) dotation et exécution FONAE 2024-2025 (PGN 2025, Ley 7408/2024 ; annexe par programme du PGN 2026, Ley 7609 ; Situfin MEF) — exécution par source primaire
+  - id: chiffres-admin
+    type: rendement
+    titre: Pupils and rations (MDS)
+    etablit: élèves servis et rations, 2024-2025 (MDS) ; annonce du projet de PGN 2027
+    prose:
+    - >-
+      2025 : 977 262 élèves, 7 038 établissements, 175 907 160 rations = 180 jours × matrícula
+      (vérification arithmétique exacte, dite comme telle) ; 2024 : périmètre partiel ; 2027 :
+      986 194 élèves et 335 millions de rations (projet) — ne pas interpréter le rapport rations /
+      élèves de 2027 (deux repas ? autre champ ?) avant lecture (TODO)
+    todo:
+    - (documentaliste) composition des 335 millions de rations du projet 2027 (repas par jour, niveaux)
+    - (données) série administrative py-mds-hc-matricula / py-mds-hc-raciones à verser si une seconde année homogène est publiée
+base_legislative: true
