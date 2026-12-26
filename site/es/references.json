@@ -4384,5 +4384,47 @@
   "language": "es",
   "URL": "https://hambrecero.gobiernodelparaguay.gov.py/wp-content/uploads/2025/03/HAMBRE-CERO_INFORMACIONES-GENERALES.pdf",
   "note": "Presentación de 10 p. 2025: matrícula 977.262; raciones 175.907.160; 7.038 instituciones; 180 días del calendario escolar. 2024: al menos 408.000 estudiantes, 2.627 instituciones, 90 distritos. Copia Wayback 20260115113753; copia en el corpus (mds/). Ver docs/notes/recherches-lot-y.md."
+ },
+ {
+  "id": "ley4758_2012",
+  "type": "legislation",
+  "title": "Ley N° 4758 que crea el Fondo Nacional de Inversión Pública y Desarrollo (FONACIDE) y el Fondo para la Excelencia de la Educación y la Investigación",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "4758",
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     9,
+     21
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/3151/crea-el-fondo-nacional-de-inversion-publica-y-desarrollo-fonacide-y-el-fondo-para-la-excelencia-de-la-educacion-y-la-investigacion",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "184",
+  "note": "Promulgación 21-09-2012, publicación 25-09-2012 (Gaceta N° 184, detalle_publicacion/5319). Texto de origen leído en la BACN (copia Wayback 20240331, corpus/bacn/ley-4758-2012-bacn.html): art. 3 (28/30/25/7/10 %), art. 4 (50 % infraestructura educativa, 30 % almuerzo escolar). Arts. 3, 5, 6 modificados por la Ley 6628/2020; arts. 1-8 derogados por la Ley 7264/2024, art. 14."
+ },
+ {
+  "id": "mef_tekopora_evaluacion_2015",
+  "type": "report",
+  "title": "Evaluación de Diseño y Gestión: Programa Tekoporã",
+  "author": [
+   {
+    "literal": "Ministerio de Hacienda del Paraguay"
+   }
+  ],
+  "publisher": "Ministerio de Hacienda (hoy Ministerio de Economía y Finanzas)",
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.mef.gov.py/sites/default/files/2025-07/Tekopora%202015.pdf",
+  "note": "p. 6: focalización por el Índice de Priorización Geográfica (IPG) y el Índice de Calidad de Vida (ficha-hogar; ICV < 25 extremadamente pobres, 25-40 moderadamente pobres). Copia: corpus/mef/tekopora-evaluacion-2015-mef.pdf."
  }
 ]

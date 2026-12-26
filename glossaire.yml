@@ -997,6 +997,8 @@ entries:
   statut: provisoire
   source_definition: {ref: decreto3816_2020, locator: "reglamento, § III (definiciones) y VI (selección)"}
   voir_aussi: [tekopora, tmc]
+  # 27-12 : usage pour Tekoporã attesté en 2015 (mef_tekopora_evaluacion_2015, p. 6 : IPG + ICV, ficha-hogar,
+  # ICV < 25 / 25-40), non attesté pour 2024-2026. Avant :
   # Au 26-12 : seul l'« ICV-AM » (Índice de Calidad de Vida – Adultos Mayores, pension des adultes âgés) est
   # attesté (Decreto 3816/2020, OCR Gaceta 138). Le manuel Tekoporã (Res. 433/2024, OCR) ne contient ni
   # « ICV » ni « índice de calidad de vida » : l'usage pour Tekoporã n'est pas attesté. Provisoire ;
@@ -1008,7 +1010,9 @@ entries:
       Instrument that ranks the households with potential beneficiaries of the older-adult pension by
       the quality of life reached by their members (economic vulnerability) and by the non-economic
       vulnerability of the older adults, from the application of the Ficha Hogar; the official name of
-      this version is Quality of Life Index – Older Adults (ICV-AM) (Decreto 3816/2020).
+      this version is Quality of Life Index – Older Adults (ICV-AM) (Decreto 3816/2020). An index of the
+      same name, computed from the household form, also selected Tekoporã households in 2015 (Ministerio
+      de Hacienda, Tekoporã evaluation, 2015, p. 6).
   es:
     terme: Índice de Calidad de Vida
     definition: >
@@ -1016,6 +1020,8 @@ entries:
       personas adultas mayores según la calidad de vida de sus integrantes (vulnerabilidad económica) y la
       vulnerabilidad no económica de las personas adultas mayores, a partir de la aplicación de la Ficha
       Hogar; en el decreto se llama Índice de Calidad de Vida – Adultos Mayores (ICV-AM) (Decreto 3816/2020).
+      Un índice del mismo nombre, calculado a partir de la ficha-hogar, seleccionaba también a los hogares
+      de Tekoporã en 2015 (Ministerio de Hacienda, evaluación de Tekoporã, 2015, p. 6).
 
 - id: pobreza-monetaria
   statut: valide

@@ -1410,4 +1410,13 @@
       Chapitre d'accueil à choisir (retraites/_ips ?) ; « Ingresos varios » 2020 (1 678,7 Md) à expliquer par les Notas.
 - [ ] Socle : `ppg-capture --list` sort en silence (rc 0, rien téléchargé) quand `--fallback` suit `--list` sans valeur ;
       l'extra `[capture]` (curl_cffi) n'est pas installé dans l'env du guide.
-
+- [x] (27-12, documentaliste + vérif.) Lot Z versé (ppg-capture) : RG SET 119/17, 120/17, 04/18 (corpus/dnit), Leyes 6628/2020 et
+      4758/2012 (corpus/bacn), MEF évaluation Tekoporã 2015 (corpus/mef), Nota sectorial Gabinete Social 2017 (corpus/mds).
+      Écrit : Hambre Cero en/es — FONACIDE avant 2024 (Ley 4758 arts. 3-4 : 25 % aux collectivités, dont ≥ 50 % infrastructure
+      éducative et 30 % almuerzo escolar ; clé `ley4758_2012`) ; cadre/_pauvrete l. 251 en/es — Tekoporã : « instrumentos de
+      selección vigentes » (Res. 433/2024), IPG + ICV en 2015 (clé `mef_tekopora_evaluacion_2015`) ; glossaire `icv` complété.
+- [ ] Reste (documentaliste) : Decreto 6560 — retenues entre 08-2017 et la Ley 6380/2019 INDÉCIDABLE (Decreto 6910/2017 fixe
+      au 01-01-2017 la vigueur des modifications du 9371 sans parler des retenues, relais abitapp, PDF signé non lu ; RG 04/18
+      hors sujet ; piste Decreto 359/2018) ; Ley 4758 rédaction issue de la 6628 (25/26/25/10/7/7, non relue) ; Ley 5210
+      (Gaceta N° 119 du 25-06-2014, promulgation 20-06-2014 ; texte non relu ; « 2015 » de BACN = coquille) ; Gaceta detalle
+      5319 (4758), 21061 (5210), 65968 (6628) à verser ; instrument de sélection Tekoporã 2024-2026 (TODO _pauvrete).
