@@ -889,7 +889,8 @@
       documentation du paramètre valor_diario à la prochaine PR du modèle (pas de version pour cela seul). Vouga
       Abogados cite aussi un Decreto 1524/2024 réglementant la Ley 7264 (non lu).
 - [ ] (51e) Verser la Ley 7264 (PDF MDS) au corpus des sources par ppg-collect quand une collecte sera rouverte.
-- [ ] (51e) Règle commune des modèles (roadmap 26-12) : REVENUS = entrées de l'injecteur ; impôts indirects = CEQ
+- [x] (51e) VÉRIFIÉ, rien à changer : revenus d'openfisca-paraguay déjà en entrée (salario_bruto, ingreso_laboral_independiente,
+      ingreso_dividendos, alquileres, intereses : sans formule) ; iva_consumo_estimado sans formule. Règle commune des modèles (roadmap 26-12) : REVENUS = entrées de l'injecteur ; impôts indirects = CEQ
       (exemple openfisca-cote-d-ivoire 2.4.0 #123, OUTSIDE_MODEL). À appliquer à openfisca-paraguay au prochain passage
       sur les revenus (ingreso_familiar_per_capita somme salario_bruto seulement). ppg-core monté (511ebeb) dans la PR #50.
 - [x] (51e) FAIT : openfisca-paraguay 0.6.1 (PR #20, PyPI, main b49461e) : audit 18/18 titrés, 25/25 références datées ; les 2
