@@ -130,14 +130,14 @@ La jubilación resulta de cuatro pasos.
    aportes a la caja común; la jubilación anticipada, 55 años y 30 años de aportes; la
    [*jubilación proporcional*](#g-jubilacion-proporcional), 65 años, al menos 15 años de aportes
    reconocidos, y el retiro de la actividad [@ley7446_2024, art. 2 a)-c)].
-2. **Salario de referencia.** La [*base reguladora*](#g-base-reguladora) es el promedio de los
-   salarios declarados y registrados durante los últimos $N$ meses previos al último aporte
+2. **Salario de referencia.** La jubilación se calcula sobre el [promedio de los
+   salarios declarados y registrados](#g-base-reguladora) durante los últimos $N$ meses previos al último aporte
    [@ley7446_2024, art. 2 a)]. Los 36 meses más recientes se toman a su valor nominal; los meses
    anteriores se revalorizan según el índice de precios al consumidor [@ley7446_2024, art. 6 b) y
    c)]. $N$ sube de 36 a 120 a razón de un mes por cada mes de vigencia de la ley [@ley7446_2024,
    art. 6]. Durante la transición, el asegurado puede pedir que se aplique el promedio completo de
    120 meses [@ley7446_2024, art. 6 a)].
-3. **Tasa de reemplazo.** La [*tasa de sustitución*](#g-tasa-de-sustitucion) es del 100 % para la
+3. **Porcentaje.** El [porcentaje](#g-tasa-de-sustitucion) de ese promedio es del 100 % para la
    jubilación ordinaria; del 80 % para la jubilación anticipada, más 4 puntos por cada año de edad
    más allá de 55 hasta 59, de modo que alcanza el 96 % a los 59; y del 60 % para la jubilación
    proporcional con 15 años de aportes, «proporcional al tiempo de aportes efectivamente
