@@ -875,7 +875,7 @@
       KNOWN_GAPS vide. Hambre Cero 18 000 G/jour dès 2025 (ÚH 02-11-2026, vice-ministre MDS R. Ramírez, lu). Ley 7264/2024
       LUE (OCR copie Gaceta 66, biblioteca.mds.gov.py/handle/123456789/1642) : AUCUN montant par élève, art. 10 renvoie
       aux règlements techniques du MDS. paraguay-data PR #4 (modèle >= 0.6.0). deploy prévenu (message en boîte).
-      Guide : PR tekopora-presse (ABC 30-08-2023 « montos máximos 537.500 » ; Hoy 22-03-2024 : paiements bimestriels
+      Guide : PR #50 FUSIONNÉE (ABC 30-08-2023 « montos máximos 537.500 » ; Hoy 22-03-2024 : paiements bimestriels
       puis MENSUELS, 430 000 → 537 500), en + es, 2 clés de presse.
 - [ ] (51e) POUR L'AUTEUR (info, pas de décision bloquante) : Hoy 22-03-2024 dit que les paiements Tekoporã étaient
       bimestriels AVANT Mbarete ; les montants 2020-2023-08 du modèle (90 000…, plafond 430 000) seraient alors par
@@ -886,7 +886,8 @@
 - [ ] (51e) Règle commune des modèles (roadmap 26-12) : REVENUS = entrées de l'injecteur ; impôts indirects = CEQ
       (exemple openfisca-cote-d-ivoire 2.4.0 #123, OUTSIDE_MODEL). À appliquer à openfisca-paraguay au prochain passage
       sur les revenus (ingreso_familiar_per_capita somme salario_bruto seulement). ppg-core monté (511ebeb) dans la PR #50.
-- [ ] (51e) `ppg-explorer audit` d'openfisca-paraguay (socle.toml [modele] déclaré, PR #50) : 20/20 dossiers de paramètres
+- [x] (51e) FAIT : openfisca-paraguay 0.6.1 (PR #20, PyPI, main b49461e) : audit 18/18 titrés, 25/25 références datées ; les 2
+      paramètres sans source, inutilisés, retirés. Constat d'origine : `ppg-explorer audit` d'openfisca-paraguay (socle.toml [modele] déclaré, PR #50) : 20/20 dossiers de paramètres
       sans index.yaml (titre) ; sans référence : discapacidad.pension.monto, laboral.salario_minimo.hora ;
       tekopora.umbral_pobreza_extrema : références à dater pour 2023-2025 (même source INE). Prochaine PR du modèle.
 - [ ] (48e session) Réseau : dnit.gov.py, contraloria.gov.py, mtess.gov.py toujours 000 ; Wayback CDX renvoie la page
