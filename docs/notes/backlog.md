@@ -790,6 +790,14 @@
       (form sur nature non sources), hors chantier.
 - [x] (48e session, horloge 25-12) Socle monté à core 2ef557e (#164 : « 1860/50 » = « 1860/1950 ») : lock text 25 → 26/27
       (guide PR #41 fusionnée, main 4208d22). Seul écart restant : pu_edad (Decreto 2519/2024 non lu, absent du modèle, assumé).
+- [ ] (49e session, 26-12) Lab : openfisca-paraguay 0.5.3 monté par deploy (adaptateur paraguay#2 6089557, deploy#48 ;
+      cas types 2025 identiques, 189 valeurs). IRP 2023 : xlsx DNIT « Recaudación por impuesto » 2023 obtenu via Wayback
+      (seule année archivée) → `docs/notes/irp-recettes-genealogie.md` : recaudación BRUTE (57,4 % internos = reporte 2023),
+      IRP 482 873 M, concept ≠ BAGP (434 302 M en 2022) et ≠ IFP (455 Mm) → non enchaîné, non publié. DÉCISION 10 (accord
+      ~/data) : verser la copie (~/projets/attente-corpus-paraguay/dnit/…2023-wayback20261217034751.xlsx, sha256 f4e31ad7…)
+      au corpus DNIT ; recommandé : oui (niveau le plus en amont, règle roadmap du 26-12). Decreto 2519/2024 : catalogue
+      Gaceta 2024 (n° 2500-2540) s'arrête sur HTTP 500 (detalle_publicacion/89237) ; inchangé. Wayback de nouveau
+      intermittent ; mtess 196/2022 et contraloria : rien.
 - [ ] (48e session) Réseau : dnit.gov.py, contraloria.gov.py, mtess.gov.py toujours 000 ; Wayback CDX renvoie la page
       d'erreur « Internet Archive » (mtess, dnit, contraloria). Restes inchangés (xlsx DNIT IRP 2023-2025, audit CGR 2021,
       Res. MTESS 196/2022).
