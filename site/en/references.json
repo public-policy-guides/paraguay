@@ -4222,5 +4222,90 @@
   "container-title": "Gaceta Oficial de la República del Paraguay",
   "issue": "116",
   "note": "Gaceta N° 116 del 21-06-2019, pp. 6-8 (OCR): art. 1, nuevo art. 4 (competencia del MTESS), numeral 15. Fecha del catálogo de la Gaceta: 19-06-2019. Ver docs/notes/recherches-lot-v.md."
+ },
+ {
+  "id": "ley5115_2013",
+  "type": "legislation",
+  "title": "Ley N° 5115 que crea el Ministerio de Trabajo, Empleo y Seguridad Social",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "5115",
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     11,
+     29
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/17500",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "232",
+  "note": "Gaceta N° 232 del 04-12-2013, pp. 2-14 (OCR): art. 4 (competencia), numeral 15, misma redacción que la Ley 6320/2019. Fecha 29-11-2013 según el catálogo de la Gaceta (promulgación no leída en la imagen). Ver docs/notes/recherches-lot-x.md."
+ },
+ {
+  "id": "ley7264_2024",
+  "type": "legislation",
+  "title": "Ley N° 7264 que crea el Fondo Nacional de Alimentación Escolar para la Universalización Equitativa de la Alimentación Escolar (Hambre Cero en Nuestras Escuelas y Sistema Educativo)",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "7264",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     4,
+     5
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/87422",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "66",
+  "note": "Promulgación y publicación 05-04-2024, Gaceta N° 66, pp. 2-10 (OCR). Art. 1: FONAE; art. 2 b): 80 % de la Nota Reversal N° 4 (Ley 3923/2009); no fija monto por alumno. Ver docs/notes/recherches-lot-x.md."
+ },
+ {
+  "id": "decreto1584_2024",
+  "type": "legislation",
+  "title": "Decreto N° 1584 por el cual se reglamenta la Ley N° 7264/2024 (Hambre Cero en Nuestras Escuelas y Sistema Educativo)",
+  "authority": "Poder Ejecutivo",
+  "number": "1584",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     4,
+     24
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/88319",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "80",
+  "note": "Gaceta N° 80 del 25-04-2024, pp. 6-21 (OCR). Art. 3: Programa «Hambre Cero en Nuestras Escuelas»; art. 4: estudiantes matriculados en inicial, EEB y media, sector público o privado subvencionado. Numeración de los arts. 11-17 a verificar en la imagen. Ver docs/notes/recherches-lot-x.md."
+ },
+ {
+  "id": "ciss-candia-evolucion-seguro-social-paraguay-2016",
+  "type": "chapter",
+  "title": "Evolución del seguro social en la República del Paraguay",
+  "author": [
+   {
+    "family": "Candia",
+    "given": "José Ismael"
+   }
+  ],
+  "publisher": "Conferencia Interamericana de Seguridad Social",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://biblioteca.ciess.org/adiss/downloads/602/ADISS2016-553.pdf",
+  "note": "ADISS2016-553. Fuente secundaria (copia Wayback del 12-08-2024): Decreto-Ley 103/1956 (1 %) y Decreto-Ley 444/1967 (1/2 %) para medicina preventiva."
  }
 ]

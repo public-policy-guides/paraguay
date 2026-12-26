@@ -1040,30 +1040,42 @@ entries:
 
 - id: hambre-cero
   statut: provisoire
+  source_definition: {ref: decreto1584_2024, locator: "arts. 3-4"}
+  references: [ley7264_2024]
   voir_aussi: [fonae]
+  # Lot X (26-12) : la Ley 7264 vise les élèves « de escasos recursos » (nouvel art. 5 de la Ley 5210/2014) ;
+  # le Decreto 1584 étend le programme à tous les élèves inscrits. Aucun montant par élève dans ces textes.
   en:
     terme: Zero Hunger
     definition: >
-      School feeding programme extended to all pupils by Ley 7264/2024, which creates the National
-      School Feeding Fund.
+      School feeding programme "Hambre Cero en Nuestras Escuelas", financed by the National School Feeding
+      Fund created by Ley 7264/2024; Decreto 1584/2024 extends it to all pupils enrolled in early, basic and
+      secondary education in public or subsidised private schools, for every day of the school year.
   es:
     terme: Hambre Cero
     definition: >
-      Programa de alimentación escolar universalizado por la Ley 7264/2024, que crea el Fondo Nacional
-      de Alimentación Escolar.
+      Programa de alimentación escolar «Hambre Cero en Nuestras Escuelas», financiado por el Fondo Nacional
+      de Alimentación Escolar creado por la Ley 7264/2024; el Decreto 1584/2024 lo extiende a todos los
+      estudiantes matriculados en educación inicial, escolar básica y media, en instituciones del sector
+      público o privado subvencionado, todos los días del año lectivo.
 
 - id: fonae
   acronyme: FONAE
   statut: provisoire
+  source_definition: {ref: ley7264_2024, locator: "arts. 1-2"}
   voir_aussi: [hambre-cero]
   en:
     terme: National School Feeding Fund (FONAE)
     definition: >
-      Fund created by Ley 7264/2024 to finance the universal provision of school meals.
+      Fund created by Ley 7264/2024 as a ring-fenced fiscal endowment ("patrimonio de afectación fiscal
+      blindado") reserved for school feeding; it receives budget appropriations and 80 % of the Itaipú
+      resources of Nota Reversal No. 4 of 2009 (Ley 7264/2024, arts. 1-2).
   es:
     terme: Fondo Nacional de Alimentación Escolar
     definition: >
-      Fondo creado por la Ley 7264/2024 para financiar la universalización de la alimentación escolar.
+      Fondo creado por la Ley 7264/2024 como «patrimonio de afectación fiscal blindado», destinado
+      exclusivamente a la alimentación escolar; recibe asignaciones del Presupuesto General de la Nación y
+      el 80 % de los recursos de Itaipú de la Nota Reversal N° 4 de 2009 (Ley 7264/2024, arts. 1-2).
 
 # ---------------------------------------------------------------------------
 # Volume « Cadre » : chapitre macro (passe « définitions », 2026-12-18). Termes espagnols = forme
