@@ -392,7 +392,8 @@ etapes:
         traductions: {es: {article: "art. 1 (nuevo art. 10)"}}
         cle: ley6338_2019
         url: https://www.bacn.gov.py/leyes-paraguayas/8840/ley-n-6338-modifica-el-articulo-10-de-la-ley-n-540715-
-        lecture: "texte lu (BACN) ; publication 07-07-2019 (BACN) ou G. n° 123 du 02-07-2019 (CSJ) non tranchée"
+        jo: Gaceta Oficial N° 123 del 02-07-2019
+        lecture: "texte lu (BACN) ; publication à la Gaceta n° 123 du 02-07-2019, p. 3 (sommaire lu, lot V) ; la date du 07-07-2019 de la BACN est écartée"
 
 parametres:
   - id: sml_mensual

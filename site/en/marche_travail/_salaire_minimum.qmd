@@ -92,9 +92,11 @@ The law requires $r_t$ to be fixed on the basis of the year-on-year change in th
 
 Source: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 December 2026, cuadro 11 (amounts) and cuadro 15 (consumer price index, Área Metropolitana de Asunción, year-on-year change in June) [@bcp-anexo-estadistico-2026-12-16]. Reading note: the rates of adjustment are computed here from the amounts of the central bank (@tbl-sml-bcp); for 2016 to 2023 they equal those published by the MTESS [@mtess_sml_evolucion_2023, p. 3], and for 2026 that computed from the decrees. The adjustment of 2016 is dated November by the MTESS, the month the decree was signed, and December by the central bank, the month the decree made it effective [@decreto6414_2016, art. 1]. The inflation rates are those published by the central bank.
 
-The daily minimum, the *jornal mínimo*, is fixed by the same decree as the monthly amount: G. 117,077 since 1 July 2026 [@decreto6225_2026, art. 2]. In every year of the record, the daily amount equals the monthly amount divided by 26, rounded to the guaraní: G. 3,044,000 / 26 = G. 117,077, and G. 2,899,048 / 26 = G. 111,502. The provision of the Labour Code that would set this division is not identified here; the ratio is an arithmetic observation on the amounts, not a rule of law stated in this chapter.
+The daily minimum, the *jornal mínimo*, is fixed by the same decree as the monthly amount: G. 117,077 since 1 July 2026 [@decreto6225_2026, art. 2]. In every year of the record, the daily amount equals the monthly amount divided by 26, rounded to the guaraní: G. 3,044,000 / 26 = G. 117,077, and G. 2,899,048 / 26 = G. 111,502. The division comes from the Labour Code: article 232 a), in the wording given by Ley 496/1995, provides that "en ningún caso la remuneración diaria del trabajo o jornal será inferior a la suma que resulte de dividir el salario mínimo mensual por veintiséis días" [@ley496_1995, art. 1 (art. 232 a)); @ley213_1993, art. 232 a)].
 
-<!-- RECHERCHE TRAV-SML-JORNAL-26 : article du Código del Trabajo fixant le jornal (division par 26) (voir docs/notes/recherches.md) -->
+<!-- RECHERCHE TRAV-SML-JORNAL-26 : CT art. 232 a) trouvé (lot V, copie relais V-secondaire) ; rédaction issue de la Ley 496/1995 art. 1 à relire (voir docs/notes/recherches.md) -->
+
+<!-- Ley 496/1995 art. 1 (art. 232 a) modifié) lu sur la fiche BACN archivée (Wayback 26-10-2022), 53e session. -->
 
 Two features complete the picture:
 
@@ -178,11 +180,11 @@ Since 2019, domestic workers are entitled to the same minimum wage as the genera
 
 <!-- TODO (documentaliste) brochure MTESS 2026 (« 100 % del salario mínimo legal vigente ») : ouvrir le PDF et créer la clé avant de citer -->
 
-The law of [2019](#r-dom-2019) is a break of its own, distinct from the reform of 2016: it changes the level of the floor for one population. Ley 6338 was promulgated on [1 July 2019]{.insecable} [@ley6338_2019]. What it seeks is stated in its title alone: it "modifica el artículo 10 de la Ley N° 5407/15 «Del trabajo doméstico»". Before it, domestic workers had a minimum wage of their own, set by article 10 of Ley 5407, the general law on domestic work promulgated on [12 October 2015]{.insecable} and published the next day [@ley5407_2015]. In its original wording, that article provided that "El salario mínimo legal para el trabajo doméstico no será inferior al 60% (sesenta por ciento) del salario mínimo legal para actividades diversas no especificadas establecido por el Poder Ejecutivo" [@ley5407_2015, art. 10]. Between [2015](#r-dom-2015) and 2019, the floor of a full-time domestic worker was therefore 60 % of the general minimum wage; the law of 2019 removed that discount.
+The law of [2019](#r-dom-2019) is a break of its own, distinct from the reform of 2016: it changes the level of the floor for one population. Ley 6338 was promulgated on [1 July 2019]{.insecable} and published in the Gaceta Oficial No. 123 of [2 July 2019]{.insecable} [@ley6338_2019, p. 3]. What it seeks is stated in its title alone: it "modifica el artículo 10 de la Ley N° 5407/15 «Del trabajo doméstico»". Before it, domestic workers had a minimum wage of their own, set by article 10 of Ley 5407, the general law on domestic work promulgated on [12 October 2015]{.insecable} and published the next day [@ley5407_2015]. In its original wording, that article provided that "El salario mínimo legal para el trabajo doméstico no será inferior al 60% (sesenta por ciento) del salario mínimo legal para actividades diversas no especificadas establecido por el Poder Ejecutivo" [@ley5407_2015, art. 10]. Between [2015](#r-dom-2015) and 2019, the floor of a full-time domestic worker was therefore 60 % of the general minimum wage; the law of 2019 removed that discount.
 
 <!-- Art. 10 d'origine lu sur la BACN (juriste, 2026-12-18 ; docs/notes/marche_travail-note.md, addendum) ; divergence avec le chapitre IPS levée (IPS corrigé). Fiche TRAV-SML-LEY5407-ART10 close. -->
 
-<!-- TODO (documentaliste) date de publication de la Ley 6338/2019 : 07-07-2019 (BACN) ou Gaceta n° 123 du 02-07-2019 (CSJ) -->
+<!-- Publication de la Ley 6338/2019 tranchée : Gaceta n° 123 du 02-07-2019, p. 3 (lot V) ; le 07-07-2019 de la BACN est erroné -->
 
 **Few domestic workers are paid at the floor.** In 2023, 206,180 wage earners worked in domestic service; 6.2 % of them (12,881) declared a pay close to the minimum wage, far below the 21.8 % of the private sector (@tbl-sml-couverture) [@mtess_reporte_tecnico_2_2024, p. 6]. How many earned less is not established from the ministry's report as read here.
 
@@ -232,9 +234,9 @@ Note: reference amount for *actividades diversas no especificadas*: G. 2,798,309
 
 <!-- Annexes des Res. MTESS 507/2024, 677/2025 (copie ARP) et 670/2026 (mtess.gov.py par r.jina.ai) relevées le 2026-12-26 (sélection : data/series/sml-diferenciados.csv ; copies 2025-2026 versées au corpus le 2026-12-26). motif du minimum ganadero à 70 % : Res. MTESS 240/2022 et 948/2022 (Impuestos Py, copies Wayback versées au corpus) ; Res. 127/2022 lue (Impuestos Py, Wayback 15-05-2026, copie en attente de versement) ; Res. 196/2022 non lue (fiche TRAV-SML-GANADERO-196, docs/notes/res-mtess-127-2022-note.md) -->
 
-According to the MTESS, the ministry's competence in the wage policy of the private sector rests on article 40, item 15, of Ley 5115/2013, as amended by Ley 6320/2019 [@mtess_reporte_tecnico_2_2024, p. 2].
+The ministry's competence in the wage policy of the private sector rests on article 4, item 15, of Ley 5115/2013, in the wording given by article 1 of Ley 6320/2019, published in the Gaceta Oficial No. 116 of [21 June 2019]{.insecable}: the ministry is to "Intervenir en la elaboración y ejecución de las normas que orientan la política salarial del sector privado" [@ley6320_2019, art. 1; @mtess_reporte_tecnico_2_2024, p. 2].
 
-<!-- TODO (documentaliste) Ley 5115/2013 et Ley 6320/2019, art. 40 n° 15 (édition officielle) -->
+<!-- Ley 6320/2019 art. 1 (nouvel art. 4 n° 15 de la Ley 5115/2013) lu sur la Gaceta n° 116 du 21-06-2019, p. 7 (lot V, docs/notes/recherches-lot-v.md) ; le MTESS (RT n° 2) écrit « art. 40 » par coquille. -->
 
 ## The minimum wage as a unit in other schemes {#sec-sml-reference}
 
