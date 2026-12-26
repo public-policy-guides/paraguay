@@ -1359,6 +1359,15 @@
       `docs/notes/prestations-hambre-cero-es-plan.yml`) ; index en/es (TODO architecte, puce du plan, « three programmes »).
       Ligne 2024 de la Res. CONAE 054/2024 signalée au registre (intitulé seul) ; Res. MDS 289/2025 hors registre.
 - [ ] Revue humaine en puis es ; relecture es par un locuteur paraguayen.
+- [~] Juriste 27-12 (compte rendu intégré, chapitre en/es) : Decreto 1584 art. 22 relu (OCR p. 17 Gaceta 80, vérifié :
+      le MEC « deberá contar con », au 15-12, matrícula, autorisation des parents, liste de priorisation) ; contradiction
+      Ley 7264 levée (les arts. 3, 5, 6 sont ceux de la Ley 4758 modifiés par la Ley 6628, dont la 7264 cite l'intitulé ; la
+      7264 modifie les arts. 5, 6, 9 de la 5210 — art. 9.2.a — et en abroge les arts. 4 et 8 ; abroge la 4758 arts. 1-8).
+      Pistes NON vérifiées sur source primaire : Ley 5210 promulguée 20-06-2014 (FAO, BACN dit 2015 : coquille ?) ; Ley
+      4758 art. 3 (version Ley 5581/2016, legislasys) : 30 % des fonds départementaux/municipaux à l'almuerzo escolar ;
+      Ley 6628 = gratuité universitaire. Clés proposées (non écrites) : ley5210_2014 (BACN 4636), ley6628_2020 (BACN
+      9418), ley4758_2012 (BACN 3151). Reports : BACN/Digesto HTTP 522 ; Gaceta des trois lois à chercher ; texte de la
+      4758 issu de la 6628 ; Decretos 2366/2014, 1820/2019, Ley 5404/2015 non cherchés.
 - [ ] Documentaliste : Ley 5210/2014 et Ley 6628/2020 (objet, articles) ; Ley 4758/2012 (FONACIDE : clé d'affectation de la
       Nota Reversal N° 4 avant 2024 ; contradiction intitulé de la Ley 7264 « modifica arts. 3, 5 y 6 » / art. 14 « abroge
       arts. 1-8 ») ; Decretos 2366/2014, 1820/2019, Ley 5404/2015 ; Decreto 1584 art. 22 à relire à l'image (cité d'après
@@ -1366,12 +1375,15 @@
       contexte de la Ley 7264 ; composition des 335 M rations (projet 2027) ; dotation/exécution FONAE 2024-2025.
 - [ ] Données : `py-mef-fonae-asignacion` (2026 loi, 2027 projet) + dépense totale de l'État, puis parts de la dépense et du
       PIB (`py.bcp_cna_b1g`) ; matrícula MEC par niveau (population de référence de la couverture).
-- [ ] Terminologue : entrées CONAE, precio tope, ración, VCT (lot Y, proposées) ; aucune ancre posée au chapitre faute
-      d'entrée.
+- [x] Terminologue : entrées conae, precio-tope, racion, vct (provisoires) + ancres en/es ; titre FONAE dédoublé (PR #71,
+      27-12). Reste : relire la source primaire du VCT (Res. CONAE 053 cuadro 1, scannée, pas d'OCR) avant `valide`.
 - [ ] Socle : `ppg-volume-overview --manifest structure-es.yml` lancé avant `ppg-generate` n'a pas vu le nouveau dispositif
       (overview es périmé jusqu'à une seconde passe) ; `CeQueCherche.texte` toujours non traduisible (ce_que_cherche saisi en
       chaîne seule).
-- [ ] Corrections du modèle `openfisca-paraguay` (PR modéliste ; fiche plan § 10) — `hambre_cero_valor_mensual` et
+- [~] FAIT en partie 27-12 (openfisca-paraguay 0.7.0, PR #21 ; openfisca-paraguay-data PR #5) : (3) 180 jours/an, (4) dès
+      04-2024, (5) référence redatée, (6) documentation. Restent (1) montant sans texte (gardé, décision) et (2) âge au lieu de
+      l'inscription (EPHC du pipeline sans module éducation ; REG02 annuel à verser = accord ~/data).
+      Texte d'origine : Corrections du modèle `openfisca-paraguay` (PR modéliste ; fiche plan § 10) — `hambre_cero_valor_mensual` et
       `beneficios_sociales.escolar.hambre_cero.valor_diario` : (1) montant 18 000 G/jour sans texte officiel (presse, Última
       Hora 02-11-2026) ; le droit ne fixe que des prix plafonds par ration (12 236-18 924 G almuerzo/cena, 2 300 G
       desayuno/merienda, Res. CONAE 053/2024 anexo 1 ; +5 % max, Res. CONAE 001/2025) ; (2) population : âge 5-18 ans au lieu
