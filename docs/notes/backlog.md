@@ -881,8 +881,14 @@
       bimestriels AVANT Mbarete ; les montants 2020-2023-08 du modèle (90 000…, plafond 430 000) seraient alors par
       bimestre (mensuel = moitié). Option : diviser par 2 avant 2023-09-01 (cohérent avec la presse, toujours sans texte)
       ou garder (décision Q97 a). Recommandé : diviser par 2 si un 2e article ou le calendrier MDS 2022 le confirme.
-- [ ] (51e) Decreto 1584/2024 (Gaceta 80) et règlements techniques MDS de Hambre Cero : à lire (montant par plat ?).
-      Verser la Ley 7264 (PDF MDS) au corpus des sources par ppg-collect quand une collecte sera rouverte.
+- [x] (51e) Decreto 1584/2024 LU (24-04-2024 ; OCR de la copie Wayback 20260914103409 de
+      hambrecero.gobiernodelparaguay.gov.py/wp-content/uploads/2024/04/DECRETO1584.pdf, 16 p.) : AUCUN montant par élève ;
+      art. 27 : ration ou combinaison de repas « conforme a parámetros establecidos en el presente Decreto y en los Pliegos
+      de Bases y Condiciones » ; art. 28 : modalités préparation à l'école / plato servido (catering) / autre. Le prix
+      vient donc des adjudications : 18 000 G (déclaration MDS) reste la meilleure source. Reporter ce constat dans la
+      documentation du paramètre valor_diario à la prochaine PR du modèle (pas de version pour cela seul). Vouga
+      Abogados cite aussi un Decreto 1524/2024 réglementant la Ley 7264 (non lu).
+- [ ] (51e) Verser la Ley 7264 (PDF MDS) au corpus des sources par ppg-collect quand une collecte sera rouverte.
 - [ ] (51e) Règle commune des modèles (roadmap 26-12) : REVENUS = entrées de l'injecteur ; impôts indirects = CEQ
       (exemple openfisca-cote-d-ivoire 2.4.0 #123, OUTSIDE_MODEL). À appliquer à openfisca-paraguay au prochain passage
       sur les revenus (ingreso_familiar_per_capita somme salario_bruto seulement). ppg-core monté (511ebeb) dans la PR #50.
