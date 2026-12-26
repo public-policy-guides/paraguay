@@ -456,8 +456,10 @@ entries:
   statut: provisoire
   source_definition: {ref: ley7446_2024, locator: "arts. 2 a) y 6"}
   voir_aussi: [haber-jubilatorio, tasa-de-sustitucion]
-  # « Base reguladora » = terme d'usage du chapitre ; la loi dit « promedio de las remuneraciones
-  # declaradas y registradas ». Terme es à confirmer ; ne pas passer en valide avant.
+  # Non attesté au 26-12 : la Ley 7446/2024 (art. 2, lue par OCR sur la Gaceta 269) dit « promedio de los
+  # últimos 120 meses de salarios declarados y registrados, anteriores al último aporte » ; « base
+  # reguladora » n'y figure pas (terme d'usage du chapitre). Sources essayées : Ley 7446/2024 (Gaceta),
+  # texte du chapitre. Rester provisoire ; ne pas passer en valide sans texte officiel employant le terme.
   en:
     terme: Reference wage (base reguladora)
     definition: >
@@ -476,7 +478,9 @@ entries:
   statut: provisoire
   source_definition: {ref: ley7446_2024, locator: "art. 2"}
   voir_aussi: [haber-jubilatorio, base-reguladora]
-  # Terme analytique : les lois disent « porcentaje » ; traduction es non attestée dans un texte.
+  # Non attesté au 26-12 : la Ley 7446/2024 (art. 2, OCR Gaceta 269) dit « el 100 % / 80 % / 60 % del promedio
+  # … » et « este porcentaje aumentará a razón de 4 p.p. » ; « tasa de sustitución » n'y figure pas (terme
+  # analytique). Sources essayées : Ley 7446/2024. Rester provisoire.
   en:
     terme: Replacement rate
     definition: >
@@ -742,8 +746,13 @@ entries:
 
 - id: haber-de-retiro
   statut: provisoire
-  references: [mef_caja_fiscal_2026, ley7633_2026]
+  source_definition: {ref: ley1115_1997, locator: "art. 188"}
+  references: [mef_caja_fiscal_2026, ley7633_2026, ley7280_2024, ley222_1993]
   voir_aussi: [caja-fiscal, haber-jubilatorio]
+  # Au 26-12 : terme es attesté (Ley 1115/1997 art. 188, Ley 222/1993 art. 75, Ley 7280/2024 arts. 87 et 93,
+  # lus sur fiches BACN, notes recherches-lot-h) comme « haber de retiro » proportionnel au temps de service,
+  # sans la notion « equiparado al activo » (MEF). Définition et terme en à resserrer avant « valide » :
+  # l'entrée mêle deux notions (haber de retiro / equiparación, abrogée par Ley 7633 art. 21).
   # Terme « haber de retiro » absent des chapitres : ils disent « equiparado al activo » (MEF) et
   # l'abrogation de l'alignement (Ley 7633/2026, art. 21). Ancre à poser sur « equiparado al activo »
   # (retraites/_caja_fiscal.qmd, § « Police and armed forces »). Passer en valide quand le terme est attesté.
@@ -916,11 +925,13 @@ entries:
       por la Ley 4087/2011 desde 2011; conocido hoy como Tekoporã Mbarete.
 
 - id: bono-alimentario
-  statut: provisoire
-  source_definition: {ref: mds_tekopora}
+  statut: valide
+  source_definition: {ref: mds_res433_2024, locator: "Anexo I, § 1.1.4"}
+  source_traduction: {ref: mds_res433_2024, locator: "Anexo I, § 1.1.4"}
+  references: [mds_tekopora]
   voir_aussi: [tekopora, bono-familiar]
-  # Chapitre : « food allowance » (G 112,500 par famille). Terme es « bono alimentario » à confirmer sur
-  # la page MDS avant « valide ».
+  # Attesté au 26-12 (manuel Res. MDS 433/2024, § 1.1.4, OCR) : « un monto fijo llamado "Bono Alimentario" ».
+  # Montant (G 112 500) : page MDS, non datée juridiquement. « Food allowance » = traduction du guide.
   en:
     terme: Food allowance (bono alimentario)
     definition: >
@@ -933,12 +944,14 @@ entries:
       de Desarrollo Social.
 
 - id: bono-familiar
-  statut: provisoire
-  source_definition: {ref: mds_tekopora}
+  statut: valide
+  source_definition: {ref: mds_res433_2024, locator: "Anexo I, § 1.1.4"}
+  source_traduction: {ref: mds_res433_2024, locator: "Anexo I, § 1.1.4"}
+  references: [mds_tekopora]
   voir_aussi: [tekopora, bono-alimentario]
-  # Non employé : les chapitres disent « amount per participant ». Ancre possible sur « G 50,000 for
-  # each child… » (prestations_sociales/_tekopora.qmd, vue d'ensemble). Terme « bono familiar » à
-  # confirmer sur la page MDS avant « valide ».
+  # Attesté au 26-12 (manuel Res. MDS 433/2024, § 1.1.4, OCR) : « un monto variable denominado "Bono
+  # Familiar" vinculado al número de personas elegibles en el hogar ». Montants : page MDS. « Family
+  # bonus » = traduction du guide.
   en:
     terme: Family bonus
     definition: >
@@ -955,22 +968,34 @@ entries:
 - id: icv
   acronyme: ICV
   statut: provisoire
+  source_definition: {ref: decreto3816_2020, locator: "reglamento, § III (definiciones) y VI (selección)"}
   voir_aussi: [tekopora, tmc]
-  # Non employé : le chapitre Tekoporã renvoie le ciblage au manuel (Res. MDS 433/2024, non lu) et
-  # réserve l'ancre icv. Définition à écrire après lecture du manuel.
+  # Au 26-12 : seul l'« ICV-AM » (Índice de Calidad de Vida – Adultos Mayores, pension des adultes âgés) est
+  # attesté (Decreto 3816/2020, OCR Gaceta 138). Le manuel Tekoporã (Res. 433/2024, OCR) ne contient ni
+  # « ICV » ni « índice de calidad de vida » : l'usage pour Tekoporã n'est pas attesté. Provisoire ;
+  # ancre #g-icv non posée dans le texte.
   en:
     terme: Quality of Life Index (ICV)
     definition: >
-      Index that the Ministry of Social Development is reported to use to identify the households eligible
-      for its programmes; its content is set out in the operating manual of Tekoporã, not yet read.
+      Instrument that ranks the households with potential beneficiaries of the older-adult pension by
+      the quality of life reached by their members (economic vulnerability) and by the non-economic
+      vulnerability of the older adults, from the application of the Ficha Hogar; the official name of
+      this version is Quality of Life Index – Older Adults (ICV-AM) (Decreto 3816/2020).
   es:
     terme: Índice de Calidad de Vida
     definition: >
-      Índice que el Ministerio de Desarrollo Social usaría para identificar a los hogares elegibles de sus
-      programas; su contenido consta en el manual operativo de Tekoporã, aún no leído.
+      Instrumento que ordena los hogares con potenciales beneficiarios de la pensión alimentaria de las
+      personas adultas mayores según la calidad de vida de sus integrantes (vulnerabilidad económica) y la
+      vulnerabilidad no económica de las personas adultas mayores, a partir de la aplicación de la Ficha
+      Hogar; en el decreto se llama Índice de Calidad de Vida – Adultos Mayores (ICV-AM) (Decreto 3816/2020).
 
 - id: pobreza-monetaria
-  statut: provisoire
+  statut: valide
+  source_definition: {ref: ine_pobreza_monetaria_2025, locator: "p. 5"}
+  source_traduction: {ref: ine_pobreza_monetaria_2025}
+  # Attesté au 26-12 (INE 2025, titre « Principales Resultados de Pobreza Monetaria… » et p. 5 « pobreza
+  # extrema y pobreza total ») : le terme INE est « pobreza monetaria », avec « pobreza total » et
+  # « pobreza extrema » ; « total y extrema » est notre regroupement. Terme en = traduction du guide.
   voir_aussi: [linea-de-pobreza, canasta-basica]
   en:
     terme: Monetary poverty
@@ -978,7 +1003,7 @@ entries:
       Share of the population whose income is below the poverty line; extreme poverty uses the food
       basket as the line (National Institute of Statistics, household survey).
   es:
-    terme: Pobreza monetaria total y extrema
+    terme: Pobreza monetaria (total y extrema)
     definition: >
       Proporción de la población cuyo ingreso es inferior a la línea de pobreza; la pobreza extrema usa
       la canasta de alimentos como línea (Instituto Nacional de Estadística, encuesta de hogares).
@@ -1566,3 +1591,23 @@ entries:
     definition: >
       Trabajo de las trabajadoras y trabajadores domésticos, que gozan del salario mínimo legal para
       actividades diversas no especificadas (Ley 5407/2015, art. 10, modificado por la Ley 6338/2019).
+
+- id: comite-tecnico-interinstitucional-de-pobreza
+  statut: provisoire
+  source_definition: {ref: ine_pobreza_monetaria_2025, locator: "pp. 4 y 7"}
+  references: [ine_noticia_pobreza_2025]
+  voir_aussi: [pobreza-monetaria]
+  # Terme es attesté au 26-12 : « Comité Técnico Interinstitucional de Pobreza » (INE 2025, p. 7) et « Comité
+  # de Pobreza » (p. 4 et note 1, création en 2009). Terme en = traduction du guide, non attestée : provisoire.
+  en:
+    terme: Interinstitutional Technical Poverty Committee
+    definition: >
+      Body that brings together representatives of public institutions, international agencies and
+      expert researchers on poverty, set up in 2009 and still in place; the National Institute of
+      Statistics agrees with it the method of measuring monetary poverty (INE, 2025).
+  es:
+    terme: Comité Técnico Interinstitucional de Pobreza
+    definition: >
+      Instancia conformada en 2009 por representantes de instituciones públicas, agencias internacionales
+      e investigadores expertos en pobreza, con la cual el INE consensúa la metodología de medición de
+      la pobreza monetaria (INE, 2025).
