@@ -435,8 +435,12 @@ diciembre de 1956 y No. 444 del 2 de enero de 1967» y el 1 % para el Ministerio
 Trabajo según la Ley 253/1971, y el IPS actúa «solamente como agente de retención»
 [@ips-compilacion-leyes-2025, p. 66 (Ley 427/1973, art. 1)]. Esa redacción atribuye el 1,5 % a textos
 de 1956 y 1967, mientras que el aporte para el paludismo de la Ley 432/1973, sancionada una semana
-después, se calcula sobre la cuota patronal; el texto de la Ley 444/1967 no está identificado aquí, y
-no está establecido cómo esos textos suman el 1,5 %. La redacción del artículo 17 adoptada en 1992
+después, se calcula sobre la cuota patronal; el primero de esos textos es el Decreto-Ley 103 del 13 de diciembre de 1956, aprobado por la
+Ley 446/1957, que elevó la cuota patronal «del 10% al 11%» de los salarios y destinó ese 1 % al
+Ministerio de Salud Pública [@ley446_1957, art. 1]. El segundo, el Decreto-Ley 444 del 2 de enero de
+1967, añadió según una fuente secundaria un aporte patronal del medio por ciento «para sufragar gastos
+que demanden la medicina preventiva» [@ciss-candia-evolucion-seguro-social-paraguay-2016]; su texto no
+se ha leído aquí, de modo que la suma 1 % + 0,5 % = 1,5 % descansa en esa fuente para la segunda parte. La redacción del artículo 17 adoptada en 1992
 ya no menciona el 2,5 % [@ley98_1992, art. 2 (art. 17)]; desde entonces descansó solo en las leyes de
 sus beneficiarios, hasta que la reforma de 2024 lo convirtió en recurso del IPS.
 
@@ -460,7 +464,7 @@ gradualidad año por año.
 
 {{< include _gen/ipsa-adicional-registre.md >}}
 
-<!-- 1 %, 1,5 % et 2,5 % : lot K (docs/notes/recherches-lot-k.md, Q2) ; Ley 1652/2000 art. 7 f). TODO (documentaliste) prorogations de la Ley 432/1973 après 1979 (non indexées à la BACN ; Digeste IPS injoignable) ; Decreto-Ley 103/1956 (Gaceta) -->
+<!-- 1 %, 1,5 % et 2,5 % : lot K (docs/notes/recherches-lot-k.md, Q2) ; Ley 1652/2000 art. 7 f). TODO (documentaliste) prorogations de la Ley 432/1973 après 1979 (non indexées à la BACN ; Digeste IPS injoignable) ; Decreto-Ley 103/1956 (texte même, Gaceta ; lot X : contenu lu via Ley 446/1957) ; texte primaire du DL 444/1967 (lot X : 0,5 % sur relais CISS seulement) -->
 
 <!-- TODO (documentaliste) lecture IPS ou MEF du calendrier (2029 d'après la loi ; « 2028 » dans la presse et MICROPAR, écart à signaler au modèle) -->
 
