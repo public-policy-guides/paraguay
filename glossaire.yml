@@ -1068,7 +1068,7 @@ entries:
   source_definition: {ref: ley7264_2024, locator: "arts. 1-2"}
   voir_aussi: [hambre-cero]
   en:
-    terme: National School Feeding Fund (FONAE)
+    terme: National School Feeding Fund
     definition: >
       Fund created by Ley 7264/2024 as a ring-fenced fiscal endowment ("patrimonio de afectación fiscal
       blindado") reserved for school feeding; it receives budget appropriations and 80 % of the Itaipú
@@ -1079,6 +1079,75 @@ entries:
       Fondo creado por la Ley 7264/2024 como «patrimonio de afectación fiscal blindado», destinado
       exclusivamente a la alimentación escolar; recibe asignaciones del Presupuesto General de la Nación y
       el 80 % de los recursos de Itaipú de la Nota Reversal N° 4 de 2009 (Ley 7264/2024, arts. 1-2).
+
+- id: conae
+  acronyme: CONAE
+  statut: provisoire
+  source_definition: {ref: ley7264_2024, locator: "arts. 3-4"}
+  voir_aussi: [fonae, hambre-cero, mds]
+  en:
+    terme: National School Feeding Council
+    definition: >
+      Council created by Ley 7264/2024 to govern the National School Feeding Fund; it is chaired by the
+      Ministry of Social Development (Ley 7264/2024, arts. 3-4).
+  es:
+    terme: Consejo Nacional de Alimentación Escolar
+    definition: >
+      Consejo creado por la Ley 7264/2024 que rige el Fondo Nacional de Alimentación Escolar; está
+      presidido por el Ministerio de Desarrollo Social (Ley 7264/2024, arts. 3-4).
+
+- id: precio-tope
+  acronyme: null
+  statut: provisoire
+  source_definition: {ref: conae_res_053_2024, locator: "anexo 1"}
+  references: [conae_res_001_2025]
+  voir_aussi: [conae, racion, hambre-cero]
+  en:
+    terme: ceiling price (per ration)
+    definition: >
+      Upper bound, set by department in annex 1 of Resolución CONAE 053/2024, of the reference price of a
+      ration in public tenders; since Resolución CONAE 001/2025 (art. 1), the price awarded may exceed
+      the reference price by 5 % at most.
+  es:
+    terme: precio tope
+    definition: >
+      Límite máximo, fijado por departamento en el anexo 1 de la Resolución CONAE 053/2024, del precio
+      referencial de una ración en las licitaciones públicas; según la Resolución CONAE 001/2025 (art. 1),
+      el precio adjudicado puede superar el precio referencial en un 5 % como máximo.
+
+- id: racion
+  acronyme: null
+  statut: provisoire
+  source_definition: {ref: decreto1584_2024, locator: "arts. 4-5"}
+  references: [conae_res_053_2024]
+  voir_aussi: [hambre-cero, precio-tope, vct]
+  en:
+    terme: ration
+    definition: >
+      Meal served to a pupil on a school day under Hambre Cero (Decreto 1584/2024); its energy content is
+      set by Resolución CONAE 053/2024 as a share of the total daily energy intake.
+  es:
+    terme: ración
+    definition: >
+      Comida servida a un estudiante en un día de clase en el marco de Hambre Cero (Decreto 1584/2024);
+      su contenido energético lo fija la Resolución CONAE 053/2024 como una parte del valor calórico
+      total del día.
+
+- id: vct
+  acronyme: VCT
+  statut: provisoire
+  source_definition: {ref: conae_res_053_2024, locator: "cuadro 1"}
+  voir_aussi: [racion, conae]
+  en:
+    terme: total energy intake
+    definition: >
+      Total energy intake of the day ("valor calórico total"), which Resolución CONAE 053/2024 divides
+      between meals: breakfast 20 %, mid-morning snack 10 %, lunch 25 %, afternoon snack 20 %, dinner 25 %.
+  es:
+    terme: valor calórico total
+    definition: >
+      Aporte energético total del día, que la Resolución CONAE 053/2024 reparte entre los tiempos de
+      comida: desayuno 20 %, colación 10 %, almuerzo 25 %, merienda 20 % y cena 25 %.
 
 # ---------------------------------------------------------------------------
 # Volume « Cadre » : chapitre macro (passe « définitions », 2026-12-18). Termes espagnols = forme
