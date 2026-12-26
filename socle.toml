@@ -31,3 +31,8 @@ terminologie = ["glossaire.yml"]
 [verifier]
 # Notes de travail (« por reconstruir », « no consultado », OCR) purgées le 23/12/2026 : bloquantes.
 working_notes_blocking = true
+
+[modele]
+systeme = "openfisca_paraguay:CountryTaxBenefitSystem"
+distribution = "openfisca-paraguay"
+depot = "../../openfisca-paraguay"

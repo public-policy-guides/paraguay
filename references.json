@@ -3884,5 +3884,69 @@
   "language": "es",
   "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/39202",
   "note": "Gaceta N° 234 del 02-12-2016, Sección Registro Oficial, p. 19 (getDocumento/39204, PDF escaneado, sha256 ff10f022…bd6). Leído por OCR el 2026-12-26: art. 1, reajuste de 7,7 % «a partir del 1 de diciembre de 2016», G 1.964.507 mensuales, jornal G 75.558."
+ },
+ {
+  "id": "abc_tekopora_mbarete_2023_08_30",
+  "type": "article-newspaper",
+  "title": "Tekoporã Mbarete: Gobierno aumenta el subsidio en un 25%",
+  "author": [
+   {
+    "literal": "ABC Color"
+   }
+  ],
+  "container-title": "ABC Color",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     8,
+     30
+    ]
+   ]
+  },
+  "URL": "https://www.abc.com.py/politica/2023/08/30/tekopora-mbarete-gobierno-aumenta-el-subsidio-en-un-25/",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     26
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Prensa; anuncio del aumento del 25 % (bono familiar G 112.500; «los montos máximos quedan en G. 537.500»), no fuente de derecho."
+ },
+ {
+  "id": "hoy_tekopora_tarjetas_2024_03_22",
+  "type": "article-newspaper",
+  "title": "Tekoporâ Mbarete: otras mil familias cobrarán con tarjetas",
+  "author": [
+   {
+    "literal": "Diario Hoy"
+   }
+  ],
+  "container-title": "Hoy",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     22
+    ]
+   ]
+  },
+  "URL": "https://www.hoy.com.py/nacionales/2024/03/22/tekopora-mbarete-otras-mil-familias-cobraran-con-tarjetas",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     26
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Prensa; pagos antes cada dos meses y luego mensuales; montos de G 430.000 a G 537.500. No fuente de derecho."
  }
 ]

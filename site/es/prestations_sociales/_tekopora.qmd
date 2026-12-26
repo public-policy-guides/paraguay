@@ -133,9 +133,17 @@ un tope por familia, ni la periodicidad del pago [@mds_res433_2024]. Si estos mo
 mensuales o montos por pago bimestral, y si se aplica un tope por familia, no está por tanto
 establecido por los textos aquí identificados.
 
+La prensa da dos indicaciones que ningún texto aquí identificado confirma. Al lanzarse Tekoporã Mbarete,
+en agosto de 2023, el Gobierno anunció un aumento del 25 % y «montos máximos» de G 537.500
+[@abc_tekopora_mbarete_2023_08_30]. En marzo de 2024, un diario escribió que los pagos, antes cada dos
+meses, habían pasado a ser mensuales, y que los montos transferidos habían subido de G 430.000 a
+G 537.500 [@hoy_tekopora_tarjetas_2024_03_22]. De confirmarse, los montos anteriores serían mensuales
+desde 2023 y G 537.500 un tope por familia, mientras que la página del programa del MDS sigue
+describiendo un pago bimestral [@mds_tekopora].
+
 :::
 
-<!-- TODO (documentaliste) mensuel ou par paiement bimestriel (manuel 2024 muet ; Agencia IP 28-09-2023, NV : passage au mensuel par zones dès octobre 2023 ; calendriers de paiement MDS 2025-2026) ; plafond par famille (« 500 000 » cité par la presse, absent du manuel et de la page MDS : ne pas l'écrire) -->
+<!-- TODO (documentaliste) texte confirmant le passage au mensuel (presse ABC 30-08-2023 et Hoy 22-03-2024, lues le 26-12-2026 ; manuel 2024 muet ; Agencia IP 28-09-2023, NV : passage au mensuel par zones dès octobre 2023 ; calendriers de paiement MDS 2025-2026) ; plafond par famille (« 500 000 » cité par la presse, absent du manuel et de la page MDS : ne pas l'écrire) -->
 
 Cuatro rasgos se desprenden de esta escala.
 
