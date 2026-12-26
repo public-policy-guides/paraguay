@@ -62,9 +62,11 @@ where $n_p$ counts at most four children or adolescents aged 0 to 18, one pregna
 
 Values as published by the MDS, consulted on 18 December 2026: $B$ = G 112,500, $a$ = G 50,000, $h$ = G 187,500 [@mds_tekopora]. The date from which these values apply is not established. On this scale, the largest transfer is $112{,}500 + 7 \times 50{,}000 + 2 \times 187{,}500$ = G 887,500. The operating manual states neither these amounts, nor a ceiling per family, nor the frequency of payment [@mds_res433_2024]. Whether these amounts are monthly amounts or amounts per two-monthly payment, and whether a ceiling per family applies, is therefore not established by the texts identified here.
 
+The press gives two indications that no text identified here confirms. When Tekoporã Mbarete was launched in August 2023, the government announced a 25 % increase and "maximum amounts" of G 537,500 [@abc_tekopora_mbarete_2023_08_30]. In March 2024 a newspaper wrote that payments, previously made every two months, had become monthly, and that the amounts transferred had risen from G 430,000 to G 537,500 [@hoy_tekopora_tarjetas_2024_03_22]. If confirmed, the amounts above would be monthly amounts since 2023 and G 537,500 a ceiling per family, while the programme page of the MDS still describes a two-monthly payment [@mds_tekopora].
+
 :::
 
-<!-- TODO (documentaliste) mensuel ou par paiement bimestriel (manuel 2024 muet ; Agencia IP 28-09-2023, NV : passage au mensuel par zones dès octobre 2023 ; calendriers de paiement MDS 2025-2026) ; plafond par famille (« 500 000 » cité par la presse, absent du manuel et de la page MDS : ne pas l'écrire) -->
+<!-- TODO (documentaliste) texte confirmant le passage au mensuel (presse ABC 30-08-2023 et Hoy 22-03-2024, lues le 26-12-2026 ; manuel 2024 muet ; Agencia IP 28-09-2023, NV : passage au mensuel par zones dès octobre 2023 ; calendriers de paiement MDS 2025-2026) ; plafond par famille (« 500 000 » cité par la presse, absent du manuel et de la page MDS : ne pas l'écrire) -->
 
 Four features follow from this scale.
 
