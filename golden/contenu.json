@@ -3,11 +3,11 @@
  "n_pages": 51,
  "pages": {
   "en/cadre/_glossaire.html": {
-   "empreinte": "f5451cdeaf36645b1a8767550b937093feffc01d",
+   "empreinte": "169107d2d73af990dbb2066a912ea0d387034396",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "a6a036454b9f4caeec2a2e365041bb737a41a73d",
+   "empreinte_titres": "e726320de5402adec3f9719c2eae020f6f116324",
    "figures": 0,
-   "mots_prose": 2117,
+   "mots_prose": 2288,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -26,6 +26,7 @@
     "Government Finance Statistics Manual 2001 (MEFP 2001)",
     "Income and expenditure and living conditions survey (EIGCV) (EIGCV)",
     "Integrated Accounting System (SICO)",
+    "Interinstitutional Technical Poverty Committee",
     "Mean log deviation",
     "Ministry of Social Development (MDS) (MDS)",
     "Monetary poverty",
@@ -561,11 +562,11 @@
    ]
   },
   "es/cadre/_glossaire.html": {
-   "empreinte": "a18e26251aa1838b07df18b9a27c9cf726bcee01",
+   "empreinte": "4b1bfdc5ba8e11f73e18915ede74edaec82d76d1",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "5cd974d7d868949a689c3458bdca6cf8d32a96c2",
+   "empreinte_titres": "e64d6f781a4b43c1a2472c4001aa42bb9cb62127",
    "figures": 0,
-   "mots_prose": 2190,
+   "mots_prose": 2366,
    "n_cellules": 0,
    "titres": [
     "Tabla de contenidos",
@@ -576,6 +577,7 @@
     "Caja Fiscal",
     "Canasta Básica de Alimentos (CBA) (CBA)",
     "Canasta básica de consumo",
+    "Comité Técnico Interinstitucional de Pobreza",
     "Cotizante activo",
     "Déficit actuarial",
     "Desviación logarítmica media",
@@ -597,7 +599,7 @@
     "Manual de Estadísticas de Finanzas Públicas 2001 (MEFP 2001)",
     "Ministerio de Desarrollo Social (MDS)",
     "PIB año base 2014",
-    "Pobreza monetaria total y extrema",
+    "Pobreza monetaria (total y extrema)",
     "Presión tributaria",
     "Programa Civil",
     "Razón P90/P10",
