@@ -3948,5 +3948,69 @@
   },
   "language": "es",
   "note": "Prensa; pagos antes cada dos meses y luego mensuales; montos de G 430.000 a G 537.500. No fuente de derecho."
+ },
+ {
+  "id": "abc_veto_ley7322_2024_09_18",
+  "type": "article-newspaper",
+  "title": "Senado aceptará veto parcial a ley de adultos mayores",
+  "author": [
+   {
+    "literal": "ABC Color"
+   }
+  ],
+  "container-title": "ABC Color",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     18
+    ]
+   ]
+  },
+  "URL": "https://www.abc.com.py/politica/2024/09/18/aceptaran-veto-parcial-a-ley-de-adultos-mayores/",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     26
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Prensa; el Ejecutivo objeta parcialmente el artículo 16 de la Ley 7322/2024: el plazo de 90 días para el medio pasaje de los mayores de 65 años. No fuente de derecho."
+ },
+ {
+  "id": "ciss_objecion_ley7322_2024_09_26",
+  "type": "article-newspaper",
+  "title": "Senado aprueba objeción del Ejecutivo sobre artículo de la pensión universal",
+  "author": [
+   {
+    "literal": "CISS"
+   }
+  ],
+  "container-title": "CISS",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     26
+    ]
+   ]
+  },
+  "URL": "https://ciss-bienestar.org/2024/09/26/senado-aprueba-objecion-del-ejecutivo-sobre-articulo-de-la-pension-universal/",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     26
+    ]
+   ]
+  },
+  "language": "es",
+  "note": "Prensa; Mensaje N° 147 del Poder Ejecutivo que remite el Decreto N° 2519/24; la objeción se refiere al medio pasaje. No fuente de derecho."
  }
 ]

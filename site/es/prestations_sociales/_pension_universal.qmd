@@ -199,10 +199,14 @@ Su tramitación pasó por un veto parcial. La Cámara de Diputados aprobó el pr
 2024, el Poder Ejecutivo objetó parte de él; la objeción fue aceptada, y la parte no objetada fue
 sancionada nuevamente por el Senado el 25 de septiembre de 2024 y por la Cámara de Diputados el 15
 de octubre de 2024. La ley fue promulgada y publicada el [28 de octubre de
-2024]{.insecable}, en la Gaceta Oficial n° 215 [@ley7322_2024]. Qué disposiciones objetó el Poder
-Ejecutivo no está establecido por los textos aquí identificados.
+2024]{.insecable}, en la Gaceta Oficial n° 215 [@ley7322_2024]. Según la prensa, que cita el
+mensaje del Poder Ejecutivo, la objeción recayó solo sobre el artículo 16: el plazo de 90 días dado
+al Viceministerio de Transporte para hacer efectivo el medio pasaje de los mayores de 65 años, por
+su «inviabilidad técnica y operativa»; el derecho al medio pasaje se mantuvo
+[@abc_veto_ley7322_2024_09_18; @ciss_objecion_ley7322_2024_09_26]. La objeción no tocó la pensión.
+El texto del decreto no se ha leído.
 
-<!-- TODO (documentaliste) Decreto 2519/2024 : quelle partie de la loi a été objetée (absent de l'index de la Gaceta le 2026-12-26 : seul un Decreto 2519/2014 sans rapport ; lot N : absent des sommaires du Registro Oficial 06-2024 → 12-2026, place attendue mi-septembre 2024 entre les Decretos 2491 et 2606 ; pistes SILpy, éditions « bis ») -->
+<!-- Decreto 2519/2024 : partie objetée établie par la presse (ABC 18-09-2024, CISS 26-09-2024, lus le 2026-12-26) ; texte du décret non lu (absent de l'index de la Gaceta ; pistes SILpy, éditions « bis ») -->
 
 Lo que la ley busca está enunciado, en sus propios términos, por su título: «establece la pensión
 universal para las personas adultas mayores y dispone beneficios de acceso e inclusión». Más allá

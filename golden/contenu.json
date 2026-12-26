@@ -411,11 +411,11 @@
    ]
   },
   "en/prestations_sociales/_pension_universal.html": {
-   "empreinte": "9e1b6dab221606718c3baaf2c54eed88025a3e11",
-   "empreinte_cellules": "ad5533357c058567baaba9f8a186a3ff752fcd41",
+   "empreinte": "5fa589d595cbe826a29a4bfa18830e89a5dcd25c",
+   "empreinte_cellules": "02993c98ae9a13789f45c097750702d107ae641f",
    "empreinte_titres": "9329804b49ad3e7b8c2a898e1e895a5abc8a2f33",
    "figures": 0,
-   "mots_prose": 6732,
+   "mots_prose": 6802,
    "n_cellules": 158,
    "titres": [
     "Table of contents",
@@ -974,11 +974,11 @@
    ]
   },
   "es/prestations_sociales/_pension_universal.html": {
-   "empreinte": "1727e858376ca0a8deaa55e3ed8daaf4f8778d56",
-   "empreinte_cellules": "99ec76ea61abc1ab08703b4ee65a1dde4109f13c",
+   "empreinte": "d0f13ea1748c2b91b48391643801251bb0aab754",
+   "empreinte_cellules": "64b89c016a4cc846e325b1e26772edb7d2f9cf73",
    "empreinte_titres": "2f225e6a0ea9fdfd5dc31c6f6784aab2bb2ec76a",
    "figures": 0,
-   "mots_prose": 6997,
+   "mots_prose": 7066,
    "n_cellules": 158,
    "titres": [
     "Tabla de contenidos",
