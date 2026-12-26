@@ -805,6 +805,9 @@
       MANIFEST) ; recommandé : oui (fichiers INE d'origine, en amont du tableur transmis) ; non si l'on attend les REG02
       entiers pour verser un lot complet. RESTE : REG02 entiers + INGREFAM 2023-2025 (ine.gov.py, autre réseau, Ernesto :
       demander les .SAV d'origine) ; EIGCV fichier Agregado (CDX register/eig muet le 26-12).
+      Contact Ernesto (suivi tenu par la session relations, carnet hors git) : brouillon de relance avec questions de
+      données transmis à relations le 26-12. DÉCISION 12 : moment de l'envoi (A maintenant ; B début janvier ; C le 09-01
+      prévu) ; recommandé : B.
 - [ ] (48e session) Réseau : dnit.gov.py, contraloria.gov.py, mtess.gov.py toujours 000 ; Wayback CDX renvoie la page
       d'erreur « Internet Archive » (mtess, dnit, contraloria). Restes inchangés (xlsx DNIT IRP 2023-2025, audit CGR 2021,
       Res. MTESS 196/2022).
