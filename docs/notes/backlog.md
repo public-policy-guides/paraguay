@@ -1219,5 +1219,5 @@
 
 ## Reports du socle (20/12/2026, session policy-lab-deploy ; détail : socle-socio-fiscal/docs/notes/backlog.md, D3 et D12)
 
-- [ ] Capturer un golden (`uv run ppg-golden capture`, puis commiter `golden/contenu.json`) : sans lui la CI saute le garde-fou de contenu, et `ppg-doctor` passera ce contrôle en `fail` (D12 b).
-- [ ] `.gitignore` : la ligne `/.claude/` a été retirée du gabarit du socle (les variantes `.claude/agents/` engendrées par `ppg-agents` sont suivies dans CI, ML, SN, TN). La retirer ici aussi et commiter `.claude/agents/` (garder `.claude/settings.local.json` ignoré), ou dire pourquoi ce guide fait exception.
+- [x] (52e : golden/contenu.json commité le 25-12) Capturer un golden (`uv run ppg-golden capture`, puis commiter `golden/contenu.json`) : sans lui la CI saute le garde-fou de contenu, et `ppg-doctor` passera ce contrôle en `fail` (D12 b).
+- [x] (52e : FAIT, `/.claude/` retiré, `.claude/agents/` suivi ; reprise.md ignoré par le gitignore global) `.gitignore` : la ligne `/.claude/` a été retirée du gabarit du socle (les variantes `.claude/agents/` engendrées par `ppg-agents` sont suivies dans CI, ML, SN, TN). La retirer ici aussi et commiter `.claude/agents/` (garder `.claude/settings.local.json` ignoré), ou dire pourquoi ce guide fait exception.
