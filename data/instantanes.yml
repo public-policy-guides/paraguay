@@ -51,6 +51,11 @@ _metadonnees:
           Nacional, art. 90 inc. a) a f) (tasa reducida 5 %)
   pension_universal.pu_edad:
     reference:
+      '2020-07-02':
+      - href: https://www.bacn.gov.py/leyes-paraguayas/9312/ley-n-6381-modifica-y-amplia-la-ley-n-372809-que-establece-el-derecho-a-la-pension-alimentaria-para-las-personas-adultas-mayores-en-situacion-de-pobreza
+        title: Ley N° 6381/2020, art. 2 (nuevo art. 1 de la Ley N° 3728/2009, "mayor
+          de sesenta y cinco años") y nuevo art. 9 (vigencia a partir de seis meses
+          de la promulgación) (Gaceta Oficial N° 10, 15-01-2020, pp. 3-4)
       '2024-10-28':
       - title: Ley N° 7322/2024 que establece la pensión universal para las personas
           adultas mayores, arts. 3 y 6 (Gaceta Oficial N° 215, 28-10-2024)
@@ -125,6 +130,7 @@ iva.iva_tasa_reducida:
   '2004-07-05': 0.05
   '2020-01-01': 0.05
 pension_universal.pu_edad:
+  '2020-07-02': 65
   '2024-10-28': 65
 salaire_minimum.sml_jornal:
   '2016-12-01': 75558

@@ -833,8 +833,19 @@
       catalog-caches-plan = faux positifs (sanity.series_stem attend py-bcp-cna-*.csv, cache.chemin écrit <id>.csv) → signalé à
       roadmap/core ; 8 renvois « l. N » du backlog reformulés ; avertissement data-guard.ts « differs from the reference »
       (core). RESTE (recherche, ralentie) : 13 étapes « annonce » et 8 « a_reconstituer » (caja-fiscal, ips-aportes, irp, iva,
-      pension_universal, salaire_minimum, tekopora) ; liens HTTP non contrôlés (réseau). KNOWN_GAPS : modeliste lancé
-      (branche known-gaps d'openfisca-paraguay).
+      pension_universal, salaire_minimum, tekopora) ; liens HTTP non contrôlés (réseau). Core remonté (#204 : faux
+      positifs levés, ppg-sanity propre hors 2 avertissements connus).
+      openfisca-paraguay 0.5.5 (PR #17, PyPI) : paam_monto sourcé dès 2020-07-02 (65 ans, Ley 6381/2020 art. 1 et 9 ;
+      25 % du SML, Decreto 3816/2020 art. 13, Ley 7322/2024 art. 3) ; paramètre `monto` (724 762 non sourcé) retiré ;
+      seul écart de valeur : janv.-juin 2025 724 762 → 699 577 (25 % du SML alors en vigueur). Instantané du guide
+      régénéré (pu_edad 2020-07-02). Lab (deploy) : monter 0.5.5 et revoir les cas types 2025 si janv.-juin.
+      RESTE KNOWN_GAPS (sources manquantes, recherche ralentie) : hambre_cero (lire Ley 7264/2024 et Decreto 1584/2024 :
+      montant 15 000 G/jour sans source) ; ips_aporte_empleador (base légale du 2,5 % avant Ley 7446/2024 : Ley 427/1973,
+      DL 103/1956, 1860/1950, circulaires IPS ; date 2024-01-01 conventionnelle) ; 4 variables Tekoporã (montants du
+      modèle 450 000/150 000/100 000/plafond 1 700 000/seuil 293 000 SANS source et contredits par la page MDS
+      112 500/50 000 par participant en 2026 → texte de la hausse 2023, résolution des montants ; réaligner ou corriger).
+      Question ouverte : Decreto 3816/2020 encore en vigueur après Ley 7322 ? décalage « exercice suivant » (art. 13)
+      non modélisé.
 - [ ] (48e session) Réseau : dnit.gov.py, contraloria.gov.py, mtess.gov.py toujours 000 ; Wayback CDX renvoie la page
       d'erreur « Internet Archive » (mtess, dnit, contraloria). Restes inchangés (xlsx DNIT IRP 2023-2025, audit CGR 2021,
       Res. MTESS 196/2022).
