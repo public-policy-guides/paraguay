@@ -713,9 +713,8 @@
       (art. 57 : cotisations IPS ?) ; 4661 arts. 4-8 ; 6560 arts. 2-7 ; art. 56 n° 8 Ley 6380 sur Gaceta 186.
       RESTE (hors Gaceta) : R.G. 69/2020 (DNIT) ; Ley 3728/2009, 98/1992, 122/1993, 238/1954, ANDE 1968-1987, CAJUBI
       (Registro Oficial antérieur à l'index) ; liste MEF des secteurs déficitaires.
-      À VÉRIFIER : dispositif irp, entrée 2022 (7047) date_effet 2022-05-10 = signature ; sans clause de vigueur, la
-      publication est du 12-05-2022 (règle à appliquer comme pour les lois). Salaire minimum : 2023 (Decreto 9584 lu,
-      G 2 680 373) peut entrer au tableau et aux paramètres (TODO rédacteur/données, l. 142).
+      FAIT (constaté le 26-12, 49e) : dispositif irp, entrée 2022 (7047) date_effet 2022-05-12 (publication) ; salaire
+      minimum 2023 (Decreto 9584, G 2 680 373) au tableau (salaire-minimum.csv) et au modèle (0.5.3).
 - [x] (45e session, suite) DÉCISIONS TRANCHÉES par l'utilisateur (« je suis tes recos ») : 1 Tekoporã A (en place) ;
       2 Ernesto A (envoi groupé quand l'accès au lab sera ouvert ; l'envoi reste à faire avec son accord) ; 3 licence A
       (LICENSE AGPL + LICENSE-content.txt CC BY-SA 4.0 ajoutés, README ; le pied de page portait déjà CC BY-SA 4.0) ;
@@ -805,9 +804,27 @@
       MANIFEST) ; recommandé : oui (fichiers INE d'origine, en amont du tableur transmis) ; non si l'on attend les REG02
       entiers pour verser un lot complet. RESTE : REG02 entiers + INGREFAM 2023-2025 (ine.gov.py, autre réseau, Ernesto :
       demander les .SAV d'origine) ; EIGCV fichier Agregado (CDX register/eig muet le 26-12).
+      (49e, suite : priorités de l'auteur du 26-12, transversal et nettoyage d'abord)
+      - Modèle : test_years du socle adopté (openfisca-paraguay#16 fusionnée, 0.5.4 ; années 2022-2026). DETTE (KNOWN_GAPS) :
+        séries qui commencent après 2022 — hambre_cero valor_diario (2025), ips tasa_empleador_general (2024 ; 14 % depuis
+        1992, historique du 2,5 % à documenter), pension_alimentaria edad_minima (2024-10-28 ; 65 ans déjà sous Ley 6381/2020),
+        Tekoporã (2024-2025). À combler par le modeliste, sources à l'appui.
+      - openfisca-paraguay-data : travail non commité migré sur Data-Manager 7.8 + Policy 7.2 (migrate-imports, 7 imports),
+        PR BROUILLON openfisca/openfisca-paraguay-data#1 (Python >= 3.11 ; ruff ~100 erreurs de style héritées ; pas de tests ;
+        EPHC_survey_analysis.md laissé hors git).
+      - Catalogue du dépôt de sources : 122 fichiers → 18 provenance.csv (ppg-catalog from-sha256sums), check propre :
+        URL trouvée (registre, PROVENANCE.md) pour la plupart ; 14 « transmis » (Ernesto) ; 10 « registre » ; 17
+        « PROVENANCE.md » (sans URL) ; 6 « provenance inconnue » (mef : NT_001/NT_002 pobreza, WB_POVEQ_PRY,
+        comparacion-ley125-ley2421 ; ine/pobreza : 2 xlsx). DÉCISION 13 (accord, data-guard) : supprimer les 18 SHA256SUMS
+        de corpus/ (conditions de la règle Q83 remplies : conversion faite, check propre, core#195 fusionnée) ; recommandé : oui.
+        Registre : entrée Microdatos INE complétée (ephc-anual, sources PR #13).
+      - Contrôles (consignes-controles) : verify-all OK ; 12 avertissements « references.json vide » = faux positifs (les volumes
+        citent ../references.json, partagé) → signalé à core ; backlog : un renvoi « l. N » ouvert corrigé (item déjà fait) ;
+        aucune date future ; branches fusionnées supprimées (guide 33 locales + distantes, sources 10, modèle 3) ; SHA256SUMS
+        de ~/data/paraguay OK. Non faits : liens HTTP (réseau), recoupements chiffrés, relecture des statuts « annonce » (2).
       Contact Ernesto (suivi tenu par la session relations, carnet hors git) : brouillon de relance avec questions de
-      données transmis à relations le 26-12. DÉCISION 12 : moment de l'envoi (A maintenant ; B début janvier ; C le 09-01
-      prévu) ; recommandé : B.
+      données transmis à relations le 26-12 ; ENVOYÉ le 26-12 à 7 h 21 (relance unique) ; réponse attendue jusqu'au
+      23-01, relations la transmettra.
 - [ ] (48e session) Réseau : dnit.gov.py, contraloria.gov.py, mtess.gov.py toujours 000 ; Wayback CDX renvoie la page
       d'erreur « Internet Archive » (mtess, dnit, contraloria). Restes inchangés (xlsx DNIT IRP 2023-2025, audit CGR 2021,
       Res. MTESS 196/2022).
