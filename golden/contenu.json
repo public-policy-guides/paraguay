@@ -489,11 +489,11 @@
    ]
   },
   "en/retraites/_glossaire.html": {
-   "empreinte": "147938cdbcc3df57a70db6b0809d9b498cfbe614",
+   "empreinte": "618acaeb7683908754a8b5e900f42f4316e0ca1b",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "b9fe541c935e4e18d55f2d1de7c70486d5764927",
+   "empreinte_titres": "6c14dedd33c703396bc078ef5c4747cbddec32b7",
    "figures": 0,
-   "mots_prose": 2129,
+   "mots_prose": 2164,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -514,7 +514,7 @@
     "Pension aligned on active pay (military and police)",
     "Pension amount (haber jubilatorio)",
     "Proportional retirement pension",
-    "Reference wage (base reguladora)",
+    "Reference wage",
     "Replacement rate",
     "Revaluation of pensions (Caja Fiscal)",
     "Social Insurance Institute (IPS) (IPS)",
@@ -1048,11 +1048,11 @@
    ]
   },
   "es/retraites/_glossaire.html": {
-   "empreinte": "cded23b2422fb41d7ed6a7310d20494f28a928fe",
+   "empreinte": "8c922d7a67908b5449c415905eb73db3a72e297c",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "d1b1cc2b96a8d3f883fb339c5d69ef286d342fb7",
+   "empreinte_titres": "4c984a891232fe0f28dcb41c514dc71114627a91",
    "figures": 0,
-   "mots_prose": 2168,
+   "mots_prose": 2212,
    "n_cellules": 0,
    "titres": [
     "Tabla de contenidos",
@@ -1060,7 +1060,6 @@
     "Actualización anual de las prestaciones previsionales",
     "Aguinaldo",
     "Aporte del Estado en carácter de contribución patronal",
-    "Base reguladora (promedio de las remuneraciones declaradas)",
     "Caja Fiscal",
     "Déficit actuarial",
     "Derecho adquirido y mera expectativa",
@@ -1076,10 +1075,11 @@
     "Jubilación por invalidez",
     "Jubilación proporcional",
     "Pensión de sobrevivientes",
+    "Porcentaje del promedio de salarios",
+    "Promedio de los salarios declarados y registrados",
     "Remuneración imponible",
     "Salario mínimo legal (SML)",
-    "Sectores deficitarios y superavitarios",
-    "Tasa de sustitución"
+    "Sectores deficitarios y superavitarios"
    ]
   },
   "es/retraites/_ips.html": {
