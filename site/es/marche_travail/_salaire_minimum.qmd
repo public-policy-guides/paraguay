@@ -92,9 +92,11 @@ La ley exige que $r_t$ se fije sobre la base de la variación interanual del ín
 
 Fuente: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*, 16 de diciembre de 2026, cuadro 11 (montos) y cuadro 15 (índice de precios al consumidor, Área Metropolitana de Asunción, variación interanual en junio) [@bcp-anexo-estadistico-2026-12-16]. Nota de lectura: las tasas de reajuste se calculan aquí a partir de los montos del banco central (@tbl-sml-bcp); de 2016 a 2023 son iguales a las publicadas por el MTESS [@mtess_sml_evolucion_2023, p. 3], y en 2026 a la calculada a partir de los decretos. El MTESS fecha el reajuste de 2016 en noviembre, mes de la firma del decreto, y el banco central en diciembre, mes desde el cual el decreto lo hizo regir [@decreto6414_2016, art. 1]. Las tasas de inflación son las publicadas por el banco central.
 
-El mínimo diario, el *jornal mínimo*, se fija en el mismo decreto que el monto mensual: G. 117.077 desde el 1 de julio de 2026 [@decreto6225_2026, art. 2]. En todos los años del registro, el monto diario es igual al mensual dividido por 26, redondeado al guaraní: G. 3.044.000 / 26 = G. 117.077, y G. 2.899.048 / 26 = G. 111.502. La disposición del Código del Trabajo que establecería esta división no está identificada aquí; la razón es una observación aritmética sobre los montos, no una regla de derecho enunciada en este capítulo.
+El mínimo diario, el *jornal mínimo*, se fija en el mismo decreto que el monto mensual: G. 117.077 desde el 1 de julio de 2026 [@decreto6225_2026, art. 2]. En todos los años del registro, el monto diario es igual al mensual dividido por 26, redondeado al guaraní: G. 3.044.000 / 26 = G. 117.077, y G. 2.899.048 / 26 = G. 111.502. La división proviene del Código del Trabajo: su artículo 232 a), en la redacción dada por la Ley 496/1995, dispone que «en ningún caso la remuneración diaria del trabajo o jornal será inferior a la suma que resulte de dividir el salario mínimo mensual por veintiséis días» [@ley496_1995, art. 1 (art. 232 a)); @ley213_1993, art. 232 a)].
 
-<!-- RECHERCHE TRAV-SML-JORNAL-26 : article du Código del Trabajo fixant le jornal (division par 26) (voir docs/notes/recherches.md) -->
+<!-- RECHERCHE TRAV-SML-JORNAL-26 : CT art. 232 a) trouvé (lot V, copie relais V-secondaire) ; rédaction issue de la Ley 496/1995 art. 1 à relire (voir docs/notes/recherches.md) -->
+
+<!-- Ley 496/1995 art. 1 (art. 232 a) modifié) lu sur la fiche BACN archivée (Wayback 26-10-2022), 53e session. -->
 
 Dos rasgos completan el cuadro:
 
@@ -178,11 +180,11 @@ Desde 2019, las trabajadoras y los trabajadores domésticos tienen derecho al mi
 
 <!-- TODO (documentaliste) brochure MTESS 2026 (« 100 % del salario mínimo legal vigente ») : ouvrir le PDF et créer la clé avant de citer -->
 
-La ley de [2019](#r-dom-2019) es una ruptura propia, distinta de la reforma de 2016: cambia el nivel del piso para una población. La Ley 6338 fue promulgada el [1 de julio de 2019]{.insecable} [@ley6338_2019]. Lo que busca se dice solo en su título: «modifica el artículo 10 de la Ley N° 5407/15 «Del trabajo doméstico»». Antes de ella, las trabajadoras y los trabajadores domésticos tenían un salario mínimo propio, fijado por el artículo 10 de la Ley 5407, la ley general del trabajo doméstico promulgada el [12 de octubre de 2015]{.insecable} y publicada al día siguiente [@ley5407_2015]. En su redacción original, ese artículo disponía que «El salario mínimo legal para el trabajo doméstico no será inferior al 60% (sesenta por ciento) del salario mínimo legal para actividades diversas no especificadas establecido por el Poder Ejecutivo» [@ley5407_2015, art. 10]. Entre [2015](#r-dom-2015) y 2019, el piso de una trabajadora o un trabajador doméstico a tiempo completo era, por lo tanto, el 60 % del salario mínimo general; la ley de 2019 suprimió esa reducción.
+La ley de [2019](#r-dom-2019) es una ruptura propia, distinta de la reforma de 2016: cambia el nivel del piso para una población. La Ley 6338 fue promulgada el [1 de julio de 2019]{.insecable} y publicada en la Gaceta Oficial n.° 123 del [2 de julio de 2019]{.insecable} [@ley6338_2019, p. 3]. Lo que busca se dice solo en su título: «modifica el artículo 10 de la Ley N° 5407/15 «Del trabajo doméstico»». Antes de ella, las trabajadoras y los trabajadores domésticos tenían un salario mínimo propio, fijado por el artículo 10 de la Ley 5407, la ley general del trabajo doméstico promulgada el [12 de octubre de 2015]{.insecable} y publicada al día siguiente [@ley5407_2015]. En su redacción original, ese artículo disponía que «El salario mínimo legal para el trabajo doméstico no será inferior al 60% (sesenta por ciento) del salario mínimo legal para actividades diversas no especificadas establecido por el Poder Ejecutivo» [@ley5407_2015, art. 10]. Entre [2015](#r-dom-2015) y 2019, el piso de una trabajadora o un trabajador doméstico a tiempo completo era, por lo tanto, el 60 % del salario mínimo general; la ley de 2019 suprimió esa reducción.
 
 <!-- Art. 10 d'origine lu sur la BACN (juriste, 2026-12-18 ; docs/notes/marche_travail-note.md, addendum) ; divergence avec le chapitre IPS levée (IPS corrigé). Fiche TRAV-SML-LEY5407-ART10 close. -->
 
-<!-- TODO (documentaliste) date de publication de la Ley 6338/2019 : 07-07-2019 (BACN) ou Gaceta n° 123 du 02-07-2019 (CSJ) -->
+<!-- Publication de la Ley 6338/2019 tranchée : Gaceta n° 123 du 02-07-2019, p. 3 (lot V) ; le 07-07-2019 de la BACN est erroné -->
 
 **Pocas trabajadoras y trabajadores domésticos perciben el piso.** En 2023, 206.180 asalariados trabajaban en el servicio doméstico; el 6,2 % de ellos (12.881) declaraba una remuneración cercana al salario mínimo, muy por debajo del 21,8 % del sector privado (@tbl-sml-couverture) [@mtess_reporte_tecnico_2_2024, p. 6]. Cuántos ganaban menos no está establecido a partir del informe del ministerio tal como se ha leído aquí.
 
@@ -232,9 +234,9 @@ Nota: monto de referencia para actividades diversas no especificadas: G. 2.798.3
 
 <!-- Annexes des Res. MTESS 507/2024, 677/2025 (copie ARP) et 670/2026 (mtess.gov.py par r.jina.ai) relevées le 2026-12-26 (sélection : data/series/sml-diferenciados.csv ; copies 2025-2026 versées au corpus le 2026-12-26). motif du minimum ganadero à 70 % : Res. MTESS 240/2022 et 948/2022 (Impuestos Py, copies Wayback versées au corpus) ; Res. 127/2022 lue (Impuestos Py, Wayback 15-05-2026, copie en attente de versement) ; Res. 196/2022 non lue (fiche TRAV-SML-GANADERO-196, docs/notes/res-mtess-127-2022-note.md) -->
 
-Según el MTESS, la competencia del ministerio en la política salarial del sector privado descansa en el artículo 40, numeral 15, de la Ley 5115/2013, modificada por la Ley 6320/2019 [@mtess_reporte_tecnico_2_2024, p. 2].
+La competencia del ministerio en la política salarial del sector privado descansa en el artículo 4, numeral 15, de la Ley 5115/2013, en la redacción dada por el artículo 1 de la Ley 6320/2019, publicada en la Gaceta Oficial n.° 116 del [21 de junio de 2019]{.insecable}: corresponde al ministerio «Intervenir en la elaboración y ejecución de las normas que orientan la política salarial del sector privado» [@ley6320_2019, art. 1; @mtess_reporte_tecnico_2_2024, p. 2].
 
-<!-- TODO (documentaliste) Ley 5115/2013 et Ley 6320/2019, art. 40 n° 15 (édition officielle) -->
+<!-- Ley 6320/2019 art. 1 (nouvel art. 4 n° 15 de la Ley 5115/2013) lu sur la Gaceta n° 116 du 21-06-2019, p. 7 (lot V, docs/notes/recherches-lot-v.md) ; le MTESS (RT n° 2) écrit « art. 40 » par coquille. -->
 
 ## El salario mínimo como unidad de otros dispositivos {#sec-sml-reference}
 

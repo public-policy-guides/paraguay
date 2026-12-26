@@ -64,7 +64,9 @@ etapes:
         cle: ley2932_2006
       - titre: Ley N° 3307 Que modifica el artículo 38 de la Ley N° 2421/04
         article: arts. 1 y 2
+        jo: Gaceta Oficial N° 210 del 01-11-2007
         cle: ley3307_2007
+        lecture: OCR de la Gaceta (p. 1, lot V) ; date de promulgation non imprimée (25-10-2007 selon la Ley 3712, 27-10-2007 selon la BACN)
       - titre: Ley N° 3712 Que modifica el artículo 38 de la Ley N° 2421/04
         article: arts. 1 y 2
         cle: ley3712_2009
@@ -139,10 +141,10 @@ etapes:
         cle: decreto9371_2012
         lecture: OCR de la Gaceta (pp. 29-31, 38); art. 63 releído en la imagen
       - titre: Decreto N° 6560/2016 modificatorio del Decreto N° 9371/2012
-        article: arts. 1 y 8
+        article: arts. 1-8 (arts. 2-5 agentes de retención del IRP; art. 7 deroga los arts. 19, 34 y 55 del Decreto 9371/2012)
         jo: Gaceta Oficial N° 250 del 27-12-2016
         cle: decreto6560_2016
-        lecture: OCR de la Gaceta (pp. 218-219, 242)
+        lecture: OCR de la Gaceta (pp. 218-219, 238-242 ; art. 7 relu sur recadrage, lot V)
 
   - periode: "2020"
     id: irp-2020
@@ -303,11 +305,11 @@ etapes:
           16 (día siguiente a su publicación).
     textes:
       - titre: Decreto N° 4661/2020 por el cual se reglamenta la retención del IRP sobre los premios en dinero provenientes de los juegos de azar y se modifican los artículos 16 y 50 del Anexo al Decreto N° 3184/2019
-        article: arts. 3, 9-11 (Asunción, 31-12-2020)
+        article: arts. 3-11 (Asunción, 31-12-2020)
         jo: Gaceta Oficial N° 9 del 13-01-2022
         cle: decreto4661_2020
         url: https://www.gacetaoficial.gov.py/index/detalle_publicacion/72847
-        lecture: OCR de la Gaceta (pp. 31, 34, 37-39, lote L); arts. 4-8 en relais impuestospy.com
+        lecture: OCR de la Gaceta (pp. 31, 34-39, lots L et V)
 
   - periode: "2022 (regulation)"
     nature: >

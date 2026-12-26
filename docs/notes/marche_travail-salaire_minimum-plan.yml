@@ -236,7 +236,6 @@ sections:
     regime: domestico
   todo:
   - '(documentaliste) texte d''origine de l''art. 10 de la Ley 5407/2015 (édition officielle) — divergence avec le chapitre IPS qui publie 60 %'
-  - '(documentaliste) date de publication de la Ley 6338/2019 : 07-07-2019 (BACN) ou Gaceta n° 123 du 02-07-2019 (CSJ)'
   - '(documentaliste) brochure MTESS 2026 (« 100 % del salario mínimo ») : ouvrir le PDF'
 - id: diferenciados
   type: secondaire
@@ -252,11 +251,11 @@ sections:
     minimum différencié et un escalafón (#g-escalafonado) ; la liste complète, en tableau replié,
     seulement quand une résolution MTESS aura été lue
   - >-
-    renvoi : la compétence du MTESS (Ley 5115/2013 modifiée par Ley 6320/2019, art. 40 n° 15) n'est
-    citée que par le RT n° 2 : l'attribuer, ou attendre la loi
+    renvoi : la compétence du MTESS (Ley 5115/2013 modifiée par Ley 6320/2019, art. 4 n° 15) est lue
+    sur la Gaceta n° 116 du 21-06-2019 (lot V) ; citer la loi dès que la clé ley6320_2019 existe
   todo:
   - '(documentaliste) Res. MTESS 507/2024, 677/2025, 670/2026 (texte complet ; tableau des minima différenciés)'
-  - '(documentaliste) Ley 5115/2013 et Ley 6320/2019, art. 40 n° 15 (édition officielle)'
+  - '(bibliographe) clé ley6320_2019 à créer (Gaceta n° 116, 21-06-2019, pp. 6-8 ; art. 1 = nouvel art. 4 n° 15 de la Ley 5115/2013, lu au lot V)'
 - id: reference
   type: autre
   titre: The minimum wage as a unit in other schemes

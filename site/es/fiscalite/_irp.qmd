@@ -143,7 +143,11 @@ enero de cada año [@decreto9371_2012, arts. 38 y 39]. Multiplicado por ese sala
 del banco central [@bcp-anexo-estadistico-2026-12-16, cuadro 11], el rango equivalía a unos
 G 199 millones en 2012, G 131 millones en 2016 y G 76 millones en 2019 (cálculo propio). El decreto
 modificatorio de 2016 reescribió 34 artículos del reglamento de 2012, pero ninguno de estos
-[@decreto6560_2016, arts. 1 y 8]. El registro de @sec-irp-reformes enumera los textos de 2012-2019.
+[@decreto6560_2016, arts. 1 y 8]. El mismo decreto contiene además disposiciones propias: designa
+agentes de retención del IRP —empresas unipersonales, sociedades, cooperativas, asociaciones y
+fundaciones, empresas públicas y Administración central— a partir de la fecha que fije la
+Administración Tributaria, y deroga los artículos 19, 34 y 55 del Decreto 9371/2012
+[@decreto6560_2016, arts. 2-5, 7]. El registro de @sec-irp-reformes enumera los textos de 2012-2019.
 
 <!-- TODO (rédacteur) rien de replié ici : les textes 2004-2019 sont au registre de la section des réformes (renvoi), un fait raconté une fois -->
 
@@ -339,7 +343,9 @@ de azar del 30 de junio de 2020 al 1 de enero de 2021 [@decreto3667_2020, art. 1
 Dos decretos han reescrito desde entonces artículos del Anexo del Decreto 3184/2019. El Decreto
 4661/2020 del [31 de diciembre de 2020]{.insecable} reglamenta la retención del IRP sobre los premios
 en dinero de los juegos de azar: fija una retención del 8 % sobre los premios [@decreto4661_2020,
-art. 3], convierte al operador en agente de retención por cada premio en dinero que «en forma
+art. 3], practicada al pagar o poner el premio a disposición del beneficiario, con comprobante a
+nombre de este para todo premio superior a G 5.000.000 e ingreso a la Administración Tributaria el
+siete del mes siguiente [@decreto4661_2020, arts. 4-7]; convierte al operador en agente de retención por cada premio en dinero que «en forma
 individual sea igual o superior a quinientos mil guaraníes (G. 500.000.-)» (nuevo artículo 50 del
 Anexo) y designa como agentes de retención a las administradoras de inmuebles y a las sociedades de
 mandato (nuevo artículo 16). Rige desde el 1 de enero de 2021, salvo el nuevo artículo 16, vigente
@@ -364,7 +370,7 @@ sancionadas en 2019. El registro a continuación enumera estos textos fecha por 
 
 <!-- TODO (documentaliste) exposé des motifs de la Ley 6380 (Mensaje n° 188) et sources de l'époque (presse, FMI) pour le contexte -->
 
-<!-- Lot L (Gaceta) : Decreto 4661/2020 (31-12-2020) = Gaceta n° 9 du 13-01-2022, pp. 31-39 ; Decreto 7047/2022 (10-05-2022) = Gaceta n° 91 du 12-05-2022, pp. 67-70, un seul article de fond (art. 1) qui réécrit les arts. 9, 31, 40 et 54 de l'Anexo ; art. 54 en vigueur = rédaction 2022 (vouchers, food cards ; déjà dans la rédaction 2019). 7047 sans clause de vigueur : date_effet du dispositif = publication (12-05-2022), signature relue sur l'image (10-05, lot N) ; 4661 arts. 4-8 non relus sur la Gaceta -->
+<!-- Lot L (Gaceta) : Decreto 4661/2020 (31-12-2020) = Gaceta n° 9 du 13-01-2022, pp. 31-39 ; Decreto 7047/2022 (10-05-2022) = Gaceta n° 91 du 12-05-2022, pp. 67-70, un seul article de fond (art. 1) qui réécrit les arts. 9, 31, 40 et 54 de l'Anexo ; art. 54 en vigueur = rédaction 2022 (vouchers, food cards ; déjà dans la rédaction 2019). 7047 sans clause de vigueur : date_effet du dispositif = publication (12-05-2022), signature relue sur l'image (10-05, lot N) ; 4661 arts. 4-8 relus sur la Gaceta, pp. 34-37 (lot V, docs/notes/recherches-lot-v.md) -->
 
 ## El IRP al 1 de enero de 2026 {#sec-irp-etat-du-droit}
 

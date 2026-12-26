@@ -1301,3 +1301,15 @@
 - [ ] Corpus (accord ~/data) : fac-similé DL 23/1954 (csj.gov.py), recueil PJ « legislación jubilación en el Poder Judicial ».
 
 - [x] 2026-12-26 — Nettoyage du backlog : 14 cases cochées (preuve en ligne), 23 resserrées ou scindées (reste seul gardé), 1 contradiction tranchée (Ley 3728/2009, glossaire macro : faits, retirés des « NV »/« Restent »), journaux 42e-51e et 30e-32e non réconciliés ligne à ligne ; synthèse en tête.
+
+## Lot V (53e session, 26-12 ; docs/notes/recherches-lot-v.md)
+
+- [x] Ley 6320/2019 : « art. 40 n° 15 » corrigé en « art. 4 n° 15 » (Gaceta n° 116, clé ley6320_2019) ; Ley 6338/2019 publiée à
+      la Gaceta n° 123 du 02-07-2019 (divergence BACN tranchée) ; Decreto 6560/2016 arts. 1-8 (arts. 2-5 agents de retenue IRP,
+      art. 7 abroge arts. 19, 34, 55 du 9371) ; Decreto 4661/2020 arts. 4-7 lus sur la Gaceta ; Ley 3307 : Gaceta n° 210 du
+      01-11-2007 ; jornal = SML/26 : CT art. 232 a) dans la rédaction de la Ley 496/1995 (BACN via Wayback, clé ley496_1995).
+      Rien à corriger : Ley 6380 art. 56 n° 8 ; Ley 7633 arts. 3-4. MICROPAR F2 déjà vérifié (micropar-verif-fiscal.md).
+- [ ] Reports : Ley 3307 promulgation 25 ou 27-10-2007 (indécidable sur le JO) ; modifications de la Ley 125/1991 en 1992-2004
+      (index Gaceta pauvre) ; début effectif des retenues du Decreto 6560 (R.G. 2016-2017) ; Ley 5115/2013 d'origine non lue.
+- [ ] Corpus (accord ~/data) : Gaceta n° 210 du 01-11-2007 (getDocumento/16416), n° 123 du 02-07-2019 (59690), n° 116 du
+      21-06-2019 (59653).

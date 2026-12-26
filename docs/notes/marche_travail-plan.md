@@ -101,7 +101,7 @@ art. 10 non lu dans cette note).
 | Decreto 6225/2026 art. 2 | ajustement | V |
 | Ley 5407/2015 | ligne signalée, régime `domestico` | en-tête V ; art. 10 NV |
 | Ley 6338/2019 | **rupture** régime `domestico` | V |
-| Ley 5115/2013 mod. Ley 6320/2019, art. 40 n° 15 | hors épine (compétence MTESS) | cité par le RT n° 2 seulement |
+| Ley 5115/2013 mod. Ley 6320/2019, art. 4 n° 15 | hors épine (compétence MTESS) | V (Gaceta n° 116, 21-06-2019, p. 7 ; lot V) |
 | Ley 7322/2024 ; Ley 4933/2013 ; Ley 7609/2025 art. 157 | hors sujet (domicile ailleurs ; renvois) | — |
 
 ## 5. Figures et tableaux (aucune série au cache)

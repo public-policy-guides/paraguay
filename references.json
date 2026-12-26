@@ -4182,5 +4182,45 @@
   "language": "es",
   "URL": "https://web.archive.org/web/20250612164507/https://www.bacn.gov.py/leyes-paraguayas/4403/ley-n-537-declara-obligatoria-la-inclu-",
   "note": "Sanción 12-09-1958, promulgación 19-09-1958 (ficha BACN, archivada en Wayback el 12-06-2025); vigencia 01-01-1959 (art. 11). La Ley 98/1992 la cita «del 20 de setiembre de 1958». Ver docs/notes/recherches-lot-t.md."
+ },
+ {
+  "id": "ley496_1995",
+  "type": "legislation",
+  "title": "Ley N° 496 que modifica, amplía y deroga artículos de la Ley 213/93, Código del Trabajo",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "496",
+  "issued": {
+   "date-parts": [
+    [
+     1995,
+     8,
+     22
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://web.archive.org/web/20221026131518/https://www.bacn.gov.py/leyes-paraguayas/2514/ley-n-496-modifica-amplia-y-deroga-articulos-de-la-ley-21393-codigo-del-trabajo",
+  "note": "Promulgación 22-08-1995 (ficha BACN, archivada en Wayback el 26-10-2022). Art. 1: nueva redacción, entre otros, de los arts. 232 inc. a), 254 y 257; no modifica los arts. 255-256. Ver docs/notes/recherches-lot-t.md y lot-v.md."
+ },
+ {
+  "id": "ley6320_2019",
+  "type": "legislation",
+  "title": "Ley N° 6320 que modifica y amplía el artículo 4° de la Ley N° 5115/13",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "6320",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     6,
+     19
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/59653",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "116",
+  "note": "Gaceta N° 116 del 21-06-2019, pp. 6-8 (OCR): art. 1, nuevo art. 4 (competencia del MTESS), numeral 15. Fecha del catálogo de la Gaceta: 19-06-2019. Ver docs/notes/recherches-lot-v.md."
  }
 ]
