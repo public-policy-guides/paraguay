@@ -453,34 +453,33 @@ entries:
       del salario mínimo (Ley 7446/2024, arts. 2 y 6; Ley 4426/2011, art. 1).
 
 - id: base-reguladora
-  statut: provisoire
+  statut: valide
   source_definition: {ref: ley7446_2024, locator: "arts. 2 a) y 6"}
   voir_aussi: [haber-jubilatorio, tasa-de-sustitucion]
-  # Non attesté au 26-12 : la Ley 7446/2024 (art. 2, lue par OCR sur la Gaceta 269) dit « promedio de los
-  # últimos 120 meses de salarios declarados y registrados, anteriores al último aporte » ; « base
-  # reguladora » n'y figure pas (terme d'usage du chapitre). Sources essayées : Ley 7446/2024 (Gaceta),
-  # texte du chapitre. Rester provisoire ; ne pas passer en valide sans texte officiel employant le terme.
+  # Décision de l'auteur du 26-12 (option C) : en = terme analytique du guide ; es = formule de la loi
+  # (Ley 7446/2024, art. 2, OCR Gaceta 269 : « promedio de los últimos 120 meses de salarios declarados y
+  # registrados, anteriores al último aporte ») ; « base reguladora » n'est attesté dans aucun texte officiel.
   en:
-    terme: Reference wage (base reguladora)
+    terme: Reference wage
     definition: >
       Average of the wages declared and recorded over the last N months before the last contribution,
       the 36 most recent months at face value and earlier months revalued on consumer prices; N rises
       from 36 to 120, one month for each month the law is in force (Ley 7446/2024, arts. 2 a and 6).
   es:
-    terme: Base reguladora (promedio de las remuneraciones declaradas)
+    terme: Promedio de los salarios declarados y registrados
     definition: >
-      Promedio de las remuneraciones declaradas y registradas en los últimos N meses anteriores a la
-      última cotización, los 36 meses más recientes a valor nominal y los anteriores actualizados según
-      el índice de precios al consumidor; N pasa de 36 a 120, a razón de un mes por cada mes de vigencia
-      de la ley (Ley 7446/2024, arts. 2 a) y 6).
+      Promedio de los salarios declarados y registrados en los últimos N meses anteriores al último
+      aporte, los 36 meses más recientes a valor nominal y los anteriores actualizados según el índice de
+      precios al consumidor; N pasa de 36 a 120, a razón de un mes por cada mes de vigencia de la ley
+      (Ley 7446/2024, arts. 2 a) y 6).
 
 - id: tasa-de-sustitucion
-  statut: provisoire
+  statut: valide
   source_definition: {ref: ley7446_2024, locator: "art. 2"}
   voir_aussi: [haber-jubilatorio, base-reguladora]
-  # Non attesté au 26-12 : la Ley 7446/2024 (art. 2, OCR Gaceta 269) dit « el 100 % / 80 % / 60 % del promedio
-  # … » et « este porcentaje aumentará a razón de 4 p.p. » ; « tasa de sustitución » n'y figure pas (terme
-  # analytique). Sources essayées : Ley 7446/2024. Rester provisoire.
+  # Décision de l'auteur du 26-12 (option C) : en = terme analytique ; es = terme de la loi, « porcentaje »
+  # (Ley 7446/2024, art. 2 : « el 100 % / 80 % / 60 % del promedio … », « este porcentaje aumentará … ») ;
+  # « tasa de sustitución » non attesté.
   en:
     terme: Replacement rate
     definition: >
@@ -488,11 +487,11 @@ entries:
       4 points a year from 55 to 59 for the early pension, 60 % for the proportional pension at 15 years
       of contributions (Ley 7446/2024, art. 2).
   es:
-    terme: Tasa de sustitución
+    terme: Porcentaje del promedio de salarios
     definition: >
-      Proporción del salario de referencia que representa la jubilación: 100 % en la ordinaria, 80 % más
-      4 puntos por año de los 55 a los 59 en la anticipada, 60 % en la proporcional con 15 años de aportes
-      (Ley 7446/2024, art. 2).
+      Porcentaje del promedio de los salarios declarados y registrados que representa la jubilación:
+      100 % en la ordinaria, 80 % más 4 puntos por año de los 55 a los 59 en la anticipada, 60 % en la
+      proporcional con 15 años de aportes (Ley 7446/2024, art. 2).
 
 - id: jubilacion-ordinaria
   statut: provisoire
