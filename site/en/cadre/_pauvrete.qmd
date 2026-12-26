@@ -61,7 +61,7 @@ Note: the price index covers the Área Metropolitana de Asunción only; it is ap
 
 <!-- TODO (rédacteur) : la pièce INE qui donne la source du fichier des lignes (« Cálculos en base al IPC… ») n'a pas de clé propre ; la citation renvoie au rapport ; clé du xlsx à créer si le bibliographe l'admet -->
 
-The results are published for the country as a whole, for urban and rural areas and for fifteen departments. They exclude the departments of Boquerón and Alto Paraguay, indigenous communities, collective dwellings and live-in domestic employees [@ine_pobreza_monetaria_2025, p. 3]. The EPHC sample counts 21,000 households over the year [@ine_pobreza_monetaria_2025, p. 31]. The method is agreed within an Interinstitutional Technical Poverty Committee (*Comité Técnico Interinstitucional de Pobreza*), which has existed “desde el 2009” [@ine_noticia_pobreza_2025].
+The results are published for the country as a whole, for urban and rural areas and for fifteen departments. They exclude the departments of Boquerón and Alto Paraguay, indigenous communities, collective dwellings and live-in domestic employees [@ine_pobreza_monetaria_2025, p. 3]. The EPHC sample counts 21,000 households over the year [@ine_pobreza_monetaria_2025, p. 31]. The method is agreed within an Interinstitutional Technical Poverty Committee (*[Comité Técnico Interinstitucional de Pobreza](#g-comite-tecnico-interinstitucional-de-pobreza)*), which has existed “desde el 2009” [@ine_noticia_pobreza_2025].
 
 ## Poverty from 2022 to 2025: the comparable series {#sec-pauvrete-niveau}
 

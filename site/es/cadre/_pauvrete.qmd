@@ -61,7 +61,7 @@ Nota: el índice de precios abarca solo el Área Metropolitana de Asunción; se 
 
 <!-- TODO (rédacteur) : la pièce INE qui donne la source du fichier des lignes (« Cálculos en base al IPC… ») n'a pas de clé propre ; la citation renvoie au rapport ; clé du xlsx à créer si le bibliographe l'admet -->
 
-Los resultados se publican para el total del país, para las áreas urbana y rural y para quince departamentos. Excluyen los departamentos de Boquerón y Alto Paraguay, las comunidades indígenas, las viviendas colectivas y el servicio doméstico sin retiro [@ine_pobreza_monetaria_2025, p. 3]. La muestra de la EPHC abarca 21.000 hogares en el año [@ine_pobreza_monetaria_2025, p. 31]. El método se acuerda en el seno de un *Comité Técnico Interinstitucional de Pobreza*, que existe «desde el 2009» [@ine_noticia_pobreza_2025].
+Los resultados se publican para el total del país, para las áreas urbana y rural y para quince departamentos. Excluyen los departamentos de Boquerón y Alto Paraguay, las comunidades indígenas, las viviendas colectivas y el servicio doméstico sin retiro [@ine_pobreza_monetaria_2025, p. 3]. La muestra de la EPHC abarca 21.000 hogares en el año [@ine_pobreza_monetaria_2025, p. 31]. El método se acuerda en el seno de un *[Comité Técnico Interinstitucional de Pobreza](#g-comite-tecnico-interinstitucional-de-pobreza)*, que existe «desde el 2009» [@ine_noticia_pobreza_2025].
 
 ## La pobreza de 2022 a 2025: la serie comparable {#sec-pauvrete-niveau}
 

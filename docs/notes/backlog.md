@@ -2,10 +2,10 @@
 
 ## Synthèse des points ouverts (réconciliée le 2026-12-26)
 
-- **(a) Décisions / relectures de l'auteur** : revue humaine des chapitres en puis es, ≈ 80 TODO (« Volume fiscalité », « Prestations », « Volumes cadre et marché du travail ») ; relectures es par un locuteur paraguayen (« Volume fiscalité », « Volumes cotisations… ») ; arbitrages « à trancher » (Caja Fiscal/Pensions, 2,5 %, 2029, date d'état ; « Volumes cotisations… ») ; titres et chapôs, objet de l'accueil (« Ouverture ») ; retrait des liens `~/projets/{jo,sources}-paraguay` (échéance 25-12 dépassée, « Matière première ») ; accord ~/data pour verser les fascicules et copies listés aux lots R-U et décisions 10-11 (« Lots R-U », « Volumes cadre… ») ; envoi/suivi Ernesto, erreurs du rapport 2026 (« MICROPAR ») ; message à Emmanuel pour le lab (« Lab Paraguay »).
-- **(b) Bloqués par le réseau / un organisme** : xlsx DNIT IRP 2023-2025, déclarations IRP, R.G. 69 (date), SILpy, Mensaje 188 (« Volume fiscalité », 41e-49e) ; INE (REG02 entiers, INGREFAM, xlsx « Factor Revision 2025 ») et microdonnées (« MICROPAR », 8e, 46e, 49e) ; MTESS/IPS (Anuario 2023-2025, informe actuarial, décrets SML 2014 ; « Volumes cotisations… », « Salaire minimum ») ; MDS (texte de la hausse Tekoporã 2023, barème 2022-2024) ; CSJ (recours contre la Ley 7633) ; BCP (Anexo aligné CNA 2025, ≈ mars-avril 2027) ; Gaceta 2024-2026 (Decreto 2519/2024, décrets de la Ley 7280/7633/7446) et Registro Oficial antérieur à l'index (38e, lots I-J, S-U).
+- **(a) Décisions / relectures de l'auteur** : revue humaine des chapitres en puis es, ≈ 80 TODO (« Volume fiscalité », « Prestations », « Volumes cadre et marché du travail ») ; relectures es par un locuteur paraguayen (« Volume fiscalité », « Volumes cotisations… ») ; arbitrages « à trancher » (Caja Fiscal/Pensions, 2,5 %, 2029, date d'état ; « Volumes cotisations… ») ; titres et chapôs, objet de l'accueil (« Ouverture ») ; retrait des liens `~/projets/{jo,sources}-paraguay` (échéance 25-12 dépassée, « Matière première ») ; ~~accord ~/data pour les copies des lots R-V~~ (donné et versé 26-12) ; décisions 10-11 (« Lots R-U », « Volumes cadre… ») ; envoi/suivi Ernesto, erreurs du rapport 2026 (« MICROPAR ») ; message à Emmanuel pour le lab (« Lab Paraguay »).
+- **(b) Bloqués par le réseau / un organisme** : xlsx DNIT IRP 2023-2025, déclarations IRP, R.G. 69 (date), SILpy, Mensaje 188 (« Volume fiscalité », 41e-49e) ; INE (REG02 entiers, INGREFAM, xlsx « Factor Revision 2025 ») et microdonnées (« MICROPAR », 8e, 46e, 49e) ; MTESS/IPS (Anuario 2023-2025, informe actuarial, décrets SML 2014 ; « Volumes cotisations… », « Salaire minimum ») ; MDS (texte de la hausse Tekoporã 2023, barème 2022-2024) ; CSJ (recours contre la Ley 7633) ; BCP (Anexo aligné CNA 2025, ≈ mars-avril 2027) ; Gaceta 2024-2026 (Decreto 2519/2024, décrets de la Ley 7280/7633/7446) et Registro Oficial antérieur à l'index (38e, lots I-J, S-U) ; Res. MTESS 127/2022 et 196/2022 (non lues), audit CGR de l'exercice 2021, informes de gestión SET 2005-2018 et BAGP 2025 (illisible), dictionnaire des E01 de l'EPHC et fichier Agregado de l'EIGCV (46e-49e), fichiers « Factor Revisión 2025 » de pauvreté par département/brecha/severidad (aucun dans l'index CDX, 32e), Ley 248/1971 (BACN injoignable ; 41e).
 - **(c) Socle / autres dépôts** : `ppg-structure` ne recopie pas `references.json` et ne se relance pas après ajout au manifeste ; contrôle « openfisca » dans les .qmd ; `figures_riches` ; `CeQueCherche.texte` non traduisible ; registre de traduction ; `bareme.tranches_markdown` en es ; filtre `regime` (« Volumes cadre… », « Salaire minimum », « Reports du socle ») ; modèle : agrégat `impuestos_directos` (décidé A), exonérations IRP-RGC, dons, IDU non-résidents (« Volume fiscalité ») ; app : Hambre Cero, réforme (« App »).
-- **(d) Faisables en autonomie (estimation)** : fiches TRAV-SML-JORNAL-26, Ley 5115/2013 mod. 6320/2019, date Ley 6338/2019 (≈ 1 h, BACN/Gaceta si joignables) ; pistes MICROPAR F2 arts. 48-51 sur BACN 9332 (≈ 30 min) ; Ley 7633 arts. 3-4 sur l'image Gaceta, 4661 arts. 4-8, 6560 arts. 2-7, art. 56 n° 8 sur Gaceta 186 (≈ 1 h 30) ; modifications de la Ley 125 1992-2004 et écart de date Ley 3307 (≈ 1 h) ; Ley 7264 au corpus (après accord) ; glossaire : Comité Técnico, lien Gini, termes es douteux (≈ 45 min) ; `ppg-check-backlog` hebdomadaire. Le reste dépend d'un accord, du réseau ou d'une source non encore localisée.
+- **(d) Faisables en autonomie (estimation)** : Ley 5115/2013 d'origine (non lue, lot V ; la Ley 6320/2019, la date de la Ley 6338/2019, TRAV-SML-JORNAL-26, 4661, 6560, art. 56 n° 8, Ley 7633 arts. 3-4 et MICROPAR F2 sont faits : lot V, vérifié 26-12) ; modifications de la Ley 125 1992-2004 (index Gaceta pauvre) ; début effectif des retenues du Decreto 6560 ; Fondo de Reserva IPS (Anuario 2025 p. 139), composition du 1,5 % (Ley 444/1967, DL 103/1956), estados financieros IPS 2020-2021 (43e) ; pièces INE de l'index CDX (Pobreza_dpto, gini_dpto, minima d'heures du questionnaire) et Tabla 10 de l'IFP 2025 (32e) ; écart de date de la Ley 3307 : indécidable sur le JO (lot V) ; Ley 7264 au corpus (après accord) ; glossaire : Comité Técnico, lien Gini, termes es douteux (≈ 45 min) ; `ppg-check-backlog` hebdomadaire. Le reste dépend d'un accord, du réseau ou d'une source non encore localisée.
 
 ## Ouverture du dépôt (ppg-init)
 
@@ -101,8 +101,8 @@
 
 - [x] Pièces récupérées (4 PDF, .eml, ZIP), texte et liens extraits, registre des sources mis à jour ;
       inventaire et pistes : `~/data/policy-guides-sources/paraguay/docs/notes/ernesto/micropar-2026-10-30.md` (source secondaire, rien de citable tel quel).
-- [ ] Pistes MICROPAR (resserré 26-12 ; faits : F1, F3, F4-F5, F9, F10, F11, voir `micropar-verif-fiscal.md`) : F2 (arts. 48-51 : seul l'art. 51
-      est reporté) reste à vérifier sur pièce.
+- [x] Pistes MICROPAR (resserré 26-12 ; faits : F1, F3, F4-F5, F9, F10, F11, voir `micropar-verif-fiscal.md`) : F2 (arts. 48-51 : seul l'art. 51
+      est reporté) — (vérifié 26-12 : F2 « confirmé » dans `~/data/policy-guides-sources/paraguay/docs/notes/ernesto/micropar-verif-fiscal.md` § F2, BACN 9332, 18-12 ; repris au lot V).
 - [x] F3 tranché : lecture A, la cotisation IPS du salarié est exclue de la renta bruta (art. 63 al. 2,
       vérifié sur BACN 9332 le 2026-12-18) ; seuil de 80 M testé après exclusion (certitude moyenne).
       Voir `docs/notes/arbitrage-irp-ips.md`. Le modèle est en cours de correction (branche
@@ -686,7 +686,7 @@
       DNIT/SET (injoignables le 2026-12-19) ou Gaceta ; seuils 2012-2017 en guaraníes = nombre × SML de janvier
       (sml-bcp.csv suffit peut-être : à calculer seulement si le décret officiel est lu) ; modifications de la Ley 125
       1992-2004 non revues ; écart de date de la Ley 3307 (25-10 dans la Ley 3712, 27-10 BACN).
-- [ ] (37e, lot J, reste ; Decretos 9371/2012 et 6560/2016 lus sur la Gaceta au lot L) modifications de la Ley 125 1992-2004 non revues ; écart de date de la Ley 3307 (25-10 dans la Ley 3712, 27-10 BACN).
+- [ ] (37e, lot J, reste ; Decretos 9371/2012 et 6560/2016 lus sur la Gaceta au lot L) modifications de la Ley 125 1992-2004 non revues ; écart de date de la Ley 3307 (25-10 dans la Ley 3712, 27-10 BACN) — resserré 26-12 : Ley 3307 publiée à la Gaceta n° 210 du 01-11-2007 et promulgation 25 ou 27-10 indécidable sur le JO (lot V).
 - [x] (38e session, 2026-12-26, chantier TXT-03 / jalon py-j8) Gaceta de nouveau joignable (HTTP 200 ; BACN 522,
       DNIT/SET/SILpy/portal.ips 000). Deux lots juriste (40 min chacun), copies au corpus `sources-paraguay/corpus/gaceta/`
       (14 PDF, hors git, registre dfaace4 ; PAS dans ~/data, où vont d'ordinaire les fascicules entiers).
@@ -771,7 +771,7 @@
       guide PR #36, #37. Non appariés faute de même concept : ips_aporte_patronal (14 % ; modèle 16,5 % avec l'adicional),
       Tekoporã (montants 2025 du modèle, autre structure), pu_monto_minimo_sml (part du SML ; modèle en guaraníes) ;
       les 30 autres paramètres n'ont pas de feuille dans le modèle.
-- [ ] (46e session) SOC-10, suite : modèle openfisca/openfisca-paraguay#14 (0.5.3, CI verte) à fusionner et publier
+- [x] (vérifié 26-12 : #14 fusionné, 0.5.3 publiée et guide #39 fusionné, 47e plus bas ; « 1860/50 » réglé en 48e ; reste Decreto 2519/2024 non lu, voir synthèse (b)) (46e session) SOC-10, suite : modèle openfisca/openfisca-paraguay#14 (0.5.3, CI verte) à fusionner et publier
       PAR ROADMAP ; puis fusionner le guide #39 (socle 79b87b5, lock 29/29, 29/29, 25/27). Restes text : « 1860/50 » ≠
       « 1860/1950 » (signalé à core) ; Decreto 2519/2024 non lu (volontairement absent du modèle). Outil core :
       `ppg-agreement --suggest --parameters ../../openfisca-paraguay/openfisca_paraguay/parameters` (30 sans candidat).
@@ -830,7 +830,7 @@
       catalog-caches-plan = faux positifs (sanity.series_stem attend py-bcp-cna-*.csv, cache.chemin écrit <id>.csv) → signalé à
       roadmap/core ; 8 renvois « l. N » du backlog reformulés ; avertissement data-guard.ts « differs from the reference »
       (core). RESTE (recherche, ralentie) : 13 étapes « annonce » et 8 « a_reconstituer » (caja-fiscal, ips-aportes, irp, iva,
-      pension_universal, salaire_minimum, tekopora) ; liens HTTP non contrôlés (réseau). Core remonté (#204 : faux
+      pension_universal, salaire_minimum, tekopora ; PÉRIMÉ 26-12 : lots R-V, « 4 étapes en attente » après le lot T (recompté 26-12 : caja-fiscal 1, tekopora 3)) ; liens HTTP non contrôlés (réseau). Core remonté (#204 : faux
       positifs levés, ppg-sanity propre hors 2 avertissements connus).
       openfisca-paraguay 0.5.5 (PR #17, PyPI) : paam_monto sourcé dès 2020-07-02 (65 ans, Ley 6381/2020 art. 1 et 9 ;
       25 % du SML, Decreto 3816/2020 art. 13, Ley 7322/2024 art. 3) ; paramètre `monto` (724 762 non sourcé) retiré ;
@@ -865,6 +865,7 @@
       sourcé ; (b) 18 000 G/plat (déclaration MDS, presse 02-11-2026) ; (c) dériver du budget/adjudications. RECOMMANDÉ :
       (a) tant que Ley 7264 et Decreto 1584 ne sont pas lus (Gaceta 66 et 80 : à ouvrir quand le réseau répond).
       Côté guide : chapitre IPS cohérent avec ce constat (§ cotisation additionnelle), rien à corriger.
+      (vérifié 26-12 : KNOWN_GAPS vide en 0.6.0 et décisions 14-16 appliquées/tranchées, voir 51e-52e [x] ci-dessous ; restent les décisions 10-11 et REG02/INGREFAM, synthèse (a)-(b).)
 - [x] (51e session, 26-12) DÉCISIONS 14 (Q97 a) et 15 (Q98 b) APPLIQUÉES : openfisca-paraguay 0.6.0 (PR #19, PyPI, main
       88c8da6). Tekoporã refondu (bono alimentario + par participant dans les maxima de la Res. MDS 433/2024 + handicap
       sévère ≤ 2, plafond 430 000 → 537 500, indigènes fixe ; 2020 CEPAL, 2023-09-01 +25 %), MENSUEL avec avertissement ;
@@ -928,7 +929,7 @@
       (~/data/policy-guides-sources/paraguay/corpus/{dnit,mtess,ips}, 18 fichiers, cp sans écrasement, garde désactivé le temps
       de la copie puis rétabli ; 17 sha256 contrôlés = registre) ; registre PR #8 → d49c9ba ; notes des références du guide
       mises à jour. ~/projets/attente-corpus-paraguay/ peut être supprimé (doublon).
-- [ ] (44e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) FAIT : Balances anuales de gestión pública
+- [x] (vérifié 26-12 : clés dnit-bagp-2022, mtess-res-240/948-2022, cgr-ips-auditoria-2022 dans references.json et dans les .qmd en + es ; RESTE reporté en synthèse (b) : IRP 2023-2025, déclarations IRP, Res. 127/196/2022, audit CGR 2021) (44e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) FAIT : Balances anuales de gestión pública
       (BAGP) DNIT 2014-2019, 2021, 2022, 2024 lus par r.jina.ai (2020 sans IRP ; 2025 : page vide, deux moteurs essayés) →
       _irp en + es : série IRP en un seul concept (efectiva + créditos fiscales, hors Aduanas) 2016-2022 : 141 268, 200 799,
       277 655, 304 154, 259 916, 352 412, 434 302 M (BAGP 2017, informe 2019, informe 2021, BAGP 2022 p. 15 ; années communes
@@ -948,7 +949,7 @@
       2022-2021 : 8 459 539 / 6 836 644 M) confirme le montant 2021 sans l'expliquer → phrase en + es dans _ips ; clé
       cgr-ips-auditoria-2022 ×3 ; registre PR #7 → d522b41. INDECIDABLE d'ici : audit CGR de l'exercice 2021 (comparatif 2020)
       — contraloria.gov.py injoignable (direct, r.jina.ai, web_fetch) ; transparence IPS t=12 : dictámenes 2013-2014 seulement.
-- [ ] (43e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) FAIT : annexe de la Res. MTESS 507/2024
+- [x] (vérifié 26-12 : sec-sml-diferenciados en + es avec Res. 507/2024, 677/2025, 670/2026 ; ips-1965 dans dispositifs/ips-aportes.yml ; clés ips-anuario-estadistico-2021/2022 et dnit-informe-gestion-set-2019/20/21 ; copies « EN ATTENTE » versées au corpus par la décision 44e ci-dessous ; RESTE reporté en synthèse (b)/(d)) (43e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) FAIT : annexe de la Res. MTESS 507/2024
       relevée (pp. 6-23, pdftotext) → sec-sml-diferenciados en + es : prose (la plupart des minima à +1,0 % du SML ; banque
       4 520 804 → 5 894 855 selon l'ancienneté ; sécurité privée 4 197 464 = 1,5 × SML pour 12 h, art. 205 b) ; ganaderos
       1 958 816 = 70 % du SML, motif NON ÉTABLI ; tarifs fluviaux et panaderías) + tableau replié tbl-sml-diferenciados
@@ -978,7 +979,7 @@
       par la Res. 677/2025 ; test_sml_diferenciados_2025_2026 ; tableau marqué .tableau-prose (coupe par poste) ; clés
       mtess-res-677-2025, mtess-res-670-2026 ×3 ; registre sources PR #4 → 2a1333a (copies EN ATTENTE de versement,
       ~/projets/attente-corpus-paraguay/mtess/). NB : l'annexe 2025 ne donne plus de jornal pour la plupart des postes.
-- [ ] (42e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) Lot P INTÉGRÉ. FAIT : registre des sources
+- [x] (vérifié 26-12 : étapes 1965/1973 faites en 43e, annexe de la Res. 507/2024, Res. 677/2025 et 670/2026 faites en 43e, 5.1.2 de 2016 absent des Anuarios 2018-2022 (43e) ; RESTE vrai : Ley 444/1967 et DL 103/1956, Fondo de Reserva, reportés en synthèse (d)) (42e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) Lot P INTÉGRÉ. FAIT : registre des sources
       (sources-paraguay 1714f56 : entrée IPS complétée + « MTESS — normativa », Res. 507/2024) ; guide PR #19 (_ips en + es) :
       compilation IPS → taux d'avant 1992 (charte 5/10/1,5, date 1950 ou 1965 non tranchée ; Ley 427/1973 : 6/12 + 2,5 % groupé
       dans l'art. 17 b) + État 1,5 ; avec Ley 430/1973 3/2 → 9/14), plancher de l'art. 20 (SML ; retenue ≤ 6 % du salaire,
@@ -1069,8 +1070,8 @@
       Ley 7633 arts. 3-4 à contrôler sur l'image ; résolution MEF (art. 9.2 Ley 7446) ; pistes DGJP/MEF, SILpy, éditions
       « bis » ; Res. MTESS 507/2024 ; 4661 arts. 4-8 ; 6560 arts. 2-7 ; art. 56 n° 8 Ley 6380 sur Gaceta 186 ;
       R.G. 69/2020 (DNIT).
-- [ ] (39e, reste ; Res. 507/2024 et R.G. 69 faites) Ley 7633 arts. 3-4 à contrôler sur l'image ; résolution MEF (art. 9.2 Ley 7446) ; pistes DGJP/MEF, SILpy ; 4661 arts. 4-8 ; 6560 arts. 2-7 ; art. 56 n° 8 Ley 6380 sur Gaceta 186.
-- [ ] (32e session, 2026-12-19 soir) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
+- [ ] (39e, reste ; Res. 507/2024 et R.G. 69 faites ; resserré 26-12 : lot V a lu 4661 arts. 4-7 et 6560 arts. 1-8 sur la Gaceta et n'a rien trouvé à corriger à la Ley 7633 arts. 3-4 ni à l'art. 56 n° 8 de la Ley 6380) résolution MEF (art. 9.2 Ley 7446) ; pistes DGJP/MEF, SILpy.
+- [ ] (32e session, 2026-12-19 soir ; non revérifié 26-12 : écart des pondérations, pièces INE de l'index CDX, minima d'heures, Tabla 10 de l'IFP 2025 — reportés en synthèse (b)/(d)) Fait et poussé (guide c6b9b10.. 15de7b6 ; sources c6b9b10) :
       Caja Fiscal : déficits 2021-2025 forces 822 / Magisterio 597 / net 1 122 (IFP 2025 Tabla 33, p. 67) ; écart avec la
       présentation MEF (801/579/1 380 ≠ sommes de son propre tableau) dit ; cargos vacantes USD 84 M / 98 M (présentation
       p. 3, versée au corpus : corpus/mef/pres-caja-fiscal-2026-01.pdf). Emploi : définitions INE (bulletin T3 2026) au
@@ -1096,7 +1097,7 @@
       catégorie/âge 2012-2022, ocupados informales según pobreza 2017-2022, Pobreza 60 y más 2016-2020 ; (c) minima
       d'heures du questionnaire (1 h / 7 h agricole / 15 h aide familial) à vérifier sur une édition INE ;
       (d) Tabla 10 IFP 2025 (actifs « líquidos » des caisses, IPS 4 626 Mm PYG) non reprise (pas les réserves).
-- [ ] (31e session, 2026-12-19 soir) Fait et poussé : conversions de tableaux (cliquet 32 → 8) ; Caja Fiscal : projection
+- [ ] (31e session, 2026-12-19 soir ; non revérifié 26-12 : art. 157 des lois de budget 2016-2025, décrets du SML 2021-2024 sur la Gaceta ; la décision « prix de 2025 » est tranchée A le 26-12, 43e) Fait et poussé : conversions de tableaux (cliquet 32 → 8) ; Caja Fiscal : projection
       en population ouverte 2027-2031 (USD 796 M/an, fonds civil épuisé en 2027, réforme USD 306 M ; rapport actuariel
       pp. 7-8, 89, 115) et décompte en « aportes » (232 631, p. 22) vs BESS (222 688) dans _macro ; seuil IRP en SML
       2020-2026 (relevé BCP) dans _irp ; Ley 7609/2025 art. 157 (plancher 40 % du SML, retraités de l'Administración
@@ -1110,7 +1111,7 @@
       colonnes « prix de 2025 » des recettes IVA/IRP (gardées dans l'onglet Données des figures *-recaudacion-*).
       Options : (A) garder (choix des 22e/27e sessions, déflateur IPC documenté, valeurs dites calculées) ; (B) retirer.
       Recommandé : A tant que le contrôle ne bloque pas ; B si le socle en fait une erreur.
-- [ ] (30e session, 2026-12-19) Contrôle `tableaux` (cliquet `tableaux-bruts.lock.yml`) devenu bloquant avec le socle
+- [ ] (30e session, 2026-12-19 ; resserré 26-12 : cliquet `tableaux-bruts.lock.yml` = 8 au 26-12, restent `tbl-ipsa-fondos`/`ipsa-calcul-tableau-valeurs-2` (serie), `tbl-sml-serie` (parametre_date) et un barème IRP, à juger) Contrôle `tableaux` (cliquet `tableaux-bruts.lock.yml`) devenu bloquant avec le socle
       f65bcb3 (reclassement 099056e) : 8 dépassements. Traités sans relever le cliquet : `.tableau-prose` pour les
       tableaux de calcul (tbl-pauvrete-lignes-ipc, tbl-sml-ipc-juin, tbl-irp-seuil-reel, en + es) ; `.controle-source`
       pour le registre replié tbl-sml-bcp ; inégalités converties (figure + coupe 2025). Cliquet inchangé (32).
@@ -1137,7 +1138,7 @@
       (ancre `sec-pauvrete`). Suites :
   - [x] (vérifié 24e session : 4 clés présentes) Bibliographe : fusionner `docs/notes/references-a-fusionner-pauvrete.json` (4 clés : ine-noticia-desigualdad-2025,
         mef-dee-pobreza-2021, mef-dee-pobreza-2022, banque-mondiale-poverty-equity-brief-paraguay-2023).
-  - [ ] Terminologue (resserré 26-12) : entrées créées au glossaire (indice-de-gini, ephc, linea-de-pobreza, linea-de-pobreza-extrema, canasta-basica-de-alimentos, brecha-pobreza, ingreso-per-capita, almuerzo-escolar, eigcv) ; restent : lien Gini à poser dans le chapitre (non vérifié) ; Comité Técnico Interinstitucional de Pobreza (aucune entrée).
+  - [ ] Terminologue (resserré 26-12) : entrées créées au glossaire (indice-de-gini, ephc, linea-de-pobreza, linea-de-pobreza-extrema, canasta-basica-de-alimentos, brecha-pobreza, ingreso-per-capita, almuerzo-escolar, eigcv) ; lien Gini posé (vérifié 26-12 : `site/en|es/cadre/_pauvrete.qmd` l. 171 → #g-indice-de-gini) ; reste : Comité Técnico Interinstitucional de Pobreza (aucune entrée).
   - [x] (vérifié 24e session : inscrit en + es) Inscrire `_pauvrete.qmd` dans `structure-en.yml` (après `_macro.qmd`) ; version es.
   - [x] (vérifié 24e session : présent en + es) Poser `@sec-pauvrete` dans `_pension_universal.qmd` (section pauvreté) — fait par l'utilisateur.
   - [x] (15e session) Données : pauvreté totale et extrême 2022-2025, national/urbain/rural, versées dans
@@ -1251,7 +1252,7 @@
 - [x] (lot S, PR #58) Decreto 1675/2024, Decreto 1928/2009, Código del Trabajo arts. 255-256, Decreto 3667/2020 : voir ci-dessous.
 - [x] (lot T, PR #59) Leyes 344/1956, 537/1958, DL 17.071/1943, 1909, DL 1937-54 : voir « Lot T ».
 - [ ] DL 1860/1950 : édition officielle non identifiée (copie CEPAL seulement).
-- [ ] Corpus (accord ~/data) : Gaceta n° 124 du 03-07-2017 (getDocumento/43707), n° 195 du 13-10-2015 (29931),
+- [x] (versé 26-12, accord de l'auteur, ppg-capture → policy-guides-sources/paraguay/corpus/{gaceta,mef,bacn,csj,siteal,baselegal}, provenance.csv) Corpus (accord ~/data) : Gaceta n° 124 du 03-07-2017 (getDocumento/43707), n° 195 du 13-10-2015 (29931),
       n° 153 du 14-08-2018 (55948, 307 p.) ; PDF DNIT de la RG 69/2020.
 - [ ] Outil : `reperes-py-gaceta catalogue --tipo decreto --anho 2017` → HTTP 500 (`buscarContenidos` fonctionne).
 
@@ -1268,7 +1269,7 @@
       article de dérogation et jour de signature à relire sur l'image (pp. 13-14) ; CT 1993 : Gaceta d'octobre 1993 et
       Ley 496/1995 (modification éventuelle des arts. 255-256) ; Decretos 3107/2019 et 3181/2019 non rouverts ; n° du
       Decreto 3667 illisible sur le scan (identifié par intitulé et sommaire).
-- [ ] Corpus (accord ~/data, s'ajoute à la question du lot R) : Gaceta n° 109 du 10-06-2020 (getDocumento/63077) ; n° 92 du
+- [x] (versé 26-12, accord de l'auteur, ppg-capture → policy-guides-sources/paraguay/corpus/{gaceta,mef,bacn,csj,siteal,baselegal}, provenance.csv) Corpus (accord ~/data, s'ajoute à la question du lot R) : Gaceta n° 109 du 10-06-2020 (getDocumento/63077) ; n° 92 du
       13-05-2024 (getDocumento/88588, ZIP) ; SITEAL Decreto 1928/2009 ; BACN archivée Ley 213/1993 et Ley 3728/2009 (Wayback).
 
 ## Lot T — dernières étapes en attente (53e session, 26-12 ; docs/notes/recherches-lot-t.md ; PR #59)
@@ -1280,14 +1281,15 @@
       enseignants, 5,5 %, vigueur 01-01-1959) ; iva 1952-1956 (Ley 344/1956 art. 1). Ley 496/1995 : ne touche pas les arts.
       255-256 (réserve du lot S levée). Clés nouvelles ×3 : ley_organizacion_administrativa_1909, mef_compilacion_jubilaciones,
       dl17071_1943, ley537_1958. Étapes annonce/a_reconstituer : 9 → 4 (caja-fiscal 2026 recours ; tekopora ×3).
-- [ ] Restent : recours d'inconstitutionnalité contre la Ley 7633 (déposé le 26-05-2026, aucune décision trouvée ; csj.gov.py
-      injoignable) ; Tekoporã hausse de 25 % (annonce 30-08-2023, rétroactive à juillet) et montants MDS : aucun texte primaire
+- [ ] Restent : recours d'inconstitutionnalité contre la Ley 7633 (déposé le 26-05-2026, aucune décision trouvée ; 26-12 :
+      csj.gov.py joignable mais ni n° d'expediente ni décision publiés — presse ABC/Última Hora/El Observador seule, demande de
+      suspension des effets mentionnée ; indécidable jusqu'à décision publiée) ; Tekoporã hausse de 25 % (annonce 30-08-2023, rétroactive à juillet) et montants MDS : aucun texte primaire
       (Gaceta 2023 juillet-septembre à interroger ; mds.gov.py injoignable).
 - [ ] Reports : ~~DL 23/1954 11 mai ou 11 mars~~ (lot U : 11-03-1954, Registro Oficial via csj.gov.py) ; DL 6.436 (magisterio) non
       lu ; DL 17.071 art. 1 d'origine et DL 20.632/1947 (PDF informacionpublica.paraguay.gov.py/public/38726-…) ; Ley 537 :
       promulgation 19 ou 20-09-1958 ; DL 5/1952 (taux) et Ley 347/1956 non lus ; publication au Registro Oficial des textes
       1909-1958 ; Decreto 1675/2024 : article d'abrogation (Gaceta 92, pp. 13-14).
-- [ ] Corpus (accord ~/data) : PDF MEF (Ley 1/1909 ; compilation « Jubilaciones y Pensiones » ; Ley 2345/2003) ; BACN via
+- [x] (versé 26-12, accord de l'auteur, ppg-capture → policy-guides-sources/paraguay/corpus/{gaceta,mef,bacn,csj,siteal,baselegal}, provenance.csv) Corpus (accord ~/data) : PDF MEF (Ley 1/1909 ; compilation « Jubilaciones y Pensiones » ; Ley 2345/2003) ; BACN via
       Wayback (Ley 537/1958, 344/1956, 496/1995) ; Baselegal DL 17.071 ; presse ABC 26-05-2026 et 30-08-2023.
 - Nouvel accès : les PDF de mef.gov.py/sites/default/files/ sont joignables (textes du Congrès et de Hacienda).
 
@@ -1298,7 +1300,7 @@
 - [ ] Indécidables : Tekoporã Mbarete (aucun texte à la Gaceta 2023 ; aucune résolution citée par la presse) ; recours contre la
       Ley 7633 (aucune décision trouvée jusqu'au 19-12-2026 ; csj.gov.py désormais joignable : chercher l'expediente) ; DL 17.071
       art. 1 d'origine (informacionpublica injoignable, Wayback aussi).
-- [ ] Corpus (accord ~/data) : fac-similé DL 23/1954 (csj.gov.py), recueil PJ « legislación jubilación en el Poder Judicial ».
+- [x] (versé 26-12, accord de l'auteur, ppg-capture → policy-guides-sources/paraguay/corpus/{gaceta,mef,bacn,csj,siteal,baselegal}, provenance.csv) Corpus (accord ~/data) : fac-similé DL 23/1954 (csj.gov.py), recueil PJ « legislación jubilación en el Poder Judicial ».
 
 - [x] 2026-12-26 — Nettoyage du backlog : 14 cases cochées (preuve en ligne), 23 resserrées ou scindées (reste seul gardé), 1 contradiction tranchée (Ley 3728/2009, glossaire macro : faits, retirés des « NV »/« Restent »), journaux 42e-51e et 30e-32e non réconciliés ligne à ligne ; synthèse en tête.
 
@@ -1311,5 +1313,5 @@
       Rien à corriger : Ley 6380 art. 56 n° 8 ; Ley 7633 arts. 3-4. MICROPAR F2 déjà vérifié (micropar-verif-fiscal.md).
 - [ ] Reports : Ley 3307 promulgation 25 ou 27-10-2007 (indécidable sur le JO) ; modifications de la Ley 125/1991 en 1992-2004
       (index Gaceta pauvre) ; début effectif des retenues du Decreto 6560 (R.G. 2016-2017) ; Ley 5115/2013 d'origine non lue.
-- [ ] Corpus (accord ~/data) : Gaceta n° 210 du 01-11-2007 (getDocumento/16416), n° 123 du 02-07-2019 (59690), n° 116 du
+- [x] (versé 26-12, accord de l'auteur, ppg-capture → policy-guides-sources/paraguay/corpus/{gaceta,mef,bacn,csj,siteal,baselegal}, provenance.csv) Corpus (accord ~/data) : Gaceta n° 210 du 01-11-2007 (getDocumento/16416), n° 123 du 02-07-2019 (59690), n° 116 du
       21-06-2019 (59653).
