@@ -2,10 +2,10 @@
 Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
-- Decreto-Ley N° 17.071/1943 de creación del Instituto de Previsión Social, texto no leído (citado por la Ley 7446/2024, art. 1)
+- Decreto-Ley N° 17.071/1943 de creación del Instituto de Previsión Social, título y fecha (citado por la Ley 7446/2024, art. 1) [@dl17071_1943]
 - Decreto-Ley N° 1860/1950 que modifica el Decreto-Ley N° 17.071, arts. 17, 23-24, 59-62 [@decreto_ley1860_1950]
 - Ley N° 375/1956 que aprueba el Decreto-Ley N° 1860/1950, arts. 1-2 [@ley375_1956]
-- Ley N° 537/1958, texto no leído (citado por el título de la Ley 98/1992)
+- Ley N° 537/1958 que declara obligatoria la inclusión del seguro del Instituto de Previsión Social a todos los maestros y catedráticos del magisterio primario y normal de la República, arts. 1, 4 y 11 [@ley537_1958]
 - Ley N° 1085/1965 que modifica y amplía disposiciones del Decreto-Ley N° 1860 aprobado por Ley N° 375 del 26 de agosto de 1957, art. 17 del Decreto-Ley 1860/50 (compilación IPS, pp. 13-14, 52) [@ips-compilacion-leyes-2025]
 - Ley N° 427/1973 que modifica y amplía las Leyes N° 375 del 27 de agosto de 1956 y 1085 del 8 de septiembre de 1965, del Instituto de Previsión Social, art. 1 (nueva redacción del art. 17; compilación IPS, pp. 62-66) [@ips-compilacion-leyes-2025]
 - Ley N° 430 que establece el derecho al beneficio de jubilaciones y pensiones complementarias a cargo del Instituto de Previsión Social, arts. 4 a)-d), 14 [@ley430_1973]
