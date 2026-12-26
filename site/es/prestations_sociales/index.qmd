@@ -39,8 +39,8 @@ referencia: excluidos Boquerón, Alto Paraguay, comunidades indígenas, vivienda
 empleados domésticos que residen en el hogar [@ine_pobreza_monetaria_2025, pp. 15-17].
 
 El INE estima también el efecto de los principales programas sociales sobre la pobreza. Según su
-comunicado del 27 de marzo de 2026, las dos prestaciones de este volumen y el programa de
-alimentación escolar [Hambre Cero](#g-hambre-cero), en conjunto, evitaron que la pobreza monetaria
+comunicado del 27 de marzo de 2026, los tres programas de este volumen —las dos prestaciones
+monetarias y el programa de alimentación escolar [Hambre Cero](#g-hambre-cero)—, en conjunto, evitaron que la pobreza monetaria
 total llegara al 19,9 % en 2025, frente al 16,0 % observado, y que la pobreza extrema ascendiera al
 4,8 %, frente al 2,4 % observado [@ine_noticia_pobreza_2025]. El comunicado no expone el método del
 cálculo, y el efecto no puede repartirse entre los tres programas.
@@ -53,6 +53,7 @@ Cada capítulo presenta estas cifras con sus fuentes y el proyecto para 2027. En
 
 - @sec-pension-universal — La ley de 2024 que reemplazó la *pensión alimentaria* creada en 2009, las condiciones de ingreso y las exclusiones, el piso vinculado al salario mínimo y la incorporación gradual de beneficiarios de mayor a menor edad. El capítulo expone también el acceso anticipado otorgado a las personas con discapacidad severa y a las comunidades indígenas.
 - @sec-tekopora — El programa desde su inicio en 2005 hasta su ley de 2011, sus condiciones y la escala de la transferencia tal como las publica el MDS, y el monto único pagado a las familias indígenas.
+- @sec-hambre-cero — El programa de alimentación escolar financiado desde 2024 por un fondo afectado por ley (FONAE), sus destinatarios, el contenido y el precio tope de una ración, y la parte municipal de los mismos recursos de Itaipú.
 
 ::: {.callout-note title="Convenciones de lectura"}
 
@@ -73,4 +74,4 @@ Cada capítulo presenta estas cifras con sus fuentes y el proyecto para 2027. En
 
 {{< include _gen/overview-adjacent.md >}}
 
-<!-- TODO (architecte) : sujets annoncés comme chapitres futurs du volume, retirés des sujets limitrophes (r. 34 : on annonce ce que l'on présente) : Alimentación escolar (Hambre Cero); Tarifa social de electricidad (ANDE) — à rouvrir quand le chapitre existe -->
+<!-- TODO (architecte) : sujets annoncés comme chapitres futurs du volume, retirés des sujets limitrophes (r. 34 : on annonce ce que l'on présente) : Tarifa social de electricidad (ANDE) — à rouvrir quand le chapitre existe -->

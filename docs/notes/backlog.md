@@ -1350,3 +1350,34 @@
       compilation IPS 361 p. tronquée) et du DL 103/1956 ; modifications de la Ley 125/1991 1992-2004 (rien à la BACN ni Baselegal).
       Reports : Res. CONAE 054/2024 et Res. MDS 289/2025 (Wayback rend du HTML) ; « Diseño Hambre Cero » illisible ; prix
       adjugés par gouvernorat ; annexe budgétaire PGN 2026.
+
+## Chapitre « School meals: Hambre Cero » — rédaction (55e session, 26-12 ; Q125 a ; plan docs/notes/prestations-hambre-cero-plan.{md,yml})
+
+- [x] `dispositifs/hambre-cero.yml` (régimes general, municipios ; 18 prix plafonds Res. CONAE 053/2024 anexo 1, sans
+      `chemin`, aucun montant par élève) ; clés ×3 conae_res_001_2025, conae_res_022_2025, mds_hambre_cero_informaciones_2025 ;
+      manifestes en/es (chapitre, policy, founding hc-2024-ley) ; `_hambre_cero.qmd` en + es (plan es :
+      `docs/notes/prestations-hambre-cero-es-plan.yml`) ; index en/es (TODO architecte, puce du plan, « three programmes »).
+      Ligne 2024 de la Res. CONAE 054/2024 signalée au registre (intitulé seul) ; Res. MDS 289/2025 hors registre.
+- [ ] Revue humaine en puis es ; relecture es par un locuteur paraguayen.
+- [ ] Documentaliste : Ley 5210/2014 et Ley 6628/2020 (objet, articles) ; Ley 4758/2012 (FONACIDE : clé d'affectation de la
+      Nota Reversal N° 4 avant 2024 ; contradiction intitulé de la Ley 7264 « modifica arts. 3, 5 y 6 » / art. 14 « abroge
+      arts. 1-8 ») ; Decretos 2366/2014, 1820/2019, Ley 5404/2015 ; Decreto 1584 art. 22 à relire à l'image (cité d'après
+      l'OCR du lot X) ; Res. CONAE 053 pp. 5-6 ; Res. CONAE 054/2024 ; prix adjugés ; couverture de la media 2025-2026 ;
+      contexte de la Ley 7264 ; composition des 335 M rations (projet 2027) ; dotation/exécution FONAE 2024-2025.
+- [ ] Données : `py-mef-fonae-asignacion` (2026 loi, 2027 projet) + dépense totale de l'État, puis parts de la dépense et du
+      PIB (`py.bcp_cna_b1g`) ; matrícula MEC par niveau (population de référence de la couverture).
+- [ ] Terminologue : entrées CONAE, precio tope, ración, VCT (lot Y, proposées) ; aucune ancre posée au chapitre faute
+      d'entrée.
+- [ ] Socle : `ppg-volume-overview --manifest structure-es.yml` lancé avant `ppg-generate` n'a pas vu le nouveau dispositif
+      (overview es périmé jusqu'à une seconde passe) ; `CeQueCherche.texte` toujours non traduisible (ce_que_cherche saisi en
+      chaîne seule).
+- [ ] Corrections du modèle `openfisca-paraguay` (PR modéliste ; fiche plan § 10) — `hambre_cero_valor_mensual` et
+      `beneficios_sociales.escolar.hambre_cero.valor_diario` : (1) montant 18 000 G/jour sans texte officiel (presse, Última
+      Hora 02-11-2026) ; le droit ne fixe que des prix plafonds par ration (12 236-18 924 G almuerzo/cena, 2 300 G
+      desayuno/merienda, Res. CONAE 053/2024 anexo 1 ; +5 % max, Res. CONAE 001/2025) ; (2) population : âge 5-18 ans au lieu
+      de l'inscription en initial, EEB, media, public et privé subventionné (Decreto 1584 art. 4) — l'initial avant 5 ans est
+      exclu ; (3) jours : 20 jours × 12 mois (240/an, vacances comprises) au lieu des jours de classe (art. 5 ; 180 selon le
+      MDS) ; (4) date : 0 en 2024 malgré la loi du 05-04-2024 (art. 11) et le décret du 24-04-2024 ; (5) référence Ley
+      7264/2024 attachée à une valeur du 2022-01-01 ; (6) documentation : Decreto 1584 lu (aucun montant), Res. 053 fixe des
+      plafonds par ration. Recommandation : garder la valeur jusqu'à un texte, corriger jours et population dans une PR
+      distincte ; ajout éventuel des 18 prix plafonds à `data/arbre-modele.yml` = décision du modéliste.

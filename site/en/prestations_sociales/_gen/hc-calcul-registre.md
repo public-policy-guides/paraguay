@@ -1,0 +1,18 @@
+```{=comment}
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
+```
+
+::: {.chronologie-repliable titre="Recipients, school days, rations and ceiling prices: Decreto 1584/2024 and the CONAE resolutions, 2024-2025"}
+
+| Date | Text and article | Scope | What changes |
+|---|---|---|---|
+| 2014 (antecedent) | Ley N° 5210/2014, known through Ley 7264/2024, title and arts. 9 and 14 | — | School-feeding law amended and extended by Ley 7264/2024, which rewrites its art. 5 (the Ministry of Social Development as governing body) and its art. 9 (principles) and repeals its arts. 4 and 8. Its original content is not read here. |
+| 2024 | Ley N° 7264/2024 que crea el Fondo Nacional de Alimentación Escolar para la Universalización Equitativa de la Alimentación Escolar (Hambre Cero en Nuestras Escuelas y Sistema Educativo), arts. 1-4, 9, 11, 14 [@ley7264_2024] | break | school feeding governed by Ley 5210/2014, whose original content is not read here → a ring-fenced fund (FONAE) financed by the budget and 80 % of the Itaipú resources of Nota Reversal No. 4; a national council (CONAE) chaired by the MDS; the MDS as governing body |
+| 2024 (implementing decree) | Decreto N° 1584/2024 por el cual se reglamenta la Ley N° 7264/2024 (Hambre Cero en Nuestras Escuelas y Sistema Educativo), arts. 3-5, 15-16, 35 [@decreto1584_2024] | step of the 2024 break | Regulates Ley 7264/2024 and creates the school-feeding programme "Hambre Cero en Nuestras Escuelas", financed by the FONAE (art. 3). Recipients: pupils enrolled in early, basic and secondary education, in public or subsidised private schools (art. 4), on every day of the school year (art. 5). The CONAE approves the draft budget of the FONAE by 10 June each year (art. 15) and distributes its resources by two criteria: the incidence of poverty according to the INE, and the prioritisation of schools in the micro-planning of the Ministry of Education (art. 16). Repeals Decretos 2366/2014 and 1820/2019 (art. 35). Signed on 24 April 2024 and published on 25 April 2024; date of effect not read. |
+| 2024 (CONAE guidelines) | Resolución CONAE N.° 053/2024 por la cual se aprueban los lineamientos para los servicios de alimentación escolar (PAE-H0 V2), cuadros 1-2; anexo 1, tablas 1-2 [@conae_res_053_2024] | step of the 2024 break | Guidelines for school-feeding services under the programme (version 2): share of the total energy intake (VCT) by meal (lunch and dinner 25 %, breakfast and afternoon snack 20 %, cuadro 1), energy intake by level of education, within ±10 % (cuadro 2), and ceiling prices per ration by department for lunch or dinner (G 12,236 to G 18,924) and for breakfast or afternoon snack (G 2,300) (anexo 1). |
+| 2024 (CONAE 054/2024) | Resolución CONAE N.° 054/2024, title only | — | Resolution announced as extending Resolución CONAE 053/2024 ("se amplía la Res. 053"), known only by its title in the list of the programme's texts; its content and date are not read. |
+| 2025 | Resolución CONAE N.° 001/2025 por la cual se dispone del tope hasta el cinco por ciento (5 %) para el aumento de los precios a ser adjudicados, arts. 1-2 [@conae_res_001_2025] | adjustment | Caps at 5 % the increase of the prices awarded over the reference price approved by the CONAE: the departmental governments tendering for the 173 districts in 2025 may award at most 5 % above the reference price (art. 1); those that have already awarded adjust (art. 2). No new ceiling price is set. |
+
+Reading note: the “Scope” column classes each text as a break (new scheme, population, objective or funder), a step (roll-out of a named break) or an adjustment (a parameter changes).
+
+:::

@@ -1,0 +1,389 @@
+# Dispositif « Hambre Cero » (Paraguay, alimentation scolaire, prestation en nature) — étapes datées
+# et textes. Validé par socle.dispositif ; alimente le registre ET la base législative du chapitre
+# site/{en,es}/prestations_sociales/_hambre_cero.qmd.
+# Plan : docs/notes/prestations-hambre-cero-plan.yml et .md (§ 4 classement des textes, § 5 dispositif).
+# Matière : docs/notes/recherches-lot-x.md (1a-1c) et recherches-lot-y.md (points 1-2).
+# Régimes : general (FONAE, programme, ration, prix plafonds) ;
+#           municipios (part municipale de 20 % de la Nota Reversal N° 4, Ley 7264/2024 art. 13).
+#
+# AUCUN montant par élève : aucun texte officiel lu n'en fixe (lot Y, 2d). Les seuls paramètres
+# sont les prix plafonds par ration de la Res. CONAE 053/2024 (anexo 1, tablas 1-2), saisis
+# d'après le texte, SANS « chemin » (plan § 10 : la valeur journalière par élève de la
+# microsimulation vient de la presse et n'entre pas ici). Ce sont des plafonds, pas des prix
+# adjugés ni des coûts.
+# Textes connus par leur seul intitulé ou numéro (Ley 5210/2014, Ley 4758/2012, Ley 6628/2020,
+# Ley 5404/2015, Decretos 2366/2014 et 1820/2019, Res. CONAE 054/2024) : lignes signalées ou
+# mentions dans la « nature » des textes lus, sans paramètre. Res. MDS 289/2025 et Decretos 3899,
+# 4365, 5601, 6414 : hors registre jusqu'à lecture (plan § 4).
+
+langue_origine: en  # champs saisis en anglais ; es par traductions
+id: hambre-cero
+titre: Hambre Cero
+etapes:
+  - periode: "2012 (antecedent of the resource)"
+    nature: >
+      Ley 4758/2012 (FONACIDE), known here only through Ley 7264/2024: the title of the 2024 law
+      announces that it amends arts. 3, 5 and 6 of Ley 4758/2012, and its art. 14 repeals arts. 1-8
+      of the same law, the law that also allocates the Itaipú resources of Nota Reversal
+      No. 4 between the FONAE and the municipalities. The content of Ley 4758/2012 is not read here.
+    statut: a_reconstituer
+    regime: municipios
+    traductions:
+      es:
+        periode: "2012 (antecedente del recurso)"
+        nature: >
+          Ley 4758/2012 (FONACIDE), conocida aquí solo a través de la Ley 7264/2024: el título de
+          la ley de 2024 anuncia que modifica los arts. 3, 5 y 6 de la Ley 4758/2012, y su art. 14
+          deroga los arts. 1 a 8 de la misma ley, la ley que también distribuye los recursos de
+          Itaipú de la Nota Reversal N° 4 entre el FONAE y los municipios. El contenido de la
+          Ley 4758/2012 no se lee aquí.
+    textes:
+      - titre: Ley N° 4758/2012 (FONACIDE)
+        article: "known through Ley 7264/2024, title and art. 14"
+        traductions:
+          es:
+            article: "conocida por la Ley 7264/2024, título y art. 14"
+
+  - periode: "2014 (antecedent)"
+    nature: >
+      School-feeding law amended and extended by Ley 7264/2024, which rewrites its art. 5 (the
+      Ministry of Social Development as governing body) and its art. 9 (principles) and repeals its
+      arts. 4 and 8. Its original content is not read here.
+    statut: a_reconstituer
+    regime: general
+    traductions:
+      es:
+        periode: "2014 (antecedente)"
+        nature: >
+          Ley de alimentación escolar modificada y ampliada por la Ley 7264/2024, que reescribe su
+          art. 5 (el Ministerio de Desarrollo Social como órgano rector) y su art. 9 (principios) y
+          deroga sus arts. 4 y 8. Su contenido original no se lee aquí.
+    textes:
+      - titre: Ley N° 5210/2014
+        article: "known through Ley 7264/2024, title and arts. 9 and 14"
+        traductions:
+          es:
+            article: "conocida por la Ley 7264/2024, título y arts. 9 y 14"
+
+  - periode: "2024"
+    id: hc-2024-ley
+    nature: >
+      Creates the National School Feeding Fund (FONAE), a ring-fenced fiscal endowment reserved
+      for school feeding (art. 1), financed by budget appropriations, 80 % of the Itaipú resources
+      of Nota Reversal No. 4 approved by Ley 3923/2009, and donations; these resources may not be
+      reduced or reprogrammed, nor capped in the financial plan (art. 2). Creates the National
+      School Feeding Council (CONAE), chaired by the Ministry of Social Development (arts. 3-4).
+      Rewrites arts. 5 and 9 of Ley 5210/2014: the MDS becomes the governing body, with criteria of
+      targeting and prioritisation of pupils "de escasos recursos" (art. 9). In force from its
+      promulgation and publication (art. 11). Repeals arts. 1-8 of Ley 4758/2012, arts. 4 and 8 of
+      Ley 5210/2014 and Ley 5404/2015 (art. 14); also amends Ley 6628/2020.
+    date_effet: "2024-04-05"
+    portee: rupture
+    statut: verifie
+    regime: general
+    ce_que_cherche: "para la Universalización Equitativa de la Alimentación Escolar"
+    avant: >-
+      school feeding governed by Ley 5210/2014, whose original content is not read here
+    apres: >-
+      a ring-fenced fund (FONAE) financed by the budget and 80 % of the Itaipú resources of Nota
+      Reversal No. 4; a national council (CONAE) chaired by the MDS; the MDS as governing body
+    traductions:
+      es:
+        nature: >
+          Crea el Fondo Nacional de Alimentación Escolar (FONAE), «patrimonio de afectación fiscal
+          blindado» destinado exclusivamente a la alimentación escolar (art. 1), financiado por
+          asignaciones del Presupuesto General de la Nación, el 80 % de los recursos de Itaipú de
+          la Nota Reversal N° 4 aprobada por la Ley 3923/2009, y donaciones; estos recursos no
+          podrán ser disminuidos ni reprogramados, ni topados en el plan financiero (art. 2). Crea
+          el Consejo Nacional de Alimentación Escolar (CONAE), presidido por el Ministerio de
+          Desarrollo Social (arts. 3-4). Reescribe los arts. 5 y 9 de la Ley 5210/2014: el MDS
+          pasa a ser órgano rector, con criterios de focalización y priorización de la población
+          estudiantil «de escasos recursos» (art. 9). Rige desde su promulgación y publicación
+          (art. 11). Deroga los arts. 1 a 8 de la Ley 4758/2012, los arts. 4 y 8 de la
+          Ley 5210/2014 y la Ley 5404/2015 (art. 14); modifica además la Ley 6628/2020.
+        avant: >-
+          alimentación escolar regida por la Ley 5210/2014, cuyo contenido original no se lee aquí
+        apres: >-
+          un fondo afectado (FONAE) financiado por el presupuesto y el 80 % de los recursos de
+          Itaipú de la Nota Reversal N° 4; un consejo nacional (CONAE) presidido por el MDS; el MDS
+          como órgano rector
+    textes:
+      - titre: Ley N° 7264/2024 que crea el Fondo Nacional de Alimentación Escolar para la Universalización Equitativa de la Alimentación Escolar (Hambre Cero en Nuestras Escuelas y Sistema Educativo)
+        article: arts. 1-4, 9, 11, 14
+        jo: Gaceta Oficial N° 66 del 05-04-2024, pp. 2-10
+        cle: ley7264_2024
+        lecture: Gaceta scannée, OCR pp. 2-10 ; promulgation lue sur recadrage 300 dpi (lot X, 1a-1b)
+
+  - periode: "2024 (municipal share)"
+    id: hc-2024-municipios
+    nature: >
+      Allocates 20 % of the Itaipú resources of Nota Reversal No. 4 to the municipal governments
+      for the financing of public infrastructure, at least 70 % of which goes to educational
+      infrastructure (art. 13); the same law repeals arts. 1-8 of Ley 4758/2012 (art. 14).
+    date_effet: "2024-04-05"
+    portee: rupture
+    statut: verifie
+    regime: municipios
+    ce_que_cherche: "para el financiamiento de infraestructura pública"
+    avant: >-
+      Itaipú resources of Nota Reversal No. 4 governed in part by Ley 4758/2012 (FONACIDE), whose
+      content is not read here
+    apres: >-
+      20 % of these resources to the municipalities, for public infrastructure, at least 70 % of it
+      educational
+    traductions:
+      es:
+        periode: "2024 (parte municipal)"
+        nature: >
+          Destina el 20 % de los recursos de Itaipú de la Nota Reversal N° 4 a los Gobiernos
+          Municipales para el financiamiento de infraestructura pública, al menos el 70 % de ellos
+          para infraestructura educativa (art. 13); la misma ley deroga los arts. 1 a 8 de la
+          Ley 4758/2012 (art. 14).
+        avant: >-
+          recursos de Itaipú de la Nota Reversal N° 4 regidos en parte por la Ley 4758/2012
+          (FONACIDE), cuyo contenido no se lee aquí
+        apres: >-
+          el 20 % de esos recursos a los municipios, para infraestructura pública, al menos el
+          70 % de ella educativa
+    textes:
+      - titre: Ley N° 7264/2024
+        article: arts. 13-14
+        jo: Gaceta Oficial N° 66 del 05-04-2024
+        cle: ley7264_2024
+
+  - periode: "2024 (implementing decree)"
+    id: hc-2024-decreto
+    nature: >
+      Regulates Ley 7264/2024 and creates the school-feeding programme "Hambre Cero en Nuestras
+      Escuelas", financed by the FONAE (art. 3). Recipients: pupils enrolled in early, basic and
+      secondary education, in public or subsidised private schools (art. 4), on every day of the
+      school year (art. 5). The CONAE approves the draft budget of the FONAE by 10 June each year
+      (art. 15) and distributes its resources by two criteria: the incidence of poverty according
+      to the INE, and the prioritisation of schools in the micro-planning of the Ministry of
+      Education (art. 16). Repeals Decretos 2366/2014 and 1820/2019 (art. 35). Signed on
+      24 April 2024 and published on 25 April 2024; date of effect not read.
+    date_effet: "2024-04-24"
+    portee: etape
+    rupture_de: hc-2024-ley
+    statut: verifie
+    regime: general
+    traductions:
+      es:
+        periode: "2024 (decreto reglamentario)"
+        nature: >
+          Reglamenta la Ley 7264/2024 y crea el Programa de Alimentación Escolar «Hambre Cero en
+          Nuestras Escuelas», financiado por el FONAE (art. 3). Destinatarios: los estudiantes
+          matriculados en educación inicial, escolar básica y media, en instituciones del sector
+          público o privado subvencionado (art. 4), todos los días del año lectivo (art. 5). El
+          CONAE aprueba el anteproyecto de presupuesto del FONAE a más tardar el 10 de junio de
+          cada año (art. 15) y distribuye sus recursos según dos criterios: la incidencia de la
+          pobreza según el INE y la priorización de instituciones de la micro planificación del
+          MEC (art. 16). Deroga los Decretos 2366/2014 y 1820/2019 (art. 35). Firmado el 24 de
+          abril de 2024 y publicado el 25 de abril de 2024; fecha de vigencia no leída.
+    textes:
+      - titre: Decreto N° 1584/2024 por el cual se reglamenta la Ley N° 7264/2024 (Hambre Cero en Nuestras Escuelas y Sistema Educativo)
+        article: arts. 3-5, 15-16, 35
+        jo: Gaceta Oficial N° 80 del 25-04-2024, pp. 6-21
+        cle: decreto1584_2024
+        lecture: Gaceta scannée, OCR ; arts. 15-16 relus à l'image 300 dpi, p. 15 (lot Y, point 1)
+
+  - periode: "2024 (CONAE guidelines)"
+    id: hc-2024-conae053
+    nature: >
+      Guidelines for school-feeding services under the programme (version 2): share of the total
+      energy intake (VCT) by meal (lunch and dinner 25 %, breakfast and afternoon snack 20 %,
+      cuadro 1), energy intake by level of education, within ±10 % (cuadro 2), and ceiling prices
+      per ration by department for lunch or dinner (G 12,236 to G 18,924) and for breakfast or
+      afternoon snack (G 2,300) (anexo 1).
+    date_effet: "2024-10-23"
+    portee: etape
+    rupture_de: hc-2024-ley
+    statut: verifie
+    regime: general
+    traductions:
+      es:
+        periode: "2024 (lineamientos del CONAE)"
+        nature: >
+          Lineamientos para los servicios de alimentación escolar del programa (versión 2):
+          distribución del valor calórico total (VCT) por tiempo de comida (almuerzo y cena 25 %,
+          desayuno y merienda 20 %, cuadro 1), aporte energético por nivel educativo, con una
+          variación de ±10 % (cuadro 2), y precios topes por ración por departamento para
+          almuerzo o cena (G 12.236 a G 18.924) y para desayuno o merienda (G 2.300) (anexo 1).
+    textes:
+      - titre: Resolución CONAE N.° 053/2024 por la cual se aprueban los lineamientos para los servicios de alimentación escolar (PAE-H0 V2)
+        article: cuadros 1-2; anexo 1, tablas 1-2
+        cle: conae_res_053_2024
+        lecture: PDF scanné 48 p., OCR ; cuadro 1 lu à l'image (lot Y, 2b)
+
+  - periode: "2024 (CONAE 054/2024)"
+    nature: >
+      Resolution announced as extending Resolución CONAE 053/2024 ("se amplía la Res. 053"), known
+      only by its title in the list of the programme's texts; its content and date are not read.
+    statut: a_reconstituer
+    regime: general
+    free_period: true
+    traductions:
+      es:
+        nature: >
+          Resolución anunciada como ampliación de la Resolución CONAE 053/2024 («se amplía la
+          Res. 053»), conocida solo por su título en la lista de normativas del programa; su
+          contenido y su fecha no se leen.
+    textes:
+      - titre: Resolución CONAE N.° 054/2024
+        article: "title only"
+        traductions:
+          es:
+            article: "solo el título"
+
+  - periode: "2025"
+    id: hc-2025-conae001
+    nature: >
+      Caps at 5 % the increase of the prices awarded over the reference price approved by the
+      CONAE: the departmental governments tendering for the 173 districts in 2025 may award at
+      most 5 % above the reference price (art. 1); those that have already awarded adjust (art. 2).
+      No new ceiling price is set.
+    date_effet: "2025-01-29"
+    portee: ajustement
+    statut: verifie
+    regime: general
+    traductions:
+      es:
+        nature: >
+          Fija un tope de hasta el 5 % para el aumento de los precios a ser adjudicados con
+          relación al precio referencial aprobado por el CONAE: las gobernaciones que licitan para
+          los 173 distritos en 2025 solo pueden adjudicar hasta un 5 % por encima del precio
+          referencial (art. 1); las que ya adjudicaron se ajustan (art. 2). No fija nuevos precios
+          topes.
+    textes:
+      - titre: Resolución CONAE N.° 001/2025 por la cual se dispone del tope hasta el cinco por ciento (5 %) para el aumento de los precios a ser adjudicados
+        article: arts. 1-2
+        cle: conae_res_001_2025
+        lecture: 1 p. scannée, OCR (mots coupés) (lot Y, 2b)
+
+parametres:
+  - id: hc_tope_alto_paraguay
+    libelle: Ceiling price per lunch or dinner ration, Alto Paraguay
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 18924}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Alto Paraguay"}}
+  - id: hc_tope_alto_parana
+    libelle: Ceiling price per lunch or dinner ration, Alto Paraná
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 12468}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Alto Paraná"}}
+  - id: hc_tope_amambay
+    libelle: Ceiling price per lunch or dinner ration, Amambay
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 13169}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Amambay"}}
+  - id: hc_tope_boqueron
+    libelle: Ceiling price per lunch or dinner ration, Boquerón
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 15300}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Boquerón"}}
+  - id: hc_tope_caaguazu
+    libelle: Ceiling price per lunch or dinner ration, Caaguazú
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 12454}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Caaguazú"}}
+  - id: hc_tope_caazapa
+    libelle: Ceiling price per lunch or dinner ration, Caazapá
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 12437}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Caazapá"}}
+  - id: hc_tope_canindeyu
+    libelle: Ceiling price per lunch or dinner ration, Canindeyú
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 13169}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Canindeyú"}}
+  - id: hc_tope_central
+    libelle: Ceiling price per lunch or dinner ration, Central
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 12236}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Central"}}
+  - id: hc_tope_concepcion
+    libelle: Ceiling price per lunch or dinner ration, Concepción
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 13003}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Concepción"}}
+  - id: hc_tope_cordillera
+    libelle: Ceiling price per lunch or dinner ration, Cordillera
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 12400}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Cordillera"}}
+  - id: hc_tope_guaira
+    libelle: Ceiling price per lunch or dinner ration, Guairá
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 12423}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Guairá"}}
+  - id: hc_tope_itapua
+    libelle: Ceiling price per lunch or dinner ration, Itapúa
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 12657}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Itapúa"}}
+  - id: hc_tope_neembucu
+    libelle: Ceiling price per lunch or dinner ration, Ñeembucú
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 13600}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Ñeembucú"}}
+  - id: hc_tope_misiones
+    libelle: Ceiling price per lunch or dinner ration, Misiones
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 12414}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Misiones"}}
+  - id: hc_tope_paraguari
+    libelle: Ceiling price per lunch or dinner ration, Paraguarí
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 12420}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Paraguarí"}}
+  - id: hc_tope_presidente_hayes
+    libelle: Ceiling price per lunch or dinner ration, Presidente Hayes
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 14580}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, Presidente Hayes"}}
+  - id: hc_tope_san_pedro
+    libelle: Ceiling price per lunch or dinner ration, San Pedro
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 14450}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope por ración de almuerzo o cena, San Pedro"}}
+  - id: hc_tope_desayuno
+    libelle: Ceiling price per breakfast or afternoon-snack ration, all towns
+    regime: general
+    unite: guaraníes
+    valeurs: {"2024-10-23": 2300}
+    etapes: {"2024-10-23": "hc-2024-conae053"}
+    traductions: {es: {libelle: "Precio tope referencial por ración de desayuno o merienda, ciudades en general"}}

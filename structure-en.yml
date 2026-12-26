@@ -124,8 +124,9 @@ parties:
     - index.qmd
     - _pension_universal.qmd
     - _tekopora.qmd
-    policies: [pension_universal, tekopora]
-    founding: {pension_universal: pu-2024}
+    - _hambre_cero.qmd
+    policies: [pension_universal, tekopora, hambre-cero]
+    founding: {pension_universal: pu-2024, hambre-cero: hc-2024-ley}
     figure_families: [budget, national_accounts]
     adjacent_topics:
     - {topic: 'Contributory retirement pensions (IPS, Caja Fiscal)', volume: retraites}

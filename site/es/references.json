@@ -4326,5 +4326,63 @@
   "language": "es",
   "URL": "https://hambrecero.gobiernodelparaguay.gov.py/wp-content/uploads/2024/10/CONAE-053-24-SE-APRUEBAN-LOS-LINEAMIENTOS-PARA-LOS-SERVICIOS-DE-ALIMENTACION-ESCOLAR-EN-EL-MARCO-DEL-PROGRAMA-HAMBRE-CERO-EN-LAS-ESCUELAS.pdf",
   "note": "Cuadro 1: almuerzo 25 % del VCT. Anexo 1: precios topes por ración (almuerzo/cena 12.236 a 18.924 G según el departamento; desayuno/merienda 2.300 G). Copia en el corpus (mds/). Ver docs/notes/recherches-lot-y.md."
+ },
+ {
+  "id": "conae_res_001_2025",
+  "type": "legislation",
+  "title": "Resolución CONAE N.° 001/2025 por la cual se dispone del tope hasta el cinco por ciento (5 %) para el aumento de los precios a ser adjudicados con relación al precio referencial aprobado por el Consejo Nacional de Alimentación Escolar (CONAE)",
+  "authority": "Consejo Nacional de Alimentación Escolar (CONAE)",
+  "number": "001/2025",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     29
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://hambrecero.gobiernodelparaguay.gov.py/wp-content/uploads/2025/03/RESOLUCION-001-2025-POR-LA-CUAL-SE-DISPONE-DEL-TOPE-HASTA-EL-CINCO-POR-CIENTO-PARA-EL-AUMENTO-DE-LOS-PRECIOS-A-SER-ADJUDICADOS.pdf",
+  "note": "Art. 1: adjudicación hasta 5 % por encima del precio referencial aprobado por el CONAE (LPN de las gobernaciones, 173 distritos, 2025); art. 2: ajuste de lo ya adjudicado. 1 p. escaneada (OCR). Copia en el corpus (mds/). Ver docs/notes/recherches-lot-y.md."
+ },
+ {
+  "id": "conae_res_022_2025",
+  "type": "legislation",
+  "title": "Resolución CONAE N.° 022/2025 por la cual se establece el presupuesto para el año 2025 del Programa de Alimentación Escolar Hambre Cero en las Escuelas para ciento setenta y tres distritos y se solicita la ampliación presupuestaria del PGN 2025",
+  "authority": "Consejo Nacional de Alimentación Escolar (CONAE)",
+  "number": "022/2025",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     2,
+     20
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://hambrecero.gobiernodelparaguay.gov.py/wp-content/uploads/2025/03/RESOLUCION-022-2025-POR-CUAL-SE-ESTABLECE-EL-PGN-2025-CONAE-Y-SE-AMPLIA-VMPS-37-MEI-126.pdf",
+  "note": "Fernando de la Mora, 20-02-2025. Art. 1: presupuesto 2025 de 173 distritos, ₲ 1.529.100.249.050; art. 2: ampliación del PGN 2025, ₲ 387.180.231.879; anexo I por gobernación. Copia en el corpus (mds/). Ver docs/notes/recherches-lot-y.md."
+ },
+ {
+  "id": "mds_hambre_cero_informaciones_2025",
+  "type": "report",
+  "title": "Hambre Cero en las Escuelas — Informaciones generales",
+  "author": [
+   {
+    "literal": "Ministerio de Desarrollo Social"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://hambrecero.gobiernodelparaguay.gov.py/wp-content/uploads/2025/03/HAMBRE-CERO_INFORMACIONES-GENERALES.pdf",
+  "note": "Presentación de 10 p. 2025: matrícula 977.262; raciones 175.907.160; 7.038 instituciones; 180 días del calendario escolar. 2024: al menos 408.000 estudiantes, 2.627 instituciones, 90 distritos. Copia Wayback 20260115113753; copia en el corpus (mds/). Ver docs/notes/recherches-lot-y.md."
  }
 ]

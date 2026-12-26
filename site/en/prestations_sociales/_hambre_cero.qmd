@@ -1,0 +1,167 @@
+# School meals: Hambre Cero {#sec-hambre-cero}
+
+<!-- Squelette engendré par ppg-scaffold depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par ppg-generate. -->
+
+## Overview {#sec-hc-vue-ensemble}
+
+[Hambre Cero](#g-hambre-cero) ("Zero Hunger") is Paraguay's school-feeding programme. Unlike the two other benefits of this volume, it pays no money: it serves meals, one ration for each school day, to the pupils of public and subsidised private schools. Since 2024 it has rested on a fund reserved by law for school feeding, the National School Feeding Fund ([FONAE](#g-fonae)), created by Ley 7264/2024 as a "patrimonio de afectación fiscal blindado" [@ley7264_2024, art. 1]. The fund receives appropriations of the general budget and 80 % of the Itaipú resources of Nota Reversal No. 4 of 2009 [@ley7264_2024, art. 2]. A National School Feeding Council (CONAE), chaired by the Ministry of Social Development ([MDS](#g-mds)), governs it [@ley7264_2024, arts. 3-4]; its implementing decree creates the programme "Hambre Cero en Nuestras Escuelas" [@decreto1584_2024, art. 3] and opens it to all pupils enrolled in early, basic and secondary education [@decreto1584_2024, art. 4]. The departmental governments and the MDS run the programme, and the budget shares the fund between them [@mef_ifp_2025, p. 51]. No official text identified here fixes an amount per pupil: the law fixes the resources of the fund, the decree the recipients, and the council the content of a ration and the ceiling price at which it may be bought.
+
+<!-- RECHERCHE py-fiche-hambre-cero-montant-eleve : montant officiel par élève ou par ration (voir docs/notes/recherches-lot-y.md, « Recherches infructueuses ») -->
+
+{{< include _gen/hc-vue-ensemble-reformes.md >}}
+
+The table gives the two breaks made by the same law of [5 April 2024]{.insecable}: the fund for school feeding, and the share of the same Itaipú resources allocated to the municipalities (@sec-hc-municipios). Three texts have since deployed or adjusted the first: the implementing decree of [24 April 2024](#r-hc-2024-decreto), which creates the programme and defines its recipients; Resolución CONAE 053/2024 of [23 October 2024](#r-hc-2024-conae053), which sets the content of the rations and their ceiling prices; and Resolución CONAE 001/2025 of [29 January 2025](#r-hc-2025-conae001), which caps the prices awarded at 5 % above the reference price. The school-feeding law of 2014 that the 2024 law amends appears in the register as an antecedent (@sec-hc-mise-en-place).
+
+Four points summarise the programme on 1 January 2026.
+
+- **A ring-fenced resource.** The resources of the fund "no podrán ser disminuidos, reprogramados, ni se podrán establecer topes presupuestarios en su plan financiero" [@ley7264_2024, art. 2]. Part of them comes not from taxes but from the Itaipú resources of Nota Reversal No. 4, approved by Ley 3923/2009 [@ley7264_2024, art. 2].
+- **Close to a million pupils.** In 2025, the MDS reports 977,262 pupils and 175,907,160 rations, in 7,038 schools, over the 180 days of the school calendar [@mds_hambre_cero_informaciones_2025]. These are administrative figures from a presentation of the ministry (@sec-hc-chiffres-admin).
+- **An order of magnitude in the budget.** The general budget for 2026 allocates G 2,900 billion to the FONAE, 62 % through the departmental governments and 38 % through the MDS [@mef_ifp_2025, p. 51]. This is an appropriation, not executed expenditure (@sec-hc-chiffres-budget).
+- **Two words for the same public.** The law directs school feeding to the pupils "de escasos recursos" and asks the MDS to set criteria of "focalización y priorización" [@ley7264_2024, art. 9]; the decree names as recipients "los estudiantes matriculados" in the levels it lists [@decreto1584_2024, art. 4]. @sec-hc-calcul sets out both texts.
+
+The meal also enters the measurement of poverty. The National Institute of Statistics (INE) values the school lunch and counts it in the income of the households whose children receive it ([How the INE measures poverty](../cadre/_pauvrete.html#sec-pauvrete-mesure)), and it estimates the effect of Hambre Cero, Tekoporã and the universal pension, taken together, on poverty ([Social transfers and poverty](../cadre/_pauvrete.html#sec-pauvrete-transferts)).
+
+The chapter first traces the programme from the 2014 school-feeding law to the 2024 fund (@sec-hc-mise-en-place), then explains who is served, what a ration contains and how the money is shared (@sec-hc-calcul), presents the 2024 law and the texts that followed it (@sec-hc-reformes), states the programme on 1 January 2026 (@sec-hc-etat-du-droit), describes the municipal share of the Itaipú resources (@sec-hc-municipios), and closes on appropriations, pupils and rations (@sec-hc-chiffres).
+
+## Origins: from the 2014 school-feeding law to a ring-fenced fund, 2014-2024 {#sec-hc-mise-en-place}
+
+School feeding had a law before 2024. Ley 7264/2024 states in its title that it "modifica y amplía la Ley N° 5210/2014" [@ley7264_2024]: it rewrites its art. 5, which makes the MDS the governing body of school feeding, and its art. 9, which sets its principles [@ley7264_2024, art. 9], and it repeals its arts. 4 and 8 [@ley7264_2024, art. 14]. The original content of Ley 5210/2014 — the body it gave responsibility to, the pupils it covered, the way it was financed — is not identified here, so the rules that applied before 2024 are not described in this chapter. The implementing decree of 2024, for its part, repeals two earlier decrees, Decreto 2366/2014 and Decreto 1820/2019 [@decreto1584_2024, art. 35], whose object is known here only by their numbers. The 2024 law also amends Ley 6628/2020 and repeals Ley 5404/2015 [@ley7264_2024, art. 14].
+
+<!-- TODO (documentaliste) Ley 5210/2014 et Ley 6628/2020 — intitulés complets et objet (articles lus) ; sans eux, pas d'« avant » détaillé -->
+
+Before the 2024 law, the only figure of coverage available here is the one the MDS gives for the first year of the programme: in 2024, Hambre Cero reached "al menos 408.000 estudiantes, en 2.627 instituciones" in 90 districts [@mds_hambre_cero_informaciones_2025]. This figure covers a first phase of roll-out, not the whole country.
+
+The resource on which the 2024 fund rests is older than the programme. Nota Reversal No. 4 of [1 September 2009]{.insecable}, approved by Ley 3923/2009, concerns resources of Itaipú [@ley7264_2024, art. 2]. In the same law that creates the FONAE, the State amends arts. 3, 5 and 6 of Ley 4758/2012, known as FONACIDE, according to the title of the 2024 law [@ley7264_2024], and repeals arts. 1 to 8 of that law [@ley7264_2024, art. 14]. The 2024 law then divides the resources of the Nota Reversal: 80 % to the FONAE [@ley7264_2024, art. 2] and 20 % to the municipal governments [@ley7264_2024, art. 13]. How the FONACIDE allocated these resources before 2024, and what share went to school feeding, is not established by the texts identified here.
+
+<!-- TODO (documentaliste) Ley 4758/2012 (FONACIDE) — clé d'affectation de la Nota Reversal N° 4 avant 2024 et part de l'alimentation scolaire ; contradiction apparente à lever entre l'intitulé de la Ley 7264 (« modifica los artículos 3°, 5° y 6° de la Ley N° 4758/2012 ») et son art. 14 (abroge les arts. 1-8) -->
+
+What the 2024 law takes up and what it adds can be read in its own words. Its title announces a fund "para la Universalización Equitativa de la Alimentación Escolar" [@ley7264_2024]. It keeps the existing law, which it amends, and the MDS as governing body, which the rewritten art. 5 confirms [@ley7264_2024, art. 9]. It adds three things: a fund, the FONAE, "destinado exclusivamente al financiamiento de la Alimentación Escolar en Paraguay" [@ley7264_2024, art. 1]; a dedicated resource drawn from Itaipú, protected against reductions in the course of the year [@ley7264_2024, art. 2]; and a governing council, the CONAE, chaired by the MDS [@ley7264_2024, arts. 3-4]. The law took effect "desde el momento de su promulgación y publicación en la Gaceta Oficial" [@ley7264_2024, art. 11], both on 5 April 2024. The articles it repeals are listed in the register of @sec-hc-reformes.
+
+<!-- TODO (documentaliste) Decretos 2366/2014 et 1820/2019 et Ley 5404/2015 — objets (intitulés seuls connus par les abrogations) -->
+
+## Who is served, what is served, and how the money is shared {#sec-hc-calcul}
+
+Hambre Cero is a benefit in kind. It has no individual scale: no text identified here states what a pupil, or the family of a pupil, receives in guaraníes. What the law and its implementing texts fix is the public (who is served), the ration (what is served, and on which days) and the ceiling price of the ration (the most that the public buyer may pay for it). @tbl-hc-topes gives these ceiling prices.
+
+{{< include _gen/hc-calcul-tableau-valeurs.md >}}
+
+Note: ceiling prices per ration, in current guaraníes, set by Resolución CONAE 053/2024 of 23 October 2024. For each department, the first seventeen lines give the ceiling for a lunch or dinner ration, whether cooked in the school or delivered by a caterer; the last line gives the single ceiling for a breakfast or afternoon-snack ration. A ceiling price is the upper bound of the reference price used in public tenders, not the price actually paid: the prices awarded in each tender are not compiled here. In 2025 the prices awarded may exceed the reference price by at most 5 % (Resolución CONAE 001/2025, art. 1) [@conae_res_053_2024, anexo 1; @conae_res_001_2025, art. 1].
+
+The ration reaches a pupil through five steps, each set by a text.
+
+1. **Budget.** Each year, the CONAE approves the draft budget of the FONAE no later than 10 June [@decreto1584_2024, art. 15]. The resources of the fund cannot be reduced or reprogrammed once allocated [@ley7264_2024, art. 2].
+2. **Distribution.** On a proposal of the MDS, the CONAE authorises the distribution of the resources of the fund according to two criteria: "a) Incidencia de la pobreza según datos oficiales del INE. b) Priorización de instituciones educativas de la micro planificación de la oferta educativa elaborado por el MEC" [@decreto1584_2024, art. 16]. The decree states no amount per pupil and no formula combining the two criteria.
+3. **Enrolment.** The Ministry of Education and Sciences (MEC) transmits the enrolment of the coming school year (*matrícula*) [@decreto1584_2024, art. 22].
+4. **Purchase.** The departmental governments and the MDS buy the rations by public tender. The reference price may not exceed the ceiling price of the department set in annex 1 of Resolución CONAE 053/2024 [@conae_res_053_2024, anexo 1], and the price awarded may exceed the reference price by at most 5 % [@conae_res_001_2025, art. 1].
+5. **Service.** School feeding "deberá cubrir todos los días del año lectivo, desde el primer al último día de clases, definido por el calendario escolar" [@decreto1584_2024, art. 5].
+
+<!-- TODO (documentaliste) Decreto 1584 art. 22 (matrícula transmise par le MEC) — relire à l'image (citation de l'étape 3 d'après l'OCR du lot X) -->
+
+The public is described in two ways by two texts. The law, in the articles it rewrites in Ley 5210/2014, makes the MDS responsible for guaranteeing the right to food "de la población estudiantil de escasos recursos", asks it to identify the groups of pupils "con escasos recursos, y alta vulnerabilidad a la inseguridad alimentaria y nutricional, con el objeto de establecer criterios de focalización y priorización", and states as its first principle "Universalidad en la equidad: La alimentación escolar está dirigida a toda la población estudiantil con alta vulnerabilidad a la inseguridad alimentaria y nutricional" [@ley7264_2024, art. 9]. The decree defines the recipients by enrolment: "los estudiantes matriculados en los niveles de educación inicial, educación escolar básica y educación media, en instituciones educativas del sector público o privado subvencionado conforme a los criterios de distribución establecidos en el presente Decreto" [@decreto1584_2024, art. 4]. The first text targets pupils by their vulnerability; the second names all enrolled pupils of the levels and sectors it lists, and leaves targeting to the distribution criteria. In 2025, the MDS describes the coverage of the programme as "todas las instituciones del sector oficial del nivel inicial hasta el noveno grado" [@mds_hambre_cero_informaciones_2025].
+
+<!-- TODO (documentaliste) couverture de l'educación media en 2025-2026 (le décret l'inclut, la fiche MDS dit « hasta el noveno grado ») -->
+
+A ration is defined by the energy it brings. Resolución CONAE 053/2024 divides the total energy intake of the day (*valor calórico total*, VCT) between meals: breakfast 20 %, mid-morning snack 10 %, lunch 25 %, afternoon snack 20 % and dinner 25 %, a distribution it attributes to the World Health Organization (1985) [@conae_res_053_2024, cuadro 1]. It sets the energy intake by level of education and sex — from 1,200 kcal for girls and 1,300 kcal for boys aged 2 to 5, to 2,050 and 2,500 kcal in the third cycle of basic education and in secondary education — with "una variación de ±10 % sobre las calorías estipuladas" [@conae_res_053_2024, cuadro 2]. The rations are served in two ways, which the ceiling prices of annex 1 both cover: cooked in the school ("Cocinando en las Escuelas") or delivered by a caterer [@conae_res_053_2024, anexo 1].
+
+The ceiling prices of lunch or dinner range from G 12,236 per ration in the department of Central to G 18,924 in Alto Paraguay, with the highest ceilings in Alto Paraguay and Boquerón (G 15,300); breakfast and afternoon snack have a single ceiling of G 2,300 for all towns (@tbl-hc-topes) [@conae_res_053_2024, anexo 1]. These amounts are prices per ration, not amounts per pupil, and they are upper bounds, not the prices paid.
+
+::: {.callout-note title="What the texts do not fix: an amount per pupil"}
+
+No official text identified here fixes an amount of Hambre Cero per pupil, per day or per year. Ley 7264/2024 fixes the resources of the fund [@ley7264_2024, art. 2]; Decreto 1584/2024 fixes the recipients and the criteria of distribution [@decreto1584_2024, arts. 4 and 16]; Resolución CONAE 053/2024 fixes a ceiling price per ration [@conae_res_053_2024, anexo 1]. Multiplying a ceiling price by the number of school days would give a ceiling, not a cost, and would leave out the breakfast or snack that some pupils also receive; this chapter does not present such a product as an amount of the benefit.
+
+:::
+
+<!-- RECHERCHE py-fiche-hambre-cero-montant-eleve : montant officiel par élève ou par ration ; prix adjugés (voir docs/notes/recherches-lot-y.md, « Recherches infructueuses ») -->
+
+{{< include _gen/hc-calcul-registre.md >}}
+
+<!-- TODO (documentaliste) Res. CONAE 053/2024 pp. 5-6 — formule exacte du lien prix de référence / anexo 1 (OCR coupé) ; Res. CONAE 054/2024 (« se amplía la Res. 053 ») — PDF réel -->
+
+<!-- TODO (documentaliste) prix adjugés par gouvernorat (Res. CONAE 055-072/2024, 011-021/2025) ; « Diseño Hambre Cero » -->
+
+<!-- TODO (modéliste) écarts entre le droit et la valeur de microsimulation, hors chapitre : montant journalier de 18 000 G sans texte (la loi ne fixe que des prix plafonds par ration) ; public défini par l'âge (5-18 ans) au lieu de l'inscription (Decreto 1584, art. 4) ; 20 jours chaque mois, vacances comprises, au lieu des jours de classe (art. 5 ; 180 jours selon le MDS) ; valeur nulle en 2024 malgré la loi du 05-04-2024 et le décret du 24-04-2024 ; référence de la Ley 7264/2024 datée du 2022-01-01. Rien de cela ne s'écrit au chapitre ; voir la fiche, § 10 -->
+
+## The 2024 law and its first steps {#sec-hc-reformes}
+
+On [5 April 2024](#r-hc-2024-ley), the State turned school feeding into a programme financed by a dedicated fund. Ley 7264/2024 was passed by the Chamber of Deputies on 20 March 2024 and by the Senate on 4 April 2024, promulgated on 5 April 2024 and published the same day in the Gaceta Oficial n° 66 [@ley7264_2024].
+
+What the law seeks is stated in its title, a fund "para la Universalización Equitativa de la Alimentación Escolar" [@ley7264_2024], and in the first of the principles it writes into Ley 5210/2014, "Universalidad en la equidad" [@ley7264_2024, art. 9]. The context of its adoption — the debates in Congress, the explanatory memorandum, the situation of school feeding in 2023 — is not documented in this edition. Before the law, school feeding was governed by Ley 5210/2014, whose original content is not identified here (@sec-hc-mise-en-place). After it, school feeding has a fund of its own, a resource drawn from Itaipú, a council and a governing ministry.
+
+<!-- TODO (documentaliste) contexte de la Ley 7264 (exposé des motifs officiel, débats) — sans lui, « contexte non réuni » -->
+
+Three bodies or allocations are born together in the law:
+
+- **the FONAE**, the fund reserved for school feeding [@ley7264_2024, art. 1], fed by the budget, 80 % of the Itaipú resources of Nota Reversal No. 4 and donations [@ley7264_2024, art. 2];
+- **the CONAE**, the National School Feeding Council, chaired by the MDS [@ley7264_2024, arts. 3-4];
+- **the municipal share**, 20 % of the same Itaipú resources allocated to the municipal governments for public infrastructure [@ley7264_2024, art. 13] (@sec-hc-municipios).
+
+**Between April 2024 and January 2026**, three texts deploy or adjust the law. The implementing decree of [24 April 2024](#r-hc-2024-decreto), published on 25 April, creates the programme "Hambre Cero en Nuestras Escuelas", defines its recipients and its days of service, and sets the procedure of the budget and the criteria of distribution [@decreto1584_2024, arts. 3-5, 15-16]. Resolución CONAE 053/2024 of [23 October 2024](#r-hc-2024-conae053) approves the guidelines of the school-feeding services, with the energy content of the rations and their ceiling prices by department [@conae_res_053_2024]. Resolución CONAE 001/2025 of [29 January 2025](#r-hc-2025-conae001) caps at 5 % the excess of the prices awarded over the reference price, without changing the ceiling prices [@conae_res_001_2025, arts. 1-2]. The register below lists these texts, with the earlier laws that the 2024 law amends or repeals.
+
+<!-- TODO (documentaliste) Decretos 3899, 4365, 5601, 6414 et Res. MDS 289/2025 (« modificación de las cantidades de raciones autorizadas ») — objet et lien avec le programme -->
+
+{{< include _gen/hc-reformes-registre.md >}}
+
+## Hambre Cero on 1 January 2026 {#sec-hc-etat-du-droit}
+
+On 1 January 2026, Hambre Cero rests on Ley 7264/2024, which creates the FONAE and the CONAE and protects the resources of the fund [@ley7264_2024, arts. 1-4]; on Decreto 1584/2024, which serves the pupils enrolled in early, basic and secondary education in public and subsidised private schools on every school day [@decreto1584_2024, arts. 4-5]; and on the CONAE resolutions that set the ceiling prices per ration, from G 12,236 to G 18,924 for a lunch or dinner and G 2,300 for a breakfast or afternoon snack [@conae_res_053_2024, anexo 1], with a margin of 5 % at most on award [@conae_res_001_2025, art. 1]. No text identified here fixes an amount per pupil.
+
+{{< include _gen/hc-etat-du-droit-etat-du-droit.md >}}
+
+In 2025, according to the MDS, the programme served 977,262 enrolled pupils in 7,038 schools, with 175,907,160 rations [@mds_hambre_cero_informaciones_2025]. These figures come from a presentation document of the ministry, not from an administrative series; they cannot yet be related to the total enrolment of the levels the decree covers, which is not compiled here. For 2024, the MDS reports at least 408,000 pupils in 2,627 schools in 90 districts [@mds_hambre_cero_informaciones_2025]: a narrower scope, which is not comparable with 2025. The figures announced for 2027 are those of a draft budget (@sec-hc-chiffres-admin).
+
+<!-- TODO (données) matrícula MEC par niveau (initial, EEB, media ; public et privé subventionné) 2024-2026, population de référence de la couverture -->
+
+## The other 20 %: Itaipú resources for municipal infrastructure {#sec-hc-municipios}
+
+The law that created the FONAE on [5 April 2024](#r-hc-2024-municipios) also allocates the rest of the same Itaipú resources to the municipalities [@ley7264_2024, art. 13].
+
+The mechanism has three elements. The resource is 20 % of the resources of Nota Reversal No. 4, the counterpart of the 80 % paid into the FONAE [@ley7264_2024, arts. 2 and 13]. Its recipients are the municipal governments, "para el financiamiento de infraestructura pública" [@ley7264_2024, art. 13]. And at least 70 % of these receipts must go to educational infrastructure [@ley7264_2024, art. 13]. The same law repeals arts. 1 to 8 of Ley 4758/2012 (FONACIDE) [@ley7264_2024, art. 14], whose content is not identified here. No text identified here sets how the municipal share is divided between municipalities, and the amounts transferred are not compiled here.
+
+This share does not finance school meals, but it is born of the same financing article and shares its resource; it is therefore described here, briefly. The finances of the municipalities have no chapter in this edition.
+
+{{< include _gen/hc-municipios-registre.md >}}
+
+<!-- TODO (documentaliste) répartition de la part municipale entre municipalités et montants transférés (MEF) ; ancien régime FONACIDE (Ley 4758/2012) -->
+
+## Appropriations, pupils and rations {#sec-hc-chiffres}
+
+Two families of figures describe Hambre Cero here, and they are kept apart. The budget figures, published by the Ministry of Economy and Finance (MEF) and by the CONAE, say what the budget authorises for school feeding (@sec-hc-chiffres-budget). The administrative figures, published by the MDS, say how many pupils and rations the programme counts (@sec-hc-chiffres-admin). The appropriations are amounts authorised, not amounts spent; the 2025 budget of the CONAE covers only the districts served through the departmental governments and is not comparable with the total of the FONAE; and the figures for 2027 are those of a draft budget, not of a law. No amount per pupil or per ration is derived from these figures, since no text identified here fixes one (@sec-hc-calcul).
+
+Over a longer period, the MEF measures the spending on Hambre Cero, Tekoporã and the universal pension together; that series, in share of GDP, is presented in the overview of the volume (@sec-prestations-sociales-presentation).
+
+<!-- TODO (rédacteur) estimation du MDS en dollars (USD 69 millions 2024, 375 millions 2025, 1 035 millions 2024-2027 ; fiche MDS 2025) : estimation de présentation, autre unité — n'entre pas sauf décision de la revue -->
+
+### In the budget {#sec-hc-chiffres-budget}
+
+The general budget for 2026, approved by Ley 7609/2025 [@ley7609_2025], allocates G 2,900 billion to the FONAE for school feeding, distributed between the departmental governments (62 %) and the MDS (38 %) [@mef_ifp_2025, p. 51]. The Executive's draft budget for 2027 provides G 3,200 billion for Hambre Cero (@tbl-hc-pgn) [@mef_ifp_2026, p. 60]. The appropriation of the FONAE in the general budget for 2025 is not compiled here.
+
+| Budget year | Appropriation<br>(G billion, current) | Distribution | Source |
+|---|---:|---|---|
+| 2026 (Ley 7609/2025) | 2,900 | 62 % departmental governments, 38 % MDS | MEF, *Informe de las Finanzas Públicas 2025*, table 23 |
+| 2027 (Executive's draft, not yet voted) | 3,200 | — | MEF, *Informe de las Finanzas Públicas 2026*, table 27 |
+
+: Budget appropriations for school feeding (FONAE, Hambre Cero), Paraguay, 2026-2027 (billion current guaraníes) {#tbl-hc-pgn .striped}
+
+Source: Ministerio de Economía y Finanzas, *Informe de las Finanzas Públicas* 2025 and 2026 [@mef_ifp_2025, p. 51; @mef_ifp_2026, p. 60].
+
+Note: budget figures; appropriations of the general budget, not executed expenditure; one billion = 10⁹ guaraníes. The source rounds both amounts to G 0.1 trillion (*billones*). "—": not given by the source.
+
+<!-- TODO (données) verser py-mef-fonae-asignacion (PGN 2026 loi : 2,9 billones ; projet 2027 : 3,2 billones, marqué « proyecto ») et une série de dépense totale de l'État (PGN ou exécution, périmètre dit) ; puis bloc tableau_series riche avec pib: py.bcp_cna_b1g et total ; parts de la dépense de l'État et du PIB à écrire alors -->
+
+The CONAE sets, for its part, the budget of the programme in the districts served through the departmental governments. For 2025, it sets that budget for 173 districts at G 1,529,100,249,050 and asks for an extension of the 2025 general budget of G 387,180,231,879 [@conae_res_022_2025, arts. 1-2]; its annex gives the amounts by departmental government. This budget covers a part of the programme only, and is a decision of the council, not a budget law.
+
+<!-- TODO (documentaliste) dotation et exécution FONAE 2024-2025 (PGN 2025, Ley 7408/2024 ; annexe par programme du PGN 2026, Ley 7609 ; Situfin MEF) — exécution par source primaire -->
+
+### Pupils and rations (MDS) {#sec-hc-chiffres-admin}
+
+In 2025, the MDS counts 977,262 pupils, 7,038 schools and 175,907,160 rations [@mds_hambre_cero_informaciones_2025]. Dividing the rations by the pupils gives exactly 180, the number of days of the school calendar that the ministry cites [@mds_hambre_cero_informaciones_2025]: one ration per pupil and per school day (calculation by this guide). For 2024, the ministry reports at least 408,000 pupils in 2,627 schools in 90 districts [@mds_hambre_cero_informaciones_2025], a first phase of roll-out whose scope differs from 2025.
+
+The Executive's draft budget for 2027 announces 986,194 pupils and 335 million rations [@mef_ifp_2026, p. 60]. This is a draft, not a count. The ratio of rations to pupils that it implies is not that of 2025, and the draft does not say which meals or levels the rations cover; it is not interpreted here.
+
+<!-- TODO (documentaliste) composition des 335 millions de rations du projet 2027 (repas par jour, niveaux) -->
+
+<!-- TODO (données) série administrative py-mds-hc-matricula / py-mds-hc-raciones à verser si une seconde année homogène est publiée -->
+
+## Legal basis {.unnumbered}
+
+{{< include _gen/hc-base-legislative.md >}}
