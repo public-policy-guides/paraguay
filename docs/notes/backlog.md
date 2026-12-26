@@ -888,6 +888,18 @@
       vient donc des adjudications : 18 000 G (déclaration MDS) reste la meilleure source. Reporter ce constat dans la
       documentation du paramètre valor_diario à la prochaine PR du modèle (pas de version pour cela seul). Vouga
       Abogados cite aussi un Decreto 1524/2024 réglementant la Ley 7264 (non lu).
+- [x] (52e, 26-12) Decreto 1524/2024 (15-04-2024) : NE réglemente PAS la Ley 7264 mais l'art. 2 de la Ley 6628/2020
+      (« Arancel Cero », universités) modifié par elle (SILpy ley/144333 ; La Nación 15-04-2024, lu). Vouga confond 1524
+      et 1584 ; le règlement de la Ley 7264 est le Decreto 1584 (déjà lu, aucun montant). Rien à reprendre pour Hambre Cero.
+- [ ] (52e, 26-12) POUR L'AUTEUR, précise la note 51e « Tekoporã bimestriel » : CONFIRMÉ que les paiements étaient
+      bimestriels jusqu'à fin 2023 (La Nación 30-08-2023, lu : « pagos bimestrales » ; « ampliar en un 25% el monto que
+      recibirán las familias a partir de mañana », paiement du 31-08-2023 encore bimestriel ; CEPAL dds.cepal.org/bpsnc
+      programa 27 : « de manera bimestral » ; La Nación 30-12-2023, extrait : mensuel depuis). NON TRANCHÉ : 430 000 et
+      537 500 sont-ils par paiement (bimestre) ou par mois ? Le 537 500 a d'abord été versé sur un paiement bimestriel
+      (31-08-2023). Le modèle (Q97 a) les traite comme mensuels dès 2020. Options : (a) garder (aucun texte) ;
+      (b) diviser par 2 avant le passage au mensuel (date exacte à établir, fin 2023) ; (c) idem et douter aussi du
+      mensuel 2024+. Recommandé : (a) en attendant un barème MDS (résolution ou manuel opérationnel 2022-2024) ; à
+      demander à Ernesto avec les autres questions. Le barème « 90 000 par enfant » n'est vérifié dans aucune source.
 - [ ] (51e) Verser la Ley 7264 (PDF MDS) au corpus des sources par ppg-collect quand une collecte sera rouverte.
 - [x] (51e) VÉRIFIÉ, rien à changer : revenus d'openfisca-paraguay déjà en entrée (salario_bruto, ingreso_laboral_independiente,
       ingreso_dividendos, alquileres, intereses : sans formule) ; iva_consumo_estimado sans formule. Règle commune des modèles (roadmap 26-12) : REVENUS = entrées de l'injecteur ; impôts indirects = CEQ
