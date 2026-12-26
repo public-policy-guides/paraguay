@@ -750,25 +750,49 @@ entries:
 - id: haber-de-retiro
   statut: provisoire
   source_definition: {ref: ley1115_1997, locator: "art. 188"}
-  references: [mef_caja_fiscal_2026, ley7633_2026, ley7280_2024, ley222_1993]
-  voir_aussi: [caja-fiscal, haber-jubilatorio]
-  # Au 26-12 : terme es attesté (Ley 1115/1997 art. 188, Ley 222/1993 art. 75, Ley 7280/2024 arts. 87 et 93,
-  # lus sur fiches BACN, notes recherches-lot-h) comme « haber de retiro » proportionnel au temps de service,
-  # sans la notion « equiparado al activo » (MEF). Définition et terme en à resserrer avant « valide » :
-  # l'entrée mêle deux notions (haber de retiro / equiparación, abrogée par Ley 7633 art. 21).
-  # Terme « haber de retiro » absent des chapitres : ils disent « equiparado al activo » (MEF) et
-  # l'abrogation de l'alignement (Ley 7633/2026, art. 21). Ancre à poser sur « equiparado al activo »
-  # (retraites/_caja_fiscal.qmd, § « Police and armed forces »). Passer en valide quand le terme est attesté.
+  references: [ley222_1993, ley7280_2024, ley7633_2026, mef_caja_fiscal_2026]
+  voir_aussi: [caja-fiscal, haber-jubilatorio, equiparacion-al-activo]
+  # Resserré (lot glossaire) : le haber de retiro seul (Ley 1115 art. 188, Ley 222 art. 75, Ley 7280
+  # arts. 87 et 93, réécrits par Ley 7633 arts. 17-18). L'« equiparado al activo » est l'entrée
+  # equiparacion-al-activo. Terme es attesté dans les textes ; terme en = traduction analytique,
+  # d'où « provisoire ». Ancre dans _caja_fiscal : « retirement pay » (puce militaires et police).
   en:
-    terme: Pension aligned on active pay (military and police)
+    terme: Retirement pay (haber de retiro)
     definition: >
-      Pension of military and police personnel in the Caja Fiscal, "equiparado al activo" — aligned on
-      the pay of serving members — before 2026; the alignment is repealed by Ley 7633/2026, art. 21.
+      Monthly pay of a member of the armed forces or the police placed in retirement, proportional to the
+      years of service: before 2026, 50 % of the last pay after 15 years rising to 100 % at 30 years for
+      the military (Ley 1115/1997, art. 188), 30 % after 10 years rising to 100 % at 30 years for the
+      police (Ley 222/1993, art. 75); since Ley 7633/2026 (arts. 17-18), it requires 55 years of age and
+      25 years of contributions.
   es:
     terme: Haber de retiro
     definition: >
-      Haber de los militares y policías en la Caja Fiscal, «equiparado al activo» antes de 2026; la
-      Ley 7633/2026, art. 21, deroga la equiparación.
+      Haber mensual del militar o policía en situación de retiro, proporcional al tiempo de servicio:
+      antes de 2026, del 50 % a los 15 años al 100 % a los 30 años para los militares (Ley 1115/1997,
+      art. 188) y del 30 % a los 10 años al 100 % a los 30 años para los policías (Ley 222/1993, art. 75);
+      desde la Ley 7633/2026 (arts. 17 y 18) exige 55 años de edad y 25 años de aportes.
+
+- id: equiparacion-al-activo
+  statut: provisoire
+  source_definition: {ref: ley4493_2011, locator: "art. 12"}
+  source_traduction: {ref: ley7633_2026, locator: "art. 21"}
+  references: [mef_caja_fiscal_2026]
+  voir_aussi: [haber-de-retiro, caja-fiscal, revalorizacion]
+  # Terme es : « equiparación de los haberes de retiro con el sueldo del personal en actividad » (Ley 7633
+  # art. 21, derogando el art. 12 de la Ley 4493) ; « equiparado al activo » = formule du MEF. Traduction en
+  # analytique : provisoire.
+  en:
+    terme: Alignment of retirement pay on active pay ("equiparado al activo")
+    definition: >
+      Rule under which the retirement pay of military and police personnel follows the pay of serving
+      members of the rank held at retirement (Ley 4493/2011, art. 12); Ley 7633/2026, art. 21, repeals it.
+  es:
+    terme: Equiparación de los haberes de retiro con el sueldo del personal en actividad
+    synonymes: [equiparado al activo]
+    definition: >
+      Regla por la cual los haberes de los militares y policías en situación de retiro se equiparan con el
+      sueldo del personal en actividad del grado que ostentaban al retirarse (Ley 4493/2011, art. 12); la
+      Ley 7633/2026, art. 21, la deroga.
 
 - id: mds
   acronyme: MDS
@@ -976,7 +1000,8 @@ entries:
   # Au 26-12 : seul l'« ICV-AM » (Índice de Calidad de Vida – Adultos Mayores, pension des adultes âgés) est
   # attesté (Decreto 3816/2020, OCR Gaceta 138). Le manuel Tekoporã (Res. 433/2024, OCR) ne contient ni
   # « ICV » ni « índice de calidad de vida » : l'usage pour Tekoporã n'est pas attesté. Provisoire ;
-  # ancre #g-icv non posée dans le texte.
+  # définition conforme (pension des adultes âgés seule). Ancre #g-icv non posée au chapitre pension
+  # universelle : la notion n'y figure pas ; seule occurrence : cadre/_pauvrete.qmd (lié à Tekoporã).
   en:
     terme: Quality of Life Index (ICV)
     definition: >

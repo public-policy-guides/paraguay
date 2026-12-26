@@ -259,7 +259,7 @@ La reforma cambia seis reglas.
   años de servicio [@mef_caja_fiscal_2026]; ahora pueden jubilarse desde los 53 años
   (@sec-cf-docentes) [@ley7633_2026, art. 12].
 - **Fuerzas armadas y policía.** Según la misma fuente, podían jubilarse a cualquier edad, con
-  jubilaciones [«equiparado al activo»](#g-haber-de-retiro) [@mef_caja_fiscal_2026]; ahora se jubilan a los 55 años con
+  jubilaciones [«equiparado al activo»](#g-equiparacion-al-activo) [@mef_caja_fiscal_2026]; ahora se jubilan a los 55 años con
   25 años de aportes, y la equiparación termina (@sec-cf-fuerzas) [@ley7633_2026, arts. 17-18 y 21].
 - **Sobrevivientes y reintegro.** Un cónyuge menor de 57 años, o cuya unión duró menos de 10 años,
   recibe una pensión de sobreviviente temporal de hasta tres años [@ley7633_2026, art. 7]; una
@@ -390,7 +390,7 @@ para el Poder Judicial por el Decreto-Ley 23/1954 [@mef_compilacion_jubilaciones
 
 Los miembros de la Policía Nacional y de las fuerzas armadas forman el programa no civil de la Caja
 Fiscal. **Antes de 2026, su jubilación dependía de los años de servicio, a cualquier edad.** El militar
-tenía derecho al haber de retiro tras 15 años de servicio, al 50 %, que subía al 100 % a los 30 años
+tenía derecho al [haber de retiro](#g-haber-de-retiro) tras 15 años de servicio, al 50 %, que subía al 100 % a los 30 años
 [@ley1115_1997, art. 188]. El policía tenía derecho a él desde los 10 años de servicio, al 30 %, que
 subía al 100 % a los 30 años, y debía acogerse al retiro a los 30 años [@ley222_1993, arts. 72 y
 75]. Desde 2012, los haberes de los retirados se equiparan con el sueldo del personal en actividad
