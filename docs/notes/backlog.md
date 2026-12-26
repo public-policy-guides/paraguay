@@ -1330,3 +1330,23 @@
       ley-5115-2013-gaceta-232-{a,b}.zip (PDF malgré l'extension, noms gardés : provenance) ; ips/ciess-adiss2016-553-….pdf ;
       plus, lots R-V : 22 pièces (gaceta, mef, bacn, csj, siteal, baselegal). Échec : copie informacionpublica du DL 17.071
       (DNS) — remplacée par Baselegal.
+
+## Lot Y — reports du lot X (54e session, 26-12 ; docs/notes/recherches-lot-y.md)
+
+- [x] Intégré : Res. CONAE 053/2024 (cuadro 1 : almuerzo 25 % du VCT) citée en primaire au chapitre pauvreté (en, es) ;
+      clé ×3 conae_res_053_2024. Decreto 1584/2024 : numérotation des arts. 11-17 confirmée sur l'image (art. 16 =
+      « Criterios de distribución de recursos » : pauvreté INE, micro-planification MEC ; ni matrícula ni montant).
+- [ ] Matière pour un chapitre Hambre Cero (prestations ; TODO architecte de prestations_sociales/index.qmd : ouverture
+      du chapitre = décision de structure) : aucun montant officiel par élève ; prix plafonds par ration (Res. CONAE
+      053/2024 Anexo 1 : 12 236 à 18 924 G almuerzo/cena, 2 300 G desayuno/merienda ; +5 % max à l'adjudication, Res. CONAE
+      001/2025) ; MDS 2025 : 977 262 élèves, 175 907 160 rations (180 par élève) ; IFP 2026 Tabla 27 (PGN 2027 : 3,2 billions G,
+      986 194 élèves, 335 M rations ; dérivés seulement). Corpus mds/ : conae-resolucion-053-2024…, -001-2025…, -022-2025…,
+      hambre-cero-informaciones-generales-2025.pdf. Clés proposées : conae_res_001_2025, conae_res_022_2025,
+      mds_hambre_cero_informaciones_2025.
+- [ ] Fondo de Reserva IPS : = compte « 83102 Fondo de Jubilaciones y Pensiones » des Reservas Técnicas (bilan IPS, audit CGR
+      2022 ; montants 2021-2022 = Anuario) ; stock au 31-12 (Ley 98/1992 art. 7) ; la loi dit « Reservas Técnicas ». À intégrer
+      quand un chapitre (retraites/_ips ou cadre/_macro) l'accueille ; composition par placement et date de constitution inconnues.
+- [ ] Indécidables (lot Y) : texte primaire du DL 444/1967 (morinigoyasociados 404 sans Wayback, leyes.com.py 403,
+      compilation IPS 361 p. tronquée) et du DL 103/1956 ; modifications de la Ley 125/1991 1992-2004 (rien à la BACN ni Baselegal).
+      Reports : Res. CONAE 054/2024 et Res. MDS 289/2025 (Wayback rend du HTML) ; « Diseño Hambre Cero » illisible ; prix
+      adjugés par gouvernorat ; annexe budgétaire PGN 2026.

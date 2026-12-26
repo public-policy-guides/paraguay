@@ -4307,5 +4307,24 @@
   "language": "es",
   "URL": "https://biblioteca.ciess.org/adiss/downloads/602/ADISS2016-553.pdf",
   "note": "ADISS2016-553. Fuente secundaria (copia Wayback del 12-08-2024): Decreto-Ley 103/1956 (1 %) y Decreto-Ley 444/1967 (1/2 %) para medicina preventiva."
+ },
+ {
+  "id": "conae_res_053_2024",
+  "type": "legislation",
+  "title": "Resolución CONAE N.° 053/2024 por la cual se aprueban los lineamientos para los servicios de alimentación escolar, en el marco del Programa de Alimentación Escolar Hambre Cero en las Escuelas (PAE-H0) V2",
+  "authority": "Consejo Nacional de Alimentación Escolar (CONAE)",
+  "number": "053/2024",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     23
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://hambrecero.gobiernodelparaguay.gov.py/wp-content/uploads/2024/10/CONAE-053-24-SE-APRUEBAN-LOS-LINEAMIENTOS-PARA-LOS-SERVICIOS-DE-ALIMENTACION-ESCOLAR-EN-EL-MARCO-DEL-PROGRAMA-HAMBRE-CERO-EN-LAS-ESCUELAS.pdf",
+  "note": "Cuadro 1: almuerzo 25 % del VCT. Anexo 1: precios topes por ración (almuerzo/cena 12.236 a 18.924 G según el departamento; desayuno/merienda 2.300 G). Copia en el corpus (mds/). Ver docs/notes/recherches-lot-y.md."
  }
 ]
