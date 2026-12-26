@@ -885,7 +885,10 @@
       Verser la Ley 7264 (PDF MDS) au corpus des sources par ppg-collect quand une collecte sera rouverte.
 - [ ] (51e) Règle commune des modèles (roadmap 26-12) : REVENUS = entrées de l'injecteur ; impôts indirects = CEQ
       (exemple openfisca-cote-d-ivoire 2.4.0 #123, OUTSIDE_MODEL). À appliquer à openfisca-paraguay au prochain passage
-      sur les revenus (ingreso_familiar_per_capita somme salario_bruto seulement). Monter ppg-core (#203, #204).
+      sur les revenus (ingreso_familiar_per_capita somme salario_bruto seulement). ppg-core monté (511ebeb) dans la PR #50.
+- [ ] (51e) `ppg-explorer audit` d'openfisca-paraguay (socle.toml [modele] déclaré, PR #50) : 20/20 dossiers de paramètres
+      sans index.yaml (titre) ; sans référence : discapacidad.pension.monto, laboral.salario_minimo.hora ;
+      tekopora.umbral_pobreza_extrema : références à dater pour 2023-2025 (même source INE). Prochaine PR du modèle.
 - [ ] (48e session) Réseau : dnit.gov.py, contraloria.gov.py, mtess.gov.py toujours 000 ; Wayback CDX renvoie la page
       d'erreur « Internet Archive » (mtess, dnit, contraloria). Restes inchangés (xlsx DNIT IRP 2023-2025, audit CGR 2021,
       Res. MTESS 196/2022).
