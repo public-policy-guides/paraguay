@@ -27,22 +27,29 @@ etapes:
   - periode: "1993"
     nature: >
       The Labour Code (Código del Trabajo) contains the legal minimum wage in its arts. 255-256.
-      The original wording of these articles is not established here; art. 255 is rewritten and
-      art. 256 repealed by Ley 5764/2016.
+      In their original wording, a minimum wage stays in force for two years, automatically
+      extended for equal periods unless its revision is requested (art. 255), and it is revised
+      earlier on a profound change in conditions or a cost-of-living variation of at least 10 %
+      (art. 256). Art. 255 is rewritten and art. 256 repealed by Ley 5764/2016.
     portee: etape
-    statut: a_reconstituer
+    statut: verifie
     regime: general
     traductions:
       es:
         periode: "1993"
         nature: >-
-          El Código del Trabajo contiene el salario mínimo legal en sus arts. 255-256. La redacción
-          original de estos artículos no está establecida aquí; la Ley 5764/2016 reescribe el art.
-          255 y deroga el art. 256.
+          El Código del Trabajo contiene el salario mínimo legal en sus arts. 255-256. En su
+          redacción original, el salario mínimo rige dos años, prorrogables automáticamente por
+          períodos iguales salvo solicitud de modificación (art. 255), y se modifica antes si hay
+          profunda alteración de las condiciones o una variación del costo de vida de al menos el
+          10 % (art. 256). La Ley 5764/2016 reescribe el art. 255 y deroga el art. 256.
     textes:
       - titre: Ley N° 213/1993 que establece el Código del Trabajo
-        article: arts. 255-256 (original wording not established)
-        traductions: {es: {article: "arts. 255-256 (redacción original no establecida)"}}
+        article: arts. 255-256 (original wording)
+        cle: ley213_1993
+        citation: "El salario mínimo fijado de acuerdo con el procedimiento adoptado por este Capítulo quedará en vigencia durante dos años."
+        lecture: texte HTML de la BACN (copie archivée, Wayback 27-08-2018) ; promulgation 29-06-1993, publication 29-10-1993 ; Ley 496/1995 non vérifiée sur ces articles
+        traductions: {es: {article: "arts. 255-256 (redacción original)"}}
 
   - periode: "2016"
     id: sml-2016

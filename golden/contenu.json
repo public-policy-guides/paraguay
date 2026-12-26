@@ -102,21 +102,19 @@
    ]
   },
   "en/contribute.html": {
-   "empreinte": "2b140641f01b2bf624861f3e8b813a3f2b1db55c",
+   "empreinte": "6635139a8070bc6140edaedeb62c7bab462fc2df",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "539dbb7ecc18cf17ec798cf19eec097af9f18e40",
+   "empreinte_titres": "1ca40b4c6913c97ecf1858859676754b2b7458b5",
    "figures": 0,
-   "mots_prose": 671,
+   "mots_prose": 538,
    "n_cellules": 0,
    "titres": [
     "Contribute",
     "How to contribute",
     "Texts looked for",
-    "Salario mínimo legal (legal minimum wage)",
     "Impuesto al Valor Agregado (IVA)",
     "IPS contributions",
     "Caja Fiscal",
-    "Pensión universal para las personas adultas mayores",
     "Tekoporã"
    ]
   },
@@ -231,11 +229,11 @@
    ]
   },
   "en/fiscalite/_iva.html": {
-   "empreinte": "e516a0cf7cf72fece26348e8c016e43f653aedcd",
-   "empreinte_cellules": "8c4c9b41def8a4606f0de8906ad11a1b9b666dda",
+   "empreinte": "6ed4b75f3d52a6fb301fc9d54de2f03b0faeadc9",
+   "empreinte_cellules": "3adf301c9f0616866ebc5142530b067b2be699d0",
    "empreinte_titres": "86ec72815c3fc2a6ce9f4414ab4e04736b3be68d",
    "figures": 2,
-   "mots_prose": 6957,
+   "mots_prose": 7083,
    "n_cellules": 275,
    "titres": [
     "Table of contents",
@@ -340,17 +338,17 @@
    ]
   },
   "en/marche_travail/_salaire_minimum.html": {
-   "empreinte": "051e6aa85a30000d6c86bb7044d6c7be13c3ea18",
-   "empreinte_cellules": "a66fdea7e865845c4c011876e95724018d295581",
-   "empreinte_titres": "4a210c97d5b8efbfc54958944f158e1806911326",
+   "empreinte": "22256ba5db67b8cee0fa1368b7f2429d569fccd8",
+   "empreinte_cellules": "3c1fef1a874af6bbd402cf113f054b0f42ba2dd5",
+   "empreinte_titres": "aecd75175d20c802da471e6002552dc66c801e9c",
    "figures": 2,
-   "mots_prose": 9788,
+   "mots_prose": 9947,
    "n_cellules": 699,
    "titres": [
     "Table of contents",
     "3 The legal minimum wage (salario mínimo legal)",
     "3.1 Overview",
-    "3.2 Before 2016: adjustments at the discretion of the executive",
+    "3.2 Before 2016: the rule of the 1993 Labour Code",
     "3.3 How the minimum wage is set and what it amounts to",
     "3.4 The 2016 law and the annual adjustments since",
     "3.4.1 2016: an annual adjustment indexed on June inflation",
@@ -368,8 +366,8 @@
    ]
   },
   "en/marche_travail/index.html": {
-   "empreinte": "a974556672f9d3d2abad9063400421c95c34b783",
-   "empreinte_cellules": "df7271b7f453b567c16b92f8dded51c5cc56bb84",
+   "empreinte": "0ec1b3924f87612bf9585ee51e45a9ae1db68f06",
+   "empreinte_cellules": "0941011da60bd587856af37e5a0fe996c7cdc964",
    "empreinte_titres": "2b423c890818d772443715f73ae264515a1a6a96",
    "figures": 0,
    "mots_prose": 292,
@@ -410,11 +408,11 @@
    ]
   },
   "en/prestations_sociales/_pension_universal.html": {
-   "empreinte": "90be94d4719db867d0649d675f35b5b074cbf868",
-   "empreinte_cellules": "0b64e81345f1edd348492d4091543def28a7ac51",
+   "empreinte": "4726fbb724d9dd513ddb555921c7833248f8d74d",
+   "empreinte_cellules": "5fff02db383d676f700c538814a7d2f251f6a594",
    "empreinte_titres": "9329804b49ad3e7b8c2a898e1e895a5abc8a2f33",
    "figures": 0,
-   "mots_prose": 6800,
+   "mots_prose": 7087,
    "n_cellules": 158,
    "titres": [
     "Table of contents",
@@ -433,11 +431,11 @@
    ]
   },
   "en/prestations_sociales/_tekopora.html": {
-   "empreinte": "4b76725da8aae6d4982fb007c26108193158a532",
-   "empreinte_cellules": "b6196dc3437942871ec2b9b59949f6cca51eb398",
+   "empreinte": "081165c34ac160670ee0c25bc93c3294aee86817",
+   "empreinte_cellules": "d8d7160875f341e3d94732daa45370eea0009fd2",
    "empreinte_titres": "aa216b08281b570b6160c104158df89c3e5f6b78",
    "figures": 0,
-   "mots_prose": 4008,
+   "mots_prose": 4152,
    "n_cellules": 148,
    "titres": [
     "Table of contents",
@@ -455,8 +453,8 @@
    ]
   },
   "en/prestations_sociales/index.html": {
-   "empreinte": "2aac411122b9a870d8c280508740cef45f4d90fd",
-   "empreinte_cellules": "bbc2b8dc61da564345c2300d935b5b93f3d3fd22",
+   "empreinte": "6051091131b9455dc1b4a4da2a7637e94eed5cd8",
+   "empreinte_cellules": "5f1c235cf5991ed0004422d51b4d3bbf9aa834d3",
    "empreinte_titres": "3923b734486e4a8159037a78238fc37ad058cb21",
    "figures": 0,
    "mots_prose": 763,
@@ -664,21 +662,19 @@
    ]
   },
   "es/contribute.html": {
-   "empreinte": "71db1732e0692fdb3235b3a3aad0c7dea0985756",
+   "empreinte": "c50faca2b7be69eaa8b16b01536f9057468bc537",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "6e864541b1fbd86416b5ddb76b74382b89b024a6",
+   "empreinte_titres": "ba77eac5d8e76c46e8e6cbee21185065fbaccedc",
    "figures": 0,
-   "mots_prose": 685,
+   "mots_prose": 541,
    "n_cellules": 0,
    "titres": [
     "Contribuir",
     "Cómo contribuir",
     "Los textos buscados",
-    "Salario mínimo legal",
     "Impuesto al Valor Agregado (IVA)",
     "Aportes al IPS",
     "Caja Fiscal",
-    "Pensión universal para las personas adultas mayores",
     "Tekoporã"
    ]
   },
@@ -793,11 +789,11 @@
    ]
   },
   "es/fiscalite/_iva.html": {
-   "empreinte": "3018336c34272206278ccd0a4df4ea05097e1cf5",
-   "empreinte_cellules": "e91515d7bef0f9d129dd395ba4183428441c09c5",
+   "empreinte": "4cabdc583321fcce0568aafaa3054c248e603bcf",
+   "empreinte_cellules": "d4b70c27e47940b7d766d276d4198683dc8a116d",
    "empreinte_titres": "0ddedd62385130bcd5784698fac6074d995db5c0",
    "figures": 2,
-   "mots_prose": 7395,
+   "mots_prose": 7530,
    "n_cellules": 275,
    "titres": [
     "Tabla de contenidos",
@@ -902,17 +898,17 @@
    ]
   },
   "es/marche_travail/_salaire_minimum.html": {
-   "empreinte": "e2424647956711a22fc68dba78b86b48a5f826ad",
-   "empreinte_cellules": "f1d02d5b09717d76cc60d338f0f99d1c856080ed",
-   "empreinte_titres": "ab657f6496226425823dadc9266076a49e7c4111",
+   "empreinte": "982291442d82a38e14971dacbeaba0febc4afb0f",
+   "empreinte_cellules": "aae9f1c170dda0a45ea4c69160257afd4a8fe09f",
+   "empreinte_titres": "e0198853a05f41669c7ccdc3f0037c413b4e52ff",
    "figures": 2,
-   "mots_prose": 10137,
+   "mots_prose": 10287,
    "n_cellules": 699,
    "titres": [
     "Tabla de contenidos",
     "3 El salario mínimo legal",
     "3.1 En resumen",
-    "3.2 Antes de 2016: reajustes a discreción del Poder Ejecutivo",
+    "3.2 Antes de 2016: la regla del Código del Trabajo de 1993",
     "3.3 Cómo se fija el salario mínimo y a cuánto asciende",
     "3.4 La ley de 2016 y los reajustes anuales posteriores",
     "3.4.1 2016: un reajuste anual indexado a la inflación de junio",
@@ -930,8 +926,8 @@
    ]
   },
   "es/marche_travail/index.html": {
-   "empreinte": "54abba9dc99dbaa8c0ed8447815b90b7ca1d0164",
-   "empreinte_cellules": "037dd2c244ccba75aa8d70f67efe26edfd30a5c2",
+   "empreinte": "7e0df85615df04c4e7c5f469db84583fc0296831",
+   "empreinte_cellules": "ad2011a0b7adddae6cd498312602704d5432b649",
    "empreinte_titres": "2b5ff4e877e6a058f64ab597906bb0115ddf16d4",
    "figures": 0,
    "mots_prose": 329,
@@ -972,11 +968,11 @@
    ]
   },
   "es/prestations_sociales/_pension_universal.html": {
-   "empreinte": "96aa1df9dfd77aca98c5635e189fe059aee9cf29",
-   "empreinte_cellules": "5ecd04d5f4fe031af451088418a9a567b2f32ed0",
+   "empreinte": "309748e2c06ee3c63b55209919194c54f219931c",
+   "empreinte_cellules": "d8d5130a84ce186e6b4e45f893748406f34a030d",
    "empreinte_titres": "2f225e6a0ea9fdfd5dc31c6f6784aab2bb2ec76a",
    "figures": 0,
-   "mots_prose": 7065,
+   "mots_prose": 7326,
    "n_cellules": 158,
    "titres": [
     "Tabla de contenidos",
@@ -995,11 +991,11 @@
    ]
   },
   "es/prestations_sociales/_tekopora.html": {
-   "empreinte": "d8fe67611f8c00a157276e30a18d5dc9d1040ba7",
-   "empreinte_cellules": "3cdd4be5b7ce70203877e71e5d7ab4b8bfc811d1",
+   "empreinte": "96d71af4be52478b34d98ade9fec6aad8c9a59e0",
+   "empreinte_cellules": "67eea9ebef4ad41c4d1d9bd67ac1cb7ae88958a0",
    "empreinte_titres": "148fb2485bc735fd31e1bc9dcdb2906e8ae5d10d",
    "figures": 0,
-   "mots_prose": 4172,
+   "mots_prose": 4307,
    "n_cellules": 148,
    "titres": [
     "Tabla de contenidos",
@@ -1017,8 +1013,8 @@
    ]
   },
   "es/prestations_sociales/index.html": {
-   "empreinte": "821b0666b9e45b1f76033c5426767e271839816f",
-   "empreinte_cellules": "f7baf46aaf781da3c0fff71c5445c7f85e219272",
+   "empreinte": "71d4c50bb56ce4e59d6c610fa5ba5d03686c09cf",
+   "empreinte_cellules": "572c44655f0d9b908befc6857320aa937e440542",
    "empreinte_titres": "184c111d4e83ebb17af9804c91a7e73213417b28",
    "figures": 0,
    "mots_prose": 819,

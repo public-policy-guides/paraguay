@@ -2,6 +2,6 @@
 
 | Dispositivo | Texto fundador | Fecha de aplicación | Dónde leer |
 |---|---|---|---|
-| Salario mínimo legal | Ley N° 5407/2015 del trabajo doméstico, art. 10 (redacción original) [@ley5407_2015] `traduction manquante : titre`{=comment} | 13 de octubre de 2015 | @sec-sml |
+| Salario mínimo legal | Ley N° 213/1993 que establece el Código del Trabajo, arts. 255-256 (redacción original) [@ley213_1993] `traduction manquante : titre`{=comment} | 1993 | @sec-sml |
 
 : Los dispositivos del volumen, su texto fundador y el capítulo que los documenta {#tbl-marche-travail-policies .tableau-prose}

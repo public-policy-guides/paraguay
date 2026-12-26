@@ -132,8 +132,9 @@ déclarée indécidable depuis ce poste ; case vide = partielle, la suite est da
   BACN. Requêtes lancées le 18-12-2026 : web par montant et numéro ; `trouver … 1909 2024` : aucun décret.
   Couverture : catalogue Gaceta au 18-12-2026. Non lus : fascicules nov.-déc. 2016, 28-06→03-07-2017,
   17-06→20-06-2024. Prochaine requête : fascicules par date. Note : `marche_travail-note.md` § 6.
-- [ ] **TRAV-SML-CODIGO-1993** — Texte d'origine des arts. 255-256 du Código del Trabajo (Ley 213/1993).
-  Où : BACN, Gaceta 1993, édition officielle du Código. Aucune requête lancée (note § 1.1 : NV).
+- [x] **TRAV-SML-CODIGO-1993** — Texte d'origine des arts. 255-256 du Código del Trabajo (Ley 213/1993).
+  Close (lot S, 26-12) : texte lu sur la BACN archivée (Wayback, `ley213_1993`), écrit au chapitre.
+  Reste ouvert hors fiche : Gaceta d'octobre 1993 et Ley 496/1995 (modification éventuelle de 255-256).
 - [ ] **TRAV-SML-JORNAL-26** — Article du Código del Trabajo fixant le jornal (mensuel / 26). Où : Código del
   Trabajo (édition officielle). Aucune requête lancée (note § 1.2 : règle NV, rapport vérifié par calcul).
 - [ ] **TRAV-SML-LEY5407-ART10** — Texte d'origine de l'art. 10 de la Ley 5407/2015 (minimum des domestiques

@@ -8,7 +8,7 @@
 
 {{< include _gen/tek-vue-ensemble-reformes.md >}}
 
-The table has a single line, because the law of [2011](#r-tek-2011) is the only text of the lineage read here. The programme is older than its law: the database of non-contributory social-protection programmes of the Economic Commission for Latin America and the Caribbean (CEPAL) records it as running since 2005 [@cepal_bpsnc_tekopora]. The texts that governed it before 2011, the 2018 change of ministry and the 2024 operating manual appear, flagged as such, in the register of texts in @sec-tek-reformes. The column "what the law seeks" quotes the title of the law; its explanatory memorandum is not identified here.
+The table has a single line, because the law of [2011](#r-tek-2011) is the only law of the lineage. The programme is older than its law: the database of non-contributory social-protection programmes of the Economic Commission for Latin America and the Caribbean (CEPAL) records it as running since 2005 [@cepal_bpsnc_tekopora]. The 2009 decree that declared it a priority of the government, the 2018 change of ministry and the 2024 operating manual appear, flagged as such, in the register of texts in @sec-tek-reformes. The column "what the law seeks" quotes the title of the law; its explanatory memorandum is not identified here.
 
 Three points summarise the programme on 1 January 2026.
 
@@ -20,9 +20,9 @@ The chapter first sets out how the programme came under a law in 2011 (@sec-tek-
 
 ## Origins: a programme before its law, 2005-2011 {#sec-tek-mise-en-place}
 
-Tekoporã existed as a programme before it had a law. CEPAL dates its start to 2005 [@cepal_bpsnc_tekopora], and CEPAL cites a Decreto 1928/2009 as its regulatory basis before 2011 [@cepal_bpsnc_tekopora]. That decree, and any earlier text that created the programme, are not identified here; the chapter therefore does not describe the programme as it ran before 2011.
+Tekoporã existed as a programme before it had a law. CEPAL dates its start to 2005 [@cepal_bpsnc_tekopora], and cites a Decreto 1928/2009 as its regulatory basis before 2011 [@cepal_bpsnc_tekopora]. That decree, of [28 April 2009]{.insecable}, is of another kind: it declares a priority of the national government "la ejecución del Programa Tekoporá implementado por la Secretaría de Acción Social", within the framework of the national strategy against poverty (Estrategia Nacional de Lucha contra la Pobreza) [@decreto1928_2009, art. 1]. It neither creates nor regulates the programme, which it treats as already run by the Secretaría de Acción Social (SAS); it sets no condition of entry and no amount. No earlier text creating the programme is identified here; the chapter therefore does not describe the rules of the programme as it ran before 2011.
 
-<!-- TODO (documentaliste) Decreto 1928/2009 et date de création du programme (2005 ?) ; Ley 4087 arts. 8 et suivants -->
+<!-- TODO (documentaliste) Decreto 1928/2009 lu sur copie SITEAL (lot S) : n° de Gaceta à reconstituer ; texte de création du programme (2005 ?) ; Ley 4087 arts. 8 et suivants -->
 
 Ley 4087/2011, "De regulación de transferencias monetarias condicionadas", promulgated on 20 May 2011 and published in the Gaceta Oficial n° 97 of [23 May 2011]{.insecable}, gives these transfers a legal framework [@ley4087_2011]. Its first articles define the instrument and its conditions.
 
@@ -89,7 +89,7 @@ Tekoporã has been governed by the same law since [2011](#r-tek-2011). No text i
 
 What the law of 2011 seeks is stated, in its own words, by its title: "De regulación de transferencias monetarias condicionadas". Beyond the title, its purpose is not stated in the texts identified here, and the context of its adoption is not documented in this edition. With it, a programme that had run without a law since 2005 [@cepal_bpsnc_tekopora] became a set of cash transfers regulated by law, with conditions [@ley4087_2011, art. 4] and a register of beneficiaries [@ley4087_2011, art. 7]. The rules that applied before 2011 are not described here (@sec-tek-mise-en-place).
 
-<!-- TODO (documentaliste) contexte de 2011 : sources de l'époque (presse, SAS, exposé des motifs de la Ley 4087) ; Decreto 1928/2009 pour l'« avant » -->
+<!-- TODO (documentaliste) contexte de 2011 : sources de l'époque (presse, SAS, exposé des motifs de la Ley 4087)  -->
 
 **Between 2011 and 2026**, four steps are established. In [2015](#r-tek-2015), Decreto 4615/2015 amended Decreto 7743/2011, under which the operating rules of the programme are approved by resolution, to limit the stay of a family to six years, extendable up to ten if it remains eligible [@mds_res433_2024, p. 4]. In 2018, Ley 6137/2018 raised the Social Action Secretariat to ministerial rank as the Ministry of Social Development, which has run the programme since [@ley6137_2018, arts. 1-2]. In [2023](#r-tek-2023), under the name Tekoporã Mbarete, the transfers were raised uniformly by 25 %, the first update since 2015 according to the Ministry of Economy and Finance [@mef_ifp_2024, p. 23], reaching the [amounts published by the MDS](#r-tek-mds-2026) [@mds_tekopora; @cepal_bpsnc_tekopora]; the text of the measure and its date of effect are not identified here. On [18 April 2024](#r-tek-2024), Resolución MDS 433/2024 approved a new operating manual of the programme, repealing Resolución 563/2016, which had itself replaced Resolución 595/2012 [@mds_res433_2024, p. 1]. The register below lists these texts date by date.
 

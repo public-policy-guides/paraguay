@@ -401,7 +401,7 @@
 ## Prestations sociales — rédaction des chapitres (2026-12-18)
 
 - [ ] Clé de citation pour Paraguay TV (27-07-2026, montant 2026 de la pension, pratique « SML jusqu'au 30 juin ») et Agencia IP (25-03-2025, ≈ 197 000 familles Tekoporã) si la revue admet ces relais (bibliographe) ; sinon rester en TODO.
-- [ ] Titre de section « Origins: a pension for older persons in poverty, 2009-2024 » : « in poverty » ne repose que sur l'intitulé NV de la Ley 3728/2009 ; à confirmer à la lecture ou à retitrer (plan).
+- [x] (lot S : art. 1 de la Ley 3728/2009 lu, « en situación de pobreza ») Titre de section « Origins: a pension for older persons in poverty, 2009-2024 » : « in poverty » ne repose que sur l'intitulé NV de la Ley 3728/2009 ; à confirmer à la lecture ou à retitrer (plan).
 - [x] (fait au lot F : lu sur la Gaceta n° 265, citation `decreto3139_2024, art. 6`) Decreto 3139/2024 art. 6 (inscription sans paiement automatique) cité d'après la copie MDS : à relire sur la Gaceta n° 265.
 - [x] (23e : liens `../cadre/_pauvrete.html#sec-pauvrete` en + es, pension universelle, Tekoporã, index es) Renvoi « Monetary poverty » (volume cadre, arbitrage B) écrit en clair, sans lien : poser le `@sec-…` quand le chapitre existera.
 - [ ] Tableau des montants Tekoporã 2020 → actuel et date d'effet : après le texte du relèvement de 25 % (PREST-TEK-MANUAL).
@@ -1248,10 +1248,25 @@
       site/{en,es}/references.json → citations rendues « ? ». Copiées dans les deux. RESTE (socle) : l'avertissement de verify-all
       « absent from the volume's references.json » devrait être bloquant, ou un outil devrait synchroniser racine → site/<langue>.
 - [ ] Question ~/data envoyée à roadmap (26-12) : verser les 3 fascicules ci-dessous ; reco : oui (pièces primaires).
-- [ ] Decreto 1675/2024 (règlement de la Ley 7232/2024) non lu ; Decreto 1928/2009 (Gaceta 2009, SILpy) ;
-      Código del Trabajo arts. 255-256 (Wayback BACN) ; Decreto 3667/2020 (discordance, Gaceta juin 2020) ;
-      Leyes 344/1956, 537/1958, DL 17.071/1943, 1909, DL 1937-54 hors Gaceta en ligne.
+- [x] (lot S, PR #58) Decreto 1675/2024, Decreto 1928/2009, Código del Trabajo arts. 255-256, Decreto 3667/2020 : voir ci-dessous.
+- [ ] Leyes 344/1956, 537/1958, DL 17.071/1943, 1909, DL 1937-54 hors Gaceta en ligne.
 - [ ] DL 1860/1950 : édition officielle non identifiée (copie CEPAL seulement).
 - [ ] Corpus (accord ~/data) : Gaceta n° 124 du 03-07-2017 (getDocumento/43707), n° 195 du 13-10-2015 (29931),
       n° 153 du 14-08-2018 (55948, 307 p.) ; PDF DNIT de la RG 69/2020.
 - [ ] Outil : `reperes-py-gaceta catalogue --tipo decreto --anho 2017` → HTTP 500 (`buscarContenidos` fonctionne).
+
+## Lot S — suites du lot R (53e session, 26-12 ; docs/notes/recherches-lot-s.md ; PR #58)
+
+- [x] Intégré (verifie) : iva 2020-2021 et irp 2020 (Decreto 3667/2020, Gaceta n° 109 du 10-06-2020 : un décret, trois reports —
+      IRP jeux art. 1, INR digitaux art. 2, perception IVA digitaux art. 3 ; pas de discordance) ; tekopora 2005-2009 (Decreto
+      1928 du 28-04-2009 = déclaration de priorité, copie SITEAL, V-secondaire) ; pension_universal 2009 (Ley 3728/2009 :
+      prom. 24-08-2009, publ. 26-08-2009, vigueur +12 mois, art. 1 ; BACN via Wayback) ; Decreto 1675/2024 (Gaceta n° 92 :
+      réglemente la Ley 7232 et abroge 6019/2016, 3816/2020, 6578/2022) ; salaire_minimum 1993 (arts. 255-256 d'origine).
+      Clés nouvelles ×3 fichiers : ley213_1993, ley3728_2009, decreto1928_2009, decreto1675_2024 ; decreto3667_2020 et
+      ley7232_2024 (notes) mises à jour. Titre « Before 2016 » du SML retitré (« the rule of the 1993 Labour Code »). Prose en + es.
+- [ ] Reports : n° de Gaceta du Decreto 1928/2009 et de la Ley 3728/2009 (index 2009 incomplet) ; Decreto 1675/2024 :
+      article de dérogation et jour de signature à relire sur l'image (pp. 13-14) ; CT 1993 : Gaceta d'octobre 1993 et
+      Ley 496/1995 (modification éventuelle des arts. 255-256) ; Decretos 3107/2019 et 3181/2019 non rouverts ; n° du
+      Decreto 3667 illisible sur le scan (identifié par intitulé et sommaire).
+- [ ] Corpus (accord ~/data, s'ajoute à la question du lot R) : Gaceta n° 109 du 10-06-2020 (getDocumento/63077) ; n° 92 du
+      13-05-2024 (getDocumento/88588, ZIP) ; SITEAL Decreto 1928/2009 ; BACN archivée Ley 213/1993 et Ley 3728/2009 (Wayback).

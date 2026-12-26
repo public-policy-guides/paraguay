@@ -814,19 +814,23 @@ entries:
 - id: pension-alimentaria
   statut: valide
   source_definition: {ref: ley7322_2024, locator: "arts. 17 y 19"}
-  references: [ley7232_2024, ley6381_2020]
+  references: [ley3728_2009, ley7232_2024, ley6381_2020]
   voir_aussi: [pension-universal]
   en:
     terme: Food pension for older persons (before 2024)
     definition: >
-      Earlier pension for older persons created by Ley 3728/2009, with its own fund; Ley 7322/2024
-      repealed it in favour of the universal pension (arts. 17 and 19). Its content is not identified.
+      Earlier pension for older persons created by Ley 3728/2009: a monthly pension of no less than one
+      quarter of the minimum wage for Paraguayans by birth over 65, poor and resident in the country
+      (art. 1), in force twelve months after its promulgation of 24 August 2009 (art. 9); it had its own
+      fund, and Ley 7322/2024 repealed it in favour of the universal pension (arts. 17 and 19).
   es:
     terme: Pensión alimentaria para las personas adultas mayores
     definition: >
-      Pensión anterior para adultos mayores creada por la Ley 3728/2009, con fondo propio; la
-      Ley 7322/2024 la derogó en favor de la pensión universal (arts. 17 y 19). Su contenido no está
-      identificado.
+      Pensión anterior para adultos mayores creada por la Ley 3728/2009: una pensión mensual no menor a
+      la cuarta parte del salario mínimo para los paraguayos naturales mayores de 65 años, en situación
+      de pobreza y residentes en el país (art. 1), en vigor doce meses después de su promulgación del 24
+      de agosto de 2009 (art. 9); tenía fondo propio, y la Ley 7322/2024 la derogó en favor de la pensión
+      universal (arts. 17 y 19).
 
 - id: asignacion-mensual
   statut: provisoire

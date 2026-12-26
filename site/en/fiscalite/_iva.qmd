@@ -228,13 +228,11 @@ Since the 2020 law (@sec-iva-reforme-2020), digital services supplied by provide
 
 The law defines digital services as a category of services [@ley6380_2019, art. 81] and lists the criteria by which their use in Paraguay is established: the IP address, the SIM card, the billing address of the customer, and the bank account or the issuing bank used for payment [@ley6380_2019, art. 84]. Banks, payment processors and other intermediaries act as *agentes de percepción*: they collect the tax on the payments they handle. The same article provides for a final withholding when the payee is a taxpayer of the non-resident income tax [@ley6380_2019, art. 97].
 
-The collection of the tax on these services was set to start on [1 July 2020](#r-iva-2020-digitales), six months after the rest of the law [@decreto3107_2019, art. 4]. The date from which it was actually applied is not established in the texts identified.
-
-<!-- TODO (documentaliste) le report au 1-01-2021 par le Decreto 3667/2020, art. 3, n'est connu que par une annotation du relais ; lire le décret (clé decreto3667_2020) avant de l'écrire -->
+The collection of the tax on these services was set to start on [1 July 2020](#r-iva-2020-digitales), six months after the rest of the law [@decreto3107_2019, art. 4]. That deadline did not hold. In June 2020, the Executive postponed to [1 January 2021]{.insecable} the obligation of banks, financial institutions, exchange houses, cooperatives, card issuers and payment processors to carry out the *percepción* of VAT — collecting the tax on the payments they process — on digital services supplied from abroad, an obligation laid down in article 4 of Decreto 3107/2019 [@decreto3667_2020, art. 3]. The same decree postponed to that date the withholding of personal income tax on gaming prizes and that of the non-residents' income tax by intermediaries in the supply of digital services [@decreto3667_2020, arts. 1-2].
 
 {{< include _gen/iva-digitales-registre.md >}}
 
-<!-- TODO (documentaliste) Decreto 3667/2020 art. 3 (report au 1-1-2021) et R.G. d'application (R.G. 39/2020 ?) -->
+<!-- TODO (documentaliste) R.G. d'application de la perception IVA sur services digitaux (R.G. 39/2020 ?) ; date d'application effective après le 1-01-2021 -->
 
 ## Revenue {#sec-iva-rendement}
 

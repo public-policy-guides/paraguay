@@ -29,25 +29,33 @@ etapes:
   - periode: "2005-2009 (antecedent)"
     nature: >
       The CEPAL non-contributory social-protection database records Tekoporã as a programme
-      running since 2005, ahead of its governing law; a Decreto 1928/2009 is cited by CEPAL and
-      by secondary literature as its regulatory basis, but has not been opened in this pass.
-    statut: a_reconstituer
+      running since 2005, ahead of its governing law. Decreto 1928 of 28 April 2009, often cited
+      as its regulatory basis, neither creates nor regulates the programme: it declares the
+      execution of Tekoporã by the Secretaría de Acción Social a priority of the national
+      government, within the national strategy against poverty (art. 1).
+    statut: verifie
     regime: general
     traductions:
       es:
         periode: "2005-2009 (antecedente)"
         nature: >
           La base de datos de protección social no contributiva de la CEPAL registra a Tekoporã
-          como un programa en funcionamiento desde 2005, previo a su ley reguladora; un Decreto
-          N° 1928/2009 es citado por la CEPAL y por literatura secundaria como su base
-          reglamentaria, pero no ha sido abierto en esta pasada.
+          como un programa en funcionamiento desde 2005, previo a su ley reguladora. El Decreto
+          N° 1928 del 28 de abril de 2009, citado a menudo como su base reglamentaria, no crea ni
+          reglamenta el programa: declara prioridad del Gobierno Nacional la ejecución de
+          Tekoporã por la Secretaría de Acción Social, en el marco de la Estrategia Nacional de
+          Lucha contra la Pobreza (art. 1).
     textes:
       - titre: 'CEPAL, Tekoporã (2005-) – Programas de transferencias condicionadas (base de datos bpsnc)'
         article: "ficha del programa (fecha de inicio únicamente)"
         cle: cepal_bpsnc_tekopora
         lecture: page officielle consultée le 2026-12-18 (V-off) ; coquille de la base pour la loi, citée « Ley N° 4.078/11 »
-      - titre: Decreto N° 1928/2009
-        article: texto no leído
+      - titre: Decreto N° 1928/2009 por el cual se declara prioritario para el Gobierno Nacional el Programa Tekoporã de la Secretaría de Acción Social
+        article: art. 1
+        cle: decreto1928_2009
+        citation: "Declárase Prioridad para el Gobierno Nacional, la ejecución del Programa Tekoporá implementado por la Secretaría de Acción Social"
+        url: https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/c3.2._2009_decreto_1928_tekopora_prioritario_para_el_gobierno_nacional.pdf
+        lecture: fac-similé de la copie officielle reproduit par SITEAL (UNESCO), V-secondaire ; n° de Gaceta non reconstitué
 
   - periode: "2011"
     id: tek-2011
