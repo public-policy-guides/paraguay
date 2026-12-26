@@ -877,7 +877,7 @@
       aux règlements techniques du MDS. paraguay-data PR #4 (modèle >= 0.6.0). deploy prévenu (message en boîte).
       Guide : PR #50 FUSIONNÉE (ABC 30-08-2023 « montos máximos 537.500 » ; Hoy 22-03-2024 : paiements bimestriels
       puis MENSUELS, 430 000 → 537 500), en + es, 2 clés de presse.
-- [ ] (51e) POUR L'AUTEUR (info, pas de décision bloquante) : Hoy 22-03-2024 dit que les paiements Tekoporã étaient
+- [x] (51e ; tranché par la décision 16, 52e) POUR L'AUTEUR (info, pas de décision bloquante) : Hoy 22-03-2024 dit que les paiements Tekoporã étaient
       bimestriels AVANT Mbarete ; les montants 2020-2023-08 du modèle (90 000…, plafond 430 000) seraient alors par
       bimestre (mensuel = moitié). Option : diviser par 2 avant 2023-09-01 (cohérent avec la presse, toujours sans texte)
       ou garder (décision Q97 a). Recommandé : diviser par 2 si un 2e article ou le calendrier MDS 2022 le confirme.
@@ -891,7 +891,7 @@
 - [x] (52e, 26-12) Decreto 1524/2024 (15-04-2024) : NE réglemente PAS la Ley 7264 mais l'art. 2 de la Ley 6628/2020
       (« Arancel Cero », universités) modifié par elle (SILpy ley/144333 ; La Nación 15-04-2024, lu). Vouga confond 1524
       et 1584 ; le règlement de la Ley 7264 est le Decreto 1584 (déjà lu, aucun montant). Rien à reprendre pour Hambre Cero.
-- [ ] (52e, 26-12) POUR L'AUTEUR, précise la note 51e « Tekoporã bimestriel » : CONFIRMÉ que les paiements étaient
+- [x] (52e, 26-12) DÉCISION 16 de l'utilisateur (« 1 a ») : GARDER les montants du modèle (mensuels dès 2020) ; rouvrir si un barème MDS 2022-2024 est trouvé (question à Ernesto). Note d'origine : POUR L'AUTEUR, précise la note 51e « Tekoporã bimestriel » : CONFIRMÉ que les paiements étaient
       bimestriels jusqu'à fin 2023 (La Nación 30-08-2023, lu : « pagos bimestrales » ; « ampliar en un 25% el monto que
       recibirán las familias a partir de mañana », paiement du 31-08-2023 encore bimestriel ; CEPAL dds.cepal.org/bpsnc
       programa 27 : « de manera bimestral » ; La Nación 30-12-2023, extrait : mensuel depuis). NON TRANCHÉ : 430 000 et
