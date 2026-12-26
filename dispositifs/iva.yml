@@ -239,21 +239,29 @@ etapes:
   - periode: "2020-2021 (perception des services digitaux)"
     nature: >
       Postponement of the collection obligation on digital services supplied by foreign providers
-      from 1 July 2020 to 1 January 2021.
+      from 1 July 2020 to 1 January 2021: the obligation of banks, card issuers and payment
+      processors to collect VAT (percepción) on payments to foreign digital-service providers
+      (art. 4 of Decreto 3107/2019) is postponed (art. 3).
     date_effet: "2020-07-01"
     portee: ajustement
-    statut: annonce
+    statut: verifie
     regime: digitales
     traductions:
       es:
         periode: "2020-2021 (percepción de los servicios digitales)"
         nature: >
           Postergación de la obligación de percepción sobre los servicios digitales prestados por
-          proveedores extranjeros, del 1 de julio de 2020 al 1 de enero de 2021.
+          proveedores extranjeros, del 1 de julio de 2020 al 1 de enero de 2021: se posterga la
+          obligación de las entidades bancarias, emisoras de tarjetas y procesadoras de pago de
+          percibir el IVA sobre los pagos a proveedores de servicios digitales del exterior (art. 4
+          del Decreto 3107/2019) (art. 3).
     textes:
       - titre: Decreto N° 3667/2020 art. 3 modificatorio del Decreto N° 3107/2019
         article: art. 3 (postergación de la percepción sobre servicios digitales del exterior al 1-1-2021)
-        lecture: annotation consolidée (décret lui-même non ouvert)
+        jo: Gaceta Oficial N° 109 del 10-06-2020
+        cle: decreto3667_2020
+        citation: "Dispónese la postergación, hasta el 1 de enero de 2021, de las disposiciones relativas a la obligatoriedad de las percepciones del Impuesto al Valor Agregado (IVA)"
+        lecture: OCR de la Gaceta (p. 65 du fascicule)
 
   - periode: "2021-2022 (retenues des exportateurs)"
     nature: >

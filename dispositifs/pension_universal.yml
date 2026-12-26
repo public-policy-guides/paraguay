@@ -25,24 +25,30 @@ etapes:
   - periode: "2009"
     id: pu-2009
     nature: >
-      Non-contributory pension for older persons in poverty ("pensión alimentaria"). Title and
-      subject known only from a secondary extract (vLex); the primary text (MEF, BACN) has not
-      been opened in this pass, and its promulgation date is not established. Repealed by Ley
+      Non-contributory pension for older persons in poverty ("pensión alimentaria"): every
+      native Paraguayan over 65, in poverty and resident in the country, receives a monthly
+      pension of no less than a quarter of the minimum wage (art. 1). Promulgated 24-08-2009,
+      published 26-08-2009; in force twelve months after promulgation (art. 9). Repealed by Ley
       7322/2024 (art. 19).
-    statut: annonce
+    date_effet: "2010-08-24"
+    statut: verifie
     regime: general
     traductions:
       es:
         periode: "2009"
         nature: >
           Pensión no contributiva para personas adultas mayores en situación de pobreza
-          («pensión alimentaria»). Título y objeto conocidos solo por un extracto secundario
-          (vLex); el texto primario (MEF, BACN) no se ha abierto en esta pasada, y su fecha de
-          promulgación no está establecida. Derogada por la Ley 7322/2024 (art. 19).
+          («pensión alimentaria»): todo paraguayo natural mayor de sesenta y cinco años, en
+          situación de pobreza y residente en el país, recibe una pensión mensual no menor a la
+          cuarta parte del salario mínimo (art. 1). Promulgada el 24-08-2009, publicada el
+          26-08-2009; vigente a los doce meses de su promulgación (art. 9). Derogada por la Ley
+          7322/2024 (art. 19).
     textes:
       - titre: Ley N° 3728/2009 que establece el derecho a la pensión alimentaria para las personas adultas mayores en situación de pobreza
-        article: texto no leído (MEF, BACN); fecha de promulgación no establecida
-        lecture: extracto secundario (vLex) ; texte MEF/BACN non ouvert dans cette passe
+        article: arts. 1 y 9
+        cle: ley3728_2009
+        citation: "Todo paraguayo natural, mayor de sesenta y cinco años de edad y en situación de pobreza, residente en el territorio nacional, recibirá del Estado una pensión mensual no menor a la cuarta parte del salario mínimo vigente."
+        lecture: texte HTML de la BACN (copie archivée, Wayback 28-08-2018) ; n° de Gaceta non reconstitué
 
   - periode: "2014-2021 (amendments)"
     nature: >
@@ -106,8 +112,9 @@ etapes:
     nature: >
       Institutional change only: the non-contributory pension programme is transferred from the
       Ministry of Economy and Finance (Dirección de Pensiones No Contributivas) to the Ministry of
-      Social Development (MDS) (art. 1). Promulgated 15-01-2024, published 16-01-2024; its
-      implementing decree (1675/2024) was later repealed by Decreto 3139/2024 (art. 16).
+      Social Development (MDS) (art. 1). Promulgated 15-01-2024, published 16-01-2024. Its
+      implementing decree (1675/2024, 13-05-2024) repealed the earlier regulations (Decretos
+      6019/2016, 3816/2020 and 6578/2022) and was itself repealed by Decreto 3139/2024 (art. 16).
     date_effet: "2024-01-15"
     statut: verifie
     regime: general
@@ -118,7 +125,9 @@ etapes:
           Cambio solo institucional: el programa de pensión no contributiva se traslada del
           Ministerio de Economía y Finanzas (Dirección de Pensiones No Contributivas) al
           Ministerio de Desarrollo Social (MDS) (art. 1). Promulgada el 15-01-2024, publicada el
-          16-01-2024; su decreto reglamentario (1675/2024) fue luego derogado por el Decreto 3139/2024 (art. 16).
+          16-01-2024. Su decreto reglamentario (1675/2024, 13-05-2024) derogó las reglamentaciones
+          anteriores (Decretos 6019/2016, 3816/2020 y 6578/2022) y fue a su vez derogado por el
+          Decreto 3139/2024 (art. 16).
     textes:
       - titre: Ley N° 7232/2024 que transfiere el programa de pensión alimentaria para adultos mayores al Ministerio de Desarrollo Social
         article: art. 1
@@ -126,8 +135,11 @@ etapes:
         cle: ley7232_2024
         lecture: texto HTML de la BACN
       - titre: Decreto N° 1675/2024 reglamentario de la Ley N° 7232/2024
-        article: "texto no leído; derogado por el Decreto N° 3139/2024 (art. 16)"
+        article: "título; derogado por el Decreto N° 3139/2024 (art. 16)"
         jo: Gaceta Oficial N° 92 del 13-05-2024
+        cle: decreto1675_2024
+        citation: "POR EL CUAL SE REGLAMENTA LA LEY N° 7232/2024 […] Y SE DEROGAN LOS DECRETOS N° 6019/2016, N° 3816/2020 Y N° 6578/2022"
+        lecture: OCR de la Gaceta (p. 5) ; article de dérogation non repéré
 
   - periode: "2024"
     id: pu-2024
@@ -149,7 +161,7 @@ etapes:
     statut: verifie
     regime: general
     ce_que_cherche: "establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión"
-    avant: "pension under Ley 3728/2009 and its 2014-2021 amendments (content not read in this pass)"
+    avant: "pension under Ley 3728/2009 and its 2014-2021 amendments"
     apres: "universal, non-contributory monthly pension of no less than 25 % of the legal minimum wage for persons over 65 under the exclusions of art. 12, with a dedicated fund and a minimum pace of incorporation"
     traductions:
       es:
@@ -169,8 +181,7 @@ etapes:
           fallecimiento, con reintegro retroactivo (arts. 13-15). Deroga las Leyes 3728/2009,
           5371/2014, 5483/2015, 6381/2020, 6795/2021 y 7232/2024 (art. 19).
         avant: >-
-          pensión bajo la Ley 3728/2009 y sus modificaciones de 2014-2021 (contenido no leído en
-          esta pasada)
+          pensión bajo la Ley 3728/2009 y sus modificaciones de 2014-2021
         apres: >-
           pensión mensual universal y no contributiva, no inferior al 25 % del salario mínimo
           legal, para las personas mayores de 65 años bajo las exclusiones del art. 12, con fondo

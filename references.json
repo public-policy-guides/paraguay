@@ -120,7 +120,9 @@
    ]
   },
   "language": "es",
-  "note": "Asunción, 5-06-2020. Texto leído (art. 1: postergación al 1-1-2021 de la retención del IRP sobre premios), ver docs/notes/recherches-lot-b.md."
+  "note": "Asunción, 5-06-2020 (fecha del índice de la Gaceta). Gaceta Oficial N° 109 del 10-06-2020, pp. 63-65 (OCR): art. 1 postergación al 1-1-2021 de la retención del IRP sobre premios de juegos; art. 2 retención del INR sobre servicios digitales; art. 3 percepción del IVA sobre servicios digitales del exterior (art. 4 del Decreto 3107/2019). Ver docs/notes/recherches-lot-s.md.",
+  "container-title": "Gaceta Oficial de la República del Paraguay N° 109",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/63075"
  },
  {
   "id": "decreto4122_2025",
@@ -658,7 +660,7 @@
   "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/86357",
   "container-title": "Gaceta Oficial de la República del Paraguay",
   "issue": "11",
-  "note": "Gaceta N° 11 del 16-01-2024; conocida por el catálogo y el título (texto no leído). À distinguer de la Ley N° 7264/2024 (Hambre Cero, Gaceta n° 66, hors périmètre de ce volume) : numéros, objets et Gaceta distincts, tous deux attestés avec URL propre — pas de conflit réel malgré la proximité des numéros."
+  "note": "Gaceta N° 11 del 16-01-2024; texto leído en la BACN (art. 1, lote R). À distinguer de la Ley N° 7264/2024 (Hambre Cero, Gaceta n° 66, hors périmètre de ce volume) : numéros, objets et Gaceta distincts, tous deux attestés avec URL propre — pas de conflit réel malgré la proximité des numéros."
  },
  {
   "id": "ley7322_2024",
@@ -4033,5 +4035,83 @@
   },
   "language": "es",
   "note": "Prensa; Mensaje N° 147 del Poder Ejecutivo que remite el Decreto N° 2519/24; la objeción se refiere al medio pasaje. No fuente de derecho."
+ },
+ {
+  "id": "ley213_1993",
+  "type": "legislation",
+  "title": "Ley N° 213/1993 que establece el Código del Trabajo",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "213",
+  "issued": {
+   "date-parts": [
+    [
+     1993,
+     6,
+     29
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://web.archive.org/web/20180827043016/http://www.bacn.gov.py/leyes-paraguayas/2608/establece-el-codigo-del-trabajo",
+  "note": "Promulgación 29-06-1993, publicación 29-10-1993 (ficha BACN). Texto leído en la ficha de la BACN archivada (Wayback, 27-08-2018), redacción original de los arts. 255-256; Ley 496/1995 no verificada sobre estos artículos. Ver docs/notes/recherches-lot-s.md."
+ },
+ {
+  "id": "ley3728_2009",
+  "type": "legislation",
+  "title": "Ley N° 3728/2009 que establece el derecho a la pensión alimentaria para las personas adultas mayores en situación de pobreza",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "3728",
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     8,
+     24
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://web.archive.org/web/20180828084408/http://www.bacn.gov.py/leyes-paraguayas/153/ley-n-3728--establece-el-derecho-a-la-pension-alimentaria-para-las-personas-adultas-mayores-en-situacion-de-pobreza",
+  "note": "Promulgación 24-08-2009, publicación 26-08-2009 (ficha BACN, archivada en Wayback el 28-08-2018); arts. 1, 3, 8 y 9 leídos (vigencia a los doce meses de la promulgación). N° de Gaceta no reconstituido. Ver docs/notes/recherches-lot-s.md."
+ },
+ {
+  "id": "decreto1928_2009",
+  "type": "legislation",
+  "title": "Decreto N° 1928/2009 por el cual se declara prioritario para el Gobierno Nacional el Programa Tekoporã de la Secretaría de Acción Social",
+  "authority": "Poder Ejecutivo",
+  "number": "1928",
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     4,
+     28
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/c3.2._2009_decreto_1928_tekopora_prioritario_para_el_gobierno_nacional.pdf",
+  "note": "Facsímil de la copia oficial reproducido por SITEAL (IIPE-UNESCO), 2 p.; fecha «Asunción, 28 de abril de 2009» leída en la imagen. N° de Gaceta no encontrado. Ver docs/notes/recherches-lot-s.md."
+ },
+ {
+  "id": "decreto1675_2024",
+  "type": "legislation",
+  "title": "Decreto N° 1675/2024 por el cual se reglamenta la Ley N° 7232/2024 y se derogan los Decretos N° 6019/2016, N° 3816/2020 y N° 6578/2022",
+  "authority": "Poder Ejecutivo",
+  "number": "1675",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     13
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/88586",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "92",
+  "note": "Gaceta N° 92 del 13-05-2024 (fascículo escaneado, OCR p. 5: título, fecha y considerandos); artículo de derogación no localizado. Derogado por el Decreto N° 3139/2024 (art. 16). Ver docs/notes/recherches-lot-s.md."
  }
 ]

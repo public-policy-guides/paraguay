@@ -484,13 +484,18 @@ del impuesto a la renta de no residentes [@ley6380_2019, art. 97].
 
 La recaudación del impuesto sobre estos servicios debía comenzar el [1 de julio de
 2020](#r-iva-2020-digitales), seis meses después que el resto de la ley [@decreto3107_2019, art. 4].
-La fecha a partir de la cual se aplicó efectivamente no está establecida en los textos identificados.
-
-<!-- TODO (documentaliste) le report au 1-01-2021 par le Decreto 3667/2020, art. 3, n'est connu que par une annotation du relais ; lire le décret (clé decreto3667_2020) avant de l'écrire -->
+Ese plazo no se mantuvo. En junio de 2020, el Poder Ejecutivo postergó hasta el [1 de enero de
+2021]{.insecable} la obligación de los bancos, entidades financieras, casas de cambio, cooperativas,
+emisores de tarjetas y procesadores de pago de efectuar la *percepción* del IVA sobre los pagos de
+servicios digitales prestados desde el exterior, obligación que preveía el artículo 4 del Decreto
+3107/2019 [@decreto3667_2020, art. 3]. El mismo decreto postergó hasta esa fecha la retención del
+impuesto a la renta personal sobre los premios de juegos y la del impuesto a la renta de no
+residentes a cargo de los intermediarios en la provisión de servicios digitales
+[@decreto3667_2020, arts. 1-2].
 
 {{< include _gen/iva-digitales-registre.md >}}
 
-<!-- TODO (documentaliste) Decreto 3667/2020 art. 3 (report au 1-1-2021) et R.G. d'application (R.G. 39/2020 ?) -->
+<!-- TODO (documentaliste) R.G. d'application de la perception IVA sur services digitaux (R.G. 39/2020 ?) ; date d'application effective après le 1-01-2021 -->
 
 ## Recaudación {#sec-iva-rendement}
 

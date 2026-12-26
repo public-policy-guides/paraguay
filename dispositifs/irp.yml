@@ -278,9 +278,9 @@ etapes:
     textes:
       - titre: Decreto N° 3667/2020 modificatorio del Decreto N° 3184/2019
         article: art. 1 (postergación de la retención sobre premios de juegos al 1-1-2021)
+        jo: Gaceta Oficial N° 109 del 10-06-2020
         cle: decreto3667_2020
-        url: https://impuestospy.com/impuestos/decreto-n-3-667-2020/
-        lecture: texte lu sur relais non officiel (impuestospy.com)
+        lecture: OCR de la Gaceta (pp. 63-64 du fascicule) ; texte aussi lu sur relais non officiel (impuestospy.com)
 
   - periode: "2021 (game winnings)"
     nature: >
