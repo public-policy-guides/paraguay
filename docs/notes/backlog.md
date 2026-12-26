@@ -286,7 +286,7 @@
         (bloc figure statique depuis un CSV sourcé, libellés par langue) si un autre pays en a besoin ; `socle.quarto`
         a des onglets en français seulement (`ONGLETS`).
       - [ ] Données (reste) : ~~série DGJP~~ (faite, 24e : page MEF), saisie des barèmes art. 3 b), 12, 17 de la Ley 7633 (29e : grille art. 17 = art. 18 saisie en entier,
-        `tbl-cf-fuerzas-tasas` en + es, test, fiche BACN au corpus ; art. 12 déjà en tableau (lignes 25 et 30 + règle « un point
+        `tbl-cf-fuerzas-tasas` en + es, test, fiche BACN au corpus ; art. 12 déjà en tableau (rangs 25 et 30 + règle « un point
         par an », vérifiée sur la grille complète) ; ~~art. 3 b)~~ (30e : identifié — la Ley 7633 art. 3 ne contient que des définitions sans lettres ; la grille « art. 3 b) » est celle de la Ley 7446 (IPS, accident du travail), déjà en tableau dans retraites/_ips.qmd ; sa saisie comme barème reste au TODO de ce chapitre)) ; Caja Fiscal par
         secteur : fait en PYG (26e, page MEF) ; IFP 2025 tabla 32-33 (USD) non saisie, inutile désormais.
       - [ ] Tekoporã : la CEPAL dit 4 participants par ménage, le barème MDS en compte jusqu'à 7 — à trancher au manuel.
@@ -471,7 +471,7 @@
 
 - [x] Notes documentaires : `docs/notes/marche_travail-note.md` (17 V, 22 V-relais, 8 NV) ;
       `docs/notes/cadre-pauvrete-note.md` (12 V, 8 V-relais, 8 NV ; addendum : xlsx INE 2024-2025 par aire
-      et lignes 2022-2025 dépouillés). PDF MTESS rangés dans `corpus/mtess/` (PROVENANCE.md, SHA256SUMS).
+      et rangées 2022-2025 dépouillés). PDF MTESS rangés dans `corpus/mtess/` (PROVENANCE.md, SHA256SUMS).
 - [x] Plan du chapitre macro : `docs/notes/cadre-plan.md`, `cadre-macro-plan.yml`.
 - [x] Rédaction (2026-12-18) : `cadre/_macro.qmd`, `cadre/_pauvrete.qmd`, `marche_travail/_emploi.qmd`,
       `marche_travail/_salaire_minimum.qmd`, en + es (es traduit à la main par agent : pas de GEMINI_API_KEY) ;
@@ -623,7 +623,7 @@
       `reperes_paraguay.releve_cajas` (pdftotext -layout, colonnes par position ; contrôles : Total = somme des caisses,
       cuadro 69 = cotisants/pensionnés à 0,005, cuadro 72 = prestation/salaire à 0,05 pt) → data/series/cajas.csv (224
       valeurs) et site/<l>/retraites/_gen/cajas-2024.md (tbl-retraites-cajas, coupe 2024, 7 caisses) ; index Retraites
-      en + es : deux § (effectifs et rapports des 5 petites caisses ; salaires et prestations moyens), l. 3 « will
+      en + es : deux § (effectifs et rapports des 5 petites caisses ; salaires et prestations moyens), phrase « will
       follow » réécrite (chiffres seulement ; règles des 5 caisses et de la caisse parlementaire à venir) ; page du
       ratio 8,86/2,82 corrigée (pp. 122-123) ; test_cajas_bess. RESTE : règles des caisses Bancaria, Municipal, ANDE,
       CAJUBI, Ferroviaria, Parlementaire (lois fondatrices à identifier sur la BACN — juriste) ; cuadros 21-66 (détail
@@ -644,7 +644,7 @@
       art. 17 maintient l'échelle de l'art. 75 (policiers à 10 ans). Index Retraites — règles des caisses bancaire (Ley
       4773/2012), ANDE (Ley 6196/2019), parlementaire (Ley 7714/2026, Ley 6112/2018 arts. 12 et 17 — la note disait
       « 12 et 14 » : c'est 17), Superintendance (Ley 7235/2023). 12 clés nouvelles (×3).
-      RESTE : taux des policiers juin 2024-17 mars 2026 (décrets de la Ley 7280) ; lignes 28-29 ans de l'art. 75 ;
+      RESTE : taux des policiers juin 2024-17 mars 2026 (décrets de la Ley 7280) ; tranche 28-29 ans de l'art. 75 ;
       Ley 222 modifiée (5757/2016, 5019/2013, 5505/2015, 5029/2013) ; Caja Municipal, CAJUBI, ferroviaires (Ley
       238/1954, DL 1550 et 10.047), ANDE d'origine (Ley 71/1968, 1042/1983, 1300/1987) : non indexés à la BACN → Gaceta ;
       DL 1860/1950 édition officielle ; date de la Ley 98/1992 (03-12 BACN / « 31-12 » Leyes 4290, 3404) ; vigueur de la
@@ -825,6 +825,16 @@
       Contact Ernesto (suivi tenu par la session relations, carnet hors git) : brouillon de relance avec questions de
       données transmis à relations le 26-12 ; ENVOYÉ le 26-12 à 7 h 21 (relance unique) ; réponse attendue jusqu'au
       23-01, relations la transmettra.
+- [ ] (50e session, 26-12) openfisca-paraguay-data#1 FUSIONNÉE (master 1cf05f1) : ruff propre (règles de style héritées
+      ignorées et commentées dans pyproject), 8 tests (tests/test_builder.py, trimestre synthétique), CI GitHub (ruff + pytest).
+      Bug corrigé : la table des ménages portait COD_HOGAR à la place de hogar_id (mapping → cod_hogar). EPHC_survey_analysis.md
+      reste hors git (renvoie à un fichier local d'Ernesto). DÉCISION 13 RÉGLÉE : 18 SHA256SUMS du corpus supprimés (accord
+      consigné 26-12 10:55, ppg-catalog check propre). Core monté (c88aba2) ; ppg-sanity --no-network : 18 « error »
+      catalog-caches-plan = faux positifs (sanity.series_stem attend py-bcp-cna-*.csv, cache.chemin écrit <id>.csv) → signalé à
+      roadmap/core ; 8 renvois « l. N » du backlog reformulés ; avertissement data-guard.ts « differs from the reference »
+      (core). RESTE (recherche, ralentie) : 13 étapes « annonce » et 8 « a_reconstituer » (caja-fiscal, ips-aportes, irp, iva,
+      pension_universal, salaire_minimum, tekopora) ; liens HTTP non contrôlés (réseau). KNOWN_GAPS : modeliste lancé
+      (branche known-gaps d'openfisca-paraguay).
 - [ ] (48e session) Réseau : dnit.gov.py, contraloria.gov.py, mtess.gov.py toujours 000 ; Wayback CDX renvoie la page
       d'erreur « Internet Archive » (mtess, dnit, contraloria). Restes inchangés (xlsx DNIT IRP 2023-2025, audit CGR 2021,
       Res. MTESS 196/2022).
@@ -918,7 +928,7 @@
       G 3 044 000 ; pas de plafond vu ; volontaires 13 %, continuité 12,5 %, micro-entrepreneur 23 % ; aguinaldo exclu DL
       1860 art. 76 a)) ; Anuarios IPS 2014-2025 (c=289 ; 8 lus) : cotisants 743 852 (2016) → 1 043 644 (2025), pensions
       112 637 (déc. 2025, 434,5 Mm/mois), « Cont. a la Seguridad Social » 11 157 Mm (2025), dépense de pensions 2016-2025
-      (2024 : 4 965 Mm) → séries py-ips-* (TODO l. 184 de _ips) ; affiliés volontaires déc. 2025 (Ley 4933/2013, pas 3404) ;
+      (2024 : 4 965 Mm) → séries py-ips-* (TODO de _ips, section des recettes) ; affiliés volontaires déc. 2025 (Ley 4933/2013, pas 3404) ;
       compilation IPS 412 p. (dates des textes) ; Res. MTESS 507/2024 = reglamenta Decreto 1909/2024 (relais ARP) — utile au
       chapitre SML (Decreto 1909 non trouvé à la Gaceta). Accès nouveau : wsrv.nl/?url=… pour les images IPS.
       Reports du lot : BESS antérieurs à 2024 ; Anuarios 2018, 2019, 2021, 2022 ; pages imprimées à recontrôler ; Res. MTESS
@@ -942,7 +952,7 @@
       RESTE : niveaux IRP 2018-2021 ; nombre de déclarations IRP ; date de
       publication R.G. 69 ; Ley 248/1971.
       SUITE (même session) : consultas vinculantes DNIT (page lue en HTML par r.jina.ai, ~590 PDF) → _irp en + es :
-      (i) seuil de 80 M testé APRÈS exclusion de l'aporte de 9 % (consulta « Ingresos percibidos… », en ligne 2-05-2023 ;
+      (i) seuil de 80 M testé APRÈS exclusion de l'aporte de 9 % (consulta « Ingresos percibidos… », publiée le 2-05-2023 ;
       clé dnit-cv-irp-ingresos-aporte ; lecture A de docs/notes/arbitrage-irp-ips.md confirmée) ; (ii) pensions : une
       consulta (1er sem. 2021) applique l'exonération art. 56 n° 8 + art. 10 Anexo aux excédents d'une mutuelle de retraite
       volontaire (clé dnit-cv-irp-rgc-excedentes-jubilatorios) → indice d'une lecture large, « non établi » MAINTENU
@@ -1056,7 +1066,7 @@
   - [ ] Terminologue : Gini (lien à poser), EPHC, LPT/LPE (ligne totale / extrême), canasta básica de alimentos, brecha /
         severidad, ingreso per cápita, almuerzo escolar, Comité Técnico Interinstitucional de Pobreza, EIGCV.
   - [x] (vérifié 24e session : inscrit en + es) Inscrire `_pauvrete.qmd` dans `structure-en.yml` (après `_macro.qmd`) ; version es.
-  - [x] (vérifié 24e session : présent en + es) Poser `@sec-pauvrete` dans `_pension_universal.qmd` (l. 187-190) — fait par l'utilisateur.
+  - [x] (vérifié 24e session : présent en + es) Poser `@sec-pauvrete` dans `_pension_universal.qmd` (section pauvreté) — fait par l'utilisateur.
   - [x] (15e session) Données : pauvreté totale et extrême 2022-2025, national/urbain/rural, versées dans
         `data/series/pauvrete.csv` (INE 2025, Anexo 1 cuadro 1, pp. 23-24 ; recoupé au xlsx 2024-2025) ; figures
         `fig-pauvrete-total` et `fig-pauvrete-extreme` engendrées par `reperes_paraguay.figures_poids` (généralisé :
@@ -1098,7 +1108,7 @@
 
 ## Salaire minimum légal — rédaction (`marche_travail/_salaire_minimum.qmd`, 2026-12-18)
 
-- [x] (réglé 2026-12-18 : art. 10 d'origine lu sur la BACN, « no inferior al 60 % … actividades diversas no especificadas » ; IPS en+es précisé et Ley 6338 citée ; chapitre SML complété) **Divergence art. 10 Ley 5407/2015** : `cotisations_sociales/_ips.qmd` (l. 94) publie « at least 60 % of the
+- [x] (réglé 2026-12-18 : art. 10 d'origine lu sur la BACN, « no inferior al 60 % … actividades diversas no especificadas » ; IPS en+es précisé et Ley 6338 citée ; chapitre SML complété) **Divergence art. 10 Ley 5407/2015** : `cotisations_sociales/_ips.qmd` (taux minimum) publie « at least 60 % of the
       general legal minimum wage » [@ley5407_2015, art. 10] ; la note marche_travail le donne NV. Le chapitre SML
       n'écrit aucun chiffre. Documentaliste : lire l'art. 10 d'origine (fiche TRAV-SML-LEY5407-ART10), puis
       corriger l'un des deux chapitres.
