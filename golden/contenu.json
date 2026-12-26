@@ -102,18 +102,17 @@
    ]
   },
   "en/contribute.html": {
-   "empreinte": "9775d98924db7710e505d5ca6191c8224041c5e0",
+   "empreinte": "2b140641f01b2bf624861f3e8b813a3f2b1db55c",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "82de742dfbd207f6f7e4123feffae54e55299c78",
+   "empreinte_titres": "539dbb7ecc18cf17ec798cf19eec097af9f18e40",
    "figures": 0,
-   "mots_prose": 981,
+   "mots_prose": 671,
    "n_cellules": 0,
    "titres": [
     "Contribute",
     "How to contribute",
     "Texts looked for",
     "Salario mínimo legal (legal minimum wage)",
-    "Impuesto a la Renta Personal (IRP)",
     "Impuesto al Valor Agregado (IVA)",
     "IPS contributions",
     "Caja Fiscal",
@@ -144,11 +143,11 @@
    ]
   },
   "en/cotisations_sociales/_ips.html": {
-   "empreinte": "2c2c706684fff66610b5ec13c15f6107994df2f2",
-   "empreinte_cellules": "a907e03d14e2ee28007a36aced7457c840120257",
+   "empreinte": "6db055a1306daea6156ff0d4e9d50e1db36b6986",
+   "empreinte_cellules": "16bb73cac489daf40b67481c7697ab65e86c12a1",
    "empreinte_titres": "b392cfef64123c5265aef67a5b90ba4cb11765d8",
    "figures": 2,
-   "mots_prose": 9402,
+   "mots_prose": 9448,
    "n_cellules": 312,
    "titres": [
     "Table of contents",
@@ -212,8 +211,8 @@
    ]
   },
   "en/fiscalite/_irp.html": {
-   "empreinte": "1caffdeb211d0fed067c5f6cffaf11f7e6ae4a8c",
-   "empreinte_cellules": "a89ae4c4d791075907d3c457c9390553f13e3245",
+   "empreinte": "ebd4e24f0ebefe50df83cbd1018de41b26cb94c6",
+   "empreinte_cellules": "4de61c812e0c33732327cd37d79035c91f1fa64b",
    "empreinte_titres": "4b3e7644ec8db3e4275c6f7d42479e9b4ed7c330",
    "figures": 1,
    "mots_prose": 9904,
@@ -341,11 +340,11 @@
    ]
   },
   "en/marche_travail/_salaire_minimum.html": {
-   "empreinte": "18986e14e70bceedc93b15f9ed03631c88f77fae",
-   "empreinte_cellules": "794d4a79c9b2eb5476584db5865d458bb5c0d79f",
+   "empreinte": "051e6aa85a30000d6c86bb7044d6c7be13c3ea18",
+   "empreinte_cellules": "a66fdea7e865845c4c011876e95724018d295581",
    "empreinte_titres": "4a210c97d5b8efbfc54958944f158e1806911326",
    "figures": 2,
-   "mots_prose": 9619,
+   "mots_prose": 9788,
    "n_cellules": 699,
    "titres": [
     "Table of contents",
@@ -369,8 +368,8 @@
    ]
   },
   "en/marche_travail/index.html": {
-   "empreinte": "f381361a5c110db7ee3923907e4ee9119d1288c5",
-   "empreinte_cellules": "9184de7ee57b16245b3bb4efb33f91dfc991b7ec",
+   "empreinte": "a974556672f9d3d2abad9063400421c95c34b783",
+   "empreinte_cellules": "df7271b7f453b567c16b92f8dded51c5cc56bb84",
    "empreinte_titres": "2b423c890818d772443715f73ae264515a1a6a96",
    "figures": 0,
    "mots_prose": 292,
@@ -411,11 +410,11 @@
    ]
   },
   "en/prestations_sociales/_pension_universal.html": {
-   "empreinte": "5fa589d595cbe826a29a4bfa18830e89a5dcd25c",
-   "empreinte_cellules": "02993c98ae9a13789f45c097750702d107ae641f",
+   "empreinte": "90be94d4719db867d0649d675f35b5b074cbf868",
+   "empreinte_cellules": "0b64e81345f1edd348492d4091543def28a7ac51",
    "empreinte_titres": "9329804b49ad3e7b8c2a898e1e895a5abc8a2f33",
    "figures": 0,
-   "mots_prose": 6802,
+   "mots_prose": 6800,
    "n_cellules": 158,
    "titres": [
     "Table of contents",
@@ -434,11 +433,11 @@
    ]
   },
   "en/prestations_sociales/_tekopora.html": {
-   "empreinte": "0e7fd3612b2b0f5966376c26e47b93b928267c2b",
-   "empreinte_cellules": "42307529d1f5b1cc3fe877c0cf3333b787257a80",
+   "empreinte": "4b76725da8aae6d4982fb007c26108193158a532",
+   "empreinte_cellules": "b6196dc3437942871ec2b9b59949f6cca51eb398",
    "empreinte_titres": "aa216b08281b570b6160c104158df89c3e5f6b78",
    "figures": 0,
-   "mots_prose": 3851,
+   "mots_prose": 4008,
    "n_cellules": 148,
    "titres": [
     "Table of contents",
@@ -472,12 +471,12 @@
    ]
   },
   "en/retraites/_caja_fiscal.html": {
-   "empreinte": "fb6214e3aa6e046227ed97e192c0b2a9e8e45ab4",
-   "empreinte_cellules": "18e96585901099a566fc7e89fbfebbe6789b36be",
+   "empreinte": "170e8cdc495bc958d6d34e1d2701a5180bfcf784",
+   "empreinte_cellules": "cfacb10e2631b5f8603101be785b48ba0fea8eff",
    "empreinte_titres": "5992f02109f3de71564ad98b345f9ab74958c55c",
    "figures": 2,
-   "mots_prose": 8355,
-   "n_cellules": 699,
+   "mots_prose": 8544,
+   "n_cellules": 707,
    "titres": [
     "Table of contents",
     "3 Public-sector pensions (Caja Fiscal)",
@@ -665,18 +664,17 @@
    ]
   },
   "es/contribute.html": {
-   "empreinte": "5dbe929a53da76dfe2d48c5d7520eb2b15fe0a54",
+   "empreinte": "71db1732e0692fdb3235b3a3aad0c7dea0985756",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "8c2e28e7e0a43f6ec73525a03b67bba6394c1f64",
+   "empreinte_titres": "6e864541b1fbd86416b5ddb76b74382b89b024a6",
    "figures": 0,
-   "mots_prose": 1006,
+   "mots_prose": 685,
    "n_cellules": 0,
    "titres": [
     "Contribuir",
     "Cómo contribuir",
     "Los textos buscados",
     "Salario mínimo legal",
-    "Impuesto a la Renta Personal (IRP)",
     "Impuesto al Valor Agregado (IVA)",
     "Aportes al IPS",
     "Caja Fiscal",
@@ -707,11 +705,11 @@
    ]
   },
   "es/cotisations_sociales/_ips.html": {
-   "empreinte": "9e99fcca13450f977c2907f1b3b8f5af6ba1d418",
-   "empreinte_cellules": "94e210ef097be472f6fee4e222d2235af7bf2c22",
+   "empreinte": "aeb96e131467d5ef77c6a0d85b9525819137b377",
+   "empreinte_cellules": "69c1a04295e334337135f6b6d16ac6daebac190b",
    "empreinte_titres": "17533314b497b57d4f0a9b8234d701624975bb2b",
    "figures": 2,
-   "mots_prose": 9836,
+   "mots_prose": 9882,
    "n_cellules": 312,
    "titres": [
     "Tabla de contenidos",
@@ -775,8 +773,8 @@
    ]
   },
   "es/fiscalite/_irp.html": {
-   "empreinte": "47f4d0b4663340483a1cd83c56c52bfea660b166",
-   "empreinte_cellules": "9be7887b75ef44d0b305f4135e8a317161021745",
+   "empreinte": "e8f9600bc683265fe56e5733a2c34bf9abca92d5",
+   "empreinte_cellules": "76572bc68329983387612ad3dd1af37cdd56760a",
    "empreinte_titres": "dd1ba19129e1ce04e01d08e18ac0cf18ed252087",
    "figures": 1,
    "mots_prose": 10486,
@@ -904,11 +902,11 @@
    ]
   },
   "es/marche_travail/_salaire_minimum.html": {
-   "empreinte": "c8aedb911b4e074dc45872d0f06f2cc9b60d6c61",
-   "empreinte_cellules": "d569c51a00931b61f571de9bc2e8c361123137ae",
+   "empreinte": "e2424647956711a22fc68dba78b86b48a5f826ad",
+   "empreinte_cellules": "f1d02d5b09717d76cc60d338f0f99d1c856080ed",
    "empreinte_titres": "ab657f6496226425823dadc9266076a49e7c4111",
    "figures": 2,
-   "mots_prose": 9967,
+   "mots_prose": 10137,
    "n_cellules": 699,
    "titres": [
     "Tabla de contenidos",
@@ -932,8 +930,8 @@
    ]
   },
   "es/marche_travail/index.html": {
-   "empreinte": "ec13d78d31a96e44b46d18b8dba61fd0e572345e",
-   "empreinte_cellules": "d2557209d36906a477dbfe32d8bfcce75aebf744",
+   "empreinte": "54abba9dc99dbaa8c0ed8447815b90b7ca1d0164",
+   "empreinte_cellules": "037dd2c244ccba75aa8d70f67efe26edfd30a5c2",
    "empreinte_titres": "2b5ff4e877e6a058f64ab597906bb0115ddf16d4",
    "figures": 0,
    "mots_prose": 329,
@@ -974,11 +972,11 @@
    ]
   },
   "es/prestations_sociales/_pension_universal.html": {
-   "empreinte": "d0f13ea1748c2b91b48391643801251bb0aab754",
-   "empreinte_cellules": "64b89c016a4cc846e325b1e26772edb7d2f9cf73",
+   "empreinte": "96aa1df9dfd77aca98c5635e189fe059aee9cf29",
+   "empreinte_cellules": "5ecd04d5f4fe031af451088418a9a567b2f32ed0",
    "empreinte_titres": "2f225e6a0ea9fdfd5dc31c6f6784aab2bb2ec76a",
    "figures": 0,
-   "mots_prose": 7066,
+   "mots_prose": 7065,
    "n_cellules": 158,
    "titres": [
     "Tabla de contenidos",
@@ -997,11 +995,11 @@
    ]
   },
   "es/prestations_sociales/_tekopora.html": {
-   "empreinte": "20fc288bc673749031c2fa8050053e2bfe0cfb07",
-   "empreinte_cellules": "52a747e8e624a420421eb55b21f0ff541de76b2a",
+   "empreinte": "d8fe67611f8c00a157276e30a18d5dc9d1040ba7",
+   "empreinte_cellules": "3cdd4be5b7ce70203877e71e5d7ab4b8bfc811d1",
    "empreinte_titres": "148fb2485bc735fd31e1bc9dcdb2906e8ae5d10d",
    "figures": 0,
-   "mots_prose": 4010,
+   "mots_prose": 4172,
    "n_cellules": 148,
    "titres": [
     "Tabla de contenidos",
@@ -1035,12 +1033,12 @@
    ]
   },
   "es/retraites/_caja_fiscal.html": {
-   "empreinte": "c43185c457b428a30781f18aeedef2d6d6eb26ef",
-   "empreinte_cellules": "039a4c5b785e90464628422c497532b8e1e080d9",
+   "empreinte": "e0d0c60d19d9831695c551a58942eac1ccf6abd9",
+   "empreinte_cellules": "4d5bb3250d1a3353cb25a1fb2e7ae5c8c2826f6b",
    "empreinte_titres": "bf68506c34ab62b67946e12281dff447cb02fb90",
    "figures": 2,
-   "mots_prose": 8771,
-   "n_cellules": 699,
+   "mots_prose": 8971,
+   "n_cellules": 707,
    "titres": [
     "Tabla de contenidos",
     "3 Jubilaciones del sector público (Caja Fiscal)",
