@@ -1,0 +1,1706 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Glossary – The framework</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./_pauvrete.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-0f5e8572819181220be996ad2a7690ab.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<style id="socle-optimise-css">.tab-pane:not(.active){content-visibility:auto;contain-intrinsic-size:auto 600px}</style></head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./_glossaire.html">Appendices</a></li><li class="breadcrumb-item"><a href="./_glossaire.html">Glossary</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">The framework</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/public-policy-guides/paraguay" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Overview</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./_macro.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Paraguay in figures: GDP, taxes and social security</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./_pauvrete.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Monetary poverty</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Appendices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./_glossaire.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#g-cotizante-activo" id="toc-g-cotizante-activo" class="nav-link active" data-scroll-target="#g-cotizante-activo">Active contributor (cotizante activo)</a></li>
+  <li><a href="#g-deficit-actuarial" id="toc-g-deficit-actuarial" class="nav-link" data-scroll-target="#g-deficit-actuarial">Actuarial deficit</a></li>
+  <li><a href="#g-canasta-basica" id="toc-g-canasta-basica" class="nav-link" data-scroll-target="#g-canasta-basica">Basic consumption basket</a></li>
+  <li><a href="#g-canasta-basica-de-alimentos" id="toc-g-canasta-basica-de-alimentos" class="nav-link" data-scroll-target="#g-canasta-basica-de-alimentos">Basic food basket (CBA)</a></li>
+  <li><a href="#g-caja-fiscal" id="toc-g-caja-fiscal" class="nav-link" data-scroll-target="#g-caja-fiscal">Caja Fiscal (public-sector pension system)</a></li>
+  <li><a href="#g-administracion-central" id="toc-g-administracion-central" class="nav-link" data-scroll-target="#g-administracion-central">Central administration (Administración Central)</a></li>
+  <li><a href="#g-programa-civil" id="toc-g-programa-civil" class="nav-link" data-scroll-target="#g-programa-civil">Civil programme (Programa Civil)</a></li>
+  <li><a href="#g-ephc" id="toc-g-ephc" class="nav-link" data-scroll-target="#g-ephc">Continuous Permanent Household Survey (EPHC) (EPHC)</a></li>
+  <li><a href="#g-linea-de-pobreza-extrema" id="toc-g-linea-de-pobreza-extrema" class="nav-link" data-scroll-target="#g-linea-de-pobreza-extrema">Extreme poverty line (LPE) (LPE)</a></li>
+  <li><a href="#g-pib-base-2014" id="toc-g-pib-base-2014" class="nav-link" data-scroll-target="#g-pib-base-2014">GDP, base year 2014</a></li>
+  <li><a href="#g-indice-de-gini" id="toc-g-indice-de-gini" class="nav-link" data-scroll-target="#g-indice-de-gini">Gini index</a></li>
+  <li><a href="#g-mefp2001" id="toc-g-mefp2001" class="nav-link" data-scroll-target="#g-mefp2001">Government Finance Statistics Manual 2001 (MEFP 2001)</a></li>
+  <li><a href="#g-eigcv" id="toc-g-eigcv" class="nav-link" data-scroll-target="#g-eigcv">Income and expenditure and living conditions survey (EIGCV) (EIGCV)</a></li>
+  <li><a href="#g-sico" id="toc-g-sico" class="nav-link" data-scroll-target="#g-sico">Integrated Accounting System (SICO)</a></li>
+  <li><a href="#g-comite-tecnico-interinstitucional-de-pobreza" id="toc-g-comite-tecnico-interinstitucional-de-pobreza" class="nav-link" data-scroll-target="#g-comite-tecnico-interinstitucional-de-pobreza">Interinstitutional Technical Poverty Committee</a></li>
+  <li><a href="#g-desviacion-logaritmica-media" id="toc-g-desviacion-logaritmica-media" class="nav-link" data-scroll-target="#g-desviacion-logaritmica-media">Mean log deviation</a></li>
+  <li><a href="#g-mds" id="toc-g-mds" class="nav-link" data-scroll-target="#g-mds">Ministry of Social Development (MDS) (MDS)</a></li>
+  <li><a href="#g-pobreza-monetaria" id="toc-g-pobreza-monetaria" class="nav-link" data-scroll-target="#g-pobreza-monetaria">Monetary poverty</a></li>
+  <li><a href="#g-dna" id="toc-g-dna" class="nav-link" data-scroll-target="#g-dna">National Directorate of Customs (DNA)</a></li>
+  <li><a href="#g-dnit" id="toc-g-dnit" class="nav-link" data-scroll-target="#g-dnit">National Directorate of Tax Revenue (DNIT) (DNIT)</a></li>
+  <li><a href="#g-razon-p90-p10" id="toc-g-razon-p90-p10" class="nav-link" data-scroll-target="#g-razon-p90-p10">P90/P10 ratio</a></li>
+  <li><a href="#g-ingreso-per-capita" id="toc-g-ingreso-per-capita" class="nav-link" data-scroll-target="#g-ingreso-per-capita">Per capita income</a></li>
+  <li><a href="#g-irp" id="toc-g-irp" class="nav-link" data-scroll-target="#g-irp">Personal income tax (IRP)</a></li>
+  <li><a href="#g-brecha-pobreza" id="toc-g-brecha-pobreza" class="nav-link" data-scroll-target="#g-brecha-pobreza">Poverty gap</a></li>
+  <li><a href="#g-linea-de-pobreza" id="toc-g-linea-de-pobreza" class="nav-link" data-scroll-target="#g-linea-de-pobreza">Poverty line (total, LPT) (LPT)</a></li>
+  <li><a href="#g-severidad-pobreza" id="toc-g-severidad-pobreza" class="nav-link" data-scroll-target="#g-severidad-pobreza">Poverty severity</a></li>
+  <li><a href="#g-icv" id="toc-g-icv" class="nav-link" data-scroll-target="#g-icv">Quality of Life Index (ICV) (ICV)</a></li>
+  <li><a href="#g-jubilado-pensionado" id="toc-g-jubilado-pensionado" class="nav-link" data-scroll-target="#g-jubilado-pensionado">Retiree and pensioner (jubilado, pensionado)</a></li>
+  <li><a href="#g-almuerzo-escolar" id="toc-g-almuerzo-escolar" class="nav-link" data-scroll-target="#g-almuerzo-escolar">School lunch</a></li>
+  <li><a href="#g-situfin" id="toc-g-situfin" class="nav-link" data-scroll-target="#g-situfin">SITUFIN (financial situation report of the central administration) (SITUFIN)</a></li>
+  <li><a href="#g-ips" id="toc-g-ips" class="nav-link" data-scroll-target="#g-ips">Social Insurance Institute (IPS) (IPS)</a></li>
+  <li><a href="#g-presion-tributaria" id="toc-g-presion-tributaria" class="nav-link" data-scroll-target="#g-presion-tributaria">Tax burden (presión tributaria)</a></li>
+  <li><a href="#g-tekopora" id="toc-g-tekopora" class="nav-link" data-scroll-target="#g-tekopora">Tekoporã (Tekoporã Mbarete)</a></li>
+  <li><a href="#g-iva" id="toc-g-iva" class="nav-link" data-scroll-target="#g-iva">Value added tax (IVA)</a></li>
+  <li><a href="#g-hambre-cero" id="toc-g-hambre-cero" class="nav-link" data-scroll-target="#g-hambre-cero">Zero Hunger</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/public-policy-guides/paraguay/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+<!-- Engendré par ppg-structure (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="You are here"><ol><li><a href="../index.html" data-socle-href="../index.html">Public Policy Guide — Paraguay</a></li><li><a href="../index.html#partie-1" data-socle-href="../index.html#partie-1">I. The framework</a></li><li><a href="index.html" data-socle-href="index.html">The framework</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./_glossaire.html">Appendices</a></li><li class="breadcrumb-item"><a href="./_glossaire.html">Glossary</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Glossary</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!-- Fichier engendré par le socle (socle.glossaire) — ne pas éditer. Source : glossaire.yml -->
+<section id="g-cotizante-activo" class="level2">
+<h2 class="anchored" data-anchor-id="g-cotizante-activo">Active contributor (cotizante activo)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-cotizante-activo">Español → Cotizante activo</a></p>
+<p>In the MTESS statistical bulletin, a person with at least one wage declared in December, or failing that in October or November.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="mtess_bess_2025">(<a href="#ref-mtess_bess_2025" role="doc-biblioref">Ministerio de Trabajo, Empleo y Seguridad Social, Dirección General de Seguridad Social 2026</a>)</span></p>
+<p><em>See also:</em> <a href="#g-jubilado-pensionado">Retiree and pensioner (jubilado, pensionado)</a></p>
+</section>
+<section id="g-deficit-actuarial" class="level2">
+<h2 class="anchored" data-anchor-id="g-deficit-actuarial">Actuarial deficit</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-deficit-actuarial">Español → Déficit actuarial</a></p>
+<p>In the MEF’s evaluation of the Caja Fiscal, the mathematical reserves less future contributions and accumulated surpluses, in US dollars.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="mef-informe-actuarial-caja-fiscal-2026">(<a href="#ref-mef-informe-actuarial-caja-fiscal-2026" role="doc-biblioref">Ministerio de Economía y Finanzas 2026a</a>)</span></p>
+<p><em>See also:</em> <a href="#g-caja-fiscal">Caja Fiscal (public-sector pension system)</a>, <a href="#g-programa-civil">Civil programme (Programa Civil)</a></p>
+</section>
+<section id="g-canasta-basica" class="level2">
+<h2 class="anchored" data-anchor-id="g-canasta-basica">Basic consumption basket</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-canasta-basica">Español → Canasta básica de consumo</a></p>
+<p>Basket of goods and services whose cost gives the poverty line; the food part gives the extreme poverty line.</p>
+<p><em>See also:</em> <a href="#g-linea-de-pobreza">Poverty line (total, LPT)</a>, <a href="#g-pobreza-monetaria">Monetary poverty</a></p>
+</section>
+<section id="g-canasta-basica-de-alimentos" class="level2">
+<h2 class="anchored" data-anchor-id="g-canasta-basica-de-alimentos">Basic food basket (CBA)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-canasta-basica-de-alimentos">Español → Canasta Básica de Alimentos (CBA)</a></p>
+<p>Food part of the basic consumption basket, whose calorie and protein content meets minimum nutritional requirements; its cost is the extreme poverty line.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ine_pobreza_monetaria_2025">(<a href="#ref-ine_pobreza_monetaria_2025" role="doc-biblioref">Instituto Nacional de Estadística (INE) 2026c, pp. 5–6</a>)</span></p>
+<p><em>See also:</em> <a href="#g-canasta-basica">Basic consumption basket</a>, <a href="#g-linea-de-pobreza-extrema">Extreme poverty line (LPE)</a></p>
+</section>
+<section id="g-caja-fiscal" class="level2">
+<h2 class="anchored" data-anchor-id="g-caja-fiscal">Caja Fiscal (public-sector pension system)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-caja-fiscal">Español → Caja Fiscal</a></p>
+<p>Pension system for public servants — civil administration, teachers, university teaching staff, judges, the armed forces and the police — administered by the Ministry of Economy and Finance and reformed by Ley 2345/2003 and Ley 7633/2026.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ley7633_2026">(<a href="#ref-ley7633_2026" role="doc-biblioref">Ley N° 7633 que establece medidas para la reforma del sistema de jubilaciones y pensiones del sector público (de la reforma de la Caja Fiscal)</a>)</span></p>
+<p><em>References:</em> <span class="citation" data-cites="ley2345_2003">(<a href="#ref-ley2345_2003" role="doc-biblioref">Ley N° 2345 de reforma y sostenibilidad de la Caja Fiscal. Sistema de jubilaciones y pensiones del sector público</a>)</span> <span class="citation" data-cites="mef_caja_fiscal_2026">(<a href="#ref-mef_caja_fiscal_2026" role="doc-biblioref">Ministerio de Economía y Finanzas 2026e</a>)</span></p>
+</section>
+<section id="g-administracion-central" class="level2">
+<h2 class="anchored" data-anchor-id="g-administracion-central">Central administration (Administración Central)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-administracion-central">Español → Administración Central</a></p>
+<p>Institutional scope of the MEF’s budgetary series: the central government’s own accounts, narrower than general government and the public sector as a whole.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="mef-mefp2001-administracion-central-2003-2025">(<a href="#ref-mef-mefp2001-administracion-central-2003-2025" role="doc-biblioref">Ministerio de Economía y Finanzas 2026d</a>)</span></p>
+<p><em>See also:</em> <a href="#g-mefp2001">Government Finance Statistics Manual 2001</a>, <a href="#g-situfin">SITUFIN (financial situation report of the central administration)</a></p>
+<p><em>References:</em> <span class="citation" data-cites="mef_ifp_2025">(<a href="#ref-mef_ifp_2025" role="doc-biblioref">Ministerio de Economía y Finanzas 2026b</a>)</span></p>
+</section>
+<section id="g-programa-civil" class="level2">
+<h2 class="anchored" data-anchor-id="g-programa-civil">Civil programme (Programa Civil)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-programa-civil">Español → Programa Civil</a></p>
+<p>Civil part of the Caja Fiscal, evaluated separately from the non-civil programme, which covers the police and the armed forces.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="mef-informe-actuarial-caja-fiscal-2026">(<a href="#ref-mef-informe-actuarial-caja-fiscal-2026" role="doc-biblioref">Ministerio de Economía y Finanzas 2026a</a>)</span></p>
+<p><em>See also:</em> <a href="#g-caja-fiscal">Caja Fiscal (public-sector pension system)</a>, <a href="#g-deficit-actuarial">Actuarial deficit</a></p>
+</section>
+<section id="g-ephc" class="level2">
+<h2 class="anchored" data-anchor-id="g-ephc">Continuous Permanent Household Survey (EPHC) (EPHC)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-ephc">Español → Encuesta Permanente de Hogares Continua (EPHC)</a></p>
+<p>Household survey of the National Institute of Statistics, carried out from January to December, from which the official poverty rates are computed.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ine_pobreza_monetaria_2025">(<a href="#ref-ine_pobreza_monetaria_2025" role="doc-biblioref">Instituto Nacional de Estadística (INE) 2026c, p. 3</a>)</span></p>
+<p><em>See also:</em> <a href="#g-pobreza-monetaria">Monetary poverty</a></p>
+</section>
+<section id="g-linea-de-pobreza-extrema" class="level2">
+<h2 class="anchored" data-anchor-id="g-linea-de-pobreza-extrema">Extreme poverty line (LPE) (LPE)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-linea-de-pobreza-extrema">Español → Línea de Pobreza Extrema (LPE)</a></p>
+<p>Monthly cost per person of the basic food basket; a person whose household income is below it is counted as extremely poor.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ine_pobreza_monetaria_2025">(<a href="#ref-ine_pobreza_monetaria_2025" role="doc-biblioref">Instituto Nacional de Estadística (INE) 2026c, p. 5</a>)</span></p>
+<p><em>See also:</em> <a href="#g-linea-de-pobreza">Poverty line (total, LPT)</a>, <a href="#g-canasta-basica-de-alimentos">Basic food basket</a>, <a href="#g-pobreza-monetaria">Monetary poverty</a></p>
+</section>
+<section id="g-pib-base-2014" class="level2">
+<h2 class="anchored" data-anchor-id="g-pib-base-2014">GDP, base year 2014</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-pib-base-2014">Español → PIB año base 2014</a></p>
+<p>Nominal gross domestic product of the Banco Central del Paraguay, with 2014 as base year, used as denominator of every ratio to GDP in the guide.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="dnit-presion-tributaria-2009-2020">(<a href="#ref-dnit-presion-tributaria-2009-2020" role="doc-biblioref">Dirección Nacional de Ingresos Tributarios, Asesoría Económica 2021</a>)</span></p>
+<p><em>References:</em> <span class="citation" data-cites="mef-situfin-2025-12">(<a href="#ref-mef-situfin-2025-12" role="doc-biblioref">Ministerio de Economía y Finanzas 2026c</a>)</span></p>
+</section>
+<section id="g-indice-de-gini" class="level2">
+<h2 class="anchored" data-anchor-id="g-indice-de-gini">Gini index</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-indice-de-gini">Español → Índice de Gini</a></p>
+<p>Measure of income inequality, equal to 0 when all incomes are equal and 1 when a single person receives all income.</p>
+<p><em>See also:</em> <a href="#g-ingreso-per-capita">Per capita income</a></p>
+</section>
+<section id="g-mefp2001" class="level2">
+<h2 class="anchored" data-anchor-id="g-mefp2001">Government Finance Statistics Manual 2001 (MEFP 2001)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-mefp2001">Español → Manual de Estadísticas de Finanzas Públicas 2001</a></p>
+<p>IMF manual (2001) according to which the MEF presents the annual series of the central administration for 2003-2025, with amounts, shares of GDP and annual changes.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="mef-mefp2001-administracion-central-2003-2025">(<a href="#ref-mef-mefp2001-administracion-central-2003-2025" role="doc-biblioref">Ministerio de Economía y Finanzas 2026d</a>)</span></p>
+<p><em>See also:</em> <a href="#g-situfin">SITUFIN (financial situation report of the central administration)</a>, <a href="#g-administracion-central">Central administration (Administración Central)</a></p>
+</section>
+<section id="g-eigcv" class="level2">
+<h2 class="anchored" data-anchor-id="g-eigcv">Income and expenditure and living conditions survey (EIGCV) (EIGCV)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-eigcv">Español → Encuesta de Ingresos y Gastos y de Condiciones de Vida (EIGCV)</a></p>
+<p>Survey of 2011/2012 from which the content of the baskets that define the poverty lines is drawn; its method has not been read here.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ine_pobreza_monetaria_2025">(<a href="#ref-ine_pobreza_monetaria_2025" role="doc-biblioref">Instituto Nacional de Estadística (INE) 2026c, p. 5</a>)</span></p>
+<p><em>See also:</em> <a href="#g-canasta-basica">Basic consumption basket</a>, <a href="#g-canasta-basica-de-alimentos">Basic food basket</a></p>
+</section>
+<section id="g-sico" class="level2">
+<h2 class="anchored" data-anchor-id="g-sico">Integrated Accounting System (SICO)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-sico">Español → Sistema Integrado de Contabilidad</a></p>
+<p>The government’s integrated accounting system, whose records feed the revenue published in the SITUFIN reports.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="mef-situfin-2025-12">(<a href="#ref-mef-situfin-2025-12" role="doc-biblioref">Ministerio de Economía y Finanzas 2026c</a>)</span></p>
+<p><em>See also:</em> <a href="#g-situfin">SITUFIN (financial situation report of the central administration)</a></p>
+</section>
+<section id="g-comite-tecnico-interinstitucional-de-pobreza" class="level2">
+<h2 class="anchored" data-anchor-id="g-comite-tecnico-interinstitucional-de-pobreza">Interinstitutional Technical Poverty Committee</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-comite-tecnico-interinstitucional-de-pobreza">Español → Comité Técnico Interinstitucional de Pobreza</a></p>
+<p>Body that brings together representatives of public institutions, international agencies and expert researchers on poverty, set up in 2009 and still in place; the National Institute of Statistics agrees with it the method of measuring monetary poverty (INE, 2025).</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ine_pobreza_monetaria_2025">(<a href="#ref-ine_pobreza_monetaria_2025" role="doc-biblioref">Instituto Nacional de Estadística (INE) 2026c, p. 4</a> y 7)</span></p>
+<p><em>See also:</em> <a href="#g-pobreza-monetaria">Monetary poverty</a></p>
+<p><em>References:</em> <span class="citation" data-cites="ine_noticia_pobreza_2025">(<a href="#ref-ine_noticia_pobreza_2025" role="doc-biblioref">Instituto Nacional de Estadística (INE) 2026b</a>)</span></p>
+</section>
+<section id="g-desviacion-logaritmica-media" class="level2">
+<h2 class="anchored" data-anchor-id="g-desviacion-logaritmica-media">Mean log deviation</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-desviacion-logaritmica-media">Español → Desviación logarítmica media</a></p>
+<p>Inequality measure of the generalised entropy family, equal to zero for an equal distribution of income and rising, without upper bound, with inequality.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ine-diptico-desigualdad-2022-2025">(<a href="#ref-ine-diptico-desigualdad-2022-2025" role="doc-biblioref">Instituto Nacional de Estadística (INE) 2026a</a>)</span></p>
+<p><em>See also:</em> <a href="#g-indice-de-gini">Gini index</a>, <a href="#g-razon-p90-p10">P90/P10 ratio</a></p>
+</section>
+<section id="g-mds" class="level2">
+<h2 class="anchored" data-anchor-id="g-mds">Ministry of Social Development (MDS) (MDS)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-mds">Español → Ministerio de Desarrollo Social</a></p>
+<p>Ministry in charge of the universal pension for older persons and of the Tekoporã programme, created in 2018 by raising the Social Action Secretariat to ministerial rank (Ley 6137/2018).</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ley6137_2018">(<a href="#ref-ley6137_2018" role="doc-biblioref">Ley N° 6137 que eleva al rango de Ministerio a la Secretaría de Acción Social y pasa a denominarse Ministerio de Desarrollo Social</a>)</span></p>
+<p><em>References:</em> <span class="citation" data-cites="ley7322_2024">(<a href="#ref-ley7322_2024" role="doc-biblioref">Ley N° 7322 que establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión</a>)</span> <span class="citation" data-cites="mds_tekopora">(<a href="#ref-mds_tekopora" role="doc-biblioref">Ministerio de Desarrollo Social</a>)</span></p>
+</section>
+<section id="g-pobreza-monetaria" class="level2">
+<h2 class="anchored" data-anchor-id="g-pobreza-monetaria">Monetary poverty</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-pobreza-monetaria">Español → Pobreza monetaria (total y extrema)</a></p>
+<p>Share of the population whose income is below the poverty line; extreme poverty uses the food basket as the line (National Institute of Statistics, household survey).</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ine_pobreza_monetaria_2025">(<a href="#ref-ine_pobreza_monetaria_2025" role="doc-biblioref">Instituto Nacional de Estadística (INE) 2026c, p. 5</a>)</span></p>
+<p><em>Official term:</em> <span class="citation" data-cites="ine_pobreza_monetaria_2025">(<a href="#ref-ine_pobreza_monetaria_2025" role="doc-biblioref">Instituto Nacional de Estadística (INE) 2026c</a>)</span></p>
+<p><em>See also:</em> <a href="#g-linea-de-pobreza">Poverty line (total, LPT)</a>, <a href="#g-canasta-basica">Basic consumption basket</a></p>
+</section>
+<section id="g-dna" class="level2">
+<h2 class="anchored" data-anchor-id="g-dna">National Directorate of Customs (DNA)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-dna">Español → Dirección Nacional de Aduanas</a></p>
+<p>Customs administration, absorbed in 2023 by the DNIT, where it is now the Gerencia General de Aduanas.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ley7143_2023">(<a href="#ref-ley7143_2023" role="doc-biblioref">Ley N° 7143 Que crea la Dirección Nacional de Ingresos Tributarios</a>, arts. 5 y 23)</span></p>
+<p><em>See also:</em> <a href="#g-dnit">National Directorate of Tax Revenue (DNIT)</a>, <a href="#g-presion-tributaria">Tax burden (presión tributaria)</a></p>
+<p><em>References:</em> <span class="citation" data-cites="dnit-presion-tributaria-2009-2020">(<a href="#ref-dnit-presion-tributaria-2009-2020" role="doc-biblioref">Dirección Nacional de Ingresos Tributarios, Asesoría Económica 2021</a>)</span></p>
+</section>
+<section id="g-dnit" class="level2">
+<h2 class="anchored" data-anchor-id="g-dnit">National Directorate of Tax Revenue (DNIT) (DNIT)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-dnit">Español → Dirección Nacional de Ingresos Tributarios</a></p>
+<p>Paraguay’s tax and customs administration, created by Ley 7143/2023 as an autonomous public body (art. 1). It took over the Subsecretaría de Estado de Tributación (SET) and the customs directorate, now its Gerencia General de Impuestos Internos and Gerencia General de Aduanas (arts. 5 and 23); in force from August 2023 (Decreto 82/2023).</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ley7143_2023">(<a href="#ref-ley7143_2023" role="doc-biblioref">Ley N° 7143 Que crea la Dirección Nacional de Ingresos Tributarios</a>, arts. 1 y 23)</span></p>
+<p><em>References:</em> <span class="citation" data-cites="decreto82_2023">(<a href="#ref-decreto82_2023" role="doc-biblioref">Decreto N° 82 por el cual se establece la vigencia de la Ley N° 7143/2023 y las disposiciones transitorias para su efectiva implementación</a>)</span> <span class="citation" data-cites="mef_ifp_2024">(<a href="#ref-mef_ifp_2024" role="doc-biblioref">Ministerio de Economía y Finanzas 2025</a>)</span></p>
+</section>
+<section id="g-razon-p90-p10" class="level2">
+<h2 class="anchored" data-anchor-id="g-razon-p90-p10">P90/P10 ratio</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-razon-p90-p10">Español → Razón P90/P10</a></p>
+<p>Ratio of the upper limit of the ninth income decile to that of the first: the income of the rich as a multiple of that of the poor. It compares only the two ends of the distribution.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ine-diptico-desigualdad-2022-2025">(<a href="#ref-ine-diptico-desigualdad-2022-2025" role="doc-biblioref">Instituto Nacional de Estadística (INE) 2026a</a>)</span></p>
+<p><em>See also:</em> <a href="#g-indice-de-gini">Gini index</a>, <a href="#g-desviacion-logaritmica-media">Mean log deviation</a></p>
+</section>
+<section id="g-ingreso-per-capita" class="level2">
+<h2 class="anchored" data-anchor-id="g-ingreso-per-capita">Per capita income</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-ingreso-per-capita">Español → Ingreso per cápita</a></p>
+<p>Sum of all household income minus tax paid, divided by the number of persons usually resident in the household, excluding live-in domestic employees.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ine_pobreza_monetaria_2025">(<a href="#ref-ine_pobreza_monetaria_2025" role="doc-biblioref">Instituto Nacional de Estadística (INE) 2026c, p. 32</a>)</span></p>
+<p><em>See also:</em> <a href="#g-pobreza-monetaria">Monetary poverty</a>, <a href="#g-linea-de-pobreza">Poverty line (total, LPT)</a></p>
+</section>
+<section id="g-irp" class="level2">
+<h2 class="anchored" data-anchor-id="g-irp">Personal income tax (IRP)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-irp">Español → Impuesto a la Renta Personal</a></p>
+<p>Annual tax on the income of individuals (Ley 6380/2019, art. 47), settled separately for two categories: income from personal services (IRP-RSP) and income and gains from capital (IRP-RGC).</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 47)</span></p>
+<p><em>References:</em> <span class="citation" data-cites="decreto3184_2019">(<a href="#ref-decreto3184_2019" role="doc-biblioref">Decreto N° 3184/2019 por el cual se reglamenta el Impuesto a la Renta Personal (IRP) establecido en la Ley N° 6380/2019</a>)</span> <span class="citation" data-cites="rg69_2020">(<a href="#ref-rg69_2020" role="doc-biblioref">Resolución General N° 69/2020 por la cual se reglamentan las disposiciones relativas al Impuesto a la Renta Personal (IRP) y se aprueban los formularios de declaraciones juradas</a>)</span></p>
+</section>
+<section id="g-brecha-pobreza" class="level2">
+<h2 class="anchored" data-anchor-id="g-brecha-pobreza">Poverty gap</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-brecha-pobreza">Español → Brecha de la pobreza (intensidad)</a></p>
+<p>Difference between the average income of the poor and the total poverty line, as a proportion of the line: the share of the cost of the basic consumption basket that a poor household, on average, does not cover with its income. It says how poor the poor are.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ine_pobreza_monetaria_2025">(<a href="#ref-ine_pobreza_monetaria_2025" role="doc-biblioref">Instituto Nacional de Estadística (INE) 2026c, pp. 17, 27</a>)</span></p>
+<p><em>See also:</em> <a href="#g-pobreza-monetaria">Monetary poverty</a>, <a href="#g-severidad-pobreza">Poverty severity</a></p>
+</section>
+<section id="g-linea-de-pobreza" class="level2">
+<h2 class="anchored" data-anchor-id="g-linea-de-pobreza">Poverty line (total, LPT) (LPT)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-linea-de-pobreza">Español → Línea de Pobreza Total (LPT)</a></p>
+<p>Monthly income per person needed to buy the basic consumption basket, set separately for urban and rural areas.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ine_pobreza_monetaria_2025">(<a href="#ref-ine_pobreza_monetaria_2025" role="doc-biblioref">Instituto Nacional de Estadística (INE) 2026c, p. 5</a>)</span></p>
+<p><em>See also:</em> <a href="#g-pobreza-monetaria">Monetary poverty</a>, <a href="#g-canasta-basica">Basic consumption basket</a>, <a href="#g-linea-de-pobreza-extrema">Extreme poverty line (LPE)</a></p>
+</section>
+<section id="g-severidad-pobreza" class="level2">
+<h2 class="anchored" data-anchor-id="g-severidad-pobreza">Poverty severity</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-severidad-pobreza">Español → Severidad de la pobreza</a></p>
+<p>Poverty measure that gives greater weight to the relative distances of the poorest from the line; the INE reads it as a measure of the inequality of income among the poor.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ine_pobreza_monetaria_2025">(<a href="#ref-ine_pobreza_monetaria_2025" role="doc-biblioref">Instituto Nacional de Estadística (INE) 2026c, pp. 19, 27</a>)</span></p>
+<p><em>See also:</em> <a href="#g-pobreza-monetaria">Monetary poverty</a>, <a href="#g-brecha-pobreza">Poverty gap</a></p>
+</section>
+<section id="g-icv" class="level2">
+<h2 class="anchored" data-anchor-id="g-icv">Quality of Life Index (ICV) (ICV)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-icv">Español → Índice de Calidad de Vida</a></p>
+<p>Instrument that ranks the households with potential beneficiaries of the older-adult pension by the quality of life reached by their members (economic vulnerability) and by the non-economic vulnerability of the older adults, from the application of the Ficha Hogar; the official name of this version is Quality of Life Index – Older Adults (ICV-AM) (Decreto 3816/2020).</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="decreto3816_2020">(<a href="#ref-decreto3816_2020" role="doc-biblioref">Decreto N° 3816/2020 por el cual se reglamenta la Ley N° 6381/2020, «Que modifica y amplía la Ley N° 3728/2009, que establece el derecho a la pensión alimentaria para las personas adultas mayores en situación de pobreza»</a>, reglamento, § III (definiciones) y VI (selección))</span></p>
+<p><em>See also:</em> <a href="#g-tekopora">Tekoporã (Tekoporã Mbarete)</a></p>
+</section>
+<section id="g-jubilado-pensionado" class="level2">
+<h2 class="anchored" data-anchor-id="g-jubilado-pensionado">Retiree and pensioner (jubilado, pensionado)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-jubilado-pensionado">Español → Jubilado y pensionado</a></p>
+<p>In the MTESS statistical bulletin, a person receiving a retirement or survivor pension, counted in the month of December.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="mtess_bess_2025">(<a href="#ref-mtess_bess_2025" role="doc-biblioref">Ministerio de Trabajo, Empleo y Seguridad Social, Dirección General de Seguridad Social 2026</a>)</span></p>
+<p><em>See also:</em> <a href="#g-cotizante-activo">Active contributor (cotizante activo)</a></p>
+</section>
+<section id="g-almuerzo-escolar" class="level2">
+<h2 class="anchored" data-anchor-id="g-almuerzo-escolar">School lunch</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-almuerzo-escolar">Español → Almuerzo escolar</a></p>
+<p>Meal served to schoolchildren under the Hambre Cero programme; the INE values it and imputes it to the income of the households whose children receive it.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ine_pobreza_monetaria_2025">(<a href="#ref-ine_pobreza_monetaria_2025" role="doc-biblioref">Instituto Nacional de Estadística (INE) 2026c, p. 6</a>)</span></p>
+<p><em>See also:</em> <a href="#g-hambre-cero">Zero Hunger</a>, <a href="#g-ingreso-per-capita">Per capita income</a></p>
+</section>
+<section id="g-situfin" class="level2">
+<h2 class="anchored" data-anchor-id="g-situfin">SITUFIN (financial situation report of the central administration) (SITUFIN)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-situfin">Español → Informe de Situación Financiera de la Administración Central</a></p>
+<p>Report of the Ministry of Economy and Finance on the financial situation of the central administration, drawn from the SICO accounting records; published monthly, and as a long series for 1980-2022.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="mef-situfin-2025-12">(<a href="#ref-mef-situfin-2025-12" role="doc-biblioref">Ministerio de Economía y Finanzas 2026c</a>)</span></p>
+<p><em>See also:</em> <a href="#g-sico">Integrated Accounting System</a>, <a href="#g-mefp2001">Government Finance Statistics Manual 2001</a>, <a href="#g-administracion-central">Central administration (Administración Central)</a></p>
+<p><em>References:</em> <span class="citation" data-cites="mef-situfin-1980-2022">(<a href="#ref-mef-situfin-1980-2022" role="doc-biblioref">Ministerio de Hacienda / Ministerio de Economía y Finanzas 2024</a>)</span></p>
+</section>
+<section id="g-ips" class="level2">
+<h2 class="anchored" data-anchor-id="g-ips">Social Insurance Institute (IPS) (IPS)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-ips">Español → Instituto de Previsión Social</a></p>
+<p>Public body that runs compulsory social insurance for private-sector employees: health and maternity cover and, through its pension fund, retirement, disability and survivors’ pensions.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ley98_1992">(<a href="#ref-ley98_1992" role="doc-biblioref">Ley N° 98 que establece el régimen unificado de jubilaciones y pensiones y modifica las disposiciones del Decreto-Ley N° 1860/50</a>, art. 2)</span></p>
+<p><em>See also:</em> <a href="#g-caja-fiscal">Caja Fiscal (public-sector pension system)</a></p>
+</section>
+<section id="g-presion-tributaria" class="level2">
+<h2 class="anchored" data-anchor-id="g-presion-tributaria">Tax burden (presión tributaria)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-presion-tributaria">Español → Presión tributaria</a></p>
+<p>Tax revenue collected by the tax administration and customs as a share of GDP; it excludes social security contributions and so differs from the OECD’s tax-to-GDP ratio.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="dnit-presion-tributaria-2009-2020">(<a href="#ref-dnit-presion-tributaria-2009-2020" role="doc-biblioref">Dirección Nacional de Ingresos Tributarios, Asesoría Económica 2021</a>)</span></p>
+<p><em>See also:</em> <a href="#g-dnit">National Directorate of Tax Revenue (DNIT)</a>, <a href="#g-dna">National Directorate of Customs</a></p>
+<p><em>References:</em> <span class="citation" data-cites="ocde-revenue-statistics-lac-2026-paraguay">(<a href="#ref-ocde-revenue-statistics-lac-2026-paraguay" role="doc-biblioref">OECD 2026</a>)</span></p>
+</section>
+<section id="g-tekopora" class="level2">
+<h2 class="anchored" data-anchor-id="g-tekopora">Tekoporã (Tekoporã Mbarete)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-tekopora">Español → Tekoporã</a></p>
+<p>Conditional cash transfer programme of the Ministry of Social Development for families in poverty and extreme poverty, running since 2005 according to CEPAL and under Ley 4087/2011 since 2011; known in its present form as Tekoporã Mbarete.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="mds_tekopora">(<a href="#ref-mds_tekopora" role="doc-biblioref">Ministerio de Desarrollo Social</a>)</span></p>
+<p><em>See also:</em> <a href="#g-icv">Quality of Life Index (ICV)</a>, <a href="#g-mds">Ministry of Social Development (MDS)</a></p>
+<p><em>References:</em> <span class="citation" data-cites="ley4087_2011">(<a href="#ref-ley4087_2011" role="doc-biblioref">Ley N° 4087 de regulación de transferencias monetarias condicionadas</a>)</span> <span class="citation" data-cites="cepal_bpsnc_tekopora">(<a href="#ref-cepal_bpsnc_tekopora" role="doc-biblioref">CEPAL</a>)</span> <span class="citation" data-cites="mds_res433_2024">(<a href="#ref-mds_res433_2024" role="doc-biblioref">Resolución MDS N° 433/2024 que abroga la Resolución N° 563/2016 y aprueba el Manual Operativo del Programa Tekoporã</a>)</span></p>
+</section>
+<section id="g-iva" class="level2">
+<h2 class="anchored" data-anchor-id="g-iva">Value added tax (IVA)</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-iva">Español → Impuesto al Valor Agregado</a></p>
+<p>Tax on the sale of goods, on services other than salaried personal services, and on imports (art. 80); general rate 10 %, reduced rate 5 % (art. 90). Created by Ley 125/1991.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, arts. 80-106)</span></p>
+<p><em>References:</em> <span class="citation" data-cites="ley125_1991">(<a href="#ref-ley125_1991" role="doc-biblioref">Ley N° 125 Que establece el nuevo régimen tributario</a>)</span> <span class="citation" data-cites="ley2421_2004">(<a href="#ref-ley2421_2004" role="doc-biblioref">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal</a>)</span> <span class="citation" data-cites="decreto3107_2019">(<a href="#ref-decreto3107_2019" role="doc-biblioref">Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019</a>)</span></p>
+</section>
+<section id="g-hambre-cero" class="level2">
+<h2 class="anchored" data-anchor-id="g-hambre-cero">Zero Hunger</h2>
+<p><a href="../../es/cadre/_glossaire.html#g-hambre-cero">Español → Hambre Cero</a></p>
+<p>School feeding programme “Hambre Cero en Nuestras Escuelas”, financed by the National School Feeding Fund created by Ley 7264/2024; Decreto 1584/2024 extends it to all pupils enrolled in early, basic and secondary education in public or subsidised private schools, for every day of the school year.</p>
+<p><em>Source of the definition:</em> <span class="citation" data-cites="decreto1584_2024">(<a href="#ref-decreto1584_2024" role="doc-biblioref">Decreto N° 1584 por el cual se reglamenta la Ley N° 7264/2024 (Hambre Cero en Nuestras Escuelas y Sistema Educativo)</a>, arts. 3-4)</span></p>
+<p><em>References:</em> <span class="citation" data-cites="ley7264_2024">(<a href="#ref-ley7264_2024" role="doc-biblioref">Ley N° 7264 que crea el Fondo Nacional de Alimentación Escolar para la Universalización Equitativa de la Alimentación Escolar (Hambre Cero en Nuestras Escuelas y Sistema Educativo)</a>)</span></p>
+
+
+<div id="refs" class="references csl-bib-body" role="list">
+<div id="ref-cepal_bpsnc_tekopora" class="csl-entry" role="listitem">
+CEPAL, Tekoporã (2005-) – Programas de transferencias condicionadas, Base de datos de programas de protección social no contributiva en América Latina y el Caribe (BPSNC) <a href="https://dds.cepal.org/bpsnc/programa?id=27">https://dds.cepal.org/bpsnc/programa?id=27</a>.
+</div>
+<div id="ref-decreto1584_2024" class="csl-entry" role="listitem">
+Decreto N° 1584 por el cual se reglamenta la Ley N° 7264/2024 (Hambre Cero en Nuestras Escuelas y Sistema Educativo), Gaceta Oficial de la República del Paraguay, n° 80 <a href="https://www.gacetaoficial.gov.py/index/getDocumento/88319">https://www.gacetaoficial.gov.py/index/getDocumento/88319</a>.
+</div>
+<div id="ref-decreto3107_2019" class="csl-entry" role="listitem">
+Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019 <a href="https://impuestospy.com/impuestos/decreto-n-3-107-2019">https://impuestospy.com/impuestos/decreto-n-3-107-2019</a>.
+</div>
+<div id="ref-decreto3184_2019" class="csl-entry" role="listitem">
+Decreto N° 3184/2019 por el cual se reglamenta el Impuesto a la Renta Personal (IRP) establecido en la Ley N° 6380/2019, Gaceta Oficial de la República del Paraguay, n° 253 <a href="https://www.gacetaoficial.gov.py/index/detalle_publicacion/61714">https://www.gacetaoficial.gov.py/index/detalle_publicacion/61714</a>.
+</div>
+<div id="ref-decreto3816_2020" class="csl-entry" role="listitem">
+Decreto N° 3816/2020 por el cual se reglamenta la Ley N° 6381/2020, «Que modifica y amplía la Ley N° 3728/2009, que establece el derecho a la pensión alimentaria para las personas adultas mayores en situación de pobreza», Gaceta Oficial de la República del Paraguay, n° 138 <a href="https://www.gacetaoficial.gov.py/index/detalle_publicacion/63400">https://www.gacetaoficial.gov.py/index/detalle_publicacion/63400</a>.
+</div>
+<div id="ref-decreto82_2023" class="csl-entry" role="listitem">
+Decreto N° 82 por el cual se establece la vigencia de la Ley N° 7143/2023 y las disposiciones transitorias para su efectiva implementación, Gaceta Oficial de la República del Paraguay, n° 160 <a href="https://www.gacetaoficial.gov.py/index/detalle_publicacion/84559">https://www.gacetaoficial.gov.py/index/detalle_publicacion/84559</a>.
+</div>
+<div id="ref-dnit-presion-tributaria-2009-2020" class="csl-entry" role="listitem">
+Dirección Nacional de Ingresos Tributarios, Asesoría Económica (2021), Presión tributaria 2009-2020 (PIB año base 2014).
+</div>
+<div id="ref-ine-diptico-desigualdad-2022-2025" class="csl-entry" role="listitem">
+Instituto Nacional de Estadística (INE) (2026a), Desigualdad de ingresos 2022-2025 (díptico) <a href="https://www.ine.gov.py/Publicaciones/Biblioteca/documento/312/Diptico%20desigualdad%20de%20ingresos_2022-2025_INE.pdf">https://www.ine.gov.py/Publicaciones/Biblioteca/documento/312/Diptico%20desigualdad%20de%20ingresos_2022-2025_INE.pdf</a>.
+</div>
+<div id="ref-ine_noticia_pobreza_2025" class="csl-entry" role="listitem">
+Instituto Nacional de Estadística (INE) (2026b), En Paraguay la Pobreza Monetaria total se ubicó en 16,0% en el año 2025, INE, Noticias <a href="https://www.ine.gov.py/noticias/2806/en-paraguay-la-pobreza-monetaria-total-se-ubico-en-160-en-el-ano-2025">https://www.ine.gov.py/noticias/2806/en-paraguay-la-pobreza-monetaria-total-se-ubico-en-160-en-el-ano-2025</a>.
+</div>
+<div id="ref-ine_pobreza_monetaria_2025" class="csl-entry" role="listitem">
+Instituto Nacional de Estadística (INE) (2026c), Principales Resultados de Pobreza Monetaria y Distribución de Ingresos – 2025 (EPHC anual 2022-2025) <a href="https://www.ine.gov.py/Publicaciones/Biblioteca/documento/308/Pobreza%20Monetaria_%20EPHC_2025_INE.pdf">https://www.ine.gov.py/Publicaciones/Biblioteca/documento/308/Pobreza%20Monetaria_%20EPHC_2025_INE.pdf</a>.
+</div>
+<div id="ref-ley125_1991" class="csl-entry" role="listitem">
+Ley N° 125 Que establece el nuevo régimen tributario <a href="https://www.bacn.gov.py/leyes-paraguayas/2345/ley-n-125-establece-el-nuevo-regimen-tributario">https://www.bacn.gov.py/leyes-paraguayas/2345/ley-n-125-establece-el-nuevo-regimen-tributario</a>.
+</div>
+<div id="ref-ley2345_2003" class="csl-entry" role="listitem">
+Ley N° 2345 de reforma y sostenibilidad de la Caja Fiscal. Sistema de jubilaciones y pensiones del sector público, Gaceta Oficial de la República del Paraguay, n° 250 bis <a href="https://www.gacetaoficial.gov.py/index/getDocumento/22721">https://www.gacetaoficial.gov.py/index/getDocumento/22721</a>.
+</div>
+<div id="ref-ley2421_2004" class="csl-entry" role="listitem">
+Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal <a href="https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/">https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/</a>.
+</div>
+<div id="ref-ley4087_2011" class="csl-entry" role="listitem">
+Ley N° 4087 de regulación de transferencias monetarias condicionadas, Gaceta Oficial de la República del Paraguay, n° 97 <a href="https://www.bacn.gov.py/leyes-paraguayas/8395/ley-n-4087-regulaci-n-de-transferencias-monetarias-condicionadas">https://www.bacn.gov.py/leyes-paraguayas/8395/ley-n-4087-regulaci-n-de-transferencias-monetarias-condicionadas</a>.
+</div>
+<div id="ref-ley6137_2018" class="csl-entry" role="listitem">
+Ley N° 6137 que eleva al rango de Ministerio a la Secretaría de Acción Social y pasa a denominarse Ministerio de Desarrollo Social, Gaceta Oficial de la República del Paraguay, n° 153 <a href="https://www.gacetaoficial.gov.py/index/detalle_publicacion/55946">https://www.gacetaoficial.gov.py/index/detalle_publicacion/55946</a>.
+</div>
+<div id="ref-ley6380_2019" class="csl-entry" role="listitem">
+Ley N° 6380 De modernización y simplificación del sistema tributario nacional, Gaceta Oficial de la República del Paraguay, n° 186 <a href="https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional</a>.
+</div>
+<div id="ref-ley7143_2023" class="csl-entry" role="listitem">
+Ley N° 7143 Que crea la Dirección Nacional de Ingresos Tributarios, Gaceta Oficial de la República del Paraguay, n° 149 <a href="https://www.bacn.gov.py/leyes-paraguayas/12282/ley-n-7143-que-crea-la-direccion-nacional-de-ingresos-tributarios">https://www.bacn.gov.py/leyes-paraguayas/12282/ley-n-7143-que-crea-la-direccion-nacional-de-ingresos-tributarios</a>.
+</div>
+<div id="ref-ley7264_2024" class="csl-entry" role="listitem">
+Ley N° 7264 que crea el Fondo Nacional de Alimentación Escolar para la Universalización Equitativa de la Alimentación Escolar (Hambre Cero en Nuestras Escuelas y Sistema Educativo), Gaceta Oficial de la República del Paraguay, n° 66 <a href="https://www.gacetaoficial.gov.py/index/getDocumento/87422">https://www.gacetaoficial.gov.py/index/getDocumento/87422</a>.
+</div>
+<div id="ref-ley7322_2024" class="csl-entry" role="listitem">
+Ley N° 7322 que establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión, Gaceta Oficial de la República del Paraguay, n° 215 <a href="https://www.bacn.gov.py/leyes-paraguayas/12625/ley-n-73222024-que-establece-la-pension-universal-para-las-personas-adultas-mayores-y-dispone-beneficios-de-acceso-e-inclusion">https://www.bacn.gov.py/leyes-paraguayas/12625/ley-n-73222024-que-establece-la-pension-universal-para-las-personas-adultas-mayores-y-dispone-beneficios-de-acceso-e-inclusion</a>.
+</div>
+<div id="ref-ley7633_2026" class="csl-entry" role="listitem">
+Ley N° 7633 que establece medidas para la reforma del sistema de jubilaciones y pensiones del sector público (de la reforma de la Caja Fiscal), Gaceta Oficial de la República del Paraguay, n° 67 <a href="https://www.bacn.gov.py/leyes-paraguayas/12960/ley-n-7633-2026-que-establece-medidas-para-la-reforma-del-sistema-de-jubilaciones-y-pensiones-del-sector-p-blico-de-la-reforma-de-la-caja-fiscal">https://www.bacn.gov.py/leyes-paraguayas/12960/ley-n-7633-2026-que-establece-medidas-para-la-reforma-del-sistema-de-jubilaciones-y-pensiones-del-sector-p-blico-de-la-reforma-de-la-caja-fiscal</a>.
+</div>
+<div id="ref-ley98_1992" class="csl-entry" role="listitem">
+Ley N° 98 que establece el régimen unificado de jubilaciones y pensiones y modifica las disposiciones del Decreto-Ley N° 1860/50 <a href="https://www.bacn.gov.py/leyes-paraguayas/4394/ley-n-98">https://www.bacn.gov.py/leyes-paraguayas/4394/ley-n-98</a>.
+</div>
+<div id="ref-mds_tekopora" class="csl-entry" role="listitem">
+Ministerio de Desarrollo Social, Tekoporã – Programas <a href="https://www.mds.gov.py/index.php/programas/tekopora">https://www.mds.gov.py/index.php/programas/tekopora</a>.
+</div>
+<div id="ref-mef-informe-actuarial-caja-fiscal-2026" class="csl-entry" role="listitem">
+Ministerio de Economía y Finanzas (2026a), Informe de Evaluación Actuarial del Sistema de Jubilaciones y Pensiones del Sector Público de la República del Paraguay <a href="https://www.mef.gov.py/sites/default/files/2026-01/Informe_Actuarial_Caja_Fiscal_30_01_2026.pdf">https://www.mef.gov.py/sites/default/files/2026-01/Informe_Actuarial_Caja_Fiscal_30_01_2026.pdf</a>.
+</div>
+<div id="ref-mef_ifp_2024" class="csl-entry" role="listitem">
+Ministerio de Economía y Finanzas (2025), Informe de las Finanzas Públicas de la República del Paraguay 2024 <a href="https://www.mef.gov.py/sites/default/files/2025-02/Informe%20de%20las%20Finanzas%20Pu%CC%81blicas%202024.pdf">https://www.mef.gov.py/sites/default/files/2025-02/Informe%20de%20las%20Finanzas%20Pu%CC%81blicas%202024.pdf</a>.
+</div>
+<div id="ref-mef_ifp_2025" class="csl-entry" role="listitem">
+Ministerio de Economía y Finanzas (2026b), Informe de las Finanzas Públicas de la República del Paraguay 2025 <a href="https://www.mef.gov.py/sites/default/files/2026-03/IFP_2025_vf1.pdf">https://www.mef.gov.py/sites/default/files/2026-03/IFP_2025_vf1.pdf</a>.
+</div>
+<div id="ref-mef-situfin-2025-12" class="csl-entry" role="listitem">
+Ministerio de Economía y Finanzas (2026c), Informe SITUFIN diciembre 2025 <a href="https://www.mef.gov.py/sites/default/files/2026-02/Informe%20SITUFIN%20diciembre%202025_v1.xlsx">https://www.mef.gov.py/sites/default/files/2026-02/Informe%20SITUFIN%20diciembre%202025_v1.xlsx</a>.
+</div>
+<div id="ref-mef-mefp2001-administracion-central-2003-2025" class="csl-entry" role="listitem">
+Ministerio de Economía y Finanzas (2026d), MEFP 2001 Administración Central 2003-2025, serie anual (Serie, % PIB, % Var.) <a href="https://www.mef.gov.py/sites/default/files/2026-05/MEFP%202001%20ADMINISTRACI%C3%93N%20CENTRAL%202003-2025%20serie%20anual.xlsx">https://www.mef.gov.py/sites/default/files/2026-05/MEFP%202001%20ADMINISTRACI%C3%93N%20CENTRAL%202003-2025%20serie%20anual.xlsx</a>.
+</div>
+<div id="ref-mef_caja_fiscal_2026" class="csl-entry" role="listitem">
+Ministerio de Economía y Finanzas (2026e), Sistema de Jubilaciones y Pensiones del Sector Público (Caja Fiscal) <a href="https://www.mef.gov.py/sites/default/files/2026-01/PresCajaFiscal.pdf">https://www.mef.gov.py/sites/default/files/2026-01/PresCajaFiscal.pdf</a>.
+</div>
+<div id="ref-mef-situfin-1980-2022" class="csl-entry" role="listitem">
+Ministerio de Hacienda / Ministerio de Economía y Finanzas (2024), Situación financiera de la Administración Central, ejercicio fiscal 1980-2022 <a href="https://www.mef.gov.py/sites/default/files/2024-12/Situacion%20Financiera%201980-2022%281%29.xlsx">https://www.mef.gov.py/sites/default/files/2024-12/Situacion%20Financiera%201980-2022%281%29.xlsx</a>.
+</div>
+<div id="ref-mtess_bess_2025" class="csl-entry" role="listitem">
+Ministerio de Trabajo, Empleo y Seguridad Social, Dirección General de Seguridad Social (2026), Boletín Estadístico de Seguridad Social 2025 <a href="https://www.mtess.gov.py/?p=35598">https://www.mtess.gov.py/?p=35598</a>.
+</div>
+<div id="ref-ocde-revenue-statistics-lac-2026-paraguay" class="csl-entry" role="listitem">
+OECD (2026), Revenue Statistics in Latin America and the Caribbean 2026: Paraguay <a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/04/revenue-statistics-in-latin-america-and-the-caribbean-2026-country-notes_968b866c/paraguay_9144026c/c1011fb7-en.pdf">https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/04/revenue-statistics-in-latin-america-and-the-caribbean-2026-country-notes_968b866c/paraguay_9144026c/c1011fb7-en.pdf</a>.
+</div>
+<div id="ref-rg69_2020" class="csl-entry" role="listitem">
+Resolución General N° 69/2020 por la cual se reglamentan las disposiciones relativas al Impuesto a la Renta Personal (IRP) y se aprueban los formularios de declaraciones juradas <a href="https://www.dnit.gov.py/documents/d/global/resolucion-general-n-69_2020_-irp">https://www.dnit.gov.py/documents/d/global/resolucion-general-n-69_2020_-irp</a>.
+</div>
+<div id="ref-mds_res433_2024" class="csl-entry" role="listitem">
+Resolución MDS N° 433/2024 que abroga la Resolución N° 563/2016 y aprueba el Manual Operativo del Programa Tekoporã <a href="https://biblioteca.mds.gov.py/bitstream/handle/123456789/2177/433-24-SE-ABROGA-LA-RES.-N%c2%b0-563-2016-Y-SE-APRUEBA-EL-MANUAL-OPERATIVO-DEL-PROGRAMA-TEKOPORA.pdf">https://biblioteca.mds.gov.py/bitstream/handle/123456789/2177/433-24-SE-ABROGA-LA-RES.-N%c2%b0-563-2016-Y-SE-APRUEBA-EL-MANUAL-OPERATIVO-DEL-PROGRAMA-TEKOPORA.pdf</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<!-- Fichier engendré par le socle (socle.glossaire) — ne pas éditer. Source : glossaire.yml -->
+<script src="glossaire-data.js" defer></script>
+<script>
+// Langue de la page, pour les libellés posés par ces scripts : « ar », « en » ou « fr » (défaut).
+// Une langue nouvelle s'ajoute en complétant chaque dictionnaire de libellés ci-dessous.
+function socleLangue() {
+  const h = document.documentElement;
+  if (h.dir === "rtl" || h.lang.startsWith("ar")) return "ar";
+  if (h.lang.startsWith("en")) return "en";
+  return "fr";
+}
+
+// Met en forme les légendes des tableaux et des figures (styles : infobulles.scss, déposé en _socle_theme.scss) : le numéro
+// (« Tableau 2.3 », « جدول 2.3 ») est isolé dans un <span> stylable.
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("figure.quarto-float > figcaption.quarto-float-caption").forEach(cap => {
+    const m = cap.innerHTML.match(/^\s*([^\s<]+(?:&nbsp;|\s)[\d.]+)/);
+    if (m) cap.innerHTML = cap.innerHTML.replace(m[1], `<span class="legende-num">${m[1]}</span>`);
+  });
+});
+</script>
+
+<script>
+// Références bibliographiques repliables, repliées par défaut. La liste (#refs) est placée
+// dans un <details> ; un appel de citation ou une adresse en #ref-… la déplie avant de
+// défiler jusqu'à l'entrée. Les infobulles des citations lisent les entrées dans le DOM :
+// elles fonctionnent liste repliée.
+document.addEventListener("DOMContentLoaded", () => {
+  const refs = document.getElementById("refs");
+  if (!refs || refs.closest("details")) return;
+  // Un livre qui regroupe sa bibliographie dans une annexe « Références » (rémunérations
+  // publiques) voit Quarto masquer la liste de fin de chapitre : ne rien replier, sans quoi le
+  // bloc s'ouvrirait sur une liste invisible.
+  if (getComputedStyle(refs).display === "none") return;
+  const n = refs.querySelectorAll(".csl-entry").length;
+  if (!n) return;
+  // Une page qui n'est faite que de la bibliographie (annexe « Références ») reste dépliée.
+  const texte = [...document.querySelectorAll("main p")].filter(p => !refs.contains(p)).length;
+  if (texte < 2) return;
+  const langue = socleLangue();
+  const details = document.createElement("details");
+  details.className = "references-repliables";
+  const summary = document.createElement("summary");
+  summary.textContent = { ar: `المراجع (${n})`, en: `References (${n})` }[langue] || `Références (${n})`;
+  details.appendChild(summary);
+  refs.parentNode.insertBefore(details, refs);
+  details.appendChild(refs);
+  const ouvrir = (id) => {
+    const cible = id && document.getElementById(id);
+    if (cible && details.contains(cible)) {
+      details.open = true;
+      cible.scrollIntoView();
+    }
+  };
+  ouvrir(decodeURIComponent(location.hash.slice(1)));
+  window.addEventListener("hashchange", () => ouvrir(decodeURIComponent(location.hash.slice(1))));
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#ref-"]');
+    if (a) ouvrir(decodeURIComponent(a.getAttribute("href").slice(1)));
+  });
+});
+</script>
+
+<script>
+// Chronologies repliables. Un bloc `.chronologie-repliable` (attribut `titre`) — la longue
+// liste des textes d'un dispositif, date par date — est placé dans un <details> replié ; les
+// ruptures qu'il détaille restent au premier plan, au-dessus. Un renvoi ou une adresse vers un
+// élément du bloc (#tbl-…) le déplie avant de défiler ; l'impression le déplie aussi. Sans
+// script, et en PDF, le bloc reste simplement visible.
+document.addEventListener("DOMContentLoaded", () => {
+  const blocs = [...document.querySelectorAll("div.chronologie-repliable")].map(div => {
+    const details = document.createElement("details");
+    details.className = "chronologie-repliable";
+    const summary = document.createElement("summary");
+    summary.textContent = div.dataset.titre || div.getAttribute("titre") || "…";
+    details.appendChild(summary);
+    div.parentNode.insertBefore(details, div);
+    details.appendChild(div);
+    return details;
+  });
+  if (!blocs.length) return;
+  const ouvrir = (id) => {
+    const cible = id && document.getElementById(id);
+    const details = cible && blocs.find(d => d.contains(cible));
+    if (details) {
+      details.open = true;
+      // Une ligne de registre visée (#r-…) est centrée et surlignée, pour qu'on la retrouve
+      // dans un tableau de vingt lignes.
+      const ligne = cible.closest("tr");
+      document.querySelectorAll("tr.ligne-visee").forEach(tr => tr.classList.remove("ligne-visee"));
+      if (ligne) {
+        ligne.classList.add("ligne-visee");
+        ligne.scrollIntoView({ block: "center" });
+      } else {
+        cible.scrollIntoView();
+      }
+    }
+  };
+  ouvrir(decodeURIComponent(location.hash.slice(1)));
+  window.addEventListener("hashchange", () => ouvrir(decodeURIComponent(location.hash.slice(1))));
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (a) ouvrir(decodeURIComponent(a.getAttribute("href").slice(1)));
+  });
+  window.addEventListener("beforeprint", () => blocs.forEach(d => { d.open = true; }));
+});
+</script>
+
+<script>
+// Renvois homogènes : une seule façon d'interagir pour tout ce qui, dans la phrase, renvoie
+// ailleurs — texte de loi (`#r-…`, ligne d'une chronologie), notion du glossaire (`#g-…`),
+// section, tableau ou figure (`a.quarto-xref`), référence bibliographique.
+//   1. le mot porte un soulignement pointillé (classe `renvoi-infobulle`, infobulles.scss) ;
+//   2. au survol et au focus clavier, une infobulle donne l'essentiel ;
+//   3. l'infobulle est interactive : son pied porte un lien « Voir… » ; le clic sur le mot
+//      mène au même endroit ;
+//   4. tout saut DANS la page fait paraître un bouton « Revenir au texte » ; Échap et le
+//      bouton « précédent » du navigateur ramènent au même point.
+// Les infobulles des lois et des notions sont construites ici, avec la configuration que
+// Quarto donne aux siennes (thème « quarto ») ; celles des renvois et des citations restent
+// celles de Quarto, complétées d'une étiquette et d'un pied. Sans tippy, le mot reçoit un
+// attribut `title` ; sans la ligne de registre ou sans les données du glossaire
+// (`_glossaire.infobulles.html`, engendré par scripts/build_glossary.py), rien ne se passe.
+document.addEventListener("DOMContentLoaded", () => {
+  const principal = document.querySelector("main") || document.body;
+  const langue = socleLangue();
+  const ar = langue === "ar";
+  const L = ar ? {
+    loi: "نص قانوني", notion: "المعجم", tbl: "جدول", fig: "شكل", sec: "قسم", ref: "مرجع",
+    voirLoi: "انظر في التسلسل الزمني", voirNotion: "انظر في المعجم", voirTbl: "انظر الجدول",
+    voirFig: "انظر الشكل", voirSec: "انظر القسم", voirRef: "انظر المرجع", voir: "انظر",
+    source: "المصدر", retour: "↪ العودة إلى النص", fleche: " ←", deux: " : ",
+  } : {
+    loi: "Texte de loi", notion: "Glossaire", tbl: "Tableau", fig: "Figure", sec: "Section",
+    ref: "Référence", voirLoi: "Voir dans la chronologie", voirNotion: "Voir au glossaire",
+    voirTbl: "Voir le tableau", voirFig: "Voir la figure", voirSec: "Voir la section",
+    voirRef: "Voir la référence", voir: "Voir", source: "Source",
+    retour: "↩ Revenir au texte", fleche: " →", deux: " : ",
+  };
+  if (langue === "en") Object.assign(L, {
+    loi: "Legal text", notion: "Glossary", tbl: "Table", fig: "Figure", sec: "Section",
+    ref: "Reference", voirLoi: "See in the timeline", voirNotion: "See in the glossary",
+    voirTbl: "See the table", voirFig: "See the figure", voirSec: "See the section",
+    voirRef: "See the reference", voir: "See", source: "Source",
+    retour: "↩ Back to the text", deux: ": ",
+  });
+
+  // ── Petits outils ─────────────────────────────────────────────────────────────────
+  const el = (balise, classe, texte) => {
+    const e = document.createElement(balise);
+    if (classe) e.className = classe;
+    if (texte) e.textContent = texte;
+    return e;
+  };
+  // Coupe à la fin d'un mot, sans jamais rendre plus de `n` caractères.
+  const abreger = (texte, n) => {
+    const t = (texte || "").replace(/\s+/g, " ").trim();
+    if (t.length <= n) return t;
+    const coupe = t.slice(0, n);
+    return coupe.slice(0, Math.max(coupe.lastIndexOf(" "), n - 40)).replace(/[\s,;:(«—–-]+$/, "") + "…";
+  };
+  // Un contenu cloné ne doit garder aucun `id` : l'infobulle est insérée près du mot, donc
+  // AVANT la cible dans la page, et `getElementById` rendrait la copie au lieu de l'original.
+  const sansIds = (noeud) => {
+    noeud.querySelectorAll("[id]").forEach(e => e.removeAttribute("id"));
+    noeud.querySelectorAll(".renvoi-infobulle").forEach(e => e.classList.remove("renvoi-infobulle"));
+    return noeud;
+  };
+  const pied = (href, libelle) => {
+    const p = el("div", "infobulle-pied");
+    const a = el("a", "", libelle + L.fleche);
+    a.setAttribute("href", href);
+    p.appendChild(a);
+    return p;
+  };
+  const cibleDe = (a) => {
+    const href = a.getAttribute("href") || "";
+    if (!href.startsWith("#") || href.length < 2) return null;
+    try { return document.getElementById(decodeURIComponent(href.slice(1))); } catch { return null; }
+  };
+
+  // ── Contenu des infobulles ────────────────────────────────────────────────────────
+  // Texte de loi : la ligne du registre visée — sa date (cellule de l'ancre), sa référence
+  // complète telle que rendue (première cellule qui porte une citation), et le changement
+  // (dernière cellule), abrégé.
+  const contenuLoi = (a) => {
+    const cible = cibleDe(a);
+    const ligne = cible && cible.closest("tr");
+    if (!ligne) return null;
+    const cellules = [...ligne.children];
+    const cDate = cible.closest("td, th");
+    const cRef = cellules.find(c => c.querySelector(".citation")) || null;
+    const cFin = cellules[cellules.length - 1];
+    const entetes = [...(ligne.closest("table")?.querySelectorAll("thead th") || [])];
+    const boite = el("div", "infobulle infobulle-loi");
+    boite.appendChild(el("div", "infobulle-famille", L.loi));
+    if (cRef) {
+      const titre = el("div", "infobulle-titre");
+      titre.innerHTML = cRef.innerHTML;
+      boite.appendChild(sansIds(titre));
+    }
+    if (cDate && cDate !== cRef) {
+      const entete = entetes[cellules.indexOf(cDate)]?.textContent.trim();
+      boite.appendChild(el("div", "infobulle-meta",
+        (entete ? entete + L.deux : "") + cDate.textContent.trim()));
+    }
+    if (cFin && cFin !== cRef && cFin !== cDate) {
+      boite.appendChild(el("div", "infobulle-corps", abreger(cFin.textContent, 260)));
+    }
+    boite.appendChild(pied(a.getAttribute("href"), L.voirLoi));
+    return boite;
+  };
+
+  // Notion du glossaire : terme, équivalent dans l'autre langue, définition abrégée, source.
+  let notions = {};
+  try {
+    const bloc = document.getElementById("glossaire-infobulles");
+    if (bloc) notions = JSON.parse(bloc.textContent) || {};
+  } catch { notions = {}; }
+  const notionDe = (a) => {
+    const m = (a.getAttribute("href") || "").match(/#g-([a-z0-9-]+)$/);
+    return m ? notions[m[1]] : undefined;
+  };
+  const contenuNotion = (a) => {
+    const n = notionDe(a);
+    if (!n) return null;
+    const boite = el("div", "infobulle infobulle-notion");
+    boite.appendChild(el("div", "infobulle-famille", L.notion));
+    const titre = el("div", "infobulle-titre", n.acronyme ? `${n.terme} (${n.acronyme})` : n.terme);
+    boite.appendChild(titre);
+    if (n.autre) {
+      const autre = el("div", "infobulle-meta infobulle-autre", n.autre);
+      autre.setAttribute("lang", ar ? "fr" : "ar");
+      autre.setAttribute("dir", ar ? "ltr" : "rtl");
+      boite.appendChild(autre);
+    }
+    if (n.definition) boite.appendChild(el("div", "infobulle-corps", abreger(n.definition, 340)));
+    if (n.source) boite.appendChild(el("div", "infobulle-source", L.source + L.deux + n.source));
+    boite.appendChild(pied(a.getAttribute("href"), L.voirNotion));
+    return boite;
+  };
+
+  // ── Pose des infobulles ───────────────────────────────────────────────────────────
+  // Même configuration que les infobulles de Quarto (fonction `tippyHover` de la page), au
+  // placement près : popper lit « start » comme « gauche », d'où « end » en arabe.
+  const placement = ar ? "bottom-end" : "bottom-start";
+  const armes = new WeakSet();  // écrans tactiles : liens dont l'infobulle vient d'être ouverte
+  const marquer = (a, famille) => {
+    a.classList.add("renvoi-infobulle");
+    a.dataset.famille = famille;
+  };
+  const poser = (a, famille, construire) => {
+    if (a._tippy) return;
+    marquer(a, famille);
+    if (!window.tippy) {
+      // Repli sans tippy : l'essentiel en infobulle native du navigateur.
+      const c = construire(a);
+      if (c) {
+        c.querySelector(".infobulle-pied")?.remove();
+        a.setAttribute("title", [...c.children].map(e => e.textContent.trim()).filter(Boolean).join(" — "));
+      }
+      return;
+    }
+    window.tippy(a, {
+      allowHTML: true, maxWidth: 500, delay: 100, arrow: false, interactive: true,
+      interactiveBorder: 10, theme: "quarto", placement,
+      appendTo: (r) => r.parentElement,
+      content: "",
+      onCreate: (i) => { i.popper.dataset.famille = famille; },
+      // Le contenu n'est construit qu'à la première ouverture : une page porte des centaines
+      // de liens de glossaire.
+      onShow: (i) => {
+        if (i._construit) return;
+        const c = construire(a);
+        if (!c) return false;
+        i.setContent(c);
+        i._construit = true;
+      },
+      onHidden: () => armes.delete(a),
+    });
+  };
+  const dansLeTexte = (a) => !a.classList.contains("anchorjs-link") && !a.closest("nav, .tippy-box");
+  principal.querySelectorAll('a[href^="#r-"]').forEach(a => {
+    if (dansLeTexte(a) && cibleDe(a)?.closest("tr")) poser(a, "loi", contenuLoi);
+  });
+  principal.querySelectorAll('a[href*="#g-"]').forEach(a => {
+    // Le lien de bascule vers l'autre langue (« ../../ar/… ») n'est pas un renvoi de notion.
+    if (dansLeTexte(a) && !a.getAttribute("href").startsWith("../") && notionDe(a)) {
+      poser(a, "notion", contenuNotion);
+    }
+  });
+
+  // Colonne de textes des tableaux ENGENDRÉS (bloc `.tableau-engendre`, posé par
+  // le script de tableaux du pays) : la colonne dont l'en-tête est exactement « Texte » ou
+  // « النصّ » est masquée, et son contenu rendu — citations résolues, liens compris — passe
+  // dans une infobulle « Texte de loi » portée par la première cellule non vide de la ligne,
+  // rendue focalisable. Une cellule de textes vide ou réduite à « — » ne pose aucun signal.
+  // Sans ce script, à l'impression et en PDF, la colonne reste visible. Pour les lecteurs
+  // d'écran, la référence est reprise en texte masqué à la suite de la cellule porteuse.
+  const ENTETES_TEXTES = ["Texte", "النصّ", "Text"];
+  const propre = (c) => c.textContent.replace(/\s+/g, " ").trim();
+  document.querySelectorAll(".tableau-engendre table").forEach(table => {
+    const entetes = [...table.querySelectorAll("thead tr:first-child > th")];
+    const k = entetes.findIndex(th => ENTETES_TEXTES.includes(propre(th)));
+    // Rien à faire sans colonne de textes, ni si elle est la seule ou la première utile.
+    if (k < 0 || entetes.length < 2) return;
+    // Une cellule fusionnée décalerait les colonnes : on laisse alors le tableau tel quel.
+    const lignes = [...table.querySelectorAll("tbody > tr")];
+    if ([...table.querySelectorAll("th, td")].some(c => c.colSpan > 1 || c.rowSpan > 1)) return;
+    if (lignes.some(tr => tr.cells.length !== entetes.length)) return;
+    const libelle = propre(entetes[k]);
+    lignes.forEach(tr => {
+      const source = tr.cells[k];
+      const texte = propre(source);
+      if (!texte || /^[—–-]$/.test(texte)) return;
+      const porteuse = [...tr.cells].find((c, i) => i !== k && propre(c) && !/^[—–-]$/.test(propre(c)));
+      if (!porteuse) return;
+      // Le contenu de la cellule porteuse est enveloppé (hors bascule d'arborescence) : le
+      // soulignement et l'infobulle s'attachent au texte, non à toute la case.
+      const mot = el("span");
+      mot.tabIndex = 0;
+      [...porteuse.childNodes].filter(n => !(n.classList && n.classList.contains("bascule")))
+        .forEach(n => mot.appendChild(n));
+      porteuse.appendChild(mot);
+      const lu = el("span", "visually-hidden", ` (${libelle}${L.deux}${texte})`);
+      porteuse.appendChild(lu);
+      poser(mot, "loi", () => {
+        const boite = el("div", "infobulle infobulle-loi");
+        boite.appendChild(el("div", "infobulle-famille", L.loi));
+        const titre = el("div", "infobulle-titre");
+        titre.innerHTML = source.innerHTML;
+        boite.appendChild(sansIds(titre));
+        return boite;
+      });
+    });
+    table.classList.add("colonne-textes-reportee");
+    [entetes[k], ...lignes.map(tr => tr.cells[k])].forEach(c => c.classList.add("colonne-textes"));
+    const cols = table.querySelectorAll("colgroup > col");
+    if (cols.length === entetes.length) cols[k].classList.add("colonne-textes");
+  });
+
+  // Infobulles de Quarto (renvois et citations) : posées par un script qui s'exécute APRÈS
+  // celui-ci, d'où le report. On ne touche ni à leur contenu ni à leur déclenchement : à
+  // l'ouverture, on leur ajoute l'étiquette de famille et le pied « Voir… », et l'on retire
+  // les `id` du contenu cloné. Un renvoi vers un AUTRE chapitre est lu par `fetch()`, refusé
+  // en `file://` : son infobulle se réduit alors à l'étiquette et au pied.
+  const habiller = (a, famille, etiquette, voir) => {
+    marquer(a, famille);
+    const i = a._tippy;
+    if (!i) return;
+    i.popper.dataset.famille = famille;
+    i.setProps({
+      placement,
+      onMount: (inst) => {
+        const contenu = inst.popper.querySelector(".tippy-content");
+        if (!contenu || contenu.querySelector(":scope > .infobulle-pied")) return;
+        // Renvoi vers un élément d'un AUTRE chapitre : Quarto ne sait pas en extraire la
+        // cible (il rend le début du chapitre, ou rien en `file://`). On s'en tient au nom
+        // du renvoi et au lien.
+        const href = a.getAttribute("href") || "";
+        if (!href.startsWith("#") && href.includes("#")) {
+          contenu.replaceChildren(el("div", "infobulle-titre", a.textContent.trim()));
+        }
+        sansIds(contenu);
+        contenu.classList.add("infobulle", "infobulle-native");
+        contenu.prepend(el("div", "infobulle-famille", etiquette));
+        contenu.appendChild(pied(a.getAttribute("href"), voir));
+      },
+      onHidden: () => armes.delete(a),
+    });
+  };
+  setTimeout(() => {
+    principal.querySelectorAll("a.quarto-xref").forEach(a => {
+      if (!dansLeTexte(a)) return;
+      const m = (a.getAttribute("href") || "").match(/#(tbl|fig|sec)-/);
+      const sorte = m ? m[1] : "sec";
+      habiller(a, "renvoi", L[sorte], L["voir" + sorte[0].toUpperCase() + sorte.slice(1)]);
+    });
+    principal.querySelectorAll('a[role="doc-biblioref"]').forEach(a => {
+      if (dansLeTexte(a)) habiller(a, "reference", L.ref, L.voirRef);
+    });
+  }, 0);
+
+  // ── Écrans tactiles ───────────────────────────────────────────────────────────────
+  // Le premier toucher ouvre l'infobulle sans suivre le lien ; le lien du pied, ou un second
+  // toucher sur le mot, mène à la cible. En phase de capture, pour précéder les autres écoutes.
+  let tactile = false;
+  document.addEventListener("pointerdown", (e) => { tactile = e.pointerType === "touch"; }, true);
+  document.addEventListener("click", (e) => {
+    if (!tactile || !e.target.closest) return;
+    const a = e.target.closest("a.renvoi-infobulle");
+    if (!a || !a._tippy || armes.has(a)) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    armes.add(a);
+    a._tippy.show();
+  }, true);
+
+  // ── Aller et revenir ──────────────────────────────────────────────────────────────
+  // Un clic sur un lien qui mène ailleurs DANS la page (ligne de registre, tableau, figure,
+  // section, référence, note) mémorise le mot d'où l'on part et sa hauteur à l'écran. Le
+  // retour passe toujours par l'historique : le bouton et Échap appellent `history.back()`,
+  // de sorte que le bouton « précédent » du navigateur fait exactement la même chose.
+  const pile = [];
+  const bouton = el("button", "retour-au-texte", L.retour);
+  bouton.type = "button";
+  bouton.hidden = true;
+  document.body.appendChild(bouton);
+  const revenir = () => { if (pile.length) history.back(); };
+  bouton.addEventListener("click", revenir);
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    // Échap dans un champ de saisie (la recherche du livre) garde son sens habituel.
+    if (e.target.closest && e.target.closest("input, textarea, select, [contenteditable], #quarto-search, .aa-Panel")) return;
+    if (window.tippy?.hideAll) window.tippy.hideAll({ duration: 0 });
+    if (!bouton.hidden) revenir();
+  });
+  document.addEventListener("click", (e) => {
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || !principal.contains(a) || a.closest("nav")) return;
+    if (a.classList.contains("anchorjs-link") || a.getAttribute("role") === "doc-backlink") return;
+    if (!cibleDe(a)) return;
+    // Un lien cliqué dans une infobulle : on part du mot qui la porte.
+    const racine = a.closest("[data-tippy-root]");
+    const origine = (racine && racine._tippy && racine._tippy.reference) || a;
+    if (racine && racine._tippy) racine._tippy.hide();
+    history.replaceState({ ...(history.state || {}), precisRetour: pile.length }, "");
+    pile.push({ el: origine, haut: origine.getBoundingClientRect().top });
+    // Même adresse qu'à l'instant (second clic sur le même lien) : le navigateur n'empilerait
+    // rien, et « précédent » quitterait la page.
+    if (location.hash === a.getAttribute("href")) history.pushState(null, "", location.hash);
+    bouton.hidden = false;
+  }, true);  // en capture : la hauteur se mesure AVANT que les autres écoutes ne fassent défiler
+  window.addEventListener("popstate", (e) => {
+    const n = e.state && e.state.precisRetour;
+    if (!Number.isInteger(n) || !pile[n]) return;
+    const depart = pile[n];
+    pile.length = n;
+    bouton.hidden = pile.length === 0;
+    document.querySelectorAll("tr.ligne-visee").forEach(tr => tr.classList.remove("ligne-visee"));
+    // Deux passes : le navigateur restaure lui-même un défilement, avant ou après l'événement
+    // selon les moteurs, et le dépliage d'une chronologie a pu déplacer le texte.
+    const recaler = () => {
+      window.scrollTo(window.scrollX, window.scrollY + depart.el.getBoundingClientRect().top - depart.haut);
+    };
+    recaler();
+    requestAnimationFrame(recaler);
+    setTimeout(() => {
+      recaler();
+      // Le focus revient au mot sans rouvrir son infobulle.
+      const bulle = depart.el._tippy;
+      if (bulle) bulle.disable();
+      depart.el.focus({ preventScroll: true });
+      if (bulle) setTimeout(() => bulle.enable(), 0);
+      depart.el.classList.add("retour-origine");
+      setTimeout(() => depart.el.classList.remove("retour-origine"), 1800);
+    }, 60);
+  });
+});
+</script>
+
+<script>
+// Retrouver ce qu'on cherche dans les blocs repliés. Un paramètre de la législation rangé dans
+// un détail replié doit rester trouvable sans savoir où il est :
+//  1. un bouton « Tout déplier » en tête de page ouvre d'un geste tous les blocs repliés — la
+//     recherche du navigateur (Ctrl+F) ne voit pas, selon le navigateur, un bloc fermé ;
+//  2. en arrivant par la recherche du livre (adresse en ?q=…), les blocs qui contiennent le mot
+//     cherché s'ouvrent d'eux-mêmes ;
+//  3. la recherche du navigateur elle-même ouvre les blocs là où elle le sait (événement
+//     `beforematch`), et Ctrl+F déplie tout là où elle ne le sait pas.
+// L'adresse est lue tout de suite : la recherche du livre retire `?q=…` au chargement.
+const motCherche = (new URLSearchParams(location.search).get("q") || "").trim().toLocaleLowerCase();
+document.addEventListener("DOMContentLoaded", () => {
+  // Les <details> sont créés par les scripts précédents sur ce même événement : on passe après.
+  setTimeout(() => {
+    const blocs = [...document.querySelectorAll("details.chronologie-repliable")];
+    if (!blocs.length) return;
+    const libelles = {
+      ar: { ouvrir: `فتح كلّ التفاصيل (${blocs.length})`, fermer: "طيّ كلّ التفاصيل" },
+      en: { ouvrir: `Expand all (${blocs.length} detail blocks)`, fermer: "Collapse all" },
+    }[socleLangue()] || { ouvrir: `Tout déplier (${blocs.length} blocs de détail)`, fermer: "Tout replier" };
+    const bouton = document.createElement("button");
+    bouton.type = "button";
+    bouton.className = "tout-deplier";
+    const etat = () => blocs.every(d => d.open);
+    const peindre = () => { bouton.textContent = etat() ? libelles.fermer : libelles.ouvrir; };
+    bouton.addEventListener("click", () => {
+      const ouvrir = !etat();
+      blocs.forEach(d => { d.open = ouvrir; });
+      peindre();
+    });
+    blocs.forEach(d => d.addEventListener("toggle", peindre));
+    peindre();
+    const titre = document.querySelector("main header, main h1");
+    if (titre) titre.insertAdjacentElement("afterend", bouton);
+
+    // 2. Arrivée par la recherche du livre : Quarto surligne les occurrences dans des <mark>.
+    // Le mot cherché est aussi lu dans l'adresse : hors ligne, la recherche du livre ne
+    // surligne rien, et le bloc doit s'ouvrir quand même.
+    const cherche = motCherche;
+    const parRecherche = () => {
+      blocs.forEach(d => {
+        if (d.querySelector("mark") || (cherche && d.textContent.toLocaleLowerCase().includes(cherche))) d.open = true;
+      });
+      peindre();
+    };
+    if (cherche) {
+      parRecherche();
+      setTimeout(parRecherche, 600);
+    }
+
+    // 3. Recherche du navigateur.
+    blocs.forEach(d => d.addEventListener("beforematch", () => { d.open = true; }));
+    document.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "f" && !etat()) {
+        blocs.forEach(d => { d.open = true; });
+        peindre();
+      }
+    });
+  }, 0);
+});
+</script>
+
+<script>
+// Retour à l'accueil du précis : le lien du pied de page est loin quand la page est longue.
+// Un bouton « maison » rejoint les outils de l'en-tête de la barre latérale (la clé `tools`
+// de Quarto n'y produit rien pour un livre). Quarto ne crée `.sidebar-tools-main` que si le livre
+// a des outils (téléchargements, dépôt) : sinon le bouton se range dans l'en-tête de la barre
+// latérale. Inutile quand le fil d'Ariane du socle (`.socle-fil`) est déjà là.
+document.addEventListener("DOMContentLoaded", () => {
+  if (document.querySelector(".socle-fil, .lien-accueil-precis")) return;
+  const outils = document.querySelector(".sidebar-tools-main")
+    || document.querySelector("#quarto-sidebar .sidebar-header");
+  if (!outils) return;
+  const titre = { ar: "الصفحة الرئيسية", en: "Home" }[socleLangue()] || "Accueil du précis";
+  const decalage = document.querySelector('meta[name="quarto:offset"]');
+  const lien = document.createElement("a");
+  lien.href = (decalage ? decalage.getAttribute("content") : "./") + "../index.html";
+  lien.title = titre;
+  lien.className = "quarto-navigation-tool px-1 lien-accueil-precis";
+  lien.setAttribute("aria-label", titre);
+  lien.innerHTML = '<i class="bi bi-house"></i>';
+  outils.insertBefore(lien, outils.firstChild);
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./_pauvrete.html" class="pagination-link" aria-label="Monetary poverty">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Monetary poverty</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p><a href="../index.html">Public Policy Guide — Paraguay</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a> · <a href="https://tax-benefit.org/">All countries</a> · <a href="../../es/cadre/index.html" lang="es" hreflang="es">Español</a></p>
+<div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/public-policy-guides/paraguay/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<!-- socle-optimise v1 etapes=css,glossaire,itables,polices,polyfill,styles_itables,svg,svg_externe -->
+</body></html>

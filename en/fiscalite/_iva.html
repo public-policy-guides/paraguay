@@ -1,0 +1,2254 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3&nbsp; Value added tax (IVA) – Taxation</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./_glossaire.html" rel="next">
+<link href="./_irp.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-0f5e8572819181220be996ad2a7690ab.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<style id="socle-optimise-css">.tab-pane:not(.active){content-visibility:auto;contain-intrinsic-size:auto 600px}</style><link rel="preconnect" href="https://cdn.jsdelivr.net"></head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./_iva.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Value added tax (IVA)</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Taxation</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/public-policy-guides/paraguay" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Overview</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./_irp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Personal income tax (IRP)</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./_iva.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Value added tax (IVA)</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Appendices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./_glossaire.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#sec-iva-vue-ensemble" id="toc-sec-iva-vue-ensemble" class="nav-link active" data-scroll-target="#sec-iva-vue-ensemble"><span class="header-section-number">3.1</span> Overview</a></li>
+  <li><a href="#sec-iva-mise-en-place" id="toc-sec-iva-mise-en-place" class="nav-link" data-scroll-target="#sec-iva-mise-en-place"><span class="header-section-number">3.2</span> Origins: the 1991 tax reform</a></li>
+  <li><a href="#sec-iva-calcul" id="toc-sec-iva-calcul" class="nav-link" data-scroll-target="#sec-iva-calcul"><span class="header-section-number">3.3</span> How the IVA is calculated</a></li>
+  <li><a href="#sec-iva-reformes" id="toc-sec-iva-reformes" class="nav-link" data-scroll-target="#sec-iva-reformes"><span class="header-section-number">3.4</span> Major reforms, 2004 and 2020</a>
+  <ul>
+  <li><a href="#sec-iva-reforme-2004" id="toc-sec-iva-reforme-2004" class="nav-link" data-scroll-target="#sec-iva-reforme-2004"><span class="header-section-number">3.4.1</span> 2004: a reduced rate of 5 %</a></li>
+  <li><a href="#sec-iva-reforme-2020" id="toc-sec-iva-reforme-2020" class="nav-link" data-scroll-target="#sec-iva-reforme-2020"><span class="header-section-number">3.4.2</span> 2020: the IVA re-enacted in Ley 6380/2019</a></li>
+  </ul></li>
+  <li><a href="#sec-iva-etat-du-droit" id="toc-sec-iva-etat-du-droit" class="nav-link" data-scroll-target="#sec-iva-etat-du-droit"><span class="header-section-number">3.5</span> The IVA on 1 January 2026</a></li>
+  <li><a href="#sec-iva-tasa-reducida" id="toc-sec-iva-tasa-reducida" class="nav-link" data-scroll-target="#sec-iva-tasa-reducida"><span class="header-section-number">3.6</span> The reduced rate of 5 %</a></li>
+  <li><a href="#sec-iva-exoneraciones" id="toc-sec-iva-exoneraciones" class="nav-link" data-scroll-target="#sec-iva-exoneraciones"><span class="header-section-number">3.7</span> Exempt operations and the exporters’ credit</a></li>
+  <li><a href="#sec-iva-servicios-personales" id="toc-sec-iva-servicios-personales" class="nav-link" data-scroll-target="#sec-iva-servicios-personales"><span class="header-section-number">3.8</span> Independent professionals and the input-credit rules</a></li>
+  <li><a href="#sec-iva-digitales" id="toc-sec-iva-digitales" class="nav-link" data-scroll-target="#sec-iva-digitales"><span class="header-section-number">3.9</span> Digital services supplied from abroad</a></li>
+  <li><a href="#sec-iva-rendement" id="toc-sec-iva-rendement" class="nav-link" data-scroll-target="#sec-iva-rendement"><span class="header-section-number">3.10</span> Revenue</a>
+  <ul>
+  <li><a href="#sec-iva-rendement-ac" id="toc-sec-iva-rendement-ac" class="nav-link" data-scroll-target="#sec-iva-rendement-ac"><span class="header-section-number">3.10.1</span> IVA in the revenue of the central administration, 2017-2023 (MEF, <em>Informe de las Finanzas Públicas</em>, Cuadro 1.2.1 and Tabla 1)</a></li>
+  </ul></li>
+  <li><a href="#legal-basis" id="toc-legal-basis" class="nav-link" data-scroll-target="#legal-basis">Legal basis</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/public-policy-guides/paraguay/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+<!-- Engendré par ppg-structure (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="You are here"><ol><li><a href="../index.html" data-socle-href="../index.html">Public Policy Guide — Paraguay</a></li><li><a href="../index.html#partie-3" data-socle-href="../index.html#partie-3">IV. Taxes, contributions and benefits</a></li><li><a href="index.html" data-socle-href="index.html">Taxation</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-iva" class="quarto-section-identifier"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Value added tax (IVA)</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!-- Squelette engendré par socle-squelette depuis le plan de l'architecte. Le rédacteur ne remplit que les marqueurs PROSE ; les blocs _gen/ se régénèrent par socle-engendrer. -->
+<section id="sec-iva-vue-ensemble" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="sec-iva-vue-ensemble"><span class="header-section-number">3.1</span> Overview</h2>
+<p>The value added tax, the <em><a href="_glossaire.html#g-iva">Impuesto al Valor Agregado</a></em> (IVA), is Paraguay’s general tax on consumption. It applies to the sale of goods, to the supply of services other than those performed under an employment relationship, and to the import of goods <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 80)</span>. Firms, independent professionals and importers pay it to the Treasury, through the tax administration (<a href="_glossaire.html#g-dnit">DNIT</a>, which succeeded the SET under Ley 7143/2023 <span class="citation" data-cites="ley7143_2023">(<a href="#ref-ley7143_2023" role="doc-biblioref">Ley N° 7143 Que crea la Dirección Nacional de Ingresos Tributarios</a>, art. 23)</span>); since each of them recovers the tax charged on its own purchases, its burden falls on the final consumer. Each month, the taxpayer computes the tax charged on its sales, the <em><a href="_glossaire.html#g-iva-debito">IVA Débito</a></em>, and deducts from it the tax paid on its purchases and imports, the <em><a href="_glossaire.html#g-iva-credito">IVA Crédito</a></em> <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, arts. 86-89)</span>. The general rate is 10 %; a reduced rate of 5 % applies to a closed list of goods and operations — housing rental, real property, basic foodstuffs, agricultural and livestock products, medicines <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 90)</span>.</p>
+<p>The IVA is the largest of the taxes collected by the tax administration: it yielded between 50.6 % (2022) and 53.8 % (2023) of the taxes collected by the tax administration over 2022-2025 <span class="citation" data-cites="mef_ifp_2024 mef_ifp_2025">(<a href="#ref-mef_ifp_2024" role="doc-biblioref">Ministerio de Economía y Finanzas 2025b, p. 22</a>&nbsp;; <a href="#ref-mef_ifp_2025" role="doc-biblioref">Ministerio de Economía y Finanzas 2026a, p. 26</a>)</span>. Its history is marked by three breaks: its creation by the 1991 tax reform, applied from <a href="#r-iva-1992">1992</a>; the introduction of the reduced rate of 5 % in <a href="#r-iva-2004">2004</a>; and its re-enactment, with the same two-rate architecture, in the tax-modernisation law in force since <a href="#r-iva-2020">1 January 2020</a>.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>How dates are read in this chapter
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Each break is dated by the moment its text takes effect, when that moment is known. For <a href="#r-iva-1992">1992</a>, the date is that of the general entry into force of the 1991 tax reform (11 January 1992), not that of the first actual collection of the IVA, which is not established. For <a href="#r-iva-2004">2004</a>, the year is that of Ley 2421/2004, promulgated on <span class="insecable">5 July 2004</span> and published on <span class="insecable">7 July 2004</span> <span class="citation" data-cites="ley2421_2004">(<a href="#ref-ley2421_2004" role="doc-biblioref">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal</a>)</span>. For <a href="#r-iva-2020">2020</a>, the date is 1 January 2020, set by the implementing decree <span class="citation" data-cites="decreto3107_2019">(<a href="#ref-decreto3107_2019" role="doc-biblioref">Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019</a>, art. 4)</span>.</p>
+</div>
+</div>
+<table class="caption-top table">
+<caption>IVA: ruptures, 1992-2020</caption>
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Text</th>
+<th>Before → after</th>
+<th>What the law seeks, in its own words</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1992</td>
+<td><a href="https://www.bacn.gov.py/leyes-paraguayas/2345/ley-n-125-establece-el-nuevo-regimen-tributario">Ley N° 125 Que establece el nuevo régimen tributario, Libro III, Título 1, arts. 77-96 (IVA) ; art. 253 (vigencia)</a></td>
+<td>production tax under Decreto-Ley N° 5/1952 and related decree-laws (contents not read) → a general value added tax, Ley 125/1991, Libro III, Título 1, arts. 77-96, rate of 8 % rising to 10 % on repeal of the tax on acts and documents</td>
+<td>“Que establece el nuevo régimen tributario”</td>
+</tr>
+<tr class="even">
+<td>2004</td>
+<td><a href="https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal, art. 6 (nuevo art. 91 de la Ley N° 125/1991)</a></td>
+<td>single general rate of 8 %/10 % (Ley 125/1991, original art. 91) → two-rate structure: 5 % reduced rate on a defined list of goods and operations (real property, basic foodstuffs, loan interest, pharmaceuticals), 10 % general rate kept for everything else</td>
+<td>“De reordenamiento administrativo y de adecuación fiscal”</td>
+</tr>
+<tr class="odd">
+<td>2020</td>
+<td><a href="https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">Ley N° 6380 De modernización y simplificación del sistema tributario nacional, Libro II, Título I, arts. 80-106 y 153 (Impuesto al Valor Agregado)</a> (Gaceta Oficial N° 186 del 25-09-2019)</td>
+<td>2004 architecture: general rate 10 %, reduced rate 5 % on real property, basic foodstuffs, loan interest and commissions, pharmaceuticals → same two-rate architecture, extended 5 % list (agricultural, horticultural, fruit and livestock products, housing rental), interest and commissions moved out of the 5 % list, real property sales taxed on 30 % of the transaction value, digital services from abroad taxed, executive branch empowered to set intermediate rates between 5 % and 10 % for several categories</td>
+<td>“De modernización y simplificación del sistema tributario nacional”</td>
+</tr>
+</tbody>
+</table>
+<p>Reading note: “what the law seeks” quotes the title, heading or explanatory memorandum of the text that carries the reform.</p>
+<p>The table above sets the three breaks side by side. In 1991, Congress creates the tax in a law whose title announces a complete overhaul, <em>Que establece el nuevo régimen tributario</em>: its article 77 opens with the words “Créase un impuesto que se denominará Impuesto al Valor Agregado” <span class="citation" data-cites="ley125_1991">(<a href="#ref-ley125_1991" role="doc-biblioref">Ley N° 125 Que establece el nuevo régimen tributario</a>, art. 77)</span>. In 2004, a law of <em>reordenamiento administrativo y de adecuación fiscal</em> rewrites the IVA articles of the 1991 law; its article 6 gives a new wording to article 91, which keeps 10 % “para todos los demás casos” and creates a rate of 5 % <span class="citation" data-cites="ley2421_2004">(<a href="#ref-ley2421_2004" role="doc-biblioref">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal</a>, art. 6)</span>. In 2019, the law <em>De modernización y simplificación del sistema tributario nacional</em> repeals the 1991 IVA and re-enacts it in its Book II, articles 80 to 106, in force on 1 January 2020 <span class="citation" data-cites="ley6380_2019 decreto3107_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, arts. 80-106, 153&nbsp;; <a href="#ref-decreto3107_2019" role="doc-biblioref">Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019</a>, art. 4)</span>.</p>
+<!-- TODO (documentaliste) : exposés des motifs des Leyes 125/1991, 2421/2004 et 6380/2019 (SILpy, MEF/SET) pour le contexte et « ce que la loi cherche » au-delà des intitulés -->
+<p>Four features summarise the tax:</p>
+<ul>
+<li><strong>About half of the taxes collected.</strong> The IVA brought in PYG 21,587 billion in 2025, 52.0 % of the taxes collected by the tax administration that year (<a href="#sec-iva-rendement" class="quarto-xref"><span>Section 3.10</span></a>) <span class="citation" data-cites="mef_ifp_2025">(<a href="#ref-mef_ifp_2025" role="doc-biblioref">Ministerio de Economía y Finanzas 2026a, p. 26</a>)</span>.</li>
+<li><strong>Two rates, 10 % and 5 %.</strong> The structure created in 2004 has not changed in principle since then; the 2020 law redrew the list of goods and operations taxed at 5 %, but kept both rates <span class="citation" data-cites="ley2421_2004 ley6380_2019">(<a href="#ref-ley2421_2004" role="doc-biblioref">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal</a>, art. 6&nbsp;; <a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 90)</span>.</li>
+<li><strong>No refund outside exports.</strong> When the <em>IVA Crédito</em> of a month exceeds the <em>IVA Débito</em>, the excess is carried forward to the following months; only exporters can obtain its refund <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, arts. 88, 101)</span>.</li>
+<li><strong>Exempt operations.</strong> Some sales and services are outside the tax altogether, among them petroleum-derived fuels, education services and public passenger transport <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 100)</span>.</li>
+</ul>
+<p>The chapter first goes back to the creation of the tax by the 1991 reform (<a href="#sec-iva-mise-en-place" class="quarto-xref"><span>Section 3.2</span></a>), then sets out the monthly calculation common to all rates (<a href="#sec-iva-calcul" class="quarto-xref"><span>Section 3.3</span></a>) and the two reforms of 2004 and 2020 (<a href="#sec-iva-reformes" class="quarto-xref"><span>Section 3.4</span></a>), before stating the law in force on 1 January 2026 (<a href="#sec-iva-etat-du-droit" class="quarto-xref"><span>Section 3.5</span></a>); four sections then follow the rules that can change without touching the debit-credit mechanism — the reduced rate (<a href="#sec-iva-tasa-reducida" class="quarto-xref"><span>Section 3.6</span></a>), exemptions and the exporters’ credit (<a href="#sec-iva-exoneraciones" class="quarto-xref"><span>Section 3.7</span></a>), the credit rules of independent professionals (<a href="#sec-iva-servicios-personales" class="quarto-xref"><span>Section 3.8</span></a>) and digital services supplied from abroad (<a href="#sec-iva-digitales" class="quarto-xref"><span>Section 3.9</span></a>) — and the chapter closes on what the tax yields (<a href="#sec-iva-rendement" class="quarto-xref"><span>Section 3.10</span></a>).</p>
+</section>
+<section id="sec-iva-mise-en-place" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="sec-iva-mise-en-place"><span class="header-section-number">3.2</span> Origins: the 1991 tax reform</h2>
+<p>The IVA was born of the general tax reform of 1991, Ley 125 <em>Que establece el nuevo régimen tributario</em>, promulgated on <span class="insecable">18 December 1991</span> and published on <span class="insecable">7 January 1992</span> <span class="citation" data-cites="ley125_1991">(<a href="#ref-ley125_1991" role="doc-biblioref">Ley N° 125 Que establece el nuevo régimen tributario</a>)</span>; Ley 2421/2004 refers to it as Ley 125/91 “del 9 de enero de 1992” <span class="citation" data-cites="mef_comparacion_ley125_ley2421">(<a href="#ref-mef_comparacion_ley125_ley2421" role="doc-biblioref">Ministerio de Economía y Finanzas 2025a, p. 32</a>)</span>. Its Book III, Title 1 (articles 77 to 96) creates the tax. The reform replaced an earlier body of indirect taxation: its article 254 repeals the Decreto-Ley N° 5 of <span class="insecable">12 January 1952</span> “y sus modificaciones”, which the transitional article 118 of the same law associates with a tax on production, together with other decree-laws <span class="citation" data-cites="ley125_1991">(<a href="#ref-ley125_1991" role="doc-biblioref">Ley N° 125 Que establece el nuevo régimen tributario</a>, arts. 118, 254)</span>. That decree-law bears the title “De impuestos internos al consumo”: it is the decree-law on internal consumption taxes, which Congress approved four years after its issue, by Ley 344 of <span class="insecable">6 June 1956</span> <span class="citation" data-cites="ley344_1956">(<a href="#ref-ley344_1956" role="doc-biblioref">Ley N° 344 que aprueba el Decreto-Ley N° 5 del 12 de enero de 1952, De impuestos internos al consumo</a>, art. 1)</span>: sanctioned by the Chamber of Representatives on 4 June 1956, that law has a single substantive article, “Apruébase el Decreto-Ley Nº 5 del 12 de Enero de 1.952, “DE IMPUESTOS INTERNOS AL CONSUMO””, and approves the decree-law without amending it <span class="citation" data-cites="ley344_1956">(<a href="#ref-ley344_1956" role="doc-biblioref">Ley N° 344 que aprueba el Decreto-Ley N° 5 del 12 de enero de 1952, De impuestos internos al consumo</a>, arts. 1-2)</span>. A general sales tax preceded the IVA. Ley 69, promulgated on <span class="insecable">26 December 1968</span> and in force from <span class="insecable">1 February 1969</span>, established “un Impuesto a las Ventas de mercaderías, el cual incidirá en el precio de aquellas en una sola etapa de la comercialización” <span class="citation" data-cites="ley69_1968">(<a href="#ref-ley69_1968" role="doc-biblioref">Ley N° 69 que establece un impuesto a las ventas de mercaderías</a>, arts. 1, 61)</span>. Sales between firms entered in the register of sellers were outside the tax, so that it fell once, on the sale to a buyer outside the register or on personal use <span class="citation" data-cites="ley69_1968">(<a href="#ref-ley69_1968" role="doc-biblioref">Ley N° 69 que establece un impuesto a las ventas de mercaderías</a>, arts. 2-3)</span>. Its rates were 3 % on goods of domestic production, 5 % on imported goods and 10 % on a list of imported goods — cameras, watches, jewellery, television sets, cars, among others <span class="citation" data-cites="ley69_1968">(<a href="#ref-ley69_1968" role="doc-biblioref">Ley N° 69 que establece un impuesto a las ventas de mercaderías</a>, art. 31)</span>; staple foods of domestic production, fuels and medicines were exempt, as were domestic tobacco and beverages <span class="citation" data-cites="ley69_1968">(<a href="#ref-ley69_1968" role="doc-biblioref">Ley N° 69 que establece un impuesto a las ventas de mercaderías</a>, arts. 33-34)</span>. Where that tax was levied at a single stage, the IVA is levied at every stage, each taxpayer deducting the tax paid on its purchases (<a href="#sec-iva-calcul" class="quarto-xref"><span>Section 3.3</span></a>). Whether Ley 125 repealed the sales tax of 1968, and the rates of the consumption taxes of 1952, are not established by the texts identified here.</p>
+<!-- RECHERCHE iva-decreto-ley-5-1952 : objet et taux des impôts du Decreto-Ley 5/1952 remplacés par la Ley 125 (voir docs/notes/fiscalite-iva-note.md §1.5 et §4 ; fiche à créer au §5) -->
+<p>Article 77 of Ley 125 creates “un impuesto que se denominará Impuesto al Valor Agregado” <span class="citation" data-cites="ley125_1991">(<a href="#ref-ley125_1991" role="doc-biblioref">Ley N° 125 Que establece el nuevo régimen tributario</a>, art. 77)</span>. Its original article 91 set the rate in two stages: “La tasa del impuesto será del 8 % (ocho por ciento). A partir de la derogación legal del impuesto a los Actos y Documentos prevista en el último párrafo del Art. 128 de la presente Ley, la tasa quedará establecida en el 10 %” <span class="citation" data-cites="ley125_1991">(<a href="#ref-ley125_1991" role="doc-biblioref">Ley N° 125 Que establece el nuevo régimen tributario</a>, art. 91)</span>. The rate of 8 % was thus a transitional rate, tied to the survival of a tax on acts and documents. The same law set the end of that tax: apart from items 25 to 27 and 34, the taxes on acts and documents “quedarán derogados a los dos años contados a partir de la vigencia del Impuesto al Valor Agregado” <span class="citation" data-cites="ley125_1991">(<a href="#ref-ley125_1991" role="doc-biblioref">Ley N° 125 Que establece el nuevo régimen tributario</a>, art. 128)</span>. The move to 10 % therefore called for no further law: the rate became 10 % automatically, two years after the IVA took effect. The tax provisions of the reform took effect on <span class="insecable">11 January 1992</span>, but the law allowed the executive branch to “dejar en suspenso la vigencia de todos, alguno o algunos de los tributos” during 1992 <span class="citation" data-cites="ley125_1991">(<a href="#ref-ley125_1991" role="doc-biblioref">Ley N° 125 Que establece el nuevo régimen tributario</a>, art. 253)</span>. The date on which the IVA actually took effect, and with it the date of the move to 10 %, thus depend on an act of the executive branch that is not identified here. The rate of 10 % is established by text at the latest in 2004, when Ley 2421 confirms it as the general rate (<a href="#sec-iva-reforme-2004" class="quarto-xref"><span>Section 3.4.1</span></a>). That law replaces article 91 in full, so that the rate of 8 % disappears from the text; it also rewrites article 128 and provides that numerals 26 and 27 of the tax on acts and documents are “automáticamente derogados” three years after it takes effect <span class="citation" data-cites="ley2421_2004 mef_comparacion_ley125_ley2421">(<a href="#ref-ley2421_2004" role="doc-biblioref">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal</a>, arts. 6, 43&nbsp;; <a href="#ref-mef_comparacion_ley125_ley2421" role="doc-biblioref">Ministerio de Economía y Finanzas 2025a, pp. 32, 34, 60</a>)</span>.</p>
+<!-- RECHERCHE iva-ley125-vigencia-taux : date effective d'application de l'IVA en 1992 et du passage 8 % → 10 % (voir docs/notes/fiscalite-iva-note.md §5 et docs/notes/recherches-lot-e.md Q1) -->
+<!-- TODO (documentaliste) décret de mise en vigueur ou de suspension de l'IVA (art. 253, 1992) et Gaceta 1992-1995 : date effective de l'IVA, donc du 10 % (vigencia + 2 ans, art. 128). NV : BBC Mundo (21-09-2023) écrit que le 10 % s'applique « dos años más tarde » ; doctrine « El IVA en el Paraguay » (Seqüência 32) non lue. Ne pas écrire d'année avant pièce. -->
+<!-- TODO (documentaliste) Ley 125 : contribuables et exonérations d'origine ; contexte (exposé des motifs, presse 1991) -->
+<!-- TODO (documentaliste) Decreto-Ley 5/1952 (impuestos internos al consumo) : texte intégral et taux ; art. 118 de la Ley 125 à relire ; abrogation de la Ley 69/1968 par la Ley 125 à vérifier -->
+</section>
+<section id="sec-iva-calcul" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="sec-iva-calcul"><span class="header-section-number">3.3</span> How the IVA is calculated</h2>
+<p>This section describes the mechanism common to every rate, as it stands on 1 January 2026: which operations are taxed and who pays, when the tax becomes due, on what base, and how the monthly amount payable results from the difference between the tax charged on sales and the tax paid on purchases. The rate itself is a single parameter of this chain (<a href="#tbl-iva-tasas" class="quarto-xref">table&nbsp;<span>3.1</span></a>).</p>
+<div id="tbl-iva-tasas" class="striped quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-iva-tasas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3.1&nbsp;— IVA rates (Ley 125/1991 art. 91 ; Ley 2421/2004 art. 6 ; Ley 6380/2019 art. 90) (%)
+</figcaption>
+<div aria-describedby="tbl-iva-tasas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped caption-top table">
+<thead>
+<tr class="header">
+<th>As from</th>
+<th style="text-align: right;">General rate</th>
+<th style="text-align: right;">Reduced rate</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2004</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">5%</td>
+</tr>
+<tr class="even">
+<td>2020</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">5%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Source: <a href="https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal, art. 6 (nuevo art. 91 de la Ley N° 125/1991)</a>; <a href="https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">Ley N° 6380 De modernización y simplificación del sistema tributario nacional, Libro II, Título I, arts. 80-106 y 153 (Impuesto al Valor Agregado)</a> (Gaceta Oficial N° 186 del 25-09-2019).</p>
+<p>The calculation follows six steps.</p>
+<ol type="1">
+<li><strong>Taxable operations.</strong> The tax applies to three kinds of operations: the transfer of goods (<em>enajenación</em>, whether for consideration or free of charge, including leasing, the sale of shares or interests and the owner’s personal use of goods), the supply of services other than personal services performed in an employment relationship, and the import of goods <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, arts. 80-81)</span>.</li>
+<li><strong>Taxpayers.</strong> The tax is due by natural persons who supply personal or professional services outside an employment relationship or let real property, and by those who run a sole proprietorship; by private entities, branches and permanent establishments; by public entities with commercial activities; by habitual and occasional importers; by transparent legal structures; by taxpayers of the non-resident income tax; and by undivided estates <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 82)</span>.</li>
+<li><strong>When the tax becomes due.</strong> The obligation arises at the earliest of three events: delivery of the goods, collection of the price, or its due date. For imports, it arises when the customs declaration is numbered; for services supplied from abroad, at payment or due date <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 83)</span>.</li>
+<li><strong>Base.</strong> The base is the price of the operation. For imports, it is the customs value plus the duties and other taxes levied on the import, excluding the IVA itself <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 85)</span>.</li>
+<li><strong>Debit and credit.</strong> The <em>IVA Débito</em> is the rate applied to the base of each sale. The <em>IVA Crédito</em> is the tax invoiced on purchases and paid on imports, together with amounts withheld from the taxpayer, provided these purchases are used for taxed operations, correspond to a real expense and are backed by a compliant voucher. A taxpayer who carries out both taxed and untaxed operations deducts the credit in proportion to its taxed operations <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, arts. 88-89)</span>.</li>
+<li><strong>Tax of the month.</strong> The tax payable for the month is the <em>IVA Débito</em> minus the <em>IVA Crédito</em> <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, arts. 86-88)</span>. If the credit is larger, the excess is carried forward to the following months, without any right to a refund except for exporters <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, arts. 88, 101)</span>; the implementing decree calls this excess the <em><a href="_glossaire.html#g-saldo-tecnico">saldo técnico</a></em> <span class="citation" data-cites="decreto3107_2019">(<a href="#ref-decreto3107_2019" role="doc-biblioref">Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019</a>, Anexo, art. 20)</span>.</li>
+</ol>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Box: the monthly liquidation of the IVA
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>For a taxpayer and a month <span class="math inline">\(m\)</span>, let <span class="math inline">\(b_i\)</span> be the base of each taxed operation <span class="math inline">\(i\)</span> and <span class="math inline">\(t_i\)</span> the rate that applies to it. The <em>IVA Débito</em> is</p>
+<p><span class="math display">\[D_m = \sum_i t_i \, b_i .\]</span></p>
+<p>Let <span class="math inline">\(C_m\)</span> be the <em>IVA Crédito</em> deductible in the month (after the proportional rule for mixed operations) and <span class="math inline">\(S_{m-1}\)</span> the <em>saldo técnico</em> carried forward from the previous month. The tax payable <span class="math inline">\(I_m\)</span> and the balance carried forward <span class="math inline">\(S_m\)</span> are</p>
+<p><span class="math display">\[I_m = \max\left(0,\; D_m - C_m - S_{m-1}\right), \qquad S_m = \max\left(0,\; C_m + S_{m-1} - D_m\right).\]</span></p>
+<p>On 1 January 2020: <span class="math inline">\(t_i = 10\,\%\)</span> in the general case and <span class="math inline">\(t_i = 5\,\%\)</span> for the goods and operations listed in article 90, letters a) to f) <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 90)</span>. These values are still those in force on 1 January 2026; the list of operations taxed at 5 % has changed over time (<a href="#sec-iva-tasa-reducida" class="quarto-xref"><span>Section 3.6</span></a>).</p>
+</div>
+</div>
+<p>Because each firm deducts the tax it has paid on its inputs, the IVA is neutral for the firm and weighs on final consumption. Three rules qualify this picture. An occasional importer pays the tax on a base increased by 30 %, and this payment is final <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 85)</span>. Outside exports, an excess of credit is not refunded but carried forward until later debits absorb it (<a href="#sec-iva-exoneraciones" class="quarto-xref"><span>Section 3.7</span></a>). And from the fourth year in which the law is in force, the amounts withheld on account of the IVA may not exceed 10 % of the tax invoiced <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 136)</span>.</p>
+<!-- TODO (rédacteur) le tableau des taux ne porte que des dates sourcées (2004 ; 2020) ; la ligne 1992 (8 %) entre seulement si la date d'effet est établie -->
+</section>
+<section id="sec-iva-reformes" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="sec-iva-reformes"><span class="header-section-number">3.4</span> Major reforms, 2004 and 2020</h2>
+<p>Since its creation, the IVA has undergone two major reforms. In <a href="#r-iva-2004">2004</a>, Ley 2421 rewrote the IVA articles of the 1991 law and created the reduced rate of 5 % <span class="citation" data-cites="ley2421_2004">(<a href="#ref-ley2421_2004" role="doc-biblioref">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal</a>, art. 6)</span>. In <a href="#r-iva-2020">2020</a>, Ley 6380/2019 repealed Book III of the 1991 law and re-enacted the tax in full <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 153)</span>. Each reform is set out below with what it changes, before and after.</p>
+<p><strong>Between 1992 and 2004</strong>, no text amending the IVA is identified here: the structure of the 1991 law, with its single general rate (8 %, then 10 %), is the one that the 2004 reform rewrites. <strong>Between 2004 and 2020</strong>, the IVA kept the structure of 2004; the implementing decree of 2019 repealed the earlier Decreto 1030/2013 <span class="citation" data-cites="decreto3107_2019">(<a href="#ref-decreto3107_2019" role="doc-biblioref">Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019</a>, art. 2)</span>. No text identified here shows the executive branch using the power, granted in 2004, to raise some 5 % rates (<a href="#sec-iva-reforme-2004" class="quarto-xref"><span>Section 3.4.1</span></a>).</p>
+<!-- TODO (documentaliste) textes modifiant l'IVA entre 1992 et 2004 ; décrets d'application de la Ley 2421 (2004-2019) -->
+<p><strong>Between 2020 and 2026</strong>, the tax was adjusted by decree and by one law, each set out in its own section: Decreto 8175/2022 rewrote the list of purchases on which independent professionals may deduct credit (<a href="#sec-iva-servicios-personales" class="quarto-xref"><span>Section 3.8</span></a>); Ley 7067/2023 extended the exemption of public passenger transport (<a href="#sec-iva-exoneraciones" class="quarto-xref"><span>Section 3.7</span></a>); Decretos 5584/2021 and 6738/2022 amended the withholding rules applicable to exporters (<a href="#sec-iva-exoneraciones" class="quarto-xref"><span>Section 3.7</span></a>). No law of 2024 or 2025 amending the IVA is identified; the law in force on 1 January 2026 is therefore Ley 6380/2019 as amended by Ley 7067/2023.</p>
+<div class="chronologie-repliable" data-titre="IVA: texts date by date, with their scope, 1991-2026">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Text and article</th>
+<th>Scope</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1952-1956</td>
+<td>Ley N° 344 que aprueba el Decreto-Ley N° 5 del 12 de enero de 1952, de impuestos internos al consumo, art. 1 (texto del Decreto-Ley no leído) <span class="citation" data-cites="ley344_1956">(<a href="#ref-ley344_1956" role="doc-biblioref">Ley N° 344 que aprueba el Decreto-Ley N° 5 del 12 de enero de 1952, De impuestos internos al consumo</a>)</span></td>
+<td>step</td>
+<td>Decreto-Ley N° 5 of 12 January 1952 “De impuestos internos al consumo” (internal consumption taxes), approved by Congress through Ley 344/1956. Its rates (“tabla de tributación”) are not established; it was repealed by Ley 125/1991 (art. 254).</td>
+</tr>
+<tr class="even">
+<td><span id="r-iva-1969"></span>1969</td>
+<td>Ley N° 69 que establece un impuesto a las ventas, arts. 1-3, 31, 33-34, 61 (promulgada el 26-12-1968) <span class="citation" data-cites="ley69_1968">(<a href="#ref-ley69_1968" role="doc-biblioref">Ley N° 69 que establece un impuesto a las ventas de mercaderías</a>)</span></td>
+<td>step</td>
+<td>Single-stage sales tax on goods (“Impuesto a las Ventas de mercaderías, el cual incidirá en el precio de aquellas en una sola etapa de la comercialización”): sales between registered sellers outside the tax; 3 % on goods of domestic production, 5 % on imported goods, 10 % on a list of imported goods; staple domestic foods, fuels and medicines exempt, domestic tobacco and beverages under their own regime. Whether Ley 125/1991 repealed it is not established.</td>
+</tr>
+<tr class="odd">
+<td><span id="r-iva-1992"></span>1992</td>
+<td><a href="https://www.bacn.gov.py/leyes-paraguayas/2345/ley-n-125-establece-el-nuevo-regimen-tributario">Ley N° 125 Que establece el nuevo régimen tributario, Libro III, Título 1, arts. 77-96 (IVA) ; art. 253 (vigencia)</a></td>
+<td>break</td>
+<td>production tax under Decreto-Ley N° 5/1952 and related decree-laws (contents not read) → a general value added tax, Ley 125/1991, Libro III, Título 1, arts. 77-96, rate of 8 % rising to 10 % on repeal of the tax on acts and documents</td>
+</tr>
+<tr class="even">
+<td><span id="r-iva-2004"></span>2004</td>
+<td><a href="https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal, art. 6 (nuevo art. 91 de la Ley N° 125/1991)</a></td>
+<td>break</td>
+<td>single general rate of 8 %/10 % (Ley 125/1991, original art. 91) → two-rate structure: 5 % reduced rate on a defined list of goods and operations (real property, basic foodstuffs, loan interest, pharmaceuticals), 10 % general rate kept for everything else</td>
+</tr>
+<tr class="odd">
+<td><span id="r-iva-2020"></span>2020</td>
+<td><a href="https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">Ley N° 6380 De modernización y simplificación del sistema tributario nacional, Libro II, Título I, arts. 80-106 y 153 (Impuesto al Valor Agregado)</a> (Gaceta Oficial N° 186 del 25-09-2019)</td>
+<td>break</td>
+<td>2004 architecture: general rate 10 %, reduced rate 5 % on real property, basic foodstuffs, loan interest and commissions, pharmaceuticals → same two-rate architecture, extended 5 % list (agricultural, horticultural, fruit and livestock products, housing rental), interest and commissions moved out of the 5 % list, real property sales taxed on 30 % of the transaction value, digital services from abroad taxed, executive branch empowered to set intermediate rates between 5 % and 10 % for several categories</td>
+</tr>
+<tr class="even">
+<td>2020 (règlement)</td>
+<td><a href="https://impuestospy.com/impuestos/decreto-n-3-107-2019">Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019, Anexo (arts. 19, 20, 23, 24)</a></td>
+<td>step of the 2020 break</td>
+<td>Implementing decree of the new IVA: technical balance carried forward without refund outside exporters (Anexo art. 20); composition of the “canasta familiar” at 5 % (Anexo art. 23: rice without additives, pasta, oils, treated yerba mate, fluid milk, eggs in shell, wheat/maize/ cassava flour, iodised salt); fish at 5 %, seafood at 10 % (Anexo art. 24); original list of eight deductible expenditures (without food) for independent personal-service providers (Anexo art. 19, later replaced, see Decreto 8175/2022 below).</td>
+</tr>
+<tr class="odd">
+<td><span id="r-iva-2020-digitales"></span>2020 digitales</td>
+<td><a href="https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">Ley N° 6380 De modernización y simplificación del sistema tributario nacional, arts. 81.2.i, 84.5 y 97 (servicios digitales)</a> (Gaceta Oficial N° 186 del 25-09-2019)</td>
+<td>step of the 2020 break</td>
+<td>Digital services supplied from abroad and used in Paraguay are deemed supplied in national territory, determined by criteria such as IP address, SIM card, billing address, and the issuing bank or account (arts. 81.2.i, 84.5); banks and payment processors act as perception agents (art. 97). Collection on these services was scheduled to start on 1 July 2020 under the implementing decree, postponed to 1 January 2021 (date not confirmed against a text read in this pass).</td>
+</tr>
+<tr class="even">
+<td>2020-2021 (perception des services digitaux)</td>
+<td>Decreto N° 3667/2020 art. 3 modificatorio del Decreto N° 3107/2019, art. 3 (postergación de la percepción sobre servicios digitales del exterior al 1-1-2021) <span class="citation" data-cites="decreto3667_2020">(<a href="#ref-decreto3667_2020" role="doc-biblioref">Decreto N° 3667/2020 modificatorio de los Decretos N° 3184/2019 y N° 3107/2019</a>)</span></td>
+<td>adjustment</td>
+<td>Postponement of the collection obligation on digital services supplied by foreign providers from 1 July 2020 to 1 January 2021: the obligation of banks, card issuers and payment processors to collect VAT (percepción) on payments to foreign digital-service providers (art. 4 of Decreto 3107/2019) is postponed (art. 3).</td>
+</tr>
+<tr class="odd">
+<td>2021-2022 (retenues des exportateurs)</td>
+<td>Decreto N° 5584/2021 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019, art. 37; Decreto N° 6738/2022 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019, art. 37</td>
+<td>adjustment</td>
+<td>Successive amendments to the input-VAT withholding rules applicable to registered exporters and to the transport of agricultural products (Anexo art. 37 of Decreto 3107/2019).</td>
+</tr>
+<tr class="even">
+<td>2022</td>
+<td><a href="https://impuestospy.com/impuestos/decreto-n-8175-2022">Decreto N° 8175/2022 por el cual se modifica el artículo 19 del Anexo del Decreto N° 3107/2019, art. 1 (nuevo art. 19 del Anexo)</a> (Gaceta Oficial N° 217 del 08-11-2022)</td>
+<td>adjustment</td>
+<td>Rewriting of the input-credit rules for independent personal/professional service providers (Anexo art. 19): eleven categories of deductible expenditure, including food and non- alcoholic beverages up to 30 % of the credit on invoices; personal health; electricity, water and telecommunications at 50 % when used for both business and private purposes; office rental, fully deductible if used exclusively for the activity, up to 50 % if also used for private housing; office maintenance; computer equipment; professional clothing; advertising; outsourcing; vehicle parts and insurance.</td>
+</tr>
+<tr class="odd">
+<td><span id="r-iva-2023-exoneraciones"></span>2023</td>
+<td><a href="https://www.bacn.gov.py/leyes-paraguayas/11881/ley-n-7067-modifica-el-articulo-100-numeral-3-inciso-h-de-la-ley-n-63802019-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">Ley N° 7067 Que modifica el artículo 100 numeral 3) inciso h) de la Ley N° 6380/2019, artículo único</a></td>
+<td>step of the 2020 break</td>
+<td>public transport exempt only for round trips of up to 100 km (art. 100.3.h, 2019 wording) → all national public passenger transport exempt, urban, metropolitan, or short, medium or long distance</td>
+</tr>
+</tbody>
+</table>
+<p>Reading note: the “Scope” column classes each text as a break (new scheme, population, objective or funder), a step (roll-out of a named break) or an adjustment (a parameter changes).</p>
+</div>
+<section id="sec-iva-reforme-2004" class="level3" data-number="3.4.1">
+<h3 data-number="3.4.1" class="anchored" data-anchor-id="sec-iva-reforme-2004"><span class="header-section-number">3.4.1</span> 2004: a reduced rate of 5 %</h3>
+<p>In <a href="#r-iva-2004">2004</a>, Congress passed Ley 2421 <em>De reordenamiento administrativo y de adecuación fiscal</em>, whose title is the only statement of its purpose cited here <span class="citation" data-cites="ley2421_2004">(<a href="#ref-ley2421_2004" role="doc-biblioref">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal</a>)</span>. Its article 6 gives a new wording to articles 78 to 83, 85 to 88 and 91 of Ley 125/1991, that is, to most of the IVA provisions <span class="citation" data-cites="ley2421_2004 mef_comparacion_ley125_ley2421">(<a href="#ref-ley2421_2004" role="doc-biblioref">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal</a>, art. 6&nbsp;; <a href="#ref-mef_comparacion_ley125_ley2421" role="doc-biblioref">Ministerio de Economía y Finanzas 2025a</a>)</span>.</p>
+<!-- TODO (documentaliste) contexte de la Ley 2421/2004 (exposé des motifs, programme économique, presse de l'époque) -->
+<p>The new article 91 replaces the single rate by two rates. The rate of 10 % remains “para todos los demás casos”. A rate of 5 % applies to four categories: the letting and sale of real property; a list of basic foodstuffs — rice, pasta, yerba mate, vegetable oils, milk, eggs, uncooked meat, flour and iodised salt — on which the rate is “hasta 5 %”; interest and commissions on loans; and pharmaceutical products. The law also allows the executive branch, after two years, to raise the rates on interest and on pharmaceutical products by one percentage point a year, up to 10 % <span class="citation" data-cites="ley2421_2004">(<a href="#ref-ley2421_2004" role="doc-biblioref">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal</a>, art. 6)</span>.</p>
+<div id="tbl-iva-2004" class="striped quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-iva-2004-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3.2&nbsp;— IVA rates before and after the 2004 reform
+</figcaption>
+<div aria-describedby="tbl-iva-2004-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Before (Ley 125/1991, art. 91)</th>
+<th>After (Ley 2421/2004, art. 6, new art. 91)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>General rate</td>
+<td>8 %, then 10 % once the tax on acts and documents is repealed</td>
+<td>10 % “para todos los demás casos”</td>
+</tr>
+<tr class="even">
+<td>Reduced rate</td>
+<td>none</td>
+<td>5 %: real property (letting and sale); up to 5 % on basic foodstuffs; loan interest and commissions; pharmaceutical products</td>
+</tr>
+<tr class="odd">
+<td>Power of the executive branch</td>
+<td>—</td>
+<td>after two years, raise the rates on interest and pharmaceuticals by one point a year, up to 10 %</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Source: <span class="citation" data-cites="ley125_1991 ley2421_2004">(<a href="#ref-ley125_1991" role="doc-biblioref">Ley N° 125 Que establece el nuevo régimen tributario</a>, art. 91&nbsp;; <a href="#ref-ley2421_2004" role="doc-biblioref">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal</a>, art. 6)</span>.</p>
+<!-- TODO (documentaliste) : arts. 78-83 et 85-88 réécrits par l'art. 6 de la Ley 2421/2004 (l'art. 6 ne cite ni l'art. 84 ni l'art. 90) — contenu non analysé dans la note -->
+<!-- TODO (documentaliste) Ley 2421/2004 (BACN, promulgation 05-07-2004 lue, lot E) : arts. 78-88 nouveaux ; exposé des motifs (Pp068-04, Ministerio de Hacienda) -->
+<!-- TODO (documentaliste) décrets de l'Exécutif ayant relevé ou différencié les taux de 5 % entre 2006 et 2019 -->
+</section>
+<section id="sec-iva-reforme-2020" class="level3" data-number="3.4.2">
+<h3 data-number="3.4.2" class="anchored" data-anchor-id="sec-iva-reforme-2020"><span class="header-section-number">3.4.2</span> 2020: the IVA re-enacted in Ley 6380/2019</h3>
+<p>In 2019, the IVA was re-enacted within a broader reform of the tax system, Ley 6380 <em>De modernización y simplificación del sistema tributario nacional</em>, passed by the Chamber of Deputies on <span class="insecable">10 July 2019</span> and by the Senate on <span class="insecable">12 September 2019</span>, and promulgated and published on <span class="insecable">25 September 2019</span> <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>)</span>. Its Book II, Title I (articles 80 to 106) contains the new IVA; its article 153 repeals Book III of Ley 125/1991 and Chapter III of Ley 2421/2004 <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 153)</span>. The law left the date of its entry into force to the executive branch, within ninety days of its promulgation <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 154)</span>; the implementing decree set it at <a href="#r-iva-2020">1 January 2020</a> for the IVA <span class="citation" data-cites="decreto3107_2019">(<a href="#ref-decreto3107_2019" role="doc-biblioref">Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019</a>, art. 4)</span>.</p>
+<!-- TODO (documentaliste) contexte de la Ley 6380/2019 (exposé des motifs, rapports des commissions du Congrès, SILpy) -->
+<p>The 2020 law keeps the architecture of 2004 — a general rate of 10 % and a reduced rate of 5 % — but changes its content on five points <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, arts. 81, 84, 85, 90, 97)</span>:</p>
+<div id="tbl-iva-2020" class="striped quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-iva-2020-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3.3&nbsp;— The IVA before and after the 2020 reform
+</figcaption>
+<div aria-describedby="tbl-iva-2020-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Before (2004 wording)</th>
+<th>After (Ley 6380/2019, from 1 January 2020)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>List of the 5 % rate</td>
+<td>real property, basic foodstuffs, loan interest and commissions, pharmaceutical products</td>
+<td>housing rental, sale of real property, basic foodstuffs, agricultural, horticultural and fruit products, livestock products, medicines (art. 90 a-f)</td>
+</tr>
+<tr class="even">
+<td>Loan interest and commissions</td>
+<td>5 %</td>
+<td>no longer in the 5 % list</td>
+</tr>
+<tr class="odd">
+<td>Sale of real property</td>
+<td>5 %</td>
+<td>5 %, on 30 % of the value of the operation (art. 85)</td>
+</tr>
+<tr class="even">
+<td>Digital services supplied from abroad</td>
+<td>—</td>
+<td>taxed when used in Paraguay (arts. 81, 84, 97)</td>
+</tr>
+<tr class="odd">
+<td>Power of the executive branch</td>
+<td>raise interest and pharmaceutical rates up to 10 %</td>
+<td>set rates between 5 % and 10 % for letters a), b), c), e) and f) of art. 90</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Source: <span class="citation" data-cites="ley2421_2004 ley6380_2019">(<a href="#ref-ley2421_2004" role="doc-biblioref">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal</a>, art. 6&nbsp;; <a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, arts. 81, 84, 85, 90, 97)</span>.</p>
+<!-- TODO (documentaliste) : base imposable de la vente d'immeubles sous la Ley 2421/2004 (arts. 78-83 et 85-88 nouveaux) -->
+<p>Two rules were born with the 2020 law and are set out in their own sections: the taxation of digital services supplied from abroad (<a href="#sec-iva-digitales" class="quarto-xref"><span>Section 3.9</span></a>), and the limit of 30 % on the credit that independent professionals may deduct on the purchase of motor vehicles (<a href="#sec-iva-servicios-personales" class="quarto-xref"><span>Section 3.8</span></a>) <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 88)</span>.</p>
+</section>
+</section>
+<section id="sec-iva-etat-du-droit" class="level2" data-number="3.5">
+<h2 data-number="3.5" class="anchored" data-anchor-id="sec-iva-etat-du-droit"><span class="header-section-number">3.5</span> The IVA on 1 January 2026</h2>
+<p>On 1 January 2026, the IVA is the tax of Ley 6380/2019, Book II, as amended by Ley 7067/2023, and regulated by Decreto 3107/2019 and its amending decrees (<a href="#sec-iva-reformes" class="quarto-xref"><span>Section 3.4</span></a>). The general rate is 10 % and the reduced rate 5 %; the excess credit is carried forward without refund except for exporters; the operations listed in article 100 are exempt; independent professionals deduct their credit within the limits set by law and decree.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Since</th>
+<th>What applies on 1 January 2026</th>
+<th>Text</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2020</td>
+<td>same two-rate architecture, extended 5 % list (agricultural, horticultural, fruit and livestock products, housing rental), interest and commissions moved out of the 5 % list, real property sales taxed on 30 % of the transaction value, digital services from abroad taxed, executive branch empowered to set intermediate rates between 5 % and 10 % for several categories</td>
+<td><a href="https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">Ley N° 6380 De modernización y simplificación del sistema tributario nacional, Libro II, Título I, arts. 80-106 y 153 (Impuesto al Valor Agregado)</a> (Gaceta Oficial N° 186 del 25-09-2019)</td>
+</tr>
+<tr class="even">
+<td>2020 (règlement)</td>
+<td>Implementing decree of the new IVA: technical balance carried forward without refund outside exporters (Anexo art. 20); composition of the “canasta familiar” at 5 % (Anexo art. 23: rice without additives, pasta, oils, treated yerba mate, fluid milk, eggs in shell, wheat/maize/ cassava flour, iodised salt); fish at 5 %, seafood at 10 % (Anexo art. 24); original list of eight deductible expenditures (without food) for independent personal-service providers (Anexo art. 19, later replaced, see Decreto 8175/2022 below).</td>
+<td><a href="https://impuestospy.com/impuestos/decreto-n-3-107-2019">Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019, Anexo (arts. 19, 20, 23, 24)</a></td>
+</tr>
+<tr class="odd">
+<td>2004</td>
+<td>two-rate structure: 5 % reduced rate on a defined list of goods and operations (real property, basic foodstuffs, loan interest, pharmaceuticals), 10 % general rate kept for everything else</td>
+<td><a href="https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal, art. 6 (nuevo art. 91 de la Ley N° 125/1991)</a></td>
+</tr>
+<tr class="even">
+<td>2020 digitales</td>
+<td>Digital services supplied from abroad and used in Paraguay are deemed supplied in national territory, determined by criteria such as IP address, SIM card, billing address, and the issuing bank or account (arts. 81.2.i, 84.5); banks and payment processors act as perception agents (art. 97). Collection on these services was scheduled to start on 1 July 2020 under the implementing decree, postponed to 1 January 2021 (date not confirmed against a text read in this pass).</td>
+<td><a href="https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">Ley N° 6380 De modernización y simplificación del sistema tributario nacional, arts. 81.2.i, 84.5 y 97 (servicios digitales)</a> (Gaceta Oficial N° 186 del 25-09-2019)</td>
+</tr>
+<tr class="odd">
+<td>2020-2021 (perception des services digitaux)</td>
+<td>Postponement of the collection obligation on digital services supplied by foreign providers from 1 July 2020 to 1 January 2021: the obligation of banks, card issuers and payment processors to collect VAT (percepción) on payments to foreign digital-service providers (art. 4 of Decreto 3107/2019) is postponed (art. 3).</td>
+<td>Decreto N° 3667/2020 art. 3 modificatorio del Decreto N° 3107/2019, art. 3 (postergación de la percepción sobre servicios digitales del exterior al 1-1-2021) <span class="citation" data-cites="decreto3667_2020">(<a href="#ref-decreto3667_2020" role="doc-biblioref">Decreto N° 3667/2020 modificatorio de los Decretos N° 3184/2019 y N° 3107/2019</a>)</span></td>
+</tr>
+<tr class="even">
+<td>2021-2022 (retenues des exportateurs)</td>
+<td>Successive amendments to the input-VAT withholding rules applicable to registered exporters and to the transport of agricultural products (Anexo art. 37 of Decreto 3107/2019).</td>
+<td>Decreto N° 5584/2021 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019, art. 37; Decreto N° 6738/2022 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019, art. 37</td>
+</tr>
+<tr class="odd">
+<td>2023</td>
+<td>all national public passenger transport exempt, urban, metropolitan, or short, medium or long distance</td>
+<td><a href="https://www.bacn.gov.py/leyes-paraguayas/11881/ley-n-7067-modifica-el-articulo-100-numeral-3-inciso-h-de-la-ley-n-63802019-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">Ley N° 7067 Que modifica el artículo 100 numeral 3) inciso h) de la Ley N° 6380/2019, artículo único</a></td>
+</tr>
+<tr class="even">
+<td>2022</td>
+<td>Rewriting of the input-credit rules for independent personal/professional service providers (Anexo art. 19): eleven categories of deductible expenditure, including food and non- alcoholic beverages up to 30 % of the credit on invoices; personal health; electricity, water and telecommunications at 50 % when used for both business and private purposes; office rental, fully deductible if used exclusively for the activity, up to 50 % if also used for private housing; office maintenance; computer equipment; professional clothing; advertising; outsourcing; vehicle parts and insurance.</td>
+<td><a href="https://impuestospy.com/impuestos/decreto-n-8175-2022">Decreto N° 8175/2022 por el cual se modifica el artículo 19 del Anexo del Decreto N° 3107/2019, art. 1 (nuevo art. 19 del Anexo)</a> (Gaceta Oficial N° 217 del 08-11-2022)</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Value</th>
+<th>Since</th>
+<th>Text</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Taux général</td>
+<td><strong>10%</strong></td>
+<td>2004</td>
+<td><a href="https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal, art. 6 (nuevo art. 91 de la Ley N° 125/1991)</a></td>
+</tr>
+<tr class="even">
+<td><a href="_glossaire.html#g-canasta-familiar">Taux réduit</a></td>
+<td><strong>5%</strong></td>
+<td>2020</td>
+<td><a href="https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">Ley N° 6380 De modernización y simplificación del sistema tributario nacional, Libro II, Título I, arts. 80-106 y 153 (Impuesto al Valor Agregado)</a> (Gaceta Oficial N° 186 del 25-09-2019)</td>
+</tr>
+</tbody>
+</table>
+<p>On that date, the rate of 5 % applies to six categories of goods and operations; every other case is taxed at 10 % <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 90)</span>. The basic foodstuffs of letter c) form the <em><a href="_glossaire.html#g-canasta-familiar">canasta familiar</a></em>, whose content the implementing decree specifies product by product <span class="citation" data-cites="decreto3107_2019">(<a href="#ref-decreto3107_2019" role="doc-biblioref">Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019</a>, Anexo, art. 23)</span>.</p>
+<div id="tbl-iva-lista-5" class="striped quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-iva-lista-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3.4&nbsp;— Goods and operations taxed at 5 %, 1 January 2026
+</figcaption>
+<div aria-describedby="tbl-iva-lista-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 30%">
+<col style="width: 40%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Letter of art. 90</th>
+<th>Goods or operation</th>
+<th style="text-align: right;">Rate</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a)</td>
+<td>Letting of real property used exclusively as housing</td>
+<td style="text-align: right;">5 %</td>
+</tr>
+<tr class="even">
+<td>b)</td>
+<td>Sale of real property</td>
+<td style="text-align: right;">5 %</td>
+</tr>
+<tr class="odd">
+<td>c)</td>
+<td><em>Canasta familiar</em>: rice without additives, pasta, vegetable oils, yerba mate, fluid milk, eggs in shell, wheat, maize and cassava flour, iodised salt</td>
+<td style="text-align: right;">5 %</td>
+</tr>
+<tr class="even">
+<td>d)</td>
+<td>Agricultural, horticultural and fruit products (nominative lists)</td>
+<td style="text-align: right;">5 %</td>
+</tr>
+<tr class="odd">
+<td>e)</td>
+<td>Livestock products not processed: live cattle, meat and offal, wool, hides</td>
+<td style="text-align: right;">5 %</td>
+</tr>
+<tr class="even">
+<td>f)</td>
+<td>Medicines for human use registered with the Ministry of Health</td>
+<td style="text-align: right;">5 %</td>
+</tr>
+<tr class="odd">
+<td>—</td>
+<td>Fish</td>
+<td style="text-align: right;">5 %</td>
+</tr>
+<tr class="even">
+<td>—</td>
+<td>Seafood</td>
+<td style="text-align: right;">10 %</td>
+</tr>
+<tr class="odd">
+<td>g)</td>
+<td>All other cases</td>
+<td style="text-align: right;">10 %</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Source: <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 90)</span>; content of the <em>canasta familiar</em>, fish and seafood: <span class="citation" data-cites="decreto3107_2019">(<a href="#ref-decreto3107_2019" role="doc-biblioref">Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019</a>, Anexo, arts. 23-24)</span>.</p>
+<p>Note: the sale of real property is taxed on 30 % of the value of the operation <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 85)</span>. The implementing decree treats magistral formulations as medicines <span class="citation" data-cites="decreto3107_2019">(<a href="#ref-decreto3107_2019" role="doc-biblioref">Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019</a>, Anexo, art. 25)</span>.</p>
+<p>The number of taxpayers registered for the IVA, and hence the population the tax covers directly, is not reported in this edition.</p>
+<!-- TODO (documentaliste) nombre de contribuables inscrits à l'IVA (DNIT), 2020-2025 -->
+</section>
+<section id="sec-iva-tasa-reducida" class="level2" data-number="3.6">
+<h2 data-number="3.6" class="anchored" data-anchor-id="sec-iva-tasa-reducida"><span class="header-section-number">3.6</span> The reduced rate of 5 %</h2>
+<p>The reduced rate was born in <a href="#r-iva-2004">2004</a> (<a href="#sec-iva-reforme-2004" class="quarto-xref"><span>Section 3.4.1</span></a>). It lightens the tax on everyday consumer goods, on housing, on agricultural and livestock products and on medicines, and was extended to further agricultural products in 2020 (<a href="#sec-iva-reforme-2020" class="quarto-xref"><span>Section 3.4.2</span></a>).</p>
+<p>The rate applies to the six categories of article 90, letters a) to f), listed on 1 January 2026 in <a href="#tbl-iva-lista-5" class="quarto-xref">table&nbsp;<span>3.4</span></a>. For the sale of real property, the 5 % rate is applied not to the price but to 30 % of the value of the operation <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 85)</span>. The list is not entirely fixed by law: the executive branch may “incrementar, así como fijar tasas diferenciales, inclusive dentro de cada inciso, entre el 5 % y el 10 %” for housing rental, real property, the <em>canasta familiar</em>, livestock products and medicines — letters a), b), c), e) and f) — but not for the agricultural, horticultural and fruit products of letter d) <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 90)</span>.</p>
+<p>The reduced rate has known two states. In 2004, it covered real property, a list of basic foodstuffs including uncooked meat, loan interest and commissions, and pharmaceutical products <span class="citation" data-cites="ley2421_2004">(<a href="#ref-ley2421_2004" role="doc-biblioref">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal</a>, art. 6)</span>. From 2020, loan interest and commissions no longer appear in the list, and so fall under the general case of letter g) — article 100 exempts only interest on securities and on deposits <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 100 n° 3)</span> —, while agricultural, horticultural, fruit and livestock products enter the list and housing rental becomes a category of its own <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 90)</span>.</p>
+<!-- TODO (documentaliste) projets de loi sur la canasta familiar (art. 90 c, panificados ; SILpy, expedientes 147187, dictámenes 431577, 420450) : statut d'adoption -->
+<div class="chronologie-repliable" data-titre="Reduced rate of 5 %: goods and operations covered, 2004-2026">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Text and article</th>
+<th>Scope</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2004</td>
+<td><a href="https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal, art. 6 (nuevo art. 91 de la Ley N° 125/1991)</a></td>
+<td>break</td>
+<td>single general rate of 8 %/10 % (Ley 125/1991, original art. 91) → two-rate structure: 5 % reduced rate on a defined list of goods and operations (real property, basic foodstuffs, loan interest, pharmaceuticals), 10 % general rate kept for everything else</td>
+</tr>
+</tbody>
+</table>
+<p>Reading note: the “Scope” column classes each text as a break (new scheme, population, objective or funder), a step (roll-out of a named break) or an adjustment (a parameter changes).</p>
+</div>
+</section>
+<section id="sec-iva-exoneraciones" class="level2" data-number="3.7">
+<h2 data-number="3.7" class="anchored" data-anchor-id="sec-iva-exoneraciones"><span class="header-section-number">3.7</span> Exempt operations and the exporters’ credit</h2>
+<p>Exempt operations are those on which no IVA is charged. The present list was set by the 2020 law <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, arts. 100-103)</span>.</p>
+<!-- TODO (documentaliste) : exonérations d'origine de la Ley 125/1991 et de la Ley 2421/2004 -->
+<p>Article 100 exempts a series of sales, services and imports, among them foreign currency, books, petroleum-derived fuels, education services and public passenger transport. Exports are exempt as well, and exporters are the only taxpayers who can obtain a refund of their credit, except for agricultural products in their natural state <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, arts. 100-101)</span>. In 2023, Ley 7067 extended the exemption of public transport to all national passenger transport <span class="citation" data-cites="ley7067_2023">(<a href="#ref-ley7067_2023" role="doc-biblioref">Ley N° 7067 Que modifica el artículo 100 numeral 3) inciso h) de la Ley N° 6380/2019</a>)</span>.</p>
+<p>Article 100 groups the exemptions in seven families <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 100)</span>:</p>
+<ol type="1">
+<li><strong>Sales</strong>: foreign currency and securities; the assignment of claims; nationally produced capital goods covered by Ley 60/1990; books and newspapers, cultural magazines; laptops of educational programmes; donations to educational and sports foundations; games of chance governed by Ley 1016/1997; petroleum-derived fuels; reorganisations of firms and contributions of capital.</li>
+<li><strong>Exports.</strong></li>
+<li><strong>Services</strong>: interest on securities; derivatives; international freight of exports; deposits in banks and cooperatives; services of embassy officials; education services; public passenger transport.</li>
+<li><strong>Imports</strong> of the goods whose sale is exempt, travellers’ luggage, imports of the diplomatic corps and buses imported under the fleet-renewal plan.</li>
+<li><strong>Non-profit associations, religious entities and political parties</strong>, except for the activities the law excludes.</li>
+<li><strong>Equipment of educational establishments.</strong></li>
+<li><strong>Cooperatives and mutual societies.</strong></li>
+</ol>
+<p>Exporters may recover the <em>IVA Crédito</em> attached to their exports. The refund cannot exceed the maximum rate applied to the customs value of the goods exported, and must be granted within 90 working days. Exporters of agricultural products in their natural state and of their primary derivatives have no right to it <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, arts. 101-103)</span>.</p>
+<p>The exemption of public passenger transport has been widened once. In its 2019 wording, it covered only trips of up to 100 km, round trip included <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 100)</span>. Ley 7067 extends it to all “servicios de transporte público de pasajeros nacionales, ya sean urbanos, metropolitanos o de corta, media y larga distancia” <span class="citation" data-cites="ley7067_2023">(<a href="#ref-ley7067_2023" role="doc-biblioref">Ley N° 7067 Que modifica el artículo 100 numeral 3) inciso h) de la Ley N° 6380/2019</a>)</span>. The law was passed by the Chamber of Deputies on <span class="insecable">5 October 2022</span> and by the Senate on <span class="insecable">23 March 2023</span>; the executive branch vetoed it in full by Decreto 9153 of <span class="insecable">18 April 2023</span>; the Chamber of Deputies (<span class="insecable">24 May 2023</span>) and the Senate (<span class="insecable">22 June 2023</span>) rejected the veto, and the law was promulgated on <span class="insecable">10 July 2023</span> and published on <a href="#r-iva-2023-exoneraciones">13 July 2023</a> <span class="citation" data-cites="ley7067_2023">(<a href="#ref-ley7067_2023" role="doc-biblioref">Ley N° 7067 Que modifica el artículo 100 numeral 3) inciso h) de la Ley N° 6380/2019</a>)</span>.</p>
+<p>Two decrees have also amended article 37 of the annex to the implementing decree, which governs the withholding of IVA on the purchases of taxpayers registered as exporters and on the transport of agricultural products: Decreto 5584 of <span class="insecable">30 June 2021</span> and Decreto 6738 of <span class="insecable">9 March 2022</span> <span class="citation" data-cites="decreto5584_2021 decreto6738_2022">(<a href="#ref-decreto5584_2021" role="doc-biblioref">Decreto N° 5584/2021 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019</a>&nbsp;; <a href="#ref-decreto6738_2022" role="doc-biblioref">Decreto N° 6738/2022 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019</a>)</span>.</p>
+<!-- TODO (documentaliste) Decretos 5584/2021 et 6738/2022 : contenu de l'art. 37 de l'Anexo avant et après (édition officielle) -->
+<div class="chronologie-repliable" data-titre="Exempt operations and exporters' refunds: texts date by date, 2019-2026">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Text and article</th>
+<th>Scope</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2021-2022 (retenues des exportateurs)</td>
+<td>Decreto N° 5584/2021 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019, art. 37; Decreto N° 6738/2022 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019, art. 37</td>
+<td>adjustment</td>
+<td>Successive amendments to the input-VAT withholding rules applicable to registered exporters and to the transport of agricultural products (Anexo art. 37 of Decreto 3107/2019).</td>
+</tr>
+<tr class="even">
+<td>2023</td>
+<td><a href="https://www.bacn.gov.py/leyes-paraguayas/11881/ley-n-7067-modifica-el-articulo-100-numeral-3-inciso-h-de-la-ley-n-63802019-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">Ley N° 7067 Que modifica el artículo 100 numeral 3) inciso h) de la Ley N° 6380/2019, artículo único</a></td>
+<td>step of the 2020 break</td>
+<td>public transport exempt only for round trips of up to 100 km (art. 100.3.h, 2019 wording) → all national public passenger transport exempt, urban, metropolitan, or short, medium or long distance</td>
+</tr>
+</tbody>
+</table>
+<p>Reading note: the “Scope” column classes each text as a break (new scheme, population, objective or funder), a step (roll-out of a named break) or an adjustment (a parameter changes).</p>
+</div>
+</section>
+<section id="sec-iva-servicios-personales" class="level2" data-number="3.8">
+<h2 data-number="3.8" class="anchored" data-anchor-id="sec-iva-servicios-personales"><span class="header-section-number">3.8</span> Independent professionals and the input-credit rules</h2>
+<p>Natural persons who supply personal or professional services outside an employment relationship are IVA taxpayers <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 82)</span>. Their <em>IVA Crédito</em> is framed by two layers of rules. The law sets only one of them: these taxpayers may deduct “hasta el 30 % del IVA Crédito correspondiente a la adquisición de autovehículos” <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 88)</span>. The list of the other expenses on which they may deduct credit is set by decree, in article 19 of the annex to Decreto 3107/2019, rewritten by Decreto 8175/2022 <span class="citation" data-cites="decreto3107_2019 decreto8175_2022">(<a href="#ref-decreto3107_2019" role="doc-biblioref">Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019</a>, Anexo, art. 19&nbsp;; <a href="#ref-decreto8175_2022" role="doc-biblioref">Decreto N° 8175/2022 por el cual se modifica el artículo 19 del Anexo del Decreto N° 3107/2019</a>, art. 1)</span>.</p>
+<!-- TODO (documentaliste) régime des prestataires de services personnels au titre de l'IVA avant 2020 (Ley 2421/2004, Decreto 1030/2013) -->
+<p>Since Decreto 8175/2022, the deductible expenses of a “persona física prestadora de servicios personales y profesionales que no esté en relación de dependencia” fall into eleven categories: personal health (medicines, prepaid medical care); food, including non-alcoholic beverages; electricity, water and telecommunications; office rental; maintenance and renovation of the office; materials, servers and computer equipment; professional clothing; advertising and marketing; subcontracting; vehicle parts and insurance <span class="citation" data-cites="decreto8175_2022">(<a href="#ref-decreto8175_2022" role="doc-biblioref">Decreto N° 8175/2022 por el cual se modifica el artículo 19 del Anexo del Decreto N° 3107/2019</a>, art. 1)</span>. Three of these categories carry a limit. Food gives right to credit “hasta el treinta por ciento (30 %) del IVA Crédito incluido en los comprobantes”. Electricity, water and telecommunications are deductible up to 50 % when they serve both the activity and private use. Office rent is deductible, and when the taxpayer “además arriende el inmueble para uso particular”, the deduction is limited to “hasta el cincuenta por ciento (50 %)” <span class="citation" data-cites="decreto8175_2022">(<a href="#ref-decreto8175_2022" role="doc-biblioref">Decreto N° 8175/2022 por el cual se modifica el artículo 19 del Anexo del Decreto N° 3107/2019</a>, art. 1)</span>. The deductions must relate to the income of the taxpayer <span class="citation" data-cites="decreto8175_2022">(<a href="#ref-decreto8175_2022" role="doc-biblioref">Decreto N° 8175/2022 por el cual se modifica el artículo 19 del Anexo del Decreto N° 3107/2019</a>, art. 2)</span>. Of all these limits, only the one on motor vehicles is set by law; the others derive from the decree, which the executive branch can amend.</p>
+<p>The decree list has known two states. In its original version, effective 1 January 2020, article 19 of the annex listed eight deductible expenses, among which food did not appear <span class="citation" data-cites="decreto3107_2019">(<a href="#ref-decreto3107_2019" role="doc-biblioref">Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019</a>, Anexo, art. 19)</span>. Decreto 8175 of <span class="insecable">7 November 2022</span> rewrote it “con el objetivo de aclarar dudas y controversias en cuanto a su alcance”, in the words of its preamble; it takes effect on the day after its publication in the <em>Gaceta Oficial</em> <span class="citation" data-cites="decreto8175_2022">(<a href="#ref-decreto8175_2022" role="doc-biblioref">Decreto N° 8175/2022 por el cual se modifica el artículo 19 del Anexo del Decreto N° 3107/2019</a>, art. 3)</span>. No later text amending these rules is identified. A broader rule was debated in 2022: Congress passed a bill on the deductibility of the IVA “al 100 %” for these taxpayers, which the executive branch vetoed in full in November 2022, according to the press of the time <span class="citation" data-cites="lanacion_veto_iva_2022">(<a href="#ref-lanacion_veto_iva_2022" role="doc-biblioref">Abdo rechazó la deducibilidad del IVA al 100 % y el proyecto vuelve al Congreso</a>)</span>; on 30 November 2022 the Chamber of Deputies accepted the veto <span class="citation" data-cites="elpoder_veto_iva_2022">(<a href="#ref-elpoder_veto_iva_2022" role="doc-biblioref">Diputados aceptan veto total del Ejecutivo a la deducibilidad del 100 % del IVA</a>)</span>. The final outcome of the bill in the Senate is not established, and no text giving a credit of 100 % on office rent is identified.</p>
+<!-- RECHERCHE iva-alquiler-100-2025 : décret ou loi de 2025 sur le crédit IVA des loyers des prestataires (voir docs/notes/fiscalite-iva-note.md §5) -->
+<div class="chronologie-repliable" data-titre="Input credit of independent professionals: deductible items, 2019-2026">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Text and article</th>
+<th>Scope</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2022</td>
+<td><a href="https://impuestospy.com/impuestos/decreto-n-8175-2022">Decreto N° 8175/2022 por el cual se modifica el artículo 19 del Anexo del Decreto N° 3107/2019, art. 1 (nuevo art. 19 del Anexo)</a> (Gaceta Oficial N° 217 del 08-11-2022)</td>
+<td>adjustment</td>
+<td>Rewriting of the input-credit rules for independent personal/professional service providers (Anexo art. 19): eleven categories of deductible expenditure, including food and non- alcoholic beverages up to 30 % of the credit on invoices; personal health; electricity, water and telecommunications at 50 % when used for both business and private purposes; office rental, fully deductible if used exclusively for the activity, up to 50 % if also used for private housing; office maintenance; computer equipment; professional clothing; advertising; outsourcing; vehicle parts and insurance.</td>
+</tr>
+</tbody>
+</table>
+<p>Reading note: the “Scope” column classes each text as a break (new scheme, population, objective or funder), a step (roll-out of a named break) or an adjustment (a parameter changes).</p>
+</div>
+<!-- TODO (documentaliste) édition officielle (Gaceta Oficial) des Decretos 3107/2019 et 8175/2022 ; date de publication du 8175 (vigueur au lendemain) -->
+</section>
+<section id="sec-iva-digitales" class="level2" data-number="3.9">
+<h2 data-number="3.9" class="anchored" data-anchor-id="sec-iva-digitales"><span class="header-section-number">3.9</span> Digital services supplied from abroad</h2>
+<p>Since the 2020 law (<a href="#sec-iva-reforme-2020" class="quarto-xref"><span>Section 3.4.2</span></a>), digital services supplied by providers established abroad are taxed when they are used in Paraguay: the law deems them “prestados en territorio nacional” <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, arts. 81, 84)</span>. The tax is collected by the banks and payment processors through which the customer pays <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 97)</span>.</p>
+<p>The law defines digital services as a category of services <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 81)</span> and lists the criteria by which their use in Paraguay is established: the IP address, the SIM card, the billing address of the customer, and the bank account or the issuing bank used for payment <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 84)</span>. Banks, payment processors and other intermediaries act as <em>agentes de percepción</em>: they collect the tax on the payments they handle. The same article provides for a final withholding when the payee is a taxpayer of the non-resident income tax <span class="citation" data-cites="ley6380_2019">(<a href="#ref-ley6380_2019" role="doc-biblioref">Ley N° 6380 De modernización y simplificación del sistema tributario nacional</a>, art. 97)</span>.</p>
+<p>The collection of the tax on these services was set to start on <a href="#r-iva-2020-digitales">1 July 2020</a>, six months after the rest of the law <span class="citation" data-cites="decreto3107_2019">(<a href="#ref-decreto3107_2019" role="doc-biblioref">Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019</a>, art. 4)</span>. That deadline did not hold. In June 2020, the Executive postponed to <span class="insecable">1 January 2021</span> the obligation of banks, financial institutions, exchange houses, cooperatives, card issuers and payment processors to carry out the <em>percepción</em> of VAT — collecting the tax on the payments they process — on digital services supplied from abroad, an obligation laid down in article 4 of Decreto 3107/2019 <span class="citation" data-cites="decreto3667_2020">(<a href="#ref-decreto3667_2020" role="doc-biblioref">Decreto N° 3667/2020 modificatorio de los Decretos N° 3184/2019 y N° 3107/2019</a>, art. 3)</span>. The same decree postponed to that date the withholding of personal income tax on gaming prizes and that of the non-residents’ income tax by intermediaries in the supply of digital services <span class="citation" data-cites="decreto3667_2020">(<a href="#ref-decreto3667_2020" role="doc-biblioref">Decreto N° 3667/2020 modificatorio de los Decretos N° 3184/2019 y N° 3107/2019</a>, arts. 1-2)</span>.</p>
+<div class="chronologie-repliable" data-titre="Digital services from abroad: texts date by date, 2019-2026">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Text and article</th>
+<th>Scope</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2020 digitales</td>
+<td><a href="https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">Ley N° 6380 De modernización y simplificación del sistema tributario nacional, arts. 81.2.i, 84.5 y 97 (servicios digitales)</a> (Gaceta Oficial N° 186 del 25-09-2019)</td>
+<td>step of the 2020 break</td>
+<td>Digital services supplied from abroad and used in Paraguay are deemed supplied in national territory, determined by criteria such as IP address, SIM card, billing address, and the issuing bank or account (arts. 81.2.i, 84.5); banks and payment processors act as perception agents (art. 97). Collection on these services was scheduled to start on 1 July 2020 under the implementing decree, postponed to 1 January 2021 (date not confirmed against a text read in this pass).</td>
+</tr>
+<tr class="even">
+<td>2020-2021 (perception des services digitaux)</td>
+<td>Decreto N° 3667/2020 art. 3 modificatorio del Decreto N° 3107/2019, art. 3 (postergación de la percepción sobre servicios digitales del exterior al 1-1-2021) <span class="citation" data-cites="decreto3667_2020">(<a href="#ref-decreto3667_2020" role="doc-biblioref">Decreto N° 3667/2020 modificatorio de los Decretos N° 3184/2019 y N° 3107/2019</a>)</span></td>
+<td>adjustment</td>
+<td>Postponement of the collection obligation on digital services supplied by foreign providers from 1 July 2020 to 1 January 2021: the obligation of banks, card issuers and payment processors to collect VAT (percepción) on payments to foreign digital-service providers (art. 4 of Decreto 3107/2019) is postponed (art. 3).</td>
+</tr>
+</tbody>
+</table>
+<p>Reading note: the “Scope” column classes each text as a break (new scheme, population, objective or funder), a step (roll-out of a named break) or an adjustment (a parameter changes).</p>
+</div>
+<!-- TODO (documentaliste) R.G. d'application de la perception IVA sur services digitaux (R.G. 39/2020 ?) ; date d'application effective après le 1-01-2021 -->
+</section>
+<section id="sec-iva-rendement" class="level2" data-number="3.10">
+<h2 data-number="3.10" class="anchored" data-anchor-id="sec-iva-rendement"><span class="header-section-number">3.10</span> Revenue</h2>
+<p>The figures below are budgetary figures: they come from the tax administration’s records of taxes collected, as published by the Ministry of Economy and Finance in its annual public-finance report (<em>Informe de las Finanzas Públicas</em>). Over 2022-2025, the IVA brought in between 50.6 % and 53.8 % of the taxes collected by the tax administration, and its yield rose from PYG 15,178 billion in 2022 to PYG 21,587 billion in 2025, in current guaraníes (<a href="#fig-iva-recaudacion-ifp" class="quarto-xref">figure&nbsp;<span>3.1</span></a>). At 2025 prices, the rise is 25.8 %, against 42.2 % in current guaraníes.</p>
+<!-- Engendré par reperes_paraguay.figures_poids depuis data/series/macro.csv ; ne pas éditer. -->
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">Chart</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">Data</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<div id="fig-iva-recaudacion-ifp" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-iva-recaudacion-ifp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.1&nbsp;— IVA collected and its share of the taxes collected by the tax administration, Paraguay, 2022-2025 (PYG billion, current and 2025 prices, and %)
+</figcaption>
+<div aria-describedby="fig-iva-recaudacion-ifp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="_gen/iva-recaudacion-ifp.png" class="img-fluid figure-img">
+</div>
+</figure>
+</div>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Year</th>
+<th style="text-align: right;">Share of the IVA (%)</th>
+<th style="text-align: right;">IVA (PYG billion, current)</th>
+<th style="text-align: right;">IVA (PYG billion, 2025 prices)</th>
+<th style="text-align: right;">Total taxes collected (PYG billion, current)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2022</td>
+<td style="text-align: right;">50.6</td>
+<td style="text-align: right;">15,178</td>
+<td style="text-align: right;">17,156</td>
+<td style="text-align: right;">29,976</td>
+</tr>
+<tr class="even">
+<td>2023</td>
+<td style="text-align: right;">53.8</td>
+<td style="text-align: right;">17,077</td>
+<td style="text-align: right;">18,448</td>
+<td style="text-align: right;">31,723</td>
+</tr>
+<tr class="odd">
+<td>2024</td>
+<td style="text-align: right;">51.2</td>
+<td style="text-align: right;">19,598</td>
+<td style="text-align: right;">20,389</td>
+<td style="text-align: right;">38,273</td>
+</tr>
+<tr class="even">
+<td>2025</td>
+<td style="text-align: right;">52.0</td>
+<td style="text-align: right;">21,587</td>
+<td style="text-align: right;">21,587</td>
+<td style="text-align: right;">41,483</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<p>Source: Ministerio de Economía y Finanzas, <em>Informe de las Finanzas Públicas</em>, table “Ingresos tributarios directos e indirectos conforme a clasificación de la DNIT” (Tabla 2): 2022-2023 <span class="citation" data-cites="mef_ifp_2024">(<a href="#ref-mef_ifp_2024" role="doc-biblioref">Ministerio de Economía y Finanzas 2025b, p. 22</a>)</span>; 2024-2025 <span class="citation" data-cites="mef_ifp_2025">(<a href="#ref-mef_ifp_2025" role="doc-biblioref">Ministerio de Economía y Finanzas 2026a, p. 26</a>)</span>.</p>
+<p>Note: budgetary family. Scope: taxes collected by the tax administration (DNIT) for the central administration, as recorded from taxpayers’ sworn returns; the total includes taxes on foreign trade, the selective consumption tax (ISC), fines and surcharges. The share is the ratio of the two published amounts. PYG billion: thousand million guaraníes. Amounts in current guaraníes, and in guaraníes of 2025 deflated by the annual consumer price index of the central bank <span class="citation" data-cites="bcp-anexo-estadistico-2026-12-16">(<a href="#ref-bcp-anexo-estadistico-2026-12-16" role="doc-biblioref">Banco Central del Paraguay 2026</a>, cuadro 11)</span>; the amounts at 2025 prices are computed here, not observed. The cash-basis figures of the same report (<em>Administración Central</em>, Tabla 1) differ slightly and are not combined with these. No change of definition occurs over the period. The two editions join without revision: the growth rates for 2024 published in the 2025 report (total +20.6 %, IVA +14.8 %) match the 2023 amounts of the 2024 report <span class="citation" data-cites="mef_ifp_2025">(<a href="#ref-mef_ifp_2025" role="doc-biblioref">Ministerio de Economía y Finanzas 2026a, p. 26</a>)</span>.</p>
+<p>The weight of the IVA relative to GDP — between 5.2 % and 5.8 % of GDP over 2022-2025 in this report, between 5.19 % and 5.76 % in the central administration’s accounts — is set out, with the GDP used as denominator, in the chapter <a href="../cadre/_macro.html#sec-macro-iva-irp">Paraguay in figures</a> <span class="citation" data-cites="mef_ifp_2024 mef_ifp_2025 mef-mefp2001-administracion-central-2003-2025">(<a href="#ref-mef_ifp_2024" role="doc-biblioref">Ministerio de Economía y Finanzas 2025b, p. 22</a>&nbsp;; <a href="#ref-mef_ifp_2025" role="doc-biblioref">Ministerio de Economía y Finanzas 2026a, p. 26</a>&nbsp;; <a href="#ref-mef-mefp2001-administracion-central-2003-2025" role="doc-biblioref">Ministerio de Economía y Finanzas 2026b</a>)</span>.</p>
+<section id="sec-iva-rendement-ac" class="level3" data-number="3.10.1">
+<h3 data-number="3.10.1" class="anchored" data-anchor-id="sec-iva-rendement-ac"><span class="header-section-number">3.10.1</span> IVA in the revenue of the central administration, 2017-2023 (MEF, <em>Informe de las Finanzas Públicas</em>, Cuadro 1.2.1 and Tabla 1)</h3>
+<p>A longer series comes from another table of the same reports: the cash revenue of the central administration (<em>Ingresos fiscales</em>), published each year with the draft budget. On this basis, the IVA — on domestic sales and on imports together — brought in between 49.6 % (2019) and 53.4 % (2023) of tax revenue over 2017-2023. Its yield stayed close to PYG 11,700 billion from 2018 to 2020, then rose to PYG 13,631 billion in 2021 and PYG 16,963 billion in 2023, in current guaraníes (<a href="#fig-iva-recaudacion-ac" class="quarto-xref">figure&nbsp;<span>3.2</span></a>). At 2025 prices, the yield fell from PYG 16,059 billion in 2018 to PYG 15,193 billion in 2020, then rose to PYG 18,325 billion in 2023. In 2021, the report attributes the increase to the recovery of imports: the IVA collected on imports rose by 28.0 % and the domestic IVA by 9.0 % <span class="citation" data-cites="mef_ifp_pgn2023">(<a href="#ref-mef_ifp_pgn2023" role="doc-biblioref">Ministerio de Hacienda 2022, p. 13</a>)</span>.</p>
+<!-- Engendré par reperes_paraguay.figures_poids depuis data/series/macro.csv ; ne pas éditer. -->
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" href="">Chart</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false" href="">Data</a></li></ul>
+<div class="tab-content">
+<div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
+<div id="fig-iva-recaudacion-ac" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-iva-recaudacion-ac-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.2&nbsp;— IVA in the tax revenue of the central administration, Paraguay, 2017-2023 (PYG billion, current and 2025 prices, and %)
+</figcaption>
+<div aria-describedby="fig-iva-recaudacion-ac-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="_gen/iva-recaudacion-ac.png" class="img-fluid figure-img">
+</div>
+</figure>
+</div>
+</div>
+<div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Year</th>
+<th style="text-align: right;">Share of the IVA (%)</th>
+<th style="text-align: right;">IVA (PYG billion, current)</th>
+<th style="text-align: right;">IVA (PYG billion, 2025 prices)</th>
+<th style="text-align: right;">Tax revenue of the central administration (PYG billion, current)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2017</td>
+<td style="text-align: right;">51.4</td>
+<td style="text-align: right;">11,180</td>
+<td style="text-align: right;">15,804</td>
+<td style="text-align: right;">21,730</td>
+</tr>
+<tr class="even">
+<td>2018</td>
+<td style="text-align: right;">51.1</td>
+<td style="text-align: right;">11,812</td>
+<td style="text-align: right;">16,059</td>
+<td style="text-align: right;">23,137</td>
+</tr>
+<tr class="odd">
+<td>2019</td>
+<td style="text-align: right;">49.6</td>
+<td style="text-align: right;">11,690</td>
+<td style="text-align: right;">15,467</td>
+<td style="text-align: right;">23,577</td>
+</tr>
+<tr class="even">
+<td>2020</td>
+<td style="text-align: right;">51.4</td>
+<td style="text-align: right;">11,686</td>
+<td style="text-align: right;">15,193</td>
+<td style="text-align: right;">22,739</td>
+</tr>
+<tr class="odd">
+<td>2021</td>
+<td style="text-align: right;">51.6</td>
+<td style="text-align: right;">13,631</td>
+<td style="text-align: right;">16,912</td>
+<td style="text-align: right;">26,409</td>
+</tr>
+<tr class="even">
+<td>2022</td>
+<td style="text-align: right;">50.6</td>
+<td style="text-align: right;">15,151</td>
+<td style="text-align: right;">17,126</td>
+<td style="text-align: right;">29,962</td>
+</tr>
+<tr class="odd">
+<td>2023</td>
+<td style="text-align: right;">53.4</td>
+<td style="text-align: right;">16,963</td>
+<td style="text-align: right;">18,325</td>
+<td style="text-align: right;">31,750</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<p>Source: Ministerio de Hacienda (editions accompanying the 2020 to 2023 draft budgets) and Ministerio de Economía y Finanzas (2024 report), <em>Informe de las Finanzas Públicas</em>, table “Ingresos fiscales” (Cuadro N° 1.2.1), lines “Ingresos Tributarios” and “Impuesto sobre el valor agregado”: 2017 <span class="citation" data-cites="mef_ifp_pgn2020">(<a href="#ref-mef_ifp_pgn2020" role="doc-biblioref">Ministerio de Hacienda 2019, p. 11</a>)</span>; 2018 <span class="citation" data-cites="mef_ifp_pgn2021">(<a href="#ref-mef_ifp_pgn2021" role="doc-biblioref">Ministerio de Hacienda 2020, p. 13</a>)</span>; 2019 <span class="citation" data-cites="mef_ifp_pgn2022">(<a href="#ref-mef_ifp_pgn2022" role="doc-biblioref">Ministerio de Hacienda 2021, p. 13</a>)</span>; 2020-2021 <span class="citation" data-cites="mef_ifp_pgn2023">(<a href="#ref-mef_ifp_pgn2023" role="doc-biblioref">Ministerio de Hacienda 2022, p. 12</a>)</span>; 2022-2023, table “Ingresos totales de la Administración Central” (Tabla 1) <span class="citation" data-cites="mef_ifp_2024">(<a href="#ref-mef_ifp_2024" role="doc-biblioref">Ministerio de Economía y Finanzas 2025b, p. 20</a>)</span>.</p>
+<p>Note: budgetary family; cash basis, central administration. Each year is taken from the most recent edition that publishes it; pages are those of the PDF files. The 2018 amount was revised from 11,827 (draft budget 2020 edition) to 11,812 (draft budget 2021 edition) <span class="citation" data-cites="mef_ifp_pgn2020 mef_ifp_pgn2021">(<a href="#ref-mef_ifp_pgn2020" role="doc-biblioref">Ministerio de Hacienda 2019, p. 11</a>&nbsp;; <a href="#ref-mef_ifp_pgn2021" role="doc-biblioref">Ministerio de Hacienda 2020, p. 13</a>)</span>. The share is the ratio of the two published amounts. Amounts in current guaraníes, and in guaraníes of 2025 deflated by the annual consumer price index of the central bank <span class="citation" data-cites="bcp-anexo-estadistico-2026-12-16">(<a href="#ref-bcp-anexo-estadistico-2026-12-16" role="doc-biblioref">Banco Central del Paraguay 2026</a>, cuadro 11)</span>; the amounts at 2025 prices are computed here, not observed. This series and that of <a href="#fig-iva-recaudacion-ifp" class="quarto-xref">figure&nbsp;<span>3.1</span></a> do not join: for 2022 and 2023, the same reports give PYG 15,151 and 16,963 billion here, against 15,178 and 17,077 billion in the tax administration’s classification <span class="citation" data-cites="mef_ifp_2024">(<a href="#ref-mef_ifp_2024" role="doc-biblioref">Ministerio de Economía y Finanzas 2025b, pp. 20, 22</a>)</span>. The edition from which each year is taken is given in the source line.</p>
+<!-- TODO (documentaliste) : IVA 2013-2016 (IFP 2014-2018, non téléchargés) ; niveaux IVA intérieur / importation (situfin-1980-2022.xlsx, graphiques IFP) ; IVA 2024-2025 en Tabla 1 (IFP 2025) -->
+<!-- RECHERCHE iva-recaudacion-longue : série des recettes de l'IVA avant 2022, IVA intérieur et douane (voir docs/notes/fiscalite-iva-note.md §5) -->
+<!-- TODO (documentaliste) IFP antérieurs (2015-2021) pour la série longue ; base du PIB des ratios MEF ; IVA intérieur / douane -->
+</section>
+</section>
+<section id="legal-basis" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="legal-basis">Legal basis</h2>
+<ul>
+<li>Ley N° 344 que aprueba el Decreto-Ley N° 5 del 12 de enero de 1952, de impuestos internos al consumo, art. 1 (texto del Decreto-Ley no leído) <span class="citation" data-cites="ley344_1956">(<a href="#ref-ley344_1956" role="doc-biblioref">Ley N° 344 que aprueba el Decreto-Ley N° 5 del 12 de enero de 1952, De impuestos internos al consumo</a>)</span></li>
+<li>Ley N° 69 que establece un impuesto a las ventas, arts. 1-3, 31, 33-34, 61 (promulgada el 26-12-1968) <span class="citation" data-cites="ley69_1968">(<a href="#ref-ley69_1968" role="doc-biblioref">Ley N° 69 que establece un impuesto a las ventas de mercaderías</a>)</span></li>
+<li><a href="https://www.bacn.gov.py/leyes-paraguayas/2345/ley-n-125-establece-el-nuevo-regimen-tributario">Ley N° 125 Que establece el nuevo régimen tributario, Libro III, Título 1, arts. 77-96 (IVA) ; art. 253 (vigencia)</a></li>
+<li><a href="https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/">Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal, art. 6 (nuevo art. 91 de la Ley N° 125/1991)</a></li>
+<li><a href="https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">Ley N° 6380 De modernización y simplificación del sistema tributario nacional, Libro II, Título I, arts. 80-106 y 153 (Impuesto al Valor Agregado)</a> (Gaceta Oficial N° 186 del 25-09-2019)</li>
+<li><a href="https://impuestospy.com/impuestos/decreto-n-3-107-2019">Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019, Anexo (arts. 19, 20, 23, 24)</a></li>
+<li><a href="https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">Ley N° 6380 De modernización y simplificación del sistema tributario nacional, arts. 81.2.i, 84.5 y 97 (servicios digitales)</a> (Gaceta Oficial N° 186 del 25-09-2019)</li>
+<li>Decreto N° 3667/2020 art. 3 modificatorio del Decreto N° 3107/2019, art. 3 (postergación de la percepción sobre servicios digitales del exterior al 1-1-2021) <span class="citation" data-cites="decreto3667_2020">(<a href="#ref-decreto3667_2020" role="doc-biblioref">Decreto N° 3667/2020 modificatorio de los Decretos N° 3184/2019 y N° 3107/2019</a>)</span></li>
+<li>Decreto N° 5584/2021 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019, art. 37</li>
+<li>Decreto N° 6738/2022 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019, art. 37</li>
+<li><a href="https://impuestospy.com/impuestos/decreto-n-8175-2022">Decreto N° 8175/2022 por el cual se modifica el artículo 19 del Anexo del Decreto N° 3107/2019, art. 1 (nuevo art. 19 del Anexo)</a> (Gaceta Oficial N° 217 del 08-11-2022)</li>
+<li><a href="https://www.bacn.gov.py/leyes-paraguayas/11881/ley-n-7067-modifica-el-articulo-100-numeral-3-inciso-h-de-la-ley-n-63802019-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">Ley N° 7067 Que modifica el artículo 100 numeral 3) inciso h) de la Ley N° 6380/2019, artículo único</a></li>
+</ul>
+
+
+<div id="refs" class="references csl-bib-body" role="list">
+<div id="ref-lanacion_veto_iva_2022" class="csl-entry" role="listitem">
+Abdo rechazó la deducibilidad del IVA al 100 % y el proyecto vuelve al Congreso, La Nación <a href="https://www.lanacion.com.py/politica/2022/11/18/abdo-rechazo-la-deducibilidad-del-iva-al-100-y-el-proyecto-vuelve-al-congreso/">https://www.lanacion.com.py/politica/2022/11/18/abdo-rechazo-la-deducibilidad-del-iva-al-100-y-el-proyecto-vuelve-al-congreso/</a>.
+</div>
+<div id="ref-bcp-anexo-estadistico-2026-12-16" class="csl-entry" role="listitem">
+Banco Central del Paraguay (2026), Anexo Estadístico del Informe Económico, 16-12-2026.
+</div>
+<div id="ref-decreto3107_2019" class="csl-entry" role="listitem">
+Decreto N° 3107/2019 por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido en la Ley N° 6380/2019 <a href="https://impuestospy.com/impuestos/decreto-n-3-107-2019">https://impuestospy.com/impuestos/decreto-n-3-107-2019</a>.
+</div>
+<div id="ref-decreto3667_2020" class="csl-entry" role="listitem">
+Decreto N° 3667/2020 modificatorio de los Decretos N° 3184/2019 y N° 3107/2019, Gaceta Oficial de la República del Paraguay N° 109 <a href="https://www.gacetaoficial.gov.py/index/detalle_publicacion/63075">https://www.gacetaoficial.gov.py/index/detalle_publicacion/63075</a>.
+</div>
+<div id="ref-decreto5584_2021" class="csl-entry" role="listitem">
+Decreto N° 5584/2021 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019.
+</div>
+<div id="ref-decreto6738_2022" class="csl-entry" role="listitem">
+Decreto N° 6738/2022 modificatorio del art. 37 del Anexo del Decreto N° 3107/2019.
+</div>
+<div id="ref-decreto8175_2022" class="csl-entry" role="listitem">
+Decreto N° 8175/2022 por el cual se modifica el artículo 19 del Anexo del Decreto N° 3107/2019, Gaceta Oficial de la República del Paraguay, n° 217 <a href="https://impuestospy.com/impuestos/decreto-n-8175-2022">https://impuestospy.com/impuestos/decreto-n-8175-2022</a>.
+</div>
+<div id="ref-elpoder_veto_iva_2022" class="csl-entry" role="listitem">
+Diputados aceptan veto total del Ejecutivo a la deducibilidad del 100 % del IVA, El Poder <a href="https://www.elpoder.com.py/politica/2022/11/30/%F0%9F%93%9D-diputados-aceptan-veto-total-del-ejecutivo-a-la-deducibilidad-del-100-del-iva/">https://www.elpoder.com.py/politica/2022/11/30/%F0%9F%93%9D-diputados-aceptan-veto-total-del-ejecutivo-a-la-deducibilidad-del-100-del-iva/</a>.
+</div>
+<div id="ref-ley125_1991" class="csl-entry" role="listitem">
+Ley N° 125 Que establece el nuevo régimen tributario <a href="https://www.bacn.gov.py/leyes-paraguayas/2345/ley-n-125-establece-el-nuevo-regimen-tributario">https://www.bacn.gov.py/leyes-paraguayas/2345/ley-n-125-establece-el-nuevo-regimen-tributario</a>.
+</div>
+<div id="ref-ley2421_2004" class="csl-entry" role="listitem">
+Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal <a href="https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/">https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/</a>.
+</div>
+<div id="ref-ley344_1956" class="csl-entry" role="listitem">
+Ley N° 344 que aprueba el Decreto-Ley N° 5 del 12 de enero de 1952, De impuestos internos al consumo <a href="https://web.archive.org/web/20190923012112/http://www.bacn.gov.py/leyes-paraguayas/2581/ley-n-344-aprueba-el-decreto-ley-n-5-del-12-de-enero-de-1-952-de-impuestos-internos-al-consumo">https://web.archive.org/web/20190923012112/http://www.bacn.gov.py/leyes-paraguayas/2581/ley-n-344-aprueba-el-decreto-ley-n-5-del-12-de-enero-de-1-952-de-impuestos-internos-al-consumo</a>.
+</div>
+<div id="ref-ley6380_2019" class="csl-entry" role="listitem">
+Ley N° 6380 De modernización y simplificación del sistema tributario nacional, Gaceta Oficial de la República del Paraguay, n° 186 <a href="https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional</a>.
+</div>
+<div id="ref-ley69_1968" class="csl-entry" role="listitem">
+Ley N° 69 que establece un impuesto a las ventas de mercaderías <a href="https://www.bacn.gov.py/leyes-paraguayas/2467/establece-un-impuesto-a-las-ventas-de-mercaderias">https://www.bacn.gov.py/leyes-paraguayas/2467/establece-un-impuesto-a-las-ventas-de-mercaderias</a>.
+</div>
+<div id="ref-ley7067_2023" class="csl-entry" role="listitem">
+Ley N° 7067 Que modifica el artículo 100 numeral 3) inciso h) de la Ley N° 6380/2019 <a href="https://www.bacn.gov.py/leyes-paraguayas/11881/ley-n-7067-modifica-el-articulo-100-numeral-3-inciso-h-de-la-ley-n-63802019-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional">https://www.bacn.gov.py/leyes-paraguayas/11881/ley-n-7067-modifica-el-articulo-100-numeral-3-inciso-h-de-la-ley-n-63802019-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional</a>.
+</div>
+<div id="ref-ley7143_2023" class="csl-entry" role="listitem">
+Ley N° 7143 Que crea la Dirección Nacional de Ingresos Tributarios, Gaceta Oficial de la República del Paraguay, n° 149 <a href="https://www.bacn.gov.py/leyes-paraguayas/12282/ley-n-7143-que-crea-la-direccion-nacional-de-ingresos-tributarios">https://www.bacn.gov.py/leyes-paraguayas/12282/ley-n-7143-que-crea-la-direccion-nacional-de-ingresos-tributarios</a>.
+</div>
+<div id="ref-mef_comparacion_ley125_ley2421" class="csl-entry" role="listitem">
+Ministerio de Economía y Finanzas (2025a), Comparación del texto de la Ley 125/91 con el texto de la Ley 2421/04 <a href="https://www.mef.gov.py/sites/default/files/2025-08/Comparaci%C3%B3n%20Ley%20125-1991%20-%20Ley%202.421-2004.pdf">https://www.mef.gov.py/sites/default/files/2025-08/Comparaci%C3%B3n%20Ley%20125-1991%20-%20Ley%202.421-2004.pdf</a>.
+</div>
+<div id="ref-mef_ifp_2024" class="csl-entry" role="listitem">
+Ministerio de Economía y Finanzas (2025b), Informe de las Finanzas Públicas de la República del Paraguay 2024 <a href="https://www.mef.gov.py/sites/default/files/2025-02/Informe%20de%20las%20Finanzas%20Pu%CC%81blicas%202024.pdf">https://www.mef.gov.py/sites/default/files/2025-02/Informe%20de%20las%20Finanzas%20Pu%CC%81blicas%202024.pdf</a>.
+</div>
+<div id="ref-mef_ifp_2025" class="csl-entry" role="listitem">
+Ministerio de Economía y Finanzas (2026a), Informe de las Finanzas Públicas de la República del Paraguay 2025 <a href="https://www.mef.gov.py/sites/default/files/2026-03/IFP_2025_vf1.pdf">https://www.mef.gov.py/sites/default/files/2026-03/IFP_2025_vf1.pdf</a>.
+</div>
+<div id="ref-mef-mefp2001-administracion-central-2003-2025" class="csl-entry" role="listitem">
+Ministerio de Economía y Finanzas (2026b), MEFP 2001 Administración Central 2003-2025, serie anual (Serie, % PIB, % Var.) <a href="https://www.mef.gov.py/sites/default/files/2026-05/MEFP%202001%20ADMINISTRACI%C3%93N%20CENTRAL%202003-2025%20serie%20anual.xlsx">https://www.mef.gov.py/sites/default/files/2026-05/MEFP%202001%20ADMINISTRACI%C3%93N%20CENTRAL%202003-2025%20serie%20anual.xlsx</a>.
+</div>
+<div id="ref-mef_ifp_pgn2020" class="csl-entry" role="listitem">
+Ministerio de Hacienda (2019), Informe de Finanzas Públicas de la República del Paraguay — Proyecto de Presupuesto General de la Nación 2020 <a href="https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2020.pdf">https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2020.pdf</a>.
+</div>
+<div id="ref-mef_ifp_pgn2021" class="csl-entry" role="listitem">
+Ministerio de Hacienda (2020), Informe de Finanzas Públicas de la República del Paraguay — Proyecto de Presupuesto General de la Nación 2021 <a href="https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2021.pdf">https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2021.pdf</a>.
+</div>
+<div id="ref-mef_ifp_pgn2022" class="csl-entry" role="listitem">
+Ministerio de Hacienda (2021), Informe de Finanzas Públicas de la República del Paraguay — Proyecto de Presupuesto General de la Nación 2022 <a href="https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2022.pdf">https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2022.pdf</a>.
+</div>
+<div id="ref-mef_ifp_pgn2023" class="csl-entry" role="listitem">
+Ministerio de Hacienda (2022), Informe de las Finanzas Públicas de la República del Paraguay — Proyecto de Presupuesto General de la Nación 2023 <a href="https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2023.pdf">https://www.mef.gov.py/sites/default/files/2024-11/informe_fin_public_2023.pdf</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<!-- Fichier engendré par le socle (socle.glossaire) — ne pas éditer. Source : glossaire.yml -->
+<script src="glossaire-data.js" defer></script>
+<script>
+// Langue de la page, pour les libellés posés par ces scripts : « ar », « en » ou « fr » (défaut).
+// Une langue nouvelle s'ajoute en complétant chaque dictionnaire de libellés ci-dessous.
+function socleLangue() {
+  const h = document.documentElement;
+  if (h.dir === "rtl" || h.lang.startsWith("ar")) return "ar";
+  if (h.lang.startsWith("en")) return "en";
+  return "fr";
+}
+
+// Met en forme les légendes des tableaux et des figures (styles : infobulles.scss, déposé en _socle_theme.scss) : le numéro
+// (« Tableau 2.3 », « جدول 2.3 ») est isolé dans un <span> stylable.
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("figure.quarto-float > figcaption.quarto-float-caption").forEach(cap => {
+    const m = cap.innerHTML.match(/^\s*([^\s<]+(?:&nbsp;|\s)[\d.]+)/);
+    if (m) cap.innerHTML = cap.innerHTML.replace(m[1], `<span class="legende-num">${m[1]}</span>`);
+  });
+});
+</script>
+
+<script>
+// Références bibliographiques repliables, repliées par défaut. La liste (#refs) est placée
+// dans un <details> ; un appel de citation ou une adresse en #ref-… la déplie avant de
+// défiler jusqu'à l'entrée. Les infobulles des citations lisent les entrées dans le DOM :
+// elles fonctionnent liste repliée.
+document.addEventListener("DOMContentLoaded", () => {
+  const refs = document.getElementById("refs");
+  if (!refs || refs.closest("details")) return;
+  // Un livre qui regroupe sa bibliographie dans une annexe « Références » (rémunérations
+  // publiques) voit Quarto masquer la liste de fin de chapitre : ne rien replier, sans quoi le
+  // bloc s'ouvrirait sur une liste invisible.
+  if (getComputedStyle(refs).display === "none") return;
+  const n = refs.querySelectorAll(".csl-entry").length;
+  if (!n) return;
+  // Une page qui n'est faite que de la bibliographie (annexe « Références ») reste dépliée.
+  const texte = [...document.querySelectorAll("main p")].filter(p => !refs.contains(p)).length;
+  if (texte < 2) return;
+  const langue = socleLangue();
+  const details = document.createElement("details");
+  details.className = "references-repliables";
+  const summary = document.createElement("summary");
+  summary.textContent = { ar: `المراجع (${n})`, en: `References (${n})` }[langue] || `Références (${n})`;
+  details.appendChild(summary);
+  refs.parentNode.insertBefore(details, refs);
+  details.appendChild(refs);
+  const ouvrir = (id) => {
+    const cible = id && document.getElementById(id);
+    if (cible && details.contains(cible)) {
+      details.open = true;
+      cible.scrollIntoView();
+    }
+  };
+  ouvrir(decodeURIComponent(location.hash.slice(1)));
+  window.addEventListener("hashchange", () => ouvrir(decodeURIComponent(location.hash.slice(1))));
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#ref-"]');
+    if (a) ouvrir(decodeURIComponent(a.getAttribute("href").slice(1)));
+  });
+});
+</script>
+
+<script>
+// Chronologies repliables. Un bloc `.chronologie-repliable` (attribut `titre`) — la longue
+// liste des textes d'un dispositif, date par date — est placé dans un <details> replié ; les
+// ruptures qu'il détaille restent au premier plan, au-dessus. Un renvoi ou une adresse vers un
+// élément du bloc (#tbl-…) le déplie avant de défiler ; l'impression le déplie aussi. Sans
+// script, et en PDF, le bloc reste simplement visible.
+document.addEventListener("DOMContentLoaded", () => {
+  const blocs = [...document.querySelectorAll("div.chronologie-repliable")].map(div => {
+    const details = document.createElement("details");
+    details.className = "chronologie-repliable";
+    const summary = document.createElement("summary");
+    summary.textContent = div.dataset.titre || div.getAttribute("titre") || "…";
+    details.appendChild(summary);
+    div.parentNode.insertBefore(details, div);
+    details.appendChild(div);
+    return details;
+  });
+  if (!blocs.length) return;
+  const ouvrir = (id) => {
+    const cible = id && document.getElementById(id);
+    const details = cible && blocs.find(d => d.contains(cible));
+    if (details) {
+      details.open = true;
+      // Une ligne de registre visée (#r-…) est centrée et surlignée, pour qu'on la retrouve
+      // dans un tableau de vingt lignes.
+      const ligne = cible.closest("tr");
+      document.querySelectorAll("tr.ligne-visee").forEach(tr => tr.classList.remove("ligne-visee"));
+      if (ligne) {
+        ligne.classList.add("ligne-visee");
+        ligne.scrollIntoView({ block: "center" });
+      } else {
+        cible.scrollIntoView();
+      }
+    }
+  };
+  ouvrir(decodeURIComponent(location.hash.slice(1)));
+  window.addEventListener("hashchange", () => ouvrir(decodeURIComponent(location.hash.slice(1))));
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (a) ouvrir(decodeURIComponent(a.getAttribute("href").slice(1)));
+  });
+  window.addEventListener("beforeprint", () => blocs.forEach(d => { d.open = true; }));
+});
+</script>
+
+<script>
+// Renvois homogènes : une seule façon d'interagir pour tout ce qui, dans la phrase, renvoie
+// ailleurs — texte de loi (`#r-…`, ligne d'une chronologie), notion du glossaire (`#g-…`),
+// section, tableau ou figure (`a.quarto-xref`), référence bibliographique.
+//   1. le mot porte un soulignement pointillé (classe `renvoi-infobulle`, infobulles.scss) ;
+//   2. au survol et au focus clavier, une infobulle donne l'essentiel ;
+//   3. l'infobulle est interactive : son pied porte un lien « Voir… » ; le clic sur le mot
+//      mène au même endroit ;
+//   4. tout saut DANS la page fait paraître un bouton « Revenir au texte » ; Échap et le
+//      bouton « précédent » du navigateur ramènent au même point.
+// Les infobulles des lois et des notions sont construites ici, avec la configuration que
+// Quarto donne aux siennes (thème « quarto ») ; celles des renvois et des citations restent
+// celles de Quarto, complétées d'une étiquette et d'un pied. Sans tippy, le mot reçoit un
+// attribut `title` ; sans la ligne de registre ou sans les données du glossaire
+// (`_glossaire.infobulles.html`, engendré par scripts/build_glossary.py), rien ne se passe.
+document.addEventListener("DOMContentLoaded", () => {
+  const principal = document.querySelector("main") || document.body;
+  const langue = socleLangue();
+  const ar = langue === "ar";
+  const L = ar ? {
+    loi: "نص قانوني", notion: "المعجم", tbl: "جدول", fig: "شكل", sec: "قسم", ref: "مرجع",
+    voirLoi: "انظر في التسلسل الزمني", voirNotion: "انظر في المعجم", voirTbl: "انظر الجدول",
+    voirFig: "انظر الشكل", voirSec: "انظر القسم", voirRef: "انظر المرجع", voir: "انظر",
+    source: "المصدر", retour: "↪ العودة إلى النص", fleche: " ←", deux: " : ",
+  } : {
+    loi: "Texte de loi", notion: "Glossaire", tbl: "Tableau", fig: "Figure", sec: "Section",
+    ref: "Référence", voirLoi: "Voir dans la chronologie", voirNotion: "Voir au glossaire",
+    voirTbl: "Voir le tableau", voirFig: "Voir la figure", voirSec: "Voir la section",
+    voirRef: "Voir la référence", voir: "Voir", source: "Source",
+    retour: "↩ Revenir au texte", fleche: " →", deux: " : ",
+  };
+  if (langue === "en") Object.assign(L, {
+    loi: "Legal text", notion: "Glossary", tbl: "Table", fig: "Figure", sec: "Section",
+    ref: "Reference", voirLoi: "See in the timeline", voirNotion: "See in the glossary",
+    voirTbl: "See the table", voirFig: "See the figure", voirSec: "See the section",
+    voirRef: "See the reference", voir: "See", source: "Source",
+    retour: "↩ Back to the text", deux: ": ",
+  });
+
+  // ── Petits outils ─────────────────────────────────────────────────────────────────
+  const el = (balise, classe, texte) => {
+    const e = document.createElement(balise);
+    if (classe) e.className = classe;
+    if (texte) e.textContent = texte;
+    return e;
+  };
+  // Coupe à la fin d'un mot, sans jamais rendre plus de `n` caractères.
+  const abreger = (texte, n) => {
+    const t = (texte || "").replace(/\s+/g, " ").trim();
+    if (t.length <= n) return t;
+    const coupe = t.slice(0, n);
+    return coupe.slice(0, Math.max(coupe.lastIndexOf(" "), n - 40)).replace(/[\s,;:(«—–-]+$/, "") + "…";
+  };
+  // Un contenu cloné ne doit garder aucun `id` : l'infobulle est insérée près du mot, donc
+  // AVANT la cible dans la page, et `getElementById` rendrait la copie au lieu de l'original.
+  const sansIds = (noeud) => {
+    noeud.querySelectorAll("[id]").forEach(e => e.removeAttribute("id"));
+    noeud.querySelectorAll(".renvoi-infobulle").forEach(e => e.classList.remove("renvoi-infobulle"));
+    return noeud;
+  };
+  const pied = (href, libelle) => {
+    const p = el("div", "infobulle-pied");
+    const a = el("a", "", libelle + L.fleche);
+    a.setAttribute("href", href);
+    p.appendChild(a);
+    return p;
+  };
+  const cibleDe = (a) => {
+    const href = a.getAttribute("href") || "";
+    if (!href.startsWith("#") || href.length < 2) return null;
+    try { return document.getElementById(decodeURIComponent(href.slice(1))); } catch { return null; }
+  };
+
+  // ── Contenu des infobulles ────────────────────────────────────────────────────────
+  // Texte de loi : la ligne du registre visée — sa date (cellule de l'ancre), sa référence
+  // complète telle que rendue (première cellule qui porte une citation), et le changement
+  // (dernière cellule), abrégé.
+  const contenuLoi = (a) => {
+    const cible = cibleDe(a);
+    const ligne = cible && cible.closest("tr");
+    if (!ligne) return null;
+    const cellules = [...ligne.children];
+    const cDate = cible.closest("td, th");
+    const cRef = cellules.find(c => c.querySelector(".citation")) || null;
+    const cFin = cellules[cellules.length - 1];
+    const entetes = [...(ligne.closest("table")?.querySelectorAll("thead th") || [])];
+    const boite = el("div", "infobulle infobulle-loi");
+    boite.appendChild(el("div", "infobulle-famille", L.loi));
+    if (cRef) {
+      const titre = el("div", "infobulle-titre");
+      titre.innerHTML = cRef.innerHTML;
+      boite.appendChild(sansIds(titre));
+    }
+    if (cDate && cDate !== cRef) {
+      const entete = entetes[cellules.indexOf(cDate)]?.textContent.trim();
+      boite.appendChild(el("div", "infobulle-meta",
+        (entete ? entete + L.deux : "") + cDate.textContent.trim()));
+    }
+    if (cFin && cFin !== cRef && cFin !== cDate) {
+      boite.appendChild(el("div", "infobulle-corps", abreger(cFin.textContent, 260)));
+    }
+    boite.appendChild(pied(a.getAttribute("href"), L.voirLoi));
+    return boite;
+  };
+
+  // Notion du glossaire : terme, équivalent dans l'autre langue, définition abrégée, source.
+  let notions = {};
+  try {
+    const bloc = document.getElementById("glossaire-infobulles");
+    if (bloc) notions = JSON.parse(bloc.textContent) || {};
+  } catch { notions = {}; }
+  const notionDe = (a) => {
+    const m = (a.getAttribute("href") || "").match(/#g-([a-z0-9-]+)$/);
+    return m ? notions[m[1]] : undefined;
+  };
+  const contenuNotion = (a) => {
+    const n = notionDe(a);
+    if (!n) return null;
+    const boite = el("div", "infobulle infobulle-notion");
+    boite.appendChild(el("div", "infobulle-famille", L.notion));
+    const titre = el("div", "infobulle-titre", n.acronyme ? `${n.terme} (${n.acronyme})` : n.terme);
+    boite.appendChild(titre);
+    if (n.autre) {
+      const autre = el("div", "infobulle-meta infobulle-autre", n.autre);
+      autre.setAttribute("lang", ar ? "fr" : "ar");
+      autre.setAttribute("dir", ar ? "ltr" : "rtl");
+      boite.appendChild(autre);
+    }
+    if (n.definition) boite.appendChild(el("div", "infobulle-corps", abreger(n.definition, 340)));
+    if (n.source) boite.appendChild(el("div", "infobulle-source", L.source + L.deux + n.source));
+    boite.appendChild(pied(a.getAttribute("href"), L.voirNotion));
+    return boite;
+  };
+
+  // ── Pose des infobulles ───────────────────────────────────────────────────────────
+  // Même configuration que les infobulles de Quarto (fonction `tippyHover` de la page), au
+  // placement près : popper lit « start » comme « gauche », d'où « end » en arabe.
+  const placement = ar ? "bottom-end" : "bottom-start";
+  const armes = new WeakSet();  // écrans tactiles : liens dont l'infobulle vient d'être ouverte
+  const marquer = (a, famille) => {
+    a.classList.add("renvoi-infobulle");
+    a.dataset.famille = famille;
+  };
+  const poser = (a, famille, construire) => {
+    if (a._tippy) return;
+    marquer(a, famille);
+    if (!window.tippy) {
+      // Repli sans tippy : l'essentiel en infobulle native du navigateur.
+      const c = construire(a);
+      if (c) {
+        c.querySelector(".infobulle-pied")?.remove();
+        a.setAttribute("title", [...c.children].map(e => e.textContent.trim()).filter(Boolean).join(" — "));
+      }
+      return;
+    }
+    window.tippy(a, {
+      allowHTML: true, maxWidth: 500, delay: 100, arrow: false, interactive: true,
+      interactiveBorder: 10, theme: "quarto", placement,
+      appendTo: (r) => r.parentElement,
+      content: "",
+      onCreate: (i) => { i.popper.dataset.famille = famille; },
+      // Le contenu n'est construit qu'à la première ouverture : une page porte des centaines
+      // de liens de glossaire.
+      onShow: (i) => {
+        if (i._construit) return;
+        const c = construire(a);
+        if (!c) return false;
+        i.setContent(c);
+        i._construit = true;
+      },
+      onHidden: () => armes.delete(a),
+    });
+  };
+  const dansLeTexte = (a) => !a.classList.contains("anchorjs-link") && !a.closest("nav, .tippy-box");
+  principal.querySelectorAll('a[href^="#r-"]').forEach(a => {
+    if (dansLeTexte(a) && cibleDe(a)?.closest("tr")) poser(a, "loi", contenuLoi);
+  });
+  principal.querySelectorAll('a[href*="#g-"]').forEach(a => {
+    // Le lien de bascule vers l'autre langue (« ../../ar/… ») n'est pas un renvoi de notion.
+    if (dansLeTexte(a) && !a.getAttribute("href").startsWith("../") && notionDe(a)) {
+      poser(a, "notion", contenuNotion);
+    }
+  });
+
+  // Colonne de textes des tableaux ENGENDRÉS (bloc `.tableau-engendre`, posé par
+  // le script de tableaux du pays) : la colonne dont l'en-tête est exactement « Texte » ou
+  // « النصّ » est masquée, et son contenu rendu — citations résolues, liens compris — passe
+  // dans une infobulle « Texte de loi » portée par la première cellule non vide de la ligne,
+  // rendue focalisable. Une cellule de textes vide ou réduite à « — » ne pose aucun signal.
+  // Sans ce script, à l'impression et en PDF, la colonne reste visible. Pour les lecteurs
+  // d'écran, la référence est reprise en texte masqué à la suite de la cellule porteuse.
+  const ENTETES_TEXTES = ["Texte", "النصّ", "Text"];
+  const propre = (c) => c.textContent.replace(/\s+/g, " ").trim();
+  document.querySelectorAll(".tableau-engendre table").forEach(table => {
+    const entetes = [...table.querySelectorAll("thead tr:first-child > th")];
+    const k = entetes.findIndex(th => ENTETES_TEXTES.includes(propre(th)));
+    // Rien à faire sans colonne de textes, ni si elle est la seule ou la première utile.
+    if (k < 0 || entetes.length < 2) return;
+    // Une cellule fusionnée décalerait les colonnes : on laisse alors le tableau tel quel.
+    const lignes = [...table.querySelectorAll("tbody > tr")];
+    if ([...table.querySelectorAll("th, td")].some(c => c.colSpan > 1 || c.rowSpan > 1)) return;
+    if (lignes.some(tr => tr.cells.length !== entetes.length)) return;
+    const libelle = propre(entetes[k]);
+    lignes.forEach(tr => {
+      const source = tr.cells[k];
+      const texte = propre(source);
+      if (!texte || /^[—–-]$/.test(texte)) return;
+      const porteuse = [...tr.cells].find((c, i) => i !== k && propre(c) && !/^[—–-]$/.test(propre(c)));
+      if (!porteuse) return;
+      // Le contenu de la cellule porteuse est enveloppé (hors bascule d'arborescence) : le
+      // soulignement et l'infobulle s'attachent au texte, non à toute la case.
+      const mot = el("span");
+      mot.tabIndex = 0;
+      [...porteuse.childNodes].filter(n => !(n.classList && n.classList.contains("bascule")))
+        .forEach(n => mot.appendChild(n));
+      porteuse.appendChild(mot);
+      const lu = el("span", "visually-hidden", ` (${libelle}${L.deux}${texte})`);
+      porteuse.appendChild(lu);
+      poser(mot, "loi", () => {
+        const boite = el("div", "infobulle infobulle-loi");
+        boite.appendChild(el("div", "infobulle-famille", L.loi));
+        const titre = el("div", "infobulle-titre");
+        titre.innerHTML = source.innerHTML;
+        boite.appendChild(sansIds(titre));
+        return boite;
+      });
+    });
+    table.classList.add("colonne-textes-reportee");
+    [entetes[k], ...lignes.map(tr => tr.cells[k])].forEach(c => c.classList.add("colonne-textes"));
+    const cols = table.querySelectorAll("colgroup > col");
+    if (cols.length === entetes.length) cols[k].classList.add("colonne-textes");
+  });
+
+  // Infobulles de Quarto (renvois et citations) : posées par un script qui s'exécute APRÈS
+  // celui-ci, d'où le report. On ne touche ni à leur contenu ni à leur déclenchement : à
+  // l'ouverture, on leur ajoute l'étiquette de famille et le pied « Voir… », et l'on retire
+  // les `id` du contenu cloné. Un renvoi vers un AUTRE chapitre est lu par `fetch()`, refusé
+  // en `file://` : son infobulle se réduit alors à l'étiquette et au pied.
+  const habiller = (a, famille, etiquette, voir) => {
+    marquer(a, famille);
+    const i = a._tippy;
+    if (!i) return;
+    i.popper.dataset.famille = famille;
+    i.setProps({
+      placement,
+      onMount: (inst) => {
+        const contenu = inst.popper.querySelector(".tippy-content");
+        if (!contenu || contenu.querySelector(":scope > .infobulle-pied")) return;
+        // Renvoi vers un élément d'un AUTRE chapitre : Quarto ne sait pas en extraire la
+        // cible (il rend le début du chapitre, ou rien en `file://`). On s'en tient au nom
+        // du renvoi et au lien.
+        const href = a.getAttribute("href") || "";
+        if (!href.startsWith("#") && href.includes("#")) {
+          contenu.replaceChildren(el("div", "infobulle-titre", a.textContent.trim()));
+        }
+        sansIds(contenu);
+        contenu.classList.add("infobulle", "infobulle-native");
+        contenu.prepend(el("div", "infobulle-famille", etiquette));
+        contenu.appendChild(pied(a.getAttribute("href"), voir));
+      },
+      onHidden: () => armes.delete(a),
+    });
+  };
+  setTimeout(() => {
+    principal.querySelectorAll("a.quarto-xref").forEach(a => {
+      if (!dansLeTexte(a)) return;
+      const m = (a.getAttribute("href") || "").match(/#(tbl|fig|sec)-/);
+      const sorte = m ? m[1] : "sec";
+      habiller(a, "renvoi", L[sorte], L["voir" + sorte[0].toUpperCase() + sorte.slice(1)]);
+    });
+    principal.querySelectorAll('a[role="doc-biblioref"]').forEach(a => {
+      if (dansLeTexte(a)) habiller(a, "reference", L.ref, L.voirRef);
+    });
+  }, 0);
+
+  // ── Écrans tactiles ───────────────────────────────────────────────────────────────
+  // Le premier toucher ouvre l'infobulle sans suivre le lien ; le lien du pied, ou un second
+  // toucher sur le mot, mène à la cible. En phase de capture, pour précéder les autres écoutes.
+  let tactile = false;
+  document.addEventListener("pointerdown", (e) => { tactile = e.pointerType === "touch"; }, true);
+  document.addEventListener("click", (e) => {
+    if (!tactile || !e.target.closest) return;
+    const a = e.target.closest("a.renvoi-infobulle");
+    if (!a || !a._tippy || armes.has(a)) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    armes.add(a);
+    a._tippy.show();
+  }, true);
+
+  // ── Aller et revenir ──────────────────────────────────────────────────────────────
+  // Un clic sur un lien qui mène ailleurs DANS la page (ligne de registre, tableau, figure,
+  // section, référence, note) mémorise le mot d'où l'on part et sa hauteur à l'écran. Le
+  // retour passe toujours par l'historique : le bouton et Échap appellent `history.back()`,
+  // de sorte que le bouton « précédent » du navigateur fait exactement la même chose.
+  const pile = [];
+  const bouton = el("button", "retour-au-texte", L.retour);
+  bouton.type = "button";
+  bouton.hidden = true;
+  document.body.appendChild(bouton);
+  const revenir = () => { if (pile.length) history.back(); };
+  bouton.addEventListener("click", revenir);
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    // Échap dans un champ de saisie (la recherche du livre) garde son sens habituel.
+    if (e.target.closest && e.target.closest("input, textarea, select, [contenteditable], #quarto-search, .aa-Panel")) return;
+    if (window.tippy?.hideAll) window.tippy.hideAll({ duration: 0 });
+    if (!bouton.hidden) revenir();
+  });
+  document.addEventListener("click", (e) => {
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || !principal.contains(a) || a.closest("nav")) return;
+    if (a.classList.contains("anchorjs-link") || a.getAttribute("role") === "doc-backlink") return;
+    if (!cibleDe(a)) return;
+    // Un lien cliqué dans une infobulle : on part du mot qui la porte.
+    const racine = a.closest("[data-tippy-root]");
+    const origine = (racine && racine._tippy && racine._tippy.reference) || a;
+    if (racine && racine._tippy) racine._tippy.hide();
+    history.replaceState({ ...(history.state || {}), precisRetour: pile.length }, "");
+    pile.push({ el: origine, haut: origine.getBoundingClientRect().top });
+    // Même adresse qu'à l'instant (second clic sur le même lien) : le navigateur n'empilerait
+    // rien, et « précédent » quitterait la page.
+    if (location.hash === a.getAttribute("href")) history.pushState(null, "", location.hash);
+    bouton.hidden = false;
+  }, true);  // en capture : la hauteur se mesure AVANT que les autres écoutes ne fassent défiler
+  window.addEventListener("popstate", (e) => {
+    const n = e.state && e.state.precisRetour;
+    if (!Number.isInteger(n) || !pile[n]) return;
+    const depart = pile[n];
+    pile.length = n;
+    bouton.hidden = pile.length === 0;
+    document.querySelectorAll("tr.ligne-visee").forEach(tr => tr.classList.remove("ligne-visee"));
+    // Deux passes : le navigateur restaure lui-même un défilement, avant ou après l'événement
+    // selon les moteurs, et le dépliage d'une chronologie a pu déplacer le texte.
+    const recaler = () => {
+      window.scrollTo(window.scrollX, window.scrollY + depart.el.getBoundingClientRect().top - depart.haut);
+    };
+    recaler();
+    requestAnimationFrame(recaler);
+    setTimeout(() => {
+      recaler();
+      // Le focus revient au mot sans rouvrir son infobulle.
+      const bulle = depart.el._tippy;
+      if (bulle) bulle.disable();
+      depart.el.focus({ preventScroll: true });
+      if (bulle) setTimeout(() => bulle.enable(), 0);
+      depart.el.classList.add("retour-origine");
+      setTimeout(() => depart.el.classList.remove("retour-origine"), 1800);
+    }, 60);
+  });
+});
+</script>
+
+<script>
+// Retrouver ce qu'on cherche dans les blocs repliés. Un paramètre de la législation rangé dans
+// un détail replié doit rester trouvable sans savoir où il est :
+//  1. un bouton « Tout déplier » en tête de page ouvre d'un geste tous les blocs repliés — la
+//     recherche du navigateur (Ctrl+F) ne voit pas, selon le navigateur, un bloc fermé ;
+//  2. en arrivant par la recherche du livre (adresse en ?q=…), les blocs qui contiennent le mot
+//     cherché s'ouvrent d'eux-mêmes ;
+//  3. la recherche du navigateur elle-même ouvre les blocs là où elle le sait (événement
+//     `beforematch`), et Ctrl+F déplie tout là où elle ne le sait pas.
+// L'adresse est lue tout de suite : la recherche du livre retire `?q=…` au chargement.
+const motCherche = (new URLSearchParams(location.search).get("q") || "").trim().toLocaleLowerCase();
+document.addEventListener("DOMContentLoaded", () => {
+  // Les <details> sont créés par les scripts précédents sur ce même événement : on passe après.
+  setTimeout(() => {
+    const blocs = [...document.querySelectorAll("details.chronologie-repliable")];
+    if (!blocs.length) return;
+    const libelles = {
+      ar: { ouvrir: `فتح كلّ التفاصيل (${blocs.length})`, fermer: "طيّ كلّ التفاصيل" },
+      en: { ouvrir: `Expand all (${blocs.length} detail blocks)`, fermer: "Collapse all" },
+    }[socleLangue()] || { ouvrir: `Tout déplier (${blocs.length} blocs de détail)`, fermer: "Tout replier" };
+    const bouton = document.createElement("button");
+    bouton.type = "button";
+    bouton.className = "tout-deplier";
+    const etat = () => blocs.every(d => d.open);
+    const peindre = () => { bouton.textContent = etat() ? libelles.fermer : libelles.ouvrir; };
+    bouton.addEventListener("click", () => {
+      const ouvrir = !etat();
+      blocs.forEach(d => { d.open = ouvrir; });
+      peindre();
+    });
+    blocs.forEach(d => d.addEventListener("toggle", peindre));
+    peindre();
+    const titre = document.querySelector("main header, main h1");
+    if (titre) titre.insertAdjacentElement("afterend", bouton);
+
+    // 2. Arrivée par la recherche du livre : Quarto surligne les occurrences dans des <mark>.
+    // Le mot cherché est aussi lu dans l'adresse : hors ligne, la recherche du livre ne
+    // surligne rien, et le bloc doit s'ouvrir quand même.
+    const cherche = motCherche;
+    const parRecherche = () => {
+      blocs.forEach(d => {
+        if (d.querySelector("mark") || (cherche && d.textContent.toLocaleLowerCase().includes(cherche))) d.open = true;
+      });
+      peindre();
+    };
+    if (cherche) {
+      parRecherche();
+      setTimeout(parRecherche, 600);
+    }
+
+    // 3. Recherche du navigateur.
+    blocs.forEach(d => d.addEventListener("beforematch", () => { d.open = true; }));
+    document.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "f" && !etat()) {
+        blocs.forEach(d => { d.open = true; });
+        peindre();
+      }
+    });
+  }, 0);
+});
+</script>
+
+<script>
+// Retour à l'accueil du précis : le lien du pied de page est loin quand la page est longue.
+// Un bouton « maison » rejoint les outils de l'en-tête de la barre latérale (la clé `tools`
+// de Quarto n'y produit rien pour un livre). Quarto ne crée `.sidebar-tools-main` que si le livre
+// a des outils (téléchargements, dépôt) : sinon le bouton se range dans l'en-tête de la barre
+// latérale. Inutile quand le fil d'Ariane du socle (`.socle-fil`) est déjà là.
+document.addEventListener("DOMContentLoaded", () => {
+  if (document.querySelector(".socle-fil, .lien-accueil-precis")) return;
+  const outils = document.querySelector(".sidebar-tools-main")
+    || document.querySelector("#quarto-sidebar .sidebar-header");
+  if (!outils) return;
+  const titre = { ar: "الصفحة الرئيسية", en: "Home" }[socleLangue()] || "Accueil du précis";
+  const decalage = document.querySelector('meta[name="quarto:offset"]');
+  const lien = document.createElement("a");
+  lien.href = (decalage ? decalage.getAttribute("content") : "./") + "../index.html";
+  lien.title = titre;
+  lien.className = "quarto-navigation-tool px-1 lien-accueil-precis";
+  lien.setAttribute("aria-label", titre);
+  lien.innerHTML = '<i class="bi bi-house"></i>';
+  outils.insertBefore(lien, outils.firstChild);
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./_irp.html" class="pagination-link" aria-label="Personal income tax (IRP)">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Personal income tax (IRP)</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./_glossaire.html" class="pagination-link" aria-label="Glossary">
+        <span class="nav-page-text">Glossary</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p><a href="../index.html">Public Policy Guide — Paraguay</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a> · <a href="https://tax-benefit.org/">All countries</a> · <a href="../../es/fiscalite/index.html" lang="es" hreflang="es">Español</a></p>
+<div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/public-policy-guides/paraguay/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<!-- socle-optimise v1 etapes=css,glossaire,itables,polices,polyfill,styles_itables,svg,svg_externe -->
+</body></html>
