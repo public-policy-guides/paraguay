@@ -798,6 +798,13 @@
       au corpus DNIT ; recommandé : oui (niveau le plus en amont, règle roadmap du 26-12). Decreto 2519/2024 : catalogue
       Gaceta 2024 (n° 2500-2540) s'arrête sur HTTP 500 (detalle_publicacion/89237) ; inchangé. Wayback de nouveau
       intermittent ; mtess 196/2022 et contraloria : rien.
+      Règle « données en amont » (roadmap 26-12 ; portée : ENQUÊTES) → `docs/notes/enquetes-genealogie.md` : EPHC annuelle
+      officielle INE trouvée sur Wayback (REG01 2023-2025 et INGREFAM 2022 entiers ; REG02 2022-2025 TRONQUÉS 5 Mio ; REG01
+      2022, INGREFAM 2023-2025 absents) ; copies en attente dans ~/projets/attente-corpus-paraguay/ine-ephc-anual/.
+      DÉCISION 11 (accord ~/data) : verser les 4 .SAV entiers sous ~/data/paraguay/ephc-anual/ (+ PROVENANCE, SHA256,
+      MANIFEST) ; recommandé : oui (fichiers INE d'origine, en amont du tableur transmis) ; non si l'on attend les REG02
+      entiers pour verser un lot complet. RESTE : REG02 entiers + INGREFAM 2023-2025 (ine.gov.py, autre réseau, Ernesto :
+      demander les .SAV d'origine) ; EIGCV fichier Agregado (CDX register/eig muet le 26-12).
 - [ ] (48e session) Réseau : dnit.gov.py, contraloria.gov.py, mtess.gov.py toujours 000 ; Wayback CDX renvoie la page
       d'erreur « Internet Archive » (mtess, dnit, contraloria). Restes inchangés (xlsx DNIT IRP 2023-2025, audit CGR 2021,
       Res. MTESS 196/2022).
