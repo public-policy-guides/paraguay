@@ -104,7 +104,7 @@ La reforma de 2003 rompió así con la base de la ley de 1909: donde esta calcul
 sobre el último sueldo, la Ley 2345/2003 la calcula sobre el promedio de los últimos cinco años de
 remuneración [@ley2345_2003, art. 5].
 
-<!-- TODO (documentaliste) Ley de 1909 et DL 11.308/1937, 7.648/1945, 11.071/1945, 23/1954 : publication au Registro Oficial / Gaceta non établie ; textes lus sur copies du MEF (V-secondaire) ; DL 23/1954 daté du 11 mai 1954 par la compilation du MEF, du 11 mars 1954 par la Ley 7633 art. 14 — écart à trancher ; DL 6.436 (magisterio) non lu ; contexte de 2003 (sources primaires) -->
+<!-- TODO (documentaliste) Ley de 1909 et DL 11.308/1937, 7.648/1945, 11.071/1945, 23/1954 : publication au Registro Oficial / Gaceta non établie ; textes lus sur copies du MEF (V-secondaire) ; DL 23/1954 : 11-03-1954 (fac-similé du Registro Oficial, csj.gov.py ; lot U), la compilation du MEF imprime à tort « 11 de mayo » ; DL 6.436 (magisterio) non lu ; contexte de 2003 (sources primaires) -->
 
 La Ley 2345/2003, sancionada por la Cámara de Diputados el 9 de diciembre de 2003 y por el Senado el
 17 de diciembre, fue promulgada por el presidente Nicanor Duarte Frutos el 24 de diciembre de 2003 y

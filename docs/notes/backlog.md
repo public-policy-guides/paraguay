@@ -1283,10 +1283,19 @@
 - [ ] Restent : recours d'inconstitutionnalité contre la Ley 7633 (déposé le 26-05-2026, aucune décision trouvée ; csj.gov.py
       injoignable) ; Tekoporã hausse de 25 % (annonce 30-08-2023, rétroactive à juillet) et montants MDS : aucun texte primaire
       (Gaceta 2023 juillet-septembre à interroger ; mds.gov.py injoignable).
-- [ ] Reports : DL 23/1954 daté du 11 mai (compilation MEF) ou du 11 mars 1954 (Ley 7633 art. 14) ; DL 6.436 (magisterio) non
+- [ ] Reports : ~~DL 23/1954 11 mai ou 11 mars~~ (lot U : 11-03-1954, Registro Oficial via csj.gov.py) ; DL 6.436 (magisterio) non
       lu ; DL 17.071 art. 1 d'origine et DL 20.632/1947 (PDF informacionpublica.paraguay.gov.py/public/38726-…) ; Ley 537 :
       promulgation 19 ou 20-09-1958 ; DL 5/1952 (taux) et Ley 347/1956 non lus ; publication au Registro Oficial des textes
       1909-1958 ; Decreto 1675/2024 : article d'abrogation (Gaceta 92, pp. 13-14).
 - [ ] Corpus (accord ~/data) : PDF MEF (Ley 1/1909 ; compilation « Jubilaciones y Pensiones » ; Ley 2345/2003) ; BACN via
       Wayback (Ley 537/1958, 344/1956, 496/1995) ; Baselegal DL 17.071 ; presse ABC 26-05-2026 et 30-08-2023.
 - Nouvel accès : les PDF de mef.gov.py/sites/default/files/ sont joignables (textes du Congrès et de Hacienda).
+
+## Lot U (53e session, 26-12 ; docs/notes/recherches-lot-u.md)
+
+- [x] DL 23/1954 daté du 11-03-1954 (fac-similé du Registro Oficial, csj.gov.py/cache/lederes/R-2-11031954-DL-23.pdf) ; la
+      compilation du MEF (« 11 de mayo ») est en erreur. yml, note de référence et TODO corrigés.
+- [ ] Indécidables : Tekoporã Mbarete (aucun texte à la Gaceta 2023 ; aucune résolution citée par la presse) ; recours contre la
+      Ley 7633 (aucune décision trouvée jusqu'au 19-12-2026 ; csj.gov.py désormais joignable : chercher l'expediente) ; DL 17.071
+      art. 1 d'origine (informacionpublica injoignable, Wayback aussi).
+- [ ] Corpus (accord ~/data) : fac-similé DL 23/1954 (csj.gov.py), recueil PJ « legislación jubilación en el Poder Judicial ».
