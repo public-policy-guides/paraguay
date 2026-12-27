@@ -1166,8 +1166,8 @@ entries:
 
 - id: vct
   acronyme: VCT
-  statut: provisoire
-  source_definition: {ref: conae_res_053_2024, locator: "cuadro 1"}
+  statut: valide  # 27-12 (56e) : cuadro 1 relu sur l'image (anexo p. 7, PDF p. 15)
+  source_definition: {ref: conae_res_053_2024, locator: "anexo, cuadro 1"}
   voir_aussi: [racion, conae]
   en:
     terme: total energy intake

@@ -1420,3 +1420,29 @@
       hors sujet ; piste Decreto 359/2018) ; Ley 4758 rédaction issue de la 6628 (25/26/25/10/7/7, non relue) ; Ley 5210
       (Gaceta N° 119 du 25-06-2014, promulgation 20-06-2014 ; texte non relu ; « 2015 » de BACN = coquille) ; Gaceta detalle
       5319 (4758), 21061 (5210), 65968 (6628) à verser ; instrument de sélection Tekoporã 2024-2026 (TODO _pauvrete).
+
+## 56e session (27-12) — états financiers IPS, lot AA
+
+- [x] Retraites IPS (en + es, PR #77) : états financiers 2020-2021 et Notas intégrés au chapitre retraites/_ips (§ Expenditure) ;
+      chiffres vérifiés sur l'image : cotisations de TOUS les fonds (Nota 21 : 6 400,7 Md G en 2020 hors 1 007,3 Md de transfert
+      de l'État « a cuenta de los aportes » pour le Covid, Nota 19) ; pensions payées 2 952,7 Md (2020) / 3 297,3 Md (2021) /
+      2 608,6 Md (2019) (Nota 23) ; provisions 2 057,0 / reprises 1 607,0 Md en 2020 (Nota 22) ; réserves techniques, règle
+      70/25/5 % du superávit (Ley 98/92, Nota 19) ; audit interne avec réserves. Clés ips_eeff_{balance,resultados,notas}_{2020,2021},
+      ips_dictamen_{2020,2021}. Notas et RCA versées (corpus/ips-eeff : copies Wayback du 17-07-2022, complètes).
+- [ ] Étude actuarielle « Estudios y Proyecciones Actuariales del Régimen de Jubilaciones y Pensiones del IPS 2021-2100 »
+      (RCA 097-006/21 du 18-11-2021, publication web autorisée) : à chercher (portail IPS injoignable le 27-12 ; Wayback).
+- [ ] « Ingresos varios » 2020 (1 678,7 Md) : non détaillé par les Notas ; Nota 23 2021 : total 3 745 630 143 586 G ≠ Estado de
+      resultados 3 745 301 256 248 G (signalé dans la note de la clé). RCA 2020-2021 versées, non lues. États financiers 2022+.
+- [x] Lot AA (Gaceta, ppg-capture) : Leyes 4758 (detalle 5319), 5210 (Gaceta 119, 21061), 6628 (Gaceta 216, 65968), deux
+      documents chacune, nommés `.bin` (PDF ; renommage = écriture dans ~/data hors ppg-capture, non fait). Ley 5210 lue (OCR
+      pp. 2-5, promulgation 20-06-2014 sur l'image : la date 2015 de BACN est une coquille) ; Ley 6628 lue (pp. 19-21,
+      promulgation 19-10-2020 ; art. 2 : FONACIDE 25/26/25/10/7/7, art. 4 de la 4758 non modifié). Écrit (PR #77) : Hambre Cero
+      en/es § origines (Ley 5210 : MEC, gouvernements départementaux, financement, universalité + priorité extrême pauvreté,
+      contrôle sanitaire, abroge Ley 806/95) et FONACIDE 2020-2024 ; dispositif (étapes 2012 et 2014 `verifie`), clés
+      ley5210_2014, ley6628_2020. Reste : texte de la 4758 relu à l'image de la Gaceta 184 (lu sur BACN) ; Ley 5581/2016 ?
+- [ ] Socle : `ppg-capture` tronque à 1 Mo certaines copies Wayback que curl obtient entières (RCA 2020 : 2,7 Mo par curl,
+      1 048 576 octets par ppg-capture) ; contournement `--from-local`. C'est la vraie cause du « Wayback tronqué » de la 55e.
+- [ ] SOC-21 (roadmap, 27-12) : fiche données Paraguay au schéma fiche-donnees/1 (worktree de roadmap, PR).
+- [x] Glossaire `vct` : cuadro 1 de la Res. CONAE 053 relu sur l image (anexo p. 7), statut valide.
+- [ ] RÈGLE (deploy, 27-12) : à toute publication d openfisca-paraguay, prévenir deploy par intercom AVEC réveil, en plus de roadmap.
+- [ ] Piste : corpus/ips/cgr-ips-auditoria-financiera-2022.jina.md (audit financier CGR de l'IPS 2022) non exploité.
