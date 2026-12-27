@@ -131,7 +131,7 @@ En un período más largo, el MEF mide conjuntamente el gasto en Hambre Cero, Te
 
 ### En el presupuesto {#sec-hc-chiffres-budget}
 
-El presupuesto general de 2026, aprobado por la Ley 7609/2025 [@ley7609_2025], asigna G 2.900 mil millones al FONAE para la alimentación escolar, distribuidos entre los Gobiernos Departamentales (62 %) y el MDS (38 %) [@mef_ifp_2025, p. 51]. El proyecto de presupuesto del Poder Ejecutivo para 2027 prevé G 3.200 mil millones para Hambre Cero (@tbl-hc-pgn) [@mef_ifp_2026, p. 60]. La asignación del FONAE en el presupuesto general de 2025 no se recoge aquí. El informe del MEF de 2026 da, para el mismo presupuesto de 2026, una asignación de G 3,3 billones al FONAE [@mef_ifp_2026, p. 90], frente a los 2,9 billones del informe de 2025; ninguno de los dos informes explica la diferencia, que no se interpreta aquí.
+El presupuesto general de 2026, aprobado por la Ley 7609/2025 [@ley7609_2025], asigna G 2.900 mil millones al FONAE para la alimentación escolar, distribuidos entre los Gobiernos Departamentales (62 %) y el MDS (38 %) [@mef_ifp_2025, p. 51]. El proyecto de presupuesto del Poder Ejecutivo para 2027 prevé G 3.200 mil millones para Hambre Cero (@tbl-hc-pgn) [@mef_ifp_2026, p. 60]. Para 2025, el proyecto de presupuesto del Poder Ejecutivo preveía G 2.277 mil millones para la provisión de alimentación escolar, para 921.296 alumnos [@mef_ifp_2024, p. 91]; la asignación de la ley aprobada, la Ley 7408/2024, no se recoge aquí. El informe del MEF de 2026 da, para el mismo presupuesto de 2026, una asignación de G 3,3 billones al FONAE [@mef_ifp_2026, p. 90], frente a los 2,9 billones del informe de 2025; ninguno de los dos informes explica la diferencia, que no se interpreta aquí.
 
 | Ejercicio presupuestario | Asignación<br>(G mil millones, corrientes) | Distribución | Fuente |
 |---|---:|---|---|
@@ -152,7 +152,9 @@ Lo gastado lo da el informe anual del MEF sobre la ejecución presupuestaria. En
 
 Esos 2,6 billones ejecutados en 2025 son alrededor del 2,2 % de los 118,9 billones del Presupuesto General de la Nación ejecutados ese año, todas las fuentes de financiamiento, sin las transferencias consolidables [@mef_if_2025_t2, p. 11], y alrededor del 0,7 % del producto interno bruto de 2025, 370,98 billones de G a precios corrientes según las cuentas nacionales preliminares [@bcp-cna-2025, p. 13] (cálculos de esta guía, sobre los montos redondeados por el MEF).
 
-<!-- GUI-44 (27-12) : exécution 2024-2025 d'après MEF Informe Financiero tomo II 2024 et 2025 (vérifié). TODO (documentaliste) Ley 7408/2024 (PGN 2025, crédit initial) ; écart 2026 (3,3 contre 2,9) écrit sans interprétation le 28-12 — explication (crédit vigent ? ampliation ?) à trouver ; Situfin 2026 (presse : 893 mil millones janvier-septembre 2026, à vérifier sur la Situfin primaire) ; matrícula MEC par niveau (estadistica.mec.gov.py injoignable le 27-12) -->
+Para 2026 solo se recoge aquí una cifra parcial y preliminar. De enero a noviembre, el gasto de la Administración Central en alimentación escolar, entre las prestaciones sociales, fue de G 1.087 mil millones, frente a 651 mil millones en el mismo período de 2025, un aumento del 66,9 % [@mef_situfin_2026_11, p. 18]. El MEF registra aparte, como donaciones, las transferencias a las gobernaciones para el programa [@mef_ifp_2026, p. 16]: la cifra corresponde a la parte ejecutada por el MDS, no al total del programa.
+
+<!-- GUI-44 (27-12) : exécution 2024-2025 d'après MEF Informe Financiero tomo II 2024 et 2025 (vérifié). TODO (documentaliste) Ley 7408/2024 (PGN 2025, crédit initial) ; écart 2026 (3,3 contre 2,9) écrit sans interprétation le 28-12 — explication (crédit vigent ? ampliation ?) à trouver ; Situfin 2026 lue (nov. 2026, p. 18) — décembre à reprendre quand publiée ; matrícula MEC par niveau (estadistica.mec.gov.py injoignable le 27-12) -->
 
 ### Estudiantes y raciones (MDS) {#sec-hc-chiffres-admin}
 

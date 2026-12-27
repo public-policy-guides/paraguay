@@ -131,7 +131,7 @@ Over a longer period, the MEF measures the spending on Hambre Cero, Tekoporã an
 
 ### In the budget {#sec-hc-chiffres-budget}
 
-The general budget for 2026, approved by Ley 7609/2025 [@ley7609_2025], allocates G 2,900 billion to the FONAE for school feeding, distributed between the departmental governments (62 %) and the MDS (38 %) [@mef_ifp_2025, p. 51]. The Executive's draft budget for 2027 provides G 3,200 billion for Hambre Cero (@tbl-hc-pgn) [@mef_ifp_2026, p. 60]. The appropriation of the FONAE in the general budget for 2025 is not compiled here. The MEF's 2026 report gives, for the same 2026 budget, an appropriation of G 3.3 trillion to the FONAE [@mef_ifp_2026, p. 90], against G 2.9 trillion in the 2025 report; neither report explains the difference, which is not interpreted here.
+The general budget for 2026, approved by Ley 7609/2025 [@ley7609_2025], allocates G 2,900 billion to the FONAE for school feeding, distributed between the departmental governments (62 %) and the MDS (38 %) [@mef_ifp_2025, p. 51]. The Executive's draft budget for 2027 provides G 3,200 billion for Hambre Cero (@tbl-hc-pgn) [@mef_ifp_2026, p. 60]. For 2025, the Executive's draft budget provided G 2,277 billion for the provision of school feeding, for 921,296 pupils [@mef_ifp_2024, p. 91]; the appropriation in the approved law, Ley 7408/2024, is not compiled here. The MEF's 2026 report gives, for the same 2026 budget, an appropriation of G 3.3 trillion to the FONAE [@mef_ifp_2026, p. 90], against G 2.9 trillion in the 2025 report; neither report explains the difference, which is not interpreted here.
 
 | Budget year | Appropriation<br>(G billion, current) | Distribution | Source |
 |---|---:|---|---|
@@ -152,7 +152,9 @@ What was spent is given by the MEF's annual report on budget execution. In 2024,
 
 These G 2,600 billion spent in 2025 are about 2.2 % of the G 118,900 billion of the general budget executed that year, all sources of financing, consolidable transfers excluded [@mef_if_2025_t2, p. 11], and about 0.7 % of the gross domestic product of 2025, G 370,981 billion at current prices according to the preliminary national accounts [@bcp-cna-2025, p. 13] (calculations by this guide, on the amounts as rounded by the MEF).
 
-<!-- GUI-44 (27-12) : exécution 2024-2025 d'après MEF Informe Financiero tomo II 2024 et 2025 (vérifié). TODO (documentaliste) Ley 7408/2024 (PGN 2025, crédit initial) ; écart 2026 (3,3 contre 2,9) écrit sans interprétation le 28-12 — explication (crédit vigent ? ampliation ?) à trouver ; Situfin 2026 (presse : 893 mil millones janvier-septembre 2026, à vérifier sur la Situfin primaire) ; matrícula MEC par niveau (estadistica.mec.gov.py injoignable le 27-12) -->
+For 2026 only a partial and preliminary figure is compiled here. From January to November, the Central Administration's spending on school feeding, among social benefits, was G 1,087 billion, against G 651 billion in the same period of 2025, an increase of 66.9 % [@mef_situfin_2026_11, p. 18]. The MEF records the transfers to the departmental governments for the programme separately, as grants [@mef_ifp_2026, p. 16]: the figure is the part executed by the MDS, not the programme total.
+
+<!-- GUI-44 (27-12) : exécution 2024-2025 d'après MEF Informe Financiero tomo II 2024 et 2025 (vérifié). TODO (documentaliste) Ley 7408/2024 (PGN 2025, crédit initial) ; écart 2026 (3,3 contre 2,9) écrit sans interprétation le 28-12 — explication (crédit vigent ? ampliation ?) à trouver ; Situfin 2026 lue (nov. 2026, p. 18) — décembre à reprendre quand publiée ; matrícula MEC par niveau (estadistica.mec.gov.py injoignable le 27-12) -->
 
 ### Pupils and rations (MDS) {#sec-hc-chiffres-admin}
 
