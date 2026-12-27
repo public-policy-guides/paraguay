@@ -426,7 +426,7 @@ ajuste para jubilaciones y pensiones y el 5 % a un fondo de imprevistos [@ips_ee
 19]. En el balance, las reservas técnicas del «Fondo de Jubilaciones y Pensiones» suman 13.682,5
 miles de millones de PYG al 31 de diciembre de 2020 y 14.819,8 miles de millones al 31 de diciembre
 de 2021, dentro de un patrimonio neto de 15.474,0 y 17.753,3 miles de millones
-[@ips_eeff_balance_2020; @ips_eeff_balance_2021]. En 2021 la reserva creció con 737,5 miles de
+[@ips_eeff_balance_2020; @ips_eeff_balance_2021]. Al 31 de diciembre de 2022, según el balance que examinó la Contraloría General de la República, llegaban a 15.597,6 miles de millones, 777,8 miles de millones (5,2 %) más que un año antes, dentro de un patrimonio neto de 18.529,4 miles de millones; la Contraloría emitió sobre esos estados una opinión con salvedades, por observaciones relativas sobre todo a existencias de productos médicos, deudas con proveedores e intereses no registrados [@cgr-ips-auditoria-2022]. En 2021 la reserva creció con 737,5 miles de
 millones de superávit y 399,8 miles de millones de contribución del Estado, el 1,5 % sobre las
 contribuciones; en 2020 se desafectaron de ella los 1.007,3 miles de millones transferidos por el
 Estado para la emergencia del COVID-19 [@ips_eeff_notas_2021, nota 19]. Estas reservas son una
@@ -445,7 +445,7 @@ no rindiera nada, hasta 2053 con una rentabilidad real nula y hasta 2058 con una
 años se adelantan de 2 a 13 años [@ips_estudio_actuarial_2021, p. 122]. Los estados fueron examinados por la auditoría interna del IPS, solo sobre ciertos subgrupos de
 cuentas, y su opinión tiene salvedades en ambos años [@ips_dictamen_2020, § 5; @ips_dictamen_2021, § 5].
 
-<!-- Lot P (recherches-lot-p.md, § 2) : dépense de l'Actividad 3 (série ips_anuario.gasto_jubilados, figure au chapitre cotisations IPS). États financiers 2020-2021 et Notas intégrés (56e session, corpus/ips-eeff, chiffres vérifiés sur l'image). Étude actuarielle 2021-2100 lue (27-12, pp. 10, 77, 102-106, 122). TODO (documentaliste) étude actuarielle plus récente (portail IPS 1767883535.pdf, 2026 ?) ; états financiers postérieurs à 2021 ; contenu de « Ingresos varios » 2020 ; Fondo de Reserva p. 139 de l'Anuario 2025 (concept distinct des réserves techniques) ; concordance 112 637 bénéfices (IPS) / 90 280 pensions (MTESS) -->
+<!-- Lot P (recherches-lot-p.md, § 2) : dépense de l'Actividad 3 (série ips_anuario.gasto_jubilados, figure au chapitre cotisations IPS). États financiers 2020-2021 et Notas intégrés (56e session, corpus/ips-eeff, chiffres vérifiés sur l'image). Étude actuarielle 2021-2100 lue (27-12, pp. 10, 77, 102-106, 122). Réserves 2022 et opinion CGR (28-12) : OCR de la copie jina (PDF du portail injoignable), recoupées par l'arithmétique (15 597 592 933 222 − 14 819 840 848 201 = 777 752 085 021, 5,25 % ; patrimoine 2021 identique au bilan IPS). TODO (documentaliste) image de l'audit CGR 2022 (PDF 1697214573) ; étude actuarielle plus récente (portail IPS 1767883535.pdf, 2026 ?) ; états financiers IPS postérieurs à 2022 ; contenu de « Ingresos varios » 2020 ; Fondo de Reserva p. 139 de l'Anuario 2025 (concept distinct des réserves techniques) ; concordance 112 637 bénéfices (IPS) / 90 280 pensions (MTESS) -->
 
 ## Base legislativa {.unnumbered}
 
