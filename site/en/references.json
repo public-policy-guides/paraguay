@@ -4658,5 +4658,48 @@
   "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1647366218.pdf",
   "language": "es",
   "note": "Copie Wayback du 17-07-2022 (web.archive.org/web/20220717…id_), versée par ppg-capture le 27-12-2026, corpus/ips-eeff du dépôt de sources (provenance.csv, SHA256). Scan signé ; lu par OCR, chiffres cités vérifiés sur l'image (Notas 19, 21, 22, 23, 25). Total de la Nota 23 (3 745 630 143 586 G) différent du total de l'Estado de resultados (3 745 301 256 248 G)."
+ },
+ {
+  "id": "decreto6910_2017",
+  "type": "legislation",
+  "title": "Decreto N° 6910 por el cual se pospone la entrada en vigencia de las modificaciones introducidas al Decreto N° 9371/2012 y se modifican algunos artículos",
+  "authority": "Poder Ejecutivo",
+  "number": "6910",
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     3,
+     15
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/42262",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "page": "42-44",
+  "note": "Fecha 15-03-2017 (índice Gaceta) ; Gaceta del 23-03-2017, pp. 42-44 (escaneado, OCR lote AB, 27-12-2026 ; copia corpus/gaceta/decreto-6910-2017-gaceta-a.zip). Art. 1 : vigencia de las modificaciones del Decreto 6560/2016 al 1-01-2017, salvo art. 33 ; art. 2 : modifica arts. 7, 18 y 31 del Decreto 9371/2012. Nada sobre retenciones."
+ },
+ {
+  "id": "decreto359_2018",
+  "type": "legislation",
+  "title": "Decreto N° 359 por el cual se precisan y unifican las disposiciones que reglamentan el Impuesto a la Renta del Servicio de Carácter Personal",
+  "authority": "Poder Ejecutivo",
+  "number": "359",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     10,
+     5
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/56962",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "192",
+  "page": "13-45",
+  "note": "Asunción, 5-10-2018 ; Gaceta N° 192 del 09-10-2018, pp. 13-45 (escaneado, OCR lote AB, 27-12-2026 ; copia corpus/gaceta/decreto-359-2018-gaceta-a.pdf). Arts. 36 (rangos no incididos 120 → 36 SML 2012-2019), 37, 41 (tasas 10 %/8 %), 44-45 (retenciones), 56 (abroga Decretos 9371/2012, 6560/2016, 6910/2017 desde su publicación)."
  }
 ]

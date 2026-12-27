@@ -119,6 +119,11 @@ etapes:
       (art. 39); rate 10 % above 120 monthly minimum wages of income, 8 % otherwise (art. 43).
       Decreto 6560/2016 (Gaceta N° 250 of 27-12-2016) amends 34 articles, none of arts. 38-43 or
       63; in force the day after publication, arts. 24, 29 and 48 from 1 January 2017 (art. 8).
+      Decreto 6910/2017 sets 1 January 2017 as the date of effect of these amendments, except those
+      of art. 33 (art. 1). Decreto 359/2018 (Gaceta Oficial N° 192 of 09-10-2018) restates the whole
+      regulation with the same untaxed range (art. 36), minimum wage of January (art. 37) and rates
+      (art. 41), only empowers the tax administration to set withholding (art. 44), and repeals
+      Decretos 9371/2012, 6560/2016 and 6910/2017 from its publication (art. 56).
     date_effet: "2012-08-01"
     portee: ajustement
     statut: verifie
@@ -134,6 +139,12 @@ etapes:
           mensuales de ingresos, 8 % en otro caso (art. 43). El Decreto 6560/2016 (Gaceta N° 250
           del 27-12-2016) modifica 34 artículos, ninguno de los arts. 38-43 ni 63; vigente desde el
           día siguiente a su publicación, arts. 24, 29 y 48 desde el 1 de enero de 2017 (art. 8).
+          El Decreto 6910/2017 fija el 1 de enero de 2017 como fecha de vigencia de esas
+          modificaciones, salvo las del art. 33 (art. 1). El Decreto 359/2018 (Gaceta Oficial N° 192
+          del 09-10-2018) precisa y unifica todo el reglamento con el mismo rango no incidido
+          (art. 36), el salario mínimo de enero (art. 37) y las tasas (art. 41), se limita a facultar a
+          la Administración Tributaria para establecer retenciones (art. 44) y abroga los Decretos
+          9371/2012, 6560/2016 y 6910/2017 desde su publicación (art. 56).
     textes:
       - titre: Decreto N° 9371/2012 reglamentario del Impuesto a la Renta del Servicio de Carácter Personal
         article: arts. 38, 39, 43 y 63
@@ -145,6 +156,16 @@ etapes:
         jo: Gaceta Oficial N° 250 del 27-12-2016
         cle: decreto6560_2016
         lecture: OCR de la Gaceta (pp. 218-219, 238-242 ; art. 7 relu sur recadrage, lot V)
+      - titre: Decreto N° 6910/2017 por el cual se pospone la entrada en vigencia de las modificaciones introducidas al Decreto N° 9371/2012
+        article: art. 1
+        jo: Gaceta Oficial del 23-03-2017, pp. 42-44
+        cle: decreto6910_2017
+        lecture: OCR de la Gaceta (zip getDocumento 42264, lot AB)
+      - titre: Decreto N° 359/2018 por el cual se precisan y unifican las disposiciones que reglamentan el Impuesto a la Renta del Servicio de Carácter Personal
+        article: arts. 36, 37, 41, 44, 45, 56
+        jo: Gaceta Oficial N° 192 del 09-10-2018, pp. 13-45
+        cle: decreto359_2018
+        lecture: OCR de la Gaceta (lot AB)
 
   - periode: "2020"
     id: irp-2020
