@@ -1265,8 +1265,8 @@
       réglemente la Ley 7232 et abroge 6019/2016, 3816/2020, 6578/2022) ; salaire_minimum 1993 (arts. 255-256 d'origine).
       Clés nouvelles ×3 fichiers : ley213_1993, ley3728_2009, decreto1928_2009, decreto1675_2024 ; decreto3667_2020 et
       ley7232_2024 (notes) mises à jour. Titre « Before 2016 » du SML retitré (« the rule of the 1993 Labour Code »). Prose en + es.
-- [ ] Reports : n° de Gaceta du Decreto 1928/2009 et de la Ley 3728/2009 (index 2009 incomplet) ; Decreto 1675/2024 :
-      article de dérogation et jour de signature à relire sur l'image (pp. 13-14) ; CT 1993 : Gaceta d'octobre 1993 et
+- [ ] Reports : n° de Gaceta du Decreto 1928/2009 et de la Ley 3728/2009 (index 2009 incomplet) ; ~~Decreto 1675/2024 : dérogation et signature~~ (58e, PR #86 :
+      art. 27 p. 22 ; « Asunción, 13 de mayo de 2024 » p. 5 sur l'image) ; Ley 496/1995 absente de l'index Gaceta en ligne (28-12) ; CT 1993 : Gaceta d'octobre 1993 et
       Ley 496/1995 (modification éventuelle des arts. 255-256) ; Decretos 3107/2019 et 3181/2019 non rouverts ; n° du
       Decreto 3667 illisible sur le scan (identifié par intitulé et sommaire).
 - [x] (versé 26-12, accord de l'auteur, ppg-capture → policy-guides-sources/paraguay/corpus/{gaceta,mef,bacn,csj,siteal,baselegal}, provenance.csv) Corpus (accord ~/data, s'ajoute à la question du lot R) : Gaceta n° 109 du 10-06-2020 (getDocumento/63077) ; n° 92 du
