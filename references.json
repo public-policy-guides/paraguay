@@ -354,6 +354,26 @@
   "note": "Promulgación 18-12-1991, publicación 07-01-1992 (BACN)."
  },
  {
+  "id": "ley170_1993",
+  "type": "legislation",
+  "title": "Ley N° 170 que aprueba con modificaciones el Decreto-Ley N° 36 del 31 de marzo de 1992, «Por el cual se dispone la ampliación de las sanciones aplicables a la defraudación tributaria prevista en la Ley N° 125/91»",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "170",
+  "issued": {
+   "date-parts": [
+    [
+     1993,
+     6,
+     7
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/38185",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "note": "Gaceta Oficial n° 14 de junio de 1993, pp. 264-266 (copia corpus/gaceta/ley-170-1993-gaceta-14.pdf). Aprobada por la Cámara de Diputados el 25-03-1993, sancionada por la Cámara de Senadores el 19-05-1993, promulgada en Asunción el 7-06-1993 (Andrés Rodríguez; Juan José Díaz Pérez, Ministro de Hacienda), leído sobre la imagen. Art. 1: aprueba con modificaciones el Decreto-Ley 36/1992, cuyo art. 1 modifica los arts. 174 (presunciones de defraudación), 175 (sanción y su graduación), 189 (facultades de la Administración) y 225 (procedimiento para la aplicación de sanciones) de la Ley 125/91, todos del Libro V. Art. 2: deroga el inciso c) del art. 15 de la Ley 1079/1965 y el art. 16 de una ley del 26-10-1954."
+ },
+ {
   "id": "ley2345_2003",
   "type": "legislation",
   "title": "Ley N° 2345 de reforma y sostenibilidad de la Caja Fiscal. Sistema de jubilaciones y pensiones del sector público",

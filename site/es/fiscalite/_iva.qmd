@@ -211,7 +211,7 @@ el impuesto en su totalidad [@ley6380_2019, art. 153]. Cada reforma se expone a 
 que cambia, antes y después.
 
 **Entre 1992 y 2004**, no se identifica aquí ningún texto que modifique el IVA: la estructura de la
-ley de 1991, con su tasa general única (8 %, luego 10 %), es la que reescribe la reforma de 2004. **Entre 2004 y 2020**, el IVA
+ley de 1991, con su tasa general única (8 %, luego 10 %), es la que reescribe la reforma de 2004. La única modificación de la ley de 1991 leída para ese período, la Ley 170 del [7 de junio de 1993]{.insecable}, solo da nueva redacción a artículos de su Libro V, sobre infracciones y procedimiento (presunciones de defraudación, sanción de la defraudación, facultades de la Administración, procedimiento para la aplicación de sanciones) [@ley170_1993, art. 1]. **Entre 2004 y 2020**, el IVA
 mantuvo la estructura de 2004; el decreto reglamentario de 2019 derogó el anterior Decreto 1030/2013
 [@decreto3107_2019, art. 2]. Ningún texto aquí identificado muestra al Poder Ejecutivo haciendo uso de
 la facultad, otorgada en 2004, de elevar algunas tasas del 5 % (@sec-iva-reforme-2004).
