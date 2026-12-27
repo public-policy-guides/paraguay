@@ -1455,3 +1455,30 @@
       dispositif irp (étape 2012-2019, en/es), clés decreto6910_2017, decreto359_2018.
 - [x] Ley 4758/2012 relue sur la Gaceta 184 (OCR p. 2) : art. 3 28/30/25/7/10 %, art. 4 ≥ 50 % infrastructure, conforme à la BACN.
 - [x] Pièces INE de l'index CDX (Pobreza_dpto, gini_dpto) : aucun chapitre ne les demande (Gini dpto écarté en 34e) ; classé.
+
+## 57e session (28-12) — PR #81, #82
+- [x] GUI-44 Hambre Cero (PR #81) : exécution MDS 2024 (279 824 élèves, 908 écoles, 36 981 459 raciones août-nov.) et total
+      erogado 296 Md (IF 2024 t. II p. 67) ; gobernaciones 2024 ≈ 138 000 élèves, 16 M raciones (p. 89) ; raciones MEF 2025
+      308 093 552 pour 972 483 élèves (IF 2025 t. II pp. 69, 94) contre 175 907 160 MDS (≈ 317 contre 180 par élève, écart non
+      expliqué par les sources) ; écart FONAE 2026 3,3 (IFP 2026 p. 90) contre 2,9 (IFP 2025 p. 51) écrit sans interprétation ;
+      projet PGN 2025 : 2 277 Md, 921 296 élèves (IFP 2024 p. 91 du PDF) ; Situfin nov. 2026 p. 18 : alimentación escolar Adm.
+      Central 1 087 Md ene-nov 2026 contre 651 (+66,9 %) — part MDS (transferts aux gobernaciones = donaciones, IFP 2026 p. 16) ;
+      educación media « progresivamente » (part MDS, IF 2025 p. 69). Clé mef_situfin_2026_11.
+- [ ] GUI-44 reste : texte de la Ley 7408/2024 (crédit FONAE 2025 voté ; Gaceta sans n° de publication, BACN 522) ; explication
+      de l'écart 2,9/3,3 (crédit vigent ? art. 271 Ley 7609 autorise des modifications ; presse OviedoPress 28-10-2026 / Reacción :
+      FONAE 1,1 + Trésor 2 billones en 2026, NV) ; matrícula MEC (datos.mec.gov.py et estadistica.mec.gov.py injoignables le
+      28-12 ; URLs datos.mec.gov.py/data/matriculaciones_{inicial,educacion_escolar_basica,educacion_media}) ; Situfin déc. 2026 ;
+      série py-mef-fonae-asignacion au cache.
+- [x] GUI-43 IPS (PR #82) : réserves techniques Fondo de Jubilaciones 15 597,6 Md au 31-12-2022 (+777,8 Md, 5,2 %), patrimoine
+      net 18 529,4 Md ; opinion CGR avec salvedades (audit financier 2022, copie jina OCR, recoupée par l'arithmétique ; PDF du
+      portail IPS injoignable le 28-12, pas de Wayback). La piste « cgr-ips-auditoria non exploitée » ci-dessus est close.
+- [ ] GUI-43 reste : image de l'audit CGR 2022 ; EEFF IPS 2022+ ; étude actuarielle récente (portail 1767883535.pdf).
+- [ ] TXT-18 (28-12) : Mensaje 180/2024 introuvable en primaire (SILpy 000, BACN/Senado 522 ; expediente D-2481814). Presse
+      seulement : Última Hora 14-11-2024 (citation des fundamentos : adecuar condiciones de acceso, cálculo reflejando la historia
+      salarial), HOY 21-11-2024 (dictamen Justicia, Trabajo y Previsión Social du 21-11-2024). Senado audience publique 24-01-2025
+      (Wayback 20250616162237, sans objectifs officiels). À rejouer quand SILpy revient ; Wayback diputados, demande d'accès à
+      l'information (= envoi à un tiers → accord de l'auteur).
+- [ ] TXT-19 (28-12) : aucune loi modifiant les Libros I/III de la 125/91 avant la Ley 2421/2004 trouvée au texte ; piste Ley
+      170/1993 (Libro V, sanctions) non ouverte. Écart de date : promulgation 18-12-1991 (note du dépôt, BACN) contre sanction
+      30-12-1991 / promulgation 09-01-1992 (CEPAL/BID 1995 ; la Ley 2421 dit « del 9 de enero de 1992 », déjà signalé au chapitre IVA) → à trancher
+      sur la Gaceta. Reports : texte consolidé DNIT, art. 254 de la 125/91, Registro Oficial 1996-2003.
