@@ -1492,8 +1492,10 @@
       ~8 min après un premier essai tronqué à 57 Mo) : MDS 12-18, programa 004 Hambre Cero 1 020 633 167 513 G (actividad FONAE
       1 015 923 605 513 ; objet 848 transferencias 1 009 809 793 513, FF 30), pp. 837-838, sommes recoupées. Clé ley7408_2024
       (3 references.json). Corpus : corpus/gaceta/ley-7408-2024-gaceta-270-parte{1,2}.zip, ley-170-1993-gaceta-14.pdf.
-- [ ] GUI-44 reste : part des Gobiernos Departamentales dans la Ley 7408 (budgets des 17 gobernaciones, ailleurs dans la parte 2 ou
-      hors PGN central — localiser) pour un total FONAE 2025 voté ; explication 2,9/3,3 ; matrícula MEC ; Situfin déc. 2026.
+- [x] GUI-44 gobernaciones (PR #85) : Ley 7408 parte 2 pp. 1223-1353, activité FONAE dans 15 budgets (Central, Pdte Hayes : aucune),
+      total 1 261 739 614 011 G, chaque total vérifié sur l'image contre ses objets (docs/notes/ley7408-fonae-gobernaciones.csv) ;
+      + activité FONAE du MDS = 2 277 663 219 524 G = projet PGN 2025 (2 277 Md, IFP 2024 p. 91).
+- [ ] GUI-44 reste : explication 2,9/3,3 ; matrícula MEC ; Situfin déc. 2026.
 - [x] TXT-19 piste Ley 170/1993 ouverte (Gaceta 14 de juin 1993, p. 4, couche texte) : approuve avec modifications le Decreto-Ley 36
       du 31-03-1992 et modifie les arts. 174, 175, 189 et 225 de la 125/91 (Libro V : présomptions de défraudation, sanction,
       facultés de l'Administration, procédure) — rien des Libros I/III. Pas encore écrit au chapitre (à placer dans le registre
