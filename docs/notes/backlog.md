@@ -1499,7 +1499,7 @@
 - [x] GUI-44 gobernaciones (PR #85) : Ley 7408 parte 2 pp. 1223-1353, activité FONAE dans 15 budgets (Central, Pdte Hayes : aucune),
       total 1 261 739 614 011 G, chaque total vérifié sur l'image contre ses objets (docs/notes/ley7408-fonae-gobernaciones.csv) ;
       + activité FONAE du MDS = 2 277 663 219 524 G = projet PGN 2025 (2 277 Md, IFP 2024 p. 91).
-- [ ] GUI-44 reste : explication 2,9/3,3 ; matrícula MEC ; Situfin déc. 2026.
+- [ ] GUI-44 reste : ~~explication 2,9/3,3~~ (59e, PR #88 : périmètre cité, cause non établie) ; matrícula MEC ; Situfin déc. 2026.
 - [x] TXT-19 piste Ley 170/1993 ouverte (Gaceta 14 de juin 1993, p. 4, couche texte) : approuve avec modifications le Decreto-Ley 36
       du 31-03-1992 et modifie les arts. 174, 175, 189 et 225 de la 125/91 (Libro V : présomptions de défraudation, sanction,
       facultés de l'Administration, procédure) — rien des Libros I/III. Pas encore écrit au chapitre (à placer dans le registre
@@ -1508,3 +1508,18 @@
 - [ ] Sources (hors chantier) : ~/data/policy-guides-sources/paraguay a `sources/gaceta-textes.csv` modifié non commité
       (15 décrets de 2017 ajoutés par une session antérieure) — à commiter par branche + PR ou à écarter.
 - Noté : INF-21 (roadmap) crochet pre-commit anti-binaires dans les dépôts de sources ; sans effet ici (corpus ignoré par git).
+
+## 59e session (28-12) — PR #87, #88
+- [x] Sites 28-12 (59e) : gacetaoficial 200 ; silpy, bacn, datos.mec, portal.ips 000.
+- [x] Reports Gaceta, résultats négatifs : index en ligne de 1993 vide après le 07-07-1993 (hors une ligne mal datée) → Código del
+      Trabajo (Ley 213/1993) et Ley 496/1995 introuvables par cette voie ; liste des gacetas 2009 : n° 164 (26-08-2009, date de
+      publication de la Ley 3728) absente (ni par liste ni par `numero=164`), n° 166 du 28-08 ne liste que les Leyes 3814-3818 ;
+      n° 81-85 (28-04 → 05-05-2009) : avis seulement, pas de Decreto 1928. Indécidables en ligne ; à rouvrir par la BACN.
+- [x] TXT-19 / Ley 170/1993 au chapitre (PR #87, fusionnée) : clé ley170_1993 (3 references.json ; Diputados 25-03, Senado 19-05,
+      promulgation 07-06-1993 lue sur l'image p. 266) ; phrases ajoutées en/es aux chapitres IVA (1992-2004) et IRP.
+- [x] GUI-44 écart 2,9/3,3 (PR #88) : IFP 2026 p. 90 (PDF 111), graphique 92 : série « Almuerzo escolar** » = « total del OG 848
+      Transf. para alimentación escolar », 2026P = projection, barre ≈ 3 250 Md (lue sur l'image, non écrite) ; IFP 2025 Tabla 19
+      porte sur les PGN aprobados. Écrit comme différence possible de périmètre, cause non établie.
+- Noté : `ppg-verify-all` local échoue sur « golden » (contribute.html, titre Hambre Cero) parce que `site/_site` local est ancien ;
+  la CI (rendu frais) passe. `ppg-long` absent du PATH ici : utiliser la commande systemd-run complète.
+
