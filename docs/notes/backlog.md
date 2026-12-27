@@ -1407,7 +1407,7 @@
       (3 610,9 / 3 745,3 Md) ≠ prestations établies (non vérifié). ÉCHECS (Wayback tronqué à 1 Mo) : Notas 2020/2021
       (…/1647365442.pdf, …/1647366218.pdf) et RCA 2020/2021 (…/1647365356.pdf, …/1647366081.pdf) — à recapturer en direct
       (portail IPS injoignable ; `ppg-capture --fallback` demande curl_cffi : `socle-socio-fiscal[capture]` absent de l'env).
-      Chapitre d'accueil à choisir (retraites/_ips ?) ; « Ingresos varios » 2020 (1 678,7 Md) à expliquer par les Notas.
+      TRANCHÉ 27-12 par l'auteur (suit la reco) : chapitre d'accueil = retraites/_ips (en puis es) ; « Ingresos varios » 2020 (1 678,7 Md) à expliquer par les Notas.
 - [ ] Socle : `ppg-capture --list` sort en silence (rc 0, rien téléchargé) quand `--fallback` suit `--list` sans valeur ;
       l'extra `[capture]` (curl_cffi) n'est pas installé dans l'env du guide.
 - [x] (27-12, documentaliste + vérif.) Lot Z versé (ppg-capture) : RG SET 119/17, 120/17, 04/18 (corpus/dnit), Leyes 6628/2020 et
