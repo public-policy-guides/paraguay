@@ -1523,3 +1523,8 @@
 - Noté : `ppg-verify-all` local échoue sur « golden » (contribute.html, titre Hambre Cero) parce que `site/_site` local est ancien ;
   la CI (rendu frais) passe. `ppg-long` absent du PATH ici : utiliser la commande systemd-run complète.
 
+
+## 60e session (28-12)
+- [x] INF-28 (demande roadmap) : première phrase des descriptions documentaliste/juriste, sans préfixe (PR #89, fusionnée).
+- [ ] Sites .gov.py toujours à 000 le 28-12 (silpy, bacn, datos.mec, portal.ips, economia) alors qu'Internet répond : GUI-43, TXT-18,
+  matrícula MEC, BACN (CT 1993, Ley 3728, Decreto 1928), Situfin déc. 2026 restent en attente.
