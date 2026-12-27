@@ -86,9 +86,9 @@ En enero de 2024, el Estado cambió el organismo a cargo de la pensión. La Ley 
 en la Gaceta Oficial del 16 de enero de 2024, traspasa el programa de la *pensión alimentaria* para
 personas mayores al Ministerio de Desarrollo Social [@ley7232_2024, art. 1]; hasta entonces, lo administraba
 la Dirección de Pensiones No Contributivas del Ministerio de Economía y Finanzas. Su decreto
-reglamentario, el Decreto 1675/2024 de mayo de 2024, reglamentó ese traspaso y derogó los tres
+reglamentario, el Decreto 1675/2024 del 13 de mayo de 2024, reglamentó ese traspaso y derogó los tres
 decretos que hasta entonces reglamentaban la pensión, los Decretos 6019/2016, 3816/2020 y 6578/2022
-[@decreto1675_2024]; fue a su vez derogado en diciembre de 2024 por el decreto que reglamenta la
+[@decreto1675_2024, art. 27]; fue a su vez derogado en diciembre de 2024 por el decreto que reglamenta la
 pensión universal [@decreto3139_2024, art. 16]. El traspaso cambia el
 organismo a cargo del programa, no, en la medida en que lo establecen los textos aquí identificados,
 sus reglas.

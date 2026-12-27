@@ -318,6 +318,10 @@
       solidario 1 % / tope 20 SM », Decreto 4122/2025 SML au 1-7-2025 vs Decreto 6225/2026, Ley 6150/2022) ; versions
       02-02 et 25-02 non lues ; diff des tableaux (IPS, barèmes, Tekoporã) non fait. Ajouter au brouillon de réponse à
       Ernesto la liste des erreurs restantes dans la version 27-03.
+      58e (index Gaceta, 28-12) : Ley 6800 = 2021 (Consejo municipal de prevención de adicciones, Gaceta 181) → la « Ley 6800/2024
+      aporte solidario » du rapport ne correspond à aucune loi indexée ; Ley 6150 = 2018 (modification du PGN 2018, MSPBS) ;
+      Decreto 4589/2025, 3107/2019, 3109/2019 absents de l'index ; Decreto 4122/2025 (SML, Gaceta 144) et 6225/2026 (Gaceta 156)
+      existent et sont au chapitre SML. À verser au brouillon de réponse à Ernesto (envoi = décision de l'auteur).
 - [ ] Microdonnées (resserré 26-12) : tableur EPHC trimestriel et EIGCV 2011-12 sous `~/data/paraguay` (46e, `raw_data.ini` repointé). Manquent
       pour la pauvreté officielle : REG02 entiers et INGREFAM 2023-2025 (REG01 2023-2025 et INGREFAM 2022 trouvés sur Wayback, versement = décision 11)
       et fichier Agregado de l'EIGCV.
@@ -1265,8 +1269,8 @@
       réglemente la Ley 7232 et abroge 6019/2016, 3816/2020, 6578/2022) ; salaire_minimum 1993 (arts. 255-256 d'origine).
       Clés nouvelles ×3 fichiers : ley213_1993, ley3728_2009, decreto1928_2009, decreto1675_2024 ; decreto3667_2020 et
       ley7232_2024 (notes) mises à jour. Titre « Before 2016 » du SML retitré (« the rule of the 1993 Labour Code »). Prose en + es.
-- [ ] Reports : n° de Gaceta du Decreto 1928/2009 et de la Ley 3728/2009 (index 2009 incomplet) ; Decreto 1675/2024 :
-      article de dérogation et jour de signature à relire sur l'image (pp. 13-14) ; CT 1993 : Gaceta d'octobre 1993 et
+- [ ] Reports : n° de Gaceta du Decreto 1928/2009 et de la Ley 3728/2009 (index 2009 incomplet) ; ~~Decreto 1675/2024 : dérogation et signature~~ (58e, PR #86 :
+      art. 27 p. 22 ; « Asunción, 13 de mayo de 2024 » p. 5 sur l'image) ; Ley 496/1995 absente de l'index Gaceta en ligne (28-12) ; CT 1993 : Gaceta d'octobre 1993 et
       Ley 496/1995 (modification éventuelle des arts. 255-256) ; Decretos 3107/2019 et 3181/2019 non rouverts ; n° du
       Decreto 3667 illisible sur le scan (identifié par intitulé et sommaire).
 - [x] (versé 26-12, accord de l'auteur, ppg-capture → policy-guides-sources/paraguay/corpus/{gaceta,mef,bacn,csj,siteal,baselegal}, provenance.csv) Corpus (accord ~/data, s'ajoute à la question du lot R) : Gaceta n° 109 du 10-06-2020 (getDocumento/63077) ; n° 92 du
