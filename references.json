@@ -1448,6 +1448,26 @@
   "note": "Texto OCR publicado por el MEF (95 p.); promulgación el 31-12-2025 según el MEF. Arts. 175 (verificación mensual de requisitos, DGPNC-MEF y MDS) y 271 (modificaciones presupuestarias, arts. 3 y 9 de la Ley 7322/2024). Gaceta Oficial no identificada."
  },
  {
+  "id": "ley7408_2024",
+  "type": "legislation",
+  "title": "Ley N° 7408 que aprueba el Presupuesto General de la Nación para el Ejercicio Fiscal 2025",
+  "authority": "Congreso Nacional",
+  "number": "7408",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     30
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/90202",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "note": "Gaceta Oficial n° 270 del 31-12-2024, parte 1 (89 p., escaneada; OCR spa, 58e sesión ; copia corpus/gaceta/ley-7408-2024-gaceta-270-parte1.zip). Promulgada el 30-12-2024. Art. 22 (créditos de alimentación escolar de Hambre Cero no disminuibles por modificaciones presupuestarias), art. 173 (contrataciones, grupo 800 en lo que respecta a la alimentación escolar), art. 198 b) (royalties y compensaciones distribuidos según el art. 2 de la Ley 7264/2024), art. 268 (programación de los gastos del FONAE en excepción al art. 23 de la Ley 1535/1999). El articulado no fija el monto asignado al FONAE; los anexos (parte 2) no se leyeron."
+ },
+ {
   "id": "abc_pension_sml_2026_07_23",
   "type": "article-newspaper",
   "title": "¿Desde cuándo rige el reajuste del salario mínimo para la pensión de adultos mayores? Esto dice el MDS",
