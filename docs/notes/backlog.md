@@ -1446,3 +1446,12 @@
 - [x] Glossaire `vct` : cuadro 1 de la Res. CONAE 053 relu sur l image (anexo p. 7), statut valide.
 - [ ] RÈGLE (deploy, 27-12) : à toute publication d openfisca-paraguay, prévenir deploy par intercom AVEC réveil, en plus de roadmap.
 - [ ] Piste : corpus/ips/cgr-ips-auditoria-financiera-2022.jina.md (audit financier CGR de l'IPS 2022) non exploité.
+- [x] Lot AB (27-12, 56e) : Decreto 6910/2017 (Gaceta du 23-03-2017, pp. 42-44, zip getDocumento 42264) et Decreto 359/2018
+      (Gaceta 192 du 09-10-2018, pp. 13-45) versés et lus (OCR). 6910 art. 1 : modifications du 6560 en vigueur au 1-01-2017
+      sauf art. 33 ; rien sur les retenues. 359 : reprend le règlement IRP entier (art. 36 rangos 120 → 36 SML, art. 37, art. 41
+      taux), art. 44 habilite seulement la SET à fixer des retenues, art. 45 non-résidents ; art. 56 ABROGE les Decretos
+      9371/2012, 6560/2016 et 6910/2017 à sa publication. Retenues du 6560 : RG 119/17 annulée par RG 120/17, régime abrogé le
+      09-10-2018 → aucun démarrage établi ; seule une RG entre 08-2017 et 10-2018 pourrait l'infirmer (non cherchée). Écrit :
+      dispositif irp (étape 2012-2019, en/es), clés decreto6910_2017, decreto359_2018.
+- [x] Ley 4758/2012 relue sur la Gaceta 184 (OCR p. 2) : art. 3 28/30/25/7/10 %, art. 4 ≥ 50 % infrastructure, conforme à la BACN.
+- [x] Pièces INE de l'index CDX (Pobreza_dpto, gini_dpto) : aucun chapitre ne les demande (Gini dpto écarté en 34e) ; classé.
