@@ -4426,5 +4426,149 @@
   "language": "es",
   "URL": "https://www.mef.gov.py/sites/default/files/2025-07/Tekopora%202015.pdf",
   "note": "p. 6: focalización por el Índice de Priorización Geográfica (IPG) y el Índice de Calidad de Vida (ficha-hogar; ICV < 25 extremadamente pobres, 25-40 moderadamente pobres). Copia: corpus/mef/tekopora-evaluacion-2015-mef.pdf."
+ },
+ {
+  "id": "ips_eeff_balance_2020",
+  "type": "report",
+  "title": "Balance consolidado del 01/01/2020 al 31/12/2020",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     2,
+     10
+    ]
+   ]
+  },
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1647365255.pdf",
+  "language": "es",
+  "note": "Copie Wayback (web.archive.org/web/2026id_) versée par ppg-capture le 27-12-2026, corpus/ips-eeff du dépôt de sources (provenance.csv, SHA256). Comptabilité publique (Decreto 19.771/2012), niveau entité, IPS entier."
+ },
+ {
+  "id": "ips_eeff_resultados_2020",
+  "type": "report",
+  "title": "Estado de resultados del 01/01/2020 al 31/12/2020",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     2,
+     10
+    ]
+   ]
+  },
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1647365297.pdf",
+  "language": "es",
+  "note": "Copie Wayback (web.archive.org/web/2026id_) versée par ppg-capture le 27-12-2026, corpus/ips-eeff du dépôt de sources (provenance.csv, SHA256). Comptabilité publique (Decreto 19.771/2012), niveau entité, IPS entier."
+ },
+ {
+  "id": "ips_eeff_balance_2021",
+  "type": "report",
+  "title": "Balance consolidado del 01/01/2021 al 31/12/2021",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     2,
+     5
+    ]
+   ]
+  },
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1647365965.pdf",
+  "language": "es",
+  "note": "Copie Wayback (web.archive.org/web/2026id_) versée par ppg-capture le 27-12-2026, corpus/ips-eeff du dépôt de sources (provenance.csv, SHA256). Comptabilité publique (Decreto 19.771/2012), niveau entité, IPS entier."
+ },
+ {
+  "id": "ips_eeff_resultados_2021",
+  "type": "report",
+  "title": "Estado de resultados del 01/01/2021 al 31/12/2021",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     2,
+     5
+    ]
+   ]
+  },
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1647366052.pdf",
+  "language": "es",
+  "note": "Copie Wayback (web.archive.org/web/2026id_) versée par ppg-capture le 27-12-2026, corpus/ips-eeff du dépôt de sources (provenance.csv, SHA256). Comptabilité publique (Decreto 19.771/2012), niveau entité, IPS entier."
+ },
+ {
+  "id": "ips_dictamen_2020",
+  "type": "report",
+  "title": "Dictamen de Auditoría Interna N° 01/2021 sobre los estados financieros del Instituto de Previsión Social correspondiente al segundo semestre del ejercicio fiscal 2020",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     2,
+     22
+    ]
+   ]
+  },
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1647365396.pdf",
+  "language": "es",
+  "note": "Copie Wayback (web.archive.org/web/2026id_) versée par ppg-capture le 27-12-2026, corpus/ips-eeff du dépôt de sources (provenance.csv, SHA256). Comptabilité publique (Decreto 19.771/2012), niveau entité, IPS entier."
+ },
+ {
+  "id": "ips_dictamen_2021",
+  "type": "report",
+  "title": "Dictamen de Auditoría Interna N° 01/2022 sobre los estados financieros del Instituto de Previsión Social correspondiente al segundo semestre del ejercicio fiscal 2021",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     3,
+     1
+    ]
+   ]
+  },
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1647365995.pdf",
+  "language": "es",
+  "note": "Copie Wayback (web.archive.org/web/2026id_) versée par ppg-capture le 27-12-2026, corpus/ips-eeff du dépôt de sources (provenance.csv, SHA256). Comptabilité publique (Decreto 19.771/2012), niveau entité, IPS entier. Date imprimée « 21 de Febrero de 2021 » (coquille) ; signature numérique du 01-03-2022."
  }
 ]
