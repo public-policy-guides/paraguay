@@ -318,6 +318,10 @@
       solidario 1 % / tope 20 SM », Decreto 4122/2025 SML au 1-7-2025 vs Decreto 6225/2026, Ley 6150/2022) ; versions
       02-02 et 25-02 non lues ; diff des tableaux (IPS, barèmes, Tekoporã) non fait. Ajouter au brouillon de réponse à
       Ernesto la liste des erreurs restantes dans la version 27-03.
+      58e (index Gaceta, 28-12) : Ley 6800 = 2021 (Consejo municipal de prevención de adicciones, Gaceta 181) → la « Ley 6800/2024
+      aporte solidario » du rapport ne correspond à aucune loi indexée ; Ley 6150 = 2018 (modification du PGN 2018, MSPBS) ;
+      Decreto 4589/2025, 3107/2019, 3109/2019 absents de l'index ; Decreto 4122/2025 (SML, Gaceta 144) et 6225/2026 (Gaceta 156)
+      existent et sont au chapitre SML. À verser au brouillon de réponse à Ernesto (envoi = décision de l'auteur).
 - [ ] Microdonnées (resserré 26-12) : tableur EPHC trimestriel et EIGCV 2011-12 sous `~/data/paraguay` (46e, `raw_data.ini` repointé). Manquent
       pour la pauvreté officielle : REG02 entiers et INGREFAM 2023-2025 (REG01 2023-2025 et INGREFAM 2022 trouvés sur Wayback, versement = décision 11)
       et fichier Agregado de l'EIGCV.
