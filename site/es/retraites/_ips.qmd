@@ -431,13 +431,21 @@ millones de superávit y 399,8 miles de millones de contribución del Estado, el
 contribuciones; en 2020 se desafectaron de ella los 1.007,3 miles de millones transferidos por el
 Estado para la emergencia del COVID-19 [@ips_eeff_notas_2021, nota 19]. Estas reservas son una
 partida contable, no una valuación de las jubilaciones prometidas. El IPS debe hacer estudios
-actuariales cada tres años; las notas citan un informe, «Estudios y Proyecciones Actuariales del
-Régimen de Jubilaciones y Pensiones del Instituto de Previsión Social 2021 - 2100», aprobado por el
-Consejo de Administración del IPS en noviembre de 2021 [@ips_eeff_notas_2021, nota 25], que no se lee
-aquí. Los estados fueron examinados por la auditoría interna del IPS, solo sobre ciertos subgrupos de
+actuariales cada tres años; el último identificado aquí, aprobado por el Consejo de Administración
+en noviembre de 2021, proyecta el fondo de jubilaciones de 2021 a 2100 [@ips_eeff_notas_2021, nota 25;
+@ips_estudio_actuarial_2021]. En 2020 el aporte obrero-patronal al fondo, 2.851 miles de
+millones de PYG, quedó por debajo de las jubilaciones y pensiones pagadas, 3.012 miles de millones: un déficit
+corriente que el estudio atribuye a la pandemia y espera ver revertido [@ips_estudio_actuarial_2021,
+p. 77]. Con las reglas vigentes —un décimo tercer haber jubilatorio cada año, un piso del haber mínimo
+en el 75 % del salario mínimo— y sin contar el aporte del Estado, ingresos y egresos corrientes se
+igualarían en 2038, en el 1,37 % del PIB; el Fondo de Reserva cubriría luego los déficits hasta 2048 si
+no rindiera nada, hasta 2053 con una rentabilidad real nula y hasta 2058 con una rentabilidad real del
+2 % [@ips_estudio_actuarial_2021, pp. 10, 102-104]. A 70 años, el balance actuarial arroja un déficit de
+8.006 millones de US$ [@ips_estudio_actuarial_2021, p. 106]. Frente a la valuación anterior, todos esos
+años se adelantan de 2 a 13 años [@ips_estudio_actuarial_2021, p. 122]. Los estados fueron examinados por la auditoría interna del IPS, solo sobre ciertos subgrupos de
 cuentas, y su opinión tiene salvedades en ambos años [@ips_dictamen_2020, § 5; @ips_dictamen_2021, § 5].
 
-<!-- Lot P (recherches-lot-p.md, § 2) : dépense de l'Actividad 3 (série ips_anuario.gasto_jubilados, figure au chapitre cotisations IPS). États financiers 2020-2021 et Notas intégrés (56e session, corpus/ips-eeff, chiffres vérifiés sur l'image). TODO (documentaliste) étude actuarielle 2021-2100 (RCA 097-006/21) ; états financiers postérieurs à 2021 ; contenu de « Ingresos varios » 2020 ; Fondo de Reserva p. 139 de l'Anuario 2025 (concept distinct des réserves techniques) ; concordance 112 637 bénéfices (IPS) / 90 280 pensions (MTESS) -->
+<!-- Lot P (recherches-lot-p.md, § 2) : dépense de l'Actividad 3 (série ips_anuario.gasto_jubilados, figure au chapitre cotisations IPS). États financiers 2020-2021 et Notas intégrés (56e session, corpus/ips-eeff, chiffres vérifiés sur l'image). Étude actuarielle 2021-2100 lue (27-12, pp. 10, 77, 102-106, 122). TODO (documentaliste) étude actuarielle plus récente (portail IPS 1767883535.pdf, 2026 ?) ; états financiers postérieurs à 2021 ; contenu de « Ingresos varios » 2020 ; Fondo de Reserva p. 139 de l'Anuario 2025 (concept distinct des réserves techniques) ; concordance 112 637 bénéfices (IPS) / 90 280 pensions (MTESS) -->
 
 ## Base legislativa {.unnumbered}
 

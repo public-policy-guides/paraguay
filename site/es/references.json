@@ -4701,5 +4701,27 @@
   "issue": "192",
   "page": "13-45",
   "note": "Asunción, 5-10-2018 ; Gaceta N° 192 del 09-10-2018, pp. 13-45 (escaneado, OCR lote AB, 27-12-2026 ; copia corpus/gaceta/decreto-359-2018-gaceta-a.pdf). Arts. 36 (rangos no incididos 120 → 36 SML 2012-2019), 37, 41 (tasas 10 %/8 %), 44-45 (retenciones), 56 (abroga Decretos 9371/2012, 6560/2016, 6910/2017 desde su publicación)."
+ },
+ {
+  "id": "ips_estudio_actuarial_2021",
+  "type": "report",
+  "title": "Estudios y proyecciones actuariales del régimen de Jubilaciones y Pensiones 2021-2100",
+  "author": [
+   {
+    "literal": "Instituto de Previsión Social, Asesoría Actuarial"
+   }
+  ],
+  "publisher": "Instituto de Previsión Social",
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1644341208.pdf",
+  "language": "es",
+  "note": "Aprobado por RCA N° 097-006/21 del 18-11-2021 (Notas a los EEFF 2021, nota 25). Copia Wayback del 17-07-2022 (164 p.), versée par ppg-capture --from-local le 27-12-2026, corpus/ips/ips-estudio-actuarial-2021-2100.pdf. Pages = pages du PDF (égales aux numéros imprimés)."
  }
 ]
