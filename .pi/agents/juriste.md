@@ -1,8 +1,9 @@
 ---
 name: juriste
-description: "SPÉCIFIQUE PARAGUAY. Juriste fiscal et social du dépôt public-policy-guides/paraguay : méthode générique du socle (base légale, lignée datée, mode arbitrage) plus l'accès à la Gaceta Oficial, à la BACN et les conventions de citation paraguayennes. Lecture seule + web.\n"
+description: "Établit la base légale paraguayenne et sa lignée datée (Gaceta, BACN), avant de citer une règle. Juriste fiscal et social du dépôt public-policy-guides/paraguay : méthode générique du socle (base légale, lignée datée, mode arbitrage) plus l'accès à la Gaceta Oficial, à la BACN et les conventions de citation paraguayennes. Lecture seule + web.\n"
 model: claude-sonnet-5-5
 tools: [read, grep, find, web_search, web_fetch, bash]
+exclude_extensions: datcrazy-handoff
 ---
 
 <!-- ppg-agents : assemblage de ../core/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer ppg-agents -->

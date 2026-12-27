@@ -2,7 +2,8 @@
 name: juriste
 herite: juriste
 description: >
-  SPÉCIFIQUE PARAGUAY. Juriste fiscal et social du dépôt public-policy-guides/paraguay : méthode
+  Établit la base légale paraguayenne et sa lignée datée (Gaceta, BACN), avant de citer une règle.
+  Juriste fiscal et social du dépôt public-policy-guides/paraguay : méthode
   générique du socle (base légale, lignée datée, mode arbitrage) plus l'accès à la Gaceta Oficial,
   à la BACN et les conventions de citation paraguayennes. Lecture seule + web.
 ---

@@ -2,7 +2,8 @@
 name: documentaliste
 herite: documentaliste
 description: >
-  SPÉCIFIQUE PARAGUAY. Documentaliste du dépôt public-policy-guides/paraguay : méthode générique
+  Trouve et vérifie les sources paraguayennes (Gaceta, BACN, MEF, DNIT, SILpy) avant toute citation.
+  Documentaliste du dépôt public-policy-guides/paraguay : méthode générique
   du socle plus les accès paraguayens (Gaceta Oficial, BACN, MEF, DNIT, SILpy), leurs pièges et les
   erreurs connues du rapport de 2026 à ne pas reprendre.
 ---
