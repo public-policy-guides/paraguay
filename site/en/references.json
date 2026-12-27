@@ -4723,5 +4723,49 @@
   "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1644341208.pdf",
   "language": "es",
   "note": "Aprobado por RCA N° 097-006/21 del 18-11-2021 (Notas a los EEFF 2021, nota 25). Copia Wayback del 17-07-2022 (164 p.), versée par ppg-capture --from-local le 27-12-2026, corpus/ips/ips-estudio-actuarial-2021-2100.pdf. Pages = pages du PDF (égales aux numéros imprimés)."
+ },
+ {
+  "id": "mef_if_2024_t2",
+  "type": "report",
+  "title": "Informe de Control Financiero y Evaluación Presupuestaria, cierre 2024, Tomo II",
+  "author": [
+   {
+    "literal": "Ministerio de Economía y Finanzas, Dirección General de Presupuesto"
+   }
+  ],
+  "publisher": "Ministerio de Economía y Finanzas",
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://www.mef.gov.py/sites/default/files/2025-06/Informe%20de%20Control%20Financiero%20y%20Evaluaci%C3%B3n%20Presupuestaria_cierre%202024_TOMO%20II.pdf",
+  "language": "es",
+  "note": "Versé par ppg-capture le 27-12-2026 (corpus/mef/informe-financiero-2024-tomo-ii.pdf). Pages = numéros imprimés « Página | n »."
+ },
+ {
+  "id": "mef_if_2025_t2",
+  "type": "report",
+  "title": "Informe Financiero 2025, Tomo II (control financiero y evaluación presupuestaria, cierre 2025)",
+  "author": [
+   {
+    "literal": "Ministerio de Economía y Finanzas, Dirección General de Presupuesto"
+   }
+  ],
+  "publisher": "Ministerio de Economía y Finanzas",
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://www.mef.gov.py/sites/default/files/2026-06/TOMO%20II.pdf",
+  "language": "es",
+  "note": "Versé par ppg-capture le 27-12-2026 (corpus/mef/informe-financiero-2025-tomo-ii.pdf, 131 p.). Pages = numéros imprimés « Página | n »."
  }
 ]
