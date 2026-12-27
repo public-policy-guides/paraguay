@@ -1482,3 +1482,23 @@
       170/1993 (Libro V, sanctions) non ouverte. Écart de date : promulgation 18-12-1991 (note du dépôt, BACN) contre sanction
       30-12-1991 / promulgation 09-01-1992 (CEPAL/BID 1995 ; la Ley 2421 dit « del 9 de enero de 1992 », déjà signalé au chapitre IVA) → à trancher
       sur la Gaceta. Reports : texte consolidé DNIT, art. 254 de la 125/91, Registro Oficial 1996-2003.
+
+## 58e session (28-12) — PR #84
+- [x] Sites retestés le 28-12 : gacetaoficial 200 ; silpy 000, bacn 522, datos.mec 000, portal.ips 000 (inchangés).
+- [x] GUI-44 Ley 7408/2024 (PR #84) : Gaceta 270 du 31-12-2024, promulgation 30-12-2024 ; parte 1 (articulado, 89 p. scannées, OCR) :
+      art. 22 (crédits d'alimentation scolaire Hambre Cero non diminuables par modifications budgétaires), art. 173 (contrataciones,
+      groupe 800 alimentación escolar), art. 198 b (royalties selon art. 2 Ley 7264), art. 268 (dépenses FONAE en exception à
+      l'art. 23 Ley 1535) ; aucun montant FONAE dans l'articulado. Parte 2 (anexos, 2 032 p., 108 Mo, téléchargement complet en
+      ~8 min après un premier essai tronqué à 57 Mo) : MDS 12-18, programa 004 Hambre Cero 1 020 633 167 513 G (actividad FONAE
+      1 015 923 605 513 ; objet 848 transferencias 1 009 809 793 513, FF 30), pp. 837-838, sommes recoupées. Clé ley7408_2024
+      (3 references.json). Corpus : corpus/gaceta/ley-7408-2024-gaceta-270-parte{1,2}.zip, ley-170-1993-gaceta-14.pdf.
+- [ ] GUI-44 reste : part des Gobiernos Departamentales dans la Ley 7408 (budgets des 17 gobernaciones, ailleurs dans la parte 2 ou
+      hors PGN central — localiser) pour un total FONAE 2025 voté ; explication 2,9/3,3 ; matrícula MEC ; Situfin déc. 2026.
+- [x] TXT-19 piste Ley 170/1993 ouverte (Gaceta 14 de juin 1993, p. 4, couche texte) : approuve avec modifications le Decreto-Ley 36
+      du 31-03-1992 et modifie les arts. 174, 175, 189 et 225 de la 125/91 (Libro V : présomptions de défraudation, sanction,
+      facultés de l'Administration, procédure) — rien des Libros I/III. Pas encore écrit au chapitre (à placer dans le registre
+      des réformes de la 125/91 si le chapitre en tient un). Date de la 125/91 : non indexée par la Gaceta en ligne (« ley 125 »
+      ne renvoie qu'une Ley 125 de 1993, pensions graciables) → reste indécidable par cette voie.
+- [ ] Sources (hors chantier) : ~/data/policy-guides-sources/paraguay a `sources/gaceta-textes.csv` modifié non commité
+      (15 décrets de 2017 ajoutés par une session antérieure) — à commiter par branche + PR ou à écarter.
+- Noté : INF-21 (roadmap) crochet pre-commit anti-binaires dans les dépôts de sources ; sans effet ici (corpus ignoré par git).
