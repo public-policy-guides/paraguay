@@ -4404,7 +4404,7 @@
   "URL": "https://www.bacn.gov.py/leyes-paraguayas/3151/crea-el-fondo-nacional-de-inversion-publica-y-desarrollo-fonacide-y-el-fondo-para-la-excelencia-de-la-educacion-y-la-investigacion",
   "container-title": "Gaceta Oficial de la República del Paraguay",
   "issue": "184",
-  "note": "Promulgación 21-09-2012, publicación 25-09-2012 (Gaceta N° 184, detalle_publicacion/5319). Texto de origen leído en la BACN (copia Wayback 20240331, corpus/bacn/ley-4758-2012-bacn.html): art. 3 (28/30/25/7/10 %), art. 4 (50 % infraestructura educativa, 30 % almuerzo escolar). Arts. 3, 5, 6 modificados por la Ley 6628/2020; arts. 1-8 derogados por la Ley 7264/2024, art. 14."
+  "note": "Promulgación 21-09-2012, publicación 25-09-2012 (Gaceta N° 184, detalle_publicacion/5319). Texto de origen leído en la BACN (copia Wayback 20240331, corpus/bacn/ley-4758-2012-bacn.html): art. 3 (28/30/25/7/10 %), art. 4 (50 % infraestructura educativa, 30 % almuerzo escolar). Arts. 3, 5, 6 modificados por la Ley 6628/2020; arts. 1-8 derogados por la Ley 7264/2024, art. 14. Gaceta N° 184 versée (corpus/gaceta/ley-4758-2012-gaceta-a.bin, lot AA). Rédaction de l'art. 3 issue de la Ley 6628/2020 lue (Gaceta 216, art. 2 : 25/26/25/10/7/7 %) ; art. 4 non modifié par la 6628 (Ley 6628 leída)."
  },
  {
   "id": "mef_tekopora_evaluacion_2015",
@@ -4570,5 +4570,49 @@
   "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1647365995.pdf",
   "language": "es",
   "note": "Copie Wayback (web.archive.org/web/2026id_) versée par ppg-capture le 27-12-2026, corpus/ips-eeff du dépôt de sources (provenance.csv, SHA256). Comptabilité publique (Decreto 19.771/2012), niveau entité, IPS entier. Date imprimée « 21 de Febrero de 2021 » (coquille) ; signature numérique du 01-03-2022."
+ },
+ {
+  "id": "ley5210_2014",
+  "type": "legislation",
+  "title": "Ley N° 5210 de alimentación escolar y control sanitario",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "5210",
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     6,
+     20
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/21061",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "119",
+  "page": "2-5",
+  "note": "Promulgación 20-06-2014 (lue sur l'image, p. 5), publicación 25-06-2014 (Gaceta N° 119, detalle_publicacion/21061, doc 21066). Gaceta scannée, OCR lot AA (27-12-2026) ; copie corpus/gaceta/ley-5210-2014-gaceta-119-a.bin du dépôt de sources."
+ },
+ {
+  "id": "ley6628_2020",
+  "type": "legislation",
+  "title": "Ley N° 6628 que establece la gratuidad de los cursos de admisión y de grado en todas las universidades públicas del país, en el Instituto Superior de Bellas Artes, Instituto Nacional de Educación Superior, en institutos de formación docente, dependientes del Ministerio de Educación y Ciencias y en el Instituto Nacional de Salud y modifica los artículos 3°, 5° y 6° de la Ley N° 4758/2012",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "6628",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     19
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/detalle_publicacion/65968",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "216",
+  "page": "19-21",
+  "note": "Promulgación 19-10-2020, publicación 04-11-2020 (Gaceta N° 216, detalle_publicacion/65968, doc 65970). Gaceta scannée, OCR lot AA (27-12-2026) ; copie corpus/gaceta/ley-6628-2020-gaceta-a.bin du dépôt de sources."
  }
 ]
