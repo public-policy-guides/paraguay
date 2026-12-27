@@ -1373,7 +1373,7 @@
       arts. 1-8 ») ; Decretos 2366/2014, 1820/2019, Ley 5404/2015 ; Decreto 1584 art. 22 à relire à l'image (cité d'après
       l'OCR du lot X) ; Res. CONAE 053 pp. 5-6 ; Res. CONAE 054/2024 ; prix adjugés ; couverture de la media 2025-2026 ;
       contexte de la Ley 7264 ; composition des 335 M rations (projet 2027) ; dotation/exécution FONAE 2024-2025.
-- [ ] Données : `py-mef-fonae-asignacion` (2026 loi, 2027 projet) + dépense totale de l'État, puis parts de la dépense et du
+- [~] (56e, GUI-44 : exécution 2024-2025, parts dépense et PIB écrites en prose, PR) Données : `py-mef-fonae-asignacion` (2026 loi, 2027 projet) + dépense totale de l'État, puis parts de la dépense et du
       PIB (`py.bcp_cna_b1g`) ; matrícula MEC par niveau (population de référence de la couverture).
 - [x] Terminologue : entrées conae, precio-tope, racion, vct (provisoires) + ancres en/es ; titre FONAE dédoublé (PR #71,
       27-12). Reste : relire la source primaire du VCT (Res. CONAE 053 cuadro 1, scannée, pas d'OCR) avant `valide`.
