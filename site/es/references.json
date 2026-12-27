@@ -4767,5 +4767,27 @@
   "URL": "https://www.mef.gov.py/sites/default/files/2026-06/TOMO%20II.pdf",
   "language": "es",
   "note": "Versé par ppg-capture le 27-12-2026 (corpus/mef/informe-financiero-2025-tomo-ii.pdf, 131 p.). Pages = numéros imprimés « Página | n »."
+ },
+ {
+  "id": "mef_situfin_2026_11",
+  "type": "report",
+  "title": "Informe de la Situación Financiera de la Administración Central. Noviembre 2026 – Datos preliminares",
+  "author": [
+   {
+    "literal": "Ministerio de Economía y Finanzas, Dirección General de Política Macro-Fiscal"
+   }
+  ],
+  "publisher": "Ministerio de Economía y Finanzas",
+  "publisher-place": "Asunción",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://www.mef.gov.py/es/situfin",
+  "language": "es",
+  "note": "Copie du corpus (corpus/mef/situfin-2026-11.pdf, SHA256 6775e664…). Présentation en diapositives ; page = numéro de diapositive du PDF. Chiffres lus sur l'image."
  }
 ]
