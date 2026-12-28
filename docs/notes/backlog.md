@@ -1677,5 +1677,5 @@
       detalle_publicacion/50132), gazette_issue 2017.
 - [ ] Reports TXT-10 : ancien chemin official-gazettes/paraguay à supprimer (accord de l'auteur, après sauvegarde) ;
       entrée MANIFEST.yml propre au sous-dossier (proposée par ppg-move, accord) ; numéro de Gaceta (`journal`) vide dans les
-      notices (gaceta_numero absent de gaceta-textes.csv ?) ; couverture 2017-2019 seulement (Ley 7446/2024 absente).
+      notices (colonne gaceta_numero vide dans gaceta-textes.csv pour ces notices : à remplir depuis les pages detalle) ; couverture 2017-2019 seulement (Ley 7446/2024 absente).
 
