@@ -1612,8 +1612,8 @@
 - [x] Lot MOD-14-C FAIT (28-12, openfisca-paraguay#25, 0.8.2) : 8 vérifiés, 3 texte manquant ; détail plus bas. Énoncé initial : : `tekopora.maximos.*` (5), `tope_familia`,
   `umbral_pobreza_extrema` (INE, à recouper), `idu.tasa_residentes` (Ley 6380 art. 43), `irp.alquileres_renta_neta_presunta`
   (art. 59), Hambre Cero `valor_diario` et `dias_clase_anuales` : lire l'article cité, ajouter au guide ou noter la lecture.
-- [ ] Lot MOD-14-D : IVA 2020-01-01 (Decreto 3107/2019 art. 4, date d'effet non vérifiée, noté dans la documentation du paramètre).
-- [ ] Lot MOD-14-E (parties 2-3 de l'issue #2) : formules (`ingresos`, `impuestos`, `beneficios`) et cas types A/B/C ; non commencé.
+- [x] Lot MOD-14-D FAIT (28-12, openfisca-paraguay#26) : IVA 2020-01-01 (Decreto 3107/2019 art. 4, date d'effet non vérifiée, noté dans la documentation du paramètre).
+- [ ] Lot MOD-14-E (parties 2-3 de l'issue #2 ; cas types FAITS 28-12, #26, formules restent) : formules (`ingresos`, `impuestos`, `beneficios`) et cas types A/B/C ; non commencé.
 - [x] (28-12, roadmap) ppg-core monté sur core#361 (7b914f6), `ppg-agents --configure` relancé (documentaliste, juriste, opencode.json).
 - [x] MOD-14-C (roadmap, 28-12) : 11 paramètres non vérifiés par le guide, relus sur le corpus du dépôt de sources.
   Vérifiés (8) : Tekoporã `maximos.*` ×5 (Res. MDS 433/2024, Anexo I § 1.1.4, PDF scanné p. 5, OCR : enfants 4, enceinte 1,
@@ -1626,3 +1626,10 @@
   texte plus précis (Decreto 7743/2011 ?), ne pas changer sans lecture.
 - [ ] Report MOD-14 : les 8 vérifiés hors guide n'ont pas de paramètre du guide (raccord 16/27 inchangé) ; les ajouter au
   guide (Tekoporã maximos, IDU, IRP alquileres) si un volume les traite.
+- [x] MOD-14-D (28-12, openfisca-paraguay#26, 0.8.3) : Decreto 3107/2019 art. 4 « entrará en vigencia a partir del 1 de
+  enero de 2020 » (seule la perception sur services numériques décalée, puis reportée en 2021 par le Decreto 3667/2020) :
+  date du modèle confirmée, documentation mise à jour. Texte lu sur relais impuestospy ; n° de Gaceta non identifié (lot B).
+- [x] MOD-14-E cas types (28-12, #26) : `tests/cas_types/test_cas_types_guia.yaml`, 5 cas (SMIG mois 2025 et année 2026,
+  indépendant 200 M → IRP 16 M, Tekoporã 5 enfants plafonné à 4, Tekoporã handicap sévère 400 000), valeurs sourcées.
+- [ ] Report MOD-14-E : pas de cas IVA, `iva_consumo_estimado` est une entrée sans formule (modéliser l'IVA sur la
+  consommation demande des données de dépenses : choix de fond, non engagé). Formules (partie 2 de l'issue) : non revues.
