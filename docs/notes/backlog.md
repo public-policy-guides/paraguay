@@ -1528,3 +1528,9 @@
 - [x] INF-28 (demande roadmap) : première phrase des descriptions documentaliste/juriste, sans préfixe (PR #89, fusionnée).
 - [ ] Sites .gov.py toujours à 000 le 28-12 (silpy, bacn, datos.mec, portal.ips, economia) alors qu'Internet répond : GUI-43, TXT-18,
   matrícula MEC, BACN (CT 1993, Ley 3728, Decreto 1928), Situfin déc. 2026 restent en attente.
+- [x] SOC-15 (28-12, PR #92) : `data/arbre-modele.yml` capturé (openfisca-paraguay main 71b9267, 0.7.0) ; raccord 9/26 feuilles,
+  ppg-contribute 9 comparés, 0 écart.
+- [ ] Suite SOC-15 : poser les `chemin` manquants (tekopora 4 paramètres → tekopora.montos.* ; hambre-cero valor_diario,
+  dias_clase_anuales ; pension_universal monto_fraccion_salario_minimo ; ips-aportes tasa_empleador_general), puis
+  `ppg-contribute --tree` (écarts de valeur probables : montants Tekoporã, 18 000 G de Hambre Cero). IDU et alquileres
+  presunta : pas de dispositif. Recapturer l'arbre à chaque version du modèle (venv 3.11 jetable, archive origin/main).
