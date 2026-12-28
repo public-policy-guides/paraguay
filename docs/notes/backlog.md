@@ -1550,9 +1550,18 @@
   (IPS 802 k), IRP simulé 1 767 Md G (DNIT 555 : ×3, non corrigé).
 - [ ] Lab : public-policy-labs/paraguay#5 (worktree ~/projets/public-policy-labs/paraguay-wt-enquete, branche
   enquete-ephc) — scénario d'enquête 2025-T3, paramètres IPS 0.8.0, avertissements, 8 tests ; PAS de CI sur le dépôt ;
-  NE PAS fusionner/déployer avant Q246 (accès public, reco a). Reports : override openfisca-paraguay>=0.8 (le paquet data
-  borne <0.8 : relever la borne puis retirer l'override) ; statistics vides (aucun concept de revenu : manque du
-  contrat moteur) ; onglets génériques non exercés ; PAAM/Tekoporã non agrégés ; 2024 non exposé.
+  NE PAS fusionner/déployer avant Q246 (accès public, reco a). Override retiré en 61e (7926e6e, 8 tests verts) :
+  openfisca-paraguay-data#7 fusionnée (borne openfisca-paraguay >=0.8,<0.9, 11 tests verts). Reports : statistics vides
+  (le contrat Country d'openfisca-policy-app a déjà `income_concepts` : c'est le lab qui ne le renseigne pas ; choisir
+  les concepts de revenu du Paraguay = choix de fond, après Q246) ; onglets génériques non exercés ; PAAM/Tekoporã non agrégés ; 2024 non exposé.
 - [ ] Données : revenus des indépendants, pensions reçues, Tekoporã reçu absents du classeur trimestriel (module E01 :
   Ernesto) ; 16 % caja fiscal du grossissement non vérifié ; IRP ×3 à expliquer (dépenses déductibles).
 - [ ] Le lab déployé est épinglé à un ancien commit du modèle : ne pas relocker main sans #5.
+
+## 61e session (28-12)
+- [x] Guide #95 (backlog 60e) fusionnée, CI verte.
+- [x] openfisca-paraguay-data#7 : modèle 0.8.0 ; lab #5 sans override (voir ci-dessus).
+- [x] /tmp/of-py et /tmp/py-main supprimés (répertoires jetables, pas des worktrees).
+- [ ] ~/projets/openfisca-paraguay-data : arbre principal sur la branche asistencia-escolar avec du travail non commité
+  (builder.py, tools.py, pyproject.toml, test_builder.py : ED08/ED09, REG02 2024) d'une session antérieure ; à reprendre
+  en worktree depuis origin/master, sans écraser.
