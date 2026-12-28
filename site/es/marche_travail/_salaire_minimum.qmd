@@ -174,7 +174,7 @@ Fuente: MTESS, Observatorio Laboral, sobre los microdatos de la EPHC 2023 (INE) 
 
 ## Trabajadoras y trabajadores domésticos {#sec-sml-domestiques}
 
-La afiliación de las trabajadoras y los trabajadores domésticos al IPS y sus aportes se presentan en el volumen de las cotizaciones sociales ([Aportes a la seguridad social (IPS)](../cotisations_sociales/_ips.html#sec-ipsa-reformes)); esta sección trata solo de su salario mínimo.
+La afiliación de las trabajadoras y los trabajadores domésticos al IPS y sus aportes se presentan en el volumen de las cotizaciones sociales ([Aportes a la seguridad social (IPS)](../cotisations_sociales/index.html#sec-ipsa-reformes)); esta sección trata solo de su salario mínimo.
 
 Desde 2019, las trabajadoras y los trabajadores domésticos tienen derecho al mismo salario mínimo que el caso general. El nuevo artículo 10 de la ley del trabajo doméstico, en la redacción de la Ley 6338/2019, dispone: «Las trabajadoras y trabajadores domésticos se beneficiarán del régimen de salario mínimo legal para actividades diversas no especificadas establecido por el Poder Ejecutivo. Las personas que desempeñen trabajo doméstico en turnos discontinuos o jornadas inferiores a la jornada máxima legal, no podrán recibir remuneraciones que sean proporcionalmente inferiores al salario mínimo legal para esta actividad» [@ley6338_2019, art. 1 (nuevo art. 10)]. El piso de una trabajadora o un trabajador doméstico a tiempo completo es, por lo tanto, el salario mínimo general, G. 3.044.000 mensuales desde el [1 de julio de 2026]{.insecable} [@decreto6225_2026, art. 2]; el de quien trabaja a tiempo parcial es ese mismo salario en proporción al tiempo trabajado.
 
@@ -251,8 +251,8 @@ Varios dispositivos presentados en otros volúmenes se expresan en salarios mín
 | Dispositivo | Regla expresada en salarios mínimos, y dónde se presenta |
 |---|---|
 | Pensión universal para las personas adultas mayores | Monto mensual no inferior al 25 % del salario mínimo legal vigente, reajustado automáticamente con él [@ley7322_2024, art. 3]; véase [Pensión universal](../prestations_sociales/_pension_universal.html#sec-pension-universal) |
-| Incorporación voluntaria al seguro social (IPS) | Aporte del 13 % sobre una base no inferior a un salario mínimo legal para *actividades diversas no especificadas* [@ley4933_2013, art. 5]; véase [Afiliación voluntaria](../cotisations_sociales/_ips.html#sec-ipsa-voluntarios) |
-| Continuidad del seguro en el IPS | Base nunca inferior al salario mínimo legal [@ley3404_2007, art. 1]; véase [Afiliación voluntaria](../cotisations_sociales/_ips.html#sec-ipsa-voluntarios) |
+| Incorporación voluntaria al seguro social (IPS) | Aporte del 13 % sobre una base no inferior a un salario mínimo legal para *actividades diversas no especificadas* [@ley4933_2013, art. 5]; véase [Afiliación voluntaria](../cotisations_sociales/index.html#sec-ipsa-voluntarios) |
+| Continuidad del seguro en el IPS | Base nunca inferior al salario mínimo legal [@ley3404_2007, art. 1]; véase [Afiliación voluntaria](../cotisations_sociales/index.html#sec-ipsa-voluntarios) |
 | Impuesto a la Renta Personal, 2012-2019 | [Rango no incidido](#g-rango-no-incidido) de diez salarios mínimos mensuales, reducido luego a tres [@ley4673_2012, art. 1 (nuevo art. 15.2)]; véase [Impuesto a la Renta Personal](../fiscalite/_irp.html#sec-irp-mise-en-place) |
 | Haber mínimo de la Administración Pública (Caja Fiscal), ejercicio 2026 | Asignación mínima del 40 % del salario mínimo legal vigente en el momento de la promulgación de la ley de presupuesto, para los jubilados del sector de la Administración Pública que acrediten las condiciones de su reglamentación [@ley7609_2025, art. 157]; véase [Jubilaciones del sector público (Caja Fiscal)](../retraites/_caja_fiscal.html#sec-caja-fiscal) |
 

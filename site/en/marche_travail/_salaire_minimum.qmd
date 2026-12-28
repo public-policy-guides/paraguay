@@ -174,7 +174,7 @@ Source: MTESS, Observatorio Laboral, on the microdata of the EPHC 2023 (INE) [@m
 
 ## Domestic workers {#sec-sml-domestiques}
 
-The affiliation of domestic workers to the IPS and their contributions are presented in the Contributions volume ([Social insurance contributions (IPS)](../cotisations_sociales/_ips.html#sec-ipsa-reformes)); this section deals with their minimum wage only.
+The affiliation of domestic workers to the IPS and their contributions are presented in the Contributions volume ([Social insurance contributions (IPS)](../cotisations_sociales/index.html#sec-ipsa-reformes)); this section deals with their minimum wage only.
 
 Since 2019, domestic workers are entitled to the same minimum wage as the general case. The new article 10 of the law on domestic work, in the wording of Ley 6338/2019, reads: "Las trabajadoras y trabajadores domésticos se beneficiarán del régimen de salario mínimo legal para actividades diversas no especificadas establecido por el Poder Ejecutivo. Las personas que desempeñen trabajo doméstico en turnos discontinuos o jornadas inferiores a la jornada máxima legal, no podrán recibir remuneraciones que sean proporcionalmente inferiores al salario mínimo legal para esta actividad" [@ley6338_2019, art. 1 (new art. 10)]. The floor of a full-time domestic worker is therefore the general minimum wage, G. 3,044,000 a month since [1 July 2026]{.insecable} [@decreto6225_2026, art. 2]; that of a part-time domestic worker is the same wage in proportion to the time worked.
 
@@ -251,8 +251,8 @@ Several schemes presented in other volumes are expressed in legal minimum wages.
 | Scheme | Rule expressed in minimum wages, and where it is presented |
 |---|---|
 | Universal pension for older persons | Monthly amount not lower than 25 % of the legal minimum wage in force, adjusted automatically with it [@ley7322_2024, art. 3]; see [Universal pension](../prestations_sociales/_pension_universal.html#sec-pension-universal) |
-| Voluntary affiliation to the IPS | Contribution of 13 % on a base not lower than one legal minimum wage for *actividades diversas no especificadas* [@ley4933_2013, art. 5]; see [Voluntary affiliation](../cotisations_sociales/_ips.html#sec-ipsa-voluntarios) |
-| Continuation of insurance at the IPS | Base never lower than the legal minimum wage [@ley3404_2007, art. 1]; see [Voluntary affiliation](../cotisations_sociales/_ips.html#sec-ipsa-voluntarios) |
+| Voluntary affiliation to the IPS | Contribution of 13 % on a base not lower than one legal minimum wage for *actividades diversas no especificadas* [@ley4933_2013, art. 5]; see [Voluntary affiliation](../cotisations_sociales/index.html#sec-ipsa-voluntarios) |
+| Continuation of insurance at the IPS | Base never lower than the legal minimum wage [@ley3404_2007, art. 1]; see [Voluntary affiliation](../cotisations_sociales/index.html#sec-ipsa-voluntarios) |
 | Personal income tax, 2012-2019 | Untaxed range (*[rango no incidido](#g-rango-no-incidido)*) of ten minimum monthly wages, falling to three [@ley4673_2012, art. 1 (new art. 15.2)]; see [Personal income tax](../fiscalite/_irp.html#sec-irp-mise-en-place) |
 | Minimum pension of the public administration (Caja Fiscal), budget year 2026 | Minimum allowance (*asignación mínima*) of 40 % of the legal minimum wage in force when the budget law was promulgated, for retirees of the public-administration sector who meet the conditions of its regulation [@ley7609_2025, art. 157]; see [Public-sector pensions (Caja Fiscal)](../retraites/_caja_fiscal.html#sec-caja-fiscal) |
 

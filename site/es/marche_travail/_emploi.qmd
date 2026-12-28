@@ -232,7 +232,7 @@ Nota: mismo ámbito que la @tbl-emploi-qui; los departamentos de Boquerón y Alt
 
 ## Los asalariados y los aportes a la seguridad social {#sec-emploi-salaries-cotisants}
 
-Los aportes pagados al instituto de seguridad social y el número de sus cotizantes se presentan en el volumen de las cotizaciones sociales ([Aportes a la seguridad social (IPS)](../cotisations_sociales/_ips.html#sec-ips-aportes)). Esta sección expone solo lo que dice la encuesta sobre los aportes de los asalariados, y por qué los dos recuentos se mantienen separados.
+Los aportes pagados al instituto de seguridad social y el número de sus cotizantes se presentan en el volumen de las cotizaciones sociales ([Aportes a la seguridad social (IPS)](../cotisations_sociales/index.html#sec-ips-aportes)). Esta sección expone solo lo que dice la encuesta sobre los aportes de los asalariados, y por qué los dos recuentos se mantienen separados.
 
 La encuesta y los registros administrativos responden a dos preguntas distintas. La encuesta estima cuántos asalariados hay y si aportan: en 2023, de 2.878.716 ocupados, 1.657.982 eran asalariados, el 57,6 % del total [@mtess_reporte_tecnico_2_2024, p. 5], y el 58,3 % de estos asalariados no aportaba a ninguna caja de jubilación [@mtess_reporte_tecnico_2_2024, p. 6]. Los registros cuentan a las personas por las que se declaró un aporte: el IPS contaba 557.564 [cotizantes activos](#g-cotizante-activo) en diciembre de 2020 y 799.664 en diciembre de 2024, según el boletín estadístico del MTESS [@mtess_bess_2025, p. 14].
 
