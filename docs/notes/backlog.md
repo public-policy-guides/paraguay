@@ -1633,3 +1633,10 @@
   indépendant 200 M → IRP 16 M, Tekoporã 5 enfants plafonné à 4, Tekoporã handicap sévère 400 000), valeurs sourcées.
 - [ ] Report MOD-14-E : pas de cas IVA, `iva_consumo_estimado` est une entrée sans formule (modéliser l'IVA sur la
   consommation demande des données de dépenses : choix de fond, non engagé). Formules (partie 2 de l'issue) : non revues.
+- [x] MOD-14 partie 2, formules (28-12, openfisca-paraguay#27, 0.8.4) : relues contre le texte (corpus BACN). Corrigé :
+  `paam_monto` (exclusions Ley 6381 nouvel art. 3 / Ley 7322 art. 12 : salaire, jubilación, contribuable IRP ; âges Ley
+  7322 art. 3 : 60 handicap sévère, 55 indigènes ; 2 paramètres, 6 tests). Relues sans écart : IPS (2 formules),
+  salario_imponible_ips, irp_servicios_* (4), irp_capital_* (4), idu, tekopora_* (5), hambre_cero.
+- [ ] Reports MOD-14 partie 2 : exonération des intérêts de dépôts (Ley 6380 art. 56 num. 12) non modélisée (l'EPHC ne
+  distingue pas l'origine des intérêts : choix à faire) ; seuil art. 62 « ingresos brutos gravados » testé sur la renta
+  bruta après IPS (lecture à confirmer sur le Decreto 3184/2019, PDF scanné) ; PAM non modélisé : bétail, vulnérabilité.
