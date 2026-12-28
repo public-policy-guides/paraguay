@@ -1578,6 +1578,12 @@
   locaux verts) : data_directories (ephc, PARAGUAY_EPHC_DIR), data_problems, empreinte du contenu
   (openfisca_paraguay_2025-Q3-8e649b08c16e), parquets lus directement (agrégats identiques à la lecture par collection),
   POLICY_APP_MICRODATA=0 respecté. Dit à deploy (prendre 5891c1d). Rien à faire côté paraguay sauf nouvelle demande.
+- [ ] Chez deploy (28-12) : paraguay-public déployée en interne (deploy#150, port 8824, 0 écart sur 297 montants de cas
+  types 0.7.0 → 0.8.0) ; lab-paraguay = deploy#152 en brouillon (EPHC vérifiée HOME vide : 4 148 ménages), fusion après
+  les points 6-7 du message à l'hébergeur du 29-12 (envoi sur accord de l'auteur) et le 302 sur lab-paraguay. Choix
+  signalé par deploy à l'auteur : `acces.py --labs tous` n'inclut pas le Paraguay (attribution nominative).
+- [x] Incident : le commit de la PR #100 portait un backlog.md vide (vidage au moment du `git add`, cause non
+  identifiée) ; corrigé par amend avant fusion. Vérifier `gh pr view --json additions,deletions` avant chaque fusion.
 - [x] /tmp/of-py et /tmp/py-main supprimés (répertoires jetables, pas des worktrees).
 - [ ] ~/projets/openfisca-paraguay-data : arbre principal sur la branche asistencia-escolar avec du travail non commité
   (builder.py, tools.py, pyproject.toml, test_builder.py : ED08/ED09, REG02 2024) d'une session antérieure ; à reprendre
