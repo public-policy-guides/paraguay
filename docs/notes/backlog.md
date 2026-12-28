@@ -1412,7 +1412,7 @@
       (…/1647365442.pdf, …/1647366218.pdf) et RCA 2020/2021 (…/1647365356.pdf, …/1647366081.pdf) — à recapturer en direct
       (portail IPS injoignable ; `ppg-capture --fallback` demande curl_cffi : `socle-socio-fiscal[capture]` absent de l'env).
       TRANCHÉ 27-12 par l'auteur (suit la reco) : chapitre d'accueil = retraites/_ips (en puis es) ; « Ingresos varios » 2020 (1 678,7 Md) à expliquer par les Notas.
-- [ ] Socle : `ppg-capture --list` sort en silence (rc 0, rien téléchargé) quand `--fallback` suit `--list` sans valeur ;
+- [x] (62e : corrigé dans core #257, liste vide = erreur) Socle : `ppg-capture --list` sort en silence (rc 0, rien téléchargé) quand `--fallback` suit `--list` sans valeur ;
       l'extra `[capture]` (curl_cffi) n'est pas installé dans l'env du guide.
 - [x] (27-12, documentaliste + vérif.) Lot Z versé (ppg-capture) : RG SET 119/17, 120/17, 04/18 (corpus/dnit), Leyes 6628/2020 et
       4758/2012 (corpus/bacn), MEF évaluation Tekoporã 2015 (corpus/mef), Nota sectorial Gabinete Social 2017 (corpus/mds).
@@ -1444,9 +1444,9 @@
       en/es § origines (Ley 5210 : MEC, gouvernements départementaux, financement, universalité + priorité extrême pauvreté,
       contrôle sanitaire, abroge Ley 806/95) et FONACIDE 2020-2024 ; dispositif (étapes 2012 et 2014 `verifie`), clés
       ley5210_2014, ley6628_2020. Reste : texte de la 4758 relu à l'image de la Gaceta 184 (lu sur BACN) ; Ley 5581/2016 ?
-- [ ] Socle : `ppg-capture` tronque à 1 Mo certaines copies Wayback que curl obtient entières (RCA 2020 : 2,7 Mo par curl,
+- [x] (62e : corrigé dans core #294, SOC-23) Socle : `ppg-capture` tronque à 1 Mo certaines copies Wayback que curl obtient entières (RCA 2020 : 2,7 Mo par curl,
       1 048 576 octets par ppg-capture) ; contournement `--from-local`. C'est la vraie cause du « Wayback tronqué » de la 55e.
-- [ ] SOC-21 (roadmap, 27-12) : fiche données Paraguay au schéma fiche-donnees/1 (worktree de roadmap, PR).
+- [x] (62e : fait, roadmap 27a6d5e, SOC-21 statut fait) SOC-21 (roadmap, 27-12) : fiche données Paraguay au schéma fiche-donnees/1 (worktree de roadmap, PR).
 - [x] Glossaire `vct` : cuadro 1 de la Res. CONAE 053 relu sur l image (anexo p. 7), statut valide.
 - [ ] RÈGLE (deploy, 27-12) : à toute publication d openfisca-paraguay, prévenir deploy par intercom AVEC réveil, en plus de roadmap.
 - [ ] Piste : corpus/ips/cgr-ips-auditoria-financiera-2022.jina.md (audit financier CGR de l'IPS 2022) non exploité.
@@ -1548,7 +1548,7 @@
 - [x] openfisca-paraguay-data#6 : poids FEX.2022, salaires B16T/C11T grossis, 2024-Q1..Q4 et 2025-Q3 construits
   (~/data/openfisca/data_collections/output). 2025-T3 : 6,17 M hab., 3 224 057 occupés (= INE), cotisants IPS 648 k
   (IPS 802 k), IRP simulé 1 767 Md G (DNIT 555 : ×3, non corrigé).
-- [ ] Lab : public-policy-labs/paraguay#5 (worktree ~/projets/public-policy-labs/paraguay-wt-enquete, branche
+- [x] (62e : #5 fusionnée en 61e, 9e39f71) Lab : public-policy-labs/paraguay#5 (worktree ~/projets/public-policy-labs/paraguay-wt-enquete, branche
   enquete-ephc) — scénario d'enquête 2025-T3, paramètres IPS 0.8.0, avertissements, 8 tests ; PAS de CI sur le dépôt ;
   NE PAS fusionner/déployer avant Q246 (accès public, reco a). Override retiré en 61e (7926e6e, 8 tests verts) :
   openfisca-paraguay-data#7 fusionnée (borne openfisca-paraguay >=0.8,<0.9, 11 tests verts). Reports : statistics vides
@@ -1556,7 +1556,7 @@
   les concepts de revenu du Paraguay = choix de fond, après Q246) ; onglets génériques non exercés ; PAAM/Tekoporã non agrégés ; 2024 non exposé.
 - [ ] Données : revenus des indépendants, pensions reçues, Tekoporã reçu absents du classeur trimestriel (module E01 :
   Ernesto) ; 16 % caja fiscal du grossissement non vérifié ; IRP ×3 à expliquer (dépenses déductibles).
-- [ ] Le lab déployé est épinglé à un ancien commit du modèle : ne pas relocker main sans #5.
+- [x] (62e : relock pris par deploy, deploy#152) Le lab déployé est épinglé à un ancien commit du modèle : ne pas relocker main sans #5.
 
 ## 61e session (28-12)
 - [x] Guide #95 (backlog 60e) fusionnée, CI verte.
@@ -1588,3 +1588,10 @@
 - [ ] ~/projets/openfisca-paraguay-data : arbre principal sur la branche asistencia-escolar avec du travail non commité
   (builder.py, tools.py, pyproject.toml, test_builder.py : ED08/ED09, REG02 2024) d'une session antérieure ; à reprendre
   en worktree depuis origin/master, sans écraser.
+
+## 62e session (28-12) — vérification, rien de débloqué
+- [x] Revue des entrées ouvertes : soldées les périmées (SOC-21 fait ; ppg-capture `--list` vide et troncature 1 Mo
+  corrigés dans core #257 et #294 ; lab #5 fusionnée ; relock chez deploy).
+- [ ] Toujours bloqué le 28-12 08:40 : sites .gov.py à 000 (silpy, bacn, ips, economia) ; Ernesto (E01, retours) ; REG02
+  annuel ; relectures es ; openfisca-paraguay#22 (hambre-cero-asistencia) et arbre de openfisca-paraguay-data : autre session.
+- Aucune question Paraguay ouverte dans roadmap/decisions.yml (toutes tranchées).
