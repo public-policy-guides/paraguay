@@ -1476,7 +1476,15 @@
 - [x] GUI-43 IPS (PR #82) : réserves techniques Fondo de Jubilaciones 15 597,6 Md au 31-12-2022 (+777,8 Md, 5,2 %), patrimoine
       net 18 529,4 Md ; opinion CGR avec salvedades (audit financier 2022, copie jina OCR, recoupée par l'arithmétique ; PDF du
       portail IPS injoignable le 28-12, pas de Wayback). La piste « cgr-ips-auditoria non exploitée » ci-dessus est close.
-- [ ] GUI-43 reste : image de l'audit CGR 2022 ; EEFF IPS 2022+ ; étude actuarielle récente (portail 1767883535.pdf).
+- [x] GUI-43 suite (63e, 28-12) : EEFF IPS 2022 (balance 1679323635, resultados 1679323658 ; RCA 011-022/2023) lus sur copie
+      Wayback (portail IPS à 000), OCR recoupé (sous-totaux, résultat ; cotisations 8 459,5 Md = comparatif CGR) : cotisations,
+      intérêts 1 112,1 Md, Transferencias 3 924,4 Md, résultat 796,2 Md ; réserves 2022 désormais sourcées au bilan IPS. En + es,
+      clés ips_eeff_{balance,resultados}_2022. transpariencia.php?t=12 (copie Wayback du 18-08-2026) ne liste rien après 2022.
+- [ ] GUI-43 reste : verser au dépôt de sources les EEFF 2022 (accord ~/data ; copies /tmp/gui43, SHA256 dans la note des clés) ;
+      Notas 2022 (1679323680.pdf : copie Wayback tronquée à 1 Mo, reprise refusée) pour séparer les pensions des transferts ;
+      étude actuarielle 2025 (presse : ABC 17 et 26-10-2025, rdn.com.py 09-01-2026 ; primaire sur le portail IPS injoignable,
+      1767883535.pdf à tester) ; image de l'audit CGR 2022 ; Informe de gestión/BAGP IPS 2024 (1739891275, lisible) n'apporte
+      que l'exécution budgétaire, déjà couverte par l'Anuario 2025 jusqu'en 2025.
 - [ ] TXT-18 (28-12) : Mensaje 180/2024 introuvable en primaire (SILpy 000, BACN/Senado 522 ; expediente D-2481814). Presse
       seulement : Última Hora 14-11-2024 (citation des fundamentos : adecuar condiciones de acceso, cálculo reflejando la historia
       salarial), HOY 21-11-2024 (dictamen Justicia, Trabajo y Previsión Social du 21-11-2024). Senado audience publique 24-01-2025

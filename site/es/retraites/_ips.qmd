@@ -419,6 +419,11 @@ positivo de 1.053,6 miles de millones de PYG en 2020 y de 487,8 miles de millone
 [@ips_eeff_resultados_2020; @ips_eeff_resultados_2021]. Las previsiones pesan mucho en él: en 2020
 el IPS constituyó 2.057,0 miles de millones de nuevas previsiones por cobros dudosos y desafectó
 1.607,0 miles de millones de previsiones anteriores, por aportes, arrendamientos y otros activos [@ips_eeff_notas_2020, nota 22].
+Los estados de 2022 —los últimos que figuraban en la página de transparencia del IPS en agosto de
+2026— prolongan esas líneas: aportes por 8.459,5 miles de millones de PYG, intereses cobrados por
+1.112,1 miles de millones, «Transferencias» por 3.924,4 miles de millones y un resultado positivo de
+796,2 miles de millones [@ips_eeff_resultados_2022]. Sus notas, que separarían las jubilaciones de las
+transferencias, no pudieron leerse aquí.
 
 El superávit alimenta las reservas. Según la Ley 98/1992, el 70 % del superávit anual va al «Fondo
 Común Jubilaciones y Pensiones», que representa la reserva técnica del IPS, el 25 % a un fondo de
@@ -426,7 +431,7 @@ ajuste para jubilaciones y pensiones y el 5 % a un fondo de imprevistos [@ips_ee
 19]. En el balance, las reservas técnicas del «Fondo de Jubilaciones y Pensiones» suman 13.682,5
 miles de millones de PYG al 31 de diciembre de 2020 y 14.819,8 miles de millones al 31 de diciembre
 de 2021, dentro de un patrimonio neto de 15.474,0 y 17.753,3 miles de millones
-[@ips_eeff_balance_2020; @ips_eeff_balance_2021]. Al 31 de diciembre de 2022, según el balance que examinó la Contraloría General de la República, llegaban a 15.597,6 miles de millones, 777,8 miles de millones (5,2 %) más que un año antes, dentro de un patrimonio neto de 18.529,4 miles de millones; la Contraloría emitió sobre esos estados una opinión con salvedades, por observaciones relativas sobre todo a existencias de productos médicos, deudas con proveedores e intereses no registrados [@cgr-ips-auditoria-2022]. En 2021 la reserva creció con 737,5 miles de
+[@ips_eeff_balance_2020; @ips_eeff_balance_2021]. Al 31 de diciembre de 2022, según el balance del IPS [@ips_eeff_balance_2022], examinado también por la Contraloría General de la República, llegaban a 15.597,6 miles de millones, 777,8 miles de millones (5,2 %) más que un año antes, dentro de un patrimonio neto de 18.529,4 miles de millones; la Contraloría emitió sobre esos estados una opinión con salvedades, por observaciones relativas sobre todo a existencias de productos médicos, deudas con proveedores e intereses no registrados [@cgr-ips-auditoria-2022]. En 2021 la reserva creció con 737,5 miles de
 millones de superávit y 399,8 miles de millones de contribución del Estado, el 1,5 % sobre las
 contribuciones; en 2020 se desafectaron de ella los 1.007,3 miles de millones transferidos por el
 Estado para la emergencia del COVID-19 [@ips_eeff_notas_2021, nota 19]. Estas reservas son una
@@ -447,7 +452,7 @@ no rindiera nada, hasta 2053 con una rentabilidad real nula y hasta 2058 con una
 años se adelantan de 2 a 13 años [@ips_estudio_actuarial_2021, p. 122]. Los estados fueron examinados por la auditoría interna del IPS, solo sobre ciertos subgrupos de
 cuentas, y su opinión tiene salvedades en ambos años [@ips_dictamen_2020, § 5; @ips_dictamen_2021, § 5].
 
-<!-- Lot P (recherches-lot-p.md, § 2) : dépense de l'Actividad 3 (série ips_anuario.gasto_jubilados, figure au chapitre cotisations IPS). États financiers 2020-2021 et Notas intégrés (56e session, corpus/ips-eeff, chiffres vérifiés sur l'image). Étude actuarielle 2021-2100 lue (27-12, pp. 10, 77, 102-106, 122). Réserves 2022 et opinion CGR (28-12) : OCR de la copie jina (PDF du portail injoignable), recoupées par l'arithmétique (15 597 592 933 222 − 14 819 840 848 201 = 777 752 085 021, 5,25 % ; patrimoine 2021 identique au bilan IPS). TODO (documentaliste) image de l'audit CGR 2022 (PDF 1697214573) ; étude actuarielle plus récente (portail IPS 1767883535.pdf, 2026 ?) ; états financiers IPS postérieurs à 2022 ; contenu de « Ingresos varios » 2020 ; Fondo de Reserva p. 139 de l'Anuario 2025 (concept distinct des réserves techniques) ; concordance 112 637 bénéfices (IPS) / 90 280 pensions (MTESS) -->
+<!-- Lot P (recherches-lot-p.md, § 2) : dépense de l'Actividad 3 (série ips_anuario.gasto_jubilados, figure au chapitre cotisations IPS). États financiers 2020-2021 et Notas intégrés (56e session, corpus/ips-eeff, chiffres vérifiés sur l'image). Étude actuarielle 2021-2100 lue (27-12, pp. 10, 77, 102-106, 122). Réserves 2022 et opinion CGR (28-12) : OCR de la copie jina (PDF du portail injoignable), recoupées par l'arithmétique (15 597 592 933 222 − 14 819 840 848 201 = 777 752 085 021, 5,25 % ; patrimoine 2021 identique au bilan IPS). EEFF 2022 (balance, resultados) lus le 28-12 sur copie Wayback (OCR recoupé) ; rien après 2022 à transpariencia.php?t=12 (copie du 18-08-2026). TODO (documentaliste) Notas 2022 (1679323680.pdf, copie Wayback tronquée) ; image de l'audit CGR 2022 (PDF 1697214573) ; étude actuarielle 2025 (presse d'octobre 2025) ; contenu de « Ingresos varios » 2020 ; Fondo de Reserva p. 139 de l'Anuario 2025 (concept distinct des réserves techniques) ; concordance 112 637 bénéfices (IPS) / 90 280 pensions (MTESS) -->
 
 ## Base legislativa {.unnumbered}
 
