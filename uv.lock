@@ -2146,9 +2146,10 @@ wheels = [
 [[package]]
 name = "ppg-core"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/public-policy-guides/core.git?branch=main#f9317ae3392411587599ece3858227275077c931" }
+source = { git = "ssh://git@github.com/public-policy-guides/core.git?branch=main#7b914f65a5ab08fd2f9de9d9110558bf61c5c159" }
 dependencies = [
     { name = "httpx" },
+    { name = "jsonschema" },
     { name = "pydantic" },
     { name = "pypdf" },
     { name = "pyyaml" },
