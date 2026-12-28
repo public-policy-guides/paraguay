@@ -14,7 +14,6 @@ book:
       hreflang="es"}'
   chapters:
   - index.qmd
-  - _ips.qmd
   appendices:
   - _glossaire.qmd
 bibliography:

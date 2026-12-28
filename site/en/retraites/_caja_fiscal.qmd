@@ -53,7 +53,7 @@ Contributions and pensions result from five steps.
 4. **Pension of the civil administration.** The reference wage is the average taxable pay of the last five years [@ley2345_2003, art. 5]. Retirement is compulsory at 62 with at least 10 years of service; the rate is 20 % at 10 years, plus 2.7 points per additional year, up to 100 %, reached after 40 years [@ley2345_2003, art. 9].
 5. **[Revaluation](#g-revalorizacion).** The DGJP revalues pensions each year, of its own motion, on the variation of the legal minimum wage; the increase granted to each beneficiary cannot exceed 25 % of the minimum wage [@ley7633_2026, art. 6].
 
-Teachers also pay 5.5 % of their pay or pension to the IPS for health cover, compulsorily in the *Magisterio* and voluntarily for university staff and higher-education institutes [@ley7633_2026, art. 16]; this contribution is described with the IPS contributions in the Social contributions volume ([IPS contributions](../cotisations_sociales/_ips.html#sec-ips-aportes)).
+Teachers also pay 5.5 % of their pay or pension to the IPS for health cover, compulsorily in the *Magisterio* and voluntarily for university staff and higher-education institutes [@ley7633_2026, art. 16]; this contribution is described with the IPS contributions in the Social contributions volume ([IPS contributions](../cotisations_sociales/index.html#sec-ips-aportes)).
 
 ::: {.callout-note title="Formula: Caja Fiscal contributions and the civil-administration pension"}
 

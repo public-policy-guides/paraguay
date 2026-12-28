@@ -60,6 +60,26 @@ Cuatro puntos resumen los aportes al 1 de enero de 2026.
   La masa salarial sobre la que se aportan las cotizaciones no se mide en esta edición
   (@sec-ipsa-rendement).
 
+| Aporte | Quién paga | Tasa al 1 de enero de 2026 | Capítulo |
+|---|---|---|---|
+| Régimen general | Empleados del sector privado y trabajadores domésticos; sus empleadores | 9 % (empleado) + 14 % (empleador) del salario | @sec-ipsa-calcul |
+| Aporte patronal adicional | Empleadores del régimen general | 2,5 % del salario | @sec-ipsa-adicional |
+| Aporte de salud de los jubilados | Jubilados del IPS | 6 % de la jubilación | @sec-ipsa-jubilados |
+| Afiliación voluntaria | Trabajadores independientes, empleadores, personas que trabajan en el hogar | 13 % de una base de al menos un salario mínimo | @sec-ipsa-voluntarios |
+| Continuidad del seguro | Ex empleados | 12,5 % del promedio de los últimos 36 salarios aportados | @sec-ipsa-voluntarios |
+
+: Aportes a la seguridad social al IPS, por quien los paga, al 1 de enero de 2026 {#tbl-cotisations-sociales-carte .striped}
+
+Fuente: [@ley98_1992, art. 2; @ley3404_2007, art. 1; @ley4933_2013, art. 5; @ley5407_2015, art. 20;
+@ley7446_2024, arts. 5 y 7-9].
+
+**El IPS contaba con 799.664 cotizantes activos en diciembre de 2024, frente a 557.564 en 2020** (@fig-ips-cotizantes)
+[@mtess_bess_2025, p. 122]. El anuario del propio IPS cuenta más cotizantes, con un alcance más amplio, y registra 11.157 miles de millones de PYG de aportes en su estado de resultados de 2025 (@sec-ipsa-rendement).
+
+{{< include _gen/poids-ips-cotizantes.md >}}
+
+<!-- TODO (documentaliste) figure « What IPS contributions weigh », 2e temps : recettes de cotisations de l'IPS (Informe actuarial FCJP, Anuario estadístico), en part des recettes publiques puis du PIB — voir docs/notes/donnees-ips-caja-fiscal-note.md -->
+
 El capítulo traza primero los orígenes de los aportes, desde la creación del IPS hasta el régimen
 unificado de 1992 (@sec-ipsa-mise-en-place), explica luego cómo se calculan y se reparten entre
 cajas (@sec-ipsa-calcul), presenta las dos grandes reformas de 2015 y 2024 (@sec-ipsa-reformes) y
@@ -69,6 +89,16 @@ salud de los jubilados (@sec-ipsa-jubilados) y la afiliación voluntaria (@sec-i
 cierra con la recaudación (@sec-ipsa-rendement).
 
 <!-- TODO (documentaliste) ce que la Ley 7446 cherche au-delà de son intitulé : exposé des motifs (Mensaje del Poder Ejecutivo N° 180/2024, SILpy 145203, injoignable le 2026-12-18) ; sinon « objet non relevé » -->
+
+::: {.callout-note title="Convenciones utilizadas en este volumen"}
+
+Las tasas se expresan como un porcentaje del salario, o de la jubilación para los jubilados. El
+estado del derecho se da al 1 de enero de 2026. Cada ley se cita por su número y año, con el
+artículo correspondiente; cuando una ley se cita solo por su título, la columna «qué busca la ley»
+cita ese título. La gradualidad del 2,5 % entre 2025 y 2029 sigue la redacción literal de la Ley
+7446/2024.
+
+:::
 
 ## Orígenes: del instituto de 1943 al régimen unificado de 1992 {#sec-ipsa-mise-en-place}
 
@@ -113,14 +143,13 @@ de los pensionados, y un aporte del Estado de «uno y medio por ciento» de los 
 [@ips-compilacion-leyes-2025, pp. 13-14, 52]; no está establecido, por tanto, si esas tasas datan de
 1950 o de 1965.
 
-La Ley N° 427, sancionada el [12 de diciembre de 1973]{.insecable} ([1973](#r-ips-1973-base)), reescribió de
-nuevo el artículo 17: los trabajadores pagaban el 6 % de sus salarios, los empleadores el 12 % y el
-Estado el 1,5 % de los salarios sobre los cuales imponen los empleadores
-[@ips-compilacion-leyes-2025, pp. 62-66 (Ley 427/1973, art. 1)]. La misma redacción añadía a la cuota
-patronal «un dos y medio por ciento» de los salarios, cobrado por cuenta de dos ministerios
-(@sec-ipsa-adicional). Con los aportes complementarios de la Ley 430/1973 — 3 % para los
-trabajadores y 2 % para los empleadores —, las tasas de 1973 suman el 9 % y el 14 %, las dos tasas que
-el régimen unificado de 1992 fija como un aporte único.
+La Ley N° 427, sancionada el [12 de diciembre de 1973]{.insecable} ([1973](#r-ips-1973-base)), reescribió de nuevo el artículo 17 [@ips-compilacion-leyes-2025, pp. 62-66 (Ley 427/1973, art. 1)]:
+
+- los trabajadores pagaban el 6 % de sus salarios;
+- los empleadores, el 12 %;
+- el Estado, el 1,5 % de los salarios sobre los cuales imponen los empleadores.
+
+La misma redacción añadía a la cuota patronal «un dos y medio por ciento» de los salarios, cobrado por cuenta de dos ministerios (@sec-ipsa-adicional). Con los aportes complementarios de la Ley 430/1973 — 3 % para los trabajadores y 2 % para los empleadores —, las tasas de 1973 suman el 9 % y el 14 %, las dos tasas que el régimen unificado de 1992 fija como un aporte único.
 
 <!-- RECHERCHE ips-textos-1943-1987 : DL 17.071/1943, DL 1860/50, Ley 375/1956 et lois 537/1958, 430/1973, 1286/1987, texte original et taux antérieurs à 1992 (voir docs/notes/cotisations-retraites-note.md, § 1 et § 9) -->
 

@@ -232,7 +232,7 @@ Note: same scope as @tbl-emploi-qui; the departments of Boquerón and Alto Parag
 
 ## Wage earners and contributions to social insurance {#sec-emploi-salaries-cotisants}
 
-The contributions paid to the social insurance institute and the number of its contributors are presented in the Contributions volume ([Social insurance contributions (IPS)](../cotisations_sociales/_ips.html#sec-ips-aportes)). This section only sets out what the survey says about wage earners' contributions, and why the two counts are kept apart.
+The contributions paid to the social insurance institute and the number of its contributors are presented in the Contributions volume ([Social insurance contributions (IPS)](../cotisations_sociales/index.html#sec-ips-aportes)). This section only sets out what the survey says about wage earners' contributions, and why the two counts are kept apart.
 
 The survey and the administrative records answer two different questions. The survey estimates how many wage earners there are and whether they contribute: in 2023, out of 2,878,716 employed persons, 1,657,982 were wage earners, 57.6 % of the total [@mtess_reporte_tecnico_2_2024, p. 5], and 58.3 % of these wage earners contributed to no pension fund [@mtess_reporte_tecnico_2_2024, p. 6]. The records count persons for whom a contribution was declared: the IPS counted 557,564 [active contributors](#g-cotizante-activo) in December 2020 and 799,664 in December 2024, according to the statistical bulletin of the MTESS [@mtess_bess_2025, p. 14].
 

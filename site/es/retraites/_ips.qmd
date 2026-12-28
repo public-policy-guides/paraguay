@@ -191,7 +191,7 @@ Tres rasgos de este cálculo merecen atención.
   trabajadores independientes, empleadores y otros que se afilian voluntariamente al IPS reciben
   una jubilación igual al 100 % del promedio de sus últimos 120 meses de base de aporte
   [@ley4933_2013]; la afiliación voluntaria se describe en el volumen de aportes a la seguridad
-  social ([Aportes al IPS](../cotisations_sociales/_ips.html#sec-ips-aportes)). La reforma de 2024
+  social ([Aportes al IPS](../cotisations_sociales/index.html#sec-ips-aportes)). La reforma de 2024
   extiende al régimen general una regla aplicada primero a esa población.
 - **La tasa no sube con una carrera más larga.** Más allá de 25 años de aportes, la jubilación
   ordinaria permanece en el 100 % del salario de referencia: un año adicional de aportes solo
@@ -246,7 +246,7 @@ Las edades y tasas de las jubilaciones ordinaria y anticipada no cambian (@tbl-i
 **Entre 1992 y 2024**, las reglas generales de la jubilación por vejez no cambiaron en los textos
 aquí identificados. Dos leyes las complementaron: la jubilación mínima de
 [2011](#r-ipsj-2011) (@sec-ipsj-minimo) y la afiliación voluntaria de 2013, que introdujo la base de
-120 meses para sus afiliados ([Aportes al IPS](../cotisations_sociales/_ips.html#sec-ips-aportes)).
+120 meses para sus afiliados ([Aportes al IPS](../cotisations_sociales/index.html#sec-ips-aportes)).
 Una tercera, la Ley 4290/2011, permitió a los asegurados solicitar el reconocimiento de servicios
 anteriores a febrero de 1974 [@ley4290_2011, art. 1] y reescribió el artículo 59 del Decreto-Ley
 1860/50, que enumera cuatro jubilaciones —ordinaria, por invalidez por enfermedad común, por
@@ -383,7 +383,7 @@ No se identifica aquí ninguna modificación de la Ley 4426/2011: el piso ha con
 El anuario estadístico del IPS da el gasto presupuestario de su actividad «Gestión para jubilados y
 pensionados»: 2.288 miles de millones de PYG obligados en 2016 y 5.482 miles de millones en 2025, en
 guaraníes corrientes [@ips-anuario-estadistico-2025, p. 138]. La serie se presenta, junto a los
-aportes, en el volumen sobre los aportes sociales ([Aportes al IPS: recaudación](../cotisations_sociales/_ips.html#sec-ipsa-rendement)).
+aportes, en el volumen sobre los aportes sociales ([Aportes al IPS: recaudación](../cotisations_sociales/index.html#sec-ipsa-rendement)).
 En diciembre de 2025, el IPS contaba 112.637 beneficios de jubilación y pensión, por un monto mensual
 de 434,5 miles de millones de PYG [@ips-anuario-estadistico-2025, pp. 28-30]. Ese recuento es propio
 del instituto; no se empalma con el número de jubilados y pensionados que publica el Ministerio de

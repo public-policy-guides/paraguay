@@ -25,6 +25,7 @@ site:
   gabarit_parties: sequence-comptes
   comptes_vides: masquer
   parties_mono_volume: aplatir
+  volume_mono_chapitre: entree
   pages_generales:
   - index
   - {id: contribute, menu: true}

@@ -109,19 +109,11 @@ reescribió todo el capítulo como los nuevos artículos 10 a 19 de la Ley 2421/
 art. 1]. Su título enuncia su propósito en sus propios términos: «modifica y amplía disposiciones de
 la creación del Impuesto a la Renta del Servicio de Carácter Personal».
 
-El impuesto de [2012](#r-irp-2012) ya era un impuesto a la renta personal de base amplia. Alcanzaba
-las rentas de fuente paraguaya de las personas físicas y de las sociedades simples derivadas de
-servicios personales, pero también el 50 % de los dividendos pagados por entidades sujetas a IRACIS
-o IMAGRO, las ganancias de capital por la venta ocasional de inmuebles, por la cesión de derechos,
-títulos y acciones, los intereses y comisiones, y cualquier otra renta que superase 30 salarios
-mínimos mensuales [@ley4673_2012, art. 1 (nuevo art. 10)]. Del ingreso bruto, el contribuyente
-deducía los aportes propios al instituto de previsión social (IPS) o a fondos de jubilación, las
-donaciones, los gastos de la actividad y los gastos personales y familiares — alimentación,
-educación, salud, vestimenta, vivienda y esparcimiento, este último solo cuando se incurría en él en
-el Paraguay; una persona que no aportaba a un régimen de jubilación podía también deducir hasta el
-15 % del ingreso bruto colocado en ahorro a largo plazo [@ley4673_2012, art. 1 (nuevo art. 13)]. Las
-jubilaciones estaban exoneradas siempre que se hubiesen pagado los aportes obligatorios
-[@ley4673_2012, art. 1 (nuevo art. 15)].
+El impuesto de [2012](#r-irp-2012) ya era un impuesto a la renta personal de base amplia:
+
+- **Ámbito.** Alcanzaba las rentas de fuente paraguaya de las personas físicas y de las sociedades simples derivadas de servicios personales, pero también el 50 % de los dividendos pagados por entidades sujetas a IRACIS o IMAGRO, las ganancias de capital por la venta ocasional de inmuebles, por la cesión de derechos, títulos y acciones, los intereses y comisiones, y cualquier otra renta que superase 30 salarios mínimos mensuales [@ley4673_2012, art. 1 (nuevo art. 10)].
+- **Deducciones.** Del ingreso bruto, el contribuyente deducía los aportes propios al instituto de previsión social (IPS) o a fondos de jubilación, las donaciones, los gastos de la actividad y los gastos personales y familiares — alimentación, educación, salud, vestimenta, vivienda y esparcimiento, este último solo cuando se incurría en él en el Paraguay; una persona que no aportaba a un régimen de jubilación podía también deducir hasta el 15 % del ingreso bruto colocado en ahorro a largo plazo [@ley4673_2012, art. 1 (nuevo art. 13)].
+- **Exención.** Las jubilaciones estaban exoneradas siempre que se hubiesen pagado los aportes obligatorios [@ley4673_2012, art. 1 (nuevo art. 15)].
 
 El umbral tomaba la forma de un [*rango no incidido*](#g-rango-no-incidido), un tramo no gravado
 expresado por la propia ley en salarios mínimos mensuales: diez salarios mínimos al mes (120 al año)
