@@ -59,6 +59,20 @@ _metadonnees:
       '2024-10-28':
       - title: Ley N° 7322/2024 que establece la pensión universal para las personas
           adultas mayores, arts. 3 y 6 (Gaceta Oficial N° 215, 28-10-2024)
+  pension_universal.pu_monto_minimo_sml:
+    reference:
+      '2020-07-02':
+      - href: https://www.bacn.gov.py/leyes-paraguayas/9312/ley-n-6381-modifica-y-amplia-la-ley-n-372809-que-establece-el-derecho-a-la-pension-alimentaria-para-las-personas-adultas-mayores-en-situacion-de-pobreza
+        title: Ley N° 6381/2020, art. 2 (nuevo art. 1 de la Ley N° 3728/2009, "pensión
+          mensual no menor a la cuarta parte del salario mínimo vigente") (Gaceta
+          Oficial N° 10, 15-01-2020, p. 3)
+      - title: Decreto N° 3816/2020, art. 13 (monto igual a la cuarta parte del salario
+          mínimo para actividades diversas no especificadas) (Gaceta Oficial N° 138,
+          21-07-2020, p. 12)
+      '2024-10-28':
+      - href: https://www.bacn.gov.py/leyes-paraguayas/12625/ley-n-73222024-que-establece-la-pension-universal-para-las-personas-adultas-mayores-y-dispone-beneficios-de-acceso-e-inclusion
+        title: Ley N° 7322/2024, art. 3 (monto no inferior al 25 % del salario mínimo
+          legal, reajustado automáticamente) (Gaceta Oficial N° 215, 28-10-2024)
   salaire_minimum.sml_jornal:
     reference:
       '2016-12-01':
@@ -109,6 +123,50 @@ _metadonnees:
       - title: Decreto N° 4122/2025, art. 2
       '2026-07-01':
       - title: Decreto N° 6225/2026, art. 2
+  tekopora.tek_bono_alimentario:
+    reference:
+      '2020-01-01':
+      - href: https://dds.cepal.org/bpsnc/programa?id=27
+        title: CEPAL, Base de datos de programas de protección social no contributiva,
+          Tekoporã (montos 2020)
+      '2023-09-01':
+      - href: https://www.mds.gov.py/index.php/programas/tekopora
+        title: 'Página oficial del programa Tekoporã, Ministerio de Desarrollo Social
+          (consultada el 18-12-2026); Prensa: ABC Color, ''Tekoporã Mbarete: Gobierno
+          aumenta el subsidio en un 25%'', 30-08-2023'
+  tekopora.tek_discapacidad_severa:
+    reference:
+      '2020-01-01':
+      - href: https://dds.cepal.org/bpsnc/programa?id=27
+        title: CEPAL, Base de datos de programas de protección social no contributiva,
+          Tekoporã (montos 2020)
+      '2023-09-01':
+      - href: https://www.mds.gov.py/index.php/programas/tekopora
+        title: 'Página oficial del programa Tekoporã, Ministerio de Desarrollo Social
+          (consultada el 18-12-2026); Prensa: ABC Color, ''Tekoporã Mbarete: Gobierno
+          aumenta el subsidio en un 25%'', 30-08-2023'
+  tekopora.tek_indigena:
+    reference:
+      '2020-01-01':
+      - href: https://dds.cepal.org/bpsnc/programa?id=27
+        title: CEPAL, Base de datos de programas de protección social no contributiva,
+          Tekoporã (montos 2020)
+      '2023-09-01':
+      - href: https://www.mds.gov.py/index.php/programas/tekopora
+        title: 'Página oficial del programa Tekoporã, Ministerio de Desarrollo Social
+          (consultada el 18-12-2026); Prensa: ABC Color, ''Tekoporã Mbarete: Gobierno
+          aumenta el subsidio en un 25%'', 30-08-2023'
+  tekopora.tek_participante:
+    reference:
+      '2020-01-01':
+      - href: https://dds.cepal.org/bpsnc/programa?id=27
+        title: CEPAL, Base de datos de programas de protección social no contributiva,
+          Tekoporã (montos 2020)
+      '2023-09-01':
+      - href: https://www.mds.gov.py/index.php/programas/tekopora
+        title: 'Página oficial del programa Tekoporã, Ministerio de Desarrollo Social
+          (consultada el 18-12-2026); Prensa: ABC Color, ''Tekoporã Mbarete: Gobierno
+          aumenta el subsidio en un 25%'', 30-08-2023'
 ips-aportes.ips_aporte_obrero:
   '1992-12-31': 0.09
 irp.irp_rgc_tasa:
@@ -132,6 +190,9 @@ iva.iva_tasa_reducida:
 pension_universal.pu_edad:
   '2020-07-02': 65
   '2024-10-28': 65
+pension_universal.pu_monto_minimo_sml:
+  '2020-07-02': 0.25
+  '2024-10-28': 0.25
 salaire_minimum.sml_jornal:
   '2016-12-01': 75558
   '2017-07-01': 78505
@@ -154,3 +215,15 @@ salaire_minimum.sml_mensual:
   '2024-07-01': 2798309
   '2025-07-01': 2899048
   '2026-07-01': 3044000
+tekopora.tek_bono_alimentario:
+  '2020-01-01': 90000
+  '2023-09-01': 112500
+tekopora.tek_discapacidad_severa:
+  '2020-01-01': 150000
+  '2023-09-01': 187500
+tekopora.tek_indigena:
+  '2020-01-01': 225000
+  '2023-09-01': 281250
+tekopora.tek_participante:
+  '2020-01-01': 40000
+  '2023-09-01': 50000
