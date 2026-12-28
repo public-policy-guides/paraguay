@@ -513,6 +513,7 @@ parametres:
       es:
         libelle: Obrero
   - id: ips_aporte_patronal
+    chemin: seguridad_social.ips.tasa_empleador
     libelle: Employer
     unite: "%"
     valeurs: {"1992-12-31": 0.14}
@@ -521,6 +522,7 @@ parametres:
       es:
         libelle: Patronal
   - id: ips_aporte_adicional
+    chemin: seguridad_social.ips.tasa_empleador_adicional
     libelle: 'Additional employer contribution (in force on 31-12-2024; date of origin not established)'
     unite: "%"
     valeurs: {"2024-12-31": 0.025}
