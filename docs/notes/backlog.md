@@ -1567,8 +1567,10 @@
   pour que relations le prévienne.
 - [x] Lab #5 : test simulate() sur l'enquête (réforme IPS salarié 9 → 10 % : IPS ×10/9, tableau des agrégats fr/en/es,
   export JSON), 0bf6e8c, 9 tests verts en local.
-- [ ] Q250 (roadmap, ouverte 28-12, reco c) : concepts de revenu du lab (statistics vides). Reste aussi : PAAM/Tekoporã
-  non agrégés (données absentes), 2024 non exposé (à faire avec Q250 ou au déploiement).
+- [x] Q250 TRANCHÉE c (28-12) : pas de concepts de revenu pour l'instant (agrégats et réformes seulement) ; b à terme
+  (concepts CEQ dans openfisca-paraguay quand l'enquête aura les autres revenus : REG02 annuel, module E01).
+- [ ] Lab, reste : PAAM/Tekoporã non agrégés (données absentes) ; 2024 non exposé (le contrat n'offre qu'un choix de
+  « variant », l'année n'est pas sélectionnable : à faire quand une enquête annuelle 2024 sera construite).
 - [ ] Lab #5 : fusion et déploiement EPHC par la session deploy, Keycloak compris (Q246 b), après Q250 ou sans attendre si
   l'auteur le dit.
 - [x] /tmp/of-py et /tmp/py-main supprimés (répertoires jetables, pas des worktrees).
