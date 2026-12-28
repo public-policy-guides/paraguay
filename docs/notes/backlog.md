@@ -1480,7 +1480,7 @@
       Wayback (portail IPS à 000), OCR recoupé (sous-totaux, résultat ; cotisations 8 459,5 Md = comparatif CGR) : cotisations,
       intérêts 1 112,1 Md, Transferencias 3 924,4 Md, résultat 796,2 Md ; réserves 2022 désormais sourcées au bilan IPS. En + es,
       clés ips_eeff_{balance,resultados}_2022. transpariencia.php?t=12 (copie Wayback du 18-08-2026) ne liste rien après 2022.
-- [ ] GUI-43 reste : verser au dépôt de sources les EEFF 2022 (accord ~/data ; copies /tmp/gui43, SHA256 dans la note des clés) ;
+- [ ] GUI-43 reste (EEFF 2022 versés le 28-12, Q279 : corpus/national-sources/ips-eeff, registre PR #15) :
       Notas 2022 (1679323680.pdf : copie Wayback tronquée à 1 Mo, reprise refusée) pour séparer les pensions des transferts ;
       étude actuarielle 2025 (presse : ABC 17 et 26-10-2025, rdn.com.py 09-01-2026 ; primaire sur le portail IPS injoignable,
       1767883535.pdf à tester) ; image de l'audit CGR 2022 ; Informe de gestión/BAGP IPS 2024 (1739891275, lisible) n'apporte
