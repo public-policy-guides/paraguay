@@ -1571,8 +1571,9 @@
   (concepts CEQ dans openfisca-paraguay quand l'enquête aura les autres revenus : REG02 annuel, module E01).
 - [ ] Lab, reste : PAAM/Tekoporã non agrégés (données absentes) ; 2024 non exposé (le contrat n'offre qu'un choix de
   « variant », l'année n'est pas sélectionnable : à faire quand une enquête annuelle 2024 sera construite).
-- [ ] Lab #5 : fusion et déploiement EPHC par la session deploy, Keycloak compris (Q246 b), après Q250 ou sans attendre si
-  l'auteur le dit.
+- [x] Lab #5 fusionnée (9e39f71 ; dépôt sans CI, 9 tests locaux verts ; feu vert roadmap) ; worktree retiré. Main passée
+  à deploy (intercom 28-12) : Keycloak sur lab-paraguay, puis relock sur 9e39f71 avec l'EPHC, instance publique « cas
+  types » lab-paraguay-public.tax-benefit.org (Q251 a), après deploy#145/#146. Rien à faire côté paraguay.
 - [x] /tmp/of-py et /tmp/py-main supprimés (répertoires jetables, pas des worktrees).
 - [ ] ~/projets/openfisca-paraguay-data : arbre principal sur la branche asistencia-escolar avec du travail non commité
   (builder.py, tools.py, pyproject.toml, test_builder.py : ED08/ED09, REG02 2024) d'une session antérieure ; à reprendre
