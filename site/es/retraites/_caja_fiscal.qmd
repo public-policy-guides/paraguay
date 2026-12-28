@@ -122,7 +122,9 @@ cálculo igual a la remuneración imponible promedio de los últimos cinco años
 art. 5]; el retiro obligatorio a los 62 años con al menos 10 años de servicio, a una tasa de
 reemplazo del 20 % para 10 años, aumentada en 2,7 puntos por año adicional hasta el 100 %
 [@ley2345_2003, art. 9]; y un retiro optativo a los 50 años con 20 años de servicio, multiplicada la
-tasa por la razón entre la edad y 62 [@ley2345_2003, art. 10]. Las jubilaciones debían revalorizarse
+tasa por la razón entre la edad y 62 [@ley2345_2003, art. 10].
+
+Las jubilaciones debían revalorizarse
 cada año según el aumento promedio de la remuneración del sector público, sin superar el índice de
 precios al consumidor [@ley2345_2003, art. 8]. Los docentes se jubilaban con 25 años de servicio al
 83 % y con 28 años al 87 % [@ley2345_2003, art. 13]; la pensión de sobrevivientes era del 65 % para

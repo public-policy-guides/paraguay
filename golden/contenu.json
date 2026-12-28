@@ -271,17 +271,15 @@
    ]
   },
   "en/index.html": {
-   "empreinte": "0f86a5d32bd073e062b1f647c3af3a170bd81955",
+   "empreinte": "f9b386bd603f43ee0216807fbed853f49554a465",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "e99a0df8c3464a8a53658deff1e7af708e561803",
+   "empreinte_titres": "6bcb2998c307e641b380107979279cd5f3646e79",
    "figures": 0,
-   "mots_prose": 70,
+   "mots_prose": 313,
    "n_cellules": 0,
    "titres": [
     "Public Policy Guide — Paraguay",
     "Parts",
-    "I. The framework",
-    "III. Income from work and activity",
     "IV. Taxes, contributions and benefits",
     "Other pages"
    ]
@@ -859,17 +857,15 @@
    ]
   },
   "es/index.html": {
-   "empreinte": "eb8da25ea8d5460543d122e7924ba77de9fcefc6",
+   "empreinte": "78a9a0971758df4aba758ac3cb63fdbc1330e64d",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "cbbf6172d9587bf715b579827168d715517f9934",
+   "empreinte_titres": "d6cb9141cae59217cf323f5597fdca09e33d1f02",
    "figures": 0,
-   "mots_prose": 68,
+   "mots_prose": 343,
    "n_cellules": 0,
    "titres": [
     "Guía de políticas públicas — Paraguay",
     "Partes",
-    "I. El marco",
-    "III. Los ingresos del trabajo y de la actividad",
     "IV. Impuestos, cotizaciones y prestaciones",
     "Otras páginas"
    ]

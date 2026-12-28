@@ -113,7 +113,9 @@ de un impuesto a los actos y documentos. La misma ley fijaba el fin de ese impue
 numerales 25 a 27 y 34, los impuestos a los actos y documentos «quedarán derogados a los dos años
 contados a partir de la vigencia del Impuesto al Valor Agregado» [@ley125_1991, art. 128]. El paso
 al 10 % no requería, por tanto, ninguna otra ley: la tasa pasaba automáticamente al 10 % dos años
-después de la entrada en vigencia del IVA. Las disposiciones tributarias de la reforma entraron en
+después de la entrada en vigencia del IVA.
+
+Las disposiciones tributarias de la reforma entraron en
 vigencia el [11 de enero de 1992]{.insecable}, pero la ley facultaba al Poder Ejecutivo a «dejar en
 suspenso la vigencia de todos, alguno o algunos de los tributos» durante 1992 [@ley125_1991,
 art. 253]. La fecha en que el IVA entró efectivamente en vigencia, y con ella la del paso al 10 %,

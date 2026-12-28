@@ -24,6 +24,7 @@ site:
   objet: 'This guide documents, scheme by scheme, Paraguay''s taxes, social contributions, pensions and cash benefits: their history, the texts that govern them, each tied to its official publication (*Gaceta Oficial*, Registro Oficial), and the figures where series exist. Every statement points to the text or source on which it rests, so that the reader can check it. The parts follow the sequence of the national accounts, from the framework to the redistribution of income.'
   gabarit_parties: sequence-comptes
   comptes_vides: masquer
+  parties_mono_volume: aplatir
   pages_generales:
   - index
   - {id: contribute, menu: true}

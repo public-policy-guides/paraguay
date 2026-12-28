@@ -26,6 +26,7 @@ site:
   objet: 'Esta guía documenta, programa por programa, los impuestos, los aportes a la seguridad social, las jubilaciones y las prestaciones monetarias del Paraguay: su historia, los textos que los rigen, cada uno vinculado a su publicación oficial (*Gaceta Oficial*, Registro Oficial), y las cifras cuando existen series. Cada afirmación remite al texto o a la fuente que la sustenta, para que el lector pueda verificarla. Las partes siguen la secuencia de las cuentas nacionales, desde el marco hasta la redistribución del ingreso.'
   gabarit_parties: sequence-comptes
   comptes_vides: masquer
+  parties_mono_volume: aplatir
   pages_generales:
   - index
   - {id: contribute, menu: true}

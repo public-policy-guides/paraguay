@@ -83,7 +83,9 @@ de 2024 todavía cita el decreto-ley «de creación del Instituto de Previsión 
 N° 1860 del [1 de diciembre de 1950]{.insecable}, que modificó el decreto de 1943 y fue aprobado por
 la Ley N° 375/1956 [@ley98_1992, art. 2]. Tres leyes posteriores complementaron esa carta orgánica —
 las Leyes 537/1958, 430/1973 y 1286/1987 — y se citan en el título de la ley de 1992 que las
-modificó [@ley98_1992]. La redacción original del artículo 1 del decreto-ley de 1943, que un
+modificó [@ley98_1992].
+
+La redacción original del artículo 1 del decreto-ley de 1943, que un
 decreto-ley de 1947 modificó, no está establecida aquí. La primera de esas leyes extendió el
 instituto a un público de empleados del Estado: la Ley N° 537/1958 declaró obligatoria la inclusión
 en el seguro del IPS de «todos los maestros y catedráticos del Magisterio primario y normal de la
@@ -109,7 +111,9 @@ reproduce — un texto en el que el IPS ha fundido, sin señalarlas, las modific
 salarios a cargo de los trabajadores y del 10 % a cargo de los patrones, el 5 % de su pensión a cargo
 de los pensionados, y un aporte del Estado de «uno y medio por ciento» de los salarios
 [@ips-compilacion-leyes-2025, pp. 13-14, 52]; no está establecido, por tanto, si esas tasas datan de
-1950 o de 1965. La Ley N° 427, sancionada el [12 de diciembre de 1973]{.insecable} ([1973](#r-ips-1973-base)), reescribió de
+1950 o de 1965.
+
+La Ley N° 427, sancionada el [12 de diciembre de 1973]{.insecable} ([1973](#r-ips-1973-base)), reescribió de
 nuevo el artículo 17: los trabajadores pagaban el 6 % de sus salarios, los empleadores el 12 % y el
 Estado el 1,5 % de los salarios sobre los cuales imponen los empleadores
 [@ips-compilacion-leyes-2025, pp. 62-66 (Ley 427/1973, art. 1)]. La misma redacción añadía a la cuota
@@ -360,7 +364,9 @@ arts. 8-9]. Los jubilados pagan el 6 % de su jubilación para salud (@sec-ipsa-j
 afiliados voluntarios pagan el 13 % y los ex empleados que continúan aportando el 12,5 %
 (@sec-ipsa-voluntarios). Las tasas de los regímenes especiales — ANDE, docentes, reconocimiento de
 servicios anteriores — son las fijadas en 1992, tal como se enumeran en el registro replegado al
-final de esta sección, con dos cambios para los docentes. Los trabajadores de la ANDE aportan el 6 %
+final de esta sección, con dos cambios para los docentes.
+
+Los trabajadores de la ANDE aportan el 6 %
 de sus salarios y la ANDE el 12 % [@ley98_1992, art. 2 (art. 17 ll y m)]; no se ha encontrado
 ninguna modificación posterior de esas dos tasas. Los docentes aportan el 5,5 % de su remuneración
 al seguro de enfermedad y maternidad, y el Ministerio de Educación el 2,5 % por los de la enseñanza
@@ -437,7 +443,9 @@ Trabajo según la Ley 253/1971, y el IPS actúa «solamente como agente de reten
 de 1956 y 1967, mientras que el aporte para el paludismo de la Ley 432/1973, sancionada una semana
 después, se calcula sobre la cuota patronal; el primero de esos textos es el Decreto-Ley 103 del 13 de diciembre de 1956, aprobado por la
 Ley 446/1957, que elevó la cuota patronal «del 10% al 11%» de los salarios y destinó ese 1 % al
-Ministerio de Salud Pública [@ley446_1957, art. 1]. El segundo, el Decreto-Ley 444 del 2 de enero de
+Ministerio de Salud Pública [@ley446_1957, art. 1].
+
+El segundo, el Decreto-Ley 444 del 2 de enero de
 1967, añadió según una fuente secundaria un aporte patronal del medio por ciento «para sufragar gastos
 que demanden la medicina preventiva» [@ciss-candia-evolucion-seguro-social-paraguay-2016]; su texto no
 se ha leído aquí, de modo que la suma 1 % + 0,5 % = 1,5 % descansa en esa fuente para la segunda parte. La redacción del artículo 17 adoptada en 1992
@@ -550,7 +558,9 @@ millones en 2025, en guaraníes corrientes [@ips-anuario-estadistico-2014;
 @ips-anuario-estadistico-2025, p. 140] (@fig-ipsa-recettes). Las cuentas presupuestarias registran lo
 efectivamente recaudado: 4.023 miles de millones de PYG en 2014, de los cuales 2.276 de los
 empleadores y 1.747 de los asegurados [@ips-anuario-estadistico-2015]. La diferencia de unos 390 miles
-de millones en 2014 muestra que se trata de dos conceptos distintos. La serie del estado de
+de millones en 2014 muestra que se trata de dos conceptos distintos.
+
+La serie del estado de
 resultados cae en 2021 (de 7.408 a 6.837 miles de millones) antes de volver a subir; ni el anuario de 2021
 ni el de 2022, que repite la cifra, explican esa caída [@ips-anuario-estadistico-2021, estado de resultados de ingresos 2018-2021; @ips-anuario-estadistico-2022, estado de resultados, ingresos], ni tampoco la auditoría de las cuentas de 2022 por la Contraloría General de la República, que las compara con las de 2021 y da el mismo monto para 2021, 6.836,6 miles de millones, frente a 8.459,5 miles de millones en 2022 [@cgr-ips-auditoria-2022, cuadro comparativo del estado de resultados 2022-2021], mientras que los ingresos totales recaudados según las cuentas presupuestarias siguen subiendo, de 7.950 miles de millones en 2020 a 8.316 miles de millones en 2021 [@ips-anuario-estadistico-2022, p. 133]. El estado de resultados de 2016 no figura en ninguno de los anuarios de 2016 a 2022 consultados aquí: los de 2017 y 2018 presentan un solo año, y las columnas comparativas comienzan en 2018.
 
