@@ -3,6 +3,7 @@ name: juriste
 description: "Établit la base légale paraguayenne et sa lignée datée (Gaceta, BACN), avant de citer une règle. Juriste fiscal et social du dépôt public-policy-guides/paraguay : méthode générique du socle (base légale, lignée datée, mode arbitrage) plus l'accès à la Gaceta Oficial, à la BACN et les conventions de citation paraguayennes. Lecture seule + web.\n"
 model: claude-sonnet-5-5
 tools: [read, grep, find, web_search, web_fetch, bash]
+disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_plan, plannotator_mark_done, transcribe_file]
 exclude_extensions: datcrazy-handoff
 ---
 

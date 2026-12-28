@@ -1595,3 +1595,23 @@
 - [ ] Toujours bloqué le 28-12 08:40 : sites .gov.py à 000 (silpy, bacn, ips, economia) ; Ernesto (E01, retours) ; REG02
   annuel ; relectures es ; openfisca-paraguay#22 (hambre-cero-asistencia) et arbre de openfisca-paraguay-data : autre session.
 - Aucune question Paraguay ouverte dans roadmap/decisions.yml (toutes tranchées).
+
+## MOD-14 (roadmap, Q150 a, 28-12) — audit du modèle légal openfisca-paraguay (issue #2), premier lot
+- [x] Inventaire (openfisca-paraguay main 0906032, 0.8.0) : 27 paramètres feuilles, 27 référencés (référence propre, datée) ;
+  65 références datées : 31 avec lien officiel (Gaceta, BACN, INE, MDS), 12 avec lien secondaire, 22 sans lien.
+  Vérifiés sur le droit par le raccord du guide (`ppg-contribute --tree`, 0 écart) : 16 sur 27.
+- [x] openfisca-paraguay#24 fusionnée (366ce76, 0.8.1, CI verte, métadonnées seules) : liens Gaceta du salaire minimum
+  2016-2026 (2017 = Decreto 7351/2017, Gaceta 124, au lieu de la fiche MTESS), Decreto 3816/2020, Ley 7322/2024, Ley
+  2421/2004 sur la BACN au lieu de Justia. Après : 53 officiels, 12 secondaires, 0 sans lien. Sources : references.json du guide.
+- [ ] Lot MOD-14-A (sans texte primaire, décisions 14-15 / Q97-Q98) : Tekoporã `montos.*` (4, CEPAL 2020), `tope_familia`
+  (presse 2023-2024), Hambre Cero `valor_diario` (presse) : rester secondaires tant que le MDS ne publie pas de résolution.
+- [ ] Lot MOD-14-B (liens à trouver, sites .gov.py à 000 le 28-12) : Decreto 2787/2019 (Gaceta 214, 04-11-2019 ; lien
+  impuestospy) pour `irp.rentas_servicios.bareme` et `mna` ; Decreto 1909/2024 (texte Gaceta non identifié ; copie ARP de
+  la Res. MTESS 507/2024) ; Res. MDS 433/2024 (Manual Tekoporã) lien profond au lieu de biblioteca.mds.gov.py (5 `maximos.*`) ;
+  Hambre Cero `dias_clase_anuales` (Decreto 1584 art. 5 en documentation, 180 jours = document MDS).
+- [ ] Lot MOD-14-C (11 paramètres non vérifiés par le guide) : `tekopora.maximos.*` (5), `tope_familia`,
+  `umbral_pobreza_extrema` (INE, à recouper), `idu.tasa_residentes` (Ley 6380 art. 43), `irp.alquileres_renta_neta_presunta`
+  (art. 59), Hambre Cero `valor_diario` et `dias_clase_anuales` : lire l'article cité, ajouter au guide ou noter la lecture.
+- [ ] Lot MOD-14-D : IVA 2020-01-01 (Decreto 3107/2019 art. 4, date d'effet non vérifiée, noté dans la documentation du paramètre).
+- [ ] Lot MOD-14-E (parties 2-3 de l'issue #2) : formules (`ingresos`, `impuestos`, `beneficios`) et cas types A/B/C ; non commencé.
+- [x] (28-12, roadmap) ppg-core monté sur core#361 (7b914f6), `ppg-agents --configure` relancé (documentaliste, juriste, opencode.json).
