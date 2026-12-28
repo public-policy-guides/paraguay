@@ -1573,7 +1573,11 @@
   « variant », l'année n'est pas sélectionnable : à faire quand une enquête annuelle 2024 sera construite).
 - [x] Lab #5 fusionnée (9e39f71 ; dépôt sans CI, 9 tests locaux verts ; feu vert roadmap) ; worktree retiré. Main passée
   à deploy (intercom 28-12) : Keycloak sur lab-paraguay, puis relock sur 9e39f71 avec l'EPHC, instance publique « cas
-  types » lab-paraguay-public.tax-benefit.org (Q251 a), après deploy#145/#146. Rien à faire côté paraguay.
+  types » lab-paraguay-public.tax-benefit.org (Q251 a), après deploy#145/#146.
+- [x] Demande de deploy (blocage : aucune donnée déclarée) : public-policy-labs/paraguay#6 fusionnée (5891c1d, 12 tests
+  locaux verts) : data_directories (ephc, PARAGUAY_EPHC_DIR), data_problems, empreinte du contenu
+  (openfisca_paraguay_2025-Q3-8e649b08c16e), parquets lus directement (agrégats identiques à la lecture par collection),
+  POLICY_APP_MICRODATA=0 respecté. Dit à deploy (prendre 5891c1d). Rien à faire côté paraguay sauf nouvelle demande.
 - [x] /tmp/of-py et /tmp/py-main supprimés (répertoires jetables, pas des worktrees).
 - [ ] ~/projets/openfisca-paraguay-data : arbre principal sur la branche asistencia-escolar avec du travail non commité
   (builder.py, tools.py, pyproject.toml, test_builder.py : ED08/ED09, REG02 2024) d'une session antérieure ; à reprendre
