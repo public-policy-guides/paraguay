@@ -1682,3 +1682,8 @@
 - [x] SOC-07a G3 (28-12) : PR #114 (ppg-core core#386, [traduction] blocking = "new", registre traduction orphelin vidé) ;
       essai #115 fermé : échec attendu (2 divergences nouvelles). Restent : branche distante soc07a-essai-ancre-cassee
       (suppression = accord) ; libellé « non bloquant » trompeur signalé à core via roadmap.
+- [x] GUI-44 (28-12, 64e) : parts écrites en prose en + es — 2024 (296 Md décaissés : ≈ 0,3 % du PGN exécuté 110,5 billones,
+      ≈ 0,09 % du PIB 338 237 Md, bcp-cna-2024 ajoutée) ; 2026 (dotation 2,9 billones : ≈ 1,9 % du PGN approuvé 149,6 billones,
+      IFP 2026 p. 57 ; ≈ 0,7 % du PIB via 38,1 %, IFP 2025 p. 49 ; avec 3,3 : 2,2 % et 0,8 %). Restent : exécution 2026 complète
+      (Situfin de décembre ou Informe Financiero 2026, pas encore publiés) ; matrícula MEC (estadistica.mec.gov.py et
+      www.mec.gov.py à 000 le 28-12) ; série py-mef-fonae-asignacion et bloc tableau_series.
