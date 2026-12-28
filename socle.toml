@@ -27,6 +27,9 @@ optimiser = true
 source = "en"
 cible = "es"
 terminologie = ["glossaire.yml"]
+# Parité bloquante pour les seules divergences nouvelles par rapport à la base (SOC-07a G3, core#386) ;
+# les 4 divergences de liens existantes (retraites/_caja_fiscal, retraites/_ips) restent tolérées.
+blocking = "new"
 
 [verifier]
 # Notes de travail (« por reconstruir », « no consultado », OCR) purgées le 23/12/2026 : bloquantes.

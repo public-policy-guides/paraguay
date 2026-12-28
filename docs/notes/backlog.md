@@ -1679,3 +1679,6 @@
       entrée MANIFEST.yml propre au sous-dossier (proposée par ppg-move, accord) ; numéro de Gaceta (`journal`) vide dans les
       notices (colonne gaceta_numero vide dans gaceta-textes.csv pour ces notices : à remplir depuis les pages detalle) ; couverture 2017-2019 seulement (Ley 7446/2024 absente).
 
+- [x] SOC-07a G3 (28-12) : PR #114 (ppg-core core#386, [traduction] blocking = "new", registre traduction orphelin vidé) ;
+      essai #115 fermé : échec attendu (2 divergences nouvelles). Restent : branche distante soc07a-essai-ancre-cassee
+      (suppression = accord) ; libellé « non bloquant » trompeur signalé à core via roadmap.
