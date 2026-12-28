@@ -1488,7 +1488,7 @@
 - [x] TXT-18 suite (63e, 28-12) : buts de la Ley 7446 écrits d'après l'IPS lui-même (BAGP 2024, p. 14, image lue :
       Res. C.A. 029-001/2024, anteproyectos base reguladora / redireccionamiento de aportes / inmuebles ; « debido
       financiamiento… sostenibilidad actuarial ») en retraites/_ips et cotisations_sociales/_ips (en + es), clé ips_bagp_2024
-      (copie Wayback /tmp/gui43/ig2024.pdf, non versée : accord ~/data à demander si utile). TODO l. 44/91 remplacés.
+      (versée le 28-12 : corpus/national-sources/ips, registre PR #16). TODO l. 44/91 remplacés.
 - [ ] (reste) TXT-18 (28-12) : Mensaje 180/2024 introuvable en primaire (SILpy 000, BACN/Senado 522 ; expediente D-2481814). Presse
       seulement : Última Hora 14-11-2024 (citation des fundamentos : adecuar condiciones de acceso, cálculo reflejando la historia
       salarial), HOY 21-11-2024 (dictamen Justicia, Trabajo y Previsión Social du 21-11-2024). Senado audience publique 24-01-2025
