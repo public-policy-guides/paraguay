@@ -15,4 +15,4 @@ couverture:
 cadence_max_par_an: 400
 delai_s: 3
 langue_ocr: spa
-destination: ${POLICY_GUIDES_SOURCES}/official-gazettes/paraguay
+destination: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/official-gazettes

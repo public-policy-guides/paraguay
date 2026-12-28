@@ -1668,3 +1668,14 @@
   cotisants, encadré des conventions ; intro et plan du volume retirés car redits par le chapitre ; aucun chiffre changé).
   Cliquet abaissé à 48.
 - [ ] GUI-30 reste : B1 ×1, B2 ×11, B3 ×4, C1 ×20, C4 ×12.
+
+## 63e session (28-12) — TXT-10 lot 3 (Gaceta)
+- [x] Corpus Gaceta déplacé (ppg-move, liens physiques) : official-gazettes/paraguay → paraguay/corpus/official-gazettes ;
+      corpus.yml repointé ; ppg-core monté (core#380) ; catalogue reconstruit dans /tmp avec --notices gaceta-textes.csv :
+      identique au gazette.sqlite déjà en place (2 070 notices sure + 2 fascicules, 204 fascicules ; --check --strict OK).
+      .pi/mcp.json déclare ppg-mcp ; essais : gazette_status, gazette_search « 8325 » (Decreto 8325/2017, lien
+      detalle_publicacion/50132), gazette_issue 2017.
+- [ ] Reports TXT-10 : ancien chemin official-gazettes/paraguay à supprimer (accord de l'auteur, après sauvegarde) ;
+      entrée MANIFEST.yml propre au sous-dossier (proposée par ppg-move, accord) ; numéro de Gaceta (`journal`) vide dans les
+      notices (gaceta_numero absent de gaceta-textes.csv ?) ; couverture 2017-2019 seulement (Ley 7446/2024 absente).
+

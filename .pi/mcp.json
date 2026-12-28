@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "socle-paraguay": {
+      "description": "Dépôt paraguay via ppg-mcp (core) : corpus, dispositifs, citations, guide, et Gaceta Oficial du Paraguay (gazette_search, gazette_issue, gazette_fulltext, gazette_status ; catalogue gazette.sqlite, TXT-10).",
+      "command": "uv",
+      "args": [
+        "run",
+        "--project",
+        "/home/benjello/projets/public-policy-guides/core",
+        "--extra",
+        "mcp",
+        "ppg-mcp",
+        "/home/benjello/projets/public-policy-guides/paraguay"
+      ],
+      "enabled": true
+    }
+  }
+}
