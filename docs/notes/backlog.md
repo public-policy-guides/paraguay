@@ -1542,3 +1542,17 @@
   source primaire ; Tekoporã `maximos.*` (5), `tope_familia`, `umbral_pobreza_extrema` : absents du guide (plafond 500 000
   non trouvé) ; IDU `tasa_residentes`, IRP `alquileres_renta_neta_presunta` : pas de dispositif ; `edad_minima` PAM déjà
   couvert. Côté modèle : caja-fiscal, ips-jubilaciones, tope_* de Hambre Cero, taux IPS par fonds sans branche.
+
+## 60e session, suite (28-12) — lab sur l'EPHC
+- [x] Q241 a : openfisca-paraguay#23 (0.8.0, PyPI) ; guide #94, raccord 16/27.
+- [x] openfisca-paraguay-data#6 : poids FEX.2022, salaires B16T/C11T grossis, 2024-Q1..Q4 et 2025-Q3 construits
+  (~/data/openfisca/data_collections/output). 2025-T3 : 6,17 M hab., 3 224 057 occupés (= INE), cotisants IPS 648 k
+  (IPS 802 k), IRP simulé 1 767 Md G (DNIT 555 : ×3, non corrigé).
+- [ ] Lab : public-policy-labs/paraguay#5 (worktree ~/projets/public-policy-labs/paraguay-wt-enquete, branche
+  enquete-ephc) — scénario d'enquête 2025-T3, paramètres IPS 0.8.0, avertissements, 8 tests ; PAS de CI sur le dépôt ;
+  NE PAS fusionner/déployer avant Q246 (accès public, reco a). Reports : override openfisca-paraguay>=0.8 (le paquet data
+  borne <0.8 : relever la borne puis retirer l'override) ; statistics vides (aucun concept de revenu : manque du
+  contrat moteur) ; onglets génériques non exercés ; PAAM/Tekoporã non agrégés ; 2024 non exposé.
+- [ ] Données : revenus des indépendants, pensions reçues, Tekoporã reçu absents du classeur trimestriel (module E01 :
+  Ernesto) ; 16 % caja fiscal du grossissement non vérifié ; IRP ×3 à expliquer (dépenses déductibles).
+- [ ] Le lab déployé est épinglé à un ancien commit du modèle : ne pas relocker main sans #5.
