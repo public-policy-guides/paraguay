@@ -1561,6 +1561,16 @@
 ## 61e session (28-12)
 - [x] Guide #95 (backlog 60e) fusionnée, CI verte.
 - [x] openfisca-paraguay-data#7 : modèle 0.8.0 ; lab #5 sans override (voir ci-dessus).
+- [x] Q246 TRANCHÉE b (roadmap, 28-12) : lab Paraguay derrière Keycloak au déploiement de l'enquête (microdonnées = lab
+  protégé) ; adaptateur continué en local ; déploiement EPHC par la session deploy, protection comprise ; accès du
+  contact par acces.py. Lien public déjà envoyé à Ernesto (19-12 et 26-12, « no account is needed ») : dit à roadmap
+  pour que relations le prévienne.
+- [x] Lab #5 : test simulate() sur l'enquête (réforme IPS salarié 9 → 10 % : IPS ×10/9, tableau des agrégats fr/en/es,
+  export JSON), 0bf6e8c, 9 tests verts en local.
+- [ ] Q250 (roadmap, ouverte 28-12, reco c) : concepts de revenu du lab (statistics vides). Reste aussi : PAAM/Tekoporã
+  non agrégés (données absentes), 2024 non exposé (à faire avec Q250 ou au déploiement).
+- [ ] Lab #5 : fusion et déploiement EPHC par la session deploy, Keycloak compris (Q246 b), après Q250 ou sans attendre si
+  l'auteur le dit.
 - [x] /tmp/of-py et /tmp/py-main supprimés (répertoires jetables, pas des worktrees).
 - [ ] ~/projets/openfisca-paraguay-data : arbre principal sur la branche asistencia-escolar avec du travail non commité
   (builder.py, tools.py, pyproject.toml, test_builder.py : ED08/ED09, REG02 2024) d'une session antérieure ; à reprendre
