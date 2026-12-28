@@ -1534,3 +1534,11 @@
   dias_clase_anuales ; pension_universal monto_fraccion_salario_minimo ; ips-aportes tasa_empleador_general), puis
   `ppg-contribute --tree` (écarts de valeur probables : montants Tekoporã, 18 000 G de Hambre Cero). IDU et alquileres
   presunta : pas de dispositif. Recapturer l'arbre à chaque version du modèle (venv 3.11 jetable, archive origin/main).
+- [x] Suite SOC-15 (28-12) : chemins posés pour Tekoporã (4 montants → tekopora.montos.*) et PAM (pu_monto_minimo_sml) ;
+  instantané recapturé (openfisca-paraguay 0.7.0) ; ppg-contribute : 14 comparés, 0 écart ; raccord 14/26.
+- [ ] Raccord, restes (12 feuilles) : IPS `tasa_empleador_general` = 0,165 (14 % + 2,5 % agrégés) ≠ `ips_aporte_patronal` 0,14
+  du guide : pas de chemin (scinder au modèle, ou paramètre guide « total employeur ») ; Hambre Cero `valor_diario` (18 000 G,
+  sans texte, décision 15) et `dias_clase_anuales` (180, dérivé MDS 2025) : aucun paramètre du guide, ne pas en créer sans
+  source primaire ; Tekoporã `maximos.*` (5), `tope_familia`, `umbral_pobreza_extrema` : absents du guide (plafond 500 000
+  non trouvé) ; IDU `tasa_residentes`, IRP `alquileres_renta_neta_presunta` : pas de dispositif ; `edad_minima` PAM déjà
+  couvert. Côté modèle : caja-fiscal, ips-jubilaciones, tope_* de Hambre Cero, taux IPS par fonds sans branche.

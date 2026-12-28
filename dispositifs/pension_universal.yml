@@ -336,6 +336,7 @@ parametres:
         libelle: Edad, comunidades indígenas (INDI)
 
   - id: pu_monto_minimo_sml
+    chemin: beneficios_sociales.adultos_mayores.pension_alimentaria.monto_fraccion_salario_minimo
     libelle: Minimum amount, share of the legal minimum wage
     regime: general
     unite: "%"
