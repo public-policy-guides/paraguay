@@ -1646,7 +1646,13 @@
   proche du milieu, hors crochets de citation ; aucun mot changé) ; D2 7 → 5 (art. 56 et art. 57 de la Ley 6380 mis en
   listes dans `_irp`, en et es) ; A1 4 → 0 (`parties_mono_volume: aplatir` dans les deux manifestes). Cliquet amorcé :
   `lisibilite.lock.yml` (60 constats admis, contrôlé par `ppg-verify-all`).
-- [ ] GUI-30 reste : A2 ×2 (Cotisations sociales, volume d'un chapitre : `volume_mono_chapitre: entree` demande de fondre
+- [x] (28-12, suite) D2 et A2 traités, voir plus bas. Énoncé initial : A2 ×2 (Cotisations sociales, volume d'un chapitre : `volume_mono_chapitre: entree` demande de fondre
   la présentation de 526 mots, tableau et figure, dans `_ips.qmd` sans redite — travail de rédaction) ; D2 ×5 (« Overview /
   En resumen » de `_ips`, `_irp`, `_caja_fiscal` es : trop longs, à resserrer ou à doter d'un tableau) ; B2 ×12, B1 ×3,
   B3 ×4, C1 ×20, C4 ×14 non traités.
+- [x] GUI-30 suite (28-12) : constats 60 → 48. D2 5 → 0 (listes : impôt de 2012 dans `_irp`, taux de la Ley 427/1973
+  dans `_ips`, programmes de la Ley 2345/2003 dans `_caja_fiscal` es) ; A2 2 → 0 (`volume_mono_chapitre: entree` :
+  présentation du volume Cotisations sociales fondue dans `_ips.qmd` — tableau par payeur, paragraphe et figure des
+  cotisants, encadré des conventions ; intro et plan du volume retirés car redits par le chapitre ; aucun chiffre changé).
+  Cliquet abaissé à 48.
+- [ ] GUI-30 reste : B1 ×1, B2 ×11, B3 ×4, C1 ×20, C4 ×12.

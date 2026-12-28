@@ -113,16 +113,12 @@ publicada el [30 de diciembre de 2003]{.insecable} en la Gaceta Oficial (N° 250
 primer artículo fijó una tasa de aporte del 16 % para todos los programas administrados por la
 dirección de jubilaciones, «hasta tanto se logre el equilibrio financiero» [@ley2345_2003, art. 1]. La ley no tiene un artículo sobre su entrada en vigencia; derogó las disposiciones anteriores que enumera «a partir de la fecha de la publicación de esta Ley» [@ley2345_2003, art. 18]. Según la regla general del Código Civil, una ley que no fija fecha es obligatoria desde el día siguiente al de su publicación [@ley1183_1985, art. 1], aquí el 31 de diciembre de 2003. El Poder Ejecutivo reglamentó la ley por el Decreto 1579 del 30 de enero de 2004, publicado el 5 de febrero: sus artículos definen la remuneración base —las sesenta últimas remuneraciones imponibles— y el cálculo del haber jubilatorio, organizan la actualización de los beneficios cada mes de enero y fijan reglas para los docentes; ninguno trata de los aportes [@decreto1579_2004, arts. 2-4 y 6-8].
 
-La ley organizó el régimen en programas llevados en cuentas separadas: programas contributivos para
-la administración civil, los docentes (el *Magisterio*), el personal docente de las universidades
-nacionales, los jueces, el personal de la imprenta del Estado, las fuerzas armadas y la policía; y
-programas no contributivos para los excombatientes de la Guerra del Chaco, sus herederos y las
-*pensiones graciables* [@ley2345_2003, art. 3]. Para la administración civil, fijó una base de
-cálculo igual a la remuneración imponible promedio de los últimos cinco años [@ley2345_2003,
-art. 5]; el retiro obligatorio a los 62 años con al menos 10 años de servicio, a una tasa de
-reemplazo del 20 % para 10 años, aumentada en 2,7 puntos por año adicional hasta el 100 %
-[@ley2345_2003, art. 9]; y un retiro optativo a los 50 años con 20 años de servicio, multiplicada la
-tasa por la razón entre la edad y 62 [@ley2345_2003, art. 10].
+La ley organizó el régimen en programas llevados en cuentas separadas [@ley2345_2003, art. 3]:
+
+- programas contributivos para la administración civil, los docentes (el *Magisterio*), el personal docente de las universidades nacionales, los jueces, el personal de la imprenta del Estado, las fuerzas armadas y la policía;
+- programas no contributivos para los excombatientes de la Guerra del Chaco, sus herederos y las *pensiones graciables*.
+
+Para la administración civil, fijó una base de cálculo igual a la remuneración imponible promedio de los últimos cinco años [@ley2345_2003, art. 5]; el retiro obligatorio a los 62 años con al menos 10 años de servicio, a una tasa de reemplazo del 20 % para 10 años, aumentada en 2,7 puntos por año adicional hasta el 100 % [@ley2345_2003, art. 9]; y un retiro optativo a los 50 años con 20 años de servicio, multiplicada la tasa por la razón entre la edad y 62 [@ley2345_2003, art. 10].
 
 Las jubilaciones debían revalorizarse
 cada año según el aumento promedio de la remuneración del sector público, sin superar el índice de

@@ -1,51 +1,13 @@
-# Presentación {#sec-cotisations-sociales-presentation}
+<!-- Généré par ppg-structure (volume_mono_chapitre: entree) — ne pas éditer ; le texte est dans _ips.qmd. -->
 
-Este volumen trata los [aportes a la seguridad social](#g-aportes) pagados al
-[Instituto de Previsión Social](#g-ips) (*Instituto de Previsión Social*, IPS) por los empleados del
-sector privado, que pagan el 9 % del salario, y por sus empleadores, que pagan el 14 % más un
-adicional del 2,5 % — tasas sin cambios desde el régimen unificado de 1992 [@ley98_1992, art. 2;
-@ley7446_2024, art. 7]. Cubre también los aportes de los trabajadores domésticos, que se
-incorporaron al régimen general en 2015 [@ley5407_2015, arts. 18-20], de los jubilados y de los
-afiliados voluntarios. Los aportes a la caja de jubilaciones del sector público, la
-[Caja Fiscal](#g-caja-fiscal), se presentan junto con sus jubilaciones, en el volumen de
-Jubilaciones.
+---
+title: "Las cotizaciones sociales"
+---
 
-{{< include _gen/overview-policies.md >}}
-
-| Aporte | Quién paga | Tasa al 1 de enero de 2026 | Capítulo |
-|---|---|---|---|
-| Régimen general | Empleados del sector privado y trabajadores domésticos; sus empleadores | 9 % (empleado) + 14 % (empleador) del salario | @sec-ipsa-calcul |
-| Aporte patronal adicional | Empleadores del régimen general | 2,5 % del salario | @sec-ipsa-adicional |
-| Aporte de salud de los jubilados | Jubilados del IPS | 6 % de la jubilación | @sec-ipsa-jubilados |
-| Afiliación voluntaria | Trabajadores independientes, empleadores, personas que trabajan en el hogar | 13 % de una base de al menos un salario mínimo | @sec-ipsa-voluntarios |
-| Continuidad del seguro | Ex empleados | 12,5 % del promedio de los últimos 36 salarios aportados | @sec-ipsa-voluntarios |
-
-: Aportes a la seguridad social al IPS, por quien los paga, al 1 de enero de 2026 {#tbl-cotisations-sociales-carte .striped}
-
-Fuente: [@ley98_1992, art. 2; @ley3404_2007, art. 1; @ley4933_2013, art. 5; @ley5407_2015, art. 20;
-@ley7446_2024, arts. 5 y 7-9].
-
-**El IPS contaba con 799.664 cotizantes activos en diciembre de 2024, frente a 557.564 en 2020** (@fig-ips-cotizantes)
-[@mtess_bess_2025, p. 122]. El anuario del propio IPS cuenta más cotizantes, con un alcance más amplio, y registra 11.157 miles de millones de PYG de aportes en su estado de resultados de 2025 ([Recaudación](_ips.html#sec-ipsa-rendement)).
-
-{{< include _gen/poids-ips-cotizantes.md >}}
-
-<!-- TODO (documentaliste) figure « What IPS contributions weigh », 2e temps : recettes de cotisations de l'IPS (Informe actuarial FCJP, Anuario estadístico), en part des recettes publiques puis du PIB — voir docs/notes/donnees-ips-caja-fiscal-note.md -->
-
-## El plan del volumen {#sec-cotisations-sociales-plan}
-
-- @sec-ips-aportes — Los aportes desde la creación del IPS en 1943 hasta el régimen unificado de 1992, cómo se calculan y se reparten entre la caja de jubilaciones, la caja de enfermedad y maternidad y la administración, y las dos reformas que cambiaron el régimen general: el ingreso de los trabajadores domésticos en 2015 y el retorno del adicional del 2,5 % al IPS a partir de 2025. Tres aportes secundarios — el adicional del 2,5 %, el aporte de salud de los jubilados y la afiliación voluntaria — tienen sus propias secciones.
-
-::: {.callout-note title="Convenciones utilizadas en este volumen"}
-
-Las tasas se expresan como un porcentaje del salario, o de la jubilación para los jubilados. El
-estado del derecho se da al 1 de enero de 2026. Cada ley se cita por su número y año, con el
-artículo correspondiente; cuando una ley se cita solo por su título, la columna «qué busca la ley»
-cita ese título. La gradualidad del 2,5 % entre 2025 y 2029 sigue la redacción literal de la Ley
-7446/2024.
-
-:::
-
-{{< include _gen/overview-families.md >}}
+{{< include _ips.qmd >}}
 
 {{< include _gen/overview-adjacent.md >}}
+
+```{=html}
+<style>#title-block-header { display: none; }</style>
+```
