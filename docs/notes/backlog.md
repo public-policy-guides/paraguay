@@ -1609,9 +1609,20 @@
   impuestospy) pour `irp.rentas_servicios.bareme` et `mna` ; Decreto 1909/2024 (texte Gaceta non identifié ; copie ARP de
   la Res. MTESS 507/2024) ; Res. MDS 433/2024 (Manual Tekoporã) lien profond au lieu de biblioteca.mds.gov.py (5 `maximos.*`) ;
   Hambre Cero `dias_clase_anuales` (Decreto 1584 art. 5 en documentation, 180 jours = document MDS).
-- [ ] Lot MOD-14-C (11 paramètres non vérifiés par le guide) : `tekopora.maximos.*` (5), `tope_familia`,
+- [x] Lot MOD-14-C FAIT (28-12, openfisca-paraguay#25, 0.8.2) : 8 vérifiés, 3 texte manquant ; détail plus bas. Énoncé initial : : `tekopora.maximos.*` (5), `tope_familia`,
   `umbral_pobreza_extrema` (INE, à recouper), `idu.tasa_residentes` (Ley 6380 art. 43), `irp.alquileres_renta_neta_presunta`
   (art. 59), Hambre Cero `valor_diario` et `dias_clase_anuales` : lire l'article cité, ajouter au guide ou noter la lecture.
 - [ ] Lot MOD-14-D : IVA 2020-01-01 (Decreto 3107/2019 art. 4, date d'effet non vérifiée, noté dans la documentation du paramètre).
 - [ ] Lot MOD-14-E (parties 2-3 de l'issue #2) : formules (`ingresos`, `impuestos`, `beneficios`) et cas types A/B/C ; non commencé.
 - [x] (28-12, roadmap) ppg-core monté sur core#361 (7b914f6), `ppg-agents --configure` relancé (documentaliste, juriste, opencode.json).
+- [x] MOD-14-C (roadmap, 28-12) : 11 paramètres non vérifiés par le guide, relus sur le corpus du dépôt de sources.
+  Vérifiés (8) : Tekoporã `maximos.*` ×5 (Res. MDS 433/2024, Anexo I § 1.1.4, PDF scanné p. 5, OCR : enfants 4, enceinte 1,
+  adulte âgé 1, handicap léger 1, sévère 2) ; `umbral_pobreza_extrema` (INE 2025, cuadro N° 1, 4 valeurs) ; IDU
+  `tasa_residentes` (Ley 6380 art. 43 num. 1) ; IRP `alquileres_renta_neta_presunta` (art. 59 num. 2 a), copie BACN).
+  Texte manquant (3) : `tope_familia` (attendu : résolution MDS des montants, objet 846, 09-2023 ; lot A / Q97) ;
+  Hambre Cero `valor_diario` (aucun texte par élève ; Q98) et `dias_clase_anuales` (attendu : résolution MEC du calendrier
+  scolaire 2024-2025 ; 180 = document MDS 2025). Bilan : 24 sur 27 vérifiés sur texte primaire, 3 manquants.
+- [ ] Report MOD-14 : âge des enfants Tekoporã — manuel « de 0 a 18 años », modèle `edad < 18` ; borne à trancher sur un
+  texte plus précis (Decreto 7743/2011 ?), ne pas changer sans lecture.
+- [ ] Report MOD-14 : les 8 vérifiés hors guide n'ont pas de paramètre du guide (raccord 16/27 inchangé) ; les ajouter au
+  guide (Tekoporã maximos, IDU, IRP alquileres) si un volume les traite.
