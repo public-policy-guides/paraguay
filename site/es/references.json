@@ -2254,6 +2254,27 @@
   "language": "es"
  },
  {
+  "id": "bcp-cna-2024",
+  "type": "report",
+  "title": "Informe de cierre de Cuentas Nacionales Anuales (CNA), año 2024",
+  "author": [
+   {
+    "literal": "Banco Central del Paraguay"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     3
+    ]
+   ]
+  },
+  "URL": "https://www.bcp.gov.py/cuentas-nacionales-anuales-i631",
+  "language": "es"
+ },
+ {
   "id": "bcp-cna-2025",
   "type": "report",
   "title": "Informe de Cuentas Nacionales Anuales (CNA), año 2025",
