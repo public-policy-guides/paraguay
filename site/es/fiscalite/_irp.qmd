@@ -406,17 +406,20 @@ Fuente: Banco Central del Paraguay, *Anexo Estadístico del Informe Económico*,
 
 {{< include _gen/irp-etat-du-droit-valeurs.md >}}
 
-Las principales exoneraciones, comunes a ambas categorías, están establecidas en el artículo 56 de la
-Ley 6380/2019. Comprenden el *aguinaldo* [@ley6380_2019, art. 56 n° 5]; la indemnización por despido
-hasta el mínimo legal, permaneciendo gravado el excedente, los pagos por retiro voluntario y los
-beneficios de los convenios colectivos [@ley6380_2019, art. 56 n° 6; @decreto3184_2019, Anexo art. 9; @decreto7047_2022, art. 1];
-las jubilaciones y demás pensiones «graciables o no contributivas» [@ley6380_2019, art. 56 n° 8]; los
-intereses pagados por bancos y por cooperativas de ahorro [@ley6380_2019, art. 56 n° 12]; los
-intereses de la deuda pública emitida por el Tesoro o por las municipalidades; el producto de
-instrumentos bursátiles regulados; las ganancias por expropiación; las diferencias de cambio; las
-remuneraciones de los diplomáticos extranjeros, sujetas a reciprocidad; los premios de lotería
-inferiores a G 500.000; las becas en el exterior; y las ventas de bienes muebles hasta un acumulado
-de G 20.000.000 al año [@ley6380_2019, art. 56].
+Las principales exoneraciones, comunes a ambas categorías, están establecidas en el artículo 56 de la Ley 6380/2019. Comprenden:
+
+- el *aguinaldo* [@ley6380_2019, art. 56 n° 5];
+- la indemnización por despido hasta el mínimo legal, permaneciendo gravado el excedente, los pagos por retiro voluntario y los beneficios de los convenios colectivos [@ley6380_2019, art. 56 n° 6; @decreto3184_2019, Anexo art. 9; @decreto7047_2022, art. 1];
+- las jubilaciones y demás pensiones «graciables o no contributivas» [@ley6380_2019, art. 56 n° 8];
+- los intereses pagados por bancos y por cooperativas de ahorro [@ley6380_2019, art. 56 n° 12];
+- los intereses de la deuda pública emitida por el Tesoro o por las municipalidades;
+- el producto de instrumentos bursátiles regulados;
+- las ganancias por expropiación;
+- las diferencias de cambio;
+- las remuneraciones de los diplomáticos extranjeros, sujetas a reciprocidad;
+- los premios de lotería inferiores a G 500.000;
+- las becas en el exterior;
+- las ventas de bienes muebles hasta un acumulado de G 20.000.000 al año [@ley6380_2019, art. 56].
 
 La ley no nombra las jubilaciones contributivas, como las que paga el instituto de previsión social,
 ni cuenta las jubilaciones entre las rentas de servicios personales [@ley6380_2019, arts. 56 n° 8 y
@@ -428,7 +431,9 @@ Gaceta Oficial, ese artículo cierra indicando que reglamenta el numeral 8 del a
 pero no contiene ninguna cláusula de exoneración propia, y ningún otro artículo del anexo trata de
 esas jubilaciones [@decreto3184_2019, Anexo art. 10]. Asesores tributarios leen esa definición como
 una extensión de la exoneración a las jubilaciones contributivas, pero la ley misma solo exonera las
-jubilaciones graciables o no contributivas. La resolución general de 2020 de la administración
+jubilaciones graciables o no contributivas.
+
+La resolución general de 2020 de la administración
 tributaria tampoco trata las jubilaciones como renta: solo menciona la jubilación para excluir los
 aportes del trabajador de los sueldos que los empleadores le informan, y no cuenta ningún documento
 de jubilación entre los que respaldan las rentas de servicios personales [@rg69_2020, arts. 27 y
@@ -483,13 +488,19 @@ once tipos de rentas y ganancias del capital [@ley6380_2019, art. 57], por lo ge
 presuntas [@ley6380_2019, art. 59], y a menudo mediante un pago único y definitivo [@ley6380_2019,
 art. 61]. Alcanza los dividendos solo cuando escapan al impuesto a los dividendos.
 
-Su ámbito abarca los dividendos no sujetos al IDU — en la práctica los de las sociedades simples,
-cooperativas y mutuales [@decreto3184_2019, Anexo art. 2]; los intereses y rendimientos del capital;
-las rentas de las estructuras jurídicas transparentes; las regalías; las ganancias por la cesión de
-derechos, acciones y participaciones; las ganancias por la venta o el alquiler de inmuebles; las
-ganancias por bienes muebles; los premios de lotería; los incrementos patrimoniales a título
-gratuito; los rescates de acciones por encima del capital aportado; y cualquier incremento
-patrimonial no justificado [@ley6380_2019, art. 57].
+Su ámbito abarca [@ley6380_2019, art. 57]:
+
+- los dividendos no sujetos al IDU — en la práctica los de las sociedades simples, cooperativas y mutuales [@decreto3184_2019, Anexo art. 2];
+- los intereses y rendimientos del capital;
+- las rentas de las estructuras jurídicas transparentes;
+- las regalías;
+- las ganancias por la cesión de derechos, acciones y participaciones;
+- las ganancias por la venta o el alquiler de inmuebles;
+- las ganancias por bienes muebles;
+- los premios de lotería;
+- los incrementos patrimoniales a título gratuito;
+- los rescates de acciones por encima del capital aportado;
+- cualquier incremento patrimonial no justificado.
 
 La base se presume para las operaciones más comunes [@ley6380_2019, art. 59]. En la venta de
 inmuebles, bienes muebles, acciones o participaciones, o en la cesión de derechos, la ganancia
@@ -555,7 +566,9 @@ más reciente que lo da, se obtiene una serie en ese único concepto: PYG 141.26
 352.412 millones en 2021 y 434.302 millones en 2022 [@dnit-bagp-2022, p. 15]. Cuando dos informes dan
 el mismo año, coinciden: el informe de 2021 daba 352.416 millones para 2021. Todos los informes
 califican sus cifras de preliminares, y la serie se detiene en 2022, porque el balance de 2024 leído
-aquí ya no desglosa la recaudación por impuesto. Sus tasas de variación, calculadas aquí, son 42,1 % en
+aquí ya no desglosa la recaudación por impuesto.
+
+Sus tasas de variación, calculadas aquí, son 42,1 % en
 2017, 38,3 % en 2018, 9,5 % en 2019, −14,5 % en 2020, 35,6 % en 2021 y 23,2 % en 2022. La caída de 2020
 es mayor que la de la recaudación en efectivo sola, que pasó de PYG 292.710 millones en 2019 a 259.296
 millones en 2020, o −11,4 % [@dnit-informe-gestion-set-2020, anexos], la tasa que da el ministerio. El

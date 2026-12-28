@@ -430,7 +430,9 @@ de 2021, dentro de un patrimonio neto de 15.474,0 y 17.753,3 miles de millones
 millones de superávit y 399,8 miles de millones de contribución del Estado, el 1,5 % sobre las
 contribuciones; en 2020 se desafectaron de ella los 1.007,3 miles de millones transferidos por el
 Estado para la emergencia del COVID-19 [@ips_eeff_notas_2021, nota 19]. Estas reservas son una
-partida contable, no una valuación de las jubilaciones prometidas. El IPS debe hacer estudios
+partida contable, no una valuación de las jubilaciones prometidas.
+
+El IPS debe hacer estudios
 actuariales cada tres años; el último identificado aquí, aprobado por el Consejo de Administración
 en noviembre de 2021, proyecta el fondo de jubilaciones de 2021 a 2100 [@ips_eeff_notas_2021, nota 25;
 @ips_estudio_actuarial_2021]. En 2020 el aporte obrero-patronal al fondo, 2.851 miles de

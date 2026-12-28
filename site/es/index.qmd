@@ -18,17 +18,9 @@ Esta guía documenta, programa por programa, los impuestos, los aportes a la seg
 
 ::: {.sommaire-parties}
 
-### I. El marco {#partie-1}
-
-Las cifras con las que se leen todos los volúmenes: PIB, recaudación tributaria, cuentas de la seguridad social y pobreza monetaria.
-
 - [El marco](./cadre/)
 
   Los agregados de la economía y de las finanzas públicas, y luego la pobreza monetaria medida por el INE, con las rupturas de su serie y el efecto de las transferencias sociales.
-
-### III. Los ingresos del trabajo y de la actividad {#partie-2}
-
-Cómo se obtienen los ingresos del trabajo: empleo, informalidad y salario mínimo legal.
 
 - [El mercado de trabajo](./marche_travail/)
 

@@ -18,25 +18,17 @@ This guide documents, scheme by scheme, Paraguay's taxes, social contributions, 
 
 ::: {.sommaire-parties}
 
-### I. The framework {#partie-1}
-
-[The framework]{.etiquette-compte}
-
-The figures against which every volume is read: GDP, tax revenue, social security accounts and monetary poverty.
-
 - [The framework](./cadre/)
 
   The aggregates of the economy and of public finances, then monetary poverty as measured by the INE, with the breaks in its series and the effect of social transfers.
 
-### III. Income from work and activity {#partie-2}
-
-[Generation and allocation of primary income accounts]{.etiquette-compte}
-
-How income from work is earned: employment, informality and the legal minimum wage.
+  [The framework]{.etiquette-compte}
 
 - [The labour market](./marche_travail/)
 
   Employment, unemployment and informality as the household survey measures them, and the legal minimum wage, its rules and its successive amounts since the 1993 Labour Code.
+
+  [Generation and allocation of primary income accounts]{.etiquette-compte}
 
 ### IV. Taxes, contributions and benefits {#partie-3}
 

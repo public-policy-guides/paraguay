@@ -1640,3 +1640,13 @@
 - [ ] Reports MOD-14 partie 2 : exonération des intérêts de dépôts (Ley 6380 art. 56 num. 12) non modélisée (l'EPHC ne
   distingue pas l'origine des intérêts : choix à faire) ; seuil art. 62 « ingresos brutos gravados » testé sur la renta
   bruta après IPS (lecture à confirmer sur le Decreto 3184/2019, PDF scanné) ; PAM non modélisé : bétail, vulnérabilité.
+
+## GUI-30 (roadmap, 28-12) — lisibilité, part du Paraguay
+- [x] Constats `ppg-check-layout` (seuils D1 250 / D2 1200) : 100 → 60. D1 34 → 0 (paragraphes coupés à une fin de phrase
+  proche du milieu, hors crochets de citation ; aucun mot changé) ; D2 7 → 5 (art. 56 et art. 57 de la Ley 6380 mis en
+  listes dans `_irp`, en et es) ; A1 4 → 0 (`parties_mono_volume: aplatir` dans les deux manifestes). Cliquet amorcé :
+  `lisibilite.lock.yml` (60 constats admis, contrôlé par `ppg-verify-all`).
+- [ ] GUI-30 reste : A2 ×2 (Cotisations sociales, volume d'un chapitre : `volume_mono_chapitre: entree` demande de fondre
+  la présentation de 526 mots, tableau et figure, dans `_ips.qmd` sans redite — travail de rédaction) ; D2 ×5 (« Overview /
+  En resumen » de `_ips`, `_irp`, `_caja_fiscal` es : trop longs, à resserrer ou à doter d'un tableau) ; B2 ×12, B1 ×3,
+  B3 ×4, C1 ×20, C4 ×14 non traités.
