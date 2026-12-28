@@ -23,7 +23,7 @@ site:
   bibliography:
   - references.json
   - ../references.json
-  objet: ''
+  objet: 'Esta guía documenta, programa por programa, los impuestos, los aportes a la seguridad social, las jubilaciones y las prestaciones monetarias del Paraguay: su historia, los textos que los rigen, cada uno vinculado a su publicación oficial (*Gaceta Oficial*, Registro Oficial), y las cifras cuando existen series. Cada afirmación remite al texto o a la fuente que la sustenta, para que el lector pueda verificarla. Las partes siguen la secuencia de las cuentas nacionales, desde el marco hasta la redistribución del ingreso.'
   gabarit_parties: sequence-comptes
   comptes_vides: masquer
   pages_generales:
@@ -32,11 +32,11 @@ site:
 parties:
 - titre: I. El marco
   compte: cadre
-  resume: ''
+  resume: 'Las cifras con las que se leen todos los volúmenes: PIB, recaudación tributaria, cuentas de la seguridad social y pobreza monetaria.'
   volumes:
   - slug: cadre
     titre: El marco
-    resume: ''
+    resume: 'Los agregados de la economía y de las finanzas públicas, y luego la pobreza monetaria medida por el INE, con las rupturas de su serie y el efecto de las transferencias sociales.'
     chapitres:
     - index.qmd
     - _macro.qmd
@@ -50,11 +50,11 @@ parties:
     - _glossaire.qmd
 - titre: III. Los ingresos del trabajo y de la actividad
   compte: revenus_primaires
-  resume: ''
+  resume: 'Cómo se obtienen los ingresos del trabajo: empleo, informalidad y salario mínimo legal.'
   volumes:
   - slug: marche_travail
     titre: El mercado de trabajo
-    resume: ''
+    resume: 'El empleo, el desempleo y la informalidad tal como los mide la encuesta de hogares, y el salario mínimo legal, sus reglas y sus montos sucesivos desde el Código del Trabajo de 1993.'
     chapitres:
     - index.qmd
     - _emploi.qmd
@@ -69,7 +69,7 @@ parties:
     - _glossaire.qmd
 - titre: IV. Impuestos, cotizaciones y prestaciones
   compte: distribution_secondaire
-  resume: ''
+  resume: 'Lo que el Estado y las cajas recaudan sobre los ingresos y pagan a los hogares: impuesto a la renta e IVA, aportes al IPS, jubilaciones contributivas y prestaciones no contributivas.'
   volumes:
   - slug: fiscalite
     titre: La tributación
@@ -90,7 +90,7 @@ parties:
     - _glossaire.qmd
   - slug: cotisations_sociales
     titre: Las cotizaciones sociales
-    resume: ''
+    resume: 'Los aportes al IPS: quién paga (asalariados, empleadores, jubilados, asegurados voluntarios), con qué tasa, cómo se reparten entre fondos, y las reformas desde el régimen unificado de 1992.'
     chapitres:
     - index.qmd
     - _ips.qmd
@@ -105,7 +105,7 @@ parties:
     - _glossaire.qmd
   - slug: retraites
     titre: Las jubilaciones y pensiones
-    resume: ''
+    resume: 'Las jubilaciones contributivas: el régimen del IPS para los asalariados y la Caja Fiscal para el sector público, con sus reglas, sus reformas de 2024 y 2026 y su financiamiento.'
     chapitres:
     - index.qmd
     - _ips.qmd
@@ -121,7 +121,7 @@ parties:
     - _glossaire.qmd
   - slug: prestations_sociales
     titre: Las prestaciones sociales
-    resume: ''
+    resume: 'Las prestaciones no contributivas: la pensión universal para personas adultas mayores, las transferencias monetarias condicionadas de Tekoporã y la alimentación escolar de Hambre Cero, con sus reglas, su costo y su peso en el ingreso de los hogares.'
     chapitres:
     - index.qmd
     - _pension_universal.qmd

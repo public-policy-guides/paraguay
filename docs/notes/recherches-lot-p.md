@@ -1,7 +1,7 @@
 # Recherches : lot P (IPS : tabla de aportes, anuarios, compilation légale, MTESS 507/2024), 2026-12-26
 
 Chapitre visé : `cotisations_sociales/_ips.qmd`. Aucun .qmd ni `references.json` modifié.
-Copies : `~/projets/sources-paraguay/corpus/ips/` (PROVENANCE.md, sha256) ; `corpus/mtess/resolucion-mtess-507-2024-arp.pdf`.
+Copies : `~/data/policy-guides-sources/paraguay/corpus/ips/` (PROVENANCE.md, sha256) ; `corpus/mtess/resolucion-mtess-507-2024-arp.pdf`.
 Statuts : **V** = lu sur la pièce primaire (page citée) ; **V-sec** = relais ; **NV** = non vérifié.
 
 ## 0. Accès (techniques nouvelles, à verser au guide de recherche)

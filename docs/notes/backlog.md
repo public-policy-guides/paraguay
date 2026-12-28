@@ -9,7 +9,7 @@
 
 ## Ouverture du dépôt (ppg-init)
 
-- [ ] Relire les titres et chapôs génériques des volumes et des parties ; écrire l'objet de l'accueil (`site.objet`).
+- [x] Relire les titres et chapôs génériques des volumes et des parties ; écrire l'objet de l'accueil (`site.objet`) : FAIT 28-12 (Q209 a), objet et chapôs proposés en + es, titres inchangés ; relecture à la revue humaine.
 - [ ] Premières pages : n'y porter que des chiffres de source vérifiée.
 - [ ] Relire les titres en es (propositions du socle) pour le vocabulaire du pays, sur pièce (textes officiels dans la langue).
 - [x] Dépôt distant : fait (10e-11e session) : `public-policy-guides/paraguay` (origin), publié en Pages.
@@ -37,7 +37,7 @@
       restic (`tunisia-data/scripts/sauvegarde/inclusions-A.txt`, non commité).
 - [x] Déménagement vers `~/data/policy-guides-sources` (pilote, 2026-12-18) : corpus.yml en
       `${POLICY_GUIDES_SOURCES}/official-gazettes/paraguay`, `voisins` et `gaceta.py` sur la racine.
-- [ ] Retirer les liens temporaires `~/projets/{jo,sources}-paraguay` vers le 2026-12-25.
+- [x] Retirer les liens temporaires `~/projets/{jo,sources}-paraguay` : FAIT 28-12 (Q211 a ; liens seuls supprimés, mentions des notes remplacées par le chemin ~/data).
 - [x] Doublon `~/data/paraguay/ephc` (sha256 identique à `paraguay/corpus/ephc`, non sauvegardé) :
       accord donné, `raw_data.ini` repointé vers `policy-guides-sources/paraguay/corpus/ephc`, `~/data/paraguay`
       mis à la corbeille (2026-12-18, session du socle ; vérifié en 13e session).
@@ -295,7 +295,7 @@
         `constate_au` / statut « constaté » rendu « en vigueur au … (constaté) » — recommandé ; (C) sortir les
         montants du bloc valeurs et les donner en prose datée. Glossaire : termes es douteux `base-reguladora`,
         `tasa-de-sustitucion`, `pobreza-monetaria` ; définitions à confirmer `icv`, `haber-de-retiro`, `bono-*`.
-      - [ ] Arbitrages à trancher (options et recommandations dans les fiches) : Caja Fiscal entière dans
+      - [x] TRANCHÉ 28-12 (Q210 a, ratifiés tels qu'appliqués) Arbitrages à trancher (options et recommandations dans les fiches) : Caja Fiscal entière dans
         Pensions (reco) ; 2015 au cœur ; 2,5 % en secondaire ; 2029 (loi) et non 2028 ; date d'état 18-03-2026
         pour la Caja Fiscal ; pauvreté INE dans le volume cadre (reco B, fiche prestations § 7) ; pension
         universelle dans Prestations (renvoi depuis Pensions) ; Ley 3728/2009 fondatrice ou non.
@@ -692,7 +692,7 @@
       1992-2004 non revues ; écart de date de la Ley 3307 (25-10 dans la Ley 3712, 27-10 BACN).
 - [ ] (37e, lot J, reste ; Decretos 9371/2012 et 6560/2016 lus sur la Gaceta au lot L) modifications de la Ley 125 1992-2004 non revues ; écart de date de la Ley 3307 (25-10 dans la Ley 3712, 27-10 BACN) — resserré 26-12 : Ley 3307 publiée à la Gaceta n° 210 du 01-11-2007 et promulgation 25 ou 27-10 indécidable sur le JO (lot V).
 - [x] (38e session, 2026-12-26, chantier TXT-03 / jalon py-j8) Gaceta de nouveau joignable (HTTP 200 ; BACN 522,
-      DNIT/SET/SILpy/portal.ips 000). Deux lots juriste (40 min chacun), copies au corpus `sources-paraguay/corpus/gaceta/`
+      DNIT/SET/SILpy/portal.ips 000). Deux lots juriste (40 min chacun), copies au corpus `~/data/policy-guides-sources/paraguay/corpus/gaceta/`
       (14 PDF, hors git, registre dfaace4 ; PAS dans ~/data, où vont d'ordinaire les fascicules entiers).
       Lot L (docs/notes/recherches-lot-l.md) → _irp en + es : Decreto 3184 lu sur la Gaceta n° 253 (art. 10 = liste
       d'entités + « Reglamenta: Num. 8 del Art. 56 », aucune clause d'exonération ; pensions contributives : option A
@@ -984,7 +984,7 @@
       mtess-res-677-2025, mtess-res-670-2026 ×3 ; registre sources PR #4 → 2a1333a (copies EN ATTENTE de versement,
       ~/projets/attente-corpus-paraguay/mtess/). NB : l'annexe 2025 ne donne plus de jornal pour la plupart des postes.
 - [x] (vérifié 26-12 : étapes 1965/1973 faites en 43e, annexe de la Res. 507/2024, Res. 677/2025 et 670/2026 faites en 43e, 5.1.2 de 2016 absent des Anuarios 2018-2022 (43e) ; RESTE vrai : Ley 444/1967 et DL 103/1956, Fondo de Reserva, reportés en synthèse (d)) (42e session, 2026-12-26 [horloge du poste : 25-12], chantier TXT-03) Lot P INTÉGRÉ. FAIT : registre des sources
-      (sources-paraguay 1714f56 : entrée IPS complétée + « MTESS — normativa », Res. 507/2024) ; guide PR #19 (_ips en + es) :
+      (dépôt de sources ~/data/policy-guides-sources/paraguay, 1714f56 : entrée IPS complétée + « MTESS — normativa », Res. 507/2024) ; guide PR #19 (_ips en + es) :
       compilation IPS → taux d'avant 1992 (charte 5/10/1,5, date 1950 ou 1965 non tranchée ; Ley 427/1973 : 6/12 + 2,5 % groupé
       dans l'art. 17 b) + État 1,5 ; avec Ley 430/1973 3/2 → 9/14), plancher de l'art. 20 (SML ; retenue ≤ 6 % du salaire,
       texte de 1973 non réécrit en 1992), aguinaldo exclu (art. 76 a)) ; tabla 2026 ; cotisants et cotisations (Anuarios),
@@ -999,7 +999,7 @@
       concordance cotisants IPS/MTESS et bénéfices 112 637 / pensions 90 280 ; baisse 2021 du poste 5.1.2 ; 5.1.2 de 2016
       (Anuarios 2018-2022) ; Fondo de Reserva (Anuario 2025 p. 139).
 - [x] (41e session, suite) Lot P (documentaliste — INTÉGRÉ en 42e session, voir ci-dessus, docs/notes/recherches-lot-p.md ; IPS + MTESS par r.jina.ai ; copies
-      sources-paraguay/corpus/ips + PROVENANCE, NON INSCRITES au registre) — À INTÉGRER dans cotisations_sociales/_ips en + es
+      ~/data/policy-guides-sources/paraguay/corpus/ips + PROVENANCE, NON INSCRITES au registre) — À INTÉGRER dans cotisations_sociales/_ips en + es
       après contrôle sur les copies : tabla de aportes 2026 (c=372, 4 images : 9 % + 16,5 % = 25,5 % ; plancher SML
       G 3 044 000 ; pas de plafond vu ; volontaires 13 %, continuité 12,5 %, micro-entrepreneur 23 % ; aguinaldo exclu DL
       1860 art. 76 a)) ; Anuarios IPS 2014-2025 (c=289 ; 8 lus) : cotisants 743 852 (2016) → 1 043 644 (2025), pensions
@@ -1038,7 +1038,7 @@
 - [ ] (41e, reste ; niveaux IRP 2018-2021 faits en 43e, consultas non vinculantes parcourues au lot P) nombre de déclarations IRP ; date de publication de la R.G. 69 ; texte de la Ley 248/1971 (BACN injoignable).
 - [x] (40e session, 2026-12-26, chantier TXT-03 / jalon py-j8) Lot O (docs/notes/recherches-lot-o.md) : R.G. 69/2020
       LUE EN ENTIER (arts. 1-42) : PDF officiel de la DNIT converti par la passerelle r.jina.ai (site DNIT 000 en direct ;
-      Wayback hors service) ; copie sources-paraguay/corpus/dnit/rg-69-2020-irp-dnit.jina.md + entrée « DNIT — normativa »
+      Wayback hors service) ; copie ~/data/policy-guides-sources/paraguay/corpus/dnit/rg-69-2020-irp-dnit.jina.md + entrée « DNIT — normativa »
       au registre. FAIT en + es dans _irp : pensions contributives — la R.G. ne les traite pas (arts. 27, 35 seulement) ;
       « non établi » maintenu, mais la réserve « R.G. 69 non lue » de py-j8 est LEVÉE : aucun des trois textes (Ley 6380
       art. 56 n° 8, Decreto 3184 art. 10, R.G. 69) ne tranche ; aucun agent de retenue sur salaires (arts. 6, 30, 31) ;
@@ -1061,8 +1061,8 @@
       art. 1, comme le texte) ; irp 2022 (7047) date_effet = publication 12-05-2022 (aucune clause de vigueur ; phrase
       en + es) ; Anexo 3184 arts. 55-62 : aucune cotisation IPS (art. 57 = dons 5 %) ; Ley 7633 art. 23 = simple renvoi
       au règlement, secteurs déficitaires par critère annuel (art. 3) ; Ley 7446 art. 9.2 = procédures MEF, pas des taux.
-      5 copies versées dans sources-paraguay/corpus/gaceta + registre (Leyes 7280, 7633, 7446, 2345 ; Decreto 1579).
-      NB : ~/projets/sources-paraguay est un lien vers ~/data/policy-guides-sources/paraguay : les copies Gaceta (lots
+      5 copies versées dans ~/data/policy-guides-sources/paraguay/corpus/gaceta + registre (Leyes 7280, 7633, 7446, 2345 ; Decreto 1579).
+      NB : l’ancien lien ~/projets/sources-paraguay (retiré le 28-12, Q211) pointait vers ~/data/policy-guides-sources/paraguay : les copies Gaceta (lots
       L, M, N) sont donc DÉJÀ sous ~/data ; la décision « emplacement » porte sur corpus/gaceta du dépôt de sources vs
       ~/data/official-gazettes/paraguay (fascicules entiers).
       NON TROUVÉ (sommaires 06-2024 → 12-2026) : décrets de taux des policiers (Ley 7280) ; décret de la Ley 7633 ;

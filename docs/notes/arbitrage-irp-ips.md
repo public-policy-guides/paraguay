@@ -42,4 +42,4 @@ Lecture A **confirmée par l'administration** : consulta vinculante « IRP — I
 (SET, PDF mis en ligne le 2-05-2023 ; clé `dnit-cv-irp-ingresos-aporte`) : salaire G 7 200 000 × 12 − aporte 9 %
 = G 78 624 000 < G 80 000 000 → pas d'inscription ; le seuil se teste après exclusion de l'aporte (arts. 62-63 Ley 6380 ;
 art. 60 Anexo 3184). Portée : vincule l'administration envers le seul consultant. Certitude : moyenne → forte.
-Copie : sources-paraguay/corpus/dnit/consultas/cv-irp-ingresos-percibidos-aporte.jina.md.
+Copie : ~/data/policy-guides-sources/paraguay/corpus/dnit/consultas/cv-irp-ingresos-percibidos-aporte.jina.md.
