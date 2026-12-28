@@ -88,7 +88,7 @@ aportes secundarios — el aporte patronal adicional del 2,5 % (@sec-ipsa-adicio
 salud de los jubilados (@sec-ipsa-jubilados) y la afiliación voluntaria (@sec-ipsa-voluntarios) — y
 cierra con la recaudación (@sec-ipsa-rendement).
 
-<!-- TODO (documentaliste) ce que la Ley 7446 cherche au-delà de son intitulé : exposé des motifs (Mensaje del Poder Ejecutivo N° 180/2024, SILpy 145203, injoignable le 2026-12-18) ; sinon « objet non relevé » -->
+<!-- TXT-18 (28-12) : buts déclarés par l'IPS écrits en @sec-ipsa-reforme-2024 (BAGP 2024, p. 14). TODO (documentaliste) exposé des motifs (Mensaje del Poder Ejecutivo N° 180/2024, SILpy 145203, injoignable les 18 et 28-12) -->
 
 ::: {.callout-note title="Convenciones utilizadas en este volumen"}
 
@@ -357,6 +357,11 @@ mantengan las asignaciones presupuestarias de los dos ministerios, a fin de «ga
 continuidad de los programas», y deja la reglamentación de la transferencia al Ministerio de
 Economía y Finanzas [@ley7446_2024, art. 9]. En la lectura literal de la ley, la gradualidad termina
 en 2029 (@sec-ipsa-adicional).
+
+El IPS cuenta el redireccionamiento de aportes a su favor entre los anteproyectos de ley que su
+Consejo aprobó en 2024 (Resolución C.A. N° 029-001/2024), de los que salió esta ley; los presenta
+como proyectos de reforma destinados a «el debido financiamiento de prestaciones económicas, recuperación paulatina del equilibrio en los fondos institucionales y extensión de la sostenibilidad actuarial» [@ips_bagp_2024, p. 14]. La exposición de motivos del
+proyecto del Poder Ejecutivo (Mensaje 180/2024) no está identificada aquí.
 
 La misma ley reforma las jubilaciones del IPS, alargando el período de referencia sobre el que se
 calculan; esa reforma se presenta en el volumen de Jubilaciones ([Jubilaciones del
