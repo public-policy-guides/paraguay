@@ -67,7 +67,7 @@ quién recibe una jubilación por vejez y cómo se calcula (@sec-ipsj-calcul), d
 (@sec-ipsj-invalidez), la pensión de sobrevivientes (@sec-ipsj-sobrevivientes) y la jubilación
 mínima (@sec-ipsj-minimo); la última sección trata el gasto (@sec-ipsj-rendement).
 
-<!-- TODO (documentaliste) exposé des motifs de la Ley 7446 (Mensaje 180/2024) pour « ce que la loi cherche » -->
+<!-- TXT-18 (28-12) : buts déclarés par l'IPS (BAGP 2024, p. 14). TODO (documentaliste) exposé des motifs de la Ley 7446 (Mensaje 180/2024 ; SILpy et Wayback injoignables le 28-12) -->
 
 ## Orígenes: el régimen unificado de jubilaciones de 1992 {#sec-ipsj-mise-en-place}
 
@@ -216,9 +216,13 @@ entró en vigencia al día siguiente [@ley7446_2024, art. 12]. Alarga el salario
 
 La ley enuncia su objeto solo a través de su título: «sustituyen, modifican e incorporan varias
 disposiciones del régimen legal del Instituto de Previsión Social» [@ley7446_2024]. La exposición de
-motivos del proyecto del Poder Ejecutivo no está identificada aquí, ni tampoco fuentes primarias
-sobre la situación de la caja de jubilaciones en ese momento; el contexto de la reforma no puede por
-tanto afirmarse. La misma ley reorganiza también el financiamiento del IPS, devolviéndole el
+motivos del proyecto del Poder Ejecutivo (Mensaje 180/2024) no está identificada aquí. El IPS da su
+propia versión en su balance de gestión de 2024: la ley procede de anteproyectos aprobados por su
+Consejo en 2024 (Resolución C.A. N° 029-001/2024) sobre la base reguladora, el redireccionamiento de
+aportes a favor del IPS y las transferencias de sus inmuebles, presentados entre los proyectos de
+reforma destinados a «el debido financiamiento de prestaciones económicas, recuperación paulatina del equilibrio en los fondos institucionales y extensión de la sostenibilidad actuarial» [@ips_bagp_2024, p. 14]. Es la
+exposición del instituto a posteriori; no se identifica aquí ninguna fuente primaria sobre la
+situación de la caja de jubilaciones al momento del proyecto. La misma ley reorganiza también el financiamiento del IPS, devolviéndole el
 adicional patronal del 2,5 % que cobraba para otros organismos ([Aportes al
 IPS](../cotisations_sociales/_ips.html#sec-ips-aportes)).
 
