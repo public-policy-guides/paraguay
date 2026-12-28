@@ -4,7 +4,7 @@
 - Site DNIT injoignable en direct (curl 000), comme SET, SILpy, IPS, BACN, MTESS ; Wayback « Temporarily Offline ».
 - **Passerelle r.jina.ai** : `https://r.jina.ai/https://www.dnit.gov.py/documents/d/global/resolucion-general-n-69_2020_-irp`
   rend le PDF officiel en texte (« Title: 05_11_RG IRP Ver. final », « Number of Pages: 18 », publié sur le site le
-  15-05-2023). Copie : `sources-paraguay/corpus/dnit/rg-69-2020-irp-dnit.jina.md` (registre, entrée « DNIT — normativa »).
+  15-05-2023). Copie : `~/data/policy-guides-sources/paraguay/corpus/dnit/rg-69-2020-irp-dnit.jina.md` (registre, entrée « DNIT — normativa »).
   Statut : V-primaire (texte officiel du site de l'administration ; conversion automatique, pas l'image).
 - Piste à réutiliser : r.jina.ai ouvre aussi le portail DNIT (page d'accueil lue) → autres R.G. et statistiques DNIT.
 

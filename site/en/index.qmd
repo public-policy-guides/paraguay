@@ -10,6 +10,10 @@ format:
 [Español](../es/index.html){lang="es"}
 :::
 
+::: {.objet-precis}
+This guide documents, scheme by scheme, Paraguay's taxes, social contributions, pensions and cash benefits: their history, the texts that govern them, each tied to its official publication (*Gaceta Oficial*, Registro Oficial), and the figures where series exist. Every statement points to the text or source on which it rests, so that the reader can check it. The parts follow the sequence of the national accounts, from the framework to the redistribution of income.
+:::
+
 ## Parts
 
 ::: {.sommaire-parties}
@@ -18,17 +22,27 @@ format:
 
 [The framework]{.etiquette-compte}
 
+The figures against which every volume is read: GDP, tax revenue, social security accounts and monetary poverty.
+
 - [The framework](./cadre/)
+
+  The aggregates of the economy and of public finances, then monetary poverty as measured by the INE, with the breaks in its series and the effect of social transfers.
 
 ### III. Income from work and activity {#partie-2}
 
 [Generation and allocation of primary income accounts]{.etiquette-compte}
 
+How income from work is earned: employment, informality and the legal minimum wage.
+
 - [The labour market](./marche_travail/)
+
+  Employment, unemployment and informality as the household survey measures them, and the legal minimum wage, its rules and its successive amounts since the 1993 Labour Code.
 
 ### IV. Taxes, contributions and benefits {#partie-3}
 
 [Secondary distribution of income account]{.etiquette-compte}
+
+What the State and the funds levy on income and pay to households: income tax and IVA, contributions to the IPS, contributory pensions and non-contributory benefits.
 
 - [Taxation](./fiscalite/)
 
@@ -36,9 +50,15 @@ format:
 
 - [Social contributions](./cotisations_sociales/)
 
+  Contributions to the IPS: who pays (employees, employers, pensioners, voluntary members), at what rate, how they are shared between funds, and the reforms since the unified scheme of 1992.
+
 - [Pensions](./retraites/)
 
+  Contributory pensions: the IPS scheme for wage earners and the Caja Fiscal for the public sector, with their rules, their reforms of 2024 and 2026, and their financing.
+
 - [Social benefits](./prestations_sociales/)
+
+  Non-contributory benefits: the universal pension for older persons, the Tekoporã conditional cash transfers and the Hambre Cero school meals, with their rules, their cost and their weight in household income.
 
 :::
 
