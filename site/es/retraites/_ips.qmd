@@ -387,7 +387,7 @@ No se identifica aquí ninguna modificación de la Ley 4426/2011: el piso ha con
 El anuario estadístico del IPS da el gasto presupuestario de su actividad «Gestión para jubilados y
 pensionados»: 2.288 miles de millones de PYG obligados en 2016 y 5.482 miles de millones en 2025, en
 guaraníes corrientes [@ips-anuario-estadistico-2025, p. 138]. La serie se presenta, junto a los
-aportes, en el volumen sobre los aportes sociales ([Aportes al IPS: recaudación](../cotisations_sociales/index.html#sec-ipsa-rendement)).
+aportes, en el volumen sobre los aportes sociales ([Aportes al IPS: recaudación](../cotisations_sociales/index.html#sec-ipsa-rendimiento)).
 En diciembre de 2025, el IPS contaba 112.637 beneficios de jubilación y pensión, por un monto mensual
 de 434,5 miles de millones de PYG [@ips-anuario-estadistico-2025, pp. 28-30]. Ese recuento es propio
 del instituto; no se empalma con el número de jubilados y pensionados que publica el Ministerio de
