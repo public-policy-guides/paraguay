@@ -1687,3 +1687,5 @@
       IFP 2026 p. 57 ; ≈ 0,7 % du PIB via 38,1 %, IFP 2025 p. 49 ; avec 3,3 : 2,2 % et 0,8 %). Restent : exécution 2026 complète
       (Situfin de décembre ou Informe Financiero 2026, pas encore publiés) ; matrícula MEC (estadistica.mec.gov.py et
       www.mec.gov.py à 000 le 28-12) ; série py-mef-fonae-asignacion et bloc tableau_series.
+- [ ] Ernesto (relations, 28-12) : en voyage, répondra vers le 04-01 (E01, retours) ; thèse reprise à l'UIB, trois articles
+      s'appuieront sur le modèle de microsimulation. Rien à faire d'ici là.
