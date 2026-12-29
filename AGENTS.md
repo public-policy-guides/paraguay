@@ -22,3 +22,10 @@ conventions de core (`../core/docs/conventions/`).
 - Toujours `uv run` pour Python.
 - Aucune affirmation sans source vérifiée (page ou PDF ouvert ; loi à la Gaceta Oficial ou à la BACN, pas le modèle).
 - Titres et vocabulaire espagnols : propositions à relire par un locuteur du pays ; rien sans texte officiel en espagnol.
+- Seconde langue (consigne du rédacteur) : `../core/docs/conventions/traduction.md` (Q280 a). Modification courante =
+  co-rédaction en + es dans le même commit, sans realign ; traduction machine puis relecture réservée à une première
+  traduction de volume ou à un rattrapage. À chaque PR, le contrôle traduction de `ppg-verify-all` (blocking = "new") ;
+  `ppg-translate parity --meaning DIR` sur les chapitres touchés quand le changement porte des chiffres ou des dates.
+- Politique IA : `../core/docs/conventions/politique-ia.md` (Q308 a). Trailer `Assisted-by: <modèle>` sur tout commit
+  produit avec un agent, sous-agents compris ; phrase type sur la page « About » (`site/<langue>/about.qmd`) ; case
+  « relu » = `verification.yml`.

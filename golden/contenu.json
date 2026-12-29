@@ -1,7 +1,18 @@
 {
  "format": 2,
- "n_pages": 53,
+ "n_pages": 55,
  "pages": {
+  "en/about.html": {
+   "empreinte": "402961be659e8ea39bc40900d7c4606dbdac90a3",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "eb504ba616a4717b3ecb24820c6b3de4e3cc9b0d",
+   "figures": 0,
+   "mots_prose": 92,
+   "n_cellules": 0,
+   "titres": [
+    "About this guide"
+   ]
+  },
   "en/cadre/_glossaire.html": {
    "empreinte": "169107d2d73af990dbb2066a912ea0d387034396",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
@@ -581,6 +592,17 @@
     "1.1 Policies and their founding texts",
     "1.2 How this volume is organised",
     "1.3 Related topics"
+   ]
+  },
+  "es/about.html": {
+   "empreinte": "a8ef139ed92e9cdcae7bc3ee98811d040c53ef2b",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "53239542fd1501ea3ad4ad38fd9ad843844b3af8",
+   "figures": 0,
+   "mots_prose": 101,
+   "n_cellules": 0,
+   "titres": [
+    "Acerca de esta guía"
    ]
   },
   "es/cadre/_glossaire.html": {
