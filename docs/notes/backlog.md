@@ -1615,7 +1615,7 @@
 - [x] openfisca-paraguay#24 fusionnée (366ce76, 0.8.1, CI verte, métadonnées seules) : liens Gaceta du salaire minimum
   2016-2026 (2017 = Decreto 7351/2017, Gaceta 124, au lieu de la fiche MTESS), Decreto 3816/2020, Ley 7322/2024, Ley
   2421/2004 sur la BACN au lieu de Justia. Après : 53 officiels, 12 secondaires, 0 sans lien. Sources : references.json du guide.
-- [ ] Lot MOD-14-A (sans texte primaire, décisions 14-15 / Q97-Q98) : Tekoporã `montos.*` (4, CEPAL 2020), `tope_familia`
+- [~] Lot MOD-14-A (29-12 : Q97 a et Q98 b déjà appliquées dans le modèle — montants Tekoporã « página MDS / prensa » avec ADVERTENCIA, valor_diario 18 000 G marqué déclaration MDS ; ne reste que l'attente d'une résolution MDS des montants) (sans texte primaire, décisions 14-15 / Q97-Q98) : Tekoporã `montos.*` (4, CEPAL 2020), `tope_familia`
   (presse 2023-2024), Hambre Cero `valor_diario` (presse) : rester secondaires tant que le MDS ne publie pas de résolution.
 - [ ] Lot MOD-14-B (liens à trouver, sites .gov.py à 000 le 28-12) : Decreto 2787/2019 (Gaceta 214, 04-11-2019 ; lien
   impuestospy) pour `irp.rentas_servicios.bareme` et `mna` ; Decreto 1909/2024 (texte Gaceta non identifié ; copie ARP de
