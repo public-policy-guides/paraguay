@@ -1617,7 +1617,12 @@
   2421/2004 sur la BACN au lieu de Justia. Après : 53 officiels, 12 secondaires, 0 sans lien. Sources : references.json du guide.
 - [~] Lot MOD-14-A (29-12 : Q97 a et Q98 b déjà appliquées dans le modèle — montants Tekoporã « página MDS / prensa » avec ADVERTENCIA, valor_diario 18 000 G marqué déclaration MDS ; ne reste que l'attente d'une résolution MDS des montants) (sans texte primaire, décisions 14-15 / Q97-Q98) : Tekoporã `montos.*` (4, CEPAL 2020), `tope_familia`
   (presse 2023-2024), Hambre Cero `valor_diario` (presse) : rester secondaires tant que le MDS ne publie pas de résolution.
-- [ ] Lot MOD-14-B (liens à trouver, sites .gov.py à 000 le 28-12) : Decreto 2787/2019 (Gaceta 214, 04-11-2019 ; lien
+- [~] Lot MOD-14-B (29-12, Q335 a) : Decreto 2787/2019 TROUVÉ (Gaceta 214 p. 38, detalle 61137 ; openfisca-paraguay#30, 0.8.7).
+  Introuvables le 29-12 : Decreto 1909/2024 (date 17-06-2024 ; recherche de la Gaceta en ligne sans résultat hors session
+  navigateur ; relais : Res. MTESS 507/2024 sur arp.org.py) ; Res. MDS 433/2024 (biblioteca.mds.gov.py 502, Wayback 429) ;
+  résolution MDS des montants Tekoporã (aucune trace, presse seule) ; calendrier MEC 2025 = Res. MEC N° 1963 du 13-12-2024
+  (181 jours selon IP et ABC ; texte non trouvé, mec.gov.py 000) ; BACN et SILpy sans réponse. Énoncé initial :
+  Lot MOD-14-B (liens à trouver, sites .gov.py à 000 le 28-12) : Decreto 2787/2019 (Gaceta 214, 04-11-2019 ; lien
   impuestospy) pour `irp.rentas_servicios.bareme` et `mna` ; Decreto 1909/2024 (texte Gaceta non identifié ; copie ARP de
   la Res. MTESS 507/2024) ; Res. MDS 433/2024 (Manual Tekoporã) lien profond au lieu de biblioteca.mds.gov.py (5 `maximos.*`) ;
   Hambre Cero `dias_clase_anuales` (Decreto 1584 art. 5 en documentation, 180 jours = document MDS).
