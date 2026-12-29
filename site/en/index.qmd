@@ -18,17 +18,17 @@ This guide documents, scheme by scheme, Paraguay's taxes, social contributions, 
 
 ::: {.sommaire-parties}
 
-- [The framework](./cadre/)
+### I. [The framework](./cadre/) {#partie-1}
 
-  The aggregates of the economy and of public finances, then monetary poverty as measured by the INE, with the breaks in its series and the effect of social transfers.
+[The framework]{.etiquette-compte}
 
-  [The framework]{.etiquette-compte}
+The aggregates of the economy and of public finances, then monetary poverty as measured by the INE, with the breaks in its series and the effect of social transfers.
 
-- [The labour market](./marche_travail/)
+### III. [The labour market](./marche_travail/) {#partie-2}
 
-  Employment, unemployment and informality as the household survey measures them, and the legal minimum wage, its rules and its successive amounts since the 1993 Labour Code.
+[Generation and allocation of primary income accounts]{.etiquette-compte}
 
-  [Generation and allocation of primary income accounts]{.etiquette-compte}
+Employment, unemployment and informality as the household survey measures them, and the legal minimum wage, its rules and its successive amounts since the 1993 Labour Code.
 
 ### IV. Taxes, contributions and benefits {#partie-3}
 
