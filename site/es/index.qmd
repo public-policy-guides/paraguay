@@ -18,13 +18,13 @@ Esta guía documenta, programa por programa, los impuestos, los aportes a la seg
 
 ::: {.sommaire-parties}
 
-- [El marco](./cadre/)
+### I. [El marco](./cadre/) {#partie-1}
 
-  Los agregados de la economía y de las finanzas públicas, y luego la pobreza monetaria medida por el INE, con las rupturas de su serie y el efecto de las transferencias sociales.
+Los agregados de la economía y de las finanzas públicas, y luego la pobreza monetaria medida por el INE, con las rupturas de su serie y el efecto de las transferencias sociales.
 
-- [El mercado de trabajo](./marche_travail/)
+### III. [El mercado de trabajo](./marche_travail/) {#partie-2}
 
-  El empleo, el desempleo y la informalidad tal como los mide la encuesta de hogares, y el salario mínimo legal, sus reglas y sus montos sucesivos desde el Código del Trabajo de 1993.
+El empleo, el desempleo y la informalidad tal como los mide la encuesta de hogares, y el salario mínimo legal, sus reglas y sus montos sucesivos desde el Código del Trabajo de 1993.
 
 ### IV. Impuestos, cotizaciones y prestaciones {#partie-3}
 
