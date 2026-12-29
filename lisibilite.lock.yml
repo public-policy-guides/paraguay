@@ -3,32 +3,23 @@
 _codes: [A1, A2, A3, B1, B2, B3, C1, C2, C3, C4, C5, C6, D1, D2]
 site/en/cadre/_macro.qmd: {B2: 1}
 site/en/cadre/_pauvrete.qmd: {B2: 1}
-site/en/cadre/index.qmd: {C4: 1}
 site/en/cotisations_sociales/_ips.qmd: {C1: 1}
 site/en/fiscalite/_irp.qmd: {B2: 1, C1: 1}
 site/en/fiscalite/_iva.qmd: {B2: 1, C1: 1, C4: 1}
-site/en/fiscalite/index.qmd: {C4: 1}
 site/en/marche_travail/_emploi.qmd: {B2: 1}
-site/en/marche_travail/_salaire_minimum.qmd: {B2: 1, B3: 1, C1: 2}
-site/en/marche_travail/index.qmd: {C4: 1}
+site/en/marche_travail/_salaire_minimum.qmd: {B2: 1, B3: 1, C1: 1}
 site/en/prestations_sociales/_hambre_cero.qmd: {B2: 1, C1: 1}
 site/en/prestations_sociales/_pension_universal.qmd: {B2: 1, C1: 1}
 site/en/prestations_sociales/_tekopora.qmd: {B2: 1, C1: 1}
-site/en/prestations_sociales/index.qmd: {C4: 1}
 site/en/retraites/_caja_fiscal.qmd: {B2: 1, B3: 1, C1: 1}
 site/en/retraites/_ips.qmd: {B2: 1, C1: 1}
-site/en/retraites/index.qmd: {C4: 1}
-site/es/cadre/index.qmd: {C4: 1}
 site/es/cotisations_sociales/_ips.qmd: {C1: 1}
 site/es/fiscalite/_irp.qmd: {C1: 1}
 site/es/fiscalite/_iva.qmd: {C1: 1, C4: 1}
-site/es/fiscalite/index.qmd: {B1: 1, C4: 1}
-site/es/marche_travail/_salaire_minimum.qmd: {B3: 1, C1: 2}
-site/es/marche_travail/index.qmd: {C4: 1}
+site/es/fiscalite/index.qmd: {B1: 1}
+site/es/marche_travail/_salaire_minimum.qmd: {B3: 1, C1: 1}
 site/es/prestations_sociales/_hambre_cero.qmd: {C1: 1}
 site/es/prestations_sociales/_pension_universal.qmd: {C1: 1}
 site/es/prestations_sociales/_tekopora.qmd: {C1: 1}
-site/es/prestations_sociales/index.qmd: {C4: 1}
 site/es/retraites/_caja_fiscal.qmd: {B3: 1, C1: 1}
 site/es/retraites/_ips.qmd: {C1: 1}
-site/es/retraites/index.qmd: {C4: 1}
