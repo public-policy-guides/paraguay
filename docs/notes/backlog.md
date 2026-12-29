@@ -1651,7 +1651,8 @@
   salario_imponible_ips, irp_servicios_* (4), irp_capital_* (4), idu, tekopora_* (5), hambre_cero.
 - [ ] Reports MOD-14 partie 2 : exonération des intérêts de dépôts (Ley 6380 art. 56 num. 12) non modélisée (l'EPHC ne
   distingue pas l'origine des intérêts : choix à faire) ; seuil art. 62 « ingresos brutos gravados » testé sur la renta
-  bruta après IPS (lecture à confirmer sur le Decreto 3184/2019, PDF scanné) ; PAM non modélisé : bétail, vulnérabilité.
+  bruta après IPS ([x] 29-12 : Decreto 3184/2019, Anexo art. 60 p. 403 et art. 64 p. 404, Gaceta 253 : G 80 M sur les « ingresos
+  gravados », muet sur les aportes ; test conservé (Ley 6380 art. 63 al. 2), référence ajoutée, openfisca-paraguay#28, 0.8.5) ; PAM non modélisé : bétail, vulnérabilité.
 
 ## GUI-30 (roadmap, 28-12) — lisibilité, part du Paraguay
 - [x] Constats `ppg-check-layout` (seuils D1 250 / D2 1200) : 100 → 60. D1 34 → 0 (paragraphes coupés à une fin de phrase
@@ -1689,3 +1690,9 @@
       www.mec.gov.py à 000 le 28-12) ; série py-mef-fonae-asignacion et bloc tableau_series.
 - [ ] Ernesto (relations, 28-12) : en voyage, répondra vers le 04-01 (E01, retours) ; thèse reprise à l'UIB, trois articles
       s'appuieront sur le modèle de microsimulation. Rien à faire d'ici là.
+- [x] (29-12) Q280 a et Q308 a (core#405, core#406) : conventions citées dans AGENTS.md ; page About / Acerca de en + es avec
+      la phrase type (PR #118, golden recapturé). Trailer Assisted-by sur les commits dès le 29-12. Note : ppg-structure
+      (core c0b69d2 et fe3abcd) reformate le sommaire des parties aplaties de index.qmd (liste → titres) : écart non appliqué,
+      à signaler à core si voulu.
+- [x] (29-12) GUI-25 à clore : Q209-Q213, Q216 appliquées (objet en + es, liens ~/projets supprimés, gaceta-textes.csv commité
+      032300f, courriel envoyé et réponse d'Ernesto le 28-12).
