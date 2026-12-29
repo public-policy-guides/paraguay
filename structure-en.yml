@@ -29,6 +29,7 @@ site:
   pages_generales:
   - index
   - {id: contribute, menu: true}
+  - {id: about, menu: true}
 parties:
 - titre: I. The framework
   compte: cadre

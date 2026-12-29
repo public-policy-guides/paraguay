@@ -1,0 +1,7 @@
+---
+title: "Acerca de esta guía"
+---
+
+Esta guía se redacta y programa con la ayuda de agentes de inteligencia artificial, bajo la dirección de su autor. Las cifras y las referencias jurídicas remiten a fuentes conservadas. Los textos aún no revisados por una persona se señalan como borradores.
+
+Cada capítulo indica si una persona lo ha revisado; un capítulo sin esa indicación es un borrador. Las leyes y los decretos se citan según su publicación en la *Gaceta Oficial* o en la Biblioteca y Archivo Central del Congreso Nacional (BACN), y las cifras según las publicaciones de la institución que las emite, cada una con su fecha.
