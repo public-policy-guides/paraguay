@@ -1625,7 +1625,7 @@
   `umbral_pobreza_extrema` (INE, à recouper), `idu.tasa_residentes` (Ley 6380 art. 43), `irp.alquileres_renta_neta_presunta`
   (art. 59), Hambre Cero `valor_diario` et `dias_clase_anuales` : lire l'article cité, ajouter au guide ou noter la lecture.
 - [x] Lot MOD-14-D FAIT (28-12, openfisca-paraguay#26) : IVA 2020-01-01 (Decreto 3107/2019 art. 4, date d'effet non vérifiée, noté dans la documentation du paramètre).
-- [ ] Lot MOD-14-E (parties 2-3 de l'issue #2 ; cas types FAITS 28-12, #26, formules restent) : formules (`ingresos`, `impuestos`, `beneficios`) et cas types A/B/C ; non commencé.
+- [x] Lot MOD-14-E (fait : cas types #26, formules #27 ; parties 2-3 de l'issue #2 ; cas types FAITS 28-12, #26, formules restent) : formules (`ingresos`, `impuestos`, `beneficios`) et cas types A/B/C ; non commencé.
 - [x] (28-12, roadmap) ppg-core monté sur core#361 (7b914f6), `ppg-agents --configure` relancé (documentaliste, juriste, opencode.json).
 - [x] MOD-14-C (roadmap, 28-12) : 11 paramètres non vérifiés par le guide, relus sur le corpus du dépôt de sources.
   Vérifiés (8) : Tekoporã `maximos.*` ×5 (Res. MDS 433/2024, Anexo I § 1.1.4, PDF scanné p. 5, OCR : enfants 4, enceinte 1,
@@ -1634,7 +1634,7 @@
   Texte manquant (3) : `tope_familia` (attendu : résolution MDS des montants, objet 846, 09-2023 ; lot A / Q97) ;
   Hambre Cero `valor_diario` (aucun texte par élève ; Q98) et `dias_clase_anuales` (attendu : résolution MEC du calendrier
   scolaire 2024-2025 ; 180 = document MDS 2025). Bilan : 24 sur 27 vérifiés sur texte primaire, 3 manquants.
-- [ ] Report MOD-14 : âge des enfants Tekoporã — manuel « de 0 a 18 años », modèle `edad < 18` ; borne à trancher sur un
+- [x] Report MOD-14 : âge des enfants Tekoporã (29-12 : 18 inclus, Manual § 1.1.4 p. 5, § 4.1.5 p. 6, p. 12 ; openfisca-paraguay#29, 0.8.6) — manuel « de 0 a 18 años », modèle `edad < 18` ; borne à trancher sur un
   texte plus précis (Decreto 7743/2011 ?), ne pas changer sans lecture.
 - [ ] Report MOD-14 : les 8 vérifiés hors guide n'ont pas de paramètre du guide (raccord 16/27 inchangé) ; les ajouter au
   guide (Tekoporã maximos, IDU, IRP alquileres) si un volume les traite.
@@ -1649,7 +1649,7 @@
   `paam_monto` (exclusions Ley 6381 nouvel art. 3 / Ley 7322 art. 12 : salaire, jubilación, contribuable IRP ; âges Ley
   7322 art. 3 : 60 handicap sévère, 55 indigènes ; 2 paramètres, 6 tests). Relues sans écart : IPS (2 formules),
   salario_imponible_ips, irp_servicios_* (4), irp_capital_* (4), idu, tekopora_* (5), hambre_cero.
-- [ ] Reports MOD-14 partie 2 : exonération des intérêts de dépôts (Ley 6380 art. 56 num. 12) non modélisée (l'EPHC ne
+- [~] Reports MOD-14 partie 2 (29-12 : art. 56 num. 12 modélisé par une entrée exonérée, openfisca-paraguay#29 ; art. 62 fait, #28 ; reste PAM bétail/vulnérabilité et le classement des intérêts de l'EPHC) : exonération des intérêts de dépôts (Ley 6380 art. 56 num. 12) non modélisée (l'EPHC ne
   distingue pas l'origine des intérêts : choix à faire) ; seuil art. 62 « ingresos brutos gravados » testé sur la renta
   bruta après IPS ([x] 29-12 : Decreto 3184/2019, Anexo art. 60 p. 403 et art. 64 p. 404, Gaceta 253 : G 80 M sur les « ingresos
   gravados », muet sur les aportes ; test conservé (Ley 6380 art. 63 al. 2), référence ajoutée, openfisca-paraguay#28, 0.8.5) ; PAM non modélisé : bétail, vulnérabilité.
@@ -1696,3 +1696,6 @@
       à signaler à core si voulu.
 - [x] (29-12) GUI-25 à clore : Q209-Q213, Q216 appliquées (objet en + es, liens ~/projets supprimés, gaceta-textes.csv commité
       032300f, courriel envoyé et réponse d'Ernesto le 28-12).
+- [ ] (29-12) MOD-14, choix pour openfisca-paraguay-data (pas ce dépôt) : verser les intérêts de l'EPHC dans
+      `ingreso_intereses_depositos_exonerados` (dépôts, coopératives) plutôt que `ingreso_intereses` (taxés) ; l'EPHC ne
+      distingue pas l'origine. Options : (a) tout exonéré (cas courant des ménages), (b) tout taxé (statu quo), reco (a).
