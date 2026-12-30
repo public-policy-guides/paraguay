@@ -376,6 +376,7 @@ citations:
     Libellé « Ley N° 6380 » sans année : forme des titres des étapes ; ne pas écrire « 6380/2019 », que citent aussi
     les titres des décrets d'application.
 - texte_cite: Ley N° 125
+  cle: ley125_1991
   url: https://www.bacn.gov.py/leyes-paraguayas/2345/x
   fichiers:
   - dispositifs/iva.yml
@@ -389,6 +390,68 @@ citations:
     ; art. 77 (hecho generador de l'IVA) à 96 et art. 253 (vigencia des normes sur les tributs) présents. Libellé
     « Ley N° 125 » sans année : voir le rapport (collision possible avec « Gaceta Oficial N° 125 » du titre d'un
     décret SML).
+- texte_cite: Ley N° 3358
+  cle: ley3358_2007
+  url: >-
+    https://www.bacn.gov.py/leyes-paraguayas/3411/ley-n-3358-amplia-y-modifica-el-articulo-6-numeral-4-inciso-c-de-la-ley-n-242104-de-reordenamiento-administrativo-y-de-adecuacion-fiscal-que-modifica-el-articulo-83-de-la-ley-n-12591-que-establece-el-nuevo-regimen-tributario
+  fichiers:
+  - dispositifs/iva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-3358-2007-bacn.html
+  sha256: 4d4d58b98d879bc18b4113ac9fb1eef3f329464dbdcd36a2a8dbfe00808e8ed0
+  statut: verifie
+  page_constatee: art. 1
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN (copie Wayback du 16-04-2026) : « Ley Nº 3358 — Amplía y modifica el artículo 6°, numeral 4, inciso c) de
+    la Ley N° 2421/04 … que modifica el artículo 83 de la Ley N° 125/91 », promulgation 18-10-2007, publication
+    13-11-2007 ; art. 1 présent (ajoute « inicial y preescolar » à la liste des niveaux d'enseignement de l'inciso c, par
+    comparaison avec la fiche BACN de la Ley 2421). Numéro de la Gaceta non lu.
+- texte_cite: Ley N° 5061
+  cle: ley5061_2013
+  url: https://www.bacn.gov.py/leyes-paraguayas/4738/ley-n-5061-modifica-disposiciones-de-la-ley-n-125-del-9-de-enero-de-1992-
+  fichiers:
+  - dispositifs/iva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-5061-2013-bacn.html
+  sha256: f3985a9ad6d1c803c0b8601a428779be00a684b7e322cb483bc27c22cc78b0a0
+  statut: verifie
+  page_constatee: arts. 3, 14
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN (copie Wayback du 19-12-2017) : « Ley Nº 5061 — Modifica disposiciones de la Ley N° 125 del 9 de enero
+    de 1992 … y dispone otras medidas de carácter tributario », promulgation 04-10-2013, publication 08-10-2013 ; art. 3
+    (nouveaux arts. 83, 85, 87, 88 et 91 de l'IVA) et art. 14 (vigueur fixée par le Pouvoir exécutif dans les 90 jours)
+    présents. Vigueur : Decreto 1030/2013, art. 1. Numéro de la Gaceta non lu.
+- texte_cite: Ley N° 5143
+  cle: ley5143_2013
+  url: https://www.bacn.gov.py/leyes-paraguayas/4664/ley-n-5143-modifica-el-articulo-79-de-la-ley-n-12591-que-establece-el-nuevo-regimen-tributario-modificado-por-la-ley-n-242104
+  fichiers:
+  - dispositifs/iva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-5143-2013-bacn.html
+  sha256: 4f81ec6e17277ea6e781e023fa3ff2f51d449e256474bf0ca65cbbc586ffffd5
+  statut: verifie
+  page_constatee: arts. 1-2
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN (copie Wayback du 03-02-2020) : « Ley Nº 5143 — Modifica el artículo 79 de la Ley N° 125/91 … modificado
+    por la Ley N° 2.421/04 », promulgation 26-12-2013, publication 30-12-2013 ; art. 1 (nouvel art. 79) et art. 2
+    (habilitation du Pouvoir exécutif pour les exonérations de l'art. 83) présents. Citée dans les visas du Decreto
+    1030/2013 (Gaceta n° 249 du 30-12-2013).
+- texte_cite: Decreto N° 1030/2013
+  cle: decreto1030_2013
+  url: https://www.csj.gov.py/cache/lederes/G-249-30122013-D-1030-1.pdf
+  fichiers:
+  - dispositifs/iva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/gaceta-249-2013-12-30-decreto-1030-csj.pdf
+  sha256: 4703190f512f13f0a9d9266fec1a677552e8d1d9c8034f7f91185500231887d9
+  statut: verifie
+  page_constatee: '77'
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 249 du 30-12-2013, pp. 76 sqq (copie publiée sur le site de la CSJ ; 46 pages ; couche texte OCR
+    bruitée mais lisible) : Decreto N° 1030 « Por el cual se reglamenta el Impuesto al Valor Agregado (IVA) establecido
+    en la Ley N° 125/91 y sus modificaciones » ; art. 1 (p. 77) : art. 3 de la Ley 5061 en vigueur le 01-01-2014, sauf
+    la vente de produits fruitiers et horticoles à l'état naturel, taxée à partir du 01-01-2015 ; art. 3 (vigueur du
+    décret au lendemain de la publication, application au 01-01-2014).
 - texte_cite: Ley N° 7232/2024
   cle: ley7232_2024
   url: >-

@@ -235,12 +235,12 @@
    ]
   },
   "en/fiscalite/_iva.html": {
-   "empreinte": "6ed4b75f3d52a6fb301fc9d54de2f03b0faeadc9",
-   "empreinte_cellules": "3adf301c9f0616866ebc5142530b067b2be699d0",
+   "empreinte": "f3fcd4fbc0cf8f37cc284753ef05047bb996d2de",
+   "empreinte_cellules": "68f92172096b237e6fb043d846f429b81a27451e",
    "empreinte_titres": "86ec72815c3fc2a6ce9f4414ab4e04736b3be68d",
    "figures": 2,
-   "mots_prose": 7262,
-   "n_cellules": 275,
+   "mots_prose": 7421,
+   "n_cellules": 308,
    "titres": [
     "Table of contents",
     "3 Value added tax (IVA)",
@@ -261,8 +261,8 @@
    ]
   },
   "en/fiscalite/index.html": {
-   "empreinte": "18af68ae89d4d2c820ac3026ea1b2304acf481a6",
-   "empreinte_cellules": "e89a99a1280040cf36170f72faf764b69d004b4c",
+   "empreinte": "4728f9b61243c37953c58d684216eec70641ce2e",
+   "empreinte_cellules": "25d6cb7690aacd8e4f6e43d1b2868bdf5fb25806",
    "empreinte_titres": "05d4ef092433a030092dd814593010824e3c7303",
    "figures": 0,
    "mots_prose": 407,
@@ -597,8 +597,8 @@
    ]
   },
   "en/verification.html": {
-   "empreinte": "6429a5a01513bf3e3db65e1442649eac4ae87796",
-   "empreinte_cellules": "be2052cad544a3327ff6dc99e28e640529e9ca3a",
+   "empreinte": "3b1adc85ebd6fb1e6a89ba6ef3c8120b05451cbc",
+   "empreinte_cellules": "ee7e83a7d510f2847437a2f3f2c29fd8af16574c",
    "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
    "figures": 0,
    "mots_prose": 0,
@@ -840,12 +840,12 @@
    ]
   },
   "es/fiscalite/_iva.html": {
-   "empreinte": "4cabdc583321fcce0568aafaa3054c248e603bcf",
-   "empreinte_cellules": "d4b70c27e47940b7d766d276d4198683dc8a116d",
+   "empreinte": "2f9fe797363799cd13a2d92d0e5564dac1104750",
+   "empreinte_cellules": "b53e14b602eb24a1ba4affb0aa59722920b33ecc",
    "empreinte_titres": "0ddedd62385130bcd5784698fac6074d995db5c0",
    "figures": 2,
-   "mots_prose": 7719,
-   "n_cellules": 275,
+   "mots_prose": 7878,
+   "n_cellules": 308,
    "titres": [
     "Tabla de contenidos",
     "3 Impuesto al valor agregado (IVA)",
@@ -866,8 +866,8 @@
    ]
   },
   "es/fiscalite/index.html": {
-   "empreinte": "f0161b9e7e166d92de21721c2770ac8893b56941",
-   "empreinte_cellules": "5d08442b9525560723e24f9ff5535f60e929b28f",
+   "empreinte": "eca2f1df13c9136eadb40b34be6db193f9e182cf",
+   "empreinte_cellules": "2510cafeb0b5502d83a6ca5f8d657827b39a3b29",
    "empreinte_titres": "fd09d647f831425690db3dd24503c7be1a61bc94",
    "figures": 0,
    "mots_prose": 453,
@@ -1202,8 +1202,8 @@
    ]
   },
   "es/verification.html": {
-   "empreinte": "d85b541721e5c29e209c5884217c4786414ceefd",
-   "empreinte_cellules": "715a86236c9d5a3153104fc212815d53e9b83d98",
+   "empreinte": "29c68133a2ecdd78fadb81342f8f371979aa4d9e",
+   "empreinte_cellules": "0e5dd03fe70c2efc3de1bad0ee47038367cf1d58",
    "empreinte_titres": "8ebc1f38b56f3be1a9d4a38e506df6877cdfe89b",
    "figures": 0,
    "mots_prose": 0,
