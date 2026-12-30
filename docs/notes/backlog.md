@@ -1715,3 +1715,16 @@
 - [ ] Registre de citations du guide (`sources/citations-jo.yml`) absent : aucune disposition datée ne peut être prouvée
       (0/k au tableau de vérification). Geste : `ppg-verification --seed-citations`, puis `ppg-corpus verify --apply --promote`
       (Gaceta locale : 2 fascicules seulement ; BACN), puis `ppg-verification --fill-sha256`, puis `--write`.
+- [x] Registre des citations (#131) : 69 entrées (57 verifie, 12 a_verifier) ; 68/93 dispositions datées prouvées.
+- [ ] Textes sans copie officielle conservée (16) : Ley 5764/2016, 4673/2012, 7067/2023 (BACN) ; Decretos 1909/2024,
+      6225/2026, 2519/2024, 3139/2024 (Gaceta 265), 2787/2019 (Gaceta 214 p. 38, lue en ligne le 29-12, non versée), 3107/2019,
+      5584/2021, 6738/2022, 8175/2022 (Gaceta 217) ; Leyes 4933/2013 (Gaceta 217), 4426/2011 (Gaceta 178), 4087/2011
+      (Gaceta 97), 69/1968 (Registro Oficial). À verser au dépôt de sources (corpus/gaceta, corpus/bacn) puis registre.
+- [ ] a_verifier : copies non officielles (DL 17.071/1943, DL 1860/1950, Ley 1/1909, Ley 7609/2025, compilation MEF
+      1937-1945) ; compilation IPS (Leyes 1085/1965, 427 et 430/1973, 1286/1987) ; Res. MTESS 507/2024 (PDF signé, hébergé
+      par l'ARP : question à l'auteur) ; Decreto 9371/2012 (arts. 38-63) et 6560/2016 (corps OCR) ; Decreto 7047/2022 (corps
+      absent du PDF : retélécharger Gaceta 74388/74390).
+- [ ] Dispositifs (signalés par le juriste, non modifiés) : tekopora, Decreto 4615/2015 porte la clé mds_res433_2024 (prouvé
+      par la Res. 433 qui le cite) ; ips-aportes, Ley 5407/2015 « art. 25 d) » → art. 26 d) (Gaceta 195 p. 9) ; Ley 98/1992
+      datée 31-12-1992 (BACN : promulgation 03-12, publication 22-12-1992) ; textes sans clé ni année (Ley 125, 344, 5407) :
+      ajouter une cle.
