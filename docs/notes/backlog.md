@@ -1681,8 +1681,9 @@
       identique au gazette.sqlite déjà en place (2 070 notices sure + 2 fascicules, 204 fascicules ; --check --strict OK).
       .pi/mcp.json déclare ppg-mcp ; essais : gazette_status, gazette_search « 8325 » (Decreto 8325/2017, lien
       detalle_publicacion/50132), gazette_issue 2017.
-- [ ] Reports TXT-10 : ancien chemin official-gazettes/paraguay à supprimer (accord de l'auteur, après sauvegarde) ;
-      entrée MANIFEST.yml propre au sous-dossier (proposée par ppg-move, accord) ; numéro de Gaceta (`journal`) vide dans les
+- [x] Ancien chemin official-gazettes/paraguay supprimé le 30-12 (Q359 a, après restic 038ffb38 ; 543 fichiers au même inode
+      au nouveau chemin) ; renvois corrigés (guide #126, sources #17).
+- [ ] Reports TXT-10 : entrée MANIFEST.yml propre au sous-dossier (proposée par ppg-move, accord) ; numéro de Gaceta (`journal`) vide dans les
       notices (colonne gaceta_numero vide dans gaceta-textes.csv pour ces notices : à remplir depuis les pages detalle) ; couverture 2017-2019 seulement (Ley 7446/2024 absente).
 
 - [x] SOC-07a G3 (28-12) : PR #114 (ppg-core core#386, [traduction] blocking = "new", registre traduction orphelin vidé) ;
