@@ -1728,3 +1728,10 @@
       par la Res. 433 qui le cite) ; ips-aportes, Ley 5407/2015 « art. 25 d) » → art. 26 d) (Gaceta 195 p. 9) ; Ley 98/1992
       datée 31-12-1992 (BACN : promulgation 03-12, publication 22-12-1992) ; textes sans clé ni année (Ley 125, 344, 5407) :
       ajouter une cle.
+- [x] TXT-19 (30-12) : modifications de la Ley 125/1991 (IVA) : étapes 2007 (Ley 3358, art. 83), 2013 (Ley 5143, art. 79),
+      2014 (Ley 5061 art. 3 et Decreto 1030/2013) sur copies BACN (Wayback) et Gaceta 249/2013 ; 2004 repointée vers la BACN.
+      Registre : 71/96 dispositions prouvées (IVA 9/14).
+- [ ] TXT-19 reste : date effective de l'IVA (art. 253, suspension possible) et passage 8 % → 10 % (art. 128 : deux ans
+      après la vigencia) : Gaceta 1992-1995, OCR ; n° de Gaceta des Leyes 2421, 3358, 5061, 5143 ; étape 2004 à étoffer
+      (art. 6 touche aussi arts. 78-88, dont 83) ; absence d'autres lois IVA 2008-2019 non prouvée (liste DNIT : 2421, 3358,
+      5061, 5143) ; BACN en erreur 522 le 30-12 (copies Wayback).

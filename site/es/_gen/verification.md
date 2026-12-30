@@ -6,7 +6,7 @@
 | cadre | [Pobreza monetaria](cadre/_pauvrete.html) | primer borrador |
 | cotisations_sociales | [Aportes a la seguridad social (IPS)](cotisations_sociales/_ips.html) | primer borrador — 11/17 disposiciones fechadas probadas por un texto conservado |
 | fiscalite | [Impuesto a la renta personal (IRP)](fiscalite/_irp.html) | primer borrador — 9/11 disposiciones fechadas probadas por un texto conservado |
-| fiscalite | [Impuesto al valor agregado (IVA)](fiscalite/_iva.html) | primer borrador — 6/11 disposiciones fechadas probadas por un texto conservado |
+| fiscalite | [Impuesto al valor agregado (IVA)](fiscalite/_iva.html) | primer borrador — 9/14 disposiciones fechadas probadas por un texto conservado |
 | marche_travail | [Empleo e informalidad: lo que miden las encuestas](marche_travail/_emploi.html) | primer borrador |
 | marche_travail | [El salario mínimo legal](marche_travail/_salaire_minimum.html) | primer borrador — 10/13 disposiciones fechadas probadas por un texto conservado |
 | prestations_sociales | [Pensión universal para personas adultas mayores](prestations_sociales/_pension_universal.html) | primer borrador — 5/7 disposiciones fechadas probadas por un texto conservado |

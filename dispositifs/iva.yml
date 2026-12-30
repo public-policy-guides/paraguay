@@ -92,6 +92,7 @@ etapes:
     textes:
       - titre: Ley N° 125 Que establece el nuevo régimen tributario
         article: Libro III, Título 1, arts. 77-96 (IVA) ; art. 253 (vigencia)
+        cle: ley125_1991
         url: https://www.bacn.gov.py/leyes-paraguayas/2345/ley-n-125-establece-el-nuevo-regimen-tributario
 
   - periode: "2004"
@@ -129,8 +130,136 @@ etapes:
     textes:
       - titre: Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal
         article: art. 6 (nuevo art. 91 de la Ley N° 125/1991)
-        url: https://paraguay.justia.com/nacionales/leyes/ley-2421-jul-5-2004/gdoc/
-        lecture: texte lu sur relais non officiel (paraguay.justia.com) ; comparaison officieuse MEF
+        cle: ley2421_2004
+        url: https://www.bacn.gov.py/leyes-paraguayas/2275/ley-n-2421-reordenamiento-administrativo-y-de-adecuacion-fiscal
+        lecture: fiche BACN (copie conservée) ; art. 6 lu (modifie les arts. 78-83, 85-88 et 91 de la Ley 125/1991) ; promulgation 05-07-2004, publication 07-07-2004
+
+  - periode: "2007"
+    id: iva-2007
+    nature: >
+      Extension of the exemption for for-profit educational entities recognised by the Ministry of
+      Education (or by law) to pre-school education ("educación inicial y preescolar"), in addition
+      to basic, secondary, technical, tertiary and university education (art. 83, point 4, item c,
+      as set by Ley 2421/2004, art. 6). The exemption still does not apply to the import or local
+      purchase of goods and services by these entities, which remain subject to the tax as importer
+      or buyer.
+    date_effet: "2007-11-13"
+    portee: etape
+    statut: verifie
+    regime: exoneraciones
+    avant: "Ley 2421/2004 text of art. 83, point 4.c: exemption for educational entities for basic, secondary, technical, tertiary and university education"
+    apres: "item c) rewritten: pre-school education added to the exempted levels; no exemption for the entities' imports and local purchases"
+    traductions:
+      es:
+        periode: "2007"
+        nature: >
+          Extensión de la exoneración de las entidades educativas con fines de lucro reconocidas
+          por el Ministerio de Educación y Cultura (o por ley) a la educación inicial y preescolar,
+          además de la escolar básica, media, técnica, terciaria y universitaria (art. 83,
+          numeral 4, inciso c, tal como lo fijó el art. 6 de la Ley 2421/2004). La exoneración
+          sigue sin aplicarse a la importación ni a la compra local de bienes y la contratación de
+          servicios de estas entidades, que quedan sometidas a las obligaciones tributarias del
+          importador o del adquirente.
+        avant: >-
+          texto de la Ley 2421/2004, art. 83, numeral 4.c: exoneración de las entidades educativas
+          para la educación escolar básica, media, técnica, terciaria y universitaria
+        apres: >-
+          inciso c) reescrito: educación inicial y preescolar agregada a los niveles exonerados;
+          sin exoneración para las importaciones y compras locales de las entidades
+    textes:
+      - titre: Ley N° 3358 que amplía y modifica el artículo 6°, numeral 4, inciso c) de la Ley N° 2421/2004 (art. 83 de la Ley N° 125/1991)
+        article: art. 1
+        cle: ley3358_2007
+        url: https://www.bacn.gov.py/leyes-paraguayas/3411/ley-n-3358-amplia-y-modifica-el-articulo-6-numeral-4-inciso-c-de-la-ley-n-242104-de-reordenamiento-administrativo-y-de-adecuacion-fiscal-que-modifica-el-articulo-83-de-la-ley-n-12591-que-establece-el-nuevo-regimen-tributario
+        lecture: fiche BACN (copie Wayback conservée) comparée à la fiche BACN de la Ley 2421/2004 ; promulgation 18-10-2007, publication 13-11-2007 ; pas de clause de vigencia propre (date d'effet = publication) ; numéro de la Gaceta non lu
+
+  - periode: "2013"
+    id: iva-2013
+    nature: >
+      New wording of the article defining IVA taxpayers (art. 79 of Ley 125/1991): professionals
+      with university degrees are taxpayers whatever their income; other individuals providing
+      independent personal services are taxpayers above one monthly minimum wage on average (or for
+      an invoice above it). The law also authorises the executive branch to set the scope, forms
+      and conditions of the exemptions of art. 83 (art. 2).
+    date_effet: "2013-12-30"
+    portee: etape
+    statut: verifie
+    regime: servicios_personales
+    avant: "art. 79 as set by Ley 2421/2004, art. 6"
+    apres: "art. 79 rewritten by Ley 5143/2013; executive branch authorised to regulate the exemptions of art. 83"
+    traductions:
+      es:
+        periode: "2013"
+        nature: >
+          Nueva redacción del artículo que define los contribuyentes del IVA (art. 79 de la Ley
+          125/1991): los profesionales universitarios son contribuyentes cualquiera sea su
+          ingreso; las demás personas físicas que prestan servicios personales de forma
+          independiente lo son por encima de un salario mínimo mensual en promedio (o por una
+          factura superior). La ley autoriza además al Poder Ejecutivo a fijar el alcance, las
+          formas y condiciones de las exoneraciones del art. 83 (art. 2).
+        avant: "art. 79 según la Ley 2421/2004, art. 6"
+        apres: >-
+          art. 79 reescrito por la Ley 5143/2013; Poder Ejecutivo autorizado a reglamentar las
+          exoneraciones del art. 83
+    textes:
+      - titre: Ley N° 5143 que modifica el artículo 79 de la Ley N° 125/1991
+        article: arts. 1-2
+        cle: ley5143_2013
+        url: https://www.bacn.gov.py/leyes-paraguayas/4664/ley-n-5143-modifica-el-articulo-79-de-la-ley-n-12591-que-establece-el-nuevo-regimen-tributario-modificado-por-la-ley-n-242104
+        lecture: fiche BACN (copie Wayback conservée) ; promulgation 26-12-2013, publication 30-12-2013 ; pas de clause de vigencia propre (date d'effet = publication) ; la Gaceta n° 249 du 30-12-2013 la vise (Decreto 1030/2013)
+
+  - periode: "2014"
+    id: iva-2014
+    nature: >
+      Reform of the IVA by Ley 5061/2013 (art. 3: new arts. 83, 85, 87, 88 and 91 of Ley
+      125/1991). Agricultural products in the natural state, previously exempt, become taxable at
+      5 %; the 5 % rate is also set for real-property rental and sale, fruit and vegetable,
+      hunting and fishing products and the staple basket (rice, pasta, edible oils, yerba mate,
+      milk, eggs, uncooked meat, flour, iodised salt), loan interest and commissions, and
+      pharmaceuticals; 10 % for everything else; the executive branch may raise or set differential
+      rates between 5 % and 10 % for the 5 % categories. The law left the date of entry into force
+      to the executive branch: Decreto 1030/2013 (art. 1) sets 1 January 2014, except the sale of
+      fruit and vegetable products in the natural state, taxed from 1 January 2015.
+    date_effet: "2014-01-01"
+    portee: rupture
+    statut: verifie
+    regime: tasa_reducida
+    avant: "2004 text: agricultural products in the natural state exempt (art. 83, point 1.a), 5 % rate limited to the list of Ley 2421/2004 (art. 91)"
+    apres: "agricultural products taxed at 5 % (fruit and vegetables from 2015-01-01), 5 % list extended, 10 % general rate, executive branch may set rates between 5 % and 10 % for the 5 % categories"
+    traductions:
+      es:
+        periode: "2014"
+        nature: >
+          Reforma del IVA por la Ley 5061/2013 (art. 3: nuevos arts. 83, 85, 87, 88 y 91 de la Ley
+          125/1991). Los productos agropecuarios en estado natural, antes exonerados, pasan a
+          gravarse al 5 %; la tasa del 5 % se fija también para el arrendamiento y la enajenación
+          de inmuebles, los productos frutícolas y hortícolas, los bienes de la caza y la pesca y
+          la canasta familiar (arroz, fideos, aceites comestibles, yerba mate, leche, huevos,
+          carnes no cocinadas, harina, sal yodada), los intereses y comisiones de préstamos y los
+          productos farmacéuticos; 10 % para todos los demás casos; el Poder Ejecutivo puede
+          incrementar y fijar tasas diferenciales entre el 5 % y el 10 % para las categorías del
+          5 %. La ley dejó la fecha de vigencia al Poder Ejecutivo: el Decreto 1030/2013 (art. 1)
+          la fija el 1 de enero de 2014, salvo la enajenación de productos frutícolas y hortícolas
+          en estado natural, gravada desde el 1 de enero de 2015.
+        avant: >-
+          texto de 2004: productos agropecuarios en estado natural exonerados (art. 83, numeral
+          1.a), tasa del 5 % limitada a la lista de la Ley 2421/2004 (art. 91)
+        apres: >-
+          productos agropecuarios gravados al 5 % (frutas y hortalizas desde el 1-1-2015), lista
+          del 5 % ampliada, tasa general del 10 %, Poder Ejecutivo facultado a fijar tasas entre
+          el 5 % y el 10 % para las categorías del 5 %
+    textes:
+      - titre: Ley N° 5061 que modifica disposiciones de la Ley N° 125/1991
+        article: art. 3 (nuevos arts. 83, 85, 87, 88 y 91 de la Ley N° 125/1991) ; art. 14 (vigencia fijada por el Poder Ejecutivo)
+        cle: ley5061_2013
+        url: https://www.bacn.gov.py/leyes-paraguayas/4738/ley-n-5061-modifica-disposiciones-de-la-ley-n-125-del-9-de-enero-de-1992-
+        lecture: fiche BACN (copie Wayback conservée) ; promulgation 04-10-2013, publication 08-10-2013 ; arts. 83 et 91 comparés au texte de la Ley 2421/2004 (fiche BACN)
+      - titre: Decreto N° 1030 Por el cual se reglamenta el Impuesto al Valor Agregado
+        article: art. 1 (vigencia de l'art. 3 de la Ley N° 5061 à partir du 1-1-2014 ; fruits et légumes au 1-1-2015)
+        jo: Gaceta Oficial N° 249 del 30-12-2013, p. 77
+        cle: decreto1030_2013
+        url: https://www.csj.gov.py/cache/lederes/G-249-30122013-D-1030-1.pdf
+        lecture: copie de la Gaceta (pages 76 sqq) publiée sur le site de la CSJ, conservée
 
   - periode: "2020"
     id: iva-2020
