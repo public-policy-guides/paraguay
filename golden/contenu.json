@@ -1,13 +1,13 @@
 {
  "format": 2,
- "n_pages": 55,
+ "n_pages": 57,
  "pages": {
   "en/about.html": {
    "empreinte": "402961be659e8ea39bc40900d7c4606dbdac90a3",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "eb504ba616a4717b3ecb24820c6b3de4e3cc9b0d",
    "figures": 0,
-   "mots_prose": 92,
+   "mots_prose": 98,
    "n_cellules": 0,
    "titres": [
     "About this guide"
@@ -18,7 +18,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "e726320de5402adec3f9719c2eae020f6f116324",
    "figures": 0,
-   "mots_prose": 2288,
+   "mots_prose": 2400,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -65,7 +65,7 @@
    "empreinte_cellules": "edd4f7f8a1de0e3298863548d5fd0393efa5dcff",
    "empreinte_titres": "c841826688af738780b56b711dba84bc62b14bba",
    "figures": 5,
-   "mots_prose": 4198,
+   "mots_prose": 4222,
    "n_cellules": 268,
    "titres": [
     "Table of contents",
@@ -85,7 +85,7 @@
    "empreinte_cellules": "549e44a8f3f8cbefe8a7e0f59ca69a7669c21f2a",
    "empreinte_titres": "3ceb6c66a638e98a66cef8b27b0ae15c6842ad32",
    "figures": 9,
-   "mots_prose": 7726,
+   "mots_prose": 7805,
    "n_cellules": 995,
    "titres": [
     "Table of contents",
@@ -219,7 +219,7 @@
    "empreinte_cellules": "dfb14cb4021e786d0ed5a9f6161a7d9b5279bc41",
    "empreinte_titres": "4b3e7644ec8db3e4275c6f7d42479e9b4ed7c330",
    "figures": 1,
-   "mots_prose": 10182,
+   "mots_prose": 10265,
    "n_cellules": 213,
    "titres": [
     "Table of contents",
@@ -239,7 +239,7 @@
    "empreinte_cellules": "3adf301c9f0616866ebc5142530b067b2be699d0",
    "empreinte_titres": "86ec72815c3fc2a6ce9f4414ab4e04736b3be68d",
    "figures": 2,
-   "mots_prose": 7083,
+   "mots_prose": 7262,
    "n_cellules": 275,
    "titres": [
     "Table of contents",
@@ -281,7 +281,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "8dca2a32b1a8cc247c29c038da5eaa9efe9b79e3",
    "figures": 0,
-   "mots_prose": 311,
+   "mots_prose": 316,
    "n_cellules": 0,
    "titres": [
     "Public Policy Guide — Paraguay",
@@ -297,7 +297,7 @@
    "empreinte_cellules": "66ec81e81702e8ca2b11b80087e12f90ab1be7e1",
    "empreinte_titres": "fe2891d628f172321922329e071b67f790b10157",
    "figures": 8,
-   "mots_prose": 5681,
+   "mots_prose": 5705,
    "n_cellules": 1299,
    "titres": [
     "Table of contents",
@@ -348,7 +348,7 @@
    "empreinte_cellules": "3c1fef1a874af6bbd402cf113f054b0f42ba2dd5",
    "empreinte_titres": "aecd75175d20c802da471e6002552dc66c801e9c",
    "figures": 2,
-   "mots_prose": 9947,
+   "mots_prose": 10128,
    "n_cellules": 699,
    "titres": [
     "Table of contents",
@@ -392,7 +392,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "f3862afc020aabf3a397a4ca45278e4125510ae6",
    "figures": 0,
-   "mots_prose": 1934,
+   "mots_prose": 1935,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -423,7 +423,7 @@
    "empreinte_cellules": "7f26bdc075d1bfebbe114861afbdebe0d6fe8ef1",
    "empreinte_titres": "5629311adc1bac1c5e20d737562e10e196f911ba",
    "figures": 0,
-   "mots_prose": 6607,
+   "mots_prose": 8053,
    "n_cellules": 162,
    "titres": [
     "Table of contents",
@@ -445,7 +445,7 @@
    "empreinte_cellules": "5fff02db383d676f700c538814a7d2f251f6a594",
    "empreinte_titres": "9329804b49ad3e7b8c2a898e1e895a5abc8a2f33",
    "figures": 0,
-   "mots_prose": 7087,
+   "mots_prose": 7114,
    "n_cellules": 158,
    "titres": [
     "Table of contents",
@@ -468,7 +468,7 @@
    "empreinte_cellules": "d8d7160875f341e3d94732daa45370eea0009fd2",
    "empreinte_titres": "aa216b08281b570b6160c104158df89c3e5f6b78",
    "figures": 0,
-   "mots_prose": 4152,
+   "mots_prose": 4176,
    "n_cellules": 148,
    "titres": [
     "Table of contents",
@@ -506,7 +506,7 @@
    "empreinte_cellules": "534a99cd237c19618accf357570fa46ea214560b",
    "empreinte_titres": "5992f02109f3de71564ad98b345f9ab74958c55c",
    "figures": 2,
-   "mots_prose": 9188,
+   "mots_prose": 9212,
    "n_cellules": 707,
    "titres": [
     "Table of contents",
@@ -563,7 +563,7 @@
    "empreinte_cellules": "922a57914c15c4ee621c94d58546eb75bcc0dca8",
    "empreinte_titres": "ac1b34418d1892f0d6cbd8bc8b17eb35741f60e0",
    "figures": 0,
-   "mots_prose": 6740,
+   "mots_prose": 7498,
    "n_cellules": 167,
    "titres": [
     "Table of contents",
@@ -596,12 +596,23 @@
     "1.3 Related topics"
    ]
   },
+  "en/verification.html": {
+   "empreinte": "c1ab89d8c54a8dcc7d5ac17699319cb4d25468b5",
+   "empreinte_cellules": "d20c4f0c9209e5fc672da0a9d5aad70ce43f4ca7",
+   "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
+   "figures": 0,
+   "mots_prose": 0,
+   "n_cellules": 39,
+   "titres": [
+    "How this guide is verified"
+   ]
+  },
   "es/about.html": {
    "empreinte": "a8ef139ed92e9cdcae7bc3ee98811d040c53ef2b",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "53239542fd1501ea3ad4ad38fd9ad843844b3af8",
    "figures": 0,
-   "mots_prose": 101,
+   "mots_prose": 111,
    "n_cellules": 0,
    "titres": [
     "Acerca de esta guía"
@@ -612,7 +623,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "e64d6f781a4b43c1a2472c4001aa42bb9cb62127",
    "figures": 0,
-   "mots_prose": 2366,
+   "mots_prose": 2489,
    "n_cellules": 0,
    "titres": [
     "Tabla de contenidos",
@@ -659,7 +670,7 @@
    "empreinte_cellules": "935f4a140cd3b90980515e97c672380694d65405",
    "empreinte_titres": "508bbc092f623a1aa2ebf88ca247d1d2b30ac3af",
    "figures": 5,
-   "mots_prose": 4383,
+   "mots_prose": 4410,
    "n_cellules": 268,
    "titres": [
     "Tabla de contenidos",
@@ -679,7 +690,7 @@
    "empreinte_cellules": "fdc8d8a818c3a9a475c987c9380743c2a3479345",
    "empreinte_titres": "d894ca11ada4e393d0769216c08f3f60be8fd34f",
    "figures": 9,
-   "mots_prose": 8187,
+   "mots_prose": 8266,
    "n_cellules": 995,
    "titres": [
     "Tabla de contenidos",
@@ -813,7 +824,7 @@
    "empreinte_cellules": "1219f243bcaca316f1eebb9f7716ff3f6d230985",
    "empreinte_titres": "dd1ba19129e1ce04e01d08e18ac0cf18ed252087",
    "figures": 1,
-   "mots_prose": 10755,
+   "mots_prose": 10843,
    "n_cellules": 213,
    "titres": [
     "Tabla de contenidos",
@@ -833,7 +844,7 @@
    "empreinte_cellules": "d4b70c27e47940b7d766d276d4198683dc8a116d",
    "empreinte_titres": "0ddedd62385130bcd5784698fac6074d995db5c0",
    "figures": 2,
-   "mots_prose": 7530,
+   "mots_prose": 7719,
    "n_cellules": 275,
    "titres": [
     "Tabla de contenidos",
@@ -875,7 +886,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "eb3a87da16e064cd8379a9f66263909ee0bbbac8",
    "figures": 0,
-   "mots_prose": 341,
+   "mots_prose": 346,
    "n_cellules": 0,
    "titres": [
     "Guía de políticas públicas — Paraguay",
@@ -891,7 +902,7 @@
    "empreinte_cellules": "e5b6f41ce9ce361e343f9fdd391776273f799eac",
    "empreinte_titres": "ccd1708d27ab381a3448bd47d8844043bfa545b3",
    "figures": 8,
-   "mots_prose": 6133,
+   "mots_prose": 6160,
    "n_cellules": 1299,
    "titres": [
     "Tabla de contenidos",
@@ -942,7 +953,7 @@
    "empreinte_cellules": "aae9f1c170dda0a45ea4c69160257afd4a8fe09f",
    "empreinte_titres": "e0198853a05f41669c7ccdc3f0037c413b4e52ff",
    "figures": 2,
-   "mots_prose": 10287,
+   "mots_prose": 10480,
    "n_cellules": 699,
    "titres": [
     "Tabla de contenidos",
@@ -986,7 +997,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "34cd53594398b956aca6eb329c181d9f002c4d4e",
    "figures": 0,
-   "mots_prose": 1990,
+   "mots_prose": 1991,
    "n_cellules": 0,
    "titres": [
     "Tabla de contenidos",
@@ -1017,7 +1028,7 @@
    "empreinte_cellules": "dfa435ff424f7ca3b2bdb364b00c81f651158acf",
    "empreinte_titres": "0c19e74a16132413c1a697429d42d42617354c94",
    "figures": 0,
-   "mots_prose": 6795,
+   "mots_prose": 8269,
    "n_cellules": 162,
    "titres": [
     "Tabla de contenidos",
@@ -1039,7 +1050,7 @@
    "empreinte_cellules": "d8d5130a84ce186e6b4e45f893748406f34a030d",
    "empreinte_titres": "2f225e6a0ea9fdfd5dc31c6f6784aab2bb2ec76a",
    "figures": 0,
-   "mots_prose": 7326,
+   "mots_prose": 7357,
    "n_cellules": 158,
    "titres": [
     "Tabla de contenidos",
@@ -1062,7 +1073,7 @@
    "empreinte_cellules": "67eea9ebef4ad41c4d1d9bd67ac1cb7ae88958a0",
    "empreinte_titres": "148fb2485bc735fd31e1bc9dcdb2906e8ae5d10d",
    "figures": 0,
-   "mots_prose": 4307,
+   "mots_prose": 4334,
    "n_cellules": 148,
    "titres": [
     "Tabla de contenidos",
@@ -1100,7 +1111,7 @@
    "empreinte_cellules": "161a0e26483c5ec56e1cd289ba023e92e29ed878",
    "empreinte_titres": "bf68506c34ab62b67946e12281dff447cb02fb90",
    "figures": 2,
-   "mots_prose": 9645,
+   "mots_prose": 9672,
    "n_cellules": 707,
    "titres": [
     "Tabla de contenidos",
@@ -1157,7 +1168,7 @@
    "empreinte_cellules": "0e822384d2b673f3e38672afea5633f0926637f1",
    "empreinte_titres": "1570fb20cc905ae69c6e9340d9eb637a5d08a51c",
    "figures": 0,
-   "mots_prose": 7066,
+   "mots_prose": 7872,
    "n_cellules": 167,
    "titres": [
     "Tabla de contenidos",
@@ -1188,6 +1199,17 @@
     "1.1 Los dispositivos y sus textos",
     "1.2 El plan del volumen",
     "1.3 Temas limítrofes"
+   ]
+  },
+  "es/verification.html": {
+   "empreinte": "3821eb8431ca28183b6a35f33d3c1a3fd0eaabf4",
+   "empreinte_cellules": "8368bc79b2fe0b4f9b76c1e0a8ba4b38959553a0",
+   "empreinte_titres": "8ebc1f38b56f3be1a9d4a38e506df6877cdfe89b",
+   "figures": 0,
+   "mots_prose": 0,
+   "n_cellules": 39,
+   "titres": [
+    "Cómo se verifica esta guía"
    ]
   },
   "index.html": {

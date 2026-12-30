@@ -1,0 +1,5 @@
+---
+title: "Cómo se verifica esta guía"
+---
+
+{{< include _gen/verification.md >}}

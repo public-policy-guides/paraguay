@@ -3,6 +3,8 @@ project:
   type: book
   output-dir: _site
 lang: es
+filters:
+- _socle_verification.lua
 book:
   title: El marco
   repo-url: https://github.com/public-policy-guides/paraguay

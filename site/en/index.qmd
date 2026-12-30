@@ -60,5 +60,6 @@ What the State and the funds levy on income and pay to households: income tax an
 
 - [Contribute](contribute.html)
 - [About this guide](about.html)
+- [How this guide is verified](verification.html)
 
 :::
