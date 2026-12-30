@@ -1,0 +1,1034 @@
+# Registre des citations des textes officiels du guide Paraguay (voir ppg-verification).
+# statut: verifie = copie officielle conservée, lue (numéro, date, disposition) ; a_verifier = copie absente, non officielle ou disposition non relue.
+# Pas de sha256 ici : à remplir par `ppg-verification --fill-sha256`.
+citations:
+- texte_cite: Decreto-Ley N° 23/1954
+  url: https://www.csj.gov.py/cache/lederes/R-2-11031954-DL-23.pdf
+  fichiers:
+  - dispositifs/caja-fiscal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/csj/dl-23-1954-registro-oficial.pdf
+  sha256: fac0e1414b84b375bc2b8c9456214d05f97d7dc3608e65347adcb6a8c7de3c0b
+  statut: verifie
+  page_constatee: 1-2
+  verifie_le: '2026-12-30'
+  note: >-
+    Fac-similé du Registro Oficial (csj.gov.py), scan lu par OCR (spa) : « DECRETO-Ley N. 23 — Por el cual se establecen
+    nuevas normas para la Jubilación de Magistrados… Asunción, 11 de Marzo de 1954 » ; art. 1 (jubilación ordinaria)
+    p. 1, art. 3 (pensión des héritiers) p. 2. Les trois autres décrets-lois de l'étape (11.308/1937, 7.648/1945,
+    11.071/1945) ne sont connus que par la compilation du MEF (voir l'entrée suivante).
+- texte_cite: Decretos-Leyes N° 11.308/1937, N° 7.648/1945 y N° 11.071/1945 (compilación del MEF)
+  cle: mef_compilacion_jubilaciones
+  url: https://www.mef.gov.py/sites/default/files/2024-11/Jubilaciones%20y%20Pensiones.pdf
+  fichiers:
+  - dispositifs/caja-fiscal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/mef/compilacion-jubilaciones-y-pensiones.pdf
+  sha256: 9fe3bc75d1904b0438c06866bab72e63c37a4139becab8900ecf1d6b58f4f063
+  statut: a_verifier
+  page_constatee: 2 ; 4 ; 12
+  verifie_le: '2026-12-30'
+  note: >-
+    Compilation éditée par le MEF (pas la Gaceta ni le Registro Oficial) : titres et dates des trois décrets-lois
+    lus (tableau p. 2 et p. 4 ; texte du DL 11.308/37 p. 12). Copie non officielle au sens du registre : pas de
+    verifie. Officiel probable : Registro Oficial de 1937 et 1945 (non conservés).
+- texte_cite: Ley N° 1 de 1909 (Organización Administrativa y Financiera del Estado)
+  cle: ley_organizacion_administrativa_1909
+  url: >-
+    https://www.mef.gov.py/sites/default/files/2025-08/Ley%201-1909%20De%20Organizzaci%C3%B3n%20Administrativa%20y%20Financiera%20del%20Estado.pdf
+  fichiers:
+  - dispositifs/caja-fiscal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/mef/ley-1-1909-organizacion-administrativa.pdf
+  sha256: dc01b6c59b4ec418cfc02b8be1e1f5f4e8afda63b35150844b758de16cab868a
+  statut: a_verifier
+  page_constatee: 18-19
+  verifie_le: '2026-12-30'
+  note: >-
+    Reproduction du MEF (mef.gov.py) : arts. 241, 246, 248, 260-262, 264 lus (jubilación ordinaria 3 % et extraordinaria
+    4 % du dernier traitement par année de service, p. 18). Non officielle (reproduction institutionnelle d'une
+    loi, pas la collection officielle) : pas de verifie. Officiel probable : Registro Oficial de 1909 (non conservé).
+- texte_cite: Ley N° 2345/2003
+  cle: ley2345_2003
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/22721
+  fichiers:
+  - dispositifs/caja-fiscal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/ley-2345-2003-gaceta-250bis.pdf
+  sha256: 5082000e0545ddc3efb71a110b50fa2c805f1bccca3a90e3d5d431a9dbc950c3
+  statut: verifie
+  page_constatee: 1-3
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 250 bis, Asunción 30-12-2003 (4 p.) : « LEY N° 2.345 — De reforma y sostenibilidad de la Caja
+    Fiscal… » ; arts. 1, 3, 5 p. 1 ; 8-12 p. 2 ; 13-15 p. 3 (texte de la couche OCR du fascicule, colonnes mêlées).
+    La BACN donne la même loi (promulgation 24-12-2003, publication 30-12-2003).
+- texte_cite: Decreto N° 1579/2004
+  cle: decreto1579_2004
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/21827
+  fichiers:
+  - dispositifs/caja-fiscal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-1579-2004-gaceta-11.pdf
+  sha256: 65fbf7be7ba375fef420fe24b21d05da33b15eab8622ebd3e4c15af4dafd61ba
+  statut: verifie
+  page_constatee: 1-2
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 11, Asunción 5-02-2004 : « DECRETO N° 1.579 — Por el cual se reglamenta la Ley N° 2345, de
+    fecha 24 de diciembre de 2003… », daté Asunción 30-01-2004 ; arts. 1-6 (Art. 1º à 6º) p. 1-2, art. 7º-10 p.
+    2 (couche texte).
+- texte_cite: Ley N° 222/1993
+  cle: ley222_1993
+  url: https://www.bacn.gov.py/leyes-paraguayas/2509/x
+  fichiers:
+  - dispositifs/caja-fiscal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-222-1993-bacn.html
+  sha256: 5852a7fd75b1c688b723b49dd5f733acd8d96c1e967e1228dde0e495738acd17
+  statut: verifie
+  page_constatee: arts. 55, 72, 75
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 222 — Orgánica de la Policía Nacional », promulgation 29-06-1993, publication 09-07-1993
+    ; arts. 55, 72 et 75 (retrait, haber de retiro) présents. Abrogée par la Ley 7280/2024 (art. 280).
+- texte_cite: Ley N° 1115/1997
+  cle: ley1115_1997
+  url: https://www.bacn.gov.py/leyes-paraguayas/681/x
+  fichiers:
+  - dispositifs/caja-fiscal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-1115-1997-bacn.html
+  sha256: 3811dd46602d8ad997f792e2ef8a839f532dae7a54c183e763a9f32890c2b2a2
+  statut: verifie
+  page_constatee: art. 188
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 1115 — Estatuto del Personal Militar », promulgation 13-08-1997, publication 26-08-1997
+    ; art. 188 (temps de service minimal pour le haber de retiro) présent.
+- texte_cite: Ley N° 4493/2011
+  cle: ley4493_2011
+  url: https://www.bacn.gov.py/leyes-paraguayas/3122/x
+  fichiers:
+  - dispositifs/caja-fiscal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-4493-2011-bacn.html
+  sha256: 764cdc54bd3adc69ecca67f9d2f21f25d20b68da55d5867bf7cfcef25c77c954
+  statut: verifie
+  page_constatee: arts. 11-13
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 4493 — Establece los montos de la escala del sueldo básico mensual… Fuerzas Públicas »,
+    promulgation 15-11-2011, publication 17-11-2011 ; arts. 11, 12 et 13 (art. 13 : vigueur au 1er janvier) présents.
+- texte_cite: Ley N° 7280/2024
+  cle: ley7280_2024
+  url: https://www.bacn.gov.py/leyes-paraguayas/12364/x
+  fichiers:
+  - dispositifs/caja-fiscal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-7280-2024-bacn.html
+  sha256: 949c1cfd71510b411be50db3d2dd9aa61349d75dce226d74a970c9d69e267884
+  statut: verifie
+  page_constatee: arts. 87, 89, 93, 280, 282
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 7280/2024 — De reforma y modernización de la Policía Nacional », promulgation et publication
+    11-06-2024 ; arts. 87, 89, 93, 280 (abroge la Ley 222/1993) et 282 (vigueur à la promulgation) présents. Même
+    loi dans la Gaceta n° 113 du 11-06-2024 (corpus/gaceta/ley-7280-2024-gaceta-113.pdf, sommaire p. 1 : p. 19 ;
+    corps scanné non relu).
+- texte_cite: Ley N° 2527/2004
+  cle: ley2527_2004
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/22135
+  fichiers:
+  - dispositifs/caja-fiscal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/ley-2527-2004-gaceta-112.pdf
+  sha256: 6ffe4532422244b39f70ca93f73d4745e9fcb60a40561ff79982fb60597fe651
+  statut: verifie
+  page_constatee: '3'
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 112, Asunción 30-12-2004, p. 3 : « LEY N° 2.527 — Que modifica el artículo 2° de la Ley N°
+    2345/03 » ; art. 1 (nouveau art. 2 : douze mensualités, pas d'aguinaldo) et art. 2 (comuníquese) ; promulgation
+    Asunción 6-12-2004.
+- texte_cite: Ley N° 3856/2009
+  cle: ley3856_2009
+  url: https://www.bacn.gov.py/leyes-paraguayas/1487/x
+  fichiers:
+  - dispositifs/caja-fiscal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-3856-2009-bacn.html
+  sha256: ed006f53b4c78b5cb9be9ac6f2997885d7084b771a371e546b59d829765a67b4
+  statut: verifie
+  page_constatee: art. 2
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 3856 — Establece la acumulación del tiempo de servicios en las cajas del sistema de jubilación
+    y pensión paraguayo… », promulgation 09-10-2009, publication 21-10-2009 ; art. 2 (beneficios a prorrata tempore)
+    présent.
+- texte_cite: Ley N° 7633/2026
+  cle: ley7633_2026
+  url: >-
+    https://www.bacn.gov.py/leyes-paraguayas/12960/ley-n-7633-2026-que-establece-medidas-para-la-reforma-del-sistema-de-jubilaciones-y-pensiones-del-sector-p-blico-de-la-reforma-de-la-caja-fiscal
+  fichiers:
+  - dispositifs/caja-fiscal.yml
+  - dispositifs/ips-aportes.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-7633-2026-bacn.html
+  sha256: 4802c7ed0ef3f105efb4c2a07f588ec060c74e0dcc4b7220744102053bb8dc71
+  statut: verifie
+  page_constatee: arts. 1-24
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 7633/2026 — Medidas para la reforma del sistema de jubilaciones y pensiones del sector
+    público (‘de la reforma de la Caja Fiscal’) », promulgation et publication 18-03-2026 ; arts. 1-24 présents
+    (12 jubilación ordinaria, 14 magistrados, 16 seguro social de salud, 17-18 police et forces armées, 24 vigencia).
+    Gaceta n° 67 du 18-03-2026 : copie corpus/gaceta/ley-7633-2026-gaceta-67.pdf, sommaire seul relu (corps scanné).
+- texte_cite: Ley N° 4758/2012
+  cle: ley4758_2012
+  url: >-
+    http://web.archive.org/web/20240331201320id_/https://www.bacn.gov.py/leyes-paraguayas/3151/crea-el-fondo-nacional-de-inversion-publica-y-desarrollo-fonacide-y-el-fondo-para-la-excelencia-de-la-educacion-y-la-investigacion
+  fichiers:
+  - dispositifs/hambre-cero.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-4758-2012-bacn.html
+  sha256: fbea66db08008d0b278767c835abaf42e31160d13ec702432213d26a8d610a9b
+  statut: verifie
+  page_constatee: arts. 3-4
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN (copie Wayback du 31-03-2024) : « Ley Nº 4758 — Crea el FONACIDE y el Fondo para la Excelencia de
+    la Educación y la Investigación », promulgation 21-09-2012, publication 25-09-2012 ; arts. 3 (répartition des
+    ressources) et 4 présents. Gaceta n° 184 du 25-09-2012 : PDF conservé (corpus/gaceta/ley-4758-2012-gaceta-a.bin),
+    scan non relu.
+- texte_cite: Ley N° 6628/2020
+  cle: ley6628_2020
+  url: >-
+    http://web.archive.org/web/20240731114455id_/https://www.bacn.gov.py/leyes-paraguayas/9418/ley-n-6628-establece-la-gratuidad-de-los-cursos-de-admision-y-de-grado-en-todas-las-universidades-publicas-del-pais-en-el-instituto-superior-de-bellas-artes-instituto-nacional-de-educacion-superior-en-institutos-de-formacion-docente-dependientes-del-ministerio-de-educacion-y-ciencias-y-en-el-instituto-nacional-
+  fichiers:
+  - dispositifs/hambre-cero.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-6628-2020-bacn.html
+  sha256: 754f35624f302e4a05956b0d941b283a2fec6804607722b4f8336811735e108b
+  statut: verifie
+  page_constatee: art. 2
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN (copie Wayback du 31-07-2024) : « Ley Nº 6628 — Establece la gratuidad de los cursos de admisión
+    y de grado… », promulgation 19-10-2020, publication 04-11-2020 ; art. 2 (modifie les arts. 3°, 5° et 6° de la
+    Ley 4758/2012) présent. Gaceta n° 216 du 04-11-2020 : PDF conservé (corpus/gaceta/ley-6628-2020-gaceta-a.bin),
+    scan non relu.
+- texte_cite: Ley N° 375/1956
+  cle: ley375_1956
+  url: https://www.bacn.gov.py/leyes-paraguayas/2600/x
+  fichiers:
+  - dispositifs/ips-aportes.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-375-1956-bacn.html
+  sha256: 0ea520d51daf8cf217e7267ed0e6b410701298c5f54521cfc8ccc5d54ba84dcb
+  statut: verifie
+  page_constatee: arts. 1-2
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 375 — Aprueba el Decreto-Ley Nº 1.860 del 1º de diciembre de 1950 », promulgation 27-08-1956
+    ; art. 1 (approbation) et art. 2 (comuníquese) présents. La fiche ne contient pas le texte du Decreto-Ley 1860.
+- texte_cite: Ley N° 537/1958
+  cle: ley537_1958
+  url: >-
+    https://web.archive.org/web/20250612164507id_/https://www.bacn.gov.py/leyes-paraguayas/4403/ley-n-537-declara-obligatoria-la-inclusion-del-seguro-del-instituto-de-prevision-social-a-todos-los-maestros-y-catedraticos-del-magisterio-primario-y-normal-de-la-republica
+  fichiers:
+  - dispositifs/ips-aportes.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-537-1958-bacn.html
+  sha256: acb6f89aff88a1ec0050f6e764f8269a1c59a5d8be061a9aa440211de0c0545e
+  statut: verifie
+  page_constatee: arts. 1, 4, 11
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN (copie Wayback du 12-06-2025) : « Ley Nº 537 — Declara obligatoria la inclusión del seguro del IPS
+    a todos los maestros… », promulgation 19-09-1958 ; art. 1, art. 4 (contributions des assurés) et art. 11 (vigueur
+    au 1er janvier 1959) présents.
+- texte_cite: Ley N° 98/1992
+  cle: ley98_1992
+  url: https://www.bacn.gov.py/leyes-paraguayas/4394/x
+  fichiers:
+  - dispositifs/ips-aportes.yml
+  - dispositifs/ips-jubilaciones.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-98-1992-bacn.html
+  sha256: 838f65bf547070bd6c90f6d76436f76bf8721fc36944d14c7cf74fa47ac34215
+  statut: verifie
+  page_constatee: art. 2
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 98 — Establece el régimen unificado de jubilaciones y pensiones… », promulgation 03-12-1992,
+    publication 22-12-1992 ; art. 2 (modifie notamment les arts. 17, 23, 24 du Decreto-Ley 1860/50) présent. Écart
+    de date à noter : les étapes datent la loi du 31-12-1992 (date que citent la Ley 3404/2007 et la compilation
+    IPS) ; la fiche BACN donne 03-12-1992.
+- texte_cite: Ley N° 3404
+  url: https://www.bacn.gov.py/leyes-paraguayas/547/x
+  fichiers:
+  - dispositifs/ips-aportes.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-3404-2007-bacn.html
+  sha256: bd9dc2f5ca023474fe1c093b04c979fd9be12813c6e7cfc938f3398c8b2dbaa0
+  statut: verifie
+  page_constatee: art. 1
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 3404 — Modifica el artículo 25 de la Ley N° 430… », promulgation 07-12-2007, publication
+    30-04-2008 (= date de la Gaceta n° 84 citée) ; art. 1 présent.
+- texte_cite: Ley N° 2263/2003
+  cle: ley2263_2003
+  url: https://www.bacn.gov.py/leyes-paraguayas/4932/x
+  fichiers:
+  - dispositifs/ips-jubilaciones.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-2263-2003-bacn.html
+  sha256: 4ba51ffa9e14eca894e875abd80e993f676541e0dee4f9a107fda97bf7c1a14b
+  statut: verifie
+  page_constatee: art. 1
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 2263 — Modifica parcialmente la Ley N° 98/92 », promulgation 16-10-2003, publication 22-10-2003
+    ; art. 1 (arts. 33, 62, 63, 64 de la Ley 98/92) présent.
+- texte_cite: Ley N° 4290/2011
+  cle: ley4290_2011
+  url: >-
+    https://www.bacn.gov.py/leyes-paraguayas/3670/ley-n-4290-establece-el-derecho-a-solicitar-reconocimiento-de-servicios-anteriores-en-el-instituto-de-prevision-social
+  fichiers:
+  - dispositifs/ips-jubilaciones.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-4290-2011-bacn.html
+  sha256: 31b4c0aefd9672e9aa43f35a74eeaffb92ba57c388efcbf27f8982afb46818ca
+  statut: verifie
+  page_constatee: arts. 1, 4
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 4290 — Establece el derecho a solicitar reconocimiento de servicios anteriores en el IPS…
+    », promulgation 01-04-2011, publication 06-04-2011 (= Gaceta n° 67 citée) ; art. 1 et art. 4 (art. 59 du Decreto-Ley
+    1860/50) présents.
+- texte_cite: Ley N° 2421
+  cle: ley2421_2004
+  url: https://www.bacn.gov.py/leyes-paraguayas/2275/x
+  fichiers:
+  - dispositifs/irp.yml
+  - dispositifs/iva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-2421-2004-bacn.html
+  sha256: 56f7ce2668f4fa46779338cc938a2f7d46eb308b5bebf7db72d984c30f16bcdd
+  statut: verifie
+  page_constatee: arts. 6, 10-19, 38
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 2421 — Reordenamiento administrativo y de adecuación fiscal », promulgation 05-07-2004,
+    publication 07-07-2004 ; art. 6 (modifie les arts. 78-91 de la Ley 125/91, dont l'art. 91), arts. 10-19 (Capítulo
+    III, IRP) et art. 38 (vigueur) présents. Libellé « Ley N° 2421 » sans année : forme des titres des étapes IRP
+    et IVA.
+- texte_cite: Ley N° 2932/2006
+  cle: ley2932_2006
+  url: https://www.bacn.gov.py/leyes-paraguayas/2016/x
+  fichiers:
+  - dispositifs/irp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-2932-2006-bacn.html
+  sha256: 252a8fdf4b6cf7bd0e4c7a3ff972fe38335bc15ac2c22c16dc6061fab7c3552c
+  statut: verifie
+  page_constatee: art. 1
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 2932 — Modifica el artículo 38 de la Ley N° 2421/04 », promulgation 28-09-2006, publication
+    27-10-2006 ; art. 1 présent.
+- texte_cite: Ley N° 3307/2007
+  cle: ley3307_2007
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/16416
+  fichiers:
+  - dispositifs/irp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/gaceta-210-2007-11-01-ley-3307.pdf
+  sha256: 80da5145cb2df6436cb7e42968c523702b2e2d21581b3f8702aaf5e9b55b98ea
+  statut: verifie
+  page_constatee: 1-2
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 210, Asunción 1-11-2007, p. 1 : « LEY N° 3.307 — Que modifica el artículo 38 de la Ley N°
+    2421/04 » ; arts. 1-2 (art. 2 : dérogation de la Ley 2932/2006). Fiche BACN concordante (promulgation 27-10-2007,
+    publication 01-11-2007).
+- texte_cite: Ley N° 3712/2009
+  cle: ley3712_2009
+  url: https://www.bacn.gov.py/leyes-paraguayas/2935/x
+  fichiers:
+  - dispositifs/irp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-3712-2009-bacn.html
+  sha256: 2018b822793c09b0bc098a3f35684432fd9448581e6b2317fab1d07012415f23
+  statut: verifie
+  page_constatee: arts. 1-2
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 3712 — Modifica el artículo 38 de la Ley Nº 2421/04 », promulgation 23-06-2009, publication
+    24-06-2009 ; art. 1, art. 2 (déroge la Ley 3307/2007) présents.
+- texte_cite: Ley N° 4064/2010
+  cle: ley4064_2010
+  url: https://www.bacn.gov.py/leyes-paraguayas/572/x
+  fichiers:
+  - dispositifs/irp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-4064-2010-bacn.html
+  sha256: cde3d9fd28260539db5c682875873a6365178e0e2d0c01aba73d15f884d72fd1
+  statut: verifie
+  page_constatee: art. 1
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 4064 — Modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio
+    de Carácter Personal », promulgation 22-11-2010, publication 23-11-2010 ; art. 1 (arts. 10, 13, 15, 16, 18 et
+    38 de la Ley 2421) présent.
+- texte_cite: Ley N° 6380
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/60727
+  fichiers:
+  - dispositifs/irp.yml
+  - dispositifs/iva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/official-gazettes/2019/60727.pdf
+  sha256: f3884da27e22b7aaa4bef0a12cd2018d1854ec4264a8143eab55945547cdcd68
+  statut: verifie
+  page_constatee: 25-36 ; 40-54 ; 66
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 186, Asunción 25-09-2019 (fascicule de 68 p., texte OCR du dépôt corpus/official-gazettes/ocr/paraguay-2019-186.txt)
+    : « LEY N° 6.380 — De modernización y simplificación del sistema tributario nacional » ; art. 47 p. 25, arts.
+    57-61 p. 28-31, art. 70 p. 36 (IRP) ; art. 80 p. 40, art. 84 p. 43, art. 97 et 100 p. 49, art. 106 p. 54 (IVA)
+    ; art. 153 p. 66, art. 154 (vigueur fixée par le Pouvoir exécutif) ; promulgation 25-09-2019. Fiche BACN concordante.
+    Libellé « Ley N° 6380 » sans année : forme des titres des étapes ; ne pas écrire « 6380/2019 », que citent aussi
+    les titres des décrets d'application.
+- texte_cite: Ley N° 125
+  url: https://www.bacn.gov.py/leyes-paraguayas/2345/x
+  fichiers:
+  - dispositifs/iva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-125-1991-bacn.html
+  sha256: 7ad4b3ec676924b2ea78bdc5c2313e611c6baf39879ec2d894cc885e3cde45b9
+  statut: verifie
+  page_constatee: arts. 77-96, 253
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 125 — Establece el nuevo régimen tributario », promulgation 18-12-1991, publication 07-01-1992
+    ; art. 77 (hecho generador de l'IVA) à 96 et art. 253 (vigencia des normes sur les tributs) présents. Libellé
+    « Ley N° 125 » sans année : voir le rapport (collision possible avec « Gaceta Oficial N° 125 » du titre d'un
+    décret SML).
+- texte_cite: Ley N° 7232/2024
+  cle: ley7232_2024
+  url: >-
+    https://www.bacn.gov.py/leyes-paraguayas/12660/ley-n-72322024-que-transfiere-el-programa-de-pension-alimentaria-para-adultos-mayores-en-situacion-de-vulnerabilidad-social-dependiente-de-la-direccion-de-pensiones-no-contributivas-del-ministerio-de-economia-y-finanzas-al-ministerio-de-desarrollo-social
+  fichiers:
+  - dispositifs/pension_universal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-7232-2024-bacn.html
+  sha256: d80fc795b2df7c71fc377505f0f3f2dbd7e33f0b409a1bcd2e4543318bf9b256
+  statut: verifie
+  page_constatee: art. 1
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 7232/2024 — Que transfiere el programa de pensión alimentaria para adultos mayores… al
+    Ministerio de Desarrollo Social », promulgation 15-01-2024, publication 16-01-2024 ; art. 1 présent.
+- texte_cite: Ley N° 3728/2009
+  cle: ley3728_2009
+  url: >-
+    https://web.archive.org/web/20180828084408id_/http://www.bacn.gov.py:80/leyes-paraguayas/153/ley-n-3728--establece-el-derecho-a-la-pension-alimentaria-para-las-personas-adultas-mayores-en-situacion-de-pobreza
+  fichiers:
+  - dispositifs/pension_universal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-3728-2009-bacn.html
+  sha256: 9924095c84f4d44786310f9d88f7a914950788116ef87278a282cbf9c4e91ee7
+  statut: verifie
+  page_constatee: arts. 1, 9
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN (copie Wayback du 28-08-2018) : « Ley Nº 3728 — Establece el derecho a la pensión alimentaria para
+    las personas adultas mayores en situación de pobreza », promulgation 24-08-2009, publication 26-08-2009 ; art.
+    1 (paraguayen de plus de 65 ans en situation de pauvreté) et art. 9 présents.
+- texte_cite: Ley N° 7.322/2024
+  cle: ley7322_2024
+  url: >-
+    https://www.bacn.gov.py/leyes-paraguayas/12625/ley-n-73222024-que-establece-la-pension-universal-para-las-personas-adultas-mayores-y-dispone-beneficios-de-acceso-e-inclusion
+  fichiers:
+  - dispositifs/pension_universal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-7322-2024-bacn.html
+  sha256: 9303fe214e4e447ed4e32c6fbefd7fc6eb742d2aab1d7a742e5356ee9abe9d05
+  statut: verifie
+  page_constatee: arts. 3-19
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN : « Ley Nº 7322/2024 — Que establece la pensión universal para las personas adultas mayores… », promulgation
+    et publication 28-10-2024 ; arts. 3, 6, 16 et 19 (déroge la Ley 3728/2009) lus. Gaceta n° 215 du 28-10-2024
+    non conservée dans le corpus. Numéro écrit « 7.322 » (avec point) à dessein : l'appariement se fait par la clé
+    du dispositif ; sans cela le numéro « 7322-2024 », cité aussi dans le titre du Decreto 3139/2024 (sans copie
+    conservée), ferait déclarer ce décret prouvé par la loi.
+- texte_cite: Ley N° 344
+  cle: ley344_1956
+  url: >-
+    https://web.archive.org/web/20250910202524id_/https://www.bacn.gov.py/leyes-paraguayas/2581/ley-n-344-aprueba-el-decreto-ley-n-5-del-12-de-enero-de-1952-de-impuestos-internos-al-consumo
+  fichiers:
+  - dispositifs/iva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-344-1956-bacn.html
+  sha256: 917596280cc1c285f557ca0053e79d5690ab297e3e8b4c92b3db0f3c14f33f04
+  statut: verifie
+  page_constatee: art. 1
+  verifie_le: '2026-12-30'
+  note: >-
+    Fiche BACN (copie Wayback du 10-09-2025) : « Ley Nº 344 — Aprueba el Decreto-Ley Nº 5 del 12 de enero de 1952,
+    de impuestos internos al consumo », promulgation 06-06-1956 ; art. 1 présent. Le texte du Decreto-Ley 5/1952
+    n'est pas dans la fiche. Libellé « Ley N° 344 » sans année : forme du titre de l'étape.
+- texte_cite: Ley N° 7446/2024
+  cle: ley7446_2024
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/90196
+  fichiers:
+  - dispositifs/ips-aportes.yml
+  - dispositifs/ips-jubilaciones.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/ley-7446-2024-gaceta-269.pdf
+  sha256: c4b0a23b536f8bc70dacbb0dcdda02b9b9120cfb24575498bad20e7eb1f0a755
+  statut: verifie
+  page_constatee: 2-7
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 269, Asunción 30-12-2024 (7 p.), scan lu par OCR (spa) : « LEY N° 7.446 — Por el cual se sustituyen,
+    modifican e incorporan varias disposiciones del régimen legal del IPS » ; arts. 1-2 p. 2, 3 p. 3, 4-5 p. 4,
+    7-9 (nouveau art. 24 et calendrier des taux) p. 5-6, art. 12 (vigueur le lendemain de la publication) et 13
+    p. 7 ; promulgation 30-12-2024.
+- texte_cite: Ley N° 5407/2015
+  cle: ley5407_2015
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/29931
+  fichiers:
+  - dispositifs/salaire_minimum.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/gaceta-195-2015-10-13-ley-5407.pdf
+  sha256: cbb3cfb61b0be2bb72c2697e55c9f868c7664d05c920f3362160db8140a13372
+  statut: verifie
+  page_constatee: 2-9
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 195, Asunción 13-10-2015, scan lu par OCR (spa) : « LEY N° 5.407 — Del trabajo doméstico »
+    ; art. 10 d'origine (salaire minimum domestique « no inferior al 60 % » du SML des activités diverses) p. 5
+    ; arts. 18-20 p. 6-7. Dans le texte lu, l'art. 25 est « Reglamentación » ; la dérogation des incisos e) et h)
+    de l'art. 17 du Decreto-Ley 1860/50 est à l'art. 26 d) (p. 9) : l'étape IPS cite « art. 25 d) » (à corriger
+    en 26 d).
+- texte_cite: Ley N° 5407
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/29931
+  fichiers:
+  - dispositifs/ips-aportes.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/gaceta-195-2015-10-13-ley-5407.pdf
+  sha256: cbb3cfb61b0be2bb72c2697e55c9f868c7664d05c920f3362160db8140a13372
+  statut: verifie
+  page_constatee: 2-9
+  verifie_le: '2026-12-30'
+  note: >-
+    Même copie que l'entrée « Ley N° 5407/2015 » (Gaceta n° 195 du 13-10-2015, pp. 2-9) ; entrée distincte parce
+    que le titre de l'étape IPS porte « Ley N° 5407 » sans année (appariement par numéro nu « 5407 »).
+- texte_cite: Ley N° 6338/2019
+  cle: ley6338_2019
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/59690
+  fichiers:
+  - dispositifs/salaire_minimum.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/gaceta-123-2019-07-02-ley-6338.pdf
+  sha256: 7f00b125ffbdfa50a234df12a261d778eac53391f8963e298a9c1527bb588d1f
+  statut: verifie
+  page_constatee: '3'
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 123, Asunción 2-07-2019, p. 3, scan lu par OCR (spa) : « LEY N° 6338 — Que modifica el artículo
+    10 de la Ley N° 5407/15 » ; art. 1 (nouvel art. 10 : salaire minimum légal des activités diverses) et art. 2
+    ; sanction définitive 19-06-2019.
+- texte_cite: Ley N° 7264/2024
+  cle: ley7264_2024
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/87422
+  fichiers:
+  - dispositifs/hambre-cero.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/ley-7264-2024-gaceta-66.zip
+  sha256: 6089c42808e9dedfa50502ca873e96636766653db9e81dd5fff73b14279e3006
+  statut: verifie
+  page_constatee: 2-10
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 66, Asunción 5-04-2024 (PDF de 10 p. portant l'extension .zip), scan lu par OCR (spa) : «
+    LEY N° 7264 » ; arts. 1-2 p. 2, 3-4 p. 3, 9 p. 6, 11 p. 8, 13-14 p. 9, 15 p. 10.
+- texte_cite: Decreto N° 1584/2024
+  cle: decreto1584_2024
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/88319
+  fichiers:
+  - dispositifs/hambre-cero.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-1584-2024-gaceta-80-a.zip
+  sha256: 39ec2ebe9e4c16c330a10f6c8db2a0ef46f0fb4fae5ab410af90a50d825ac035
+  statut: verifie
+  page_constatee: 6-21
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 80, Asunción 25-04-2024 (PDF de 21 p. portant l'extension .zip), scan lu par OCR (spa) : «
+    DECRETO N° 1584 — Por el cual se reglamenta la Ley N° 7264/2024 (Hambre Cero…) », daté Asunción 24-04-2024 ;
+    arts. 3-6 p. 11, art. 15 p. 15, art. 34-35 p. 21 (art. 35 : abrogations).
+- texte_cite: Decreto N° 4122/2025
+  cle: decreto4122_2025
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/92802
+  fichiers:
+  - dispositifs/salaire_minimum.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-4122-2025-gaceta-144.pdf
+  sha256: 8fcdb317d2bf6e5f24c0c90ca8adea09165078d8a3029ce74cee65d8affe6b26
+  statut: verifie
+  page_constatee: 19-20
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 144, Asunción 27-06-2025, pp. 19-20, scan lu par OCR (spa) : « DECRETO N° 4122 — Por el cual
+    se dispone el reajuste de los sueldos y jornales mínimos… » ; art. 1 (+3,6 % au 1-07-2025), art. 2 (G. 2.899.048
+    mensuel ; G. 111.502 le jornal).
+- texte_cite: Decreto N° 6414/2016
+  cle: decreto6414_2016
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/39204
+  fichiers:
+  - dispositifs/salaire_minimum.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-6414-2016-gaceta-234.pdf
+  sha256: ff10f0226f1c778abe3cbd10d590a1043c12781c56216c65bd29889d2abe7bd6
+  statut: verifie
+  page_constatee: '19'
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 234, Asunción 2-12-2016, p. 19, scan lu par OCR (spa) : décret du Ministerio de Trabajo, Empleo
+    y Seguridad Social « Por el cual se dispone el reajuste de los sueldos y jornales mínimos » (le sommaire p.
+    1 donne Decreto N° 6.414), daté Asunción 29-11-2016 ; art. 1 (+7,7 % au 1-12-2016 ; G. 1.964.507 mensuel, G.
+    75.558 le jornal).
+- texte_cite: Decreto N° 9088/2018
+  cle: decreto9088_2018
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/55293
+  fichiers:
+  - dispositifs/salaire_minimum.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-9088-2018-gaceta-119.pdf
+  sha256: 3fca240baa38aaf9bd5b5cae1a97fbbfbb4a058ba7e1132042e5fa6d6ccf3536
+  statut: verifie
+  page_constatee: '7'
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 119, Asunción 27-06-2018, p. 7, scan lu par OCR (spa) : seul décret du Ministerio de Trabajo
+    du fascicule (sommaire : Decreto N° 9.088 ; le numéro estampillé du corps est illisible à l'OCR) « Por el cual
+    se dispone el reajuste de los sueldos y jornales mínimos » ; art. 1 (+3,5 % au 1-07-2018 ; G. 2.112.562 mensuel,
+    G. 81.252 le jornal).
+- texte_cite: Decreto N° 1675/2024
+  cle: decreto1675_2024
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/88588
+  fichiers:
+  - dispositifs/pension_universal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/gaceta-92-2024-05-13-decreto-1675.zip
+  sha256: 3d32e1ad0e6cb80cc33378a30b7aa32e6ef21a9e4c6e7b14264633cc7db4ddc5
+  statut: verifie
+  page_constatee: '5'
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 92, Asunción 13-05-2024 (ZIP contenant « Gaceta 13 mayo.pdf »), p. 5, scan lu par OCR (spa)
+    : « Ministerio de Desarrollo Social — Decreto N° 1675 — Por el cual se reglamenta la Ley N° 7232/2024… y se
+    derogan los Decretos N° 6019/2016, N° 3816/2020 y N° 6578/2022 » (sommaire : Decreto N° 1.675), daté Asunción
+    13-05-2024. Seul le titre est invoqué par l'étape.
+- texte_cite: Resolución General N° 69/2020
+  cle: rg69_2020
+  url: >-
+    https://r.jina.ai/https://www.dnit.gov.py/documents/d/global/resolucion-general-n-69_2020_-irp
+  fichiers:
+  - dispositifs/irp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/dnit/rg-69-2020-irp-dnit.jina.md
+  sha256: 84b08c03f82e8d2d3bb5cfe003339f654b56e1f832d80eef4a78c51302435a89
+  statut: verifie
+  page_constatee: arts. 1-42
+  verifie_le: '2026-12-30'
+  note: >-
+    Texte du PDF publié par la DNIT (www.dnit.gov.py/documents/d/global/resolucion-general-n-69_2020_-irp), converti
+    en texte par r.jina.ai (18 p.) : « RESOLUCIÓN GENERAL N° 69 — Por la cual se reglamentan las disposiciones relativas
+    al IRP y se aprueban los formularios de declaraciones juradas », Asunción 5-11-2020 ; formulaires 515 et 516,
+    art. 39 ; mise à disposition des formulaires au 1-12-2020. Copie = conversion texte de la copie officielle (pas
+    le binaire).
+- texte_cite: Ley N° 5210/2014
+  cle: ley5210_2014
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/21066
+  fichiers:
+  - dispositifs/hambre-cero.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/ley-5210-2014-gaceta-119-a.bin
+  sha256: ef56deadcb482ae458da865dfb5f3bc622496d918548ede44e1f0d099be39f45
+  statut: verifie
+  page_constatee: 2-5
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 119, Asunción 25-06-2014 (PDF de 20 p. portant l'extension .bin), scan lu par OCR (spa) :
+    « LEY N° 5210 — De alimentación escolar y control sanitario » ; arts. 1-4 p. 2, arts. 5-9 p. 3, art. 10 p. 4,
+    arts. 11, 13-14 p. 5 (art. 12 non isolé par l'OCR, texte continu entre p. 4 et 5).
+- texte_cite: Decreto N° 3667/2020
+  cle: decreto3667_2020
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/63077
+  fichiers:
+  - dispositifs/irp.yml
+  - dispositifs/iva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/gaceta-109-2020-06-10-decreto-3667.pdf
+  sha256: 576ed9422b36a6d9574c5b82ddc7615ab9e482d78415a32975d0dae0ac63d2c5
+  statut: verifie
+  page_constatee: 63-65
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 109, Asunción 10-06-2020, pp. 63-65, scan lu par OCR (spa) : Ministerio de Hacienda, « Decreto
+    N° 3667 — Por el cual se posterga la entrada en vigencia de la retención del IRP… (premios de juegos) … y de
+    la percepción del IVA… (servicios digitales del exterior) » ; art. 1 (retención IRP sobre premios postergada
+    al 1-01-2021, p. 64) et art. 3 (percepción IVA sobre servicios digitales postergada al 1-01-2021, p. 65). Le
+    sommaire p. 1 donne Decreto N° 3.667.
+- texte_cite: Decreto-Ley N° 17.071/1943
+  cle: dl17071_1943
+  url: https://baselegal.com.py/docs/f33fae3d-b18e-11eb-8314-525400c761ca/text
+  fichiers:
+  - dispositifs/ips-aportes.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/baselegal/dl-17071-1943-baselegal.html
+  sha256: 933f659ac6351e2761efe6142455e4ba28404fd63796acb397a3648951e00af7
+  statut: a_verifier
+  verifie_le: '2026-12-30'
+  note: >-
+    Copie Baselegal (baselegal.com.py, éditeur privé) : « DECRETO-LEY Nº 17.071 — Por el cual se crea el Instituto
+    de Previsión Social, Asunción, Febrero 18 de 1943 » lu. Source non officielle : pas de verifie. Officiel probable
+    : Registro Oficial de 1943 (non conservé) ; la Ley 7446/2024 art. 1 cite ce décret-loi (Gaceta n° 269, conservée).
+- texte_cite: Decreto-Ley N° 1860/1950
+  cle: decreto_ley1860_1950
+  url: https://oig.cepal.org/sites/default/files/1950_ley1860_pry.pdf
+  fichiers:
+  - dispositifs/ips-aportes.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/cepal-oig/decreto-ley-1860-1950-cepal-oig.pdf
+  sha256: 431584423b2c240f03aeeb973598d5b48f16717a08e46727cb36130f39897a95
+  statut: a_verifier
+  page_constatee: 5-15
+  verifie_le: '2026-12-30'
+  note: >-
+    Reproduction CEPAL/OIG (oig.cepal.org, 16 p., couche texte) : « DECRETO-LEY N° 1860 — Por el cual se modifica
+    el Decreto-Ley N° 18071 [sic, pour 17.071], del 18 de febrero de 1943… Asunción, diciembre 1° de 1950 » ; arts.
+    17 (p. 6), 23 (p. 7), 24 (p. 8) lus. Source non officielle (CEPAL) ; la compilation de l'IPS (jina) la reproduit
+    aussi. La Ley 375/1956 (BACN) ne fait qu'approuver le décret-loi. Officiel probable : Registro Oficial de 1950
+    (non conservé).
+- texte_cite: Ley N° 1085/1965 y Ley N° 427/1973 (compilación IPS de decretos y leyes)
+  cle: ips-compilacion-leyes-2025
+  url: https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1737376516.pdf
+  fichiers:
+  - dispositifs/ips-aportes.yml
+  fichier_local: >-
+    ${POLICY_GUIDES_SOURCES}/paraguay/corpus/ips/ips-compilacion-decretos-leyes-1737376516.jina.md
+  sha256: 2c8b17e2c7552d76691859b960d72538d260a84c9a6bd34cac3f2335940b34ec
+  statut: a_verifier
+  page_constatee: 52 ; 62-66 (numérotation de la compilation)
+  verifie_le: '2026-12-30'
+  note: >-
+    Compilation de l'IPS (portail.ips.gov.py, PDF de 412 p. lu seulement dans sa conversion texte r.jina.ai, 20-01-2025)
+    : « LEY Nº 1.085/65 — Modifica y amplía disposiciones del Decreto-Ley N° 1.860 » (art. 1 : modifie les arts.
+    2, 3, 15, 17… ) et « LEY Nº 427/73 — Modifica y amplía las Leyes N° 375 y 1085 » lus. Copie secondaire (conversion
+    d'une compilation institutionnelle, pas la collection officielle) : pas de verifie. Officiel probable : Registro
+    Oficial de 1965 et 1973 (non conservés).
+- texte_cite: Ley N° 430/1973
+  cle: ley430_1973
+  url: https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1737376516.pdf
+  fichiers:
+  - dispositifs/ips-aportes.yml
+  - dispositifs/ips-jubilaciones.yml
+  fichier_local: >-
+    ${POLICY_GUIDES_SOURCES}/paraguay/corpus/ips/ips-compilacion-decretos-leyes-1737376516.jina.md
+  sha256: 2c8b17e2c7552d76691859b960d72538d260a84c9a6bd34cac3f2335940b34ec
+  statut: a_verifier
+  page_constatee: compilation p. 77 ss.
+  verifie_le: '2026-12-30'
+  note: >-
+    Seule copie : compilation de l'IPS (conversion texte r.jina.ai) : « LEY Nº 430/73 — Que establece el derecho
+    al beneficio de jubilaciones y pensiones complementarias a cargo del IPS » présente (p. 77 de la compilation).
+    Copie secondaire : pas de verifie. Officiel probable : Registro Oficial de décembre 1973 (non conservé).
+- texte_cite: Ley N° 1286/1987
+  cle: ley1286_1987
+  url: https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1737376516.pdf
+  fichiers:
+  - dispositifs/ips-aportes.yml
+  - dispositifs/ips-jubilaciones.yml
+  fichier_local: >-
+    ${POLICY_GUIDES_SOURCES}/paraguay/corpus/ips/ips-compilacion-decretos-leyes-1737376516.jina.md
+  sha256: 2c8b17e2c7552d76691859b960d72538d260a84c9a6bd34cac3f2335940b34ec
+  statut: a_verifier
+  page_constatee: compilation p. 115 ss.
+  verifie_le: '2026-12-30'
+  note: >-
+    Seule copie : compilation de l'IPS (conversion texte r.jina.ai) : « LEY N° 1.286/87 — Que modifica y amplía
+    disposiciones de las leyes que rigen el IPS » présente (p. 115 de la compilation ; art. 5 modifie les arts.
+    3-5 de la Ley 537/58, art. 6 règle la jubilation du personnel de l'ANDE). Copie secondaire : pas de verifie.
+    Officiel probable : Registro Oficial de décembre 1987 (non conservé).
+- texte_cite: Ley N° 7609/2025
+  cle: ley7609_2025
+  url: https://www.mef.gov.py/sites/default/files/2026-01/LEY_7609_PGN_2026_OCR.pdf
+  fichiers:
+  - dispositifs/pension_universal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/mef/ley-7609-pgn-2026.pdf
+  sha256: bd9c5c9522551982625a49c8eadb9e675336c3c7001ffba2659e2df7aa481cc5
+  statut: a_verifier
+  page_constatee: 69 ; 93
+  verifie_le: '2026-12-30'
+  note: >-
+    Copie du MEF (mef.gov.py, « LEY_7609_PGN_2026_OCR.pdf », 95 p., couche texte) : « Ley N° 7609 — Presupuesto
+    General de la Nación para el ejercicio fiscal 2026 » ; art. 175 (p. 69) et art. 271 (p. 93) présents. Reproduction
+    institutionnelle d'une loi, pas la Gaceta : pas de verifie. Officiel probable : Gaceta Oficial de fin 2025 (non
+    conservée).
+- texte_cite: Resolución MTESS N° 507/2024
+  cle: mtess-res-507-2024
+  url: https://www.arp.org.py/images/ima2022/Resolucin_MTESS_N_507_Salarios_Mnimos.pdf
+  fichiers:
+  - dispositifs/salaire_minimum.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/mtess/resolucion-mtess-507-2024-arp.pdf
+  sha256: a8d525dad9f2ace1c8e4ae646c207e656d270385b269af94b8a4edfa39fe2dea
+  statut: a_verifier
+  page_constatee: 1-2
+  verifie_le: '2026-12-30'
+  note: >-
+    PDF à signatures numériques MTESS (30-06 et 01-07-2024) hébergé par l'Asociación Rural del Paraguay (arp.org.py),
+    relais privé, 23 p. : « RESOLUCIÓN MTESS N° 507/2024 — Por la cual se reglamenta el reajuste de los sueldos
+    y jornales mínimos… », Asunción, junio de 2024, visto le Decreto N° 1909 du 17-06-2024 ; art. 1 p. 5. Copie
+    non émise par l'institution : pas de verifie (candidat à verifie si l'utilisateur accepte la signature MTESS
+    comme preuve). Officiel probable : site du MTESS (mtess.gov.py).
+- texte_cite: Decreto N° 7351/2017
+  cle: decreto7351_2017
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/43707
+  fichiers:
+  - dispositifs/salaire_minimum.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/gaceta-124-2017-07-03.zip
+  sha256: 2f728b436f64bde435b4bb2e9a7655c77764c59bb6f98934f4c1628faea65acf
+  statut: verifie
+  page_constatee: '64'
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 124, Asunción 3-07-2017 (ZIP contenant « Gaceta.3.julio.pdf »), p. 64, scan lu par OCR (spa)
+    : décret du Ministerio de Trabajo, Empleo y Seguridad Social (le sommaire p. 2 liste « Decreto Nº 7.351 » sous
+    ce ministère ; le numéro estampillé du corps est illisible à l'OCR) « Por el cual se dispone el reajuste de
+    los sueldos y jornales mínimos » ; art. 1 (+3,9 % au 1-07-2017 ; G. 2.041.123 mensuel, G. 78.505 le jornal).
+- texte_cite: Ley N° 6137/2018
+  cle: ley6137_2018
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/55948
+  fichiers:
+  - dispositifs/tekopora.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/gaceta-153-2018-08-14.zip
+  sha256: 7766c533f7df6760b94865b1fc9702c609244f117bd33a46ddd5293b9db51b12
+  statut: verifie
+  page_constatee: '10'
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 153, Asunción 14-08-2018 (ZIP contenant « Gaceta.14.agosto.pdf », 307 p.), p. 10, scan lu
+    par OCR (spa) : « LEY N° 6.137 — Que eleva al rango de Ministerio a la Secretaría de Acción Social y pasa a
+    denominarse Ministerio de Desarrollo Social » ; art. 1 (élévation au rang de ministère) et art. 2 (autorité
+    d'application de la Ley 4087/2011).
+- texte_cite: Resolución CONAE N° 001/2025
+  cle: conae_res_001_2025
+  url: >-
+    http://web.archive.org/web/20260915185051id_/https://hambrecero.gobiernodelparaguay.gov.py/wp-content/uploads/2025/03/RESOLUCION-001-2025-POR-LA-CUAL-SE-DISPONE-DEL-TOPE-HASTA-EL-CINCO-POR-CIENTO-PARA-EL-AUMENTO-DE-LOS-PRECIOS-A-SER-ADJUDICADOS.pdf
+  fichiers:
+  - dispositifs/hambre-cero.yml
+  fichier_local: >-
+    ${POLICY_GUIDES_SOURCES}/paraguay/corpus/mds/conae-resolucion-001-2025-tope-5pct-precios.pdf
+  sha256: 37652a20f30dd79293a95d007cffd5deda3714705c8a7f8b9ae5dcb068a2c65b
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >-
+    PDF publié sur le site Hambre Cero du Gobierno del Paraguay (copie Wayback de hambrecero.gobiernodelparaguay.gov.py),
+    1 p., scan lu par OCR (spa) : « Resolución CONAE N.° 001/2025 — Por la cual se dispone del tope hasta el cinco
+    por ciento (5 %) para el aumento de los precios… », Asunción, 29 de enero de 2025, signée par le ministre-président
+    du CONAE ; arts. 1 et 2 lus (art. 1 : appel d'offres des 173 districts pour 2025 ; art. 2 : gobernaciones ayant
+    déjà adjugé).
+- texte_cite: Historial de variación del Salario Mínimo (MTESS, oficio)
+  cle: mtess_sml_historial_oficio
+  url: >-
+    https://informacionpublica.paraguay.gov.py/public/506462-HistorialdeSalarioyJornalMinimopdf-HistorialdeSalarioyJornalMinimo.pdf
+  fichiers:
+  - dispositifs/salaire_minimum.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/mtess/HistorialdeSalarioyJornalMinimo.pdf
+  sha256: 895a9211c4755f3c7e94a89e925cc38777128f970a7215f7576e150e1abebb69
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >-
+    Oficio du MTESS (Dirección del Trabajo), mis en ligne sur le portail d'accès à l'information publique (informacionpublica.paraguay.gov.py),
+    1 p., scan lu par OCR (spa) : tableau « Historial de variación del Salario Mínimo » ; ligne « Julio de 2017
+    — G. 2.041.123 — G. 78.505 » (aussi nov. 2016 : 1.964.507 / 75.558 ; juil. 2018 : 2.112.562 / 81.252 ; juil.
+    2019 : 2.192.839 / 84.340 ; juil. 2021 : 2.289.324 / 88.051 ; juil. 2022 : 2.550.307 / 98.089). Pièce administrative,
+    pas un texte de loi ; non datée.
+- texte_cite: Decreto N° 7270/2022
+  cle: decreto7270_2022
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/74899
+  fichiers:
+  - dispositifs/salaire_minimum.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-7270-2022-gaceta-120.pdf
+  sha256: 372b01f744d73962f2bbb0afffbe0ab56d84dea528a05e45fc1ac125bc296f78
+  statut: verifie
+  page_constatee: '69'
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 120, Asunción 22-06-2022, p. 69, scan lu par OCR (spa) : Ministerio de Trabajo, Empleo y Seguridad
+    Social, « Decreto N° 7270 — Por el cual se dispone el reajuste de los sueldos y jornales mínimos… » (sommaire
+    p. 1 : Decreto Nº 7.270 ; numéro estampillé illisible à l'OCR) ; art. 1 (+11,49 % au 1-07-2022 ; G. 2.550.307
+    mensuel, G. 98.089 le jornal).
+- texte_cite: Decreto N° 9584/2023
+  cle: decreto9584_2023
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/83810
+  fichiers:
+  - dispositifs/salaire_minimum.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-9584-2023-gaceta-124.pdf
+  sha256: f8a5b3567ec6e44612d9d8d75d51a94ccfb830a8964bda84c5aa078fa90265d5
+  statut: verifie
+  page_constatee: '125'
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 124, Asunción 30-06-2023, p. 125, scan lu par OCR (spa) : Ministerio de Trabajo, Empleo y
+    Seguridad Social, « Decreto N° 9584 — Por el cual se dispone el reajuste de los sueldos y jornales mínimos…
+    » (sommaire p. 1 : Decreto Nº 9.584) ; art. 1 (+5,1 % au 1-07-2023 par rapport au Decreto 7270/2022), art. 2
+    (G. 2.680.373 mensuel, G. 103.091 le jornal).
+- texte_cite: Decreto N° 6910/2017
+  cle: decreto6910_2017
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/42264
+  fichiers:
+  - dispositifs/irp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-6910-2017-gaceta-a.zip
+  sha256: 69d261f97b82ba089c1f4271b0c003c1a64ebf0da682258bc0c73c8974605147
+  statut: verifie
+  page_constatee: 42-44
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 58, Asunción 23-03-2017 (ZIP contenant « Gaceta.23.marzo.pdf »), pp. 42-44, scan lu par OCR
+    (spa) : Ministerio de Hacienda, « Decreto N° 6910 — Por el cual se pospone la entrada en vigencia de las modificaciones
+    introducidas al Decreto N° 9371/2012 » (sommaire p. 1 : Decreto Nº 6.910) ; art. 1 présent p. 43. (Le fichier
+    gaceta-b.pdf du même lot est la section Avisos y Anuncios du même jour, sans le décret.)
+- texte_cite: Decreto N° 3.184/2019
+  url: https://www.gacetaoficial.gov.py/index/detalle_publicacion/61714
+  fichiers:
+  - dispositifs/irp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/official-gazettes/2019/61716.pdf
+  sha256: fbebaccc484a7a6154639c903aa26ec0d49aca09438bf099f4c581c101275b5d
+  statut: verifie
+  page_constatee: 1 ; 380-404
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 253, Asunción 30-12-2019 (fascicule de 404 p., texte OCR du dépôt corpus/official-gazettes/ocr/paraguay-2019-253.txt)
+    : sommaire p. 1 (Decreto N° 3.184, Ministerio de Hacienda) ; p. 380, Ministerio de Hacienda, « Decreto N° …
+    — Por el cual se reglamenta el Impuesto a la Renta Personal (IRP) establecido en la Ley N° 6380/2019 » (numéro
+    estampillé illisible à l'OCR), avec ses arts. 3-5 puis l'Anexo (arts. 1-64 « Reglamenta: Art. … de la Ley »)
+    pp. 381-404. Le titre de l'étape cite aussi la Ley 6380/2019 : voir le rapport (double numéro). Numéro écrit
+    « 3.184 » avec point et url = page de détail de la Gaceta citée par le dispositif (le PDF est getDocumento/61716)
+    à dessein : l'appariement se fait par l'adresse, car le numéro « 3184-2019 » figure dans les titres des Decretos
+    3667/2020, 4661/2020 et 7047/2022 (ce dernier sans copie conservée).
+- texte_cite: Decreto N° 2046/2019
+  cle: decreto2046_2019
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/59702
+  fichiers:
+  - dispositifs/salaire_minimum.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-2046-2019-gaceta-125.pdf
+  sha256: 72e32a1b720f6896672654a81b3959be4c42ce44dff757d78877c156d1ba7341
+  statut: verifie
+  page_constatee: '76'
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 125, Asunción 4-07-2019, p. 76, scan lu par OCR (spa) : Ministerio de Trabajo, Empleo y Seguridad
+    Social, « Decreto N° 2046 — Por el cual se dispone el reajuste de los sueldos y jornales mínimos… » (sommaire
+    p. 2 : Decreto Nº 2.046) ; art. 1 (+3,8 % au 1-07-2019 ; G. 2.192.839 mensuel, G. 84.340 le jornal).
+- texte_cite: Decreto N° 5561/2021
+  cle: decreto5561_2021
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/69357
+  fichiers:
+  - dispositifs/salaire_minimum.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-5561-5562-2021-gaceta-130.pdf
+  sha256: af11395da4a48acf13ba7d506a03b161b5ca146d4d26e26c0ded5ee2f1aed66f
+  statut: verifie
+  page_constatee: 134-135
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 130, Asunción 30-06-2021, pp. 134-135, scan lu par OCR (spa) : Ministerio de Trabajo, Empleo
+    y Seguridad Social, « Decreto N° 5561 — Por el cual se dispone el reajuste de los sueldos y jornales mínimos…
+    » (sommaire p. 1 : Decretos Nº 5.561 et 5.562) ; art. 1 p. 134 (+4,4 % au 1-07-2021 ; G. 2.286.324 mensuel,
+    G. 87.936 le jornal), arts. 2-4 p. 135. Montants rectifiés par le Decreto 5562/2021 (entrée suivante).
+- texte_cite: Decreto N° 5562/2021
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/69357
+  fichiers:
+  - dispositifs/salaire_minimum.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-5561-5562-2021-gaceta-130.pdf
+  sha256: af11395da4a48acf13ba7d506a03b161b5ca146d4d26e26c0ded5ee2f1aed66f
+  statut: verifie
+  page_constatee: '136'
+  verifie_le: '2026-12-30'
+  note: >-
+    Même fascicule (Gaceta Oficial n° 130, 30-06-2021), p. 136, scan lu par OCR (spa) : « Decreto N° 5562 — Por
+    el cual se rectifica parcialmente el Decreto N° 5561/2021 » ; art. 1 (nouvel art. 1 : +4,4 % au 1-07-2021, G.
+    2.289.324 mensuel).
+- texte_cite: Resolución MDS N° 433/2024
+  cle: mds_res433_2024
+  url: >-
+    https://biblioteca.mds.gov.py/bitstream/handle/123456789/2177/433-24-SE-ABROGA-LA-RES.-N%c2%b0-563-2016-Y-SE-APRUEBA-EL-MANUAL-OPERATIVO-DEL-PROGRAMA-TEKOPORA.pdf
+  fichiers:
+  - dispositifs/tekopora.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/mds/mds-res433-2024-manual-tekopora.pdf
+  sha256: 8d734c6634ab895eb338b2bbd2199c561d1d9049321efc03984e73d059aeb91e
+  statut: verifie
+  page_constatee: 1 ; 4
+  verifie_le: '2026-12-30'
+  note: >-
+    PDF de la bibliothèque numérique du Ministerio de Desarrollo Social (biblioteca.mds.gov.py), 14 p., scan lu
+    par OCR (spa) : « Resolución MDS N.° 433/2024 — Por la cual se abroga la Resolución N.° 563/2016, y se aprueba
+    el Manual Operativo del Programa TMC Tekoporã », Fernando de la Mora, 18 de abril de 2024 ; art. 1 (abroge la
+    Res. 563/2016) et art. 2 (approuve le manuel) p. 1 ; Annexe I, présentation du manuel p. 4. Les § 1.1.4 et 2.1.3
+    du manuel invoqués par l'étape n'ont pas été relus.
+- texte_cite: Decreto N° 359/2018
+  cle: decreto359_2018
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/56964
+  fichiers:
+  - dispositifs/irp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-359-2018-gaceta-a.pdf
+  sha256: b46f1594c34b2221d3008ef3ff76f6de1b76e3c080175d8fa530e9bc410b11b0
+  statut: verifie
+  page_constatee: 13-45
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 192, Asunción 9-10-2018, pp. 13-45, scan lu par OCR (spa) : Ministerio de Hacienda, « Decreto
+    N° 359 — Por el cual se precisan y unifican las disposiciones que reglamentan el Impuesto a la Renta del Servicio
+    de Carácter Personal », daté Asunción 5-10-2018 (sommaire p. 1 : Decreto Nº 359) ; art. 36 p. 38, art. 37 p.
+    39, art. 41 p. 40, art. 45 p. 41, art. 56 p. 44 lus (art. 44 non isolé par l'OCR).
+- texte_cite: Resolución CONAE N° 053/2024
+  cle: conae_res_053_2024
+  url: >-
+    http://web.archive.org/web/20260915185051id_/https://hambrecero.gobiernodelparaguay.gov.py/wp-content/uploads/2024/10/CONAE-053-24-SE-APRUEBAN-LOS-LINEAMIENTOS-PARA-LOS-SERVICIOS-DE-ALIMENTACION-ESCOLAR-EN-EL-MARCO-DEL-PROGRAMA-HAMBRE-CERO-EN-LAS-ESCUELAS.pdf
+  fichiers:
+  - dispositifs/hambre-cero.yml
+  fichier_local: >-
+    ${POLICY_GUIDES_SOURCES}/paraguay/corpus/mds/conae-resolucion-053-2024-lineamientos-pae-h0-v2.pdf
+  sha256: 448892116f94ac178013addcbb1398c5bcecc084be867bd535952f8a63397c4b
+  statut: verifie
+  page_constatee: 1-2 ; 15 ; 48
+  verifie_le: '2026-12-30'
+  note: >-
+    PDF publié sur le site Hambre Cero du Gobierno del Paraguay (copie Wayback de hambrecero.gobiernodelparaguay.gov.py),
+    48 p., scan lu par OCR (spa) : « Resolución CONAE N.° 053/2024 — Por la cual se aprueban los lineamientos para
+    los servicios de alimentación escolar… (PAE-H0) V2 », Asunción, 23 de octubre de 2024, signée par le ministre-président
+    du CONAE ; arts. 1-3 p. 1-2 ; Cuadro 1 (répartition énergétique par repas) et Cuadro 2 p. 15 ; « Anexo 1 — Tabla
+    1 : Precios topes por departamento… » et Tabla 2 p. 48.
+- texte_cite: Decreto N° 4661/2020
+  cle: decreto4661_2020
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/72849
+  fichiers:
+  - dispositifs/irp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-4661-2020-gaceta-9-2022.pdf
+  sha256: ddcf96903dab35c463a2b51f1d5408437d7340f6991938c7e5be6afdb35cdd1f
+  statut: verifie
+  page_constatee: '31'
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 9, Asunción 13-01-2022, p. 31, scan lu par OCR (spa) : Ministerio de Hacienda, « Decreto N°
+    4661 — Por el cual se reglamenta la retención del Impuesto a la Renta Personal sobre los premios en dinero provenientes
+    de los juegos de azar… y se modifican los artículos 16 y 50 del Anexo al Decreto N° 3184/2019 », daté Asunción
+    31-12-2020 (sommaire p. 1 : Decreto Nº 4.661). Les arts. 3-11 invoqués par l'étape (pp. 32 ss.) n'ont pas été
+    relus.
+- texte_cite: Decreto N° 9371/2012
+  cle: decreto9371_2012
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/5865
+  fichiers:
+  - dispositifs/irp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-9371-2012-gaceta-145.pdf
+  sha256: e6bb8bb468dd2c996d427d05c92f8afe5e721e0d17d8be095ae0af79adacae3f
+  statut: a_verifier
+  page_constatee: 2-28
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 145, Asunción 31-07-2012 (48 p.), scan lu par OCR (spa) jusqu'à la p. 28 : Ministerio de Hacienda,
+    « Decreto N° … — Por el cual se reglamenta el IRP, creado por Ley N° 2421 del 5 de julio de 2004 » (sommaire
+    p. 1 : Decreto Nº 9.371), daté Asunción 30-07-2012, arts. 1 à 37 lus. Les arts. 38, 39, 43 et 63 invoqués par
+    l'étape n'ont pas été atteints (pp. 29-48 non relues) : pas de verifie.
+- texte_cite: Decreto N° 6560/2016
+  cle: decreto6560_2016
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/40392
+  fichiers:
+  - dispositifs/irp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-6560-2016-gaceta-250.pdf
+  sha256: 2367ba977e127a407a021ecc77dd747914eb2ddd5ad44b43277e68c0c93f1196
+  statut: a_verifier
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 250, Asunción 27-12-2016 (242 p. de scans) : le sommaire p. 1 liste « Decreto Nº 6.560 » (Ministerio
+    de Hacienda) ; le corps du décret n'a pas été localisé (pp. 2-60 non relues à temps) : disposition (arts. 1-8)
+    non vérifiée, pas de verifie.
+- texte_cite: Decreto N° 7047/2022
+  cle: decreto7047_2022
+  url: https://www.gacetaoficial.gov.py/index/getDocumento/74390
+  fichiers:
+  - dispositifs/irp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-7047-2022-gaceta-91.pdf
+  sha256: 0013c0dfc455e33780eaf6469f70a36c16684fa5fff764868930673e4b3c2228
+  statut: a_verifier
+  page_constatee: '1'
+  verifie_le: '2026-12-30'
+  note: >-
+    Gaceta Oficial n° 91, Asunción 12-05-2022 : le sommaire p. 1 liste « Decreto Nº 7.047 » (Ministerio de Hacienda)
+    ; le corps du décret n'a été retrouvé ni dans les pp. 2-61 relues par OCR (p. 36-40 : Plan Nacional de Empleo
+    ; p. 61 : décret du Ministerio del Interior), ni dans la couche texte (Avisos y Anuncios dès la p. 2) : le PDF
+    conservé semble ne pas contenir le décret. À re-télécharger (doc. 74388 / 74390 de la Gaceta).
