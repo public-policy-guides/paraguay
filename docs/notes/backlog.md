@@ -1705,3 +1705,13 @@
 - [ ] (29-12) MOD-14, choix pour openfisca-paraguay-data (pas ce dépôt) : verser les intérêts de l'EPHC dans
       `ingreso_intereses_depositos_exonerados` (dépôts, coopératives) plutôt que `ingreso_intereses` (taxés) ; l'EPHC ne
       distingue pas l'origine. Options : (a) tout exonéré (cas courant des ménages), (b) tout taxé (statu quo), reco (a).
+
+## 65e session (30-12)
+
+- [x] Q359 a (ancien chemin Gaceta supprimé, #126, sources #17) ; L14 lot B (#128, lien ai-policy.html) ; INF-19 (sources #18 :
+      sources/series/ créé ; séries du guide laissées dans data/) ; tax-benefit/actions v2.2.0 (openfisca-paraguay#31, #32) ;
+      verrou lab = prod (public-policy-labs/paraguay#8, #9).
+- [x] Q385 a : bandeau de vérification (#129) : tous les chapitres au niveau 1 (premier jet).
+- [ ] Registre de citations du guide (`sources/citations-jo.yml`) absent : aucune disposition datée ne peut être prouvée
+      (0/k au tableau de vérification). Geste : `ppg-verification --seed-citations`, puis `ppg-corpus verify --apply --promote`
+      (Gaceta locale : 2 fascicules seulement ; BACN), puis `ppg-verification --fill-sha256`, puis `--write`.
