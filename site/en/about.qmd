@@ -2,6 +2,6 @@
 title: "About this guide"
 ---
 
-This guide is written and programmed with the help of artificial intelligence agents, under the direction of its author. Figures and legal references point to kept sources. Texts not yet reviewed by a person are marked as first drafts.
+This guide is written and programmed with the help of artificial intelligence agents, under the direction of its author. Figures and legal references point to kept sources. Texts not yet reviewed by a person are marked as first drafts. See the [AI use policy](https://public-policy-guides.github.io/ai-policy.html).
 
 Each chapter shows whether a person has reviewed it; a chapter without that mark is a first draft. Laws and decrees are cited from their publication in the *Gaceta Oficial* or the Biblioteca y Archivo Central del Congreso Nacional (BACN), and figures from the publications of the issuing institution, each with its date.
