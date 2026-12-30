@@ -19,7 +19,7 @@ du site ; écris ta note dans `docs/notes/` et rien d'autre.
 2. **Catalogue de la Gaceta Oficial** : `~/data/policy-guides-sources/paraguay/sources/gaceta-textes.csv` (registre des sites : `~/data/policy-guides-sources/paraguay/sources/registre.yml`) (lois, décrets, résolutions :
    n°, date, intitulé, institution, n° de Gaceta, URL). Commande :
    `uv run --with-editable ../../socle-socio-fiscal reperes-py-gaceta trouver --tipo ley --numero N --anho A`.
-   Corpus local des fascicules : `~/data/policy-guides-sources/official-gazettes/paraguay` (`corpus.yml`). Si la commande n'existe
+   Corpus local des fascicules : `~/data/policy-guides-sources/paraguay/corpus/official-gazettes` (`corpus.yml`). Si la commande n'existe
    pas encore, interroge le site comme décrit ci-dessous.
 3. **Matière secondaire** : rapport « The tax and social benefits system in Paraguay » (07-01-2026),
    texte dans `~/data/policy-guides-sources/paraguay/docs/notes/ernesto/matiere/rapport-2026-01-07-{en,es}.txt`. Il oriente, il ne se cite pas.

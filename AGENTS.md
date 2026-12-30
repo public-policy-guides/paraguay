@@ -8,7 +8,7 @@ conventions de core (`../core/docs/conventions/`).
 - **Backlog du dépôt** : `docs/notes/backlog.md`, à tenir à chaque point d'arrêt ; relais : `.claude/reprise.md`.
 - **Présentation, installation, usage** : `README.md`.
 - **Sources et corpus** : dépôt de sources `~/data/policy-guides-sources/paraguay` (registre, corpus, index Gaceta) et
-  Gaceta Oficial `~/data/policy-guides-sources/official-gazettes/paraguay` ; écritures par branche et PR. Les statuts des
+  Gaceta Oficial `~/data/policy-guides-sources/paraguay/corpus/official-gazettes` ; écritures par branche et PR. Les statuts des
   sources sont tenus là, pas ici.
 - **Structure** : le manifeste `structure-<langue>.yml` fait foi ; `ppg-structure` en tire les `_quarto.yml` et l'accueil
   (commandes dans `README.md`). Ne pas éditer les `_quarto.yml` à la main.
