@@ -54,5 +54,6 @@ Lo que el Estado y las cajas recaudan sobre los ingresos y pagan a los hogares: 
 
 - [Contribuir](contribute.html)
 - [Acerca de esta guía](about.html)
+- [Cómo se verifica esta guía](verification.html)
 
 :::

@@ -26,10 +26,12 @@ site:
   comptes_vides: masquer
   parties_mono_volume: aplatir
   volume_mono_chapitre: entree
+  verification: true
   pages_generales:
   - index
   - {id: contribute, menu: true}
   - {id: about, menu: true}
+  - {id: verification, menu: true}
 parties:
 - titre: I. The framework
   compte: cadre
