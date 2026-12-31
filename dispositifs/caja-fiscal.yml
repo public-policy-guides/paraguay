@@ -429,6 +429,9 @@ etapes:
     date_effet: "2026-05-26"
     portee: ajustement
     statut: annonce
+    gap:
+      reason: "aucun texte officiel : action d'inconstitutionnalité pendante, aucune décision de la Corte Suprema de Justicia publiée"
+      search: "presse (ABC Color 26-05-2026, El Nacional, Última Hora) ; recherche web « Corte Suprema … acción de inconstitucionalidad Ley 7633 » le 31-12-2026, sans décision ni mesure de suspension ; csj.gov.py en ligne (200) le 31-12-2026"
     traductions:
       es:
         periode: "2026 (acción de inconstitucionalidad)"

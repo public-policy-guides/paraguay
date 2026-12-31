@@ -161,12 +161,12 @@
    "titres": []
   },
   "en/cotisations_sociales/index.html": {
-   "empreinte": "b28e3e4a1a064bf24ff3b8de11b2de9d3caf6885",
-   "empreinte_cellules": "237072ad12779d0a999b2ee4f20d7995d1f413ad",
+   "empreinte": "eea67dfb479fab23c7cd468e66220e664b565398",
+   "empreinte_cellules": "966d8a39b8c281e0c0d1939a350bc04abe74618f",
    "empreinte_titres": "f7cca189e0f8222083ddf97debe4184f29fce5f7",
    "figures": 3,
-   "mots_prose": 10357,
-   "n_cellules": 356,
+   "mots_prose": 10398,
+   "n_cellules": 362,
    "titres": [
     "Table of contents",
     "Social contributions",
@@ -215,11 +215,11 @@
    ]
   },
   "en/fiscalite/_irp.html": {
-   "empreinte": "cb734f23f56b253528d492ab2a84f6bbb910bede",
-   "empreinte_cellules": "209cebdc8ba67908e355e3f25e6d74f46d594904",
+   "empreinte": "5991ee970d1ad19013149ed7a0b1ee7ebf627aad",
+   "empreinte_cellules": "d0ebb40cad8ce863090da59f5151bb7fca17f4d7",
    "empreinte_titres": "4b3e7644ec8db3e4275c6f7d42479e9b4ed7c330",
    "figures": 1,
-   "mots_prose": 10265,
+   "mots_prose": 10288,
    "n_cellules": 213,
    "titres": [
     "Table of contents",
@@ -235,11 +235,11 @@
    ]
   },
   "en/fiscalite/_iva.html": {
-   "empreinte": "f3fcd4fbc0cf8f37cc284753ef05047bb996d2de",
-   "empreinte_cellules": "68f92172096b237e6fb043d846f429b81a27451e",
+   "empreinte": "0614d7bdd2ad074edf9451541f677ee36e7a80a9",
+   "empreinte_cellules": "44a16b399b4869cff9302c8020a637869ac6f6f9",
    "empreinte_titres": "86ec72815c3fc2a6ce9f4414ab4e04736b3be68d",
    "figures": 2,
-   "mots_prose": 7421,
+   "mots_prose": 7444,
    "n_cellules": 308,
    "titres": [
     "Table of contents",
@@ -261,8 +261,8 @@
    ]
   },
   "en/fiscalite/index.html": {
-   "empreinte": "4728f9b61243c37953c58d684216eec70641ce2e",
-   "empreinte_cellules": "25d6cb7690aacd8e4f6e43d1b2868bdf5fb25806",
+   "empreinte": "c1bc6f7136ef1fcffd5db9d21614704dd73bab73",
+   "empreinte_cellules": "c309c56a6a191f0c13df8d4031a8640628c51a4c",
    "empreinte_titres": "05d4ef092433a030092dd814593010824e3c7303",
    "figures": 0,
    "mots_prose": 407,
@@ -464,12 +464,12 @@
    ]
   },
   "en/prestations_sociales/_tekopora.html": {
-   "empreinte": "081165c34ac160670ee0c25bc93c3294aee86817",
-   "empreinte_cellules": "d8d7160875f341e3d94732daa45370eea0009fd2",
+   "empreinte": "e954fad038077860e17a99143a83e4704147a6df",
+   "empreinte_cellules": "5c9c38a97ea321a485a9044f713afecea640edab",
    "empreinte_titres": "aa216b08281b570b6160c104158df89c3e5f6b78",
    "figures": 0,
-   "mots_prose": 4176,
-   "n_cellules": 148,
+   "mots_prose": 4169,
+   "n_cellules": 157,
    "titres": [
     "Table of contents",
     "3 Tekoporã: conditional cash transfers",
@@ -559,12 +559,12 @@
    ]
   },
   "en/retraites/_ips.html": {
-   "empreinte": "753faaf1e8320220b5c6696867accc857a1c1356",
-   "empreinte_cellules": "922a57914c15c4ee621c94d58546eb75bcc0dca8",
+   "empreinte": "7a9f897b689f3112f4231c61da7408619707d775",
+   "empreinte_cellules": "3d7b2eee6b0a2e51abfdde0a8de999da91134b73",
    "empreinte_titres": "ac1b34418d1892f0d6cbd8bc8b17eb35741f60e0",
    "figures": 0,
-   "mots_prose": 7498,
-   "n_cellules": 167,
+   "mots_prose": 7503,
+   "n_cellules": 173,
    "titres": [
     "Table of contents",
     "2 IPS pensions",
@@ -597,8 +597,8 @@
    ]
   },
   "en/verification.html": {
-   "empreinte": "696fb556a8110143c6c527f775168a3e4f2a100c",
-   "empreinte_cellules": "b674100899f12b28b889944f758066bcf7418a65",
+   "empreinte": "bb8854062837e58e62be6f40a99bcf20a7715b8d",
+   "empreinte_cellules": "79c0b321d9bdbbf946a2bf55e7535dcb937b6cef",
    "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
    "figures": 0,
    "mots_prose": 0,
@@ -766,12 +766,12 @@
    "titres": []
   },
   "es/cotisations_sociales/index.html": {
-   "empreinte": "d913949d493d486ef0e82f8b812ad08cca426d67",
-   "empreinte_cellules": "988334ccdf73615e0e5b707cefec855aa0cc4043",
+   "empreinte": "d1720911e5fe679b90ffc39ca2aa5d857faf56eb",
+   "empreinte_cellules": "403f03fc1d2f6d566bed3fa5a6667f0775338dbc",
    "empreinte_titres": "334facfe56804dd910f1e2819b7d9e16119ff705",
    "figures": 3,
-   "mots_prose": 10825,
-   "n_cellules": 356,
+   "mots_prose": 10867,
+   "n_cellules": 362,
    "titres": [
     "Tabla de contenidos",
     "Las cotizaciones sociales",
@@ -820,11 +820,11 @@
    ]
   },
   "es/fiscalite/_irp.html": {
-   "empreinte": "3cabd05839169d06a58d3aef5a43977d80d0aa27",
-   "empreinte_cellules": "d53ea58863512725bc2bddc5c825335b151cd000",
+   "empreinte": "0b475b5dc063883a68c5be2df524273b52c1c246",
+   "empreinte_cellules": "91177664735db668b01d863b12e20fb326f08d74",
    "empreinte_titres": "dd1ba19129e1ce04e01d08e18ac0cf18ed252087",
    "figures": 1,
-   "mots_prose": 10843,
+   "mots_prose": 10865,
    "n_cellules": 213,
    "titres": [
     "Tabla de contenidos",
@@ -840,11 +840,11 @@
    ]
   },
   "es/fiscalite/_iva.html": {
-   "empreinte": "2f9fe797363799cd13a2d92d0e5564dac1104750",
-   "empreinte_cellules": "b53e14b602eb24a1ba4affb0aa59722920b33ecc",
+   "empreinte": "010f07525576f7dd048bac58cadcf1a2e5165911",
+   "empreinte_cellules": "ba034f133a15b3979597fcb2e02e3ac8ee8ff3dc",
    "empreinte_titres": "0ddedd62385130bcd5784698fac6074d995db5c0",
    "figures": 2,
-   "mots_prose": 7878,
+   "mots_prose": 7900,
    "n_cellules": 308,
    "titres": [
     "Tabla de contenidos",
@@ -866,8 +866,8 @@
    ]
   },
   "es/fiscalite/index.html": {
-   "empreinte": "eca2f1df13c9136eadb40b34be6db193f9e182cf",
-   "empreinte_cellules": "2510cafeb0b5502d83a6ca5f8d657827b39a3b29",
+   "empreinte": "221297bcf104bb20b096c8ca2fae9fdb75ede84e",
+   "empreinte_cellules": "0f99e3d987712dca4bfe28802299a3db8a599ccf",
    "empreinte_titres": "fd09d647f831425690db3dd24503c7be1a61bc94",
    "figures": 0,
    "mots_prose": 453,
@@ -1069,12 +1069,12 @@
    ]
   },
   "es/prestations_sociales/_tekopora.html": {
-   "empreinte": "96d71af4be52478b34d98ade9fec6aad8c9a59e0",
-   "empreinte_cellules": "67eea9ebef4ad41c4d1d9bd67ac1cb7ae88958a0",
+   "empreinte": "aa2dce788d96d94917852ad996e1d000c1a6d039",
+   "empreinte_cellules": "15e3357ad9d7537fcfbac98c5bce41daffd141d3",
    "empreinte_titres": "148fb2485bc735fd31e1bc9dcdb2906e8ae5d10d",
    "figures": 0,
-   "mots_prose": 4334,
-   "n_cellules": 148,
+   "mots_prose": 4326,
+   "n_cellules": 157,
    "titres": [
     "Tabla de contenidos",
     "3 Tekoporã: transferencias monetarias condicionadas",
@@ -1164,12 +1164,12 @@
    ]
   },
   "es/retraites/_ips.html": {
-   "empreinte": "02c1b5055371cc9260f7463c1afa1e22861b2aa2",
-   "empreinte_cellules": "0e822384d2b673f3e38672afea5633f0926637f1",
+   "empreinte": "e86c612985829fc5cc01fd7fad32bc104973a081",
+   "empreinte_cellules": "d28b8365efe2b3a857d7ee7d0ac21584b7a67aea",
    "empreinte_titres": "1570fb20cc905ae69c6e9340d9eb637a5d08a51c",
    "figures": 0,
-   "mots_prose": 7872,
-   "n_cellules": 167,
+   "mots_prose": 7878,
+   "n_cellules": 173,
    "titres": [
     "Tabla de contenidos",
     "2 Jubilaciones del IPS",
@@ -1202,8 +1202,8 @@
    ]
   },
   "es/verification.html": {
-   "empreinte": "e24492680f146712ca0f192915b3d469c38c17f3",
-   "empreinte_cellules": "5acd5d382ea3e46b58e3617a3ae6a75ddb6c483e",
+   "empreinte": "1fa837f55e3da61a3cdb37eb21453a6a09414805",
+   "empreinte_cellules": "b24bce67f1e2b5bcc1c55d5cf9b4306ad642ba0f",
    "empreinte_titres": "8ebc1f38b56f3be1a9d4a38e506df6877cdfe89b",
    "figures": 0,
    "mots_prose": 0,

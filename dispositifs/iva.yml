@@ -307,6 +307,9 @@ etapes:
         url: https://www.bacn.gov.py/leyes-paraguayas/9332/ley-n-6380-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
 
   - periode: "2020 (règlement)"
+    gap:
+      reason: "copie officielle incomplète : la capture Wayback du PDF de la DNIT (Decreto 3107/2019) est tronquée à 5 MiB par le crawler ; les arts. 19-24 de l'Anexo sont dans la partie perdue"
+      search: "DNIT (nom d'hôte non résolu), Gaceta Oficial (000) et digestolegislativo.gov.py (522, captures Wayback en 404) le 31-12-2026 ; Wayback de la copie DNIT du 10-03-2026 tronquée (5 242 880 octets sur 17 608 393)"
     nature: >
       Implementing decree of the new IVA: technical balance carried forward without refund outside
       exporters (Anexo art. 20); composition of the "canasta familiar" at 5 % (Anexo art. 23: rice
@@ -482,6 +485,7 @@ etapes:
       - titre: Ley N° 7067 Que modifica el artículo 100 numeral 3) inciso h) de la Ley N° 6380/2019
         article: artículo único
         url: https://www.bacn.gov.py/leyes-paraguayas/11881/ley-n-7067-modifica-el-articulo-100-numeral-3-inciso-h-de-la-ley-n-63802019-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+        cle: ley7067_2023
 
 parametres:
   - id: iva_tasa_general

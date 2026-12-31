@@ -1,10 +1,10 @@
 {
  "_ips.qmd": {
-  "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",
-  "level": 1
+  "banner": "**Verification status**: first draft, automatically compared with the texts (16/16). [How this guide is verified](../verification.html)\n\n<details class=\"chronologie-repliable\">\n<summary>Before 1956, not verified — IPS contributions</summary>\n\n| Period | Scheme | Text(s) |\n|---|---|---|\n| 1943 | Creation of the Instituto de Previsión Social (title as cited by Ley 7446/2024, art. 1: \"Decreto Ley N° 17.071, del 18 de febrero de 1943 de creación del Instituto de Previsión Social\"). Title and date read on a non-official copy and confirmed by DL 1860/1950, art. 1; the original wording of art. 1 (later amended in 1947) is not read. | Decreto-Ley N° 17.071/1943 de creación del Instituto de Previsión Social, título y fecha (citado por la Ley 7446/2024, art. 1) [@dl17071_1943] |\n\n</details>",
+  "level": 2
  },
  "index.qmd": {
-  "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",
-  "level": 1
+  "banner": "**Verification status**: first draft, automatically compared with the texts (16/16). [How this guide is verified](../verification.html)\n\n<details class=\"chronologie-repliable\">\n<summary>Before 1956, not verified — IPS contributions</summary>\n\n| Period | Scheme | Text(s) |\n|---|---|---|\n| 1943 | Creation of the Instituto de Previsión Social (title as cited by Ley 7446/2024, art. 1: \"Decreto Ley N° 17.071, del 18 de febrero de 1943 de creación del Instituto de Previsión Social\"). Title and date read on a non-official copy and confirmed by DL 1860/1950, art. 1; the original wording of art. 1 (later amended in 1947) is not read. | Decreto-Ley N° 17.071/1943 de creación del Instituto de Previsión Social, título y fecha (citado por la Ley 7446/2024, art. 1) [@dl17071_1943] |\n\n</details>",
+  "level": 2
  }
 }

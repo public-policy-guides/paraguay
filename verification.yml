@@ -1,1 +1,50 @@
-{}
+version: 1
+# Statut de vérification des chapitres (SOC-11), registre public : convention
+# public-policy-guides/core docs/conventions/verification.md.
+# source_checks (Q435 b, 31/12/2026) : en attendant un relecteur, un chiffre du noyau (GUI-69) concordant avec une
+# source officielle indépendante du guide ; copie conservée (sha256), passage cité (measure).
+chapters:
+  fiscalite/_irp.qmd:
+    source_checks:
+      - id: irp-rsp-escala-2020
+        claim: "IRP-RSP depuis 2020 : 8 % jusqu'à G 50 000 000, 9 % de G 50 000 001 à G 150 000 000, 10 % au-delà"
+        value: "rentas anuales entre 0 y 50 millones de guaraníes, tasa de 8 por ciento; (ii) entre 50 y 150 millones, tasa de 9 por ciento; (iii) más de 150 millones, tasa de 10 por ciento"
+        source: "MEF, Informe de las Finanzas Públicas 2023, encadré « Modificaciones en el IRP », p. 131 du PDF"
+        issuer: "MEF"
+        copy: "${POLICY_GUIDES_SOURCES}/paraguay/corpus/mef/ifp-2023.pdf"
+        sha256: fe87433dc93e253e17d15433f3f4796f94ad6cec064c1fc8afca3957d97a6e0b
+        date: 2026-12-31
+        measure: irp
+  fiscalite/_iva.qmd:
+    source_checks:
+      - id: iva-tasas-10-5
+        claim: "deux taux : 10 % (taux général) et 5 % (taux réduit)"
+        value: "Todos estos grupos tributan una tasa del 5%, a diferencia de la tasa del 10% del régimen general"
+        source: "MEF, Informe de las Finanzas Públicas 2026, gasto tributario, p. 109 du PDF (pp. 87-88 imprimées)"
+        issuer: "MEF"
+        copy: "${POLICY_GUIDES_SOURCES}/paraguay/corpus/mef/ifp-2026.pdf"
+        sha256: 7e5cd04bd48c9cfdef3a50107f3d66fcdb0f986e24a904b7987da9baba477b4a
+        date: 2026-12-31
+        measure: iva
+  prestations_sociales/_pension_universal.qmd:
+    source_checks:
+      - id: pu-piso-25-smml
+        claim: "plancher de 25 % du salaire minimum légal"
+        value: "el monto percibido que depende del 25% del salario mínimo legal"
+        source: "MEF, Informe Financiero 2024, tomo II, programme Pensión Alimentaria para Adultos Mayores, p. 66 du PDF"
+        issuer: "MEF"
+        copy: "${POLICY_GUIDES_SOURCES}/paraguay/corpus/mef/informe-financiero-2024-tomo-ii.pdf"
+        sha256: 5decab6fbc36c5359471c1f2dd2f290633ffd193a855ca9259c5159275e7f5c9
+        date: 2026-12-31
+        measure: pension_universal
+  retraites/_caja_fiscal.qmd:
+    source_checks:
+      - id: cf-propuesta-22
+        claim: "taux total proposé par le MEF en janvier 2026 : 22 %, dont 19 % à la charge des affiliés et 3 % à celle de l'employeur"
+        value: "Ajuste de la tasa de aporte obrero patronal al 22%, (19% trabajador – 3% Estado empleador)"
+        source: "MEF, Informe de las Finanzas Públicas 2025, propuesta de reforma de la Caja Fiscal, p. 73 du PDF"
+        issuer: "MEF"
+        copy: "${POLICY_GUIDES_SOURCES}/paraguay/corpus/mef/ifp-2025.pdf"
+        sha256: 916eafcda907aedf639c68b326b958fca5a6bc93a0074998456e6063c9c32c80
+        date: 2026-12-31
+        measure: caja-fiscal

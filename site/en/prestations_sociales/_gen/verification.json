@@ -4,7 +4,7 @@
   "level": 2
  },
  "_pension_universal.qmd": {
-  "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",
+  "banner": "**Verification status**: first draft, 1 figure matching an official source (MEF). [How this guide is verified](../verification.html)",
   "level": 1
  },
  "_preparation": {
@@ -14,7 +14,7 @@
   ]
  },
  "_tekopora.qmd": {
-  "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",
+  "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)\n\n<details class=\"chronologie-repliable\">\n<summary>Before 2015, not verified — Tekoporã</summary>\n\n| Period | Scheme | Text(s) |\n|---|---|---|\n| 2005-2009 (antecedent) | The CEPAL non-contributory social-protection database records Tekoporã as a programme running since 2005, ahead of its governing law. Decreto 1928 of 28 April 2009, often cited as its regulatory basis, neither creates nor regulates the programme: it declares the execution of Tekoporã by the Secretaría de Acción Social a priority of the national government, within the national strategy against poverty (art. 1). | CEPAL, Tekoporã (2005-) – Programas de transferencias condicionadas (base de datos bpsnc), ficha del programa (fecha de inicio únicamente) [@cepal_bpsnc_tekopora]; [Decreto N° 1928/2009 por el cual se declara prioritario para el Gobierno Nacional el Programa Tekoporã de la Secretaría de Acción Social, art. 1](https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/c3.2._2009_decreto_1928_tekopora_prioritario_para_el_gobierno_nacional.pdf) [@decreto1928_2009] |\n| 2011 | Legal framework for conditional cash transfers: direct cash subsidies to poor and extremely poor households (art. 1), conditioned on co-responsibilities such as school attendance, vaccination of children under 15, prenatal checks and annual health examinations, and a signed commitment (art. 4); transfers earmarked for food and clothing (art. 6); a register of beneficiaries (art. 7). Articles beyond art. 7 have not been read in this pass. | Ley N° 4087/2011 de regulación de transferencias monetarias condicionadas, arts. 1-7 [@ley4087_2011] |\n\n</details>",
   "level": 1
  }
 }
