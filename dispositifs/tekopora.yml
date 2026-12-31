@@ -27,6 +27,7 @@ id: tekopora
 titre: Tekoporã
 etapes:
   - periode: "2005-2009 (antecedent)"
+    before_series: true
     nature: >
       The CEPAL non-contributory social-protection database records Tekoporã as a programme
       running since 2005, ahead of its governing law. Decreto 1928 of 28 April 2009, often cited
@@ -58,6 +59,7 @@ etapes:
         lecture: fac-similé de la copie officielle reproduit par SITEAL (UNESCO), V-secondaire ; n° de Gaceta non reconstitué
 
   - periode: "2011"
+    before_series: true
     id: tek-2011
     nature: >
       Legal framework for conditional cash transfers: direct cash subsidies to poor and extremely

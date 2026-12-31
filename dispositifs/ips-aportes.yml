@@ -24,6 +24,7 @@ traductions: {es: {titre: Aportes al IPS}}
 
 etapes:
   - periode: "1943"
+    before_series: true
     id: ips-1943
     nature: >
       Creation of the Instituto de Previsión Social (title as cited by Ley 7446/2024, art. 1:

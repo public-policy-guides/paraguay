@@ -24,6 +24,7 @@ traductions: {es: {titre: Jubilaciones del IPS}}
 
 etapes:
   - periode: "1973 (complementary scheme)"
+    before_series: true
     id: ipsj-1973
     nature: >
       Second tier at the IPS, the "Beneficio de Jubilaciones y Pensiones Complementarias", with
