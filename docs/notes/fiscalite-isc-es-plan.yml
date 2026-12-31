@@ -1,0 +1,73 @@
+# Variante es (de fiscalite-isc-plan.yml : chemin site/es, légendes en espagnol ; tenir à jour avec la version en).
+# Plan de l'architecte — « Selective consumption tax (ISC) » (site/es/fiscalite/_isc.qmd).
+# Décision de l'auteur Q440 a. Matière unique : dispositifs/isc.yml (juriste) et sources/citations-jo.yml.
+# Régimes du dispositif : general ; tabaco ; bebidas ; combustibles ; otros_bienes.
+chapitre:
+  titre: Selective consumption tax (ISC)
+  ancre: sec-isc
+  prefixe: isc
+dispositif: dispositifs/isc.yml
+qmd: site/es/fiscalite/_isc.qmd
+date_etat: '2026-01-01'
+sections:
+- id: vue-ensemble
+  type: en_bref
+  titre: Overview
+  etablit: >-
+    l'ISC est une accise sur une liste de biens (tabac, boissons, aliments très caloriques,
+    carburants, autres biens), payée par les fabricants et importateurs ; taux maximums dans la
+    loi, taux effectifs par décret ; trois ruptures : 1992, 2020 (loi et décret)
+  blocs:
+  - type: reformes
+    legende: "ISC: rupturas, 1992-2023"
+- id: mise-en-place
+  type: mise_en_place
+  titre: 'Origins: the 1991 tax reform'
+  etablit: Ley 125/1991, Libro III, Título 2, arts. 99-110 ; tableau de l'art. 106 non lu
+- id: calcul
+  type: calcul
+  titre: How the ISC is calculated
+  etablit: chaîne de liquidation de la Ley 6380/2019, arts. 107-130, et du Decreto 3109/2019
+- id: reformes
+  type: reformes
+  titre: Major reforms, 2004 and 2020
+  etablit: Ley 2421/2004 art. 7 ; Ley 6380/2019 ; Decreto 3109/2019
+  blocs:
+  - type: registre
+    titre: 'ISC: textos fecha por fecha, con su alcance, 1991-2025'
+    ancres: true
+- id: etat-du-droit
+  type: etat_du_droit
+  titre: The ISC on 1 January 2026
+  etablit: dernier texte lu (Decreto 8878/2023 ; Ley 7508/2025 annoncée)
+  blocs:
+  - type: etat_du_droit
+- id: tabaco
+  type: secondaire
+  titre: Tobacco
+  blocs:
+  - type: registre
+    titre: 'ISC sobre el tabaco: tasas por decreto, 2020-2025'
+    regime: tabaco
+- id: bebidas
+  type: secondaire
+  titre: Beverages
+  blocs:
+  - type: registre
+    titre: 'ISC sobre las bebidas: reducciones temporales, 2021'
+    regime: bebidas
+- id: combustibles
+  type: secondaire
+  titre: Petroleum fuels
+  blocs:
+  - type: registre
+    titre: 'ISC sobre los combustibles: liquidación del gasoil, 2020'
+    regime: combustibles
+- id: otros-bienes
+  type: secondaire
+  titre: Other goods
+  blocs:
+  - type: registre
+    titre: 'ISC sobre otros bienes: reducción temporal, 2023'
+    regime: otros_bienes
+base_legislative: true

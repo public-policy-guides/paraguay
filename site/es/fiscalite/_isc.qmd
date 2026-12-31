@@ -1,0 +1,258 @@
+# Impuesto selectivo al consumo (ISC) {#sec-isc}
+
+<!-- TODO (terminologue) : entrée de glossaire « isc » (Impuesto Selectivo al Consumo) à créer, puis ancrer la première occurrence ([Impuesto Selectivo al Consumo](#g-isc)) en et es -->
+
+## En resumen {#sec-isc-vue-ensemble}
+
+El Impuesto Selectivo al Consumo (ISC) es el impuesto paraguayo sobre consumos específicos. A diferencia del [IVA](#g-iva), que grava casi todas las ventas, solo alcanza a los bienes nombrados en una lista: tabaco, bebidas, productos envasados de alto contenido calórico, combustibles derivados del petróleo y algunos otros bienes [@ley6380_2019_isc, arts. 107, 115-119]. Se aplica una sola vez, en la importación de esos bienes o en la primera enajenación de los de producción nacional. Lo pagan los fabricantes y los importadores [@ley6380_2019_isc, arts. 107, 109].
+
+La ley fija tasas máximas, y el Poder Ejecutivo fija por decreto las tasas efectivamente aplicadas, dentro de esos máximos [@ley6380_2019_isc, art. 120; @decreto3109_2019, Anexo, arts. 8-12]. Por eso la mayoría de los cambios desde 2020 se hicieron por decreto, no por ley. El impuesto tiene tres rupturas: su creación por la reforma tributaria de 1991, en vigencia el [11 de enero de 1992](#r-isc-1992); su reinstauración en la ley de modernización tributaria, en vigencia el [1 de enero de 2020](#r-isc-2020-ley); y el decreto reglamentario que fijó las tasas efectivas en la [misma fecha](#r-isc-2020-decreto). Dos decretos posteriores marcan rupturas para el tabaco: su tasa pasó del 18 % al 20 % en [2022](#r-isc-2022-tabaco), y luego al 22 % en [2023](#r-isc-2023-tabaco).
+
+::: {.callout-note title="Cómo se leen las fechas en este capítulo"}
+Cada cambio se fecha por el momento en que su texto surte efecto, cuando ese momento se conoce. Para [1992](#r-isc-1992), es la vigencia general de la reforma tributaria de 1991, el 11 de enero de 1992 [@ley125_1991_isc, art. 253]. Para [2004](#r-isc-2004), es la promulgación de la Ley 2421, el [5 de julio de 2004]{.insecable} [@ley2421_2004_isc]. Para [2020](#r-isc-2020-ley), es el 1 de enero de 2020, fecha leída en un decreto de 2023 y en el Decreto 3183/2019 [@decreto8878_2023, p. 2; @decreto3183_2019, art. 3]. La mayoría de los decretos de 2020-2023 no tiene cláusula de vigencia, y su publicación en la *Gaceta Oficial* no está localizada: se fechan por la fecha del propio decreto.
+:::
+
+{{< include _gen/isc-vue-ensemble-reformes.md >}}
+
+El cuadro anterior pone las rupturas una junto a otra. En 1991, el Congreso crea el impuesto en la ley *Que establece el nuevo régimen tributario*. Su artículo 99 dice: «Créase un impuesto que se denominará Impuesto Selectivo al Consumo» [@ley125_1991_isc, art. 99]. En 2019, la ley *De modernización y simplificación del sistema tributario nacional* deroga ese texto y reinstaura el impuesto en su Libro I, Título II [@ley6380_2019_isc, arts. 107-130, 153]. El Decreto 3109/2019 fija luego las tasas por grupo de productos [@decreto3109_2019, Anexo, arts. 8-12].
+
+Cuatro rasgos resumen el impuesto:
+
+- **Un impuesto sobre una lista cerrada de bienes.** Solo se gravan los bienes listados en la ley. El agua potable, las bebidas lácteas y los medicamentos registrados están exonerados [@ley6380_2019_isc, arts. 115-119, 130].
+- **Dos niveles de tasas.** La ley fija máximos (un rango de 18 % a 24 % para el tabaco); el decreto fija las tasas aplicadas, que son menores [@ley6380_2019_isc, arts. 115-120; @decreto3109_2019, Anexo, arts. 8-12].
+- **Los combustibles tienen las tasas más altas.** El máximo legal es del 50 %. En 2020 el decreto fijó del 24 % al 38 % para las naftas y el 18 % para el gasoil [@ley6380_2019_isc, art. 118; @decreto3109_2019, Anexo, art. 11].
+- **Cambios frecuentes por decreto.** Entre 2020 y 2023, varios decretos redujeron algunas tasas por unos meses y subieron dos veces la tasa del tabaco [@decreto3735_2020; @decreto5089_2021; @decreto6619_2022; @decreto8782_2023; @decreto8878_2023].
+
+La recaudación del ISC no se presenta en esta edición.
+
+<!-- TODO (documentaliste) : recettes de l'ISC (MEF, Informe de las Finanzas Públicas, Tabla 2 ; DNIT), 2017-2025, avec part des impôts recouvrés ; section « Recaudación » à ajouter -->
+
+El capítulo vuelve primero a la creación del impuesto en 1991 (@sec-isc-mise-en-place), expone luego cómo se calcula según la ley de 2019 (@sec-isc-calcul) y las reformas de 2004 y 2020 (@sec-isc-reformes). Presenta después el derecho al 1 de enero de 2026 (@sec-isc-etat-du-droit). Cuatro secciones siguen los cambios hechos por decreto para cada grupo de bienes: tabaco (@sec-isc-tabaco), bebidas (@sec-isc-bebidas), combustibles (@sec-isc-combustibles) y otros bienes (@sec-isc-otros-bienes).
+
+## Orígenes: la reforma tributaria de 1991 {#sec-isc-mise-en-place}
+
+El ISC nació de la reforma tributaria general de 1991, la Ley 125 *Que establece el nuevo régimen tributario*, promulgada el [18 de diciembre de 1991]{.insecable} y publicada el [7 de enero de 1992]{.insecable} [@ley125_1991_isc]. La misma ley creó el IVA (@sec-iva-mise-en-place). Su Libro III, «Impuestos al consumo», Título 2, artículos 99 a 110, crea el impuesto selectivo al consumo [@ley125_1991_isc, arts. 99-110].
+
+La reforma reemplazó impuestos al consumo anteriores. Su artículo 254 deroga el Decreto-Ley N° 5 de 1952 de impuestos internos al consumo, junto con otros decretos-leyes [@ley125_1991_isc, art. 254]. Las tasas de esos impuestos anteriores no están establecidas aquí.
+
+El impuesto de 1991 tenía el mismo marco que el actual. El hecho generador era la importación de los bienes de la tabla de tasas del artículo 106 y la primera enajenación, a cualquier título, de los bienes de producción nacional [@ley125_1991_isc, art. 99]. Los contribuyentes eran los fabricantes y los importadores [@ley125_1991_isc, art. 101]. La base imponible era el precio de venta en fábrica, excluidos el propio ISC y el IVA; en las importaciones, el valor aduanero más los tributos aduaneros. Para los combustibles derivados del petróleo, la base era el precio de venta al público fijado por el Poder Ejecutivo [@ley125_1991_isc, art. 105]. Las exportaciones no estaban gravadas [@ley125_1991_isc, art. 104]. El impuesto se liquidaba cada mes, y cada semana para los combustibles [@ley125_1991_isc, art. 108]. Las disposiciones tributarias de la reforma entraron en vigencia el [11 de enero de 1992](#r-isc-1992) [@ley125_1991_isc, art. 253].
+
+Las tasas de 1992 no están establecidas aquí. La tabla de tasas del artículo 106 no figura en el texto conservado: en su lugar el texto dice «VER EN PDF».
+
+<!-- RECHERCHE isc-1992-tasas : tabla de tasas de l'art. 106 de la Ley 125/1991 (PDF de la BACN ou Gaceta de janvier 1992) ; voir docs/notes/backlog-isc.md -->
+
+## Cómo se calcula el ISC {#sec-isc-calcul}
+
+Esta sección describe el impuesto tal como lo fijan la Ley 6380/2019 y el Decreto 3109/2019, en vigencia desde el 1 de enero de 2020. Las tasas figuran en @tbl-isc-tasas.
+
+El cálculo sigue cinco pasos.
+
+1. **Operaciones gravadas.** El impuesto grava la importación de los bienes listados en los artículos 115 a 119 y la primera enajenación de esos mismos bienes producidos en el país [@ley6380_2019_isc, art. 107].
+2. **Contribuyentes.** Pagan el impuesto los fabricantes y los importadores [@ley6380_2019_isc, art. 109].
+3. **Base imponible.** Para los bienes nacionales, la base es el precio de venta en fábrica, excluidos el ISC y el IVA. En las importaciones, es el valor aduanero más los tributos aduaneros; el Poder Ejecutivo puede añadir un incremento presunto de hasta el 30 % a los bienes importados. Para los combustibles derivados del petróleo, la base es el precio promedio de venta al público [@ley6380_2019_isc, art. 112; @decreto3109_2019, Anexo, art. 3].
+4. **Tasa.** La tasa es la fijada por decreto para el producto, dentro del máximo de la ley (@tbl-isc-tasas). El artículo 120 faculta al Poder Ejecutivo a fijar tasas diferenciales dentro de cada numeral de las tablas [@ley6380_2019_isc, art. 120].
+5. **Impuesto debido.** El impuesto es la tasa aplicada a la base.
+
+::: {.callout-note title="Recuadro: el ISC sobre un producto"}
+Para un producto $p$ enajenado por primera vez o importado, sea $b_p$ su base imponible y $t_p$ la tasa fijada por decreto. El impuesto debido es
+
+$$\text{ISC}_p = t_p \, b_p , \qquad t_p \le \bar t_p ,$$
+
+donde $\bar t_p$ es la tasa máxima de la ley para el numeral de $p$. Para un bien nacional, $b_p$ es el precio de venta en fábrica excluidos el ISC y el IVA. Para un bien importado, $b_p$ es el valor aduanero más los tributos aduaneros, eventualmente aumentado con un incremento presunto de hasta el 30 % [@ley6380_2019_isc, art. 112].
+
+Al 1 de enero de 2020: $t_p = 18\,\%$ para el tabaco, con $\bar t_p = 24\,\%$; $t_p = 2\,\%$ para los productos envasados de más de 500 Kcal por 100 g; $t_p = 18\,\%$ para el gasoil, con $\bar t_p = 50\,\%$ [@decreto3109_2019, Anexo, arts. 8, 10, 11; @ley6380_2019_isc, arts. 115, 117, 118]. Varios de estos valores cambiaron después (@sec-isc-etat-du-droit).
+:::
+
+Dos productos tienen reglas propias. En los cigarrillos nacionales, la deducción por rentabilidad bruta no puede superar el 17 %. Los cigarrillos importados tienen un valor aduanero mínimo de US$ 75 por caja máster [@decreto3109_2019, Anexo, art. 19]. Los combustibles tienen sus propias reglas de base y de pago (@sec-isc-combustibles).
+
+Algunos bienes están exonerados aunque pertenezcan a los grupos listados: la exportación realizada por el propio fabricante, el agua potable y mineral, las bebidas lácteas y los sustitutos vegetales de la leche, y los medicamentos registrados ante la autoridad sanitaria [@ley6380_2019_isc, art. 130].
+
+## Reformas principales, 2004 y 2020 {#sec-isc-reformes}
+
+Desde su creación, el ISC tuvo dos reformas por ley. En [2004](#r-isc-2004), la Ley 2421 redactó de nuevo la tabla de tasas y las reglas de liquidación de la ley de 1991 [@ley2421_2004_isc, art. 7]. En [2020](#r-isc-2020-ley), la Ley 6380/2019 derogó el texto de 1991 y reinstauró el impuesto, y el Decreto 3109/2019 fijó sus tasas [@ley6380_2019_isc, art. 153; @decreto3109_2019].
+
+**Entre 1992 y 2004**, no se identifica aquí ningún texto que modifique el ISC. **Entre 2004 y 2020**, las tasas se fijaron por decreto. El Decreto 3109/2019 deroga tres de esos decretos: el Decreto 4344/2004, los artículos 1 y 2 del Decreto 5928/2016 y el Decreto 159/2018 [@decreto3109_2019, art. 2]. Su contenido no está establecido aquí, ni, por tanto, las tasas aplicadas entre 2004 y 2019.
+
+<!-- RECHERCHE isc-decretos-2004-2019 : contenu des Decretos 4344/2004, 5928/2016 (arts. 1-2) et 159/2018 (taux de l'ISC) ; voir docs/notes/backlog-isc.md -->
+
+**Entre 2020 y 2026**, el impuesto cambió por decreto y por una ley. Esos cambios se exponen por grupo de bienes en las secciones siguientes (@sec-isc-tabaco a @sec-isc-otros-bienes).
+
+{{< include _gen/isc-reformes-registre.md >}}
+
+### 2004: tasas fijadas por el Poder Ejecutivo {#sec-isc-reforme-2004}
+
+En [2004](#r-isc-2004), el Congreso sancionó la Ley 2421 *De reordenamiento administrativo y de adecuación fiscal*. Fue promulgada el [5 de julio de 2004]{.insecable} y publicada el [7 de julio de 2004]{.insecable} [@ley2421_2004_isc]. Su artículo 7 da una nueva redacción a los artículos 106 y 108 de la ley de 1991 [@ley2421_2004_isc, art. 7].
+
+El nuevo artículo 106 contiene una nueva tabla de tasas. Faculta al Poder Ejecutivo a fijar tasas diferenciales dentro de cada numeral de esa tabla. El nuevo artículo 108 cambia la liquidación: el ISC abonado en una etapa anterior sobre una materia prima gravada se considera anticipo del impuesto de la primera enajenación del bien final. Si el bien final se exporta, el impuesto abonado se reembolsa [@ley2421_2004_isc, art. 7].
+
+Las tasas de 2004 no están establecidas aquí. El texto conservado omite la nueva tabla del artículo 106.
+
+<!-- RECHERCHE isc-2004-tasas : tabla de tasas du nouvel art. 106 (Ley 2421/2004, art. 7) ; voir docs/notes/backlog-isc.md -->
+
+### 2020: el ISC reinstaurado en la Ley 6380/2019 {#sec-isc-reforme-2020}
+
+En 2019, el ISC fue reinstaurado dentro de la reforma general del sistema tributario, la Ley 6380 *De modernización y simplificación del sistema tributario nacional*, publicada en la *Gaceta Oficial* N° 186 del [25 de septiembre de 2019]{.insecable} [@ley6380_2019_isc]. Su Libro I, Título II, artículos 107 a 130, contiene el nuevo ISC. Su artículo 153 deroga el antiguo Libro III de la Ley 125/1991 [@ley6380_2019_isc, arts. 107-130, 153]. La ley dejó la fecha de su vigencia al Poder Ejecutivo [@ley6380_2019_isc, art. 154]. El impuesto se aplica desde el [1 de enero de 2020](#r-isc-2020-ley) [@decreto8878_2023, p. 2; @decreto3183_2019, art. 3].
+
+La ley conserva el marco de 1991: mismo hecho generador, mismos contribuyentes, una base que excluye el ISC y el IVA (@sec-isc-calcul). Cambia dos cosas. Primero, las tasas máximas se escriben en la propia ley, en las tablas de los artículos 115 a 119, y el Poder Ejecutivo fija las tasas efectivas dentro de ellas [@ley6380_2019_isc, art. 120]. Segundo, la ley limita la facultad del Poder Ejecutivo sobre las tasas: durante un año desde la vigencia, no puede aumentarlas; después, puede modificarlas gradualmente, previo informe técnico del Banco Central y del Ministerio de Hacienda [@ley6380_2019_isc, arts. 115-120, 141].
+
+Las tasas máximas de la ley son las siguientes [@ley6380_2019_isc, arts. 115-119]:
+
+- tabaco: mínima del 18 % y máxima del 24 % (art. 115);
+- bebidas: 9 % para cervezas y sidras sin alcohol, 10 % para bebidas de hasta 10 % de alcohol, 12 % para vinos (10 % a 30 % de alcohol), 12 % para destilados de más de 30 %, y 5 %, 5 % y 6 % para bebidas con azúcar, según su contenido de azúcar por 200 cm³ (art. 116);
+- productos envasados de más de 500 Kcal por 100 g: 2 % (art. 117);
+- combustibles derivados del petróleo: 50 % (art. 118);
+- otros bienes: aeronaves y embarcaciones de más de US$ 30.000 al 0 %; perlas, piedras preciosas y bisutería, armas de fuego, perfumes y maquillaje al 6 %; lavadoras, equipos de procesamiento de datos y material eléctrico, y telefonía celular al 1 % (art. 119).
+
+### 2020: el decreto reglamentario fija las tasas {#sec-isc-decreto-2020}
+
+El Decreto 3109 del [19 de diciembre de 2019]{.insecable} reglamenta el nuevo impuesto. Su Anexo, artículos 1 a 25, fija las tasas efectivas, inferiores a los máximos legales [@decreto3109_2019, Anexo, arts. 8-12]. Se aplica desde el [1 de enero de 2020](#r-isc-2020-decreto) [@decreto3183_2019, art. 3]. El artículo del decreto sobre su propia vigencia (art. 5) está en una página ausente de la copia conservada.
+
+Frente a los máximos, el decreto baja un punto las tasas de las bebidas alcohólicas y mantiene el tabaco en el mínimo legal del 18 %. Fija las tasas de los combustibles muy por debajo del tope del 50 % (@tbl-isc-tasas).
+
+| Grupo de bienes | Tasa máxima de la ley (Ley 6380/2019) | Tasa fijada por decreto al 1 de enero de 2020 (Decreto 3109/2019) |
+|---|---:|---:|
+| Tabaco (seis numerales) | mínima 18 %, máxima 24 % | 18 % |
+| Cervezas y sidras sin alcohol | 9 % | 8 % |
+| Bebidas de hasta 10 % de alcohol | 10 % | 9 % |
+| Vinos | 12 % | 11 % |
+| Destilados | 12 % | 11 % |
+| Bebidas con azúcar (tres numerales, según el contenido de azúcar) | 5 %, 5 %, 6 % | 5 %, 5 %, 6 % |
+| Productos envasados de más de 500 Kcal por 100 g | 2 % | 2 % |
+| Combustibles derivados del petróleo | 50 % | 0 % a 38 % (@tbl-isc-combustibles) |
+| Perlas, piedras preciosas y bisutería | 6 % | 5 % |
+| Lavadoras, equipos de procesamiento de datos y material eléctrico | 1 % | 1 % |
+| Telefonía celular | 1 % | 1 % |
+| Armas de fuego | 6 % | 5 % |
+| Perfumes y maquillaje | 6 % | 5 % |
+| Aeronaves y embarcaciones de más de US$ 30.000 | 0 % | — |
+
+: Tasas del ISC: máximos legales y tasas fijadas por decreto, 1 de enero de 2020 {#tbl-isc-tasas .striped}
+
+Fuente: [@ley6380_2019_isc, arts. 115-119; @decreto3109_2019, Anexo, arts. 8-12].
+
+Nota: las tasas se aplican sobre la base definida en el artículo 112 de la ley. Un guion indica que el decreto no fija tasa para el numeral.
+
+El decreto deroga también los decretos que fijaban las tasas bajo la ley anterior [@decreto3109_2019, art. 2]. Fija las reglas de base de los cigarrillos y de los combustibles [@decreto3109_2019, Anexo, arts. 14, 15, 19].
+
+## El ISC al 1 de enero de 2026 {#sec-isc-etat-du-droit}
+
+Al 1 de enero de 2026, el ISC es el impuesto de la Ley 6380/2019, Libro I, Título II, reglamentado por el Decreto 3109/2019 y sus decretos modificatorios. El último texto leído que cambia las tasas es el Decreto 8878 del [22 de febrero de 2023](#r-isc-2023-tabaco), que fijó la tasa del tabaco en el 22 % [@decreto8878_2023, art. 1]. No se identifica aquí ningún decreto posterior que modifique las tasas. El derecho vigente en esa fecha es, por tanto, el del último texto leído. Las tasas son las del decreto de 2020 (@tbl-isc-tasas), salvo el tabaco, al 22 %. Las reducciones temporales de 2020, 2021 y 2023 han caducado: cada decreto fijó su propia fecha de término y el retorno a las tasas del Decreto 3109/2019 (@sec-isc-bebidas, @sec-isc-otros-bienes).
+
+<!-- RECHERCHE isc-decretos-2023-2025 : décrets modifiant les taux de l'ISC après le Decreto 8878/2023 (liste de la DNIT) ; voir docs/notes/backlog-isc.md -->
+
+Se identifica una ley posterior a 2023. La Ley 7508/2025, sobre los sistemas electrónicos de administración de nicotina, se promulgó y publicó el [28 de julio de 2025](#r-isc-2025), en la *Gaceta Oficial* N° 168 [@ley7508_2025]. Su artículo 21 redacta de nuevo el numeral 6 del artículo 115 de la Ley 6380. Ese numeral abarca las esencias y productos del tabaco para ser calentados, vaporizados o inhalados. Ahora abarca también los sistemas electrónicos de administración de nicotina (SEAN), los sistemas sin nicotina (SSSN), otros dispositivos de tabaco calentado, sus accesorios y los líquidos. Para ese numeral, la ley fija una tasa mínima del 22 % y una máxima del 24 % [@ley7508_2025, art. 21]. Los demás numerales del tabaco conservan el rango de 18 % a 24 %. La tasa del 22 % vigente desde 2023 ya coincide con el nuevo mínimo. La ley no tiene cláusula específica de vigencia; da al Poder Ejecutivo 90 días para reglamentarla [@ley7508_2025, art. 23]. No se identifica aquí ningún decreto reglamentario.
+
+{{< include _gen/isc-etat-du-droit-etat-du-droit.md >}}
+
+Nota: el cuadro anterior lista todos los textos que dieron forma al impuesto desde 2020, incluidas las reducciones temporales de 2020, 2021 y 2023, que ya no se aplican al 1 de enero de 2026.
+
+| Grupo de bienes | Tasa al 1 de enero de 2026 | Texto |
+|---|---:|---|
+| Tabaco (seis numerales) | 22 % | Decreto 8878/2023, art. 1 |
+| Cervezas y sidras sin alcohol | 8 % | Decreto 3109/2019, Anexo, art. 9 |
+| Bebidas de hasta 10 % de alcohol | 9 % | Decreto 3109/2019, Anexo, art. 9 |
+| Vinos; destilados | 11 % | Decreto 3109/2019, Anexo, art. 9 |
+| Bebidas con azúcar (tres numerales) | 5 %, 5 %, 6 % | Decreto 3109/2019, Anexo, art. 9 |
+| Productos envasados de más de 500 Kcal por 100 g | 2 % | Decreto 3109/2019, Anexo, art. 10 |
+| Combustibles derivados del petróleo | 0 % a 38 % | Decreto 3109/2019, Anexo, art. 11 |
+| Equipos de procesamiento de datos y material eléctrico; telefonía celular | 1 % | Decreto 3109/2019, Anexo, art. 12 |
+| Perlas, piedras preciosas y bisutería; armas de fuego; perfumes y maquillaje | 5 % | Decreto 3109/2019, Anexo, art. 12 |
+
+: Tasas del ISC vigentes al 1 de enero de 2026, según los últimos textos leídos {#tbl-isc-tasas-2026 .striped}
+
+Fuente: [@decreto3109_2019, Anexo, arts. 9-12; @decreto8878_2023, art. 1].
+
+Nota: los decretos listados por la administración tributaria cuyo contenido no está establecido aquí (@sec-isc-combustibles) pueden haber modificado algunas de estas tasas, en particular las de los combustibles.
+
+## Tabaco {#sec-isc-tabaco}
+
+Para el tabaco, la ley fija a la vez una tasa mínima y una máxima: 18 % y 24 % [@ley6380_2019_isc, art. 115]. En 2020, el decreto fijó los seis numerales en el mínimo del 18 % [@decreto3109_2019, Anexo, art. 8].
+
+La tasa subió dos veces. El Decreto 6619 del [4 de febrero de 2022](#r-isc-2022-tabaco) la elevó del 18 % al 20 % en los seis numerales [@decreto6619_2022, art. 1]. Rige desde el día siguiente a su publicación en la *Gaceta Oficial*; esa fecha de publicación no está localizada [@decreto6619_2022, art. 2]. El Decreto 8878 del [22 de febrero de 2023](#r-isc-2023-tabaco) la elevó de nuevo, del 20 % al 22 % [@decreto8878_2023, art. 1]. Antes de este segundo aumento, el Banco Central emitió el informe técnico exigido por el artículo 141 de la ley (Nota BC/G 22 del [10 de febrero de 2023]{.insecable}) [@decreto8878_2023, p. 2].
+
+**Entre 2023 y 2026**, no se identifica aquí ningún decreto que modifique la tasa del tabaco. En [2025](#r-isc-2025), la Ley 7508 elevó al 22 % el mínimo legal del numeral 6 (productos para calentar o vaporizar, dispositivos electrónicos y líquidos) [@ley7508_2025, art. 21]. La tasa efectiva del 22 % ya coincide con ese mínimo (@sec-isc-etat-du-droit).
+
+| Fecha del decreto | Texto | Tasa en los seis numerales |
+|---|---|---:|
+| [19 de diciembre de 2019]{.insecable} | Decreto 3109/2019, Anexo, art. 8 | 18 % |
+| [4 de febrero de 2022]{.insecable} | Decreto 6619/2022, art. 1 | 20 % |
+| [22 de febrero de 2023]{.insecable} | Decreto 8878/2023, art. 1 | 22 % |
+
+: Tasa del ISC sobre el tabaco fijada por decreto, 2020-2023 {#tbl-isc-tabaco .striped}
+
+Fuente: [@decreto3109_2019, Anexo, art. 8; @decreto6619_2022, art. 1; @decreto8878_2023, art. 1].
+
+Nota: el rango legal es de 18 % a 24 % (Ley 6380/2019, art. 115). Las tasas rigen desde la fecha indicada, salvo el Decreto 6619/2022, que rige desde el día siguiente a su publicación, no localizada.
+
+{{< include _gen/isc-tabaco-registre.md >}}
+
+## Bebidas {#sec-isc-bebidas}
+
+La ley fija siete numerales para las bebidas: cuatro para las bebidas alcohólicas y tres para las bebidas con azúcar [@ley6380_2019_isc, art. 116]. El decreto de 2020 fija los numerales alcohólicos un punto por debajo del máximo (8 %, 9 %, 11 % y 11 %) y los numerales con azúcar en el máximo (5 %, 5 % y 6 %) [@decreto3109_2019, Anexo, art. 9].
+
+Las tasas de las bebidas alcohólicas se redujeron por períodos limitados. En [junio de 2020](#r-isc-2020-covid), por la emergencia del COVID-19, el Decreto 3735 redujo la tasa de los vinos y destilados del 11 % al 7 % hasta el 31 de diciembre de 2020. Usó la facultad del artículo 120 de la ley. Las tasas del decreto de 2020 se aplicaron de nuevo desde el 1 de enero de 2021 [@decreto3735_2020, arts. 1-2].
+
+Una segunda reducción siguió en 2021. El Decreto 4771/2021 aplicó una reducción hasta el 31 de marzo de 2021; sus tasas no están establecidas aquí. El Decreto 5089 del [7 de abril de 2021](#r-isc-2021) prorrogó una reducción del 1 de abril al 30 de junio de 2021: 7 % para cervezas y sidras sin alcohol y 8 % para los otros tres numerales alcohólicos [@decreto5089_2021, arts. 1-2]. Las tasas del artículo 9 del decreto de 2020 se aplicaron de nuevo desde el 1 de julio de 2021 [@decreto5089_2021, art. 3]. Los Decretos 5585/2021 y 6145/2021 (tasas temporales y su prórroga) figuran en la lista de la administración tributaria; su contenido no está establecido aquí.
+
+<!-- RECHERCHE isc-bebidas-2021 : Decretos 4771/2021, 5585/2021 et 6145/2021 (taux temporaires sur les boissons) ; voir docs/notes/backlog-isc.md -->
+
+| Período | Cervezas y sidras sin alcohol | Hasta 10 % de alcohol | Vinos | Destilados |
+|---|---:|---:|---:|---:|
+| Desde el 1 de enero de 2020 | 8 % | 9 % | 11 % | 11 % |
+| [19 de junio de 2020]{.insecable} al [31 de diciembre de 2020]{.insecable} | 8 % | 9 % | 7 % | 7 % |
+| Desde el 1 de enero de 2021 | 8 % | 9 % | 11 % | 11 % |
+| 1 de abril al [30 de junio de 2021]{.insecable} | 7 % | 8 % | 8 % | 8 % |
+| Desde el 1 de julio de 2021 | 8 % | 9 % | 11 % | 11 % |
+
+: Tasas del ISC sobre las bebidas alcohólicas, 2020-2021 {#tbl-isc-bebidas .striped}
+
+Fuente: [@decreto3109_2019, Anexo, art. 9; @decreto3735_2020, arts. 1-2; @decreto5089_2021, arts. 1-3].
+
+Nota: no se muestra la reducción del Decreto 4771/2021, vigente hasta el 31 de marzo de 2021; sus tasas no están establecidas aquí.
+
+{{< include _gen/isc-bebidas-registre.md >}}
+
+## Combustibles derivados del petróleo {#sec-isc-combustibles}
+
+La ley fija una sola tasa máxima del 50 % para los combustibles derivados del petróleo [@ley6380_2019_isc, art. 118]. La base es el precio promedio de venta al público [@ley6380_2019_isc, art. 112]. El decreto la define como el precio promedio ponderado de venta al público en la Capital y el Departamento Central [@decreto3109_2019, Anexo, art. 14]. Para el gasoil importado, aplica ese precio al 25 % del volumen y un monto fijo de G. 3.777,78 por litro al 75 % restante [@decreto3109_2019, Anexo, art. 15].
+
+| Combustible | Tasa |
+|---|---:|
+| Naftas de hasta 88 octanos | 24 % |
+| Naftas de 88 a 96,9 octanos | 34 % |
+| Naftas de 97 octanos o más | 38 % |
+| Nafta de aviación | 20 % |
+| Nafta virgen | 20 % |
+| Kerosén | 10 % |
+| Turbo fuel | 0 % |
+| Gasoil | 18 % |
+| Fuel oil | 10 % |
+| Gas licuado | 10 % |
+| Gas propelente | 1 % |
+| Demás combustibles de uso vehicular | 38 % |
+
+: Tasas del ISC sobre los combustibles derivados del petróleo fijadas por decreto, 1 de enero de 2020 {#tbl-isc-combustibles .striped}
+
+Fuente: [@decreto3109_2019, Anexo, art. 11].
+
+Nota: el máximo legal es del 50 % (Ley 6380/2019, art. 118).
+
+Las reglas de pago de los combustibles se postergaron antes de entrar en vigencia. El Decreto 3183 del [30 de diciembre de 2019](#r-isc-2020-carburants) posterga por 45 días corridos la entrada en vigencia de los artículos 15 a 17 del Anexo, sobre la liquidación y el pago del ISC sobre el gasoil, la nafta virgen y los demás combustibles [@decreto3183_2019, art. 1]. Mientras tanto, el gasoil importado o comercializado paga un anticipo en la Aduana, calculado sobre G. 3.777,78 por litro. El impuesto definitivo se liquida el mes siguiente a la primera enajenación, sobre la diferencia entre el precio promedio en boca de expendio y ese monto. La nafta virgen tributa sobre su valor aduanero con la tasa del artículo 11 del Anexo [@decreto3183_2019, arts. 1-2]. El decreto se aplica desde el 1 de enero de 2020 [@decreto3183_2019, art. 3].
+
+Decretos posteriores volvieron a cambiar esas reglas. Los Decretos 3349/2020, 3541/2020 y 3785/2020, y las modificaciones temporales de la base imponible de los combustibles de 2022 y 2023, figuran en la lista de la administración tributaria; su contenido no está establecido aquí. La base imponible de los combustibles vigente al 1 de enero de 2026 no está, por tanto, establecida.
+
+<!-- RECHERCHE isc-combustibles-base : Decretos 3349, 3541 et 3785/2020 et décrets de 2022-2023 sur la base imposable des carburants ; voir docs/notes/backlog-isc.md -->
+
+{{< include _gen/isc-combustibles-registre.md >}}
+
+## Otros bienes {#sec-isc-otros-bienes}
+
+El artículo 119 de la ley abarca bienes que no son bebidas, alimentos ni combustibles. Las aeronaves y embarcaciones de más de US$ 30.000 están al 0 %. Tres numerales están al 6 %: perlas, piedras preciosas y bisutería; armas de fuego; perfumes y maquillaje. Dos numerales están al 1 %: lavadoras con equipos de procesamiento de datos y material eléctrico; telefonía celular [@ley6380_2019_isc, art. 119]. El decreto de 2020 baja al 5 % los tres numerales al 6 %, y mantiene en el 1 % los dos numerales al 1 % [@decreto3109_2019, Anexo, art. 12].
+
+La tasa de los equipos de procesamiento de datos y material eléctrico y de la telefonía celular se redujo dos veces del 1 % al 0,5 %. La primera reducción, por el Decreto 3735, rigió del [19 de junio de 2020](#r-isc-2020-covid) al 31 de diciembre de 2020, por la emergencia del COVID-19 [@decreto3735_2020, arts. 1-2]. La segunda, por el Decreto 8782 del [31 de enero de 2023](#r-isc-2023-otros), rigió hasta el 28 de febrero de 2023. La tasa del 1 % se aplicó de nuevo desde el 1 de marzo de 2023 [@decreto8782_2023, arts. 1-2].
+
+{{< include _gen/isc-otros-bienes-registre.md >}}
+
+## Base legislativa {.unnumbered}
+
+{{< include _gen/isc-base-legislative.md >}}

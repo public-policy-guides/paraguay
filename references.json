@@ -4920,5 +4920,220 @@
   "URL": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1739891275.pdf",
   "language": "es",
   "note": "Listé « Informe de Gestión Anual 2024 » à contenido.php?c=280. Lu sur la copie Wayback web.archive.org/web/20260119022323id_ (portail IPS injoignable le 28-12-2026), 41 p. ; page = numéro imprimé (p. 14 = p. 16 du PDF), lue sur l'image. Copie versée le 28-12-2026 au dépôt de sources (corpus/national-sources/ips/ips-bagp-2024.pdf, SHA256 fecb56a8…, registre PR #16)."
+ },
+ {
+  "id": "ley125_1991_isc",
+  "type": "legislation",
+  "title": "Ley N° 125 Que establece el nuevo régimen tributario (Libro III, Título 2: Impuesto Selectivo al Consumo)",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "125",
+  "issued": {
+   "date-parts": [
+    [
+     1991,
+     12,
+     18
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/2345/ley-n-125-establece-el-nuevo-regimen-tributario",
+  "note": "Promulgación 18-12-1991, publicación 07-01-1992 (ficha BACN). Arts. 99-110 (ISC), 253 y 254 leídos en la ficha BACN; la tabla de tasas del art. 106 figura como «VER EN PDF» y no está leída."
+ },
+ {
+  "id": "ley2421_2004_isc",
+  "type": "legislation",
+  "title": "Ley N° 2421 De reordenamiento administrativo y de adecuación fiscal (art. 7: Impuesto Selectivo al Consumo)",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "2421",
+  "issued": {
+   "date-parts": [
+    [
+     2004,
+     7,
+     5
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/2275/ley-n-2421-reordenamiento-administrativo-y-de-adecuacion-fiscal",
+  "note": "Promulgación 05-07-2004, publicación 07-07-2004 (ficha BACN). Art. 7 (nuevos arts. 106 y 108 de la Ley 125/1991) leído; la tabla de tasas del nuevo art. 106 no figura en el HTML."
+ },
+ {
+  "id": "ley6380_2019_isc",
+  "type": "legislation",
+  "title": "Ley N° 6380 De modernización y simplificación del sistema tributario nacional (Libro I, Título II: Impuesto Selectivo al Consumo)",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "6380",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     9,
+     25
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/60727",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "186",
+  "note": "Gaceta Oficial N° 186 del 25-09-2019: arts. 107-130 pp. 55-62, art. 141 p. 64, art. 153 p. 66, art. 154 p. 68 (escaneo leído en imagen)."
+ },
+ {
+  "id": "decreto3109_2019",
+  "type": "legislation",
+  "title": "Decreto N° 3109/2019 por el cual se reglamenta el Impuesto Selectivo al Consumo (ISC) establecido en la Ley N° 6380/2019",
+  "authority": "Poder Ejecutivo",
+  "number": "3109",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     12,
+     19
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "http://web.archive.org/web/20260309084931id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+3109-19.pdf/b2360318-5991-335c-4b6e-812328d0de37?t=1681424015544.pdf",
+  "note": "Copia del sitio de la DNIT (captura Wayback del 09-03-2026, truncada: faltan las pp. 2, 12 y 13, incluido el art. 5 de vigencia). Arts. 1-2 p. 1; Anexo arts. 8-12 pp. 6-9, arts. 14-15 pp. 9-10, art. 19 p. 11. Publicación en la Gaceta no localizada."
+ },
+ {
+  "id": "decreto3183_2019",
+  "type": "legislation",
+  "title": "Decreto N° 3183/2019 por el cual se posterga la entrada en vigencia de los artículos 15, 16 y 17 del Anexo del Decreto N° 3109/2019",
+  "authority": "Poder Ejecutivo",
+  "number": "3183",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     12,
+     30
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.gacetaoficial.gov.py/index/getDocumento/61716",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "253",
+  "note": "Gaceta Oficial N° 253 del 30-12-2019, pp. 376-378 (arts. 1-3 pp. 377-378)."
+ },
+ {
+  "id": "decreto3735_2020",
+  "type": "legislation",
+  "title": "Decreto N° 3735/2020 por el cual se modifican temporalmente las tasas del Impuesto Selectivo al Consumo",
+  "authority": "Poder Ejecutivo",
+  "number": "3735",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     6,
+     19
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "http://web.archive.org/web/20260310034927id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+3735-2020.pdf/b51e6254-feea-9977-1dd6-d44a4752a708?t=1681421539436.pdf",
+  "note": "Copia del sitio de la DNIT (captura Wayback del 10-03-2026, 3 pp.); arts. 1-2 pp. 2-3. Publicación en la Gaceta no localizada."
+ },
+ {
+  "id": "decreto5089_2021",
+  "type": "legislation",
+  "title": "Decreto N° 5089/2021 por el cual se modifican temporalmente las tasas del Impuesto Selectivo al Consumo",
+  "authority": "Poder Ejecutivo",
+  "number": "5089",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     4,
+     7
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "http://web.archive.org/web/20260305074717id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+5089-2021.pdf/61d7f6e2-dba4-df39-84de-973ac45851bd?t=1681414434158.pdf",
+  "note": "Copia del sitio de la DNIT (captura Wayback del 05-03-2026); arts. 1-3 pp. 1-3. Publicación en la Gaceta no localizada."
+ },
+ {
+  "id": "decreto6619_2022",
+  "type": "legislation",
+  "title": "Decreto N° 6619/2022 por el cual se modifica el artículo 8° del Anexo al Decreto N° 3109/2019",
+  "authority": "Poder Ejecutivo",
+  "number": "6619",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     2,
+     4
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "http://web.archive.org/web/20260310032033id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+6619-2022.pdf/a3d058fe-07ae-3d0e-9c55-2bf1cd1467b9?t=1681411213379.pdf",
+  "note": "Copia del sitio de la DNIT (captura Wayback del 10-03-2026, 6 pp.); fecha p. 1, arts. 1-2 pp. 5-6. Publicación en la Gaceta no localizada."
+ },
+ {
+  "id": "decreto8782_2023",
+  "type": "legislation",
+  "title": "Decreto N° 8782/2023 por el cual se modifica temporalmente las tasas del Impuesto Selectivo al Consumo para determinados productos contemplados en el artículo 12 del Anexo al Decreto N° 3109/2019",
+  "authority": "Poder Ejecutivo",
+  "number": "8782",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     1,
+     31
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "http://web.archive.org/web/20260310035613id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+8782-2023.pdf/580e3c76-fb13-bab7-8d17-35c5b8765f73?t=1681410540106.pdf",
+  "note": "Copia del sitio de la DNIT (captura Wayback del 10-03-2026, 3 pp.); arts. 1-2 pp. 2-3. Publicación en la Gaceta no localizada."
+ },
+ {
+  "id": "decreto8878_2023",
+  "type": "legislation",
+  "title": "Decreto N° 8878/2023 que modifica el artículo 8° del Anexo al Decreto N° 3109/2019",
+  "authority": "Poder Ejecutivo",
+  "number": "8878",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     2,
+     22
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "http://web.archive.org/web/20260305073724id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+8878-2023.pdf/f1ee2231-e5c0-4d03-7a7d-31b7588cbcbc?t=1681410586926.pdf",
+  "note": "Copia del sitio de la DNIT (captura Wayback del 05-03-2026, 7 pp.); fecha p. 1, considerandos p. 2, art. 1 pp. 6-7. Publicación en la Gaceta no localizada."
+ },
+ {
+  "id": "ley7508_2025",
+  "type": "legislation",
+  "title": "Ley N° 7508/2025 que establece medidas sanitarias de protección a la salud en relación a los sistemas electrónicos de administración de nicotina (SEAN)",
+  "authority": "Congreso de la Nación Paraguaya",
+  "number": "7508",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     7,
+     28
+    ]
+   ]
+  },
+  "language": "es",
+  "URL": "https://www.bacn.gov.py/leyes-paraguayas/12907/ley-n-75082025-que-establece-medidas-sanitarias-de-proteccion-a-la-salud-de-las-personas-en-relacion-a-los-dispositivos-accesorios-e-insumos-de-los-sistemas-electronicos-de-administracion-de-nicotina-sean-y-sistemas-similares-sin-nicotina-sssn-u-otros-dispositivos-nuevos-y-emergentes-con-o-sin-nicotina-y-sustancias-utilizadas-para-el-vapeo",
+  "container-title": "Gaceta Oficial de la República del Paraguay",
+  "issue": "168",
+  "note": "Promulgación y publicación 28-07-2025 (ficha BACN 12907, leída en su captura Wayback del 04-03-2026). Gaceta Oficial N° 168 del 28-07-2025, p. 16 (art. 21), según un extracto alojado por tobaccocontrollaws.org."
  }
 ]

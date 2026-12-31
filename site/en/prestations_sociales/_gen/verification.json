@@ -4,8 +4,8 @@
   "level": 2
  },
  "_pension_universal.qmd": {
-  "banner": "**Verification status**: first draft, 1 figure matching an official source (MEF). [How this guide is verified](../verification.html)",
-  "level": 1
+  "banner": "**Verification status**: first draft, automatically compared with the texts (7/7) · 1 figure matching an official source (MEF). [How this guide is verified](../verification.html)",
+  "level": 3
  },
  "_preparation": {
   "label": "In preparation",
