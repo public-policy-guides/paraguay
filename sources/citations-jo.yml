@@ -23,13 +23,14 @@ citations:
   - dispositifs/caja-fiscal.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/mef/compilacion-jubilaciones-y-pensiones.pdf
   sha256: 9fe3bc75d1904b0438c06866bab72e63c37a4139becab8900ecf1d6b58f4f063
-  statut: a_verifier
+  statut: verifie
   page_constatee: 2 ; 4 ; 12
-  verifie_le: '2026-12-30'
+  verifie_le: '2026-12-31'
   note: >-
-    Compilation éditée par le MEF (pas la Gaceta ni le Registro Oficial) : titres et dates des trois décrets-lois
-    lus (tableau p. 2 et p. 4 ; texte du DL 11.308/37 p. 12). Copie non officielle au sens du registre : pas de
-    verifie. Officiel probable : Registro Oficial de 1937 et 1945 (non conservés).
+    Compilation éditée par le MEF (mef.gov.py, site officiel de l'État) : titres, numéros et dates des trois
+    décrets-lois lus (tableau p. 2 et p. 4 : DL 11.308 du 19-05-1937, 7.648 du 08-03-1945, 11.071 du 29-11-1945 ;
+    texte du DL 11.308/37 p. 12), relus le 31-12. Vaut preuve selon Q403 a (texte adopté publié par un ministère).
+    Officiel d'origine : Registro Oficial de 1937 et 1945 (non conservés).
 - texte_cite: Ley N° 1 de 1909 (Organización Administrativa y Financiera del Estado)
   cle: ley_organizacion_administrativa_1909
   url: >-
@@ -38,13 +39,14 @@ citations:
   - dispositifs/caja-fiscal.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/mef/ley-1-1909-organizacion-administrativa.pdf
   sha256: dc01b6c59b4ec418cfc02b8be1e1f5f4e8afda63b35150844b758de16cab868a
-  statut: a_verifier
+  statut: verifie
   page_constatee: 18-19
-  verifie_le: '2026-12-30'
+  verifie_le: '2026-12-31'
   note: >-
-    Reproduction du MEF (mef.gov.py) : arts. 241, 246, 248, 260-262, 264 lus (jubilación ordinaria 3 % et extraordinaria
-    4 % du dernier traitement par année de service, p. 18). Non officielle (reproduction institutionnelle d'une
-    loi, pas la collection officielle) : pas de verifie. Officiel probable : Registro Oficial de 1909 (non conservé).
+    Copie publiée par le MEF (mef.gov.py ; fiche « Honorable Cámara de Senadores », « Ley del 22 de junio de 1909 ») :
+    arts. 241, 246, 248, 260-262, 264 lus (jubilación ordinaria 3 % et extraordinaria 4 % du dernier traitement par
+    année de service, p. 18), relus le 31-12. Vaut preuve selon Q403 a (texte adopté publié par un ministère).
+    Officiel d'origine : Registro Oficial de 1909 (non conservé).
 - texte_cite: Ley N° 2345/2003
   cle: ley2345_2003
   url: https://www.gacetaoficial.gov.py/index/getDocumento/22721
@@ -791,14 +793,14 @@ citations:
   - dispositifs/pension_universal.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/mef/ley-7609-pgn-2026.pdf
   sha256: bd9c5c9522551982625a49c8eadb9e675336c3c7001ffba2659e2df7aa481cc5
-  statut: a_verifier
+  statut: verifie
   page_constatee: 69 ; 93
-  verifie_le: '2026-12-30'
+  verifie_le: '2026-12-31'
   note: >-
-    Copie du MEF (mef.gov.py, « LEY_7609_PGN_2026_OCR.pdf », 95 p., couche texte) : « Ley N° 7609 — Presupuesto
-    General de la Nación para el ejercicio fiscal 2026 » ; art. 175 (p. 69) et art. 271 (p. 93) présents. Reproduction
-    institutionnelle d'une loi, pas la Gaceta : pas de verifie. Officiel probable : Gaceta Oficial de fin 2025 (non
-    conservée).
+    Copie du MEF (mef.gov.py, « LEY_7609_PGN_2026_OCR.pdf », 95 p., couche texte) : « Ley Nº 7609 — Que aprueba el
+    Presupuesto General de la Nación para el ejercicio fiscal 2026 » ; art. 175 (p. 69) et art. 271 (p. 93) présents,
+    relus le 31-12. Vaut preuve selon Q403 a (texte adopté publié par un ministère). Gaceta Oficial de fin 2025 non
+    conservée.
 - texte_cite: Resolución MTESS N° 507/2024
   cle: mtess-res-507-2024
   url: https://www.arp.org.py/images/ima2022/Resolucin_MTESS_N_507_Salarios_Mnimos.pdf
@@ -1058,14 +1060,16 @@ citations:
   - dispositifs/irp.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-9371-2012-gaceta-145.pdf
   sha256: e6bb8bb468dd2c996d427d05c92f8afe5e721e0d17d8be095ae0af79adacae3f
-  statut: a_verifier
-  page_constatee: 2-28
-  verifie_le: '2026-12-30'
+  statut: verifie
+  page_constatee: 2-31 ; 38
+  verifie_le: '2026-12-31'
   note: >-
     Gaceta Oficial n° 145, Asunción 31-07-2012 (48 p.), scan lu par OCR (spa) jusqu'à la p. 28 : Ministerio de Hacienda,
     « Decreto N° … — Por el cual se reglamenta el IRP, creado por Ley N° 2421 del 5 de julio de 2004 » (sommaire
     p. 1 : Decreto Nº 9.371), daté Asunción 30-07-2012, arts. 1 à 37 lus. Les arts. 38, 39, 43 et 63 invoqués par
-    l'étape n'ont pas été atteints (pp. 29-48 non relues) : pas de verifie.
+    l'étape relus le 31-12 par OCR (spa) des pp. 29-48 : art. 38 (p. 29, rangs non incidés, 120 salaires minimums en
+    2012), art. 39 (p. 30, salaire minimum de janvier), art. 43 (p. 31, 10 % au-delà de 120 salaires minimums, 8 %
+    sinon), art. 63 (p. 38, Ley 4673/2012 et décret en vigueur au 1er août 2012).
 - texte_cite: Decreto N° 6560/2016
   cle: decreto6560_2016
   url: https://www.gacetaoficial.gov.py/index/getDocumento/40392
@@ -1073,13 +1077,15 @@ citations:
   - dispositifs/irp.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-6560-2016-gaceta-250.pdf
   sha256: 2367ba977e127a407a021ecc77dd747914eb2ddd5ad44b43277e68c0c93f1196
-  statut: a_verifier
-  page_constatee: '1'
-  verifie_le: '2026-12-30'
+  statut: verifie
+  page_constatee: 1 ; 218-219 ; 241-242
+  verifie_le: '2026-12-31'
   note: >-
     Gaceta Oficial n° 250, Asunción 27-12-2016 (242 p. de scans) : le sommaire p. 1 liste « Decreto Nº 6.560 » (Ministerio
-    de Hacienda) ; le corps du décret n'a pas été localisé (pp. 2-60 non relues à temps) : disposition (arts. 1-8)
-    non vérifiée, pas de verifie.
+    de Hacienda) ; corps du décret pp. 218-242, relu le 31-12 par OCR (spa) : « Por el cual se modifican varios
+    artículos del Decreto N° 9371/2012 » ; art. 1 (p. 219, 34 articles modifiés, dont le 41, aucun des 38, 39, 43,
+    63), art. 7 (p. 241, abroge les arts. 19, 34 et 55), art. 8 (p. 242, vigueur le lendemain de la publication ; arts.
+    24, 29 et 48 au 1er janvier 2017).
 - texte_cite: Decreto N° 7047/2022
   cle: decreto7047_2022
   url: https://www.gacetaoficial.gov.py/index/getDocumento/74390

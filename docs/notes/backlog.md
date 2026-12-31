@@ -1724,6 +1724,13 @@
       1937-1945) ; compilation IPS (Leyes 1085/1965, 427 et 430/1973, 1286/1987) ; Res. MTESS 507/2024 (PDF signé, hébergé
       par l'ARP : question à l'auteur) ; Decreto 9371/2012 (arts. 38-63) et 6560/2016 (corps OCR) ; Decreto 7047/2022 (corps
       absent du PDF : retélécharger Gaceta 74388/74390).
+- [x] (31-12) a_verifier repris : Ley 1/1909, Ley 7609/2025, compilation MEF 1937-1945 → verifie (Q403 a, copies du MEF
+      relues) ; Decreto 9371/2012 arts. 38, 39, 43, 63 (OCR pp. 29-48) et Decreto 6560/2016 arts. 1, 7, 8 (OCR pp. 218-242)
+      → verifie. Correction irp.yml en/es : le 6560 modifie l'art. 41 (déclaration annuelle) ; « aucun des arts. 38-43 »
+      devient « aucun des 38, 39, 43, 63 ». Registre : 73/96 prouvées (avant 71/96).
+- [ ] a_verifier restants (31-12) : DL 17.071/1943 (baselegal) et DL 1860/1950 (CEPAL) = tiers ; compilation IPS (copie
+      jina seulement : télécharger le PDF 1737376516 de portal.ips.gov.py, à 000 le 31-12, alors verifie par Q403 a) ;
+      Res. MTESS 507 (Q389 b) ; Decreto 7047/2022 (Gaceta à 502 le 31-12).
 - [ ] Dispositifs (signalés par le juriste, non modifiés) : tekopora, Decreto 4615/2015 porte la clé mds_res433_2024 (prouvé
       par la Res. 433 qui le cite) ; ips-aportes, Ley 5407/2015 « art. 25 d) » → art. 26 d) (Gaceta 195 p. 9) ; Ley 98/1992
       datée 31-12-1992 (BACN : promulgation 03-12, publication 22-12-1992) ; textes sans clé ni année (Ley 125, 344, 5407) :
