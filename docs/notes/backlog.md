@@ -1658,6 +1658,11 @@
   distingue pas l'origine des intérêts : choix à faire) ; seuil art. 62 « ingresos brutos gravados » testé sur la renta
   bruta après IPS ([x] 29-12 : Decreto 3184/2019, Anexo art. 60 p. 403 et art. 64 p. 404, Gaceta 253 : G 80 M sur les « ingresos
   gravados », muet sur les aportes ; test conservé (Ley 6380 art. 63 al. 2), référence ajoutée, openfisca-paraguay#28, 0.8.5) ; PAM non modélisé : bétail, vulnérabilité.
+- [x] MOD-14 point de clôture (31-12, roadmap) : openfisca-paraguay#33 fusionnée (0.8.8 : `reference` sur 9 variables
+      calculées, Ley 6380 arts. 57, 59, 63, 64-68, 69 relus sur la copie BACN ; Ley 98, 7446 ; Res. MDS 433) ; issue #2 :
+      9 cases sur 11 cochées, point posté (issuecomment-8245763585). Restent ouverts : Prestations (montants Tekoporã,
+      Hambre Cero, pas de résolution MDS/MEC), Profil C (pas de formule IVA, pas d'IRE), liens Decreto 1909/2024 et
+      Res. MDS 433 (sites en panne), critères PAM (données). Clôture de #2 proposée à l'auteur.
 
 ## GUI-30 (roadmap, 28-12) — lisibilité, part du Paraguay
 - [x] Constats `ppg-check-layout` (seuils D1 250 / D2 1200) : 100 → 60. D1 34 → 0 (paragraphes coupés à une fin de phrase
