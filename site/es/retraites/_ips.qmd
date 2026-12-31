@@ -120,7 +120,7 @@ Esta sección describe las jubilaciones por vejez — ordinaria, anticipada y pr
 se presentan al 1 de enero de 2026. Las jubilaciones por invalidez y de sobrevivientes tienen sus
 propias secciones (@sec-ipsj-invalidez, @sec-ipsj-sobrevivientes). Las condiciones y tasas las fija
 el artículo 2 de la Ley 7446/2024, el salario de referencia su artículo 6, y el piso la Ley
-4426/2011. Los principales parámetros, antes y después de 2024, son los siguientes.
+4426/2011. Los principales parámetros antes y después de 2024 son los siguientes.
 
 {{< include _gen/ipsj-calcul-tableau-valeurs.md >}}
 
@@ -400,13 +400,13 @@ en sus cuentas. Solo da el destino de la recaudación de 2024, del que el 44,26 
 Jubilaciones [@ips-anuario-estadistico-2024, p. 27].
 
 Los estados financieros del IPS de 2020 y 2021 dan una visión parcial del fondo. Son el balance
-consolidado y el estado de resultados del instituto en su conjunto —seguro de salud y jubilaciones
-juntos—, llevados según el plan de cuentas de la contabilidad pública, con notas que detallan sus
+consolidado y el estado de resultados del instituto en su conjunto (seguro de salud y jubilaciones
+juntos), llevados según el plan de cuentas de la contabilidad pública, con notas que detallan sus
 principales líneas. La única línea de ingresos por aportes del estado de resultados se titula «Cont.
 al Fondo de Jubilaciones y Pensiones»: 7.408,0 miles de millones de PYG en 2020 y 6.836,6 miles de
 millones en 2021 [@ips_eeff_resultados_2020; @ips_eeff_resultados_2021]. El título es más estrecho
-que el contenido: las notas indican que se trata de las contribuciones a todos los fondos del IPS
-—jubilaciones y pensiones, enfermedad y maternidad, administración— [@ips_eeff_notas_2020, nota 21].
+que el contenido: las notas indican que se trata de las contribuciones a todos los fondos del IPS:
+jubilaciones y pensiones, enfermedad y maternidad, administración [@ips_eeff_notas_2020, nota 21].
 En 2020 la línea incluye además 1.007,3 miles de millones que el Estado transfirió «a cuenta de los
 aportes» para financiar el subsidio de reposo y la compensación económica a los trabajadores
 cotizantes durante la emergencia sanitaria del COVID-19; las contribuciones propiamente dichas
