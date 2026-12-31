@@ -379,9 +379,9 @@ pensión pesa así casi cuatro veces más que para el conjunto de los hogares.
 El INE estima también cuál habría sido la pobreza sin los tres principales programas sociales en
 conjunto. En su comunicado del 27 de marzo de 2026, señala que Tekoporã, el programa de alimentación
 escolar [Hambre Cero](#g-hambre-cero) y la pensión para personas mayores («Adultos Mayores»)
-evitaron que la pobreza monetaria total llegara al 19,9 % en 2025, frente al 16,0 % observado —
-alrededor de 239.000 personas —, y que la pobreza extrema ascendiera al 4,8 %, frente al 2,4 %
-observado — cerca de 150.000 personas [@ine_noticia_pobreza_2025]. El comunicado no expone el
+evitaron que la pobreza monetaria total llegara al 19,9 % en 2025, frente al 16,0 % observado
+(alrededor de 239.000 personas), y que la pobreza extrema ascendiera al 4,8 %, frente al 2,4 %
+observado (cerca de 150.000 personas) [@ine_noticia_pobreza_2025]. El comunicado no expone el
 método de este cálculo, y el efecto es el de los tres programas en conjunto: no puede atribuirse
 solo a la pensión.
 

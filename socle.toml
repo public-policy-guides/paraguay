@@ -39,3 +39,15 @@ working_notes_blocking = true
 systeme = "openfisca_paraguay:CountryTaxBenefitSystem"
 distribution = "openfisca-paraguay"
 depot = "../../openfisca-paraguay"
+
+# Noyau « redistribution sociofiscale » (GUI-69, Q434 b, Q436 a, Q437 a ; retraites provisoirement, Q439)
+[redistribution_core]
+chapters = [
+  "fiscalite/_irp.qmd",
+  "fiscalite/_iva.qmd",
+  "cotisations_sociales/_ips.qmd",
+  "prestations_sociales/_tekopora.qmd",
+  "prestations_sociales/_pension_universal.qmd",
+  "retraites/_ips.qmd",
+  "retraites/_caja_fiscal.qmd",
+]

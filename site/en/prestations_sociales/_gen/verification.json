@@ -1,11 +1,17 @@
 {
  "_hambre_cero.qmd": {
-  "banner": "**Verification status**: first draft, automatically compared with the texts (7/7). [How this guide is verified](../verification.html)",
+  "banner": "**In preparation**: this chapter is outside the core of the guide (tax-benefit redistribution); it stays online but is not kept up to date as a priority.\n\n**Verification status**: first draft, automatically compared with the texts (7/7). [How this guide is verified](../verification.html)",
   "level": 2
  },
  "_pension_universal.qmd": {
   "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",
   "level": 1
+ },
+ "_preparation": {
+  "label": "In preparation",
+  "pages": [
+   "_hambre_cero.html"
+  ]
  },
  "_tekopora.qmd": {
   "banner": "**Verification status**: first draft — written from the sources, not yet checked point by point against the texts. [How this guide is verified](../verification.html)",

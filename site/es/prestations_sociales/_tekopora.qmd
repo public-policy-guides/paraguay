@@ -105,15 +105,15 @@ La transferencia que recibe una familia resulta de cuatro pasos.
    escolaridad, vacunación, control prenatal y controles anuales [@ley4087_2011, art. 4].
 3. **Monto.** La transferencia es el bono alimentario más la suma de los montos por cada
    integrante elegible, dentro de los límites sobre su número [@mds_tekopora]. El manual operativo
-   enumera estos componentes — el bono alimentario familiar; un monto por cada niño, niña o
+   enumera estos componentes: el bono alimentario familiar; un monto por cada niño, niña o
    adolescente de 0 a 18 años, hasta cuatro; por una mujer embarazada; por un adulto mayor; por una
    persona con discapacidad leve; por hasta dos personas con discapacidad severa; y un monto fijo
-   para las familias indígenas — pero no indica ningún monto en guaraníes [@mds_res433_2024, p. 5].
+   para las familias indígenas. No indica ningún monto en guaraníes [@mds_res433_2024, p. 5].
    Los montos son los que publica el MDS [@mds_tekopora].
 4. **Pago.** El MDS declara en la página del programa que la transferencia se paga cada dos meses
    («forma bimensual») [@mds_tekopora]; el manual operativo no indica la periodicidad de los pagos.
-   Fija las modalidades de pago — cajero móvil, ventanilla, tarjeta de débito y billetera
-   electrónica — y dispone que los participantes que no retiren sus transferencias en dos pagos
+   Fija las modalidades de pago (cajero móvil, ventanilla, tarjeta de débito y billetera
+   electrónica) y dispone que los participantes que no retiren sus transferencias en dos pagos
    consecutivos pasan a suspensión temporal [@mds_res433_2024, p. 13].
 
 ::: {.callout-note title="Fórmula: la transferencia de Tekoporã (escala general)"}
@@ -317,9 +317,9 @@ diez veces su peso en el ingreso de la totalidad de los hogares.
 El INE estima también cuál habría sido la pobreza sin los tres principales programas sociales en
 conjunto. En su comunicado del 27 de marzo de 2026, señala que Tekoporã, el programa de alimentación
 escolar [Hambre Cero](#g-hambre-cero) y la pensión para personas mayores («Adultos Mayores»)
-evitaron que la pobreza monetaria total llegara al 19,9 % en 2025, frente al 16,0 % observado —
-alrededor de 239.000 personas —, y que la pobreza extrema ascendiera al 4,8 %, frente al 2,4 %
-observado — cerca de 150.000 personas [@ine_noticia_pobreza_2025]. El comunicado no expone el
+evitaron que la pobreza monetaria total llegara al 19,9 % en 2025, frente al 16,0 % observado
+(alrededor de 239.000 personas), y que la pobreza extrema ascendiera al 4,8 %, frente al 2,4 %
+observado (cerca de 150.000 personas) [@ine_noticia_pobreza_2025]. El comunicado no expone el
 método de este cálculo, y el efecto es el de los tres programas en conjunto: no puede atribuirse
 solo a Tekoporã.
 
