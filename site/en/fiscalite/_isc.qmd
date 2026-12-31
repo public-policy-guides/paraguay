@@ -1,0 +1,258 @@
+# Selective consumption tax (ISC) {#sec-isc}
+
+<!-- TODO (terminologue) : entrée de glossaire « isc » (Impuesto Selectivo al Consumo) à créer, puis ancrer la première occurrence ([Impuesto Selectivo al Consumo](#g-isc)) en et es -->
+
+## Overview {#sec-isc-vue-ensemble}
+
+The *Impuesto Selectivo al Consumo* (ISC) is Paraguay's excise tax. Unlike the [IVA](#g-iva), which taxes almost every sale, it applies only to goods named in a list: tobacco, beverages, packaged foods with a high energy content, petroleum fuels and a few other goods [@ley6380_2019_isc, arts. 107, 115-119]. It is levied once, on the import of these goods or on the first sale of those produced in Paraguay. Manufacturers and importers pay it [@ley6380_2019_isc, arts. 107, 109].
+
+The law sets maximum rates, and the executive branch sets the rates actually applied by decree, within these maxima [@ley6380_2019_isc, art. 120; @decreto3109_2019, Anexo, arts. 8-12]. Most changes since 2020 have therefore been made by decree, not by law. The tax has three breaks: its creation by the 1991 tax reform, in force on [11 January 1992](#r-isc-1992); its re-enactment in the tax-modernisation law, in force on [1 January 2020](#r-isc-2020-ley); and the implementing decree that set the effective rates on the [same date](#r-isc-2020-decreto). Two later decrees mark breaks for tobacco: its rate rose from 18 % to 20 % in [2022](#r-isc-2022-tabaco), then to 22 % in [2023](#r-isc-2023-tabaco).
+
+::: {.callout-note title="How dates are read in this chapter"}
+Each change is dated by the moment its text takes effect, when that moment is known. For [1992](#r-isc-1992), it is the general entry into force of the 1991 tax reform, 11 January 1992 [@ley125_1991_isc, art. 253]. For [2004](#r-isc-2004), it is the promulgation of Ley 2421, on [5 July 2004]{.insecable} [@ley2421_2004_isc]. For [2020](#r-isc-2020-ley), it is 1 January 2020, the date read in a 2023 decree and in Decreto 3183/2019 [@decreto8878_2023, p. 2; @decreto3183_2019, art. 3]. Most decrees of 2020-2023 have no entry-into-force clause, and their publication in the *Gaceta Oficial* is not located: they are dated by the date of the decree itself.
+:::
+
+{{< include _gen/isc-vue-ensemble-reformes.md >}}
+
+The table above sets the breaks side by side. In 1991, Congress creates the tax in the law *Que establece el nuevo régimen tributario*. Its article 99 reads: “Créase un impuesto que se denominará Impuesto Selectivo al Consumo” [@ley125_1991_isc, art. 99]. In 2019, the law *De modernización y simplificación del sistema tributario nacional* repeals that text and re-enacts the tax in its Book I, Title II [@ley6380_2019_isc, arts. 107-130, 153]. Decreto 3109/2019 then sets the rates by product group [@decreto3109_2019, Anexo, arts. 8-12].
+
+Four features summarise the tax:
+
+- **A tax on a closed list of goods.** Only the goods listed in the law are taxed. Drinking water, milk drinks and registered medicines are exempt [@ley6380_2019_isc, arts. 115-119, 130].
+- **Two levels of rates.** The law sets maxima (a range of 18 % to 24 % for tobacco); the decree sets the rates applied, which are lower [@ley6380_2019_isc, arts. 115-120; @decreto3109_2019, Anexo, arts. 8-12].
+- **Fuels carry the highest rates.** The legal maximum is 50 %. In 2020 the decree set 24 % to 38 % on gasoline and 18 % on gas oil [@ley6380_2019_isc, art. 118; @decreto3109_2019, Anexo, art. 11].
+- **Frequent changes by decree.** Between 2020 and 2023, decrees cut some rates for a few months and raised the tobacco rate twice [@decreto3735_2020; @decreto5089_2021; @decreto6619_2022; @decreto8782_2023; @decreto8878_2023].
+
+The yield of the ISC is not set out in this edition.
+
+<!-- TODO (documentaliste) : recettes de l'ISC (MEF, Informe de las Finanzas Públicas, Tabla 2 ; DNIT), 2017-2025, avec part des impôts recouvrés ; section « Revenue » à ajouter -->
+
+The chapter first goes back to the creation of the tax in 1991 (@sec-isc-mise-en-place), then sets out how the tax is calculated under the 2019 law (@sec-isc-calcul) and the reforms of 2004 and 2020 (@sec-isc-reformes). It then states the law on 1 January 2026 (@sec-isc-etat-du-droit). Four sections follow the changes made by decree for each group of goods: tobacco (@sec-isc-tabaco), beverages (@sec-isc-bebidas), fuels (@sec-isc-combustibles) and other goods (@sec-isc-otros-bienes).
+
+## Origins: the 1991 tax reform {#sec-isc-mise-en-place}
+
+The ISC was born of the general tax reform of 1991, Ley 125 *Que establece el nuevo régimen tributario*, promulgated on [18 December 1991]{.insecable} and published on [7 January 1992]{.insecable} [@ley125_1991_isc]. The same law created the IVA (@sec-iva-mise-en-place). Its Book III, “Impuestos al consumo”, Title 2, articles 99 to 110, creates the selective consumption tax [@ley125_1991_isc, arts. 99-110].
+
+The reform replaced older consumption taxes. Its article 254 repeals the Decreto-Ley N° 5 of 1952 on internal consumption taxes, together with other decree-laws [@ley125_1991_isc, art. 254]. The rates of these earlier taxes are not established here.
+
+The 1991 tax had the same frame as today's. The chargeable event was the import of the goods listed in the rate table of article 106 and the first sale, for any consideration, of goods produced in Paraguay [@ley125_1991_isc, art. 99]. Manufacturers and importers were the taxpayers [@ley125_1991_isc, art. 101]. The base was the ex-factory selling price, excluding the ISC itself and the IVA; for imports, it was the customs value plus customs duties. For petroleum fuels, the base was the retail price set by the executive branch [@ley125_1991_isc, art. 105]. Exports were not taxed [@ley125_1991_isc, art. 104]. The tax was assessed each month, and each week for fuels [@ley125_1991_isc, art. 108]. The tax provisions of the reform took effect on [11 January 1992](#r-isc-1992) [@ley125_1991_isc, art. 253].
+
+The rates of 1992 are not established here. The rate table of article 106 does not appear in the text kept: in its place the text reads “VER EN PDF”.
+
+<!-- RECHERCHE isc-1992-tasas : tabla de tasas de l'art. 106 de la Ley 125/1991 (PDF de la BACN ou Gaceta de janvier 1992) ; voir docs/notes/backlog-isc.md -->
+
+## How the ISC is calculated {#sec-isc-calcul}
+
+This section describes the tax as set by Ley 6380/2019 and Decreto 3109/2019, in force since 1 January 2020. The rates themselves are set out in @tbl-isc-tasas.
+
+The calculation follows five steps.
+
+1. **Taxable operations.** The tax applies to the import of the goods listed in articles 115 to 119 and to the first sale of the same goods produced in Paraguay [@ley6380_2019_isc, art. 107].
+2. **Taxpayers.** Manufacturers and importers pay the tax [@ley6380_2019_isc, art. 109].
+3. **Base.** For domestic goods, the base is the ex-factory selling price, excluding the ISC and the IVA. For imports, it is the customs value plus customs duties; the executive branch may add a presumed mark-up of up to 30 % on imported goods. For petroleum fuels, the base is the average retail price [@ley6380_2019_isc, art. 112; @decreto3109_2019, Anexo, art. 3].
+4. **Rate.** The rate is the one set by decree for the product, within the maximum of the law (@tbl-isc-tasas). Article 120 allows the executive branch to set different rates within each item of the tables [@ley6380_2019_isc, art. 120].
+5. **Tax due.** The tax is the rate applied to the base.
+
+::: {.callout-note title="Box: the ISC on a product"}
+For a product $p$ sold for the first time or imported, let $b_p$ be its base and $t_p$ the rate set by decree. The tax due is
+
+$$\text{ISC}_p = t_p \, b_p , \qquad t_p \le \bar t_p ,$$
+
+where $\bar t_p$ is the maximum rate of the law for the item of $p$. For a domestic good, $b_p$ is the ex-factory price excluding the ISC and the IVA. For an imported good, $b_p$ is the customs value plus customs duties, possibly increased by a presumed mark-up of up to 30 % [@ley6380_2019_isc, art. 112].
+
+On 1 January 2020: $t_p = 18\,\%$ for tobacco, with $\bar t_p = 24\,\%$; $t_p = 2\,\%$ for packaged foods above 500 kcal per 100 g; $t_p = 18\,\%$ for gas oil, with $\bar t_p = 50\,\%$ [@decreto3109_2019, Anexo, arts. 8, 10, 11; @ley6380_2019_isc, arts. 115, 117, 118]. Several of these values have changed since then (@sec-isc-etat-du-droit).
+:::
+
+Specific rules govern two products. For cigarettes made in Paraguay, the deduction for gross margin may not exceed 17 %. Imported cigarettes have a minimum customs value of US$ 75 per master box [@decreto3109_2019, Anexo, art. 19]. Fuels have their own base and payment rules (@sec-isc-combustibles).
+
+Some goods are exempt even though they fall within the listed groups: exports by the manufacturer itself, drinking and mineral water, milk-based drinks and plant-based substitutes for milk, and medicines registered with the health authority [@ley6380_2019_isc, art. 130].
+
+## Major reforms, 2004 and 2020 {#sec-isc-reformes}
+
+Since its creation, the ISC has undergone two reforms by law. In [2004](#r-isc-2004), Ley 2421 rewrote the rate table and the assessment rules of the 1991 law [@ley2421_2004_isc, art. 7]. In [2020](#r-isc-2020-ley), Ley 6380/2019 repealed the 1991 text and re-enacted the tax, and Decreto 3109/2019 set its rates [@ley6380_2019_isc, art. 153; @decreto3109_2019].
+
+**Between 1992 and 2004**, no text amending the ISC is identified here. **Between 2004 and 2020**, the rates were set by decree. Decreto 3109/2019 repeals three of these decrees: Decreto 4344/2004, articles 1 and 2 of Decreto 5928/2016, and Decreto 159/2018 [@decreto3109_2019, art. 2]. Their content is not established here, nor, therefore, are the rates applied between 2004 and 2019.
+
+<!-- RECHERCHE isc-decretos-2004-2019 : contenu des Decretos 4344/2004, 5928/2016 (arts. 1-2) et 159/2018 (taux de l'ISC) ; voir docs/notes/backlog-isc.md -->
+
+**Between 2020 and 2026**, the tax was changed by decree and by one law. These changes are set out by group of goods in the sections that follow (@sec-isc-tabaco to @sec-isc-otros-bienes).
+
+{{< include _gen/isc-reformes-registre.md >}}
+
+### 2004: rates set by the executive branch {#sec-isc-reforme-2004}
+
+In [2004](#r-isc-2004), Congress passed Ley 2421 *De reordenamiento administrativo y de adecuación fiscal*. It was promulgated on [5 July 2004]{.insecable} and published on [7 July 2004]{.insecable} [@ley2421_2004_isc]. Its article 7 gives a new wording to articles 106 and 108 of the 1991 law [@ley2421_2004_isc, art. 7].
+
+The new article 106 contains a new rate table. It empowers the executive branch to set different rates within each item of that table. The new article 108 changes the assessment: the ISC paid at an earlier stage on a taxed raw material counts as an advance on the tax due on the first sale of the final good. If the final good is exported, the tax paid is refunded [@ley2421_2004_isc, art. 7].
+
+The rates of 2004 are not established here. The text kept omits the new table of article 106.
+
+<!-- RECHERCHE isc-2004-tasas : tabla de tasas du nouvel art. 106 (Ley 2421/2004, art. 7) ; voir docs/notes/backlog-isc.md -->
+
+### 2020: the ISC re-enacted in Ley 6380/2019 {#sec-isc-reforme-2020}
+
+In 2019, the ISC was re-enacted within the broader reform of the tax system, Ley 6380 *De modernización y simplificación del sistema tributario nacional*, published in the *Gaceta Oficial* N° 186 of [25 September 2019]{.insecable} [@ley6380_2019_isc]. Its Book I, Title II, articles 107 to 130, contains the new ISC. Its article 153 repeals the old Book III of Ley 125/1991 [@ley6380_2019_isc, arts. 107-130, 153]. The law left its date of entry into force to the executive branch [@ley6380_2019_isc, art. 154]. The tax applies from [1 January 2020](#r-isc-2020-ley) [@decreto8878_2023, p. 2; @decreto3183_2019, art. 3].
+
+The law keeps the frame of 1991: same chargeable event, same taxpayers, a base excluding the ISC and the IVA (@sec-isc-calcul). It changes two things. First, the maximum rates are written in the law itself, in tables annexed to articles 115 to 119, and the executive branch sets the effective rates within them [@ley6380_2019_isc, art. 120]. Second, the law limits the executive branch's power over rates: for one year from entry into force, it may not raise them; after that, it may change them gradually, after a technical report of the central bank and the Ministry of Finance [@ley6380_2019_isc, arts. 115-120, 141].
+
+The maximum rates of the law are the following [@ley6380_2019_isc, arts. 115-119]:
+
+- tobacco: a minimum of 18 % and a maximum of 24 % (art. 115);
+- beverages: 9 % on beer and cider without alcohol, 10 % on drinks with up to 10 % alcohol, 12 % on wines (10 % to 30 % alcohol), 12 % on spirits above 30 %, and 5 %, 5 % and 6 % on drinks with sugar, according to their sugar content per 200 cm³ (art. 116);
+- packaged foods above 500 kcal per 100 g: 2 % (art. 117);
+- petroleum fuels: 50 % (art. 118);
+- other goods: aircraft and boats worth more than US$ 30,000 at 0 %; precious stones and jewellery, firearms, perfumes and cosmetics at 6 %; washing machines, data-processing and electrical equipment, and mobile phones at 1 % (art. 119).
+
+### 2020: the implementing decree sets the rates {#sec-isc-decreto-2020}
+
+Decreto 3109 of [19 December 2019]{.insecable} regulates the new tax. Its annex, articles 1 to 25, sets the effective rates, which are below the legal maxima [@decreto3109_2019, Anexo, arts. 8-12]. It applies from [1 January 2020](#r-isc-2020-decreto) [@decreto3183_2019, art. 3]. The article of the decree on its own entry into force (art. 5) is on a page missing from the copy kept.
+
+Compared with the maxima, the decree lowers the rates on alcoholic drinks by one point and keeps tobacco at the legal minimum of 18 %. It sets fuel rates well below the ceiling of 50 % (@tbl-isc-tasas).
+
+| Group of goods | Maximum rate of the law (Ley 6380/2019) | Rate set by decree on 1 January 2020 (Decreto 3109/2019) |
+|---|---:|---:|
+| Tobacco (six items) | 18 % minimum, 24 % maximum | 18 % |
+| Beer and cider without alcohol | 9 % | 8 % |
+| Drinks with up to 10 % alcohol | 10 % | 9 % |
+| Wines | 12 % | 11 % |
+| Spirits | 12 % | 11 % |
+| Drinks with sugar (three items, by sugar content) | 5 %, 5 %, 6 % | 5 %, 5 %, 6 % |
+| Packaged foods above 500 kcal per 100 g | 2 % | 2 % |
+| Petroleum fuels | 50 % | 0 % to 38 % (@tbl-isc-combustibles) |
+| Precious stones and jewellery | 6 % | 5 % |
+| Washing machines, data-processing and electrical equipment | 1 % | 1 % |
+| Mobile phones | 1 % | 1 % |
+| Firearms | 6 % | 5 % |
+| Perfumes and cosmetics | 6 % | 5 % |
+| Aircraft and boats above US$ 30,000 | 0 % | — |
+
+: ISC rates: legal maxima and rates set by decree, 1 January 2020 {#tbl-isc-tasas .striped}
+
+Source: [@ley6380_2019_isc, arts. 115-119; @decreto3109_2019, Anexo, arts. 8-12].
+
+Note: rates apply to the base defined in article 112 of the law. A dash means that the decree sets no rate for the item.
+
+The decree also repeals the decrees that set the rates under the old law [@decreto3109_2019, art. 2]. It fixes the base rules for cigarettes and fuels [@decreto3109_2019, Anexo, arts. 14, 15, 19].
+
+## The ISC on 1 January 2026 {#sec-isc-etat-du-droit}
+
+On 1 January 2026, the ISC is the tax of Ley 6380/2019, Book I, Title II, regulated by Decreto 3109/2019 and its amending decrees. The last text read that changes the rates is Decreto 8878 of [22 February 2023](#r-isc-2023-tabaco), which set the tobacco rate at 22 % [@decreto8878_2023, art. 1]. No later decree changing the rates is identified here. The law in force on that date is therefore the law of the last text read. The rates are those of the 2020 decree (@tbl-isc-tasas), except for tobacco, at 22 %. The temporary cuts of 2020, 2021 and 2023 have all lapsed: each decree set its own end date and the return to the rates of Decreto 3109/2019 (@sec-isc-bebidas, @sec-isc-otros-bienes).
+
+<!-- RECHERCHE isc-decretos-2023-2025 : décrets modifiant les taux de l'ISC après le Decreto 8878/2023 (liste de la DNIT) ; voir docs/notes/backlog-isc.md -->
+
+One law has been identified after 2023. Ley 7508/2025, on electronic nicotine delivery systems, was promulgated and published on [28 July 2025](#r-isc-2025), in the *Gaceta Oficial* N° 168 [@ley7508_2025]. Its article 21 rewrites item 6 of article 115 of Ley 6380. That item covers essences and tobacco products to be heated, vaporised or inhaled. It now also covers electronic nicotine delivery systems (SEAN), nicotine-free systems (SSSN), other heated-tobacco devices, their accessories and e-liquids. For this item, the law sets a minimum rate of 22 % and a maximum of 24 % [@ley7508_2025, art. 21]. The other tobacco items keep the range of 18 % to 24 %. The rate of 22 % in force since 2023 already equals the new minimum. The law has no specific entry-into-force clause; it gives the executive branch 90 days to regulate it [@ley7508_2025, art. 23]. No implementing decree is identified here.
+
+{{< include _gen/isc-etat-du-droit-etat-du-droit.md >}}
+
+Note: the table above lists every text that has shaped the tax since 2020, including the temporary cuts of 2020, 2021 and 2023, which no longer apply on 1 January 2026.
+
+| Group of goods | Rate on 1 January 2026 | Text |
+|---|---:|---|
+| Tobacco (six items) | 22 % | Decreto 8878/2023, art. 1 |
+| Beer and cider without alcohol | 8 % | Decreto 3109/2019, Anexo, art. 9 |
+| Drinks with up to 10 % alcohol | 9 % | Decreto 3109/2019, Anexo, art. 9 |
+| Wines; spirits | 11 % | Decreto 3109/2019, Anexo, art. 9 |
+| Drinks with sugar (three items) | 5 %, 5 %, 6 % | Decreto 3109/2019, Anexo, art. 9 |
+| Packaged foods above 500 kcal per 100 g | 2 % | Decreto 3109/2019, Anexo, art. 10 |
+| Petroleum fuels | 0 % to 38 % | Decreto 3109/2019, Anexo, art. 11 |
+| Data-processing and electrical equipment; mobile phones | 1 % | Decreto 3109/2019, Anexo, art. 12 |
+| Precious stones and jewellery; firearms; perfumes and cosmetics | 5 % | Decreto 3109/2019, Anexo, art. 12 |
+
+: ISC rates in force on 1 January 2026, according to the last texts read {#tbl-isc-tasas-2026 .striped}
+
+Source: [@decreto3109_2019, Anexo, arts. 9-12; @decreto8878_2023, art. 1].
+
+Note: the decrees listed by the tax administration whose content is not established here (@sec-isc-combustibles) may have changed some of these rates, in particular for fuels.
+
+## Tobacco {#sec-isc-tabaco}
+
+For tobacco, the law sets both a minimum and a maximum rate: 18 % and 24 % [@ley6380_2019_isc, art. 115]. In 2020, the decree set all six items at the minimum of 18 % [@decreto3109_2019, Anexo, art. 8].
+
+The rate has been raised twice. Decreto 6619 of [4 February 2022](#r-isc-2022-tabaco) raised it from 18 % to 20 % on all six items [@decreto6619_2022, art. 1]. It takes effect the day after its publication in the *Gaceta Oficial*; that publication date is not located [@decreto6619_2022, art. 2]. Decreto 8878 of [22 February 2023](#r-isc-2023-tabaco) raised it again, from 20 % to 22 % [@decreto8878_2023, art. 1]. Before this second increase, the central bank issued the technical report required by article 141 of the law (Nota BC/G 22 of [10 February 2023]{.insecable}) [@decreto8878_2023, p. 2].
+
+**Between 2023 and 2026**, no decree changing the tobacco rate is identified here. In [2025](#r-isc-2025), Ley 7508 raised the legal minimum of item 6 (products to be heated or vaporised, electronic devices and e-liquids) to 22 % [@ley7508_2025, art. 21]. The effective rate of 22 % already equals this minimum (@sec-isc-etat-du-droit).
+
+| Date of the decree | Text | Rate on the six items |
+|---|---|---:|
+| [19 December 2019]{.insecable} | Decreto 3109/2019, Anexo, art. 8 | 18 % |
+| [4 February 2022]{.insecable} | Decreto 6619/2022, art. 1 | 20 % |
+| [22 February 2023]{.insecable} | Decreto 8878/2023, art. 1 | 22 % |
+
+: ISC rate on tobacco set by decree, 2020-2023 {#tbl-isc-tabaco .striped .tableau-prose}
+
+Source: [@decreto3109_2019, Anexo, art. 8; @decreto6619_2022, art. 1; @decreto8878_2023, art. 1].
+
+Note: the legal range is 18 % to 24 % (Ley 6380/2019, art. 115). Rates apply from the date shown, except for Decreto 6619/2022, which applies from the day after its publication, not located.
+
+{{< include _gen/isc-tabaco-registre.md >}}
+
+## Beverages {#sec-isc-bebidas}
+
+The law sets seven items for beverages: four for alcoholic drinks and three for drinks with sugar [@ley6380_2019_isc, art. 116]. The 2020 decree sets the alcoholic items one point below the maximum (8 %, 9 %, 11 % and 11 %) and the sugar items at the maximum (5 %, 5 % and 6 %) [@decreto3109_2019, Anexo, art. 9].
+
+Rates on alcoholic drinks were cut for limited periods. In [June 2020](#r-isc-2020-covid), for the COVID-19 emergency, Decreto 3735 cut the rate on wines and spirits from 11 % to 7 % until 31 December 2020. It used the power of article 120 of the law. The rates of the 2020 decree applied again from 1 January 2021 [@decreto3735_2020, arts. 1-2].
+
+A second cut followed in 2021. Decreto 4771/2021 applied a cut until 31 March 2021; its rates are not established here. Decreto 5089 of [7 April 2021](#r-isc-2021) extended a cut for 1 April to 30 June 2021: 7 % on beer and cider without alcohol and 8 % on the three other alcoholic items [@decreto5089_2021, arts. 1-2]. The rates of article 9 of the 2020 decree applied again from 1 July 2021 [@decreto5089_2021, art. 3]. Decretos 5585/2021 and 6145/2021 (temporary rates and their extension) are listed by the tax administration; their content is not established here.
+
+<!-- RECHERCHE isc-bebidas-2021 : Decretos 4771/2021, 5585/2021 et 6145/2021 (taux temporaires sur les boissons) ; voir docs/notes/backlog-isc.md -->
+
+| Period | Beer and cider without alcohol | Up to 10 % alcohol | Wines | Spirits |
+|---|---:|---:|---:|---:|
+| From 1 January 2020 | 8 % | 9 % | 11 % | 11 % |
+| [19 June 2020]{.insecable} to [31 December 2020]{.insecable} | 8 % | 9 % | 7 % | 7 % |
+| From 1 January 2021 | 8 % | 9 % | 11 % | 11 % |
+| 1 April to [30 June 2021]{.insecable} | 7 % | 8 % | 8 % | 8 % |
+| From 1 July 2021 | 8 % | 9 % | 11 % | 11 % |
+
+: ISC rates on alcoholic beverages, 2020-2021 {#tbl-isc-bebidas .striped .tableau-prose}
+
+Source: [@decreto3109_2019, Anexo, art. 9; @decreto3735_2020, arts. 1-2; @decreto5089_2021, arts. 1-3].
+
+Note: the cut of Decreto 4771/2021, in force until 31 March 2021, is not shown; its rates are not established here.
+
+{{< include _gen/isc-bebidas-registre.md >}}
+
+## Petroleum fuels {#sec-isc-combustibles}
+
+The law sets a single maximum rate of 50 % on petroleum fuels [@ley6380_2019_isc, art. 118]. The base is the average retail price [@ley6380_2019_isc, art. 112]. The decree defines it as the weighted average retail price in Asunción and the Central department [@decreto3109_2019, Anexo, art. 14]. For imported gas oil, it applies that price to 25 % of the volume and a fixed amount of G. 3,777.78 per litre to the other 75 % [@decreto3109_2019, Anexo, art. 15].
+
+| Fuel | Rate |
+|---|---:|
+| Gasoline up to 88 octane | 24 % |
+| Gasoline of 88 to 96.9 octane | 34 % |
+| Gasoline of 97 octane or more | 38 % |
+| Aviation gasoline | 20 % |
+| Virgin naphtha | 20 % |
+| Kerosene | 10 % |
+| Jet fuel | 0 % |
+| Gas oil | 18 % |
+| Fuel oil | 10 % |
+| Liquefied gas | 10 % |
+| Propellant gas | 1 % |
+| Other vehicle fuels | 38 % |
+
+: ISC rates on petroleum fuels set by decree, 1 January 2020 {#tbl-isc-combustibles .striped}
+
+Source: [@decreto3109_2019, Anexo, art. 11].
+
+Note: the legal maximum is 50 % (Ley 6380/2019, art. 118).
+
+The payment rules for fuels were postponed before they took effect. Decreto 3183 of [30 December 2019](#r-isc-2020-carburants) delays by 45 calendar days the entry into force of articles 15 to 17 of the annex, on the assessment and payment of the ISC on gas oil, virgin naphtha and other fuels [@decreto3183_2019, art. 1]. In the meantime, imported or sold gas oil pays an advance at customs, computed on G. 3,777.78 per litre. The final tax is assessed the month after the first sale, on the difference between the average pump price and that amount. Virgin naphtha is taxed on its customs value at the rate of article 11 of the annex [@decreto3183_2019, arts. 1-2]. The decree applies from 1 January 2020 [@decreto3183_2019, art. 3].
+
+Later decrees changed these rules again. Decretos 3349/2020, 3541/2020 and 3785/2020, and the temporary changes to the fuel base of 2022 and 2023, are listed by the tax administration; their content is not established here. The fuel base in force on 1 January 2026 is therefore not established.
+
+<!-- RECHERCHE isc-combustibles-base : Decretos 3349, 3541 et 3785/2020 et décrets de 2022-2023 sur la base imposable des carburants ; voir docs/notes/backlog-isc.md -->
+
+{{< include _gen/isc-combustibles-registre.md >}}
+
+## Other goods {#sec-isc-otros-bienes}
+
+Article 119 of the law covers goods that are not drinks, foods or fuels. Aircraft and boats worth more than US$ 30,000 are at 0 %. Three items are at 6 %: precious stones and jewellery; firearms; perfumes and cosmetics. Two items are at 1 %: washing machines with data-processing and electrical equipment; mobile phones [@ley6380_2019_isc, art. 119]. The 2020 decree lowers the three items at 6 % to 5 %, and keeps the two items at 1 % [@decreto3109_2019, Anexo, art. 12].
+
+The rate on data-processing and electrical equipment and on mobile phones was cut twice from 1 % to 0.5 %. The first cut, by Decreto 3735, ran from [19 June 2020](#r-isc-2020-covid) to 31 December 2020, for the COVID-19 emergency [@decreto3735_2020, arts. 1-2]. The second, by Decreto 8782 of [31 January 2023](#r-isc-2023-otros), ran until 28 February 2023. The rate of 1 % applied again from 1 March 2023 [@decreto8782_2023, arts. 1-2].
+
+{{< include _gen/isc-otros-bienes-registre.md >}}
+
+## Legal basis {.unnumbered}
+
+{{< include _gen/isc-base-legislative.md >}}

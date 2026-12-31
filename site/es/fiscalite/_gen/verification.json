@@ -3,6 +3,10 @@
   "banner": "**Estado de verificación**: primer borrador, comparado automáticamente con los textos (11/11) · 1 cifra concordante con una fuente oficial (MEF). [Cómo se verifica esta guía](../verification.html)",
   "level": 3
  },
+ "_isc.qmd": {
+  "banner": "**Estado de verificación**: primer borrador, comparado automáticamente con los textos (11/11) · 1 cifra concordante con una fuente oficial (MEF). [Cómo se verifica esta guía](../verification.html)",
+  "level": 3
+ },
  "_iva.qmd": {
   "banner": "**Estado de verificación**: primer borrador, comparado automáticamente con los textos (13/13) · 1 cifra concordante con una fuente oficial (MEF) · 1 laguna señalada. [Cómo se verifica esta guía](../verification.html)",
   "level": 3

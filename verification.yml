@@ -26,6 +26,17 @@ chapters:
         sha256: 7e5cd04bd48c9cfdef3a50107f3d66fcdb0f986e24a904b7987da9baba477b4a
         date: 2026-12-31
         measure: iva
+  fiscalite/_isc.qmd:
+    source_checks:
+      - id: isc-tabaco-18
+        claim: "taux de l'ISC sur le tabac de 18 % (minimum légal, Decreto 3109/2019, Anexo, art. 8)"
+        value: "a mediados del año 2018 la tasa del ISC Tabaco nuevamente se incrementó del 16% al 18%"
+        source: "MEF, Informe de las Finanzas Públicas (PGN 2020), ISC, p. 122 du PDF (p. 114 imprimée)"
+        issuer: "MEF"
+        copy: "${POLICY_GUIDES_SOURCES}/paraguay/corpus/mef/ifp-pgn2020.pdf"
+        sha256: 4c285fea0dca13eb40981defd19426cd5de68cf33543f23a731a5aeefbbf1bce
+        date: 2026-12-31
+        measure: isc
   prestations_sociales/_pension_universal.qmd:
     source_checks:
       - id: pu-piso-25-smml

@@ -4,8 +4,8 @@
   "level": 2
  },
  "_pension_universal.qmd": {
-  "banner": "**Estado de verificación**: primer borrador, 1 cifra concordante con una fuente oficial (MEF). [Cómo se verifica esta guía](../verification.html)",
-  "level": 1
+  "banner": "**Estado de verificación**: primer borrador, comparado automáticamente con los textos (7/7) · 1 cifra concordante con una fuente oficial (MEF). [Cómo se verifica esta guía](../verification.html)",
+  "level": 3
  },
  "_preparation": {
   "label": "En preparación",

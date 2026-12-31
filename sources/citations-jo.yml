@@ -1280,3 +1280,196 @@ citations:
     bureau à 50 % en cas d'usage mixte) ; art. 2 (lien avec les revenus du contribuable) ; art. 3 : vigueur le lendemain de
     la publication par le Pouvoir exécutif dans la Gaceta Oficial. La date de la Gaceta (n° 217, 08-11-2022, citée par le
     dispositif) n'est pas relue sur cette copie.
+    Gaceta Oficial n° 91, Asunción 12-05-2022 : le sommaire p. 1 liste « Decreto Nº 7.047 » (Ministerio de Hacienda)
+    ; le corps du décret n'a été retrouvé ni dans les pp. 2-61 relues par OCR (p. 36-40 : Plan Nacional de Empleo
+    ; p. 61 : décret du Ministerio del Interior), ni dans la couche texte (Avisos y Anuncios dès la p. 2) : le PDF
+    conservé semble ne pas contenir le décret. À re-télécharger (doc. 74388 / 74390 de la Gaceta).
+- texte_cite: Ley N° 125/1991 (ISC, Libro III Título 2)
+  cle: ley125_1991_isc
+  url: >-
+    https://www.bacn.gov.py/leyes-paraguayas/2345/ley-n-125-establece-el-nuevo-regimen-tributario
+  fichiers:
+  - dispositifs/isc.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-125-1991-bacn.html
+  sha256: 7ad4b3ec676924b2ea78bdc5c2313e611c6baf39879ec2d894cc885e3cde45b9
+  statut: verifie
+  page_constatee: arts. 99-110, 253-254
+  verifie_le: '2026-12-31'
+  note: >-
+    Fiche BACN (même copie que l'entrée « Ley N° 125 ») relue le 31-12 pour l'ISC : Libro III « Impuestos al consumo »,
+    Título 2 « Impuesto Selectivo al Consumo », art. 99 (création et hecho generador), arts. 100-110 (base imponible art.
+    105 ; art. 106 : tabla de tasas, rendue « VER EN PDF » dans le HTML, donc non lue), art. 253 (vigueur au 11-01-1992),
+    art. 254 n° 6 (abroge le Decreto-Ley N° 5/1952).
+- texte_cite: Ley N° 2421/2004 (art. 7, ISC)
+  cle: ley2421_2004_isc
+  url: >-
+    https://www.bacn.gov.py/leyes-paraguayas/2275/ley-n-2421-reordenamiento-administrativo-y-de-adecuacion-fiscal
+  fichiers:
+  - dispositifs/isc.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-2421-2004-bacn.html
+  sha256: 56f7ce2668f4fa46779338cc938a2f7d46eb308b5bebf7db72d984c30f16bcdd
+  statut: verifie
+  page_constatee: art. 7
+  verifie_le: '2026-12-31'
+  note: >-
+    Fiche BACN (même copie que l'entrée ley2421_2004) relue le 31-12 pour l'ISC : art. 7 « Modifícanse los Artículos 106 y
+    108, Libro III, Título 2, Impuesto Selectivo al Consumo, de la Ley Nº 125/91 » ; le nouveau texte de l'art. 108
+    (anticipo sur matière première, remboursement à l'exportation) est lu ; la tabla de tributación de l'art. 106 est
+    absente du HTML.
+- texte_cite: Ley N° 6380/2019 (Libro I, Título II, ISC)
+  cle: ley6380_2019_isc
+  url: >-
+    https://www.gacetaoficial.gov.py/index/getDocumento/60727
+  fichiers:
+  - dispositifs/isc.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/official-gazettes/2019/60727.pdf
+  sha256: f3884da27e22b7aaa4bef0a12cd2018d1854ec4264a8143eab55945547cdcd68
+  statut: verifie
+  page_constatee: 55-62 ; 64 ; 66 ; 68
+  verifie_le: '2026-12-31'
+  note: >-
+    Gaceta Oficial n° 186, Asunción 25-09-2019 (même copie que l'entrée « Ley N° 6380 »), relue le 31-12 pour l'ISC, scan
+    lu à l'image : « TÍTULO II Impuesto Selectivo al Consumo (ISC) », art. 107-110 p. 55, arts. 111-114 p. 56, art. 115
+    (tabac, taux minimum 18 et maximum 24) et début de l'art. 116 p. 57, fin de l'art. 116 (taux maximums des boissons),
+    art. 117 et début de l'art. 118 p. 58, tables des arts. 118 (50) et 119 et art. 120 p. 59, arts. 121-124 p. 60, arts.
+    125-130 pp. 61-62 ; art. 141 (limite de hausse des taux, un an) p. 64 ; art. 153 (abroge les Libros I, III et IV de la
+    Ley 125/1991) p. 66 ; art. 154 (vigueur fixée par le Pouvoir exécutif) p. 68.
+- texte_cite: Decreto N° 3109/2019
+  cle: decreto3109_2019
+  url: >-
+    http://web.archive.org/web/20260309084931id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+3109-19.pdf/b2360318-5991-335c-4b6e-812328d0de37?t=1681424015544.pdf
+  fichiers:
+  - dispositifs/isc.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/dnit/isc/decreto-3109-2019-dnit-wayback20260309-tronque.pdf
+  sha256: 7ddfd15639d10b2c25708de2d19c2fa48973fa0ddf3f0a9be002be5080f2d9c3
+  statut: verifie
+  page_constatee: 1 ; 5-11
+  verifie_le: '2026-12-31'
+  note: >-
+    Copie du site de la DNIT (dnit.gov.py, document « Decreto N° 3109-19 », capture Wayback du 09-03-2026 ; 13 p. de scan,
+    fichier tronqué à 5 Mo : les pp. 2, 12 et 13 sont vides, dont l'art. 5 de vigueur). Une copie réparée lisible par
+    mutool est conservée à côté (…-repare-mutool.pdf, sha256
+    edb03f58e130238924d83e84c7ed1947b44bb775d7329e8df07b7373422e24d9). Lu à l'image : « Decreto N° 3109 — Por el cual se
+    reglamenta el Impuesto Selectivo al Consumo (ISC) establecido en la Ley N° 6380/2019 », Asunción 19 de diciembre de
+    2019, arts. 1-2 p. 1 ; Anexo : art. 8 (tabac 18 %) pp. 6-7, art. 9 (boissons) p. 7, arts. 10-11 p. 8, art. 12 p. 9,
+    arts. 14-15 pp. 9-10, art. 19 p. 11. Numérotation des pages = pages du PDF conservé.
+- texte_cite: Decreto N° 3183/2019
+  cle: decreto3183_2019
+  url: >-
+    https://www.gacetaoficial.gov.py/index/getDocumento/61716
+  fichiers:
+  - dispositifs/isc.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/official-gazettes/2019/61716.pdf
+  sha256: fbebaccc484a7a6154639c903aa26ec0d49aca09438bf099f4c581c101275b5d
+  statut: verifie
+  page_constatee: 376-378
+  verifie_le: '2026-12-31'
+  note: >-
+    Gaceta Oficial n° 253, Asunción 30-12-2019 (même copie que l'entrée « Decreto 3184 »), scan lu à l'image : « Decreto
+    N° 3183 — Por el cual se posterga la entrada en vigencia de los artículos 15, 16 y 17 del Anexo del Decreto N°
+    3109/2019 », Asunción 30 de diciembre de 2019 (p. 376) ; arts. 1-2 p. 377 (report de 45 jours ; paiement partiel sur
+    G. 3.777,78 par litre de gasoil) ; art. 3 (vigueur au 1-1-2020), arts. 4-5 p. 378. Le Decreto 3109/2019 lui-même n'est
+    pas dans ce fascicule.
+- texte_cite: Decreto N° 3735/2020
+  cle: decreto3735_2020
+  url: >-
+    http://web.archive.org/web/20260310034927id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+3735-2020.pdf/b51e6254-feea-9977-1dd6-d44a4752a708?t=1681421539436.pdf
+  fichiers:
+  - dispositifs/isc.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/dnit/isc/decreto-3735-2020-dnit-wayback20260310.pdf
+  sha256: 69440b27c16db18a60e4c9e8e0e549d37726d10ed47d1b7b84efe96a6cecf59f
+  statut: verifie
+  page_constatee: 1-3
+  verifie_le: '2026-12-31'
+  note: >-
+    Copie du site de la DNIT (capture Wayback du 10-03-2026 ; 3 p. de scan lues par OCR spa et à l'image) : « Decreto N°
+    3735 — Por el cual se modifican temporalmente las tasas del Impuesto Selectivo al Consumo », Asunción 19 de junio de
+    2020 (p. 1) ; art. 1 (vins et spiritueux 7 %, matériel informatique/électrique et téléphones 0,5 %, jusqu'au
+    31-12-2020) p. 2 ; art. 2 (retour aux taux des arts. 9 et 12 au 1-1-2021) p. 3.
+- texte_cite: Decreto N° 5089/2021
+  cle: decreto5089_2021
+  url: >-
+    http://web.archive.org/web/20260305074717id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+5089-2021.pdf/61d7f6e2-dba4-df39-84de-973ac45851bd?t=1681414434158.pdf
+  fichiers:
+  - dispositifs/isc.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/dnit/isc/decreto-5089-2021-dnit-wayback20260305.pdf
+  sha256: 3bd849641d955f94310883f2d46a6b3208cb05f8508b1dbf127eec3b4f797aff
+  statut: verifie
+  page_constatee: 1-3
+  verifie_le: '2026-12-31'
+  note: >-
+    Copie du site de la DNIT (capture Wayback du 05-03-2026 ; 6 p. = deux exemplaires de 3 p., couche texte) : « Decreto
+    N° 5089 — Por el cual se modifican temporalmente las tasas del ISC… », Asunción 7 de abril de 2021 ; art. 1 (boissons
+    7 % et 8 % du 1-4 au 30-06-2021, tableau a-d), art. 2 (application dès le 1-4-2021), art. 3 (retour aux taux de l'art.
+    9 du Decreto 3109/2019 dès le 1-7-2021) ; les visas citent le Decreto 4771/2021 (réduction temporaire jusqu'au
+    31-03-2021).
+- texte_cite: Decreto N° 6619/2022
+  cle: decreto6619_2022
+  url: >-
+    http://web.archive.org/web/20260310032033id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+6619-2022.pdf/a3d058fe-07ae-3d0e-9c55-2bf1cd1467b9?t=1681411213379.pdf
+  fichiers:
+  - dispositifs/isc.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/dnit/isc/decreto-6619-2022-dnit-wayback20260310.pdf
+  sha256: 308785f4da75702a2efff88a71e32674b79f29f700605ed1445479603b060180
+  statut: verifie
+  page_constatee: 1 ; 5-6
+  verifie_le: '2026-12-31'
+  note: >-
+    Copie du site de la DNIT (capture Wayback du 10-03-2026 ; 6 p., couche texte) : « Decreto N° 6619 — Por el cual se
+    modifica el artículo 8° del Anexo al Decreto N.° 3109/2019 », Asunción 4 de febrero de 2022 (p. 1, date manuscrite lue
+    à l'image) ; art. 1 (tabac 20 % sur les six numéros) p. 5, art. 2 (vigueur le lendemain de la publication à la Gaceta)
+    p. 6.
+- texte_cite: Decreto N° 8782/2023
+  cle: decreto8782_2023
+  url: >-
+    http://web.archive.org/web/20260310035613id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+8782-2023.pdf/580e3c76-fb13-bab7-8d17-35c5b8765f73?t=1681410540106.pdf
+  fichiers:
+  - dispositifs/isc.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/dnit/isc/decreto-8782-2023-dnit-wayback20260310.pdf
+  sha256: b7b9c651bc01ef4fa15f2e58f6a6d7dbd1c0a8acb1068ebeac98747e212ad2aa
+  statut: verifie
+  page_constatee: 1-3
+  verifie_le: '2026-12-31'
+  note: >-
+    Copie du site de la DNIT (capture Wayback du 10-03-2026 ; 3 p. de scan lues par OCR spa) : « Decreto N° 8782 — Por el
+    cual se modifica temporalmente las tasas del ISC para determinados productos contemplados en el artículo 12 del Anexo
+    al Decreto N.° 3109/2019 », Asunción 31 de enero de 2023 ; art. 1 (0,5 % jusqu'au 28-02-2023, matériel
+    informatique/électrique et téléphones) p. 2-3 ; art. 2 (retour aux taux de l'art. 12 au 1-3-2023) p. 3. Numéro du
+    décret lu sur la liste du portail DNIT, l'OCR de l'en-tête étant bruité.
+- texte_cite: Decreto N° 8878/2023
+  cle: decreto8878_2023
+  url: >-
+    http://web.archive.org/web/20260305073724id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+8878-2023.pdf/f1ee2231-e5c0-4d03-7a7d-31b7588cbcbc?t=1681410586926.pdf
+  fichiers:
+  - dispositifs/isc.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/dnit/isc/decreto-8878-2023-dnit-wayback20260305.pdf
+  sha256: 4f22916b74ca1497f1abbdbddd48c2fd37d002cf8ce9a15575429790312514d2
+  statut: verifie
+  page_constatee: 1-2 ; 6-7
+  verifie_le: '2026-12-31'
+  note: >-
+    Copie du site de la DNIT (capture Wayback du 05-03-2026 ; 7 p., couche texte) : « Decreto N° 8878 — Por el cual se
+    modifica el artículo 8° del Anexo al Decreto N.° 3109/2019 », Asunción 22 de febrero de 2023 (p. 1, date manuscrite
+    lue à l'image) ; p. 2 : « el artículo 141 de la Ley N.° 6380/2019, vigente a partir del 1 de enero de 2020 », art. 115
+    (18-24 %), tabac à 20 % par le Decreto 6619/2022 ; art. 1 (tabac 22 % sur les six numéros) pp. 6-7 ; pas d'article de
+    vigueur.
+- texte_cite: Ley N° 7508/2025
+  cle: ley7508_2025
+  url: >-
+    http://web.archive.org/web/20260304211246id_/https://www.bacn.gov.py/leyes-paraguayas/12907/ley-n-75082025-que-establece-medidas-sanitarias-de-proteccion-a-la-salud-de-las-personas-en-relacion-a-los-dispositivos-accesorios-e-insumos-de-los-sistemas-electronicos-de-administracion-de-nicotina-sean-y-sistemas-similares-sin-nicotina-sssn-u-otros-dispositivos-nuevos-y-emergentes-con-o-sin-nicotina-y-sustancias-utilizadas-para-el-vapeo
+  fichiers:
+  - dispositifs/isc.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-7508-2025-bacn-wayback20260304.html
+  sha256: a13308e5fd5313b0ac1856f37bb3343f4fec23f6e1e6675fb4bafa250ac6b84d
+  statut: verifie
+  page_constatee: art. 21 ; art. 23 ; fiche (dates)
+  verifie_le: '2026-12-31'
+  note: >-
+    Fiche BACN 12907 (site officiel, injoignable en direct le 31-12 : HTTP 522) lue dans sa capture Wayback du 04-03-2026
+    (HTML, texte intégral) : « Fecha de Promulgación: 28-07-2025 Fecha de Publicación: 28-07-2025 » ; Capítulo X
+    « Gravamen », art. 21 « Del Impuesto Selectivo al Consumo (ISC). Modifíquese el artículo 115, numeral 6 de la Ley N°
+    6.380/2019 » : tableau de l'art. 115, numéros 1-5 à 18 % minimum et 24 % maximum, numéro 6 (esencias… SEAN, SSSN,
+    dispositifs de tabac chauffé, accessoires, liquides) à 22 % minimum et 24 % maximum ; art. 23 (règlement sous 90
+    jours). Concorde avec l'extrait de la Gaceta Oficial n° 168 du 28-07-2025, p. 16, hébergé par tobaccocontrollaws.org
+    (${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/ley-7508-2025-gaceta-168-extrait-tobaccocontrollaws.pdf, sha256
+    072fea76885a3d3d8016695a0416456e1f3af1a9e050daec56b1e6a1e3e59dad), première lecture.

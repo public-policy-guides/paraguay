@@ -4,7 +4,8 @@ This volume covers the two taxes that the 2019 reform — Ley N° 6380/2019 on t
 simplification of the national tax system, in force on 1 January 2020 [@ley6380_2019] — places at
 the centre of the taxation of Paraguayan households: the personal income tax
 ([*Impuesto a la Renta Personal*, IRP](#g-irp)) and the value added tax
-([*Impuesto al Valor Agregado*, IVA](#g-iva)).
+([*Impuesto al Valor Agregado*, IVA](#g-iva)). It also covers the excise tax on a list of goods, the
+*Impuesto Selectivo al Consumo* (ISC), re-enacted by the same law [@ley6380_2019_isc, arts. 107-130].
 
 {{< include _gen/overview-policies.md >}}
 
@@ -20,9 +21,10 @@ services only applies once a person's gross annual income from that source excee
 
 - @sec-irp — The personal income tax from its creation in 2004 and its first application under the regime of 2012 to the 2020 reform, which gave it its present form: a tax on personal-service income above a threshold of G 80,000,000 of gross income, at marginal rates of 8 %, 9 % and 10 %. The chapter states the law on 1 January 2026, describes the separate category of capital income and gains, and closes on a revenue of PYG 555 billion in 2025.
 - @sec-iva — The value added tax from its creation by the 1991 tax reform, with the monthly calculation common to all rates and the reforms of 2004 and 2020, which kept the two rates of 10 % and 5 %. The chapter then follows the reduced rate, exemptions and the exporters' credit, the credit rules of independent professionals and digital services supplied from abroad, and closes on a yield of about half of the taxes collected.
+- @sec-isc — The selective consumption tax (excise) from its creation by the 1991 tax reform to its re-enactment in 2020, with maximum rates set by law and effective rates set by decree. The chapter states the rates on 1 January 2026 and follows the changes made by decree for tobacco (18 % in 2020, 22 % since 2023), beverages, fuels and other goods.
 
 {{< include _gen/overview-families.md >}}
 
 {{< include _gen/overview-adjacent.md >}}
 
-<!-- TODO (architecte) : l'ancienne présentation annonçait des chapitres à venir (impuesto a la renta empresarial IRE, impuesto a los dividendos y a las utilidades IDU, impuestos selectivos al consumo ISC, impuestos locaux) ; retiré du texte rendu (on annonce ce que l'on présente) — à inscrire au plan du volume quand ils existent -->
+<!-- TODO (architecte) : l'ancienne présentation annonçait des chapitres à venir (impuesto a la renta empresarial IRE, impuesto a los dividendos y a las utilidades IDU, impuestos locaux ; ISC : chapitre ouvert le 31-12-2026) ; retiré du texte rendu (on annonce ce que l'on présente) — à inscrire au plan du volume quand ils existent -->

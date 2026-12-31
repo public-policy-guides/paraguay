@@ -1,0 +1,454 @@
+# Dispositif « ISC — Impuesto Selectivo al Consumo (accises) » (Paraguay) — étapes datées et textes.
+# Chapitre fiscalite/_isc.qmd (décision de l'auteur Q440 a), plan docs/notes/fiscalite-isc-plan.yml.
+# Régimes : general (loi) ; tabaco ; bebidas ; combustibles ; otros_bienes.
+# statut : verifie (copie officielle conservée et lue) | annonce (texte lu sur une copie non officielle) | a_reconstituer.
+# Taux : par grand groupe de produits ; la loi fixe des taux maximums (minimum et maximum pour le tabac),
+# le décret réglementaire fixe les taux effectifs et ses modifications les changent par décret (art. 120 et 141 de la loi).
+# Limites connues (voir docs/notes/backlog-isc.md si créé, sinon le compte rendu de la session) : tableaux de taux de 1992 et 2004 non lus ;
+# décrets 3349, 3541, 3785/2020, 4771, 5585, 6145/2021, 6620/2022 et suivants (base imposable des carburants) non lus.
+
+langue_origine: en  # champs saisis en anglais (socle gen-es) ; es par traductions
+id: isc
+titre: Impuesto Selectivo al Consumo (ISC)
+etapes:
+  - periode: "1992"
+    id: isc-1992
+    nature: >
+      Creation of the selective consumption tax ("Créase un impuesto que se denominará Impuesto
+      Selectivo al Consumo", art. 99 of Ley 125/1991, Libro III, Título 2, arts. 99-110). Chargeable
+      event: import of the goods listed in the rate table (art. 106) and first sale, for any
+      consideration, of domestically produced goods; taxpayers are manufacturers and importers (art.
+      101); tax base: the ex-factory selling price excluding the tax itself and VAT, and for
+      imports the customs value plus customs duties (art. 105); for petroleum fuels, the retail price
+      set by the executive (art. 105); monthly assessment, weekly for fuels (art. 108). Exports are
+      not taxed (art. 104). In force on 11 January 1992 (art. 253). The rate table of art. 106 is
+      referred to as "VER EN PDF" in the text kept: the 1992 rates are not established here.
+    date_effet: "1992-01-11"
+    portee: rupture
+    statut: verifie
+    regime: general
+    ce_que_cherche: "Que establece el nuevo régimen tributario"
+    avant: "internal consumption taxes under Decreto-Ley N° 5/1952 and other decree-laws repealed by art. 254 (their rates not read)"
+    apres: "a selective consumption tax on listed goods, Ley 125/1991, Libro III, Título 2, arts. 99-110, rates in a table (art. 106) not read"
+    traductions:
+      es:
+        periode: "1992"
+        nature: >
+          Creación del impuesto selectivo al consumo («Créase un impuesto que se denominará
+          Impuesto Selectivo al Consumo», art. 99 de la Ley 125/1991, Libro III, Título 2, arts.
+          99-110). Hecho generador: la importación de los bienes de la tabla de tasas (art. 106) y
+          la primera enajenación a cualquier título de los de producción nacional; contribuyentes:
+          fabricantes e importadores (art. 101); base imponible: el precio de venta en fábrica
+          excluidos el propio impuesto y el IVA, y en las importaciones el valor aduanero más los
+          tributos aduaneros (art. 105); para los combustibles derivados del petróleo, el precio de
+          venta al público fijado por el Poder Ejecutivo (art. 105); liquidación mensual, semanal
+          para los combustibles (art. 108). Las exportaciones no están gravadas (art. 104). En
+          vigencia el 11 de enero de 1992 (art. 253). La tabla de tasas del art. 106 figura como
+          «VER EN PDF» en el texto conservado: las tasas de 1992 no están establecidas aquí.
+        avant: "impuestos internos al consumo del Decreto-Ley N° 5/1952 y otros decretos-leyes derogados por el art. 254 (tasas no leídas)"
+        apres: "impuesto selectivo al consumo sobre bienes listados, Ley 125/1991, Libro III, Título 2, arts. 99-110, tasas en una tabla (art. 106) no leída"
+    textes:
+      - titre: Ley N° 125/1991 que establece el nuevo régimen tributario
+        article: Libro III, Título 2, arts. 99-110 (ISC) ; art. 253 (vigencia al 11-01-1992) ; art. 254 (derogaciones)
+        jo: Gaceta Oficial (publicación 07-01-1992, según la ficha BACN) ; promulgación 18-12-1991
+        cle: ley125_1991_isc
+        url: https://www.bacn.gov.py/leyes-paraguayas/2345/ley-n-125-establece-el-nuevo-regimen-tributario
+        lecture: ficha BACN (copia conservada) ; arts. 99-110, 253 y 254 leídos ; la tabla del art. 106 no figura en el texto HTML
+
+  - periode: "2004"
+    id: isc-2004
+    nature: >
+      Ley 2421/2004 (De reordenamiento administrativo y de adecuación fiscal), art. 7, rewrites arts.
+      106 (rate table, with the executive empowered to set differential rates within each item) and
+      108 (assessment and payment) of Ley 125/1991: tax paid at the previous stage on a taxed raw
+      material is credited as an advance of the tax due on the first sale of the final good, with
+      refund on export. The new table is not in the text kept (the BACN page omits it): the 2004 rates
+      are not established here. Rates were afterwards set by decree: Decreto 4344/2004, arts. 1-2 of
+      Decreto 5928/2016 and Decreto 159/2018, all repealed by art. 2 of Decreto 3109/2019 (their
+      contents not read).
+    date_effet: "2004-07-05"
+    portee: etape
+    statut: verifie
+    regime: general
+    traductions:
+      es:
+        periode: "2004"
+        nature: >
+          La Ley 2421/2004 (De reordenamiento administrativo y de adecuación fiscal), art. 7,
+          redacta de nuevo los arts. 106 (tabla de tasas, con facultad del Poder Ejecutivo de fijar
+          tasas diferenciales dentro de cada numeral) y 108 (liquidación y pago) de la Ley
+          125/1991: el impuesto abonado en la etapa anterior sobre una materia prima gravada se
+          considera anticipo del impuesto de la primera enajenación del bien final, con reembolso
+          en caso de exportación. La nueva tabla no figura en el texto conservado (la página de la
+          BACN la omite): las tasas de 2004 no están establecidas aquí. Después, las tasas se
+          fijaron por decreto: Decreto 4344/2004, arts. 1-2 del Decreto 5928/2016 y Decreto
+          159/2018, todos derogados por el art. 2 del Decreto 3109/2019 (contenido no leído).
+    textes:
+      - titre: Ley N° 2421/2004 De reordenamiento administrativo y de adecuación fiscal
+        article: art. 7 (nuevos arts. 106 y 108 de la Ley N° 125/1991)
+        cle: ley2421_2004_isc
+        url: https://www.bacn.gov.py/leyes-paraguayas/2275/ley-n-2421-reordenamiento-administrativo-y-de-adecuacion-fiscal
+        lecture: ficha BACN (copia conservada) ; art. 7 leído ; promulgación 05-07-2004, publicación 07-07-2004 ; tabla del art. 106 ausente del HTML
+      - titre: Decreto N° 3109/2019 por el cual se reglamenta el Impuesto Selectivo al Consumo (ISC)
+        article: art. 2 (deroga los Decretos 4344/2004, 5928/2016 arts. 1-2 y 159/2018)
+        cle: decreto3109_2019
+        url: http://web.archive.org/web/20260309084931id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+3109-19.pdf/b2360318-5991-335c-4b6e-812328d0de37?t=1681424015544.pdf
+        lecture: copia del sitio de la DNIT (captura Wayback) ; art. 2 leído en la p. 1
+
+  - periode: "2020 (ley)"
+    id: isc-2020-ley
+    nature: >
+      New ISC regime in Ley 6380/2019, Libro I, Título II, arts. 107-130 (the old Libro III of Ley
+      125/1991 is repealed by art. 153). Chargeable event: import of the goods of arts. 115-119 and
+      first sale of domestic production (art. 107); contributors: manufacturers and importers (art.
+      109); base: ex-factory price excluding the tax and VAT, customs value plus customs duties
+      for imports (the executive may add a presumed mark-up of up to 30 % on imported goods), and for
+      petroleum fuels the average retail price (art. 112). Rates are set as maxima in the annex tables
+      (art. 120 lets the executive set differential rates within each item): tobacco 18 % minimum and
+      24 % maximum (art. 115); beverages 9 % (beer and cider without alcohol), 10 % (up to 10 % alcohol),
+      12 % (wines, 10-30 % alcohol), 12 % (spirits above 30 %), 5 % (sugar up to 15 g per 200 cm3),
+      5 % (15.1-25 g), 6 % (above 25.1 g) (art. 116); packaged foods above 500 kcal per 100 g 2 %
+      (art. 117); petroleum fuels 50 % (art. 118); other goods (art. 119): aircraft and boats above US$ 30,000
+      0 %, precious stones and jewellery 6 %, washing machines, data-processing and electrical
+      equipment 1 %, mobile phones 1 %, firearms 6 %, perfumes and cosmetics 6 %. Exempt:
+      exports by the manufacturer, drinking and mineral water, milk-based and plant-based milk drinks,
+      registered medicines (art. 130). Art. 141: the executive may not raise rates for one year from
+      entry into force, then may change them gradually after a technical report of the central bank and
+      the Ministry of Finance. In force on 1 January 2020 (art. 154 leaves the date to the executive; the
+      date is read in the preamble of Decreto 8878/2023 and fits Decreto 3183/2019, art. 3).
+    date_effet: "2020-01-01"
+    portee: rupture
+    statut: verifie
+    regime: general
+    ce_que_cherche: "De modernización y simplificación del sistema tributario nacional"
+    avant: "ISC under Ley 125/1991, Libro III, Título 2, as rewritten by Ley 2421/2004, rates set by executive decree"
+    apres: "ISC under Ley 6380/2019, Libro I, Título II, arts. 107-130, with maximum rates in the law and effective rates set by decree"
+    traductions:
+      es:
+        periode: "2020 (ley)"
+        nature: >
+          Nuevo régimen del ISC en la Ley 6380/2019, Libro I, Título II, arts. 107-130 (el antiguo
+          Libro III de la Ley 125/1991 queda derogado por el art. 153). Hecho generador: la
+          importación de los bienes de los arts. 115-119 y la primera enajenación de los de producción
+          nacional (art. 107); contribuyentes: fabricantes e importadores (art. 109); base: el precio de
+          venta en fábrica excluidos el impuesto y el IVA, el valor aduanero más tributos aduaneros en las
+          importaciones (el Poder Ejecutivo puede añadir un incremento presunto de hasta 30 % a los bienes
+          importados) y, para los combustibles derivados del petróleo, el precio promedio de venta al público
+          (art. 112). Las tasas se fijan como máximos en las tablas (el art. 120 faculta al Poder
+          Ejecutivo a fijar tasas diferenciales dentro de cada numeral): tabaco, mínima 18 % y máxima 24 %
+          (art. 115); bebidas 9 % (cervezas y sidras sin alcohol), 10 % (hasta 10 % de alcohol), 12 %
+          (vinos, 10-30 % de alcohol), 12 % (destilados de más de 30 %), 5 % (azúcar hasta 15 g por 200 cm3),
+          5 % (15,1-25 g), 6 % (desde 25,1 g) (art. 116); productos envasados de más de 500 Kcal por 100 g
+          2 % (art. 117); combustibles derivados del petróleo 50 % (art. 118); otros bienes (art. 119):
+          aeronaves y embarcaciones de más de US$ 30.000 0 %, perlas, piedras preciosas y bisutería 6 %,
+          lavadoras, equipos de procesamiento de datos y material eléctrico 1 %, telefonía celular 1 %,
+          armas de fuego 6 %, perfumes y maquillaje 6 %. Exonerados: la exportación por el propio
+          fabricante, el agua potable y mineral, las bebidas lácteas y sustitutos vegetales de la leche,
+          los medicamentos registrados (art. 130). Art. 141: el Poder Ejecutivo no puede aumentar las
+          tasas durante un año desde la vigencia; luego puede modificarlas gradualmente previo informe
+          técnico del Banco Central y del Ministerio de Hacienda. En vigencia el 1 de enero de 2020 (el art.
+          154 deja la fecha al Poder Ejecutivo; la fecha se lee en los considerandos del Decreto 8878/2023
+          y concuerda con el art. 3 del Decreto 3183/2019).
+        avant: "ISC de la Ley 125/1991, Libro III, Título 2, modificado por la Ley 2421/2004, tasas fijadas por decreto"
+        apres: "ISC de la Ley 6380/2019, Libro I, Título II, arts. 107-130, con tasas máximas en la ley y tasas efectivas fijadas por decreto"
+    textes:
+      - titre: Ley N° 6380/2019 De modernización y simplificación del sistema tributario nacional
+        article: Libro I, Título II, arts. 107-130 (ISC) ; art. 141 ; arts. 153-154
+        jo: Gaceta Oficial N° 186 del 25-09-2019, pp. 55-62 (arts. 107-130), p. 64 (art. 141), p. 66 (art. 153), p. 68 (art. 154)
+        cle: ley6380_2019_isc
+        url: https://www.gacetaoficial.gov.py/index/getDocumento/60727
+        lecture: Gaceta (copia conservada, escaneo leído en imagen) ; tablas de los arts. 115-119 leídas en las pp. 57-59
+      - titre: Decreto N° 8878/2023 que modifica el artículo 8° del Anexo al Decreto N° 3109/2019
+        article: considerandos, p. 2 (art. 141 de la Ley 6380/2019, «vigente a partir del 1 de enero de 2020»)
+        cle: decreto8878_2023
+        url: http://web.archive.org/web/20260305073724id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+8878-2023.pdf/f1ee2231-e5c0-4d03-7a7d-31b7588cbcbc?t=1681410586926.pdf
+        lecture: copia del sitio de la DNIT (captura Wayback) ; p. 2 leída
+
+  - periode: "2020 (decree)"
+    id: isc-2020-decreto
+    nature: >
+      Implementing decree of the ISC (Decreto 3109 of 19 December 2019, Annex arts. 1-25), setting
+      the effective rates, which are below the legal maxima: tobacco 18 % on all six items (art. 8);
+      beverages 8 % (beer and cider without alcohol), 9 % (up to 10 % alcohol), 11 % (wines),
+      11 % (spirits), 5 %, 5 % and 6 % for sugary drinks (art. 9); packaged foods above 500 kcal 2 %
+      (art. 10); petroleum fuels (art. 11): gasoline up to 88 octane 24 %, 88-96.9 octane 34 %, 97 octane
+      or more 38 %, aviation gasoline 20 %, virgin naphtha 20 %, kerosene 10 %, jet fuel 0 %, gas oil 18 %,
+      fuel oil 10 %, liquefied gas 10 %, propellant gas 1 %, other vehicle fuels 38 %; other goods (art.
+      12): precious stones and jewellery 5 %, washing machines, data-processing and electrical equipment
+      1 %, mobile phones 1 %, firearms 5 %, perfumes and cosmetics 5 %. Base: ex-factory price excluding
+      the tax and VAT (art. 3); for domestic cigarettes the gross margin deduction may not exceed 17 %
+      and the minimum customs value of imported cigarettes is US$ 75 per master box (art. 19); fuels:
+      weighted average retail price in Asunción and the Central department (art. 14), and for imported
+      gas oil 25 % of the volume at that price and 75 % at G. 3,777.78 per litre (art. 15). The decree
+      repeals Decreto 4344/2004, arts. 1-2 of Decreto 5928/2016 and Decreto 159/2018 (art. 2). Entry into
+      force on 1 January 2020 (art. 5, on a page missing from the copy kept; same date in Decreto
+      3183/2019, art. 3, and in Ley 6380 as read in Decreto 8878/2023).
+    date_effet: "2020-01-01"
+    portee: rupture
+    statut: verifie
+    regime: general
+    ce_que_cherche: "Por el cual se reglamenta el Impuesto Selectivo al Consumo (ISC) establecido en la Ley N° 6380/2019"
+    avant: "rates set by decrees 4344/2004, 5928/2016 (arts. 1-2) and 159/2018 (not read)"
+    apres: "effective rates by product group in Decreto 3109/2019, Annex arts. 8-12"
+    traductions:
+      es:
+        periode: "2020 (decreto)"
+        nature: >
+          Decreto reglamentario del ISC (Decreto 3109 del 19 de diciembre de 2019, Anexo arts. 1-25),
+          que fija las tasas efectivas, inferiores a los máximos legales: tabaco 18 % en los seis numerales
+          (art. 8); bebidas 8 % (cervezas y sidras sin alcohol), 9 % (hasta 10 % de alcohol), 11 % (vinos),
+          11 % (destilados), 5 %, 5 % y 6 % para bebidas azucaradas (art. 9); productos envasados de más de
+          500 Kcal 2 % (art. 10); combustibles derivados del petróleo (art. 11): naftas de hasta 88
+          octanos 24 %, de 88 a 96,9 octanos 34 %, de 97 octanos o más 38 %, nafta de aviación 20 %, nafta
+          virgen 20 %, kerosén 10 %, turbo fuel 0 %, gasoil 18 %, fuel oil 10 %, gas licuado 10 %, gas
+          propelente 1 %, demás combustibles de uso vehicular 38 %; otros bienes (art. 12): perlas,
+          piedras preciosas y bisutería 5 %, lavadoras, equipos de procesamiento de datos y material
+          eléctrico 1 %, telefonía celular 1 %, armas de fuego 5 %, perfumes y maquillaje 5 %. Base: precio
+          de venta en fábrica excluidos el impuesto y el IVA (art. 3); en los cigarrillos nacionales la
+          deducción por rentabilidad bruta no puede superar el 17 % y el valor aduanero mínimo de los
+          cigarrillos importados es de US$ 75 por caja máster (art. 19); combustibles: precio promedio
+          ponderado de venta al público en la Capital y el Departamento Central (art. 14), y para el
+          gasoil importado el 25 % del volumen a ese precio y el 75 % a G. 3.777,78 por litro (art. 15).
+          El decreto deroga el Decreto 4344/2004, los arts. 1-2 del Decreto 5928/2016 y el Decreto 159/2018
+          (art. 2). Vigencia el 1 de enero de 2020 (art. 5, en una página ausente de la copia conservada;
+          misma fecha en el art. 3 del Decreto 3183/2019 y en la Ley 6380 según el Decreto 8878/2023).
+        avant: "tasas fijadas por los decretos 4344/2004, 5928/2016 (arts. 1-2) y 159/2018 (no leídos)"
+        apres: "tasas efectivas por grupo de productos en el Decreto 3109/2019, Anexo arts. 8-12"
+    textes:
+      - titre: Decreto N° 3109/2019 por el cual se reglamenta el Impuesto Selectivo al Consumo (ISC) establecido en la Ley N° 6380/2019
+        article: Anexo arts. 3, 8-12, 14, 15, 19 ; arts. 1-2 del decreto
+        jo: Decreto del 19-12-2019 (publicación en la Gaceta no localizada)
+        cle: decreto3109_2019
+        url: http://web.archive.org/web/20260309084931id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+3109-19.pdf/b2360318-5991-335c-4b6e-812328d0de37?t=1681424015544.pdf
+        lecture: 'copia del sitio de la DNIT (captura Wayback, 13 pp. escaneadas, truncada : las pp. 2, 12 y 13 faltan, incluido el art. 5 de vigencia) ; arts. 1-2 p. 1, art. 8 pp. 6-7, art. 9 p. 7, arts. 10-11 p. 8, art. 12 p. 9, arts. 14-15 pp. 9-10, art. 19 p. 11, leídos en imagen'
+
+  - periode: "2020 (fuels)"
+    id: isc-2020-carburants
+    nature: >
+      Decreto 3183 of 30 December 2019 postpones by 45 calendar days the entry into force of arts. 15, 16
+      and 17 of the Annex of Decreto 3109/2019 (assessment and payment of the ISC on petroleum fuels:
+      gas oil, virgin naphtha, other fuels). In the meantime gas oil / diesel type A / type I imported or
+      sold is taxed by an interim payment on G. 3,777.78 per litre at customs, the final assessment
+      being made the month after the first sale on the difference between the average pump price and that
+      amount; virgin naphtha is taxed on customs value at the rate of art. 11 of the Annex. In force on
+      1 January 2020 (art. 3). Later postponements and changes of arts. 14-17 (Decretos 3349, 3541, 3785/2020, and
+      the temporary changes of the tax base of 2022-2023) are not read.
+    date_effet: "2020-01-01"
+    portee: etape
+    statut: verifie
+    regime: combustibles
+    traductions:
+      es:
+        periode: "2020 (combustibles)"
+        nature: >
+          El Decreto 3183 del 30 de diciembre de 2019 posterga por cuarenta y cinco días corridos la
+          entrada en vigencia de los arts. 15, 16 y 17 del Anexo del Decreto 3109/2019 (liquidación y
+          pago del ISC sobre combustibles derivados del petróleo: gasoil, nafta virgen, demás combustibles).
+          Mientras tanto, el gasoil / diésel tipo A / tipo I importado o comercializado tributa con un
+          pago a cuenta sobre G. 3.777,78 por litro en la Aduana, liquidándose el impuesto en forma
+          definitiva el mes siguiente a la primera enajenación sobre la diferencia entre el precio
+          promedio en boca de expendio y ese monto; la nafta virgen tributa sobre el valor aduanero con
+          la tasa del art. 11 del Anexo. En vigencia el 1 de enero de 2020 (art. 3). Las postergaciones y
+          modificaciones posteriores de los arts. 14-17 (Decretos 3349, 3541, 3785/2020 y las
+          modificaciones temporales de la base imponible de 2022-2023) no están leídas.
+    textes:
+      - titre: Decreto N° 3183/2019 por el cual se posterga la entrada en vigencia de los artículos 15, 16 y 17 del Anexo del Decreto N° 3109/2019
+        article: arts. 1-3
+        jo: Gaceta Oficial N° 253 del 30-12-2019, pp. 376-378
+        cle: decreto3183_2019
+        url: https://www.gacetaoficial.gov.py/index/getDocumento/61716
+        lecture: Gaceta (copia conservada, escaneo leído en imagen) ; arts. 1-3 en las pp. 377-378, fecha en la p. 376
+
+  - periode: "2020 (COVID-19)"
+    id: isc-2020-covid
+    nature: >
+      Temporary rate cuts for the COVID-19 emergency (Decreto 3735 of 19 June 2020, using the power of
+      art. 120 of Ley 6380): wines and spirits (art. 9 items 3 and 4 of the Annex) at 7 % instead of 11 %,
+      and data-processing / electrical equipment and mobile phones (art. 12 items 2 and 3) at 0.5 % instead
+      of 1 %, until 31 December 2020; the rates of arts. 9 and 12 of Decreto 3109 apply again from
+      1 January 2021 (art. 2). The decree states no entry-into-force clause and its Gaceta publication
+      is not found: the date given is that of the decree.
+    date_effet: "2020-06-19"
+    portee: etape
+    statut: verifie
+    regime: general
+    traductions:
+      es:
+        periode: "2020 (COVID-19)"
+        nature: >
+          Reducciones temporales de tasas por la emergencia del COVID-19 (Decreto 3735 del 19 de junio
+          de 2020, con la facultad del art. 120 de la Ley 6380): vinos y destilados (art. 9 numerales 3
+          y 4 del Anexo) al 7 % en lugar del 11 %, y equipos de procesamiento de datos y material
+          eléctrico y telefonía celular (art. 12 numerales 2 y 3) al 0,5 % en lugar del 1 %, hasta el 31
+          de diciembre de 2020; desde el 1 de enero de 2021 se aplican de nuevo las tasas de los arts. 9
+          y 12 del Decreto 3109 (art. 2). El decreto no contiene cláusula de vigencia y su publicación
+          en la Gaceta no se encontró: la fecha indicada es la del decreto.
+    textes:
+      - titre: Decreto N° 3735/2020 por el cual se modifican temporalmente las tasas del Impuesto Selectivo al Consumo
+        article: arts. 1-2
+        jo: Decreto del 19-06-2020 (publicación en la Gaceta no localizada)
+        cle: decreto3735_2020
+        url: http://web.archive.org/web/20260310034927id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+3735-2020.pdf/b51e6254-feea-9977-1dd6-d44a4752a708?t=1681421539436.pdf
+        lecture: copia del sitio de la DNIT (captura Wayback, 3 pp.) ; arts. 1-2 leídos en las pp. 2-3 (OCR e imagen)
+
+  - periode: "2021"
+    id: isc-2021
+    nature: >
+      Temporary rate cuts on alcoholic beverages (Decreto 5089 of 7 April 2021, extending Decreto 4771/2021
+      which ran until 31 March 2021): 7 % on beer and cider without alcohol and 8 % on the three other
+      alcoholic items (art. 9 items 1-4 of the Annex, which are 8, 9, 11 and 11 %), for 1 April to 30 June 2021
+      (arts. 1-2); the rates of art. 9 of Decreto 3109 apply again from 1 July 2021 (art. 3). Decreto 4771/2021
+      (earlier cut), and Decretos 5585 and 6145/2021 (temporary rates, extension) are not read.
+    date_effet: "2021-04-01"
+    portee: etape
+    statut: verifie
+    regime: bebidas
+    traductions:
+      es:
+        periode: "2021"
+        nature: >
+          Reducciones temporales de tasas sobre bebidas alcohólicas (Decreto 5089 del 7 de abril de 2021,
+          que prorroga el Decreto 4771/2021 vigente hasta el 31 de marzo de 2021): 7 % sobre cervezas y
+          sidras sin alcohol y 8 % sobre los otros tres numerales alcohólicos (art. 9 numerales 1-4 del
+          Anexo, que son 8, 9, 11 y 11 %), del 1 de abril al 30 de junio de 2021 (arts. 1-2); desde el 1
+          de julio de 2021 se aplican de nuevo las tasas del art. 9 del Decreto 3109 (art. 3). El Decreto
+          4771/2021 (reducción anterior) y los Decretos 5585 y 6145/2021 (tasas temporales y su prórroga)
+          no están leídos.
+    textes:
+      - titre: Decreto N° 5089/2021 por el cual se modifican temporalmente las tasas del Impuesto Selectivo al Consumo
+        article: arts. 1-3
+        jo: Decreto del 07-04-2021 (publicación en la Gaceta no localizada)
+        cle: decreto5089_2021
+        url: http://web.archive.org/web/20260305074717id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+5089-2021.pdf/61d7f6e2-dba4-df39-84de-973ac45851bd?t=1681414434158.pdf
+        lecture: copia del sitio de la DNIT (captura Wayback, 6 pp. = dos ejemplares de 3 pp.) ; arts. 1-3 leídos en las pp. 1-3
+
+  - periode: "2022 (tabaco)"
+    id: isc-2022-tabaco
+    nature: >
+      Tobacco rate raised from 18 % to 20 % on all six items of art. 8 of the Annex of Decreto 3109/2019
+      (Decreto 6619 of 4 February 2022, art. 1), within the 18-24 % range of art. 115 of Ley 6380. In force
+      the day after its publication in the Gaceta Oficial (art. 2); the publication date is not found: the
+      date given is that of the decree.
+    date_effet: "2022-02-04"
+    portee: rupture
+    statut: verifie
+    regime: tabaco
+    ce_que_cherche: "Por el cual se modifica el artículo 8° del Anexo al Decreto N.° 3109/2019"
+    avant: "tobacco at 18 % (Decreto 3109/2019, Annex art. 8)"
+    apres: "tobacco at 20 % on the six items (Decreto 6619/2022, art. 1)"
+    traductions:
+      es:
+        periode: "2022 (tabaco)"
+        nature: >
+          La tasa del tabaco pasa del 18 % al 20 % en los seis numerales del art. 8 del Anexo del
+          Decreto 3109/2019 (Decreto 6619 del 4 de febrero de 2022, art. 1), dentro del rango de 18 a
+          24 % del art. 115 de la Ley 6380. En vigencia el día siguiente a su publicación en la Gaceta
+          Oficial (art. 2); la fecha de publicación no se encontró: la fecha indicada es la del decreto.
+        avant: "tabaco al 18 % (Decreto 3109/2019, Anexo art. 8)"
+        apres: "tabaco al 20 % en los seis numerales (Decreto 6619/2022, art. 1)"
+    textes:
+      - titre: Decreto N° 6619/2022 por el cual se modifica el artículo 8° del Anexo al Decreto N° 3109/2019
+        article: arts. 1-2
+        jo: Decreto del 04-02-2022 (publicación en la Gaceta no localizada)
+        cle: decreto6619_2022
+        url: http://web.archive.org/web/20260310032033id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+6619-2022.pdf/a3d058fe-07ae-3d0e-9c55-2bf1cd1467b9?t=1681411213379.pdf
+        lecture: copia del sitio de la DNIT (captura Wayback, 6 pp.) ; fecha p. 1, arts. 1-2 en las pp. 5-6
+
+  - periode: "2023 (otros bienes)"
+    id: isc-2023-otros
+    nature: >
+      Temporary cut to 0.5 % (instead of 1 %) of the rate on data-processing and electrical equipment and
+      on mobile phones (art. 12 items 2 and 3 of the Annex), by Decreto 8782 of 31 January 2023, until 28
+      February 2023; the rates of art. 12 apply again from 1 March 2023 (art. 2). The decree has no
+      entry-into-force clause; the date given is that of the decree.
+    date_effet: "2023-01-31"
+    portee: etape
+    statut: verifie
+    regime: otros_bienes
+    traductions:
+      es:
+        periode: "2023 (otros bienes)"
+        nature: >
+          Reducción temporal al 0,5 % (en lugar del 1 %) de la tasa sobre equipos de procesamiento de
+          datos y material eléctrico y sobre telefonía celular (art. 12 numerales 2 y 3 del Anexo),
+          por el Decreto 8782 del 31 de enero de 2023, hasta el 28 de febrero de 2023; desde el 1 de
+          marzo de 2023 se aplican de nuevo las tasas del art. 12 (art. 2). El decreto no tiene
+          cláusula de vigencia; la fecha indicada es la del decreto.
+    textes:
+      - titre: Decreto N° 8782/2023 por el cual se modifica temporalmente las tasas del Impuesto Selectivo al Consumo para determinados productos contemplados en el artículo 12 del Anexo al Decreto N° 3109/2019
+        article: arts. 1-2
+        jo: Decreto del 31-01-2023 (publicación en la Gaceta no localizada)
+        cle: decreto8782_2023
+        url: http://web.archive.org/web/20260310035613id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+8782-2023.pdf/580e3c76-fb13-bab7-8d17-35c5b8765f73?t=1681410540106.pdf
+        lecture: copia del sitio de la DNIT (captura Wayback, 3 pp.) ; arts. 1-2 leídos en las pp. 2-3 (OCR)
+
+  - periode: "2023 (tabaco)"
+    id: isc-2023-tabaco
+    nature: >
+      Tobacco rate raised from 20 % to 22 % on all six items of art. 8 of the Annex (Decreto 8878 of
+      22 February 2023, art. 1), after a technical report of the central bank (Nota BC/G 22 of 10 February
+      2023) as required by art. 141 of Ley 6380; the legal range of art. 115 is 18-24 %. The decree has no
+      entry-into-force clause and its Gaceta publication is not found: the date given is that of the decree.
+    date_effet: "2023-02-22"
+    portee: rupture
+    statut: verifie
+    regime: tabaco
+    ce_que_cherche: "Por el cual se modifica el artículo 8° del Anexo al Decreto N.° 3109/2019"
+    avant: "tobacco at 20 % (Decreto 6619/2022)"
+    apres: "tobacco at 22 % on the six items (Decreto 8878/2023, art. 1)"
+    traductions:
+      es:
+        periode: "2023 (tabaco)"
+        nature: >
+          La tasa del tabaco pasa del 20 % al 22 % en los seis numerales del art. 8 del Anexo (Decreto
+          8878 del 22 de febrero de 2023, art. 1), previo informe técnico del Banco Central (Nota BC/G 22
+          del 10 de febrero de 2023) conforme al art. 141 de la Ley 6380; el rango legal del art. 115 es
+          de 18 a 24 %. El decreto no tiene cláusula de vigencia y su publicación en la Gaceta no se
+          encontró: la fecha indicada es la del decreto.
+        avant: "tabaco al 20 % (Decreto 6619/2022)"
+        apres: "tabaco al 22 % en los seis numerales (Decreto 8878/2023, art. 1)"
+    textes:
+      - titre: Decreto N° 8878/2023 que modifica el artículo 8° del Anexo al Decreto N° 3109/2019
+        article: art. 1 (nuevo art. 8 del Anexo) ; considerandos
+        jo: Decreto del 22-02-2023 (publicación en la Gaceta no localizada)
+        cle: decreto8878_2023
+        url: http://web.archive.org/web/20260305073724id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+8878-2023.pdf/f1ee2231-e5c0-4d03-7a7d-31b7588cbcbc?t=1681410586926.pdf
+        lecture: copia del sitio de la DNIT (captura Wayback, 7 pp.) ; fecha p. 1, considerandos p. 2, art. 1 en las pp. 6-7
+
+  - periode: "2025"
+    id: isc-2025
+    nature: >
+      Ley 7508/2025 (health measures on electronic nicotine delivery systems), art. 21, rewrites art. 115
+      item 6 of Ley 6380: essences and tobacco products to be heated, vaporised or inhaled now also cover
+      electronic nicotine delivery systems (SEAN), nicotine-free systems (SSSN), other heated-tobacco devices,
+      their accessories and e-liquids, with a minimum rate of 22 % and a maximum of 24 % (the other items of art.
+      115 remain 18-24 %). The effective rate of 22 % set by Decreto 8878/2023 already equals the new minimum.
+      Promulgated and published on 28 July 2025 (BACN fiche; Gaceta Oficial N° 168 of 28 July 2025); the law has no
+      specific entry-into-force clause (art. 23 gives 90 days to regulate). Read on the BACN fiche 12907 (official
+      site, Wayback capture of 4 March 2026), which agrees with the extract of the Gaceta hosted by a third party.
+    date_effet: "2025-07-28"
+    portee: etape
+    statut: verifie
+    regime: tabaco
+    traductions:
+      es:
+        periode: "2025"
+        nature: >
+          La Ley 7508/2025 (medidas sanitarias sobre los sistemas electrónicos de administración de
+          nicotina), art. 21, redacta de nuevo el art. 115 numeral 6 de la Ley 6380: las esencias y
+          productos del tabaco para ser calentados, vaporizados o inhalados abarcan ahora también los
+          sistemas electrónicos de administración de nicotina (SEAN), los sistemas sin nicotina (SSSN),
+          otros dispositivos de tabaco calentado, sus accesorios y los líquidos, con tasa mínima del 22 %
+          y máxima del 24 % (los demás numerales del art. 115 siguen en 18-24 %). La tasa efectiva del
+          22 % fijada por el Decreto 8878/2023 ya coincide con el nuevo mínimo. Publicada en la Gaceta
+          Oficial N° 168 del 28 de julio de 2025 (promulgación y publicación el 28-07-2025 según la ficha
+          BACN); la ley no tiene cláusula específica de vigencia (el art. 23 da 90 días para reglamentar).
+          Leída en la ficha BACN 12907 (sitio oficial, captura Wayback del 4 de marzo de 2026), que concuerda
+          con el extracto de la Gaceta alojado por un tercero.
+    textes:
+      - titre: Ley N° 7508/2025 que establece medidas sanitarias de protección a la salud en relación a los sistemas electrónicos de administración de nicotina (SEAN)
+        article: art. 21 (nuevo art. 115 numeral 6 de la Ley N° 6380/2019)
+        jo: Gaceta Oficial N° 168 del 28-07-2025, p. 16
+        cle: ley7508_2025
+        url: http://web.archive.org/web/20260304211246id_/https://www.bacn.gov.py/leyes-paraguayas/12907/ley-n-75082025-que-establece-medidas-sanitarias-de-proteccion-a-la-salud-de-las-personas-en-relacion-a-los-dispositivos-accesorios-e-insumos-de-los-sistemas-electronicos-de-administracion-de-nicotina-sean-y-sistemas-similares-sin-nicotina-sssn-u-otros-dispositivos-nuevos-y-emergentes-con-o-sin-nicotina-y-sustancias-utilizadas-para-el-vapeo
+        lecture: ficha BACN 12907 (captura Wayback del 04-03-2026, texto completo) ; art. 21 y 23 leídos ; concuerda con el extracto de la Gaceta (pp. 4-17) alojado por tobaccocontrollaws.org, art. 21 en la p. 16

@@ -38,7 +38,7 @@ What the State and the funds levy on income and pay to households: income tax an
 
 - [Taxation](./fiscalite/)
 
-  The personal income tax (IRP) and the value added tax (IVA) since the 2019 reform (Ley 6380/2019), with their history since 1991, their rates and thresholds, and the weight of the IVA in tax revenue.
+  The personal income tax (IRP), the value added tax (IVA) and the selective consumption tax (ISC, excise duties) since the 2019 reform (Ley 6380/2019), with their history since 1991, their rates and thresholds, and the weight of the IVA in tax revenue.
 
 - [Social contributions](./cotisations_sociales/)
 

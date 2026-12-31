@@ -76,15 +76,16 @@ parties:
   volumes:
   - slug: fiscalite
     titre: Taxation
-    resume: 'The personal income tax (IRP) and the value added tax (IVA) since the 2019 reform
-      (Ley 6380/2019), with their history since 1991, their rates and thresholds, and the weight
-      of the IVA in tax revenue.'
+    resume: 'The personal income tax (IRP), the value added tax (IVA) and the selective consumption
+      tax (ISC, excise duties) since the 2019 reform (Ley 6380/2019), with their history since 1991,
+      their rates and thresholds, and the weight of the IVA in tax revenue.'
     chapitres:
     - index.qmd
     - _irp.qmd
     - _iva.qmd
-    policies: [irp, iva]
-    founding: {irp: irp-2012, iva: iva-1992}
+    - _isc.qmd
+    policies: [irp, iva, isc]
+    founding: {irp: irp-2012, iva: iva-1992, isc: isc-1992}
     figure_families: [budget, national_accounts]
     adjacent_topics:
     - {topic: Tax revenue of the central administration and the tax burden, volume: cadre, chapter: _macro.qmd}

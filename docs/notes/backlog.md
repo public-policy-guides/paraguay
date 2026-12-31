@@ -1750,3 +1750,16 @@
 - [ ] TXT-19 lacunes (31-12, demande roadmap, budget 60 min écoulé) : rien obtenu. Gaceta 502, BACN 522, Wayback CDX 429
       à 06h15 ; index local de la Gaceta (gazette.sqlite) limité à 2017-2019. Reprendre quand un des trois sites répond
       (recherche Gaceta : index/buscarContenidos?tipoPublicacion=1218&numero=N&anho=A).
+
+## GUI-69 et ISC (66e session, 31-12)
+- [x] GUI-69 : remontée du socle (#137 : thème sombre, noyau, style 0,63 → 0,40 puis 0,28) ; niveaux (#138 : irp, iva,
+      caja_fiscal 3 ; cotisations IPS, retraites IPS 2) ; sources #20 (13 copies). Points précis envoyés à relations.
+- [x] Pension universelle : Decreto 2519/2024 (veto partiel, presse seule) retiré des textes de pu-2024 (roadmap, option b) :
+      concordance modèle ok, niveau 3.
+- [x] Chapitre ISC (Q440 a) : fiscalite/_isc.qmd en + es, dispositif isc.yml (11 étapes prouvées), noyau, 1 chiffre
+      concordant (MEF), niveau 3. Lacunes et pistes : docs/notes/backlog-isc.md.
+- [ ] Tekoporã reste au niveau 1 : 2 étapes de montants (page MDS, a_reconstituer) sans texte ; attendre une résolution MDS.
+- [ ] Decreto 3107/2019 (règlement IVA) : copie DNIT tronquée (lacune déclarée) ; refaire quand la Gaceta ou la DNIT répond.
+- [ ] Cotisations IPS et retraites IPS : niveau 2 ; un chiffre concordant (FMI, SSA, OIT…) donnerait le niveau 3 (FMI et
+      SSA refusent le téléchargement automatique le 31-12).
+- [ ] ISC : glossaire (entrée isc), section recettes (MEF IFP, DNIT), rendu local et ppg-verify-all (machine pleine le 31-12).

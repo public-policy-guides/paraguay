@@ -78,15 +78,16 @@ parties:
   volumes:
   - slug: fiscalite
     titre: La tributación
-    resume: 'El impuesto a la renta personal (IRP) y el impuesto al valor agregado (IVA) desde la
-      reforma de 2019 (Ley 6380/2019), con su historia desde 1991, sus tasas y umbrales, y el peso
-      del IVA en la recaudación tributaria.'
+    resume: 'El impuesto a la renta personal (IRP), el impuesto al valor agregado (IVA) y el impuesto
+      selectivo al consumo (ISC) desde la reforma de 2019 (Ley 6380/2019), con su historia desde 1991,
+      sus tasas y umbrales, y el peso del IVA en la recaudación tributaria.'
     chapitres:
     - index.qmd
     - _irp.qmd
     - _iva.qmd
-    policies: [irp, iva]
-    founding: {irp: irp-2012, iva: iva-1992}
+    - _isc.qmd
+    policies: [irp, iva, isc]
+    founding: {irp: irp-2012, iva: iva-1992, isc: isc-1992}
     figure_families: [budget, national_accounts]
     adjacent_topics:
     - {topic: Los ingresos tributarios de la Administración Central y la presión tributaria, volume: cadre, chapter: _macro.qmd}

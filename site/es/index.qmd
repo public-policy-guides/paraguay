@@ -32,7 +32,7 @@ Lo que el Estado y las cajas recaudan sobre los ingresos y pagan a los hogares: 
 
 - [La tributación](./fiscalite/)
 
-  El impuesto a la renta personal (IRP) y el impuesto al valor agregado (IVA) desde la reforma de 2019 (Ley 6380/2019), con su historia desde 1991, sus tasas y umbrales, y el peso del IVA en la recaudación tributaria.
+  El impuesto a la renta personal (IRP), el impuesto al valor agregado (IVA) y el impuesto selectivo al consumo (ISC) desde la reforma de 2019 (Ley 6380/2019), con su historia desde 1991, sus tasas y umbrales, y el peso del IVA en la recaudación tributaria.
 
 - [Las cotizaciones sociales](./cotisations_sociales/)
 

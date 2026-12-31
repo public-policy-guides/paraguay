@@ -18,6 +18,7 @@ book:
   - index.qmd
   - _irp.qmd
   - _iva.qmd
+  - _isc.qmd
   appendices:
   - _glossaire.qmd
 bibliography:

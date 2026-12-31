@@ -45,6 +45,7 @@ depot = "../../openfisca-paraguay"
 chapters = [
   "fiscalite/_irp.qmd",
   "fiscalite/_iva.qmd",
+  "fiscalite/_isc.qmd",
   "cotisations_sociales/_ips.qmd",
   "prestations_sociales/_tekopora.qmd",
   "prestations_sociales/_pension_universal.qmd",
