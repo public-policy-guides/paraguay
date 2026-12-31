@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 57,
+ "n_pages": 59,
  "pages": {
   "en/about.html": {
    "empreinte": "402961be659e8ea39bc40900d7c4606dbdac90a3",
@@ -234,6 +234,31 @@
     "Legal basis"
    ]
   },
+  "en/fiscalite/_isc.html": {
+   "empreinte": "c9849ec3d6d93c71b9f35cd56f99f5050f9b3a25",
+   "empreinte_cellules": "1ce0422f0e2926c4e539c7efd4881c8904d10b8d",
+   "empreinte_titres": "deadddaa443d2341e4720d242a69b117e0f0cb56",
+   "figures": 0,
+   "mots_prose": 6155,
+   "n_cellules": 279,
+   "titres": [
+    "Table of contents",
+    "4 Selective consumption tax (ISC)",
+    "4.1 Overview",
+    "4.2 Origins: the 1991 tax reform",
+    "4.3 How the ISC is calculated",
+    "4.4 Major reforms, 2004 and 2020",
+    "4.4.1 2004: rates set by the executive branch",
+    "4.4.2 2020: the ISC re-enacted in Ley 6380/2019",
+    "4.4.3 2020: the implementing decree sets the rates",
+    "4.5 The ISC on 1 January 2026",
+    "4.6 Tobacco",
+    "4.7 Beverages",
+    "4.8 Petroleum fuels",
+    "4.9 Other goods",
+    "Legal basis"
+   ]
+  },
   "en/fiscalite/_iva.html": {
    "empreinte": "0614d7bdd2ad074edf9451541f677ee36e7a80a9",
    "empreinte_cellules": "44a16b399b4869cff9302c8020a637869ac6f6f9",
@@ -261,12 +286,12 @@
    ]
   },
   "en/fiscalite/index.html": {
-   "empreinte": "c1bc6f7136ef1fcffd5db9d21614704dd73bab73",
-   "empreinte_cellules": "c309c56a6a191f0c13df8d4031a8640628c51a4c",
+   "empreinte": "15567f8b4d6303fa2b4df49c46322db651e5f321",
+   "empreinte_cellules": "8448599303ebab138375aa4c02d7a5b0efc37f41",
    "empreinte_titres": "05d4ef092433a030092dd814593010824e3c7303",
    "figures": 0,
-   "mots_prose": 407,
-   "n_cellules": 18,
+   "mots_prose": 517,
+   "n_cellules": 22,
    "titres": [
     "Table of contents",
     "Taxation",
@@ -441,11 +466,11 @@
    ]
   },
   "en/prestations_sociales/_pension_universal.html": {
-   "empreinte": "4726fbb724d9dd513ddb555921c7833248f8d74d",
-   "empreinte_cellules": "5fff02db383d676f700c538814a7d2f251f6a594",
+   "empreinte": "aedbaab69915169d2fc932a5306d5c22c034a4da",
+   "empreinte_cellules": "a2befa7023a546f7880d34b77740bb033ba48389",
    "empreinte_titres": "9329804b49ad3e7b8c2a898e1e895a5abc8a2f33",
    "figures": 0,
-   "mots_prose": 7114,
+   "mots_prose": 7045,
    "n_cellules": 158,
    "titres": [
     "Table of contents",
@@ -597,12 +622,12 @@
    ]
   },
   "en/verification.html": {
-   "empreinte": "bb8854062837e58e62be6f40a99bcf20a7715b8d",
-   "empreinte_cellules": "79c0b321d9bdbbf946a2bf55e7535dcb937b6cef",
+   "empreinte": "b4099233f3ee97ccafe38a8886aef40d341f6819",
+   "empreinte_cellules": "c7d12483a58fff3942e464a4a72d8b729b9c1e07",
    "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
    "figures": 0,
    "mots_prose": 0,
-   "n_cellules": 39,
+   "n_cellules": 42,
    "titres": [
     "How this guide is verified"
    ]
@@ -839,6 +864,31 @@
     "Base legislativa"
    ]
   },
+  "es/fiscalite/_isc.html": {
+   "empreinte": "b4b0dd9418302d0da68749e885dad21923f5097d",
+   "empreinte_cellules": "ce620050c185bdbab4ec64b74f7ca02313ed399a",
+   "empreinte_titres": "af1f407c8ff53d004fe133eb1dd8ba6aebe89592",
+   "figures": 0,
+   "mots_prose": 6462,
+   "n_cellules": 279,
+   "titres": [
+    "Tabla de contenidos",
+    "4 Impuesto selectivo al consumo (ISC)",
+    "4.1 En resumen",
+    "4.2 Orígenes: la reforma tributaria de 1991",
+    "4.3 Cómo se calcula el ISC",
+    "4.4 Reformas principales, 2004 y 2020",
+    "4.4.1 2004: tasas fijadas por el Poder Ejecutivo",
+    "4.4.2 2020: el ISC reinstaurado en la Ley 6380/2019",
+    "4.4.3 2020: el decreto reglamentario fija las tasas",
+    "4.5 El ISC al 1 de enero de 2026",
+    "4.6 Tabaco",
+    "4.7 Bebidas",
+    "4.8 Combustibles derivados del petróleo",
+    "4.9 Otros bienes",
+    "Base legislativa"
+   ]
+  },
   "es/fiscalite/_iva.html": {
    "empreinte": "010f07525576f7dd048bac58cadcf1a2e5165911",
    "empreinte_cellules": "ba034f133a15b3979597fcb2e02e3ac8ee8ff3dc",
@@ -866,12 +916,12 @@
    ]
   },
   "es/fiscalite/index.html": {
-   "empreinte": "221297bcf104bb20b096c8ca2fae9fdb75ede84e",
-   "empreinte_cellules": "0f99e3d987712dca4bfe28802299a3db8a599ccf",
+   "empreinte": "ba8b61c91b4765a1945fb4853d68aa4d4e9f97c8",
+   "empreinte_cellules": "d9598a6c6fa1dabc441bedb4b30976b9725a4365",
    "empreinte_titres": "fd09d647f831425690db3dd24503c7be1a61bc94",
    "figures": 0,
-   "mots_prose": 453,
-   "n_cellules": 18,
+   "mots_prose": 568,
+   "n_cellules": 22,
    "titres": [
     "Tabla de contenidos",
     "La tributación",
@@ -1046,11 +1096,11 @@
    ]
   },
   "es/prestations_sociales/_pension_universal.html": {
-   "empreinte": "309748e2c06ee3c63b55209919194c54f219931c",
-   "empreinte_cellules": "d8d5130a84ce186e6b4e45f893748406f34a030d",
+   "empreinte": "7d96fb4ead9c512829269720ba121f23055b7b01",
+   "empreinte_cellules": "ea7b1a95e78eb4e5031173d24c3aa7ffa860772f",
    "empreinte_titres": "2f225e6a0ea9fdfd5dc31c6f6784aab2bb2ec76a",
    "figures": 0,
-   "mots_prose": 7357,
+   "mots_prose": 7288,
    "n_cellules": 158,
    "titres": [
     "Tabla de contenidos",
@@ -1202,12 +1252,12 @@
    ]
   },
   "es/verification.html": {
-   "empreinte": "1fa837f55e3da61a3cdb37eb21453a6a09414805",
-   "empreinte_cellules": "b24bce67f1e2b5bcc1c55d5cf9b4306ad642ba0f",
+   "empreinte": "ac9ff5c1c1cb7f84faf32db4781c4e87a43bebb2",
+   "empreinte_cellules": "ba1f785bf5cb601669f8c54d2133b01a4726475f",
    "empreinte_titres": "8ebc1f38b56f3be1a9d4a38e506df6877cdfe89b",
    "figures": 0,
    "mots_prose": 0,
-   "n_cellules": 39,
+   "n_cellules": 42,
    "titres": [
     "Cómo se verifica esta guía"
    ]
