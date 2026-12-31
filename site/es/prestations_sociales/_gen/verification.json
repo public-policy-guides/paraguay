@@ -1,11 +1,17 @@
 {
  "_hambre_cero.qmd": {
-  "banner": "**Estado de verificación**: primer borrador, comparado automáticamente con los textos (7/7). [Cómo se verifica esta guía](../verification.html)",
+  "banner": "**En preparación**: este capítulo está fuera del núcleo de la guía (redistribución fiscal y social); sigue en línea, sin actualizarse con prioridad.\n\n**Estado de verificación**: primer borrador, comparado automáticamente con los textos (7/7). [Cómo se verifica esta guía](../verification.html)",
   "level": 2
  },
  "_pension_universal.qmd": {
   "banner": "**Estado de verificación**: primer borrador — redactado a partir de las fuentes, aún no cotejado punto por punto con los textos. [Cómo se verifica esta guía](../verification.html)",
   "level": 1
+ },
+ "_preparation": {
+  "label": "En preparación",
+  "pages": [
+   "_hambre_cero.html"
+  ]
  },
  "_tekopora.qmd": {
   "banner": "**Estado de verificación**: primer borrador — redactado a partir de las fuentes, aún no cotejado punto por punto con los textos. [Cómo se verifica esta guía](../verification.html)",
