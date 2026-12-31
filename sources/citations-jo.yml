@@ -742,17 +742,19 @@ citations:
   fichiers:
   - dispositifs/ips-aportes.yml
   fichier_local: >-
-    ${POLICY_GUIDES_SOURCES}/paraguay/corpus/ips/ips-compilacion-decretos-leyes-1737376516.jina.md
-  sha256: 2c8b17e2c7552d76691859b960d72538d260a84c9a6bd34cac3f2335940b34ec
-  statut: a_verifier
-  page_constatee: 52 ; 62-66 (numérotation de la compilation)
-  verifie_le: '2026-12-30'
+    ${POLICY_GUIDES_SOURCES}/paraguay/corpus/ips/ips-compilacion-decretos-leyes-1737376516.pdf
+  sha256: 057c2593ba731dbb8673093efe090b3ad92203a435c56afcc6f775074aab683b
+  statut: verifie
+  page_constatee: '52 ; 62-66 (pages du PDF de 412 p.)'
+  verifie_le: '2026-12-31'
   note: >-
-    Compilation de l'IPS (portail.ips.gov.py, PDF de 412 p. lu seulement dans sa conversion texte r.jina.ai, 20-01-2025)
-    : « LEY Nº 1.085/65 — Modifica y amplía disposiciones del Decreto-Ley N° 1.860 » (art. 1 : modifie les arts.
-    2, 3, 15, 17… ) et « LEY Nº 427/73 — Modifica y amplía las Leyes N° 375 y 1085 » lus. Copie secondaire (conversion
-    d'une compilation institutionnelle, pas la collection officielle) : pas de verifie. Officiel probable : Registro
-    Oficial de 1965 et 1973 (non conservés).
+    Compilation de l'IPS (portal.ips.gov.py, site officiel de l'institution ; Q403 a) : PDF de 412 p. à couche texte,
+    copie Wayback du 15-09-2025 (http://web.archive.org/web/20250915101240id_/https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1737376516.pdf), lu p. 52 : « LEY Nº 1.085/65 — Modifica y amplía disposiciones del
+    Decreto-Ley N° 1.860 », art. 1 (modifie les arts. 2, 3, 15, 17, 30, 31, 60, 69, 71 et 76 ; la rédaction se trouve
+    dans le texte du Decreto-Ley 1860) ; promulgation « Asunción, 8 de septiembre de 1965 » (p. 53) ; p. 62 : « LEY Nº
+    427/73 — Modifica y amplía las Leyes Nº 375 … y 1085 », art. 1 (modifie 43 articles), art. 17 (p. 65 : cotisation
+    des travailleurs 6 %, des employeurs 12 % plus 2,5 % collectés pour deux ministères, l'IPS n'étant qu'agent de
+    retenue, apport de l'État 1,5 %) ; sanction du 12-12-1973 (p. 76).
 - texte_cite: Ley N° 430/1973
   cle: ley430_1973
   url: https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1737376516.pdf
@@ -760,15 +762,16 @@ citations:
   - dispositifs/ips-aportes.yml
   - dispositifs/ips-jubilaciones.yml
   fichier_local: >-
-    ${POLICY_GUIDES_SOURCES}/paraguay/corpus/ips/ips-compilacion-decretos-leyes-1737376516.jina.md
-  sha256: 2c8b17e2c7552d76691859b960d72538d260a84c9a6bd34cac3f2335940b34ec
-  statut: a_verifier
-  page_constatee: compilation p. 77 ss.
-  verifie_le: '2026-12-30'
+    ${POLICY_GUIDES_SOURCES}/paraguay/corpus/ips/ips-compilacion-decretos-leyes-1737376516.pdf
+  sha256: 057c2593ba731dbb8673093efe090b3ad92203a435c56afcc6f775074aab683b
+  statut: verifie
+  page_constatee: '77 ss. (pages du PDF de 412 p.)'
+  verifie_le: '2026-12-31'
   note: >-
-    Seule copie : compilation de l'IPS (conversion texte r.jina.ai) : « LEY Nº 430/73 — Que establece el derecho
-    al beneficio de jubilaciones y pensiones complementarias a cargo del IPS » présente (p. 77 de la compilation).
-    Copie secondaire : pas de verifie. Officiel probable : Registro Oficial de décembre 1973 (non conservé).
+    Compilation de l'IPS (portal.ips.gov.py, site officiel de l'institution ; Q403 a) : PDF de 412 p. à couche texte,
+    copie Wayback du 15-09-2025 (http://web.archive.org/web/20250915101240id_/https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1737376516.pdf), lu p. 77 : « LEY Nº 430/73 — Que establece el derecho al beneficio de
+    jubilaciones y pensiones complementarias a cargo del IPS », arts. 1-4 (sujets obligatoires, financement :
+    contribution patronale de 2 % …). Date de la loi (28-12-1973) donnée par la Ley 1286/1987, art. 1.
 - texte_cite: Ley N° 1286/1987
   cle: ley1286_1987
   url: https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1737376516.pdf
@@ -776,16 +779,18 @@ citations:
   - dispositifs/ips-aportes.yml
   - dispositifs/ips-jubilaciones.yml
   fichier_local: >-
-    ${POLICY_GUIDES_SOURCES}/paraguay/corpus/ips/ips-compilacion-decretos-leyes-1737376516.jina.md
-  sha256: 2c8b17e2c7552d76691859b960d72538d260a84c9a6bd34cac3f2335940b34ec
-  statut: a_verifier
-  page_constatee: compilation p. 115 ss.
-  verifie_le: '2026-12-30'
+    ${POLICY_GUIDES_SOURCES}/paraguay/corpus/ips/ips-compilacion-decretos-leyes-1737376516.pdf
+  sha256: 057c2593ba731dbb8673093efe090b3ad92203a435c56afcc6f775074aab683b
+  statut: verifie
+  page_constatee: '115-116 (pages du PDF de 412 p.)'
+  verifie_le: '2026-12-31'
   note: >-
-    Seule copie : compilation de l'IPS (conversion texte r.jina.ai) : « LEY N° 1.286/87 — Que modifica y amplía
-    disposiciones de las leyes que rigen el IPS » présente (p. 115 de la compilation ; art. 5 modifie les arts.
-    3-5 de la Ley 537/58, art. 6 règle la jubilation du personnel de l'ANDE). Copie secondaire : pas de verifie.
-    Officiel probable : Registro Oficial de décembre 1987 (non conservé).
+    Compilation de l'IPS (portal.ips.gov.py, site officiel de l'institution ; Q403 a) : PDF de 412 p. à couche texte,
+    copie Wayback du 15-09-2025 (http://web.archive.org/web/20250915101240id_/https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1737376516.pdf), lu pp. 115-116 : « LEY N° 1.286/87 — Que modifica y amplía disposiciones
+    de las leyes que rigen el IPS », art. 1 (modifie les Leyes 375/1956 et 430 du 28-12-1973), art. 5 (jubilados et
+    pensionados de la Ley 430 : couverture maladie-maternité-accidents contre une cotisation de 7 % sur le montant de
+    la prestation), art. 6 (plafond de la jubilation Ley 430 : 250 fois le salaire minimum journalier ; 300 fois en
+    cumul avec la pension Ley 375).
 - texte_cite: Ley N° 7609/2025
   cle: ley7609_2025
   url: https://www.mef.gov.py/sites/default/files/2026-01/LEY_7609_PGN_2026_OCR.pdf
@@ -1088,16 +1093,190 @@ citations:
     24, 29 et 48 au 1er janvier 2017).
 - texte_cite: Decreto N° 7047/2022
   cle: decreto7047_2022
-  url: https://www.gacetaoficial.gov.py/index/getDocumento/74390
+  url: >-
+    http://web.archive.org/web/20260309090611id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+7047-2022.pdf/abf71f71-2cbd-04f3-b44c-a44caee6e547?t=1681411840312
   fichiers:
   - dispositifs/irp.yml
-  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/gaceta/decreto-7047-2022-gaceta-91.pdf
-  sha256: 0013c0dfc455e33780eaf6469f70a36c16684fa5fff764868930673e4b3c2228
-  statut: a_verifier
-  page_constatee: '1'
-  verifie_le: '2026-12-30'
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/dnit/decreto-7047-2022-dnit-wayback.pdf
+  sha256: bf772176d632becf52ec389ef1b996af0a19d0666f5ab25efbfea49e7f82799a
+  statut: verifie
+  page_constatee: 1-4 (arts. 1-3)
+  verifie_le: '2026-12-31'
   note: >-
-    Gaceta Oficial n° 91, Asunción 12-05-2022 : le sommaire p. 1 liste « Decreto Nº 7.047 » (Ministerio de Hacienda)
-    ; le corps du décret n'a été retrouvé ni dans les pp. 2-61 relues par OCR (p. 36-40 : Plan Nacional de Empleo
-    ; p. 61 : décret du Ministerio del Interior), ni dans la couche texte (Avisos y Anuncios dès la p. 2) : le PDF
-    conservé semble ne pas contenir le décret. À re-télécharger (doc. 74388 / 74390 de la Gaceta).
+    Copie DNIT (site officiel) via Wayback du 09-03-2026, PDF de 4 p. à couche texte : « Decreto N° 7047 — Por el cual se
+    modifican los artículos 9°, 31, 40 y 54 del Anexo al Decreto N.° 3184/2019 [IRP] », Asunción 10 de mayo de 2022 (numéro
+    et date relus sur l'image) ; art. 1 : nouvelle rédaction des arts. 9 (indemnités du travail), 31 (base imposable à l'aliénation
+    de biens meubles), 40 (inscription) et 54 (autres revenus) ; art. 2 refrendo ; art. 3 publication ; aucune clause de vigueur
+    propre. Remplace la copie de la Gaceta n° 91 (12-05-2022, doc. 74390), dont le PDF conservé ne contenait pas le décret
+    (corpus/gaceta/decreto-7047-2022-gaceta-91.pdf, conservé).
+- texte_cite: Decreto N° 3139/2024
+  url: https://adultosmayores.mds.gov.py/normativas/decreto.pdf
+  fichiers:
+  - dispositifs/pension_universal.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/mds/mds-decreto-3139-2024-pension-universal.pdf
+  sha256: 5d9f6a984e07d954b349807f5c0a67b73e9464694473c1130284fb767c327d67
+  statut: verifie
+  page_constatee: 1-11 (arts. 1-17)
+  verifie_le: '2026-12-31'
+  note: >-
+    Copie du Ministerio de Desarrollo Social (adultosmayores.mds.gov.py, site officiel ; Q403 a), PDF de 11 p. à couche texte,
+    lu : « Decreto N° 3139 — Por el cual se reglamenta la Ley N° 7322/2024 … y se deroga el Decreto N° 1675/2024 », Asunción
+    23 de diciembre de 2024 (numéro et date relus sur l'image p. 1) ; art. 2 (destinataires : plus de 65 ans ; autochtones
+    dès 55 ans, communautés inscrites à l'INDI, art. 2 c ; personnes en situation de handicap sévère dès 60 ans), art. 3 (exclusions),
+    arts. 9-10, 13, 15 lus ; art. 16 : abroge le Decreto 1675 du 13 mai 2024. Numéro de Gaceta (n° 265, 26-12-2024) non relu
+    sur cette copie.
+- texte_cite: Ley N° 4673/2012
+  cle: ley4673_2012
+  url: >-
+    http://web.archive.org/web/20261221041505id_/https://www.bacn.gov.py/leyes-paraguayas/1235/ley-n-4673-modifica-y-amplia-disposiciones-de-la-creacion-del-impuesto-a-la-renta-del-servicio-de-caracter-personal
+  fichiers:
+  - dispositifs/irp.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-4673-2012-bacn.html
+  sha256: 1d65621b3bcf8332cd1d2a76366a350c04726df47abcf8589c8d13572e430257
+  statut: verifie
+  page_constatee: art. 1 (nouveaux arts. 10-19), art. 4
+  verifie_le: '2026-12-31'
+  note: >-
+    Fiche BACN (copie Wayback du 21-12-2026) : « Ley Nº 4673 — Modifica y amplía disposiciones de la creación del Impuesto
+    a la Renta del Servicio de Carácter Personal », promulgation et publication 23-07-2012 ; art. 1 (nouveau art. 15.2 : rango
+    no incidido de 10 salaires minimaux le premier exercice, diminuant d'un salaire par an jusqu'à 3 ; art. 16.3 : taux de
+    10 % au-delà de 10 salaires minimaux mensuels, 8 % en deçà) lu ; art. 4 abroge la Ley 4064/10. Gaceta non consultée. La
+    réponse brute de Wayback était compressée en zstd : conservée décompressée.
+- texte_cite: Ley N° 7067/2023
+  cle: ley7067_2023
+  url: >-
+    http://web.archive.org/web/20250718011617id_/https://www.bacn.gov.py/leyes-paraguayas/11881/ley-n-7067-modifica-el-articulo-100-numeral-3-inciso-h-de-la-ley-n-63802019-de-modernizacion-y-simplificacion-del-sistema-tributario-nacional
+  fichiers:
+  - dispositifs/iva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-7067-2023-bacn.html
+  sha256: 69e71f2bbabfb51d95f02f3ce5cc2c99d655460aea96f48076ec46a59e976d48
+  statut: verifie
+  page_constatee: art. 1 (art. 100.3.h de la Ley 6380/2019)
+  verifie_le: '2026-12-31'
+  note: >-
+    Fiche BACN (copie Wayback du 18-07-2025) : « Ley Nº 7067 — Modifica el artículo 100 numeral 3) inciso h) de la Ley Nº
+    6.380/2019 », promulgation 10-07-2023, publication 13-07-2023 ; art. 1 lu : l'art. 100.3.h exonère « los servicios de
+    transporte público de pasajeros nacionales, ya sean urbanos, metropolitanos o de corta, media y larga distancia » ; art.
+    2 communication au Pouvoir exécutif. Sanction du Congrès le 23-03-2023 (après objection totale de l'Exécutif). Gaceta
+    non consultée.
+- texte_cite: Ley N° 4426/2011
+  cle: ley4426_2011
+  url: >-
+    http://web.archive.org/web/20250808180248id_/https://www.bacn.gov.py/leyes-paraguayas/3771/ley-n-4426-establece-un-haber-minimo-jubilatorio-y-de-pensiones-para-los-asegurados-del-instituto-de-prevision-social
+  fichiers:
+  - dispositifs/ips-jubilaciones.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-4426-2011-bacn.html
+  sha256: 1cbad4b72bc1c304f66c9512c5731bf15c922e9d6cbd9a8b56e3af7071e96121
+  statut: verifie
+  page_constatee: arts. 1-3
+  verifie_le: '2026-12-31'
+  note: >-
+    Fiche BACN (copie Wayback du 08-08-2025) : « Ley Nº 4426 — Establece un haber mínimo jubilatorio y de pensiones para los
+    asegurados del IPS », promulgation 12-09-2011, publication 14-09-2011 (concorde avec la Gaceta n° 178 du 14-09-2011 citée
+    par le dispositif) ; art. 1 : haber mínimo non inférieur à 33 % du salaire minimum des activités diverses non spécifiées,
+    actualisé annuellement selon l'IPC ; art. 2 (application aux prestations en cours et futures) ; art. 3 (pas de minimum
+    en cas de cumul de plusieurs prestations IPS) lus. Gaceta n° 178 non consultée.
+- texte_cite: Ley N° 4933/2013
+  cle: ley4933_2013
+  url: https://www.csj.gov.py/cache/lederes/G-217-13112013-L-4933-1.pdf
+  fichiers:
+  - dispositifs/ips-aportes.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/csj/ley-4933-2013-gaceta-217-p2-3-csj.pdf
+  sha256: 06a0b0c49fb50a48184fc465fc1a80d69da77f539ec572e6bb9b1025e5d37f3a
+  statut: verifie
+  page_constatee: 2-3 (arts. 1-7)
+  verifie_le: '2026-12-31'
+  note: >-
+    Fac-similé des pp. 2-3 de la Gaceta Oficial (Sección Registro Oficial, Asunción, 13 de noviembre de 2013, n° 217) hébergé
+    par le Poder Judicial (csj.gov.py), téléchargé directement le 31-12-2026, couche texte lue : « LEY N° 4933 — Que autoriza
+    la incorporación voluntaria de trabajadores independientes, empleadores, amas de casa y trabajadores domésticos al seguro
+    social – Fondo de Jubilaciones y Pensiones del IPS » ; art. 1 (objet), art. 2 (sujets), art. 3 (aporte de 13 % sur une
+    base d'au moins un salaire minimum), art. 5 (application complémentaire du Decreto-Ley 1860/50), art. 6 (vigueur 60 jours
+    après la promulgation ; règlement par le Conseil d'administration) lus. Fiche BACN (promulgation 05-06-2013, publication
+    13-11-2013) conservée aussi : corpus/bacn/ley-4933-2013-bacn.html, sha256 c0f05b589bff3ddc3e3bf422a5ec8e59edd5c76047a063c56112db7ba5d61e1b
+    (copie Wayback du 03-02-2020).
+- texte_cite: Ley N° 69/1968
+  cle: ley69_1968
+  url: >-
+    http://web.archive.org/web/20200214231819id_/https://www.bacn.gov.py/leyes-paraguayas/2467/establece-un-impuesto-a-las-ventas-de-mercaderias
+  fichiers:
+  - dispositifs/iva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/bacn/ley-69-1968-bacn.html
+  sha256: a40c0c7deb101e937266fd93867336b199c9cfd0e3ef8d7f25712641bf6e1bcf
+  statut: verifie
+  page_constatee: arts. 1-3, 31, 33-34, 61
+  verifie_le: '2026-12-31'
+  note: >-
+    Fiche BACN (copie Wayback du 14-02-2020) : « Ley Nº 69 — Establece un impuesto a las ventas de mercaderías », promulgation
+    26-12-1968 (la fiche n'indique pas de date de publication) ; art. 1 (impôt à une seule étape), art. 2-3 (champ), art.
+    31 (3 % sur les marchandises de production nationale, 5 % sur les importées, 10 % sur une liste d'importées), art. 33-34
+    (exemptions), art. 61 (vigueur le 1er février 1969) lus. Registro Oficial de décembre 1968 non consulté.
+- texte_cite: Decreto N° 3107/2019
+  url: >-
+    http://web.archive.org/web/20260310031952id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+3107-19.pdf/d723b322-e502-e34b-18bc-3df7bfd0f785?t=1681423809891
+  fichiers:
+  - dispositifs/iva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/dnit/decreto-3107-2019-dnit-wayback.pdf
+  sha256: a5c00ea557894b6b81c9c68ae2405e01386f50ab83b248ecdd5cf3436e16866e
+  statut: a_verifier
+  page_constatee: 1-3 (décret) ; 5-6 (sommaire de l'Anexo)
+  verifie_le: '2026-12-31'
+  note: >-
+    Copie DNIT (site officiel) via Wayback du 10-03-2026, mais TRONQUÉE par le crawler à 5 242 880 octets sur 17 608 393 (en-tête
+    x-archive-orig-x-crawler-content-length) : seules les pp. 1-3 et 5-11 se rendent (scan, OCR spa). Lu : « Decreto N° 3107
+    — Por el cual se reglamenta el IVA establecido en la Ley N° 6380/2019 », Asunción 19 de diciembre de 2019 (numéro et date
+    relus sur l'image) ; art. 1 (règle le Libro II de la Ley 6380 selon l'Anexo). Du sommaire de l'Anexo : art. 19 (IVA Crédito
+    en los Servicios Personales y Profesionales), art. 20 (Arrastre del IVA Crédito), art. 23 (Canasta Familiar), art. 24
+    (Fauna Ictícola) — mais le texte de ces articles est dans la partie perdue : pas de verifie. À reprendre sur la Gaceta
+    (décembre 2019) ou une copie DNIT/SET complète.
+- texte_cite: Decreto N° 5584/2021
+  url: >-
+    http://web.archive.org/web/20260305072816id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+5584-2021.pdf/e189336c-eb10-aa3f-6463-e96d5096011e?t=1681415428673
+  fichiers:
+  - dispositifs/iva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/dnit/decreto-5584-2021-dnit-wayback.pdf
+  sha256: 5932099a8c305740a4a4a0448eae68689d3829a75c6c79ec3189040458287c04
+  statut: verifie
+  page_constatee: 1-3 (art. 1)
+  verifie_le: '2026-12-31'
+  note: >-
+    Copie DNIT (site officiel) via Wayback du 05-03-2026, PDF de 3 p. à couche texte : « Decreto N° 5584 — Por el cual se
+    modifica el artículo 37 del Anexo al Decreto N.° 3107/2019 », Asunción 30 de junio de 2021 (numéro et date relus sur l'image)
+    ; art. 1 : nouvel art. 37 (retenues des exportateurs inscrits : 30 % (taux inférieur à 10 %), 10 % (produits agricoles),
+    50 % (transport de produits agricoles), 70 % (autres cas)). Considérants : accord entre entreprises et transporteurs pour réduire d'abord la retenue à 50 %,
+    puis à 30 % à partir du 1er janvier 2022, sous condition de formalisation du secteur des transporteurs. Aucune clause de vigueur propre (art. 2 refrendo,
+    art. 3 publication).
+- texte_cite: Decreto N° 6738/2022
+  url: >-
+    http://web.archive.org/web/20260310025301id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+6738-2022.pdf/4b3b145e-cdfe-daa0-0de3-476f2aae8e01?t=1681411596684
+  fichiers:
+  - dispositifs/iva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/dnit/decreto-6738-2022-dnit-wayback.pdf
+  sha256: 667485ff8b232dab8ad1fd9035cab646b5249c75dcbe1e6d2b935e7999cd103b
+  statut: verifie
+  page_constatee: 1-4 (arts. 1-2)
+  verifie_le: '2026-12-31'
+  note: >-
+    Copie DNIT (site officiel) via Wayback du 10-03-2026, PDF de 4 p. à couche texte : « Decreto N° 6738 — Por el cual se
+    modifica el artículo 37 del Anexo al Decreto N.° 3107/2019 », Asunción 9 de marzo de 2022 (numéro et date relus sur l'image)
+    ; art. 1 : nouvel art. 37 (retenue de 30 % pour le transport de produits agricoles, 70 % pour les autres cas, 10 % produits
+    agricoles) ; art. 2 : vigueur au 1er mars 2022 ; considérants : art. 136 de la Ley 6380 (plafond de 10 % de retenue à
+    partir de la 4e année de vigueur), sécheresse, Dictamen N° 127 du 23-02-2022.
+- texte_cite: Decreto N° 8175/2022
+  url: >-
+    http://web.archive.org/web/20260310031746id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B08175-2022.pdf/9a149a9d-72f1-f8bc-910d-0fdc617d0e51?t=1681413211604
+  fichiers:
+  - dispositifs/iva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/paraguay/corpus/dnit/decreto-8175-2022-dnit-wayback.pdf
+  sha256: ad95d75f3980b07d3e2451b386579100a5ff23affbb576b5778a3d7574e86314
+  statut: verifie
+  page_constatee: 1-5 (arts. 1-3)
+  verifie_le: '2026-12-31'
+  note: >-
+    Copie DNIT (site officiel) via Wayback du 10-03-2026, PDF scanné de 5 p. (OCR spa, une page à la fois) : « Decreto N°
+    8175 — Por el cual se modifica el artículo 19 del Anexo del Decreto N.° 3107/2019 », Asunción 7 de noviembre de 2022 (numéro
+    et date relus sur l'image) ; art. 1 : nouvel art. 19 (onze catégories de dépenses déductibles pour les prestataires de
+    services personnels et professionnels, dont alimentation à 30 % du IVA Crédit, services d'utilité publique et loyer de
+    bureau à 50 % en cas d'usage mixte) ; art. 2 (lien avec les revenus du contribuable) ; art. 3 : vigueur le lendemain de
+    la publication par le Pouvoir exécutif dans la Gaceta Oficial. La date de la Gaceta (n° 217, 08-11-2022, citée par le
+    dispositif) n'est pas relue sur cette copie.

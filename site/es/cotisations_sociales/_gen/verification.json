@@ -1,10 +1,10 @@
 {
  "_ips.qmd": {
-  "banner": "**Estado de verificación**: primer borrador — redactado a partir de las fuentes, aún no cotejado punto por punto con los textos. [Cómo se verifica esta guía](../verification.html)",
-  "level": 1
+  "banner": "**Estado de verificación**: primer borrador, comparado automáticamente con los textos (16/16). [Cómo se verifica esta guía](../verification.html)\n\n<details class=\"chronologie-repliable\">\n<summary>Antes de 1956, no verificado — Aportes al IPS</summary>\n\n| Período | Régimen | Texto(s) |\n|---|---|---|\n| 1943 `traduction manquante : periode`{=comment} | Creación del Instituto de Previsión Social (título citado por la Ley 7446/2024, art. 1: «Decreto Ley N° 17.071, del 18 de febrero de 1943 de creación del Instituto de Previsión Social»). Título y fecha leídos en una copia no oficial y confirmados por el DL 1860/1950, art. 1; la redacción original del art. 1 (modificado en 1947) no se ha leído. | Decreto-Ley N° 17.071/1943 de creación del Instituto de Previsión Social, título y fecha (citado por la Ley 7446/2024, art. 1) [@dl17071_1943] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment} |\n\n</details>",
+  "level": 2
  },
  "index.qmd": {
-  "banner": "**Estado de verificación**: primer borrador — redactado a partir de las fuentes, aún no cotejado punto por punto con los textos. [Cómo se verifica esta guía](../verification.html)",
-  "level": 1
+  "banner": "**Estado de verificación**: primer borrador, comparado automáticamente con los textos (16/16). [Cómo se verifica esta guía](../verification.html)\n\n<details class=\"chronologie-repliable\">\n<summary>Antes de 1956, no verificado — Aportes al IPS</summary>\n\n| Período | Régimen | Texto(s) |\n|---|---|---|\n| 1943 `traduction manquante : periode`{=comment} | Creación del Instituto de Previsión Social (título citado por la Ley 7446/2024, art. 1: «Decreto Ley N° 17.071, del 18 de febrero de 1943 de creación del Instituto de Previsión Social»). Título y fecha leídos en una copia no oficial y confirmados por el DL 1860/1950, art. 1; la redacción original del art. 1 (modificado en 1947) no se ha leído. | Decreto-Ley N° 17.071/1943 de creación del Instituto de Previsión Social, título y fecha (citado por la Ley 7446/2024, art. 1) [@dl17071_1943] `traduction manquante : titre`{=comment} `traduction manquante : article`{=comment} |\n\n</details>",
+  "level": 2
  }
 }

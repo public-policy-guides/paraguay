@@ -110,6 +110,7 @@ etapes:
       - titre: Ley N° 4673 Que modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio de Carácter Personal
         article: art. 1 (nuevos arts. 10-19 de la Ley 2421/2004)
         url: https://www.bacn.gov.py/leyes-paraguayas/1235/ley-n-4673-modifica-y-amplia-disposiciones-de-la-creacion-del-impuesto-a-la-renta-del-servicio-de-caracter-personal
+        cle: ley4673_2012
 
   - periode: "2012-2019 (règlement et ajustements)"
     nature: >

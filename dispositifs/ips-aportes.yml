@@ -357,6 +357,7 @@ etapes:
       - titre: Ley N° 4933 que autoriza la incorporación voluntaria de trabajadores independientes, empleadores, amas de casa y trabajadores domésticos al seguro social — Fondo de Jubilaciones y Pensiones del IPS
         article: arts. 1, 2, 5, 6
         jo: Gaceta Oficial N° 217 del 13-11-2013
+        cle: ley4933_2013
 
   - periode: "2015"
     id: ips-2015
