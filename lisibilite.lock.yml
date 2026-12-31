@@ -5,7 +5,9 @@ site/en/cadre/_macro.qmd: {B2: 1}
 site/en/cadre/_pauvrete.qmd: {B2: 1}
 site/en/cotisations_sociales/_ips.qmd: {C1: 1}
 site/en/fiscalite/_irp.qmd: {B2: 1, C1: 1}
+site/en/fiscalite/_isc.qmd: {B2: 1, C1: 1}
 site/en/fiscalite/_iva.qmd: {B2: 1, C1: 1, C4: 1}
+site/en/fiscalite/index.qmd: {B1: 1}
 site/en/marche_travail/_emploi.qmd: {B2: 1}
 site/en/marche_travail/_salaire_minimum.qmd: {B2: 1, B3: 1, C1: 1}
 site/en/prestations_sociales/_hambre_cero.qmd: {B2: 1, C1: 1}
@@ -15,6 +17,7 @@ site/en/retraites/_caja_fiscal.qmd: {B2: 1, B3: 1, C1: 1}
 site/en/retraites/_ips.qmd: {B2: 1, C1: 1}
 site/es/cotisations_sociales/_ips.qmd: {C1: 1}
 site/es/fiscalite/_irp.qmd: {C1: 1}
+site/es/fiscalite/_isc.qmd: {C1: 1}
 site/es/fiscalite/_iva.qmd: {C1: 1, C4: 1}
 site/es/fiscalite/index.qmd: {B1: 1}
 site/es/marche_travail/_salaire_minimum.qmd: {B3: 1, C1: 1}

@@ -178,7 +178,7 @@ The rate has been raised twice. Decreto 6619 of [4 February 2022](#r-isc-2022-ta
 | [4 February 2022]{.insecable} | Decreto 6619/2022, art. 1 | 20 % |
 | [22 February 2023]{.insecable} | Decreto 8878/2023, art. 1 | 22 % |
 
-: ISC rate on tobacco set by decree, 2020-2023 {#tbl-isc-tabaco .striped}
+: ISC rate on tobacco set by decree, 2020-2023 {#tbl-isc-tabaco .striped .tableau-prose}
 
 Source: [@decreto3109_2019, Anexo, art. 8; @decreto6619_2022, art. 1; @decreto8878_2023, art. 1].
 
@@ -204,7 +204,7 @@ A second cut followed in 2021. Decreto 4771/2021 applied a cut until 31 March 20
 | 1 April to [30 June 2021]{.insecable} | 7 % | 8 % | 8 % | 8 % |
 | From 1 July 2021 | 8 % | 9 % | 11 % | 11 % |
 
-: ISC rates on alcoholic beverages, 2020-2021 {#tbl-isc-bebidas .striped}
+: ISC rates on alcoholic beverages, 2020-2021 {#tbl-isc-bebidas .striped .tableau-prose}
 
 Source: [@decreto3109_2019, Anexo, art. 9; @decreto3735_2020, arts. 1-2; @decreto5089_2021, arts. 1-3].
 

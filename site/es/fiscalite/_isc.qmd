@@ -178,7 +178,7 @@ La tasa subió dos veces. El Decreto 6619 del [4 de febrero de 2022](#r-isc-2022
 | [4 de febrero de 2022]{.insecable} | Decreto 6619/2022, art. 1 | 20 % |
 | [22 de febrero de 2023]{.insecable} | Decreto 8878/2023, art. 1 | 22 % |
 
-: Tasa del ISC sobre el tabaco fijada por decreto, 2020-2023 {#tbl-isc-tabaco .striped}
+: Tasa del ISC sobre el tabaco fijada por decreto, 2020-2023 {#tbl-isc-tabaco .striped .tableau-prose}
 
 Fuente: [@decreto3109_2019, Anexo, art. 8; @decreto6619_2022, art. 1; @decreto8878_2023, art. 1].
 
@@ -204,7 +204,7 @@ Una segunda reducción siguió en 2021. El Decreto 4771/2021 aplicó una reducci
 | 1 de abril al [30 de junio de 2021]{.insecable} | 7 % | 8 % | 8 % | 8 % |
 | Desde el 1 de julio de 2021 | 8 % | 9 % | 11 % | 11 % |
 
-: Tasas del ISC sobre las bebidas alcohólicas, 2020-2021 {#tbl-isc-bebidas .striped}
+: Tasas del ISC sobre las bebidas alcohólicas, 2020-2021 {#tbl-isc-bebidas .striped .tableau-prose}
 
 Fuente: [@decreto3109_2019, Anexo, art. 9; @decreto3735_2020, arts. 1-2; @decreto5089_2021, arts. 1-3].
 
