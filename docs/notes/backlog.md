@@ -1735,3 +1735,6 @@
       après la vigencia) : Gaceta 1992-1995, OCR ; n° de Gaceta des Leyes 2421, 3358, 5061, 5143 ; étape 2004 à étoffer
       (art. 6 touche aussi arts. 78-88, dont 83) ; absence d'autres lois IVA 2008-2019 non prouvée (liste DNIT : 2421, 3358,
       5061, 5143) ; BACN en erreur 522 le 30-12 (copies Wayback).
+- [ ] TXT-19 lacunes (31-12, demande roadmap, budget 60 min écoulé) : rien obtenu. Gaceta 502, BACN 522, Wayback CDX 429
+      à 06h15 ; index local de la Gaceta (gazette.sqlite) limité à 2017-2019. Reprendre quand un des trois sites répond
+      (recherche Gaceta : index/buscarContenidos?tipoPublicacion=1218&numero=N&anho=A).
