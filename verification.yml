@@ -35,7 +35,16 @@ chapters:
         issuer: "MEF"
         copy: "${POLICY_GUIDES_SOURCES}/paraguay/corpus/mef/ifp-pgn2020.pdf"
         sha256: 4c285fea0dca13eb40981defd19426cd5de68cf33543f23a731a5aeefbbf1bce
-        date: 2026-12-31
+        date: 2027-01-01
+        measure: isc
+      - id: isc-recaudacion-2025
+        claim: "recettes de l'ISC de PYG 3.746 mil millones en 2024 et 3.728 en 2025 (section Recettes, figure isc-recaudacion-ifp)"
+        value: "Impuesto selectivo al consumo 3.746 3.728"
+        source: "MEF, Informe de las Finanzas Públicas 2025, Tabla 2, p. 26 du PDF"
+        issuer: "MEF"
+        copy: "${POLICY_GUIDES_SOURCES}/paraguay/corpus/mef/ifp-2025.pdf"
+        sha256: 916eafcda907aedf639c68b326b958fca5a6bc93a0074998456e6063c9c32c80
+        date: 2027-01-01
         measure: isc
   prestations_sociales/_pension_universal.qmd:
     source_checks:
