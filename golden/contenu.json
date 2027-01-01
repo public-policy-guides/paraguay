@@ -187,11 +187,11 @@
    ]
   },
   "en/fiscalite/_glossaire.html": {
-   "empreinte": "60dc0ea2911c6117961518bd9dda6973f7b294bb",
+   "empreinte": "971c7ed7be155276b979f5e9d77324efca617266",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "4c53928ab361247a4958e6108979a8a86760bd9b",
+   "empreinte_titres": "08a46476dabe737965da4fc185e24284e7b3d04a",
    "figures": 0,
-   "mots_prose": 1494,
+   "mots_prose": 1636,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -206,6 +206,7 @@
     "Non-reached amount (MNA)",
     "Output VAT (IVA Débito)",
     "Personal income tax (IRP)",
+    "Selective consumption tax (ISC)",
     "Single and final payment",
     "Tax on personal-service income (before 2020)",
     "Technical balance",
@@ -235,12 +236,12 @@
    ]
   },
   "en/fiscalite/_isc.html": {
-   "empreinte": "c9849ec3d6d93c71b9f35cd56f99f5050f9b3a25",
-   "empreinte_cellules": "1ce0422f0e2926c4e539c7efd4881c8904d10b8d",
-   "empreinte_titres": "deadddaa443d2341e4720d242a69b117e0f0cb56",
-   "figures": 0,
-   "mots_prose": 6155,
-   "n_cellules": 279,
+   "empreinte": "de50259cbdc5b8c42c9e0f22b89da29a5ff38dd0",
+   "empreinte_cellules": "1411e427c5fbcf8b58944867d7ee8548444939d4",
+   "empreinte_titres": "997341570c833cc448c904d6b20cf922c1cf30f3",
+   "figures": 2,
+   "mots_prose": 6948,
+   "n_cellules": 354,
    "titres": [
     "Table of contents",
     "4 Selective consumption tax (ISC)",
@@ -256,6 +257,7 @@
     "4.7 Beverages",
     "4.8 Petroleum fuels",
     "4.9 Other goods",
+    "4.10 Revenue",
     "Legal basis"
    ]
   },
@@ -622,8 +624,8 @@
    ]
   },
   "en/verification.html": {
-   "empreinte": "b4099233f3ee97ccafe38a8886aef40d341f6819",
-   "empreinte_cellules": "c7d12483a58fff3942e464a4a72d8b729b9c1e07",
+   "empreinte": "e542af24d9c8431388fab9bbb24f12df98d9a759",
+   "empreinte_cellules": "919ca39c091ab1fcf577274e09c1e87691ead26f",
    "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
    "figures": 0,
    "mots_prose": 0,
@@ -817,11 +819,11 @@
    ]
   },
   "es/fiscalite/_glossaire.html": {
-   "empreinte": "56ac33f29082dfffbba5fc24c44ce88477aea3bc",
+   "empreinte": "24f56ed8c422d4240e69f8e330cb1be4cc122e90",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "618faa84942dbfbdbb634a516c7c4b1b0c17905a",
+   "empreinte_titres": "51cdd1d52f1829ca375aaf1df9330b0282126659",
    "figures": 0,
-   "mots_prose": 1555,
+   "mots_prose": 1708,
    "n_cellules": 0,
    "titres": [
     "Tabla de contenidos",
@@ -834,6 +836,7 @@
     "Impuesto a la Renta Personal (IRP)",
     "Impuesto a los Dividendos y a las Utilidades (IDU)",
     "Impuesto al Valor Agregado (IVA)",
+    "Impuesto Selectivo al Consumo (ISC)",
     "IVA Crédito",
     "IVA Débito",
     "Monto No Alcanzado (MNA)",
@@ -865,12 +868,12 @@
    ]
   },
   "es/fiscalite/_isc.html": {
-   "empreinte": "b4b0dd9418302d0da68749e885dad21923f5097d",
-   "empreinte_cellules": "ce620050c185bdbab4ec64b74f7ca02313ed399a",
-   "empreinte_titres": "af1f407c8ff53d004fe133eb1dd8ba6aebe89592",
-   "figures": 0,
-   "mots_prose": 6462,
-   "n_cellules": 279,
+   "empreinte": "29ee6506aa32cf92345da8c4ee0fc1e5c1afcb1f",
+   "empreinte_cellules": "261c59f5b7643d1f9618f9dc3f2128f01ca47af0",
+   "empreinte_titres": "14dbe7f8cf9f4d32695c46cbd4aae46025415c15",
+   "figures": 2,
+   "mots_prose": 7302,
+   "n_cellules": 354,
    "titres": [
     "Tabla de contenidos",
     "4 Impuesto selectivo al consumo (ISC)",
@@ -886,6 +889,7 @@
     "4.7 Bebidas",
     "4.8 Combustibles derivados del petróleo",
     "4.9 Otros bienes",
+    "4.10 Recaudación",
     "Base legislativa"
    ]
   },
@@ -1252,8 +1256,8 @@
    ]
   },
   "es/verification.html": {
-   "empreinte": "ac9ff5c1c1cb7f84faf32db4781c4e87a43bebb2",
-   "empreinte_cellules": "ba1f785bf5cb601669f8c54d2133b01a4726475f",
+   "empreinte": "9165b3ee795ac0668f411ba3222a6c98449fd295",
+   "empreinte_cellules": "175e54037648dc2a300a87bf270eb6ec4923c468",
    "empreinte_titres": "8ebc1f38b56f3be1a9d4a38e506df6877cdfe89b",
    "figures": 0,
    "mots_prose": 0,
