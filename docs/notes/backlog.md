@@ -1789,7 +1789,8 @@
   refuse ~/data ; reproductible à l'octet ; contenu identique à l'ancienne sortie).
 - [x] Adaptateur : public-policy-labs/paraguay#10 (ed17cae) lit la production la plus récente ; empreinte
   openfisca_paraguay_2025-Q3-6841842e1806.
-- [ ] Déploiement lab protégé (Keycloak, Q246 b) : deploy prévenu le 01-01 (monter l'adaptateur à ed17cae).
+- [x] Déploiement lab protégé : deploy#199 (adaptateur ed17cae), lab-paraguay redéployé derrière Keycloak (302), empreinte
+  serveur 6841842e1806, cas types 0 écart / 297 ; paraguay-public inchangé. Jamais d'instance publique avec cette source.
 - [ ] EIGCV 2011-12 au lab : pas de correspondance vers le modèle (consommation ; le modèle n'a pas de formule d'IVA) ;
   builder à écrire quand l'IVA sera modélisée.
 - [ ] Autres trimestres (2022-T1 à 2025-T2) : `produire --period` les sait faire ; l'adaptateur n'en sert qu'un (2025-T3).
