@@ -7,7 +7,7 @@ The *[Impuesto Selectivo al Consumo](#g-isc)* (ISC) is Paraguay's excise tax. Un
 The law sets maximum rates, and the executive branch sets the rates actually applied by decree, within these maxima [@ley6380_2019_isc, art. 120; @decreto3109_2019, Anexo, arts. 8-12]. Most changes since 2020 have therefore been made by decree, not by law. The tax has three breaks: its creation by the 1991 tax reform, in force on [11 January 1992](#r-isc-1992); its re-enactment in the tax-modernisation law, in force on [1 January 2020](#r-isc-2020-ley); and the implementing decree that set the effective rates on the [same date](#r-isc-2020-decreto). Two later decrees mark breaks for tobacco: its rate rose from 18 % to 20 % in [2022](#r-isc-2022-tabaco), then to 22 % in [2023](#r-isc-2023-tabaco).
 
 ::: {.callout-note title="How dates are read in this chapter"}
-Each change is dated by the moment its text takes effect, when that moment is known. For [1992](#r-isc-1992), it is the general entry into force of the 1991 tax reform, 11 January 1992 [@ley125_1991_isc, art. 253]. For [2004](#r-isc-2004), it is the promulgation of Ley 2421, on [5 July 2004]{.insecable} [@ley2421_2004_isc]. For [2020](#r-isc-2020-ley), it is 1 January 2020, the date read in a 2023 decree and in Decreto 3183/2019 [@decreto8878_2023, p. 2; @decreto3183_2019, art. 3]. Most decrees of 2020-2023 have no entry-into-force clause, and their publication in the *Gaceta Oficial* is not located: they are dated by the date of the decree itself.
+Each change is dated by the moment its text takes effect, when that moment is known. For [1992](#r-isc-1992), it is the general entry into force of the 1991 tax reform, 11 January 1992 [@ley125_1991_isc, art. 253]. For [2004](#r-isc-2004), it is the promulgation of Ley 2421, on [5 July 2004]{.insecable} [@ley2421_2004_isc]. For [2020](#r-isc-2020-ley), it is 1 January 2020, the date read in a 2023 decree and in Decreto 3183/2019 [@decreto8878_2023, p. 2; @decreto3183_2019, art. 3]. Most decrees of 2020-2023 have no entry-into-force clause: they are dated by the date of the decree itself, although the *Gaceta Oficial* published them two days to two weeks later.
 :::
 
 {{< include _gen/isc-vue-ensemble-reformes.md >}}
@@ -164,7 +164,7 @@ Note: the decrees listed by the tax administration whose content is not establis
 
 For tobacco, the law sets both a minimum and a maximum rate: 18 % and 24 % [@ley6380_2019_isc, art. 115]. In 2020, the decree set all six items at the minimum of 18 % [@decreto3109_2019, Anexo, art. 8].
 
-The rate has been raised twice. Decreto 6619 of [4 February 2022](#r-isc-2022-tabaco) raised it from 18 % to 20 % on all six items [@decreto6619_2022, art. 1]. It takes effect the day after its publication in the *Gaceta Oficial*; that publication date is not located [@decreto6619_2022, art. 2]. Decreto 8878 of [22 February 2023](#r-isc-2023-tabaco) raised it again, from 20 % to 22 % [@decreto8878_2023, art. 1]. Before this second increase, the central bank issued the technical report required by article 141 of the law (Nota BC/G 22 of [10 February 2023]{.insecable}) [@decreto8878_2023, p. 2].
+The rate has been raised twice. Decreto 6619 of [4 February 2022](#r-isc-2022-tabaco) raised it from 18 % to 20 % on all six items [@decreto6619_2022, art. 1]. It takes effect the day after its publication in the *Gaceta Oficial* [@decreto6619_2022, art. 2]; it was published on 4 February 2022, so it applies from 5 February 2022 (Gaceta Oficial N° 25, pp. 29-34). Decreto 8878 of [22 February 2023](#r-isc-2023-tabaco) raised it again, from 20 % to 22 % [@decreto8878_2023, art. 1]. Before this second increase, the central bank issued the technical report required by article 141 of the law (Nota BC/G 22 of [10 February 2023]{.insecable}) [@decreto8878_2023, p. 2].
 
 **Between 2023 and 2026**, no decree changing the tobacco rate is identified here. In [2025](#r-isc-2025), Ley 7508 raised the legal minimum of item 6 (products to be heated or vaporised, electronic devices and e-liquids) to 22 % [@ley7508_2025, art. 21]. The effective rate of 22 % already equals this minimum (@sec-isc-etat-du-droit).
 
@@ -178,7 +178,7 @@ The rate has been raised twice. Decreto 6619 of [4 February 2022](#r-isc-2022-ta
 
 Source: [@decreto3109_2019, Anexo, art. 8; @decreto6619_2022, art. 1; @decreto8878_2023, art. 1].
 
-Note: the legal range is 18 % to 24 % (Ley 6380/2019, art. 115). Rates apply from the date shown, except for Decreto 6619/2022, which applies from the day after its publication, not located.
+Note: the legal range is 18 % to 24 % (Ley 6380/2019, art. 115). Rates apply from the date shown, except for Decreto 6619/2022, which applies from the day after its publication, 5 February 2022.
 
 {{< include _gen/isc-tabaco-registre.md >}}
 
@@ -188,7 +188,7 @@ The law sets seven items for beverages: four for alcoholic drinks and three for 
 
 Rates on alcoholic drinks were cut for limited periods. In [June 2020](#r-isc-2020-covid), for the COVID-19 emergency, Decreto 3735 cut the rate on wines and spirits from 11 % to 7 % until 31 December 2020. It used the power of article 120 of the law. The rates of the 2020 decree applied again from 1 January 2021 [@decreto3735_2020, arts. 1-2].
 
-A second cut followed in 2021. Decreto 4771/2021 applied a cut until 31 March 2021; its rates are not established here. Decreto 5089 of [7 April 2021](#r-isc-2021) extended a cut for 1 April to 30 June 2021: 7 % on beer and cider without alcohol and 8 % on the three other alcoholic items [@decreto5089_2021, arts. 1-2]. The rates of article 9 of the 2020 decree applied again from 1 July 2021 [@decreto5089_2021, art. 3]. Decretos 5585/2021 and 6145/2021 (temporary rates and their extension) are listed by the tax administration; their content is not established here.
+A second cut followed in 2021. Decreto 4771/2021 applied a cut until 31 March 2021; its rates are not established here. Decreto 5089 of [7 April 2021](#r-isc-2021) extended a cut for 1 April to 30 June 2021: 7 % on beer and cider without alcohol and 8 % on the three other alcoholic items [@decreto5089_2021, arts. 1-2]. The rates of article 9 of the 2020 decree applied again from 1 July 2021 [@decreto5089_2021, art. 3]. Decretos 5585/2021 and 6145/2021 are listed by the tax administration; their content is not established here. Decreto 6440 of 9 December 2021 extended Decreto 5585 of 1 July 2021, which changed some ISC rates temporarily, until 31 March 2022; from 1 April 2022 the general rule applies again [@decreto6440_2021, arts. 2-3].
 
 <!-- RECHERCHE isc-bebidas-2021 : Decretos 4771/2021, 5585/2021 et 6145/2021 (taux temporaires sur les boissons) ; voir docs/notes/backlog-isc.md -->
 
