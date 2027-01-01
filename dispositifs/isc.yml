@@ -5,7 +5,7 @@
 # Taux : par grand groupe de produits ; la loi fixe des taux maximums (minimum et maximum pour le tabac),
 # le décret réglementaire fixe les taux effectifs et ses modifications les changent par décret (art. 120 et 141 de la loi).
 # Limites connues (voir docs/notes/backlog-isc.md si créé, sinon le compte rendu de la session) : tableaux de taux de 1992 et 2004 non lus ;
-# décrets 3349, 3541, 3785/2020, 4771, 5585, 6145/2021, 6620/2022 et suivants (base imposable des carburants) non lus.
+# décrets 6620/2022 et suivants (base imposable des carburants) non lus ; décrets 3349, 3541, 3785/2020, 4771, 5585, 6145/2021 lus à la Gaceta (02-01-2027).
 
 langue_origine: en  # champs saisis en anglais (socle gen-es) ; es par traductions
 id: isc
@@ -231,8 +231,16 @@ etapes:
       sold is taxed by an interim payment on G. 3,777.78 per litre at customs, the final assessment
       being made the month after the first sale on the difference between the average pump price and that
       amount; virgin naphtha is taxed on customs value at the rate of art. 11 of the Annex. In force on
-      1 January 2020 (art. 3). Later postponements and changes of arts. 14-17 (Decretos 3349, 3541, 3785/2020, and
-      the temporary changes of the tax base of 2022-2023) are not read.
+      1 January 2020 (art. 3). Decreto 3349 of 14 February 2020 rewrites arts. 14 (average pump price of
+      fuels: weighted average at service stations of the Capital and Central Department, reported weekly by
+      importers for five stations) and 15 (gas oil: type A / type I taxed on that average price; type C /
+      type III and marine diesel on a fixed base of G. 3,777.78 per litre), postpones art. 16 (virgin naphtha)
+      to 31 March 2020 and comes into force on 1 March 2020 (arts. 1-2, 5-6). Decreto 3541 of 20 April 2020
+      postpones art. 16 again to 1 July 2020 (art. 1). Decreto 3785 of 6 July 2020 rewrites art. 16 (virgin
+      naphtha: 60 % of the average pump price of 85-octane naphtha, with the rate of art. 11 of the Annex)
+      and art. 17 (other fuels imported directly: average pump price), in force on 1 October 2020 for art.
+      16 (arts. 1-3). Until then virgin naphtha is taxed on customs value at the rate of art. 11. The
+      temporary changes of the tax base of 2022-2023 are not read.
     date_effet: "2020-01-01"
     portee: etape
     statut: verifie
@@ -248,9 +256,20 @@ etapes:
           pago a cuenta sobre G. 3.777,78 por litro en la Aduana, liquidándose el impuesto en forma
           definitiva el mes siguiente a la primera enajenación sobre la diferencia entre el precio
           promedio en boca de expendio y ese monto; la nafta virgen tributa sobre el valor aduanero con
-          la tasa del art. 11 del Anexo. En vigencia el 1 de enero de 2020 (art. 3). Las postergaciones y
-          modificaciones posteriores de los arts. 14-17 (Decretos 3349, 3541, 3785/2020 y las
-          modificaciones temporales de la base imponible de 2022-2023) no están leídas.
+          la tasa del art. 11 del Anexo. En vigencia el 1 de enero de 2020 (art. 3). El Decreto 3349 del
+          14 de febrero de 2020 redacta de nuevo los arts. 14 (precio promedio de los combustibles:
+          promedio ponderado en estaciones de servicio de la Capital y del Departamento Central,
+          informado semanalmente por los importadores para cinco estaciones) y 15 (gasoil: el tipo A /
+          tipo I tributa sobre ese precio promedio; el tipo C / tipo III y el diésel marino sobre una
+          base fija de G. 3.777,78 por litro), posterga el art. 16 (nafta virgen) hasta el 31 de marzo
+          de 2020 y entra en vigencia el 1 de marzo de 2020 (arts. 1-2, 5-6). El Decreto 3541 del 20 de
+          abril de 2020 posterga de nuevo el art. 16 hasta el 1 de julio de 2020 (art. 1). El Decreto
+          3785 del 6 de julio de 2020 redacta de nuevo el art. 16 (nafta virgen: 60 % del precio promedio
+          en boca de expendio de la nafta de 85 octanos, con la tasa del art. 11 del Anexo) y el art. 17
+          (demás combustibles importados directamente: precio promedio en boca de expendio), en vigencia
+          el 1 de octubre de 2020 para el art. 16 (arts. 1-3). Hasta entonces la nafta virgen tributa
+          sobre el valor aduanero con la tasa del art. 11. Las modificaciones temporales de la base
+          imponible de 2022-2023 no están leídas.
     textes:
       - titre: Decreto N° 3183/2019 por el cual se posterga la entrada en vigencia de los artículos 15, 16 y 17 del Anexo del Decreto N° 3109/2019
         article: arts. 1-3
@@ -258,6 +277,24 @@ etapes:
         cle: decreto3183_2019
         url: https://www.gacetaoficial.gov.py/index/getDocumento/61716
         lecture: Gaceta (copia conservada, escaneo leído en imagen) ; arts. 1-3 en las pp. 377-378, fecha en la p. 376
+      - titre: Decreto N° 3349/2020 por el cual se modifican los artículos 14 y 15, y se posterga la entrada en vigencia del artículo 16 del Anexo al Decreto N° 3109/2019
+        article: arts. 1-2 (nuevos arts. 14 y 15 del Anexo) ; art. 5 (vigencia 01-03-2020) ; art. 6 (art. 16 postergado al 31-03-2020)
+        jo: Gaceta Oficial N° 34 del 18-02-2020, pp. 12-17
+        cle: decreto3349_2020
+        url: https://www.gacetaoficial.gov.py/index/getDocumento/62178
+        lecture: Gaceta (copia conservada, escaneo leído por OCR) ; decreto de fecha 14-02-2020 (p. 12), arts. 1-2 pp. 13-15, arts. 5-6 pp. 16-17
+      - titre: Decreto N° 3541/2020 por el cual se posterga la entrada en vigencia del artículo 16 del Anexo al Decreto N° 3109/2019
+        article: art. 1 (art. 16 postergado al 01-07-2020 ; ISC de la nafta virgen liquidado en Aduana hasta el 30-06-2020)
+        jo: Gaceta Oficial N° 76 del 21-04-2020, pp. 10-11
+        cle: decreto3541_2020
+        url: https://www.gacetaoficial.gov.py/index/getDocumento/62636
+        lecture: Gaceta (copia conservada, escaneo leído por OCR e imagen) ; decreto de fecha 20-04-2020 (p. 10), art. 1 p. 11
+      - titre: Decreto N° 3785/2020 por el cual se modifican los artículos 16 y 17 del Anexo al Decreto N° 3109/2019
+        article: arts. 1-2 (nuevos arts. 16 y 17 del Anexo) ; art. 3 (art. 16 en vigencia el 01-10-2020)
+        jo: Gaceta Oficial N° 128 del 07-07-2020, pp. 40-42
+        cle: decreto3785_2020
+        url: https://www.gacetaoficial.gov.py/index/getDocumento/63302
+        lecture: Gaceta (copia conservada, escaneo leído por OCR e imagen) ; decreto de fecha 06-07-2020 (p. 40), art. 1 p. 41, arts. 2-3 p. 42
 
   - periode: "2020 (COVID-19)"
     id: isc-2020-covid
@@ -297,8 +334,10 @@ etapes:
       Temporary rate cuts on alcoholic beverages (Decreto 5089 of 7 April 2021, extending Decreto 4771/2021
       which ran until 31 March 2021): 7 % on beer and cider without alcohol and 8 % on the three other
       alcoholic items (art. 9 items 1-4 of the Annex, which are 8, 9, 11 and 11 %), for 1 April to 30 June 2021
-      (arts. 1-2); the rates of art. 9 of Decreto 3109 apply again from 1 July 2021 (art. 3). Decreto 4771/2021
-      (earlier cut), and Decretos 5585 and 6145/2021 (temporary rates, extension) are not read.
+      (arts. 1-2); the rates of art. 9 of Decreto 3109 apply again from 1 July 2021 (art. 3), a date that
+      Decreto 5585/2021 overtakes (next step). Decreto 4771 of 21 January 2021 had cut the same four
+      items to 7, 8, 8 and 8 % until 31 March 2021 (arts. 1-2; no entry-into-force clause: the date given
+      is that of the decree, and the cut of Decreto 3735/2020 had ended on 31 December 2020).
     date_effet: "2021-04-01"
     portee: etape
     statut: verifie
@@ -311,9 +350,11 @@ etapes:
           que prorroga el Decreto 4771/2021 vigente hasta el 31 de marzo de 2021): 7 % sobre cervezas y
           sidras sin alcohol y 8 % sobre los otros tres numerales alcohólicos (art. 9 numerales 1-4 del
           Anexo, que son 8, 9, 11 y 11 %), del 1 de abril al 30 de junio de 2021 (arts. 1-2); desde el 1
-          de julio de 2021 se aplican de nuevo las tasas del art. 9 del Decreto 3109 (art. 3). El Decreto
-          4771/2021 (reducción anterior) y los Decretos 5585 y 6145/2021 (tasas temporales y su prórroga)
-          no están leídos.
+          de julio de 2021 se aplican de nuevo las tasas del art. 9 del Decreto 3109 (art. 3), fecha que
+          supera el Decreto 5585/2021 (etapa siguiente). El Decreto 4771 del 21 de enero de 2021 había
+          reducido los mismos cuatro numerales a 7, 8, 8 y 8 % hasta el 31 de marzo de 2021 (arts. 1-2;
+          sin cláusula de vigencia: la fecha indicada es la del decreto, y la reducción del Decreto
+          3735/2020 había terminado el 31 de diciembre de 2020).
     textes:
       - titre: Decreto N° 5089/2021 por el cual se modifican temporalmente las tasas del Impuesto Selectivo al Consumo
         article: arts. 1-3
@@ -321,6 +362,66 @@ etapes:
         cle: decreto5089_2021
         url: http://web.archive.org/web/20260305074717id_/https://www.dnit.gov.py/documents/47797/47809/Decreto+N%C2%B0+5089-2021.pdf/61d7f6e2-dba4-df39-84de-973ac45851bd?t=1681414434158.pdf
         lecture: copia del sitio de la DNIT (captura Wayback, 6 pp. = dos ejemplares de 3 pp.) ; arts. 1-3 leídos en las pp. 1-3
+      - titre: Decreto N° 4771/2021 por el cual se modifican temporalmente las tasas del Impuesto Selectivo al Consumo para determinados productos
+        article: arts. 1-2 (tasas hasta el 31-03-2021 ; tasas del art. 9 del Anexo desde el 01-04-2021)
+        jo: Gaceta Oficial N° 26 del 05-02-2021, pp. 6-8
+        cle: decreto4771_2021
+        url: https://www.gacetaoficial.gov.py/index/getDocumento/67493
+        lecture: Gaceta (copia conservada, escaneo leído por OCR e imagen) ; decreto de fecha 21-01-2021 ; art. 1 pp. 7-8 (cuadro de tasas), art. 2 p. 8
+
+  - periode: "2021 (July-December)"
+    id: isc-2021-julio
+    nature: >
+      Decreto 5585 of 1 July 2021 (power of art. 120 of Ley 6380) sets, "exceptionally until 31 October
+      2021", temporary ISC rates of 7 % on beer with or without alcohol, 4 % on cider and the other
+      alcoholic beverages (four items: up to 0.5 % vol., above 0.5 % up to 10 %, above 10 % up to 30 %
+      and above 30 % vol., the last two being wines and spirits) and 2 % on perfumes, toilet waters and
+      beauty and make-up preparations (art. 2; the rates of art. 9 of the Annex are 8, 9, 11 and 11 % for
+      the beverage items, and 5 % for perfumes). The measure may be extended only if imports and local
+      sales of the goods increase (art. 2, last paragraph). No entry-into-force clause: the date given is
+      that of the decree, published on 8 July 2021. Decreto 6145 of 21 October 2021 extends it to 31
+      December 2021 (art. 1) and states that the rates of the Annex of Decreto 3109 apply from 1 January
+      2022 (art. 2); Decreto 6440/2021 then extends the rates of Decreto 5585 to 31 March 2022.
+    date_effet: "2021-07-01"
+    portee: etape
+    statut: verifie
+    regime: bebidas
+    traductions:
+      es:
+        periode: "2021 (julio-diciembre)"
+        nature: >
+          El Decreto 5585 del 1 de julio de 2021 (facultad del art. 120 de la Ley 6380) fija,
+          «excepcionalmente hasta el 31 de octubre de 2021», tasas temporales del ISC de 7 % sobre
+          cervezas con o sin alcohol, 4 % sobre sidras y demás bebidas alcohólicas (hasta 0,5 % vol.,
+          más de 0,5 % hasta 10 %, más de 10 % hasta 30 % y más de 30 % vol.; las dos últimas son
+          vinos y destilados) y 2 % sobre perfumes, aguas de tocador y preparaciones de belleza y
+          maquillaje (art. 2; las tasas del art. 9 del Anexo son 8, 9, 11 y 11 % para las bebidas, y 5 %
+          para los perfumes). La medida solo podrá ampliarse cuando se registre un incremento de las
+          importaciones y de la comercialización local de esos bienes (art. 2, último párrafo). Sin
+          cláusula de vigencia: la fecha indicada es la del decreto, publicado el 8 de julio de 2021. El
+          Decreto 6145 del 21 de octubre de 2021 la prorroga hasta el 31 de diciembre de 2021 (art. 1)
+          y dispone que desde el 1 de enero de 2022 se apliquen las tasas del Anexo del Decreto 3109
+          (art. 2); el Decreto 6440/2021 prorroga luego las tasas del Decreto 5585 hasta el 31 de marzo
+          de 2022.
+    textes:
+      - titre: Decreto N° 5585/2021 por el cual se modifican temporalmente las tasas del Impuesto Selectivo al Consumo (ISC) para determinados productos comprendidos en la Ley N° 6380/2019
+        article: arts. 1-2 (cuadro de tasas hasta el 31-10-2021)
+        jo: Gaceta Oficial N° 136 del 08-07-2021, pp. 36-39
+        cle: decreto5585_2021
+        url: https://www.gacetaoficial.gov.py/index/getDocumento/69508
+        lecture: Gaceta (copia conservada, escaneo leído por OCR e imagen) ; decreto de fecha 01-07-2021 (p. 36), art. 2 con el cuadro de tasas pp. 38-39
+      - titre: Decreto N° 6145/2021 por el cual se prorroga el plazo de vigencia del Decreto N° 5585/2021
+        article: art. 1 (prórroga hasta el 31-12-2021) ; art. 2 (tasas del Anexo desde el 01-01-2022)
+        jo: Gaceta Oficial N° 213 del 25-10-2021, pp. 19-21
+        cle: decreto6145_2021
+        url: https://www.gacetaoficial.gov.py/index/getDocumento/71988
+        lecture: Gaceta (copia conservada, escaneo leído por OCR e imagen) ; decreto de fecha 21-10-2021 (p. 19), arts. 1-2 p. 20, arts. 3-4 p. 21
+      - titre: Decreto N° 6440/2021 por el cual se prorroga la vigencia de los Decretos N° 3881/2020, 3967/2020 y 5232/2021 y del Decreto N° 5585/2021
+        article: arts. 2-3 (prórroga del Decreto 5585/2021 hasta el 31-03-2022)
+        jo: Gaceta Oficial N° 247 del 13-12-2021, pp. 41-45
+        cle: decreto6440_2021
+        url: https://www.gacetaoficial.gov.py/index/getDocumento/72433
+        lecture: Gaceta (copia conservada, escaneo leído por OCR) ; art. 2-3 p. 45
 
   - periode: "2022 (tabaco)"
     id: isc-2022-tabaco
