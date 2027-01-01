@@ -1,10 +1,8 @@
 # Selective consumption tax (ISC) {#sec-isc}
 
-<!-- TODO (terminologue) : entrée de glossaire « isc » (Impuesto Selectivo al Consumo) à créer, puis ancrer la première occurrence ([Impuesto Selectivo al Consumo](#g-isc)) en et es -->
-
 ## Overview {#sec-isc-vue-ensemble}
 
-The *Impuesto Selectivo al Consumo* (ISC) is Paraguay's excise tax. Unlike the [IVA](#g-iva), which taxes almost every sale, it applies only to goods named in a list: tobacco, beverages, packaged foods with a high energy content, petroleum fuels and a few other goods [@ley6380_2019_isc, arts. 107, 115-119]. It is levied once, on the import of these goods or on the first sale of those produced in Paraguay. Manufacturers and importers pay it [@ley6380_2019_isc, arts. 107, 109].
+The *[Impuesto Selectivo al Consumo](#g-isc)* (ISC) is Paraguay's excise tax. Unlike the [IVA](#g-iva), which taxes almost every sale, it applies only to goods named in a list: tobacco, beverages, packaged foods with a high energy content, petroleum fuels and a few other goods [@ley6380_2019_isc, arts. 107, 115-119]. It is levied once, on the import of these goods or on the first sale of those produced in Paraguay. Manufacturers and importers pay it [@ley6380_2019_isc, arts. 107, 109].
 
 The law sets maximum rates, and the executive branch sets the rates actually applied by decree, within these maxima [@ley6380_2019_isc, art. 120; @decreto3109_2019, Anexo, arts. 8-12]. Most changes since 2020 have therefore been made by decree, not by law. The tax has three breaks: its creation by the 1991 tax reform, in force on [11 January 1992](#r-isc-1992); its re-enactment in the tax-modernisation law, in force on [1 January 2020](#r-isc-2020-ley); and the implementing decree that set the effective rates on the [same date](#r-isc-2020-decreto). Two later decrees mark breaks for tobacco: its rate rose from 18 % to 20 % in [2022](#r-isc-2022-tabaco), then to 22 % in [2023](#r-isc-2023-tabaco).
 
@@ -23,11 +21,9 @@ Four features summarise the tax:
 - **Fuels carry the highest rates.** The legal maximum is 50 %. In 2020 the decree set 24 % to 38 % on gasoline and 18 % on gas oil [@ley6380_2019_isc, art. 118; @decreto3109_2019, Anexo, art. 11].
 - **Frequent changes by decree.** Between 2020 and 2023, decrees cut some rates for a few months and raised the tobacco rate twice [@decreto3735_2020; @decreto5089_2021; @decreto6619_2022; @decreto8782_2023; @decreto8878_2023].
 
-The yield of the ISC is not set out in this edition.
+- **About a tenth of taxes collected.** Over 2022-2025 the ISC brought in between 9.0 % and 9.8 % of the taxes collected by the tax administration, two thirds or more of it on fuels [@mef_ifp_2024, p. 22; @mef_ifp_2025, p. 26].
 
-<!-- TODO (documentaliste) : recettes de l'ISC (MEF, Informe de las Finanzas Públicas, Tabla 2 ; DNIT), 2017-2025, avec part des impôts recouvrés ; section « Revenue » à ajouter -->
-
-The chapter first goes back to the creation of the tax in 1991 (@sec-isc-mise-en-place), then sets out how the tax is calculated under the 2019 law (@sec-isc-calcul) and the reforms of 2004 and 2020 (@sec-isc-reformes). It then states the law on 1 January 2026 (@sec-isc-etat-du-droit). Four sections follow the changes made by decree for each group of goods: tobacco (@sec-isc-tabaco), beverages (@sec-isc-bebidas), fuels (@sec-isc-combustibles) and other goods (@sec-isc-otros-bienes).
+The chapter first goes back to the creation of the tax in 1991 (@sec-isc-mise-en-place), then sets out how the tax is calculated under the 2019 law (@sec-isc-calcul) and the reforms of 2004 and 2020 (@sec-isc-reformes). It then states the law on 1 January 2026 (@sec-isc-etat-du-droit). Four sections follow the changes made by decree for each group of goods: tobacco (@sec-isc-tabaco), beverages (@sec-isc-bebidas), fuels (@sec-isc-combustibles) and other goods (@sec-isc-otros-bienes). A last section gives the yield of the tax (@sec-isc-rendement).
 
 ## Origins: the 1991 tax reform {#sec-isc-mise-en-place}
 
@@ -252,6 +248,20 @@ Article 119 of the law covers goods that are not drinks, foods or fuels. Aircraf
 The rate on data-processing and electrical equipment and on mobile phones was cut twice from 1 % to 0.5 %. The first cut, by Decreto 3735, ran from [19 June 2020](#r-isc-2020-covid) to 31 December 2020, for the COVID-19 emergency [@decreto3735_2020, arts. 1-2]. The second, by Decreto 8782 of [31 January 2023](#r-isc-2023-otros), ran until 28 February 2023. The rate of 1 % applied again from 1 March 2023 [@decreto8782_2023, arts. 1-2].
 
 {{< include _gen/isc-otros-bienes-registre.md >}}
+
+## Revenue {#sec-isc-rendement}
+
+The figures below are budgetary figures, taken from the same table of the Ministry of Economy and Finance as those of the IVA (@sec-iva-rendement). Over 2022-2025 the ISC brought in between 9.0 % and 9.8 % of the taxes collected by the tax administration. Its yield rose from PYG 2,800 billion in 2022 to PYG 3,746 billion in 2024, then fell slightly to PYG 3,728 billion in 2025, in current guaraníes (@fig-isc-recaudacion-ifp). At 2025 prices, the rise over 2022-2025 is 17.8 %, against 33.1 % in current guaraníes.
+
+The table splits the tax into two parts. Fuels brought in 72 % of the ISC in 2022 and 66 % in 2025. Their yield rose by 29.0 % in 2024, then fell by 8.3 % in 2025, while the ISC on other goods rose by 19.2 % [@mef_ifp_2025, p. 26]. Over 2022-2025 the ISC on other goods rose from PYG 786 billion to PYG 1,267 billion, in current guaraníes. The table does not separate tobacco from beverages.
+
+{{< include _gen/isc-recaudacion-ifp.md >}}
+
+A longer series comes from the cash revenue of the central administration, as for the IVA (@sec-iva-rendement-ac). On this basis, the share of selective taxes in tax revenue fell from 13.8 % in 2018 to 9.1 % in 2022, then rose to 9.9 % in 2023. At 2025 prices, their yield fell by 28.8 % between 2018 and 2022, from PYG 4,342 billion to PYG 3,093 billion (@fig-isc-recaudacion-ac). In 2021, the report states that the ISC on fuels rose by 13.4 %, while the ISC on other goods — mostly cigarettes, tobacco and alcoholic drinks — fell by 8.2 %, because of the rate cuts decided against the economic effects of the pandemic. It lists five decrees of 2021 [@mef_ifp_pgn2023, p. 13].
+
+{{< include _gen/isc-recaudacion-ac.md >}}
+
+<!-- RECHERCHE isc-recaudacion-longue : recettes de l'ISC avant 2017 et par groupe de biens (tabac, boissons) ; IFP 2014-2019 et DNIT ; voir docs/notes/backlog-isc.md -->
 
 ## Legal basis {.unnumbered}
 

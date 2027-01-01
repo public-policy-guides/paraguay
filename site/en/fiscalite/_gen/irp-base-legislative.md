@@ -7,7 +7,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Ley N° 3307 Que modifica el artículo 38 de la Ley N° 2421/04, arts. 1 y 2 [@ley3307_2007]
 - Ley N° 3712 Que modifica el artículo 38 de la Ley N° 2421/04, arts. 1 y 2 [@ley3712_2009]
 - Ley N° 4064 Que modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio de Carácter Personal, art. 1 (arts. 10, 13, 15, 16, 18 y 38 de la Ley 2421) [@ley4064_2010]
-- [Ley N° 4673 Que modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio de Carácter Personal, art. 1 (nuevos arts. 10-19 de la Ley 2421/2004)](https://www.bacn.gov.py/leyes-paraguayas/1235/ley-n-4673-modifica-y-amplia-disposiciones-de-la-creacion-del-impuesto-a-la-renta-del-servicio-de-caracter-personal)
+- [Ley N° 4673 Que modifica y amplía disposiciones de la creación del Impuesto a la Renta del Servicio de Carácter Personal, art. 1 (nuevos arts. 10-19 de la Ley 2421/2004)](https://www.bacn.gov.py/leyes-paraguayas/1235/ley-n-4673-modifica-y-amplia-disposiciones-de-la-creacion-del-impuesto-a-la-renta-del-servicio-de-caracter-personal) [@ley4673_2012]
 - Decreto N° 9371/2012 reglamentario del Impuesto a la Renta del Servicio de Carácter Personal, arts. 38, 39, 43 y 63 [@decreto9371_2012]
 - Decreto N° 6560/2016 modificatorio del Decreto N° 9371/2012, arts. 1-8 (arts. 2-5 agentes de retención del IRP; art. 7 deroga los arts. 19, 34 y 55 del Decreto 9371/2012) [@decreto6560_2016]
 - Decreto N° 6910/2017 por el cual se pospone la entrada en vigencia de las modificaciones introducidas al Decreto N° 9371/2012, art. 1 [@decreto6910_2017]

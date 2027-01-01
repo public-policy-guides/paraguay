@@ -1,10 +1,8 @@
 # Impuesto selectivo al consumo (ISC) {#sec-isc}
 
-<!-- TODO (terminologue) : entrée de glossaire « isc » (Impuesto Selectivo al Consumo) à créer, puis ancrer la première occurrence ([Impuesto Selectivo al Consumo](#g-isc)) en et es -->
-
 ## En resumen {#sec-isc-vue-ensemble}
 
-El Impuesto Selectivo al Consumo (ISC) es el impuesto paraguayo sobre consumos específicos. A diferencia del [IVA](#g-iva), que grava casi todas las ventas, solo alcanza a los bienes nombrados en una lista: tabaco, bebidas, productos envasados de alto contenido calórico, combustibles derivados del petróleo y algunos otros bienes [@ley6380_2019_isc, arts. 107, 115-119]. Se aplica una sola vez, en la importación de esos bienes o en la primera enajenación de los de producción nacional. Lo pagan los fabricantes y los importadores [@ley6380_2019_isc, arts. 107, 109].
+El *[Impuesto Selectivo al Consumo](#g-isc)* (ISC) es el impuesto paraguayo sobre consumos específicos. A diferencia del [IVA](#g-iva), que grava casi todas las ventas, solo alcanza a los bienes nombrados en una lista: tabaco, bebidas, productos envasados de alto contenido calórico, combustibles derivados del petróleo y algunos otros bienes [@ley6380_2019_isc, arts. 107, 115-119]. Se aplica una sola vez, en la importación de esos bienes o en la primera enajenación de los de producción nacional. Lo pagan los fabricantes y los importadores [@ley6380_2019_isc, arts. 107, 109].
 
 La ley fija tasas máximas, y el Poder Ejecutivo fija por decreto las tasas efectivamente aplicadas, dentro de esos máximos [@ley6380_2019_isc, art. 120; @decreto3109_2019, Anexo, arts. 8-12]. Por eso la mayoría de los cambios desde 2020 se hicieron por decreto, no por ley. El impuesto tiene tres rupturas: su creación por la reforma tributaria de 1991, en vigencia el [11 de enero de 1992](#r-isc-1992); su reinstauración en la ley de modernización tributaria, en vigencia el [1 de enero de 2020](#r-isc-2020-ley); y el decreto reglamentario que fijó las tasas efectivas en la [misma fecha](#r-isc-2020-decreto). Dos decretos posteriores marcan rupturas para el tabaco: su tasa pasó del 18 % al 20 % en [2022](#r-isc-2022-tabaco), y luego al 22 % en [2023](#r-isc-2023-tabaco).
 
@@ -23,11 +21,9 @@ Cuatro rasgos resumen el impuesto:
 - **Los combustibles tienen las tasas más altas.** El máximo legal es del 50 %. En 2020 el decreto fijó del 24 % al 38 % para las naftas y el 18 % para el gasoil [@ley6380_2019_isc, art. 118; @decreto3109_2019, Anexo, art. 11].
 - **Cambios frecuentes por decreto.** Entre 2020 y 2023, varios decretos redujeron algunas tasas por unos meses y subieron dos veces la tasa del tabaco [@decreto3735_2020; @decreto5089_2021; @decreto6619_2022; @decreto8782_2023; @decreto8878_2023].
 
-La recaudación del ISC no se presenta en esta edición.
+- **Alrededor de una décima parte de los impuestos recaudados.** En 2022-2025 el ISC aportó entre el 9,0 % y el 9,8 % de los impuestos recaudados por la administración tributaria, dos tercios o más sobre los combustibles [@mef_ifp_2024, p. 22; @mef_ifp_2025, p. 26].
 
-<!-- TODO (documentaliste) : recettes de l'ISC (MEF, Informe de las Finanzas Públicas, Tabla 2 ; DNIT), 2017-2025, avec part des impôts recouvrés ; section « Recaudación » à ajouter -->
-
-El capítulo vuelve primero a la creación del impuesto en 1991 (@sec-isc-mise-en-place), expone luego cómo se calcula según la ley de 2019 (@sec-isc-calcul) y las reformas de 2004 y 2020 (@sec-isc-reformes). Presenta después el derecho al 1 de enero de 2026 (@sec-isc-etat-du-droit). Cuatro secciones siguen los cambios hechos por decreto para cada grupo de bienes: tabaco (@sec-isc-tabaco), bebidas (@sec-isc-bebidas), combustibles (@sec-isc-combustibles) y otros bienes (@sec-isc-otros-bienes).
+El capítulo vuelve primero a la creación del impuesto en 1991 (@sec-isc-mise-en-place), expone luego cómo se calcula según la ley de 2019 (@sec-isc-calcul) y las reformas de 2004 y 2020 (@sec-isc-reformes). Presenta después el derecho al 1 de enero de 2026 (@sec-isc-etat-du-droit). Cuatro secciones siguen los cambios hechos por decreto para cada grupo de bienes: tabaco (@sec-isc-tabaco), bebidas (@sec-isc-bebidas), combustibles (@sec-isc-combustibles) y otros bienes (@sec-isc-otros-bienes). Una última sección presenta la recaudación del impuesto (@sec-isc-rendement).
 
 ## Orígenes: la reforma tributaria de 1991 {#sec-isc-mise-en-place}
 
@@ -252,6 +248,20 @@ El artículo 119 de la ley abarca bienes que no son bebidas, alimentos ni combus
 La tasa de los equipos de procesamiento de datos y material eléctrico y de la telefonía celular se redujo dos veces del 1 % al 0,5 %. La primera reducción, por el Decreto 3735, rigió del [19 de junio de 2020](#r-isc-2020-covid) al 31 de diciembre de 2020, por la emergencia del COVID-19 [@decreto3735_2020, arts. 1-2]. La segunda, por el Decreto 8782 del [31 de enero de 2023](#r-isc-2023-otros), rigió hasta el 28 de febrero de 2023. La tasa del 1 % se aplicó de nuevo desde el 1 de marzo de 2023 [@decreto8782_2023, arts. 1-2].
 
 {{< include _gen/isc-otros-bienes-registre.md >}}
+
+## Recaudación {#sec-isc-rendement}
+
+Las cifras siguientes son cifras presupuestarias, tomadas del mismo cuadro del Ministerio de Economía y Finanzas que las del IVA (@sec-iva-rendement). En 2022-2025 el ISC aportó entre el 9,0 % y el 9,8 % de los impuestos recaudados por la administración tributaria. Su recaudación pasó de PYG 2.800 mil millones en 2022 a PYG 3.746 mil millones en 2024, y bajó levemente a PYG 3.728 mil millones en 2025, en guaraníes corrientes (@fig-isc-recaudacion-ifp). A precios de 2025, el aumento en 2022-2025 es del 17,8 %, frente al 33,1 % en guaraníes corrientes.
+
+El cuadro divide el impuesto en dos partes. Los combustibles aportaron el 72 % del ISC en 2022 y el 66 % en 2025. Su recaudación aumentó un 29,0 % en 2024 y cayó un 8,3 % en 2025, mientras que el ISC sobre los demás bienes aumentó un 19,2 % [@mef_ifp_2025, p. 26]. En 2022-2025 el ISC sobre los demás bienes pasó de PYG 786 mil millones a PYG 1.267 mil millones, en guaraníes corrientes. El cuadro no separa el tabaco de las bebidas.
+
+{{< include _gen/isc-recaudacion-ifp.md >}}
+
+Una serie más larga procede de los ingresos en base caja de la administración central, como para el IVA (@sec-iva-rendement-ac). Sobre esta base, la participación de los impuestos selectivos en los ingresos tributarios bajó del 13,8 % en 2018 al 9,1 % en 2022, y subió al 9,9 % en 2023. A precios de 2025, su recaudación bajó un 28,8 % entre 2018 y 2022, de PYG 4.342 mil millones a PYG 3.093 mil millones (@fig-isc-recaudacion-ac). Para 2021, el informe señala que el ISC a los combustibles aumentó un 13,4 %, mientras que el ISC sobre los demás bienes — en su mayor parte cigarrillos, tabacos y bebidas alcohólicas — cayó un 8,2 %, por las reducciones de tasas decididas contra los efectos económicos de la pandemia. Enumera cinco decretos de 2021 [@mef_ifp_pgn2023, p. 13].
+
+{{< include _gen/isc-recaudacion-ac.md >}}
+
+<!-- RECHERCHE isc-recaudacion-longue : recettes de l'ISC avant 2017 et par groupe de biens (tabac, boissons) ; IFP 2014-2019 et DNIT ; voir docs/notes/backlog-isc.md -->
 
 ## Base legislativa {.unnumbered}
 

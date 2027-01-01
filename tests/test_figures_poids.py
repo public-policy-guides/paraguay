@@ -293,7 +293,10 @@ def test_irp_seuil_reel():
     ("iva-recaudacion-ifp", "ifp.iva", {2022: (17156, 50.6), 2023: (18448, 53.8), 2024: (20389, 51.2), 2025: (21587, 52.0)}),
     ("iva-recaudacion-ac", "ifp_ac.iva", {2017: (15804, 51.4), 2018: (16059, 51.1), 2019: (15467, 49.6),
                                           2020: (15193, 51.4), 2021: (16912, 51.6), 2022: (17126, 50.6), 2023: (18325, 53.4)}),
-    ("irp-recaudacion-ifp", "ifp.irp", {2022: (489, 1.4), 2023: (492, 1.4), 2024: (524, 1.3), 2025: (555, 1.3)})])
+    ("irp-recaudacion-ifp", "ifp.irp", {2022: (489, 1.4), 2023: (492, 1.4), 2024: (524, 1.3), 2025: (555, 1.3)}),
+    ("isc-recaudacion-ifp", "ifp.isc", {2022: (3165, 9.3), 2023: (3325, 9.7), 2024: (3897, 9.8), 2025: (3728, 9.0)}),
+    ("isc-recaudacion-ac", "ifp_ac.isc", {2017: (4133, 13.5), 2018: (4342, 13.8), 2019: (4004, 12.8),
+                                          2020: (3608, 12.2), 2021: (3704, 11.3), 2022: (3093, 9.1), 2023: (3391, 9.9)})])
 def test_recettes_prix_2025(slug, courant, attendu):
     """Figures de recettes (onglet Données) : prix de 2025 = montant courant × IPC 2025 / IPC de l'année (BCP,
     cuadro 11) et part = montant / total, valeurs des tableaux qu'elles remplacent (31e session)."""
