@@ -236,12 +236,12 @@
    ]
   },
   "en/fiscalite/_isc.html": {
-   "empreinte": "de50259cbdc5b8c42c9e0f22b89da29a5ff38dd0",
-   "empreinte_cellules": "1411e427c5fbcf8b58944867d7ee8548444939d4",
+   "empreinte": "9edddc1a53efb93add5a67def4ef91732b1e5071",
+   "empreinte_cellules": "396577192918fc1d9ebb8aa09cef264e53facb6c",
    "empreinte_titres": "997341570c833cc448c904d6b20cf922c1cf30f3",
    "figures": 2,
-   "mots_prose": 6948,
-   "n_cellules": 354,
+   "mots_prose": 8271,
+   "n_cellules": 370,
    "titres": [
     "Table of contents",
     "4 Selective consumption tax (ISC)",
@@ -624,8 +624,8 @@
    ]
   },
   "en/verification.html": {
-   "empreinte": "e542af24d9c8431388fab9bbb24f12df98d9a759",
-   "empreinte_cellules": "919ca39c091ab1fcf577274e09c1e87691ead26f",
+   "empreinte": "f2a2ca189df748fce1cb4943066c84dba52a4d36",
+   "empreinte_cellules": "f452fff3b5ac2fa6868983469b396e730d8effea",
    "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
    "figures": 0,
    "mots_prose": 0,
@@ -868,12 +868,12 @@
    ]
   },
   "es/fiscalite/_isc.html": {
-   "empreinte": "29ee6506aa32cf92345da8c4ee0fc1e5c1afcb1f",
-   "empreinte_cellules": "261c59f5b7643d1f9618f9dc3f2128f01ca47af0",
+   "empreinte": "e2f67a56de7e6d925d2256bcddfebefeae9eabb4",
+   "empreinte_cellules": "a72817de7c5893c0a394f45ecf2d09bb9795c86a",
    "empreinte_titres": "14dbe7f8cf9f4d32695c46cbd4aae46025415c15",
    "figures": 2,
-   "mots_prose": 7302,
-   "n_cellules": 354,
+   "mots_prose": 8715,
+   "n_cellules": 370,
    "titres": [
     "Tabla de contenidos",
     "4 Impuesto selectivo al consumo (ISC)",
@@ -1256,8 +1256,8 @@
    ]
   },
   "es/verification.html": {
-   "empreinte": "9165b3ee795ac0668f411ba3222a6c98449fd295",
-   "empreinte_cellules": "175e54037648dc2a300a87bf270eb6ec4923c468",
+   "empreinte": "a4544f8e05dd640a53013b1c3511b19ba9fc8d8e",
+   "empreinte_cellules": "253764568d9bbcfaa214f9cdf34dfd0cf87b0ba1",
    "empreinte_titres": "8ebc1f38b56f3be1a9d4a38e506df6877cdfe89b",
    "figures": 0,
    "mots_prose": 0,
