@@ -1778,3 +1778,19 @@
 - Leçon : le catalogue gazette.sqlite ne couvre que 2017-2019 ; `reperes-py-gaceta trouver` interroge l'index en ligne.
   Clés CSL écrites par un sous-agent : vérifier `issued.date-parts` (un seul niveau de liste) — ppg-verify-all ne le voit pas,
   la CI (pandoc) échoue.
+
+## LAB-23 (roadmap, 01-01-2027) — microdonnées du Paraguay au lab
+- État : EPHC trimestrielle 2022-T1 à 2025-T3 = `~/data/paraguay/ephc/3 EPHC_22-I to 25-III.xlsx` (copie transmise par
+  Ernesto, retraitée, PAS une diffusion INE ; licence non établie) ; EPHC annuelle INE (REG01 2023-2025, INGREFAM 2022,
+  REG02 2024 ancienne pondération ; licence « datos abiertos » de l'INE) ; EIGCV 2011-12 (.dta INE par Wayback).
+  L'adaptateur du lab lisait déjà l'EPHC 2025-T3 (parquets sous ~/data/openfisca/data_collections, construits en déc.).
+- [x] Builder : openfisca-paraguay-data#9 (b66d26d), `python -m openfisca_paraguay_data.produire --period 2025-Q3` →
+  ~/.local/share/public-policy-labs/ephc/paraguay-2025-Q3/20270101-1108_b66d26d/ (3 parquets, fiche.json, PROVENANCE.md ;
+  refuse ~/data ; reproductible à l'octet ; contenu identique à l'ancienne sortie).
+- [x] Adaptateur : public-policy-labs/paraguay#10 (ed17cae) lit la production la plus récente ; empreinte
+  openfisca_paraguay_2025-Q3-6841842e1806.
+- [ ] Déploiement lab protégé (Keycloak, Q246 b) : deploy prévenu le 01-01 (monter l'adaptateur à ed17cae).
+- [ ] EIGCV 2011-12 au lab : pas de correspondance vers le modèle (consommation ; le modèle n'a pas de formule d'IVA) ;
+  builder à écrire quand l'IVA sera modélisée.
+- [ ] Autres trimestres (2022-T1 à 2025-T2) : `produire --period` les sait faire ; l'adaptateur n'en sert qu'un (2025-T3).
+- [ ] Base officielle : EPHC annuelle INE (REG02 entiers manquants, tronqués par la Wayback) ; ou .SAV d'origine d'Ernesto.
