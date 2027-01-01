@@ -1762,4 +1762,11 @@
 - [ ] Decreto 3107/2019 (règlement IVA) : copie DNIT tronquée (lacune déclarée) ; refaire quand la Gaceta ou la DNIT répond.
 - [ ] Cotisations IPS et retraites IPS : niveau 2 ; un chiffre concordant (FMI, SSA, OIT…) donnerait le niveau 3 (FMI et
       SSA refusent le téléchargement automatique le 31-12).
-- [ ] ISC : glossaire (entrée isc), section recettes (MEF IFP, DNIT), rendu local et ppg-verify-all (machine pleine le 31-12).
+- [x] ISC : glossaire (entrée isc), section recettes (MEF IFP 2017-2025) et ppg-verify-all : #141 (01-01) ; rendu par la CI.
+- [x] ISC : publications à la Gaceta de 3735, 5089, 6619 (en vigueur le 05-02-2022), 8782, 8878 ; Decreto 6440/2021 cité (#142,
+      sources #22). Reste : 3109/2019 et 3107/2019 absents de l'index de la Gaceta (docs/notes/backlog-isc.md).
+
+## 67e session (01-01-2027)
+- [x] core#508 : #140 (ppg-core 70c61aa, fetch-depth 0 ; golden sans « modifié depuis ») ; core#511 : #143 (ppg-core c74a2c0).
+- Sites le 01-01 : Gaceta et Wayback répondent ; BACN, DNIT, MEF, IPS à 000 ; SSA et MDS en 403. TXT-19 (1992) : Gaceta en ligne
+  depuis 1993 seulement ; lacunes IVA, Tekoporã, IPS niveau 3 toujours bloquées par les sites.
