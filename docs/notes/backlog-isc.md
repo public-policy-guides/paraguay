@@ -12,8 +12,10 @@ Niveau de vérification 2 (11/11 étapes prouvées par une copie conservée et v
       Piste : PDF de la fiche BACN ; Gaceta du 07-07-2004.
 - [ ] **isc-decretos-2004-2019** — Decretos 4344/2004, 5928/2016 (arts. 1-2) et 159/2018 (taux de l'ISC
       sous la Ley 125), abrogés par le Decreto 3109/2019 art. 2 ; contenu non lu.
-- [ ] **isc-bebidas-2021** — Decretos 4771/2021 (réduction jusqu'au 31-03-2021), 5585/2021 et 6145/2021
-      (taux temporaires, prorogation), listés par la DNIT, non lus.
+- [ ] **isc-bebidas-2021** — Decretos 4771/2021 (réduction jusqu'au 31-03-2021), 5585/2021 (1-07-2021) et
+      6145/2021, listés par la DNIT, non lus (taux inconnus). Le Decreto 6440/2021 (Gaceta n° 247, 13-12-2021,
+      pp. 41-45) proroge le 5585 jusqu'au 31-03-2022 (fait, 01-01-2027). Piste : Gacetas de juillet 2021
+      (5585) et d'octobre-novembre 2021 (6145), recherche par numéro sur gacetaoficial.gov.py.
 - [ ] **isc-combustibles-base** — Decretos 3349, 3541 et 3785/2020 (reports et modifications des arts. 14-17
       de l'Anexo du Decreto 3109) et décrets de 2022-2023 sur la base imposable des carburants ; non lus.
       Conséquence au chapitre : base des carburants au 1-1-2026 non établie.
@@ -26,13 +28,17 @@ Niveau de vérification 2 (11/11 étapes prouvées par une copie conservée et v
       (Tabla 2, 2022-2025, combustibles / autres) et isc-recaudacion-ac (Cuadro 1.2.1 et Tabla 1, 2017-2023).
 - [ ] **isc-recaudacion-longue** — recettes avant 2017 (IFP 2014-2019, DNIT) et par groupe de biens (tabac,
       boissons) : la Tabla 2 ne sépare que combustibles et « ISC otros ».
-- [ ] Decreto 6440/2021 : cité par l'IFP (PGN 2023, p. 13, note 4) parmi les décrets de 2021 réduisant des
-      taux de l'ISC ; absent du dispositif, non lu (avec isc-bebidas-2021).
-- [ ] Glossaire (terminologue) : entrée `isc` à créer, puis ancrer la première occurrence en et es.
+- [x] Decreto 6440/2021 (01-01-2027) : lu à la Gaceta n° 247 (OCR) ; ce n'est pas une baisse de taux mais la
+      prorogation du Decreto 5585/2021 (ISC) et de trois décrets IVA jusqu'au 31-03-2022 ; cité au chapitre (boissons).
+- [x] Glossaire : entrée `isc` créée, première occurrence ancrée en et es (#141).
 - [ ] Decreto 3109/2019 : copie DNIT tronquée (pp. 2, 12, 13 manquantes, dont l'art. 5 de vigueur) ;
-      publication à la Gaceta non localisée ; idem pour les Decretos 3735/2020, 5089/2021, 6619/2022,
-      8782/2023 et 8878/2023 (dates = dates des décrets). Le Decreto 6619/2022 entre en vigueur le
-      lendemain de sa publication : date à établir.
+      absent de l'index de la Gaceta (recherche par numéro ; Gacetas 247-253/2019 et 1-3/2020 ouvertes le
+      01-01-2027). Pistes : fascicules des notices 62054 et 62213 (décrets 3101 et 3104 du 19-12-2019,
+      publiés plus tard), éditions extraordinaires, Wayback de la SET.
+- [x] Publications à la Gaceta (01-01-2027, sources #22) : 3735/2020 (n° 126, 03-07-2020, pp. 85-87),
+      5089/2021 (n° 70, 09-04-2021, pp. 148-150), 6619/2022 (n° 25, 04-02-2022, pp. 29-34 : en vigueur le
+      05-02-2022, date d'effet corrigée), 8782/2023 (n° 24, 02-02-2023, pp. 7-9), 8878/2023 (n° 41,
+      28-02-2023, pp. 46-52) ; les autres restent datés par la date du décret (pas de clause de vigueur).
 - [ ] Ley 7508/2025 : décret réglementaire (art. 23, 90 jours) non identifié.
 - [ ] Bloc engendré « état du droit » (`_gen/isc-etat-du-droit-etat-du-droit.md`) : liste aussi les réductions
       temporaires échues (2020, 2021, 2023), faute de date de fin dans le dispositif ; le chapitre le dit en
