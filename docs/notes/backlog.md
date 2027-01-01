@@ -1770,3 +1770,11 @@
 - [x] core#508 : #140 (ppg-core 70c61aa, fetch-depth 0 ; golden sans « modifié depuis ») ; core#511 : #143 (ppg-core c74a2c0).
 - Sites le 01-01 : Gaceta et Wayback répondent ; BACN, DNIT, MEF, IPS à 000 ; SSA et MDS en 403. TXT-19 (1992) : Gaceta en ligne
   depuis 1993 seulement ; lacunes IVA, Tekoporã, IPS niveau 3 toujours bloquées par les sites.
+
+## 68e session (01-01-2027)
+- [x] ISC, décrets 2020-2021 lus à la Gaceta (#145 ; sources #23) : 4771, 5585, 6145/2021 (boissons, parfums, jan. 2021 -
+  mars 2022 ; l'art. 3 du 5089 est supplanté par le 5585) et 3349, 3541, 3785/2020 (arts. 14-17 de l'Anexo, carburants).
+  Détail et reste : docs/notes/backlog-isc.md (décrets 2022-2023 sur la base des carburants ; vigueur de l'art. 17 du 3785).
+- Leçon : le catalogue gazette.sqlite ne couvre que 2017-2019 ; `reperes-py-gaceta trouver` interroge l'index en ligne.
+  Clés CSL écrites par un sous-agent : vérifier `issued.date-parts` (un seul niveau de liste) — ppg-verify-all ne le voit pas,
+  la CI (pandoc) échoue.
