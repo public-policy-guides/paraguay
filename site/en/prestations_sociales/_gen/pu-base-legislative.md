@@ -12,7 +12,6 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Ley N° 7232/2024 que transfiere el programa de pensión alimentaria para adultos mayores al Ministerio de Desarrollo Social, art. 1 [@ley7232_2024]
 - Decreto N° 1675/2024 reglamentario de la Ley N° 7232/2024, título; derogado por el Decreto N° 3139/2024 (art. 16) [@decreto1675_2024]
 - Ley N° 7322/2024 que establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión, arts. 3-19 [@ley7322_2024]
-- Decreto N° 2519/2024 por el cual el Poder Ejecutivo observa parcialmente el proyecto de ley que establece la pensión universal, art. 16 (plazo de 90 días del medio pasaje), según la prensa
 - Decreto N° 3139/2024 por el cual se reglamenta la Ley N° 7322/2024, arts. 2-3, 9-10, 13, 15-16 (Gaceta Oficial N° 265 del 26-12-2024)
 - Ley N° 7322/2024 que establece la pensión universal para las personas adultas mayores y dispone beneficios de acceso e inclusión, arts. 3 y 6 [@ley7322_2024]
 - Decreto N° 3139/2024 por el cual se reglamenta la Ley N° 7322/2024, art. 2 c (comunidad indígena inscrita en el INDI) (Gaceta Oficial N° 265 del 26-12-2024)
