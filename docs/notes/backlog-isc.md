@@ -12,13 +12,16 @@ Niveau de vérification 2 (11/11 étapes prouvées par une copie conservée et v
       Piste : PDF de la fiche BACN ; Gaceta du 07-07-2004.
 - [ ] **isc-decretos-2004-2019** — Decretos 4344/2004, 5928/2016 (arts. 1-2) et 159/2018 (taux de l'ISC
       sous la Ley 125), abrogés par le Decreto 3109/2019 art. 2 ; contenu non lu.
-- [ ] **isc-bebidas-2021** — Decretos 4771/2021 (réduction jusqu'au 31-03-2021), 5585/2021 (1-07-2021) et
-      6145/2021, listés par la DNIT, non lus (taux inconnus). Le Decreto 6440/2021 (Gaceta n° 247, 13-12-2021,
-      pp. 41-45) proroge le 5585 jusqu'au 31-03-2022 (fait, 01-01-2027). Piste : Gacetas de juillet 2021
-      (5585) et d'octobre-novembre 2021 (6145), recherche par numéro sur gacetaoficial.gov.py.
-- [ ] **isc-combustibles-base** — Decretos 3349, 3541 et 3785/2020 (reports et modifications des arts. 14-17
-      de l'Anexo du Decreto 3109) et décrets de 2022-2023 sur la base imposable des carburants ; non lus.
-      Conséquence au chapitre : base des carburants au 1-1-2026 non établie.
+- [x] **isc-bebidas-2021** (01-01-2027, 68e) — lus à la Gaceta : 4771/2021 (n° 26, pp. 6-8 : 7/8/8/8 % jusqu'au
+      31-03-2021), 5585/2021 (n° 136, pp. 36-39 : bière 7 %, autres boissons 4 %, parfums 2 % jusqu'au
+      31-10-2021 ; supplante l'art. 3 du 5089), 6145/2021 (n° 213, pp. 19-21 : prorogation au 31-12-2021) ;
+      tableau des boissons 2020-2022 et § autres biens (parfums) en + es.
+- [x] **isc-combustibles-2020** (01-01-2027, 68e) — Decretos 3349 (n° 34, pp. 12-17), 3541 (n° 76, pp. 10-11)
+      et 3785/2020 (n° 128, pp. 40-42) lus : nouveaux arts. 14-17 de l'Anexo, au chapitre en + es.
+- [ ] **isc-combustibles-base** — décrets de 2022-2023 sur la base imposable des carburants ; non lus.
+      Conséquence au chapitre : base des carburants au 1-1-2026 non établie. Vigueur du nouvel art. 17
+      (Decreto 3785/2020) non dite par le décret (art. 3 ne date que l'art. 16).
+      Note : le catalogue gazette.sqlite ne couvre que 2017-2019 ; chercher par `reperes-py-gaceta trouver`.
 - [ ] **isc-decretos-2023-2025** — décrets modifiant les taux de l'ISC après le Decreto 8878/2023 (liste
       « Decretos » de la DNIT, 2023-2025) ; aucun identifié. L'état au 1-1-2026 est celui du dernier texte lu.
 

@@ -188,23 +188,22 @@ The law sets seven items for beverages: four for alcoholic drinks and three for 
 
 Rates on alcoholic drinks were cut for limited periods. In [June 2020](#r-isc-2020-covid), for the COVID-19 emergency, Decreto 3735 cut the rate on wines and spirits from 11 % to 7 % until 31 December 2020. It used the power of article 120 of the law. The rates of the 2020 decree applied again from 1 January 2021 [@decreto3735_2020, arts. 1-2].
 
-A second cut followed in 2021. Decreto 4771/2021 applied a cut until 31 March 2021; its rates are not established here. Decreto 5089 of [7 April 2021](#r-isc-2021) extended a cut for 1 April to 30 June 2021: 7 % on beer and cider without alcohol and 8 % on the three other alcoholic items [@decreto5089_2021, arts. 1-2]. The rates of article 9 of the 2020 decree applied again from 1 July 2021 [@decreto5089_2021, art. 3]. Decretos 5585/2021 and 6145/2021 are listed by the tax administration; their content is not established here. Decreto 6440 of 9 December 2021 extended Decreto 5585 of 1 July 2021, which changed some ISC rates temporarily, until 31 March 2022; from 1 April 2022 the general rule applies again [@decreto6440_2021, arts. 2-3].
-
-<!-- RECHERCHE isc-bebidas-2021 : Decretos 4771/2021, 5585/2021 et 6145/2021 (taux temporaires sur les boissons) ; voir docs/notes/backlog-isc.md -->
+A second series of cuts ran from January 2021 to March 2022. Decreto 4771 of 21 January 2021 set, until 31 March 2021, 7 % on beer and cider without alcohol and 8 % on the three other alcoholic items; the rates of article 9 of the 2020 decree were to apply again from 1 April 2021 [@decreto4771_2021, arts. 1-2]. Decreto 5089 of [7 April 2021](#r-isc-2021) kept the same rates from 1 April to 30 June 2021 [@decreto5089_2021, arts. 1-2]. Its article 3 restored the rates of the 2020 decree from 1 July 2021 [@decreto5089_2021, art. 3], but Decreto 5585 of [1 July 2021](#r-isc-2021-julio) cut them further, until 31 October 2021: 7 % on beer, with or without alcohol, and 4 % on cider and all other alcoholic drinks, wines and spirits included [@decreto5585_2021, art. 2]. Decreto 6145 of 21 October 2021 extended these rates until 31 December 2021 [@decreto6145_2021, art. 1]. Decreto 6440 of 9 December 2021 extended them again until 31 March 2022; from 1 April 2022 the general rule applies again [@decreto6440_2021, arts. 2-3].
 
 | Period | Beer and cider without alcohol | Up to 10 % alcohol | Wines | Spirits |
 |---|---:|---:|---:|---:|
 | From 1 January 2020 | 8 % | 9 % | 11 % | 11 % |
 | [19 June 2020]{.insecable} to [31 December 2020]{.insecable} | 8 % | 9 % | 7 % | 7 % |
 | From 1 January 2021 | 8 % | 9 % | 11 % | 11 % |
-| 1 April to [30 June 2021]{.insecable} | 7 % | 8 % | 8 % | 8 % |
-| From 1 July 2021 | 8 % | 9 % | 11 % | 11 % |
+| [21 January]{.insecable} to [30 June 2021]{.insecable} | 7 % | 8 % | 8 % | 8 % |
+| 1 July 2021 to [31 March 2022]{.insecable} | 7 % / 4 % | 7 % / 4 % | 4 % | 4 % |
+| From 1 April 2022 | 8 % | 9 % | 11 % | 11 % |
 
-: ISC rates on alcoholic beverages, 2020-2021 {#tbl-isc-bebidas .striped .tableau-prose}
+: ISC rates on alcoholic beverages, 2020-2022 {#tbl-isc-bebidas .striped .tableau-prose}
 
-Source: [@decreto3109_2019, Anexo, art. 9; @decreto3735_2020, arts. 1-2; @decreto5089_2021, arts. 1-3].
+Source: [@decreto3109_2019, Anexo, art. 9; @decreto3735_2020, arts. 1-2; @decreto4771_2021, arts. 1-2; @decreto5089_2021, arts. 1-2; @decreto5585_2021, art. 2; @decreto6145_2021, art. 1; @decreto6440_2021, arts. 2-3].
 
-Note: the cut of Decreto 4771/2021, in force until 31 March 2021, is not shown; its rates are not established here.
+Note: from 1 July 2021, Decreto 5585 sets beer apart from cider: beer at 7 %, cider and drinks of up to 0.5 % alcohol at 4 %. Decreto 4771 states no date of entry into force; the date shown is that of the decree.
 
 {{< include _gen/isc-bebidas-registre.md >}}
 
@@ -235,9 +234,11 @@ Note: the legal maximum is 50 % (Ley 6380/2019, art. 118).
 
 The payment rules for fuels were postponed before they took effect. Decreto 3183 of [30 December 2019](#r-isc-2020-carburants) delays by 45 calendar days the entry into force of articles 15 to 17 of the annex, on the assessment and payment of the ISC on gas oil, virgin naphtha and other fuels [@decreto3183_2019, art. 1]. In the meantime, imported or sold gas oil pays an advance at customs, computed on G. 3,777.78 per litre. The final tax is assessed the month after the first sale, on the difference between the average pump price and that amount. Virgin naphtha is taxed on its customs value at the rate of article 11 of the annex [@decreto3183_2019, arts. 1-2]. The decree applies from 1 January 2020 [@decreto3183_2019, art. 3].
 
-Later decrees changed these rules again. Decretos 3349/2020, 3541/2020 and 3785/2020, and the temporary changes to the fuel base of 2022 and 2023, are listed by the tax administration; their content is not established here. The fuel base in force on 1 January 2026 is therefore not established.
+Three decrees of 2020 then rewrote articles 14 to 17 of the annex. Decreto 3349 of 14 February 2020 defines the average price as the weighted average retail price at stations in Asunción and the Central department. It taxes type A gas oil on that price, and type C gas oil and marine diesel on a fixed base of G. 3,777.78 per litre, from 1 March 2020 [@decreto3349_2020, arts. 1, 2, 5]. It postpones the rule for virgin naphtha (art. 16) to 31 March 2020 [@decreto3349_2020, art. 6], and Decreto 3541 of 20 April 2020 postpones it again to 1 July 2020 [@decreto3541_2020, art. 1]. Decreto 3785 of 6 July 2020 sets the base of imported virgin naphtha at 60 % of the average pump price of 85-octane gasoline, from 1 October 2020. Until then, virgin naphtha is taxed on its customs value [@decreto3785_2020, arts. 1, 3]. The same decree taxes other directly imported fuels on the average pump price; its date of entry into force for this rule is not stated [@decreto3785_2020, art. 2].
 
-<!-- RECHERCHE isc-combustibles-base : Decretos 3349, 3541 et 3785/2020 et décrets de 2022-2023 sur la base imposable des carburants ; voir docs/notes/backlog-isc.md -->
+The temporary changes to the fuel base of 2022 and 2023 are listed by the tax administration; their content is not established here. The fuel base in force on 1 January 2026 is therefore not established.
+
+<!-- RECHERCHE isc-combustibles-base : décrets de 2022-2023 sur la base imposable des carburants ; voir docs/notes/backlog-isc.md -->
 
 {{< include _gen/isc-combustibles-registre.md >}}
 
@@ -246,6 +247,8 @@ Later decrees changed these rules again. Decretos 3349/2020, 3541/2020 and 3785/
 Article 119 of the law covers goods that are not drinks, foods or fuels. Aircraft and boats worth more than US$ 30,000 are at 0 %. Three items are at 6 %: precious stones and jewellery; firearms; perfumes and cosmetics. Two items are at 1 %: washing machines with data-processing and electrical equipment; mobile phones [@ley6380_2019_isc, art. 119]. The 2020 decree lowers the three items at 6 % to 5 %, and keeps the two items at 1 % [@decreto3109_2019, Anexo, art. 12].
 
 The rate on data-processing and electrical equipment and on mobile phones was cut twice from 1 % to 0.5 %. The first cut, by Decreto 3735, ran from [19 June 2020](#r-isc-2020-covid) to 31 December 2020, for the COVID-19 emergency [@decreto3735_2020, arts. 1-2]. The second, by Decreto 8782 of [31 January 2023](#r-isc-2023-otros), ran until 28 February 2023. The rate of 1 % applied again from 1 March 2023 [@decreto8782_2023, arts. 1-2].
+
+The rate on perfumes and cosmetics was cut from 5 % to 2 % from [1 July 2021](#r-isc-2021-julio), together with the rates on drinks, until 31 October 2021 [@decreto5585_2021, art. 2]. The extensions of Decretos 6145 and 6440 carried this rate until 31 March 2022 [@decreto6145_2021, art. 1; @decreto6440_2021, arts. 2-3].
 
 {{< include _gen/isc-otros-bienes-registre.md >}}
 
