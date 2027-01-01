@@ -22,8 +22,12 @@ Niveau de vérification 2 (11/11 étapes prouvées par une copie conservée et v
 
 ## Autres reports
 
-- [ ] Recettes de l'ISC (MEF, *Informe de las Finanzas Públicas*, Tabla 2 ; DNIT), 2017-2025, part des
-      impôts recouvrés : section « Revenue » / « Recaudación » à ajouter (plan : type `rendement`).
+- [x] Recettes de l'ISC (01-01-2027) : section « Revenue » / « Recaudación », figures isc-recaudacion-ifp
+      (Tabla 2, 2022-2025, combustibles / autres) et isc-recaudacion-ac (Cuadro 1.2.1 et Tabla 1, 2017-2023).
+- [ ] **isc-recaudacion-longue** — recettes avant 2017 (IFP 2014-2019, DNIT) et par groupe de biens (tabac,
+      boissons) : la Tabla 2 ne sépare que combustibles et « ISC otros ».
+- [ ] Decreto 6440/2021 : cité par l'IFP (PGN 2023, p. 13, note 4) parmi les décrets de 2021 réduisant des
+      taux de l'ISC ; absent du dispositif, non lu (avec isc-bebidas-2021).
 - [ ] Glossaire (terminologue) : entrée `isc` à créer, puis ancrer la première occurrence en et es.
 - [ ] Decreto 3109/2019 : copie DNIT tronquée (pp. 2, 12, 13 manquantes, dont l'art. 5 de vigueur) ;
       publication à la Gaceta non localisée ; idem pour les Decretos 3735/2020, 5089/2021, 6619/2022,

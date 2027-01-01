@@ -195,6 +195,28 @@ entries:
       personales en relación de dependencia, y la importación de bienes (art. 80); tasa general del
       10 % y tasa del 5 % (art. 90). Creado por la Ley 125/1991.
 
+- id: isc
+  acronyme: ISC
+  statut: provisoire
+  source_definition: {ref: ley6380_2019_isc, locator: "arts. 107, 115-120"}
+  references: [ley125_1991, ley2421_2004, decreto3109_2019]
+  voir_aussi: [iva]
+  en:
+    terme: Selective consumption tax
+    definition: >
+      Excise tax on the goods listed in the law (tobacco, beverages, high-energy packaged foods,
+      petroleum fuels and a few others), levied once, on import or on the first sale of goods produced
+      in Paraguay (arts. 107, 115-119); the law sets maximum rates and the executive sets the rates
+      applied by decree (art. 120). Created by Ley 125/1991.
+  es:
+    terme: Impuesto Selectivo al Consumo
+    definition: >
+      Impuesto sobre los bienes enumerados en la ley (tabaco, bebidas, productos envasados de alto
+      contenido calórico, combustibles derivados del petróleo y algunos otros), que se aplica una sola
+      vez, en la importación o en la primera enajenación de los bienes de producción nacional (arts.
+      107, 115-119); la ley fija tasas máximas y el Poder Ejecutivo fija por decreto las tasas
+      aplicadas (art. 120). Creado por la Ley 125/1991.
+
 - id: iva-debito
   statut: provisoire
   source_definition: {ref: ley6380_2019, locator: "arts. 86-88"}

@@ -49,7 +49,12 @@ IFP_IVA = {2022: (15178, 5.2, "mef_ifp_2024", "Tabla 2, p. 22"), 2023: (17077, 5
            2024: (19598, 5.8, "mef_ifp_2025", "Tabla 2, p. 26"), 2025: (21587, 5.8, "mef_ifp_2025", "Tabla 2, p. 26")}
 # même Tabla 2 : « Total de impuestos recaudados » et « Impuesto a la renta personal » (Mm de PYG).
 IFP_TABLA2 = {"ifp.impuestos_total": {2022: 29976, 2023: 31723, 2024: 38273, 2025: 41483},
-              "ifp.irp": {2022: 433, 2023: 455, 2024: 504, 2025: 555}}
+              "ifp.irp": {2022: 433, 2023: 455, 2024: 504, 2025: 555},
+              # lignes « Impuesto selectivo al consumo », « ISC a los combustibles », « ISC otros » (lues le 2027-01-01) ;
+              # 2022 : 2.015 + 786 = 2.801 pour 2.800 publié (arrondi de la source).
+              "ifp.isc": {2022: 2800, 2023: 3078, 2024: 3746, 2025: 3728},
+              "ifp.isc_combustibles": {2022: 2015, 2023: 2080, 2024: 2683, 2025: 2461},
+              "ifp.isc_otros": {2022: 786, 2023: 998, 2024: 1063, 2025: 1267}}
 
 # Recettes de l'administration centrale (base caisse), IFP : Cuadro N° 1.2.1 « Ingresos fiscales » des éditions des
 # PGN 2020-2023, puis Tabla 1 de l'IFP 2024 ; lignes « Ingresos Tributarios » et « Impuesto sobre el valor
@@ -61,6 +66,9 @@ IFP_AC = {2017: (11180, 21730, "mef_ifp_pgn2020", "Cuadro 1.2.1, p. 11"),
           2021: (13631, 26409, "mef_ifp_pgn2023", "Cuadro 1.2.1, p. 12"),
           2022: (15151, 29962, "mef_ifp_2024", "Tabla 1, p. 20"),
           2023: (16963, 31750, "mef_ifp_2024", "Tabla 1, p. 20")}
+# mêmes tableaux et mêmes éditions, ligne « Impuestos selectivos » (Mm de PYG, lue le 2027-01-01). Le montant 2018 est
+# révisé de 3.179 (édition PGN 2020, p. 11) à 3.194 (édition PGN 2021, p. 13).
+IFP_AC_ISC = {2017: 2924, 2018: 3194, 2019: 3026, 2020: 2775, 2021: 2985, 2022: 2736, 2023: 3139}
 
 # MTESS, BESS 2025, cuadro 69 (pdf p. 126 ; page imprimée 123) : cotisants actifs par pensionné, publié.
 BESS_RATIO = {
@@ -260,6 +268,7 @@ def releve() -> str:
     for a, (iva, trib, cle, loc) in IFP_AC.items():
         out.append(_ligne("ifp_ac.iva", a, iva, "miles de millones PYG", cle, loc))
         out.append(_ligne("ifp_ac.ingresos_tributarios", a, trib, "miles de millones PYG", cle, loc))
+        out.append(_ligne("ifp_ac.isc", a, IFP_AC_ISC[a], "miles de millones PYG", cle, loc))
     for serie, valeurs in BESS_TOTAL.items():
         cuadro = 67 if "cotizantes" in serie else 68
         for a, v in valeurs.items():
